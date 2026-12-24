@@ -2,17 +2,23 @@
 import math, random
 import cairo
 from draw import (hexc, mix, cel, flat, line, curve, ellipse_path, poly_path, blob, INK, col,
-                  draw_character, draw_quadruped, draw_bird, spec, shade_of, draw_held)
+                  spec, draw_held)
+from rig import P, jag, shade, lite, dark, fold
+import rig as R
+
+def cel(ctx, path, base, shade=None, light=(14, -10), lw=None, ink=True):
+    R._cel(ctx, path, col(base), shade=shade or R.shade(base), light=light, lw=lw or 5, ink=ink)
 
 W, H = 1080, 1920
-SKY = {'day': ('#8bc8e4', '#b9e0f0'), 'sunset': ('#e4886c', '#f5c08a'), 'night': ('#2a2638', '#3d3650'),
-       'dusk': ('#6a5a8a', '#e4886c'), 'storm': ('#4a5260', '#7a8492'), 'snow': ('#c9d6e2', '#eef3f7'),
-       'red': ('#b8323a', '#d9534f'), 'gold': ('#f1b53a', '#f9cd69')}
+SKY = {'day': ('#8bc8e4', '#a9d9ea', '#c9e8f0'), 'sunset': ('#e4886c', '#f0a478', '#f7c896'), 'night': ('#25224a', '#2f2c5c', '#433c70'),
+       'dusk': ('#5d4a7c', '#a0607c', '#e08a70'), 'storm': ('#474f62', '#5b6478', '#78818f'), 'snow': ('#a9c4d8', '#c4d8e6', '#e0ecf4'),
+       'red': ('#7a2a34', '#a83c3c', '#d9604a'), 'gold': ('#f1b53a', '#f5c456', '#f9cd69')}
 
-def grad(ctx, top, bot, y0=0, y1=H):
-    g = cairo.LinearGradient(0, y0, 0, y1)
-    g.add_color_stop_rgb(0, *col(top)); g.add_color_stop_rgb(1, *col(bot))
-    ctx.set_source(g); ctx.rectangle(-W, y0, W * 3, y1 - y0); ctx.fill()
+def grad(ctx, top, bot, y0=0, y1=H, mid=None):
+    """Flat bands of color, like cel painted skies."""
+    m = mid or mix(col(top), col(bot), .5)
+    for c, a, b in ((top, y0 - H, y0 + (y1 - y0) * .46), (m, y0 + (y1 - y0) * .46, y0 + (y1 - y0) * .76), (bot, y0 + (y1 - y0) * .76, y1 + H)):
+        ctx.set_source_rgb(*col(c)); ctx.rectangle(-W, a, W * 3, b - a + 1); ctx.fill()
 
 def sunburst(ctx, c1='#f9cd69', c2='#f1b53a', cx=W / 2, cy=H * 0.62, n=24, rot=0.0):
     ctx.set_source_rgb(*col(c1)); ctx.rectangle(-W, -H, W * 3, H * 3); ctx.fill()
@@ -22,162 +28,234 @@ def sunburst(ctx, c1='#f9cd69', c2='#f1b53a', cx=W / 2, cy=H * 0.62, n=24, rot=0
         ctx.move_to(cx, cy); ctx.line_to(cx + math.cos(a0) * 3000, cy + math.sin(a0) * 3000)
         ctx.line_to(cx + math.cos(a1) * 3000, cy + math.sin(a1) * 3000); ctx.close_path(); ctx.fill()
 
-def clouds(ctx, t, seed=1, tint='#ffffff', n=4, y0=120, y1=700):
+def cloud(ctx, x, y, s, tint='#ffffff'):
+    L = ((-150, 0, 34), (-96, -26, 48), (-20, -46, 62), (62, -30, 52), (130, -4, 36))
+    for dy, c in ((14, shade(tint, .2)), (0, tint)):
+        ctx.set_source_rgb(*col(c))
+        ctx.save(); ctx.translate(x, y + dy * s); ctx.scale(s, s)
+        for a, b, r in L: ctx.new_sub_path(); ctx.save(); ctx.translate(a, b); ctx.scale(1.35, .82); ctx.arc(0, 0, r, 0, 7); ctx.restore(); ctx.fill()
+        ctx.rectangle(-170, -18, 330, 36); ctx.fill(); ctx.restore()
+
+def clouds(ctx, t, seed=1, tint='#ffffff', n=4, y0=150, y1=760):
     rnd = random.Random(seed)
     for i in range(n):
-        x = (rnd.uniform(-200, W) + t * rnd.uniform(8, 20)) % (W + 400) - 200
-        y = rnd.uniform(y0, y1); s = rnd.uniform(0.7, 1.3)
-        def cp(ctx, x=x, y=y, s=s):
-            for dx, dy, r in ((-70, 10, 45), (-20, -20, 60), (45, -5, 50), (95, 15, 38), (10, 25, 55)):
-                ctx.new_sub_path(); ctx.arc(x + dx * s, y + dy * s, r * s, 0, 2 * math.pi)
-        ctx.save(); cp(ctx); ctx.set_source_rgb(*col(tint)); ctx.fill(); ctx.restore()
+        s = rnd.uniform(.7, 1.25); x = (i * (W + 500) / n + rnd.uniform(-90, 90) + t * (9 + i * 3)) % (W + 500) - 250
+        cloud(ctx, x, y0 + (y1 - y0) * ((i * .37 + rnd.uniform(0, .25)) % 1), s, tint)
 
-def stars(ctx, seed=3, n=60):
+def stars(ctx, seed=3, n=60, t=0.0):
     rnd = random.Random(seed)
-    ctx.set_source_rgba(1, 1, 0.9, 0.85)
-    for _ in range(n):
-        ctx.arc(rnd.uniform(0, W), rnd.uniform(0, H * 0.55), rnd.uniform(1.5, 4), 0, 7); ctx.fill()
+    for i in range(n):
+        x, y, r = rnd.uniform(0, W), rnd.uniform(0, H * .55), rnd.uniform(2, 5)
+        ctx.set_source_rgba(1, 1, .88, .55 + .4 * math.sin(t * 2 + i)); ctx.arc(x, y, r, 0, 7); ctx.fill()
+        if i % 11 == 0: line(ctx, [(x - 12, y), (x + 12, y)], lw=3, c='#fff8dc'); line(ctx, [(x, y - 12), (x, y + 12)], lw=3, c='#fff8dc')
 
-def ground(ctx, kind, y, mood='day'):
-    dark = mood in ('night', 'storm')
-    def dim(c): return mix(hexc(c), hexc('#2a2638'), 0.55) if dark else hexc(c)
-    if kind == 'grass':
-        flat(ctx, lambda c: (c.rectangle(-W, y, W * 3, H)), dim('#7fbf6a'), ink=False)
-        flat(ctx, lambda c: (c.rectangle(-W, y, W * 3, 14)), dim('#5ea050'), ink=False)
-    elif kind == 'sand':
-        flat(ctx, lambda c: (c.rectangle(-W, y, W * 3, H)), dim('#e9d19e'), ink=False)
-    elif kind == 'snow':
-        flat(ctx, lambda c: (c.rectangle(-W, y, W * 3, H)), dim('#f4f8fb'), ink=False)
-        flat(ctx, lambda c: (c.rectangle(-W, y, W * 3, 10)), dim('#d0dde8'), ink=False)
-    elif kind == 'sea':
-        flat(ctx, lambda c: (c.rectangle(-W, y, W * 3, H)), dim('#4f8fc0'), ink=False)
-        for k in range(8):
-            yy = y + 40 + k * 60
-            line(ctx, [(60 + (k % 2) * 140, yy), (180 + (k % 2) * 140, yy)], lw=5, c=dim('#8bc0e4'))
-            line(ctx, [(560 + (k % 2) * 140, yy + 20), (700 + (k % 2) * 140, yy + 20)], lw=5, c=dim('#8bc0e4'))
-    elif kind == 'street' or kind == 'floor':
-        flat(ctx, lambda c: (c.rectangle(-W, y, W * 3, H)), dim('#b8a58a' if kind == 'street' else '#9a7a5a'), ink=False)
-        for k in range(0, 1400, 140):
-            line(ctx, [(k - 100, y), (k - 300, H)], lw=3, c=dim('#8a7a62'))
-    elif kind == 'mud':
-        flat(ctx, lambda c: (c.rectangle(-W, y, W * 3, H)), dim('#7a5e44'), ink=False)
-    elif kind == 'ice':
-        flat(ctx, lambda c: (c.rectangle(-W, y, W * 3, H)), dim('#dcecf5'), ink=False)
-        for k in range(6):
-            line(ctx, [(k * 200, y + 40), (k * 200 + 120, y + 160), (k * 200 + 60, y + 300)], lw=3, c=dim('#a8c8dc'))
+def moody(mood):
+    """Tint for scenery so everything sits in the same light."""
+    k = {'night': ('#1e1a44', .56), 'storm': ('#3a4058', .40), 'dusk': ('#4a2c58', .34), 'sunset': ('#a84848', .16), 'red': ('#4a1424', .45), 'snow': ('#c4d4e4', .22)}.get(mood)
+    return (lambda c: mix(col(c), col(k[0]), k[1])) if k else (lambda c: col(c))
 
-def mountains(ctx, y, c='#7e9a7a', snowcap=False, seed=2, big=1.0, volcano=False, smoke=0.0):
-    rnd = random.Random(seed)
-    if volcano:
-        pts = [(-100, y), (300, y - 520 * big), (420, y - 560 * big), (540, y - 560 * big), (660, y - 520 * big), (1180, y)]
-        cel(ctx, poly_path(pts), c)
-        if smoke > 0:
-            for k in range(6):
-                r = 60 + k * 35 * smoke
-                flat(ctx, ellipse_path(480 + math.sin(k) * 40 * smoke, y - 600 * big - k * 90 * smoke, r, r * 0.8), '#4a4450', ink=True, lw=4)
+def ground(ctx, kind, y, mood='day', t=0.0):
+    d = moody(mood); R_ = lambda y0, c: (ctx.set_source_rgb(*col(c)), ctx.rectangle(-W, y0, W * 3, H * 2), ctx.fill())
+    base = {'grass': '#a6bf7c', 'sand': '#ecd49c', 'snow': '#f3f6fa', 'street': '#c6baac', 'floor': '#9a7350', 'mud': '#86684c', 'ice': '#dcecf4', 'sea': '#4e96b8', 'stage': '#7a4a34', 'cloudsea': '#f7d4a8', 'soil': '#8a6444'}[kind]
+    c = d(base); R_(y, c)
+    rnd = random.Random(7)
+    if kind == 'cloudsea':
+        for i in range(34): yy = y - 30 + (i / 34) ** 1.1 * (H - y + 160); cloud(ctx, (rnd.uniform(-100, W + 100) + t * (6 + i)) % (W + 500) - 250, yy, 1.0 + i / 16, mix(col('#fff2dc'), col('#f0a888'), rnd.uniform(0, .5)))
         return
-    xs = [-150, 150, 420, 700, 950, 1250]
-    for i in range(len(xs) - 1):
-        cx = (xs[i] + xs[i + 1]) / 2; h = rnd.uniform(320, 520) * big
-        cel(ctx, poly_path([(xs[i] - 120, y), (cx, y - h), (xs[i + 1] + 120, y)]), c)
-        if snowcap:
-            flat(ctx, poly_path([(cx - h * 0.18, y - h * 0.8), (cx, y - h), (cx + h * 0.18, y - h * 0.8), (cx + 20, y - h * 0.84), (cx - 10, y - h * 0.78)]), '#f4f8fb', lw=4)
+    if kind == 'soil':
+        for i, k in enumerate(('#7fa85c', '#a87a50', '#94683f', '#b08a5e', '#7a5638')):
+            yy = y + (0, 34, 220, 400, 580)[i]; flat(ctx, P(('M', -W, yy), ('C', 200, yy - 26 * (i > 1), 700, yy + 34 * (i > 1), 2 * W, yy), ('L', 2 * W, 2 * H), ('L', -W, 2 * H), ('Z',)), k, lw=6)
+            for q in range(16): x_, y_ = rnd.uniform(0, W), yy + rnd.uniform(40, 160); (flat(ctx, ellipse_path(x_, y_, 15, 9), lite(k, .2), lw=4) if q % 3 else flat(ctx, P(('M', x_, y_ - 16), ('Q', x_ + 14, y_ + 8, x_, y_ + 12), ('Q', x_ - 14, y_ + 8, x_, y_ - 16), ('Z',)), '#8cc8e4', lw=4)) if i else None
+        return
+    if kind == 'sea':
+        for i, k in enumerate(('#58a2c2', '#4a8fb2', '#3f82a6')): R_(y + i * 190 + 30, d(k))
+        for i in range(26):
+            yy = y + 24 + (i / 26) ** 1.3 * (H - y); x = (rnd.uniform(-60, W) + t * (14 + i)) % (W + 200) - 100; w = 34 + i * 3
+            for q in (0, 1): curve(ctx, (x + q * w, yy), (x + q * w + w * .3, yy - 14), (x + q * w + w * .7, yy - 14), (x + q * w + w, yy), lw=5, c=d('#b4dce8'))
+        return
+    line(ctx, [(-W, y), (2 * W, y)], lw=6)
+    if kind in ('street', 'floor', 'stage'):
+        ln = shade(c, .42)
+        for k in range(-9, 10): line(ctx, [(W / 2 + k * 120, y + 4), (W / 2 + k * 420, H + 400)], lw=5, c=ln)
+        if kind != 'street':
+            for i in range(30): 
+                yy = y + (i / 30) ** 1.6 * (H - y) + 20; x = rnd.uniform(0, W); 
+        else:
+            R0 = lambda yy, h, k: (ctx.set_source_rgb(*col(k)), ctx.rectangle(-W, yy, 3 * W, h), ctx.fill())
+            R0(y + 3, 26, shade(c, .2)); line(ctx, [(-W, y + 30), (2 * W, y + 30)], lw=5)
+    elif kind == 'grass':
+        R_(y + 230, d('#97b36c'))
+        for i in range(34):
+            yy = y + 40 + (i / 34) ** 1.2 * (H - y); x = rnd.uniform(0, W); s = .7 + i / 34
+            for dx in (-10, 0, 10): line(ctx, [(x + dx * s, yy), (x + dx * 1.7 * s, yy - 22 * s)], lw=5, c=d('#728f4e'))
+    elif kind in ('sand', 'mud', 'snow', 'ice'):
+        k2 = shade(c, .18); 
+        flat(ctx, P(('M', -W, y + 260), ('C', 200, y + 180, 500, y + 330, W + 300, y + 210), ('L', 2 * W, H * 2), ('L', -W, H * 2), ('Z',)), mix(col(c), col(k2), .5), ink=False)
+        for i in range(20):
+            yy = y + 40 + (i / 20) ** 1.2 * (H - y); x = rnd.uniform(0, W); w = rnd.uniform(30, 90)
+            if kind == 'ice': line(ctx, [(x, yy), (x + w, yy + 24), (x + w * .8, yy + 60), (x + w * 1.7, yy + 90)], lw=4, c=d('#9cc4d8'))
+            else: curve(ctx, (x, yy), (x + w * .3, yy - 9), (x + w * .7, yy - 9), (x + w, yy), lw=5, c=shade(c, .32))
+
+def mountains(ctx, y, c='#7e9a7a', snowcap=False, seed=2, big=1.0, volcano=False, smoke=0.0, t=0.0):
+    if volcano:
+        cx = W / 2
+        if smoke > 0:
+            for k in range(15):
+                r = 84 + k * 17; sx = math.sin(k * 1.9) * (30 + k * 11) + math.sin(t * .8 + k) * 8
+                flat(ctx, ellipse_path(cx + sx, y - 640 * big - k * 48, r, r * .84), lite('#4c4256', .03 * (k % 4)), lw=6)
+        cel(ctx, P(('M', -260, y), ('C', 60, y - 90, 240, y - 480 * big, cx - 120, y - 640 * big), ('Q', cx - 60, y - 610 * big, cx, y - 612 * big), ('Q', cx + 60, y - 610 * big, cx + 110, y - 645 * big), ('C', 820, y - 480 * big, 1040, y - 90, W + 280, y), ('Z',)), c, light=(40, 0), lw=6)
+        if smoke > 0:
+            for k in range(9):
+                a = -math.pi / 2 + (k - 4) * .16; r = ((t * 1.1 + k * .37) % 1) * 420
+                flat(ctx, ellipse_path(cx + math.cos(a) * r, y - 650 * big + math.sin(a) * r + r * r / 900, 18, 18), ('#f8a03c', '#f26a2c', '#fbd05a')[k % 3], lw=5)
+            cel(ctx, P(('M', cx - 100, y - 636 * big), ('Q', cx, y - 600 * big, cx + 100, y - 636 * big), ('L', cx + 60, y - 470 * big), ('L', cx + 30, y - 540 * big), ('L', cx - 6, y - 380 * big), ('L', cx - 40, y - 530 * big), ('L', cx - 66, y - 480 * big), ('Z',)), '#f26a2c', lw=5)
+        return
+    rnd = random.Random(seed)
+    for row, (k, sc, off) in enumerate(((lite(c, .28), 1.0, 0), (c, .72, 130))):
+        for i in range(-1, 5):
+            cx = i * 300 + off + rnd.uniform(-40, 40); h = rnd.uniform(430, 600) * big * sc; w = 290
+            m = P(('M', cx - w, y), ('L', cx - w * .42, y - h * .62), ('L', cx - w * .3, y - h * .58), ('L', cx, y - h), ('L', cx + w * .36, y - h * .56), ('L', cx + w * .5, y - h * .60), ('L', cx + w, y), ('Z',))
+            cel(ctx, m, k, light=(60, 0), lw=5)
+            if snowcap: flat(ctx, P(('M', cx, y - h), ('L', cx + w * .24, y - h * .72), ('L', cx + w * .12, y - h * .76), ('L', cx + w * .04, y - h * .64), ('L', cx - w * .06, y - h * .76), ('L', cx - w * .16, y - h * .70), ('L', cx - w * .15, y - h * .78), ('Z',)), '#fbfdff', lw=5)
 
 def hills(ctx, y, c='#9cc98a', seed=1):
-    cel(ctx, poly_path([(-200, y + 60), (-50, y - 120), (300, y - 60), (650, y - 170), (1000, y - 80), (1300, y + 60)], smooth=True), c)
+    cel(ctx, P(('M', -300, y + 60), ('C', -60, y - 250, 260, y - 260, 520, y - 60), ('C', 760, y - 330, 1040, y - 260, 1400, y + 60), ('Z',)), lite(c, .16), light=(30, 12), lw=5)
+    cel(ctx, P(('M', -300, y + 60), ('C', 100, y - 60, 300, y - 130, 620, y - 40), ('C', 900, y + 20, 1000, y - 110, 1400, y + 60), ('Z',)), c, light=(30, 12), lw=5)
 
 def buildings(ctx, y, style='euro', seed=4, mood='day', n=6):
-    rnd = random.Random(seed)
-    dark = mood in ('night',)
-    x = -60
+    rnd = random.Random(seed); d = moody(mood); lit = mood in ('night', 'storm', 'dusk'); x = -70; i = 0
+    pal = {'roman': ('#ead2a8', '#dcae7c', '#f0dfc2', '#cf9464'), 'asia': ('#e4cda2', '#c98f62', '#efe0c0', '#b87a5a'), 'modern': ('#a84c42', '#c08254', '#96504c', '#b8604a', '#8a98a8'), 'euro': ('#b85c48', '#c98a58', '#d8b888', '#a86a58', '#c4a07c')}[style]
     while x < W + 60:
-        w = rnd.uniform(150, 240); h = rnd.uniform(260, 520)
-        if style == 'roman':
-            c = rnd.choice(['#e9c9a0', '#d9a978', '#f0dcc0', '#c98a5a'])
+        w = rnd.uniform(200, 290); h = {'roman': rnd.uniform(300, 520), 'asia': rnd.uniform(230, 380), 'modern': rnd.uniform(480, 860), 'euro': rnd.uniform(420, 680)}[style]
+        c = d(pal[(i + seed) % len(pal)]); i += 1; roof = d({'roman': '#b4553c', 'asia': '#4a5470', 'euro': '#7a3c38', 'modern': '#6e3430'}[style])
+        cel(ctx, P(('M', x, y), ('L', x, y - h), ('L', x + w, y - h), ('L', x + w, y), ('Z',)), c, light=(24, 0), lw=6)
+        if style == 'euro':
+            if rnd.random() < .7: cel(ctx, P(('M', x + w * .7, y - h - 60), ('L', x + w * .7, y - h - 190), ('L', x + w * .85, y - h - 190), ('L', x + w * .85, y - h - 30), ('Z',)), c, light=(10, 0))
+            cel(ctx, P(('M', x - 16, y - h), ('L', x + w * .5, y - h - 150), ('L', x + w + 16, y - h), ('Z',)), roof, light=(30, 6), lw=6)
+        elif style == 'roman':
+            cel(ctx, P(('M', x - 20, y - h + 6), ('L', x + 24, y - h - 62), ('L', x + w - 24, y - h - 62), ('L', x + w + 20, y - h + 6), ('Z',)), roof, light=(8, -14), lw=6)
+            for k in range(1, 7): line(ctx, [(x + w * k / 7, y - h - 58), (x + w * k / 7, y - h + 2)], lw=4, c=fold(roof))
         elif style == 'asia':
-            c = rnd.choice(['#d8b48a', '#c98a5a', '#e9d6b8'])
-        elif style == 'modern':
-            c = rnd.choice(['#9aa6b8', '#b8c2d0', '#7d8a9e'])
-        else:
-            c = rnd.choice(['#c9a27a', '#b8866a', '#d9c2a0', '#a8a0b0', '#c4b29a'])
-        if dark: c = mix(hexc(c), hexc('#2a2638'), 0.55)
-        cel(ctx, poly_path([(x, y), (x, y - h), (x + w, y - h), (x + w, y)]), c)
-        if style in ('euro', 'asia'):
-            roof = '#8a3a2a' if style == 'euro' else '#3a4a5a'
-            if dark: roof = mix(hexc(roof), hexc('#2a2638'), 0.5)
-            cel(ctx, poly_path([(x - 14, y - h), (x + w / 2, y - h - 90), (x + w + 14, y - h)]), roof)
-        for wy in range(int(y - h + 50), int(y - 60), 95):
-            for wx in (x + 30, x + w - 70):
-                wc = '#f8d048' if dark and rnd.random() < 0.6 else ('#3a4660' if not dark else '#2a2638')
-                flat(ctx, poly_path([(wx, wy), (wx + 40, wy), (wx + 40, wy + 55), (wx, wy + 55)]), wc, lw=4)
-        x += w - 4
+            cel(ctx, P(('M', x - 58, y - h - 6), ('Q', x + 10, y - h - 30, x + 40, y - h - 110), ('L', x + w - 40, y - h - 110), ('Q', x + w - 10, y - h - 30, x + w + 58, y - h - 6), ('Q', x + w / 2, y - h + 26, x - 58, y - h - 6), ('Z',)), roof, light=(8, -16), lw=6)
+            for k in range(1, 8): line(ctx, [(x + 34 + (w - 68) * k / 8, y - h - 104), (x + w * k / 8, y - h + 4)], lw=4, c=fold(roof))
+        else: cel(ctx, P(('M', x - 12, y - h), ('L', x - 12, y - h - 34), ('L', x + w + 12, y - h - 34), ('L', x + w + 12, y - h), ('Z',)), roof, light=(10, -8), lw=6)
+        cols = 3 if w > 240 else 2; ww = 46; gap = (w - cols * ww) / (cols + 1); top = y - h + 50; arch = style == 'roman'
+        r = 0
+        while top + r * 122 < y - 250 + (90 if style in ('asia',) else 0):
+            for q in range(cols):
+                wx, wy = x + gap + q * (ww + gap), top + r * 122
+                wc = ('#f6cf62' if rnd.random() < .45 else '#3a3866') if lit else d('#bfdde2')
+                pth = P(('M', wx, wy + 72), ('L', wx, wy + 20), ('Q', wx, wy, wx + ww / 2, wy), ('Q', wx + ww, wy, wx + ww, wy + 20), ('L', wx + ww, wy + 72), ('Z',)) if arch else P(('M', wx, wy), ('L', wx + ww, wy), ('L', wx + ww, wy + 72), ('L', wx, wy + 72), ('Z',))
+                cel(ctx, pth, wc, light=(6, 6), lw=4.5)
+                if not arch: line(ctx, [(wx, wy + 36), (wx + ww, wy + 36)], lw=4)
+            r += 1
+        # shop front
+        if style in ('euro', 'modern'):
+            ac = rnd.choice(('#d84a48', '#4a78b8', '#8a5aa0', '#4a9a6a'))
+            aw = w - 40; cel(ctx, P(('M', x + 30, y), ('L', x + 30, y - 104), ('L', x + w - 30, y - 104), ('L', x + w - 30, y), ('Z',)), '#f6cf62' if lit else d('#8a6a5c'), light=(8, 8))
+            pth = P(('M', x + 26, y - 168), ('L', x + w - 26, y - 168), ('L', x + w - 10, y - 98), ('L', x + 10, y - 98), ('Z',)); ctx.save(); pth(ctx); ctx.clip()
+            for k in range(8): flat(ctx, poly_path([(x + 26 + (w - 52) * k / 8, y - 170), (x + 26 + (w - 52) * (k + 1) / 8, y - 170), (x + 10 + (w - 20) * (k + 1) / 8, y - 96), (x + 10 + (w - 20) * k / 8, y - 96)]), d(ac) if k % 2 else d('#f6ecdc'), ink=False)
+            ctx.restore(); pth(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke()
+        else: cel(ctx, P(('M', x + w * .38, y), ('L', x + w * .38, y - 130), ('Q', x + w * .5, y - 170, x + w * .62, y - 130), ('L', x + w * .62, y), ('Z',)), d('#6a4030'), light=(8, 0))
+        x += w - 3
+    if style in ('euro', 'modern'):
+        lx = 900; line(ctx, [(lx, y + 60), (lx, y - 470)], lw=22); line(ctx, [(lx, y + 60), (lx, y - 470)], lw=11, c='#4a5a62')
+        if lit: ctx.set_source_rgba(1, .85, .4, .25); ctx.arc(lx, y - 500, 130, 0, 7); ctx.fill()
+        cel(ctx, ellipse_path(lx, y - 500, 46, 50), '#fbe08a' if lit else '#f6ede0', lw=7)
 
 def trees(ctx, y, kind='round', seed=5, n=5, mood='day'):
-    rnd = random.Random(seed)
-    for i in range(n):
-        x = rnd.uniform(-50, W + 50); s = rnd.uniform(0.7, 1.2)
-        c = '#5e9a4e' if kind != 'jungle' else '#3e7a3e'
-        if mood == 'night': c = mix(hexc(c), hexc('#2a2638'), 0.6)
-        cel(ctx, poly_path([(x - 14 * s, y), (x - 10 * s, y - 150 * s), (x + 10 * s, y - 150 * s), (x + 14 * s, y)]), '#7a5a3a')
+    rnd = random.Random(seed); d = moody(mood)
+    items = sorted([(rnd.uniform(-.1, .5) if i % 2 else 0, i) for i in range(n)])
+    for z, i in items:
+        x = (i + .5) * W / n + rnd.uniform(-60, 60); s = 1.05 + rnd.uniform(-.1, .35)
         if kind == 'pine':
-            cel(ctx, poly_path([(x - 90 * s, y - 100 * s), (x, y - 380 * s), (x + 90 * s, y - 100 * s)]), c)
-        elif kind == 'palm' or kind == 'jungle':
-            for a in range(6):
-                ang = -math.pi / 2 + (a - 2.5) * 0.5
-                cel(ctx, ellipse_path(x + math.cos(ang) * 90 * s, y - 160 * s + math.sin(ang) * 50 * s - 20, 100 * s, 26 * s, ang), c)
+            cel(ctx, P(('M', x - 16 * s, y), ('L', x - 12 * s, y - 80 * s), ('L', x + 12 * s, y - 80 * s), ('L', x + 16 * s, y), ('Z',)), d('#6e4a36'))
+            for k in range(3):
+                w = (130 - k * 32) * s; yy = y - (60 + k * 110) * s
+                cel(ctx, P(('M', x - w, yy), *jag([(x - w, yy), (x - w * .5, yy - 24 * s), (x - w * .3, yy + 14 * s), (x, yy - 18 * s), (x + w * .3, yy + 14 * s), (x + w * .5, yy - 24 * s), (x + w, yy)], 4), ('Q', x + w * .3, yy - 90 * s, x, yy - 190 * s), ('Q', x - w * .3, yy - 90 * s, x - w, yy), ('Z',)), d('#4f7a58'), light=(16, 0), lw=6)
+        elif kind in ('palm', 'jungle'):
+            h = (430 if kind == 'palm' else 520) * s * .9; bx = x + 40 * s * (1 if i % 2 else -1)
+            for w, c in ((44 * s, INK), (31 * s, d('#8a6242'))):
+                ctx.move_to(x, y + 10); ctx.curve_to(x, y - h * .4, bx, y - h * .7, bx, y - h); ctx.set_source_rgb(*col(c)); ctx.set_line_width(w); ctx.stroke()
+            for a in (-2.9, -2.35, -1.8, -1.3, -.75, -.2):
+                L = 210 * s; ex, ey = bx + math.cos(a) * L, y - h + math.sin(a) * L * .55 + 80 * s; mx, my = bx + math.cos(a) * L * .55, y - h + math.sin(a) * L * .62 - 30 * s
+                pts = [(ex, ey)]
+                cel(ctx, P(('M', bx, y - h), ('Q', mx, my - 34 * s, ex, ey), ('Q', mx, my + 44 * s, bx, y - h + 10), ('Z',)), d('#5f8f4a' if kind == 'palm' else '#4c7c48'), light=(6, -12), lw=6)
+                curve(ctx, (bx, y - h), (mx, my), (mx, my), ((mx + ex) / 2, (my + ey) / 2), lw=4, c=d('#38583a'))
         else:
-            cel(ctx, blob(x, y - 230 * s, 120 * s, 110 * s, 10, 0.12, i + seed), c)
+            cel(ctx, P(('M', x - 20 * s, y), ('L', x - 14 * s, y - 170 * s), ('L', x + 14 * s, y - 170 * s), ('L', x + 20 * s, y), ('Z',)), d('#7a5440'))
+            cel(ctx, P(('M', x - 130 * s, y - 170 * s), ('C', x - 190 * s, y - 250 * s, x - 120 * s, y - 330 * s, x - 70 * s, y - 330 * s), ('C', x - 40 * s, y - 410 * s, x + 70 * s, y - 400 * s, x + 84 * s, y - 330 * s), ('C', x + 170 * s, y - 320 * s, x + 170 * s, y - 210 * s, x + 120 * s, y - 170 * s), ('C', x + 60 * s, y - 130 * s, x - 70 * s, y - 130 * s, x - 130 * s, y - 170 * s), ('Z',)), d('#76a05c'), light=(20, -18), lw=6)
+            curve(ctx, (x - 60 * s, y - 250 * s), (x - 30 * s, y - 280 * s), (x, y - 280 * s), (x + 20 * s, y - 260 * s), lw=5, c=d('#52744a'))
+    if kind == 'jungle':
+        for k in range(12):
+            x = k * 100 - 20; cel(ctx, P(('M', x - 90, y + 50), *jag([(x - 90, y + 50), (x - 80, y - 70), (x - 40, y - 10), (x - 10, y - 120), (x + 20, y - 10), (x + 70, y - 80), (x + 90, y + 50)], 9), ('Z',)), d(('#4c7c48', '#5f8f4a', '#3f6a44')[k % 3]), light=(12, -8), lw=6)
 
-def interior(ctx, wall='#c9a27a', floor='floor', mood='day', features=()):
-    flat(ctx, lambda c: c.rectangle(-W, -H, W * 3, H * 3), wall, ink=False)
-    # wainscot
-    flat(ctx, lambda c: c.rectangle(-W, H * 0.6, W * 3, 30), mix(hexc(wall), (0, 0, 0), 0.2), ink=False)
+def interior(ctx, wall='#c9a27a', floor='floor', mood='day', features=(), t=0.0):
+    fy = H * .62; w = col(wall)
+    ctx.set_source_rgb(*w); ctx.rectangle(-W, -H, W * 3, H * 3); ctx.fill()
+    if 'stone' in features:
+        for r in range(13):
+            for q in range(-1, 6):
+                x = q * 230 + (115 if r % 2 else 0); y = r * 98 - 30
+                cel(ctx, P(('M', x + 6, y + 6), ('L', x + 222, y + 6), ('L', x + 222, y + 92), ('L', x + 6, y + 92), ('Z',)), mix(w, (0, 0, 0), .04 * ((r * 3 + q * 5) % 4)), light=(8, -8), lw=4.5)
+    elif 'curtain' in features and 'window' not in features or 'stage' in features:
+        for k in range(14): cel(ctx, P(('M', k * 84 - 20, -40), ('C', k * 84 + 10, 400, k * 84 - 40, 800, k * 84 - 10, fy + 6), ('L', k * 84 + 74, fy + 6), ('C', k * 84 + 50, 800, k * 84 + 90, 400, k * 84 + 64, -40), ('Z',)), '#a8323c', light=(26, 0), lw=5)
+    else:
+        for k in range(9): ctx.set_source_rgb(*mix(w, (1, 1, 1), .07)); ctx.rectangle(k * 130 + 10, -40, 56, fy); ctx.fill()
+        cel(ctx, P(('M', -50, fy - 190), ('L', W + 50, fy - 190), ('L', W + 50, fy), ('L', -50, fy), ('Z',)), shade(wall, .22), light=(0, -14), lw=6)
+        for k in range(7): cel(ctx, P(('M', k * 160 + 16, fy - 150), ('L', k * 160 + 140, fy - 150), ('L', k * 160 + 140, fy - 36), ('L', k * 160 + 16, fy - 36), ('Z',)), shade(wall, .16), light=(7, -7), lw=4)
     for f in features:
         if f == 'window':
-            sky = '#8bc8e4' if mood != 'night' else '#2a2638'
-            flat(ctx, poly_path([(620, 260), (960, 260), (960, 760), (620, 760)]), sky, lw=10)
-            line(ctx, [(790, 260), (790, 760)], lw=8); line(ctx, [(620, 510), (960, 510)], lw=8)
-            if mood == 'night': stars(ctx, 8, 6)
-        elif f == 'curtain':
-            for x0 in (560, 960):
-                cel(ctx, poly_path([(x0 - 40, 200), (x0 + 60, 200), (x0 + 40, 820), (x0 - 50, 820)], smooth=True), '#8a2a3a')
+            x0, y0, x1, y1 = 600, 330, 900, 780
+            cel(ctx, poly_path([(x0 - 26, y0 - 26), (x1 + 26, y0 - 26), (x1 + 26, y1 + 26), (x0 - 26, y1 + 26)]), '#e8d8be', light=(6, -6), lw=6)
+            pp = poly_path([(x0, y0), (x1, y0), (x1, y1), (x0, y1)]); ctx.save(); pp(ctx); ctx.clip()
+            sk = SKY['night' if mood == 'night' else 'day']; grad(ctx, sk[0], sk[2], y0, y1, sk[1])
+            if mood == 'night': stars(ctx, 8, 90); flat(ctx, ellipse_path(820, 440, 40, 40), '#f6efd4', ink=False)
+            else: cloud(ctx, 700, 520, .7); cloud(ctx, 860, 660, .5)
+            ctx.restore(); pp(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke()
+            for w_ in (14, 5): line(ctx, [((x0 + x1) / 2, y0), ((x0 + x1) / 2, y1)], lw=w_, c=INK if w_ == 14 else '#e8d8be'); line(ctx, [(x0, (y0 + y1) / 2), (x1, (y0 + y1) / 2)], lw=w_, c=INK if w_ == 14 else '#e8d8be')
+            cel(ctx, poly_path([(x0 - 50, y1 + 26), (x1 + 50, y1 + 26), (x1 + 50, y1 + 58), (x0 - 50, y1 + 58)]), '#e8d8be', light=(0, -8), lw=6)
+        elif f == 'curtain' and 'window' in features:
+            for x0, k in ((540, 1), (960, -1)):
+                cel(ctx, P(('M', x0 - 60 * k, 270), ('L', x0 + 110 * k, 270), ('C', x0 + 90 * k, 500, x0 + 40 * k, 640, x0 - 10 * k, 700), ('C', x0 + 20 * k, 780, x0 + 20 * k, 840, x0 + 24 * k, 900), ('L', x0 - 66 * k, 900), ('Z',)), '#b04450', light=(14 * k, -6), lw=6); curve(ctx, (x0 + 20 * k, 280), (x0 + 24 * k, 460), (x0, 600), (x0 - 26 * k, 690), lw=5, c=fold('#b04450'))
+            cel(ctx, poly_path([(440, 246), (1060, 246), (1060, 276), (440, 276)]), '#c8963c', lw=6)
         elif f == 'shelf':
-            for row in range(4):
-                yy = 280 + row * 170
-                flat(ctx, poly_path([(40, yy + 130), (420, yy + 130), (420, yy + 145), (40, yy + 145)]), '#6b4a33', lw=4)
-                for k in range(9):
-                    flat(ctx, poly_path([(50 + k * 40, yy + 30 + (k % 3) * 8), (84 + k * 40, yy + 30 + (k % 3) * 8), (84 + k * 40, yy + 130), (50 + k * 40, yy + 130)]), ('#b8323a', '#3d7fd1', '#2f8a4e', '#f1b53a', '#6b3a5a')[k % 5], lw=3)
+            for x0 in (30, 560):
+                cel(ctx, poly_path([(x0, 170), (x0 + 490, 170), (x0 + 490, fy), (x0, fy)]), '#7a4e38', light=(10, 0), lw=7); rnd = random.Random(x0)
+                for r in range(5):
+                    y = 200 + r * 198; flat(ctx, poly_path([(x0 + 24, y), (x0 + 466, y), (x0 + 466, y + 170), (x0 + 24, y + 170)]), '#4a2e28', lw=5); x = x0 + 30
+                    while x < x0 + 430:
+                        bw = rnd.choice((26, 32, 38)); bh = rnd.uniform(110, 150); cel(ctx, poly_path([(x, y + 170), (x, y + 170 - bh), (x + bw, y + 170 - bh), (x + bw, y + 170)]), rnd.choice(('#b8404a', '#4a6a9a', '#4a8a6a', '#d8a440', '#7a4a7a', '#e0d0b0')), light=(6, 0), lw=4)
+                        line(ctx, [(x + 5, y + 190 - bh), (x + bw - 5, y + 190 - bh)], lw=4, c='#f0dca0'); x += bw + 2
         elif f == 'columns':
-            for x in (120, 960):
-                cel(ctx, poly_path([(x - 55, 120), (x + 55, 120), (x + 55, 1300), (x - 55, 1300)]), '#efe6d6')
-                for k in (-25, 0, 25): line(ctx, [(x + k, 160), (x + k, 1260)], lw=3, c='#c9bfae')
+            for x in (90, 990):
+                cel(ctx, poly_path([(x - 66, 130), (x + 66, 130), (x + 60, fy), (x - 60, fy)]), '#f0e6d4', light=(22, 0), lw=7)
+                for k in (-28, 4, 34): line(ctx, [(x + k, 190), (x + k, fy - 60)], lw=5, c='#c4b0a8')
+                for a, b in ((60, 140), (fy - 60, fy + 4)): cel(ctx, poly_path([(x - 92, a), (x + 92, a), (x + 84, b), (x - 84, b)]), '#f0e6d4', light=(14, -10), lw=7)
         elif f == 'fireplace':
-            flat(ctx, poly_path([(700, 700), (1040, 700), (1040, 1160), (700, 1160)]), '#8a6a5a', lw=6)
-            flat(ctx, poly_path([(760, 800), (980, 800), (980, 1160), (760, 1160)]), '#2a2026', lw=6)
-            flat(ctx, blob(870, 1080, 80, 70, 7, 0.25, 3), '#f1863a', lw=4)
-        elif f == 'bars':
-            for x in range(40, W, 120):
-                cel(ctx, poly_path([(x, -10), (x + 26, -10), (x + 26, H), (x, H)]), '#8a8f99')
-        elif f == 'stone':
-            for yy in range(0, int(H * 0.6), 110):
-                off = 0 if (yy // 110) % 2 else 90
-                for xx in range(-90 + off, W, 180):
-                    line(ctx, [(xx, yy), (xx + 170, yy)], lw=3, c=mix(hexc(wall), (0, 0, 0), 0.3))
-                    line(ctx, [(xx, yy), (xx, yy + 110)], lw=3, c=mix(hexc(wall), (0, 0, 0), 0.3))
-        elif f == 'desk':
-            pass
+            cel(ctx, poly_path([(610, 620), (1060, 620), (1040, fy), (630, fy)]), '#a87860', light=(12, -10), lw=7); cel(ctx, poly_path([(570, 560), (1100, 560), (1090, 626), (580, 626)]), '#8a5a44', light=(6, -10), lw=7)
+            flat(ctx, P(('M', 700, fy), ('L', 700, 850), ('Q', 835, 740, 970, 850), ('L', 970, fy), ('Z',)), '#2a1c22', lw=7)
+            for q, k, c in ((0, 1, '#f0752c'), (0, .62, '#f8c048')):
+                h = (230 + math.sin(t * 9) * 18) * k; flat(ctx, P(('M', 835 - 104 * k, fy - 24), ('Q', 835 - 120 * k, fy - h * .5, 835 - 50 * k, fy - h * .8), ('Q', 835 - 46 * k, fy - h * .5, 835 - 10 * k, fy - h), ('Q', 835 + 30 * k, fy - h * .5, 835 + 66 * k, fy - h * .76), ('Q', 835 + 120 * k, fy - h * .4, 835 + 100 * k, fy - 24), ('Z',)), c, lw=5 if k == 1 else 3)
+            for a in (-1, 1): line(ctx, [(740 + 20, fy - 14 + a * 10), (920, fy - 14 - a * 10)], lw=32); line(ctx, [(760, fy - 14 + a * 10), (920, fy - 14 - a * 10)], lw=20, c='#7a4e38')
         elif f == 'onair':
-            flat(ctx, poly_path([(380, 200), (700, 200), (700, 300), (380, 300)], smooth=False), '#c62828', lw=6)
-            text(ctx, 'ON AIR', 540, 268, 64, '#ffffff', font='Luckiest Guy', stroke=0)
+            ctx.set_source_rgba(1, .3, .25, .25); ctx.arc(540, 540, 260, 0, 7); ctx.fill()
+            cel(ctx, poly_path([(340, 470), (740, 470), (740, 610), (340, 610)]), '#d8323c', light=(6, -8), lw=8); text(ctx, 'ON AIR', 540, 574, 100, '#fff4d8', font='Bangers', stroke=0)
         elif f == 'clock':
-            flat(ctx, ellipse_path(820, 330, 90, 90), '#fbf8f0', lw=8)
-            line(ctx, [(820, 330), (820, 270)], lw=7); line(ctx, [(820, 330), (865, 350)], lw=7)
-    ground(ctx, floor, H * 0.62, mood)
-    if mood == 'night':
-        ctx.set_source_rgba(0.1, 0.08, 0.2, 0.35); ctx.paint()
+            cel(ctx, ellipse_path(820, 420, 120, 120), '#f6ede0', light=(8, -8), lw=10); a = t * 1.8
+            for k in range(12): line(ctx, [(820 + math.sin(k * .5236) * 90, 420 - math.cos(k * .5236) * 90), (820 + math.sin(k * .5236) * 104, 420 - math.cos(k * .5236) * 104)], lw=7)
+            line(ctx, [(820, 420), (820 + math.sin(a) * 80, 420 - math.cos(a) * 80)], lw=9); line(ctx, [(820, 420), (820 + math.sin(a / 12 + 2) * 52, 420 - math.cos(a / 12 + 2) * 52)], lw=11)
+    if not set(features) & {'shelf', 'stone', 'curtain', 'fireplace', 'onair', 'bars', 'clock', 'columns'}:
+        cel(ctx, poly_path([(120, 420), (400, 412), (404, 640), (124, 648)]), '#c8963c', light=(6, -8), lw=6); flat(ctx, poly_path([(148, 446), (374, 440), (377, 614), (152, 620)]), '#a9d9ea', lw=5)
+        ctx.save(); poly_path([(148, 446), (374, 440), (377, 614), (152, 620)])(ctx); ctx.clip(); flat(ctx, P(('M', 120, 580), ('Q', 230, 500, 400, 590), ('L', 400, 700), ('L', 120, 700), ('Z',)), '#8fb06c', lw=4); ctx.restore()
+    ground(ctx, floor, fy, 'day')
+    if 'bars' in features:
+        for x in range(30, W + 60, 150): cel(ctx, poly_path([(x, -40), (x + 34, -40), (x + 34, fy + 10), (x, fy + 10)]), '#9aa0ac', light=(10, 0), lw=6)
+        cel(ctx, poly_path([(-40, 560), (W + 40, 560), (W + 40, 604), (-40, 604)]), '#9aa0ac', light=(0, -10), lw=6)
+    if mood == 'night': ctx.set_source_rgba(.09, .06, .26, .40); ctx.rectangle(-W, -H, 3 * W, 3 * H); ctx.fill()
 
 # ---------------------------------------------------------------- text
-def text(ctx, s, x, y, size, fill='#ffffff', font='Nunito', bold=True, stroke=10, stroke_c=INK, align='center', rot=0.0, shadow=True):
+def text(ctx, s, x, y, size, fill='#ffffff', font='Comic Relief', bold=True, stroke=10, stroke_c=INK, align='center', rot=0.0, shadow=True):
     ctx.save()
     ctx.select_font_face(font, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD if bold else cairo.FONT_WEIGHT_NORMAL)
     ctx.set_font_size(size)
@@ -194,11 +272,11 @@ def text(ctx, s, x, y, size, fill='#ffffff', font='Nunito', bold=True, stroke=10
     ctx.restore()
     return ext.width
 
-def text_width(ctx, s, size, font='Nunito', bold=True):
+def text_width(ctx, s, size, font='Comic Relief', bold=True):
     ctx.save(); ctx.select_font_face(font, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD if bold else cairo.FONT_WEIGHT_NORMAL)
     ctx.set_font_size(size); w = ctx.text_extents(s).x_advance; ctx.restore(); return w
 
-def wrap(ctx, s, size, maxw, font='Luckiest Guy'):
+def wrap(ctx, s, size, maxw, font='Bangers'):
     words = s.split(); lines = []; cur = ''
     for w in words:
         t = (cur + ' ' + w).strip()
@@ -209,137 +287,157 @@ def wrap(ctx, s, size, maxw, font='Luckiest Guy'):
     if cur: lines.append(cur)
     return lines
 
-def caption(ctx, words, keyidx, y=H * 0.665, size=80):
-    """White extra bold rounded caption, thick outline, one key word in gold."""
-    total = sum(text_width(ctx, w + ' ', size) for w in words) - text_width(ctx, ' ', size)
-    maxw = W * 0.8
-    if total > maxw:
-        size = size * maxw / total; total = maxw
-    x = W / 2 - total / 2 - 40  # keep away from right edge buttons
-    x = max(60, x)
+def caption(ctx, words, keyidx, y=H * .797, size=80, pop=1.0):
+    total = sum(text_width(ctx, w + ' ', size) for w in words) - text_width(ctx, ' ', size); maxw = W * .84
+    if total > maxw: size = size * maxw / total; total = maxw
+    ctx.save(); ctx.translate(W / 2, y); ctx.scale(pop, pop); x = -total / 2
     for i, w in enumerate(words):
-        wid = text_width(ctx, w, size)
-        text(ctx, w, x + wid / 2, y, size, '#f8d048' if i == keyidx else '#ffffff', font='Nunito', stroke=9)
-        x += wid + text_width(ctx, ' ', size)
-
-def tag(ctx, s, x, y, size=78, rot=-0.05, scale=1.0, fill='#f6d24c'):
-    if scale < 0.03: return
-    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(scale, scale)
-    lines = wrap(ctx, s, size, W * 0.78)
-    wmax = max(text_width(ctx, l, size, 'Luckiest Guy') for l in lines)
-    hgt = len(lines) * size * 1.05
-    pad = 26
-    flat(ctx, poly_path([(-wmax / 2 - pad + 12, -size * 0.95 - pad + 12), (wmax / 2 + pad + 12, -size * 0.95 - pad + 12), (wmax / 2 + pad + 12, hgt - size * 0.95 + pad * 0.6 + 12), (-wmax / 2 - pad + 12, hgt - size * 0.95 + pad * 0.6 + 12)]), INK, ink=False)
-    flat(ctx, poly_path([(-wmax / 2 - pad, -size * 0.95 - pad), (wmax / 2 + pad, -size * 0.95 - pad), (wmax / 2 + pad, hgt - size * 0.95 + pad * 0.6), (-wmax / 2 - pad, hgt - size * 0.95 + pad * 0.6)]), fill, lw=6)
-    for i, l in enumerate(lines):
-        text(ctx, l, 0, i * size * 1.05, size, '#1c1518', font='Luckiest Guy', stroke=0, shadow=False)
+        wid = text_width(ctx, w, size); text(ctx, w, x + wid / 2, 0, size, '#ffd03c' if i == keyidx else '#ffffff', stroke=12, shadow=False); x += wid + text_width(ctx, ' ', size)
     ctx.restore()
 
-def sfx(ctx, s, x, y, size=150, rot=-0.12, scale=1.0, gold=False):
-    if scale < 0.03: return
-    size = min(size, size * (W * 0.8) / max(1, text_width(ctx, s, size, 'Luckiest Guy')))
-    half = text_width(ctx, s, size, 'Luckiest Guy') / 2 + 40
-    x = min(max(x, half), W - half)
-    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(scale, scale)
-    text(ctx, s, 0, 0, size, '#f8d048' if gold else '#ffffff', font='Luckiest Guy', stroke=11)
+def tag(ctx, s, x, y, size=104, rot=-0.045, scale=1.0, fill='#ffcd3a'):
+    if scale < .03: return
+    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(scale, scale); s = s.upper()
+    size = size if len(s) < 16 else 88 if len(s) < 24 else 74
+    lines = wrap(ctx, s, size, W * .76, 'Bangers'); wmax = max(text_width(ctx, l, size, 'Bangers') for l in lines); lh = size * 1.0; h = lh * len(lines)
+    x0, x1, y0, y1 = -wmax / 2 - 36, wmax / 2 + 40, -h / 2 - 22, h / 2 + 22
+    flat(ctx, poly_path([(x0 + 14, y0 + 16), (x1 + 14, y0 + 10), (x1 + 18, y1 + 16), (x0 + 12, y1 + 20)]), INK, ink=False)
+    flat(ctx, poly_path([(x0, y0 + 6), (x1, y0 - 4), (x1 + 5, y1), (x0 + 4, y1 + 6)]), fill, lw=8)
+    for i, l in enumerate(lines): text(ctx, l, 0, -h / 2 + lh * (i + .84), size, '#1c1518', font='Bangers', stroke=0, shadow=False)
     ctx.restore()
 
-def bubble(ctx, s, x, y, tx, ty, size=62, scale=1.0):
-    if scale < 0.03: return
+SFXC = ('#ffffff', '#ffcd3a', '#8fe0a0', '#ff6a5c', '#a8dcff', '#c8a4f0')
+def sfx(ctx, s, x, y, size=190, rot=-.10, scale=1.0, color='#ffffff'):
+    if scale < .03: return
+    size = min(size, size * (W * .84) / max(1, text_width(ctx, s, size, 'Bangers'))); half = text_width(ctx, s, size, 'Bangers') / 2 + 30; x = min(max(x, half), W - half)
+    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(scale, scale)
+    text(ctx, s, 9, 11, size, INK, font='Bangers', stroke=16, shadow=False); text(ctx, s, 0, 0, size, color, font='Bangers', stroke=15, shadow=False); ctx.restore()
+
+def bubble(ctx, s, x, y, tx, ty, size=72, scale=1.0):
+    if scale < .03: return
+    lines = wrap(ctx, s, size, 640, 'Bangers'); wmax = max(text_width(ctx, l, size, 'Bangers') for l in lines); lh = size * 1.04; hh = lh * len(lines)
+    rx, ry = wmax / 2 * 1.16 + 46, hh / 2 * 1.2 + 34; x = min(max(x, rx + 30), W - rx - 30)
     ctx.save(); ctx.translate(x, y); ctx.scale(scale, scale)
-    lines = wrap(ctx, s, size, 560, 'Nunito')
-    wmax = max(text_width(ctx, l, size, 'Nunito') for l in lines)
-    hh = len(lines) * size * 1.15
-    rx, ry = wmax / 2 + 50, hh / 2 + 40
-    def bp(c):
-        c.save(); c.scale(rx, ry); c.new_sub_path(); c.arc(0, 0, 1, 0, 2 * math.pi); c.restore()
-        c.move_to(-30, ry * 0.8); c.line_to(tx - x, ty - y); c.line_to(30, ry * 0.85)
-    ctx.save(); bp(ctx); ctx.set_source_rgb(1, 1, 1); ctx.fill_preserve(); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke(); ctx.restore()
-    ctx.save(); ctx.scale(rx - 3, ry - 3); ctx.new_sub_path(); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore(); ctx.set_source_rgb(1, 1, 1); ctx.fill()
-    for i, l in enumerate(lines):
-        text(ctx, l, 0, -hh / 2 + size * 0.95 + i * size * 1.15, size, '#1c1518', font='Nunito', stroke=0, shadow=False)
+    dx, dy = tx - x, ty - y; L = math.hypot(dx, dy) or 1; dx, dy = dx / L * min(L, ry + 130), dy / L * min(L, ry + 130)
+    for ph in (0, 1):
+        for q in (0, 1):
+            pth = ellipse_path(0, 0, rx, ry) if q else P(('M', dx * .25 - 40, ry * .55), ('Q', dx * .5 - 10, dy * .8, dx, dy), ('Q', dx * .6 + 30, dy * .6, dx * .25 + 44, ry * .55), ('Z',))
+            pth(ctx)
+            if ph: ctx.set_source_rgb(1, 1, 1); ctx.fill()
+            else: ctx.set_source_rgb(*INK); ctx.set_line_width(16); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.stroke()
+    for i, l in enumerate(lines): text(ctx, l, 0, -hh / 2 + lh * (i + .84), size, '#1c1518', font='Bangers', stroke=0, shadow=False)
     ctx.restore()
 
-def bigtext(ctx, s, y=H * 0.2, size=170, scale=1.0, c1='#ffffff', c2='#c8323a'):
-    if scale < 0.03: return
-    lines = wrap(ctx, s.upper(), size, W * 0.86)
-    if len(lines) > 3:
-        size *= 0.75; lines = wrap(ctx, s.upper(), size, W * 0.86)
-    ctx.save(); ctx.translate(W / 2, y); ctx.scale(scale, scale)
+def bigtext(ctx, s, y=H * .2, size=230, scale=1.0, c1='#ffffff', c2='#ffcd3a', rot=-.04):
+    if scale < .03: return
+    lines = wrap(ctx, s.upper(), size, W * .9, 'Bangers')
+    if len(lines) > 2: size *= .78; lines = wrap(ctx, s.upper(), size, W * .9, 'Bangers')
+    ctx.save(); ctx.translate(W / 2, y); ctx.rotate(rot); ctx.scale(scale, scale)
     for i, l in enumerate(lines):
-        sz = min(size, size * W * 0.88 / max(1, text_width(ctx, l, size, 'Luckiest Guy')))
-        text(ctx, l, 0, i * size * 1.0, sz, c1 if i % 2 == 0 else c2, font='Luckiest Guy', stroke=12)
+        sz = min(size, size * W * .88 / max(1, text_width(ctx, l, size, 'Bangers'))); yy = i * size * .95
+        text(ctx, l, 10, yy + 12, sz, INK, font='Bangers', stroke=17, shadow=False); text(ctx, l, 0, yy, sz, c1 if i % 2 == 0 and len(lines) > 1 else c2, font='Bangers', stroke=16, shadow=False)
     ctx.restore()
 
 # ---------------------------------------------------------------- props
 def prop(ctx, kind, x, y, s=1.0, t=0.0, mood='day', opt=None):
     ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
     k = kind
-    if k == 'ship':
-        cel(ctx, poly_path([(-300, 0), (300, 0), (240, 110), (-240, 110)]), '#8a5a3a')
-        line(ctx, [(-280, 30), (280, 30)], lw=4)
-        line(ctx, [(0, 0), (0, -460)], lw=10)
-        sail = poly_path([(-200, -420), (200, -420), (215, -80), (-215, -80)], smooth=False)
-        ctx.save(); sail(ctx); ctx.clip()
-        ctx.set_source_rgb(*hexc('#f4ead6')); ctx.paint()
-        for xx in range(-200, 220, 80):
-            flat(ctx, poly_path([(xx, -440), (xx + 40, -440), (xx + 40, -60), (xx, -60)]), opt or '#c8323a', ink=False)
-        ctx.restore(); sail(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(5); ctx.stroke()
+    if k == 'ship' and opt == '#c8323a':      # viking longship
+        ctx.rotate(math.sin(t * 1.3) * .025)
+        cel(ctx, P(('M', -10, -40), ('L', -10, -470), ('L', 12, -470), ('L', 12, -40), ('Z',)), '#7a5038'); sail = P(('M', -230, -440), ('L', 230, -440), ('C', 262, -330, 262, -210, 236, -110), ('Q', 0, -60, -236, -110), ('C', -200, -210, -200, -330, -230, -440), ('Z',))
+        ctx.save(); sail(ctx); ctx.clip(); ctx.set_source_rgb(*hexc('#f6ecdc')); ctx.paint()
+        for xx in range(-260, 280, 110): flat(ctx, P(('M', xx, -460), ('L', xx + 55, -460), ('Q', xx + 80, -260, xx + 55, -50), ('L', xx, -50), ('Q', xx + 25, -260, xx, -460), ('Z',)), opt, ink=False)
+        ctx.restore(); sail(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke(); line(ctx, [(-250, -442), (250, -442)], lw=16); line(ctx, [(-250, -442), (250, -442)], lw=7, c='#7a5038')
+        cel(ctx, P(('M', -370, -150), ('C', -410, -60, -330, 90, -160, 100), ('L', 170, 100), ('C', 320, 90, 380, -20, 372, -150), ('C', 400, -210, 440, -190, 452, -160), ('C', 470, -220, 420, -270, 366, -240), ('C', 320, -200, 330, -90, 250, -40), ('Q', 0, 0, -260, -40), ('C', -320, -70, -330, -110, -320, -160), ('Z',)), '#9a6440', lw=6)
+        for xx in range(-210, 250, 84): cel(ctx, ellipse_path(xx, -14, 36, 36), ('#c8963c', '#4a6a9a', '#b8404a')[(xx // 84) % 3], light=(5, -5)); flat(ctx, ellipse_path(xx, -14, 10, 10), '#e8d8be', lw=4)
+    elif k == 'ship' and opt == 'steam':
+        for i in range(5): flat(ctx, ellipse_path(-20 - i * 60 - (t * 20) % 60, -370 - i * 38, 40 + i * 13, 32 + i * 9), '#8a8894', lw=5)
+        for xx in (-90, 40): cel(ctx, poly_path([(xx - 36, -330), (xx + 36, -330), (xx + 40, -150), (xx - 40, -150)]), '#c8503c'); flat(ctx, poly_path([(xx - 36, -330), (xx + 36, -330), (xx + 37, -290), (xx - 37, -290)]), '#2a2638', lw=5)
+        cel(ctx, poly_path([(-260, -150), (200, -150), (220, -50), (-280, -50)]), '#f0e6d4')
+        for xx in range(-230, 210, 60): flat(ctx, ellipse_path(xx, -100, 15, 15), '#8bc8e4', lw=4)
+        cel(ctx, P(('M', -400, -60), ('L', 430, -80), ('L', 350, 110), ('L', -340, 110), ('Z',)), '#4a5470', lw=6); flat(ctx, poly_path([(-352, 78), (366, 74), (350, 110), (-340, 110)]), '#b8404a', lw=5)
+    elif k == 'ship':                          # square rigged sailing ship
+        ctx.rotate(math.sin(t * 1.2) * .025); sc = opt if opt else '#f6ecdc'; sc = '#e8dcc6' if opt == '#d9cfc0' else sc
+        for mx, h in ((-190, 470), (10, 560), (200, 440)):
+            cel(ctx, poly_path([(mx - 9, 0), (mx - 6, -h), (mx + 6, -h), (mx + 9, 0)]), '#7a5038')
+            for f, w in ((.92, 78), (.64, 100), (.36, 116)):
+                y0 = -h * f; hh = h * .25; b = 26 + math.sin(t * 1.5 + mx) * 5
+                cel(ctx, P(('M', mx - w, y0), ('L', mx + w, y0), ('Q', mx + w + b, y0 + hh * .5, mx + w + 10, y0 + hh), ('Q', mx + 10, y0 + hh - 22, mx - w + 12, y0 + hh), ('Q', mx - w + b, y0 + hh * .5, mx - w, y0), ('Z',)), sc, light=(14, -4), lw=5.5)
+            flat(ctx, P(('M', mx, -h - 4), ('L', mx + 70 + math.sin(t * 5) * 8, -h - 24), ('L', mx, -h - 44), ('Z',)), '#c8323a', lw=4.5)
+        line(ctx, [(300, -60), (470, -150)], lw=16); line(ctx, [(300, -60), (470, -150)], lw=7, c='#7a5038')
+        cel(ctx, P(('M', -370, -120), ('L', -270, -110), ('C', -200, -40, 160, -30, 350, -90), ('C', 330, 20, 270, 100, 190, 110), ('L', -260, 110), ('C', -330, 80, -360, -30, -370, -120), ('Z',)), '#8a5438', lw=6)
+        curve(ctx, (-346, -20), (-200, 30), (140, 34), (316, -10), lw=12, c='#e0b860'); 
+        for xx in range(-250, 230, 76): flat(ctx, poly_path([(xx, 44), (xx + 30, 44), (xx + 30, 72), (xx, 72)]), '#3a2428', lw=4)
     elif k == 'junk':
-        cel(ctx, poly_path([(-300, 0), (300, -40), (240, 110), (-240, 110)], smooth=True), '#6b4a33')
-        for xx, h in ((-90, 380), (90, 330)):
-            line(ctx, [(xx, 0), (xx, -h)], lw=8)
-            cel(ctx, poly_path([(xx - 10, -h + 20), (xx + 150, -h + 40), (xx + 140, -40), (xx - 10, -40)]), '#c8323a')
-            for yy in range(-h + 80, -40, 60): line(ctx, [(xx - 10, yy), (xx + 145, yy + 10)], lw=3)
+        ctx.rotate(math.sin(t * 1.2) * .03)
+        for mx, h, w in ((-180, 400, 120), (10, 520, 160), (200, 380, 110)):
+            line(ctx, [(mx, 0), (mx, -h - 30)], lw=18); line(ctx, [(mx, 0), (mx, -h - 30)], lw=8, c='#7a5038')
+            cel(ctx, P(('M', mx - w * .7, -h * .86), ('Q', mx + 10, -h - 40, mx + w * .7, -h * .94), ('Q', mx + w * 1.15, -h * .5, mx + w, -70), ('L', mx - w * .8, -60), ('Q', mx - w * .6, -h * .4, mx - w * .7, -h * .86), ('Z',)), '#c8403c', light=(16, -8), lw=6)
+            for q in range(1, 5): y = -h * .9 + (h * .9 - 70) * q / 5; line(ctx, [(mx - w * .70, y), (mx + w * 1.0, y - 8)], lw=5)
+        cel(ctx, P(('M', -360, -110), ('L', -250, -100), ('L', -240, -40), ('C', -80, 0, 120, 0, 260, -40), ('L', 380, -100), ('C', 350, 20, 280, 100, 180, 110), ('L', -230, 110), ('C', -320, 90, -350, -10, -360, -110), ('Z',)), '#8a5438', lw=6); curve(ctx, (-330, 0), (-180, 50), (140, 50), (300, 10), lw=9, c='#e0b860')
+        flat(ctx, ellipse_path(300, -10, 20, 20), '#fffaf0', lw=5); flat(ctx, ellipse_path(304, -10, 8, 8), INK, ink=False)
     elif k == 'boat':
         cel(ctx, poly_path([(-180, 0), (180, 0), (140, 70), (-140, 70)], smooth=True), '#9a6a3a')
     elif k == 'sub':
         pass
     elif k == 'house':
-        cel(ctx, poly_path([(-160, 0), (-160, -240), (160, -240), (160, 0)]), opt or '#c9a27a')
-        cel(ctx, poly_path([(-190, -240), (0, -380), (190, -240)]), '#8a3a2a')
-        flat(ctx, poly_path([(-40, 0), (-40, -120), (40, -120), (40, 0)]), '#5a3a24', lw=5)
+        cel(ctx, poly_path([(-190, 0), (-190, -270), (190, -270), (190, 0)]), opt or '#d8b888', light=(22, 0), lw=6)
+        cel(ctx, poly_path([(110, -330), (110, -470), (160, -470), (160, -300)]), '#a86a58'); cel(ctx, P(('M', -236, -262), ('L', 0, -450), ('L', 236, -262), ('Z',)), '#8a4038', light=(24, 6), lw=6)
+        cel(ctx, P(('M', -46, 0), ('L', -46, -130), ('Q', 0, -170, 46, -130), ('L', 46, 0), ('Z',)), '#6a4030')
+        for xx in (-124, 124): cel(ctx, poly_path([(xx - 36, -210), (xx + 36, -210), (xx + 36, -130), (xx - 36, -130)]), '#bfdde2', light=(5, 5)); line(ctx, [(xx, -210), (xx, -130)], lw=4.5)
     elif k == 'tower':
-        ang = opt if opt is not None else 0.0
-        ctx.rotate(ang)
-        for i in range(8):
-            yy = -i * 110
-            cel(ctx, poly_path([(-110, yy), (110, yy), (110, yy - 110), (-110, yy - 110)]), '#f4efe2')
-            for xx in (-70, -20, 30, 80):
-                flat(ctx, poly_path([(xx - 14, yy - 25), (xx + 14, yy - 25), (xx + 14, yy - 90), (xx - 14, yy - 90)], smooth=False), '#c9bfae', lw=3)
-            line(ctx, [(-120, yy), (120, yy)], lw=6)
-        cel(ctx, poly_path([(-80, -880), (80, -880), (80, -960), (-80, -960)]), '#f4efe2')
+        ang, n = opt if isinstance(opt, tuple) else (opt or 0.0, 7); ctx.rotate(ang); st = '#f4ece0'; done = n >= 7
+        cel(ctx, poly_path([(-124, 0), (124, 0), (124, -130), (-124, -130)]), st, light=(34, 0), lw=6)
+        for q in range(5): curve(ctx, (-110 + q * 46, -10), (-110 + q * 46, -120), (-74 + q * 46, -120), (-74 + q * 46, -10), lw=5, c='#8a7884')
+        for i in range(1, n):
+            y = -130 - (i - 1) * 104; cel(ctx, poly_path([(-108, y), (108, y), (108, y - 100), (-108, y - 100)]), st, light=(34, 0), lw=6)
+            for q in range(6): x = -96 + q * 34; flat(ctx, P(('M', x, y - 8), ('L', x, y - 58), ('Q', x + 12, y - 80, x + 24, y - 58), ('L', x + 24, y - 8), ('Z',)), '#7a6878', lw=4)
+            cel(ctx, poly_path([(-120, y + 8), (120, y + 8), (120, y - 8), (-120, y - 8)]), st, light=(12, -4), lw=5)
+        if not done:
+            y = -130 - (n - 1) * 104
+            for xx in (-150, 150): line(ctx, [(xx, 0), (xx, y - 110)], lw=17); line(ctx, [(xx, 0), (xx, y - 110)], lw=8, c='#b07a4a')
+            for q in range(1, n + 2): yy = -q * 104 + 40; line(ctx, [(-176, yy), (-108, yy)], lw=17); line(ctx, [(-176, yy), (-108, yy)], lw=8, c='#b07a4a'); line(ctx, [(108, yy), (176, yy)], lw=17); line(ctx, [(108, yy), (176, yy)], lw=8, c='#b07a4a')
+            for xx in (-70, -10, 50): cel(ctx, poly_path([(xx, y - 4), (xx, y - 34 - (xx % 40)), (xx + 44, y - 34 - (xx % 40)), (xx + 44, y - 4)]), st, light=(8, -4))
+            ctx.restore(); return
+        y = -130 - (n - 1) * 104; cel(ctx, poly_path([(-120, y + 8), (120, y + 8), (120, y - 10), (-120, y - 10)]), st); cel(ctx, poly_path([(-80, y - 10), (80, y - 10), (80, y - 110), (-80, y - 110)]), st, light=(26, 0), lw=6)
+        for q in range(3): x = -60 + q * 46; flat(ctx, P(('M', x, y - 16), ('L', x, y - 66), ('Q', x + 14, y - 92, x + 28, y - 66), ('L', x + 28, y - 16), ('Z',)), '#7a6878', lw=4)
+        cel(ctx, poly_path([(-90, y - 110), (90, y - 110), (90, y - 126), (-90, y - 126)]), st)
     elif k == 'jar':
-        cel(ctx, poly_path([(-150, 0), (-190, -160), (-120, -320), (120, -320), (190, -160), (150, 0)], smooth=True), '#c9773a')
-        flat(ctx, ellipse_path(0, -310, 110, 30), '#2a2026', lw=5)
+        cel(ctx, P(('M', -130, 0), ('C', -250, -140, -250, -320, -120, -400), ('L', -132, -446), ('L', 132, -446), ('L', 120, -400), ('C', 250, -320, 250, -140, 130, 0), ('Z',)), '#c8764a', light=(26, -16), lw=8); cel(ctx, ellipse_path(0, -446, 136, 32), '#a85c38', lw=7); flat(ctx, ellipse_path(0, -444, 104, 21), '#3a2028', lw=5)
+        for y in (-300, -120): curve(ctx, (-212, y), (-90, y + 36), (90, y + 36), (212, y), lw=9, c='#8a4430')
     elif k == 'chest':
-        cel(ctx, poly_path([(-160, 0), (-160, -150), (160, -150), (160, 0)]), '#8a5a3a')
-        cel(ctx, poly_path([(-160, -150), (-150, -230), (150, -230), (160, -150)], smooth=True), '#9a6a3a')
-        for xx, yy in ((-80, -200), (-20, -215), (40, -205), (90, -195), (0, -185)):
-            flat(ctx, ellipse_path(xx, yy, 30, 30), '#f1b53a', lw=4)
+        cel(ctx, P(('M', -200, -170), ('C', -200, -330, 200, -330, 200, -170), ('Z',)), '#7a4e38', light=(16, -14), lw=7)
+        for xx, yy in ((-120, -190), (-60, -214), (0, -222), (60, -212), (120, -190), (-90, -180), (-30, -196), (30, -196), (90, -180)): cel(ctx, ellipse_path(xx, yy, 34, 30), '#f4c03c', light=(4, -5))
+        cel(ctx, poly_path([(-200, 0), (-200, -170), (200, -170), (200, 0)]), '#9a6440', light=(18, -8), lw=7)
+        for xx in (-150, 150): cel(ctx, poly_path([(xx - 18, 0), (xx - 18, -170), (xx + 18, -170), (xx + 18, 0)]), '#d8a440', light=(6, 0))
+        cel(ctx, poly_path([(-34, -130), (34, -130), (34, -60), (-34, -60)]), '#d8a440'); flat(ctx, ellipse_path(0, -98, 9, 14), INK, ink=False)
     elif k == 'coins':
         rnd = random.Random(2)
-        for i in range(14):
-            flat(ctx, ellipse_path(rnd.uniform(-180, 180), rnd.uniform(-60, 20), 28, 16), '#f1b53a', lw=4)
+        for r in range(6):
+            for q in range(9 - r): x = -230 + r * 27 + q * 56 + rnd.uniform(-8, 8); cel(ctx, ellipse_path(x, -r * 34 + rnd.uniform(-5, 5), 36, 27), '#f4c03c', light=(4, -5)); flat(ctx, ellipse_path(x, -r * 34, 18, 12), '#d8982c', ink=False)
     elif k == 'desk':
         cel(ctx, poly_path([(-330, 0), (330, 0), (330, 60), (-330, 60)]), '#8a5a3a')
         cel(ctx, poly_path([(-310, 60), (-270, 60), (-270, 400), (-310, 400)]), '#6b4a33')
         cel(ctx, poly_path([(270, 60), (310, 60), (310, 400), (270, 400)]), '#6b4a33')
     elif k == 'radio':
-        cel(ctx, poly_path([(-170, 0), (-170, -260), (-120, -320), (120, -320), (170, -260), (170, 0)], smooth=True), '#8a5a3a')
-        flat(ctx, ellipse_path(0, -170, 100, 90), '#c9a27a', lw=5)
-        for yy in range(-240, -100, 25): line(ctx, [(-80, yy), (80, yy)], lw=3, c='#8a6a4a')
-        flat(ctx, ellipse_path(-90, -40, 22, 22), '#f1b53a', lw=4); flat(ctx, ellipse_path(90, -40, 22, 22), '#f1b53a', lw=4)
+        cel(ctx, P(('M', -200, 0), ('L', -200, -230), ('C', -200, -420, 200, -420, 200, -230), ('L', 200, 0), ('Z',)), '#a8643c', light=(18, -14), lw=7)
+        cel(ctx, P(('M', -140, -150), ('L', -140, -230), ('C', -140, -350, 140, -350, 140, -230), ('L', 140, -150), ('Z',)), '#e8c888', lw=6)
+        for xx in (-90, -45, 0, 45, 90): line(ctx, [(xx, -156), (xx, -300)], lw=8, c='#8a5438')
+        cel(ctx, poly_path([(-110, -120), (110, -120), (110, -70), (-110, -70)]), '#ffe49a', lw=5); xx = math.sin(t * 1.4) * 80; line(ctx, [(xx, -116), (xx, -74)], lw=6, c='#c8323a')
+        for xx in (-140, 140): cel(ctx, ellipse_path(xx, -40, 26, 26), '#e8c888', lw=5)
+        for q in range(3): 
+            r = 60 + ((t * 90 + q * 60) % 180); ctx.set_source_rgba(1, .85, .3, max(0, .8 - r / 260)); ctx.set_line_width(9)
+            for a in (-1, 1): ctx.new_sub_path(); ctx.arc(a * 210, -250, r, -.6 if a > 0 else math.pi - .6, .6 if a > 0 else math.pi + .6); ctx.stroke()
     elif k == 'telescope':
-        cel(ctx, poly_path([(-260, 0), (300, -330), (340, -280), (-220, 40)], smooth=False), '#c9a14a')
-        line(ctx, [(0, -150), (-80, 200)], lw=8); line(ctx, [(0, -150), (90, 200)], lw=8)
+        for a in (-150, 0, 150): line(ctx, [(0, -130), (a, 230)], lw=26); line(ctx, [(0, -130), (a, 230)], lw=13, c='#7a5038')
+        ctx.save(); ctx.translate(0, -150); ctx.rotate(-.62); cel(ctx, poly_path([(-330, -44), (60, -56), (60, 56), (-330, 44)]), '#d8a440', light=(0, -18), lw=7); cel(ctx, poly_path([(40, -76), (340, -88), (340, 88), (40, 76)]), '#d8a440', light=(0, -24), lw=7); cel(ctx, ellipse_path(340, 0, 22, 88), '#a8dcf0', lw=7); cel(ctx, poly_path([(-390, -30), (-330, -34), (-330, 34), (-390, 30)]), '#5a3a30', lw=6); ctx.restore()
     elif k == 'moon':
-        flat(ctx, ellipse_path(0, 0, 140, 140), '#f4efd8', lw=6)
-        for (xx, yy, r) in ((-40, -30, 26), (50, 20, 20), (-10, 60, 16)):
-            flat(ctx, ellipse_path(xx, yy, r, r), '#ddd5b5', ink=False)
+        ctx.set_source_rgba(1, .97, .78, .13); ctx.arc(0, 0, 210, 0, 7); ctx.fill(); ctx.arc(0, 0, 178, 0, 7); ctx.fill()
+        cel(ctx, ellipse_path(0, 0, 140, 140), '#f6efd0', light=(20, -18), lw=6)
+        for (xx, yy, r) in ((-46, -40, 30), (56, 18, 24), (-14, 66, 20), (40, -70, 15), (-86, 26, 14)): flat(ctx, ellipse_path(xx, yy, r, r * .92), '#dccfa8', ink=False)
     elif k == 'sun':
-        ctx.set_source_rgba(1, 0.9, 0.5, 0.35); ctx.arc(0, 0, 200, 0, 7); ctx.fill()
-        flat(ctx, ellipse_path(0, 0, 120, 120), '#f8d048', lw=6)
+        for r, a in ((230, .16), (180, .25)): ctx.set_source_rgba(1, .9, .5, a); ctx.arc(0, 0, r, 0, 7); ctx.fill()
+        cel(ctx, ellipse_path(0, 0, 120, 120), '#ffd458', light=(12, -12), lw=6)
     elif k == 'tree':
         cel(ctx, poly_path([(-20, 0), (-14, -220), (14, -220), (20, 0)]), '#7a5a3a')
         cel(ctx, blob(0, -300, 170, 150, 10, 0.12, 3), '#5e9a4e')
@@ -356,26 +454,36 @@ def prop(ctx, kind, x, y, s=1.0, t=0.0, mood='day', opt=None):
         cel(ctx, poly_path([(0, 0), (-38, -60), (-30, -100), (0, -118), (30, -100), (38, -60)], smooth=True), '#c8323a')
         flat(ctx, ellipse_path(0, -80, 14, 14), '#ffffff', lw=3)
     elif k == 'barrel':
-        cel(ctx, poly_path([(-70, 0), (-85, -90), (-70, -180), (70, -180), (85, -90), (70, 0)], smooth=True), '#9a6a3a')
-        line(ctx, [(-80, -40), (80, -40)], lw=5); line(ctx, [(-80, -140), (80, -140)], lw=5)
+        body = P(('M', -80, 0), ('C', -112, -70, -112, -150, -80, -220), ('Q', 0, -240, 80, -220), ('C', 112, -150, 112, -70, 80, 0), ('Q', 0, 20, -80, 0), ('Z',)); cel(ctx, body, '#a8683c', light=(18, 0), lw=7)
+        ctx.save(); body(ctx); ctx.clip()
+        for q in (-54, -18, 18, 54): curve(ctx, (q, 10), (q * 1.3, -80), (q * 1.3, -140), (q, -230), lw=4.5, c='#6a3c28')
+        for yy in (-52, -190): flat(ctx, P(('M', -120, yy), ('Q', 0, yy + 24, 120, yy), ('L', 120, yy + 22), ('Q', 0, yy + 46, -120, yy + 22), ('Z',)), '#6a6878', lw=5)
+        ctx.restore(); body(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(7); ctx.stroke()
     elif k == 'vat':
-        cel(ctx, poly_path([(-260, 0), (-280, -700), (280, -700), (260, 0)]), '#8a5a3a')
-        for yy in (-120, -300, -480, -640):
-            cel(ctx, poly_path([(-285, yy - 14), (285, yy - 14), (285, yy + 14), (-285, yy + 14)]), '#5a5a62')
+        body = P(('M', -270, 0), ('L', -300, -640), ('Q', 0, -700, 300, -640), ('L', 270, 0), ('Q', 0, 50, -270, 0), ('Z',)); cel(ctx, body, '#a8683c', light=(44, 0), lw=8)
+        ctx.save(); body(ctx); ctx.clip()
+        for q in range(-5, 6): line(ctx, [(q * 54, 40), (q * 60, -700)], lw=5, c='#6a3c28')
+        for yy in (-80, -290, -500): flat(ctx, P(('M', -320, yy), ('Q', 0, yy + 56, 320, yy), ('L', 320, yy + 42), ('Q', 0, yy + 98, -320, yy + 42), ('Z',)), '#6a6878', lw=6)
+        ctx.restore(); body(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(8); ctx.stroke(); cel(ctx, ellipse_path(0, -644, 300, 42), '#8a5030', lw=7)
     elif k == 'wave':
-        cel(ctx, poly_path([(-700, 300), (-700, -60), (-400, -320), (-100, -380), (200, -300), (400, -160), (300, -100), (500, 0), (700, 80), (700, 300)], smooth=True), opt or '#5a3418')
-        for xx in (-450, -150, 150):
-            curve(ctx, (xx, -250), (xx + 60, -330), (xx + 140, -330), (xx + 180, -250), lw=6, c='#f4ead6')
+        c = opt or '#a8602c'; w = math.sin(t * 1.6) * 24
+        cel(ctx, P(('M', -760, 700), ('L', -760, -80), ('C', -560, -160, -460, -330, -250, -400 + w), ('C', -40, -470 + w, 240, -430 + w, 330, -240 + w), ('C', 240, -300 + w, 130, -270 + w, 120, -180), ('C', 130, -60, 340, 0, 800, 10), ('L', 800, 700), ('Z',)), c, light=(20, -34), lw=9)
+        foam = '#fff4da' if c == '#a8602c' else '#e4f4fa'
+        L = [(-250, -400), (-160, -430), (-60, -440), (40, -430), (140, -400), (230, -350), (300, -280), (336, -214)]
+        L2 = [((a[0] + b[0]) / 2, (a[1] + b[1]) / 2) for a, b in zip(L, L[1:])] + L
+        for x, y in L2: ellipse_path(x, y + w, 62, 52)(ctx); ctx.set_source_rgb(*INK); ctx.fill()
+        for x, y in L2: flat(ctx, ellipse_path(x, y + w, 53, 43), shade(foam, .16), ink=False)
+        for x, y in L2: flat(ctx, ellipse_path(x + 4, y + w - 8, 46, 32), foam, ink=False)
+        for q in range(4): curve(ctx, (-560 + q * 120, 60 + q * 30), (-440 + q * 110, -130), (-300 + q * 90, -250 + q * 20), (-160 + q * 70, -300 + q * 40), lw=9, c=lite(c, .3))
+        for q in range(7): flat(ctx, ellipse_path(400 + q * 44, -330 + abs(math.sin(t * 3 + q)) * -90 + q * 30, 15, 17), foam, lw=5)
     elif k == 'fire':
-        for i in range(5):
-            ph = t * 6 + i
-            hh = 260 + math.sin(ph) * 30
-            flat(ctx, poly_path([(-200 + i * 100, 0), (-160 + i * 100, -hh), (-120 + i * 100, -hh * 0.6), (-90 + i * 100, -hh * 1.15), (-40 + i * 100, 0)], smooth=True), '#f1863a', lw=4)
-            flat(ctx, poly_path([(-170 + i * 100, 0), (-145 + i * 100, -hh * 0.6), (-110 + i * 100, -hh * 0.75), (-80 + i * 100, 0)], smooth=True), '#f8d048', ink=False)
+        for layer, (c, k2) in enumerate((('#d8452c', 1.0), ('#f0752c', .78), ('#f8c048', .5))):
+            for i in range(-3, 4):
+                hh = (330 + 70 * math.sin(i * 2.1) + math.sin(t * 7 + i * 1.7 + layer) * 34) * k2; x = i * 92 + (layer % 2) * 30; w = 74
+                flat(ctx, P(('M', x - w, 20), ('C', x - w, -hh * .4, x - w * .2, -hh * .5, x - w * .1 + math.sin(t * 6 + i) * 12, -hh), ('C', x + w * .6, -hh * .6, x + w, -hh * .3, x + w, 20), ('Z',)), c, lw=6 if layer == 0 else 0.1)
     elif k == 'smoke':
-        for i in range(5):
-            r = 80 + i * 30
-            flat(ctx, ellipse_path(math.sin(i + t) * 30, -i * 110 - t * 20, r, r * 0.8), '#5a5560', lw=4, alpha=0.95)
+        for i in range(8, -1, -1):
+            r = 60 + i * 17; yy = -i * 92 - (t * 36) % 92; flat(ctx, ellipse_path(math.sin(i * 1.7 + t * .6) * (16 + i * 9), yy, r, r * .84), lite('#5a5266', .05 * (i % 3)), lw=6)
     elif k == 'snowfall':
         rnd = random.Random(9)
         ctx.set_source_rgba(1, 1, 1, 0.9)
@@ -389,10 +497,11 @@ def prop(ctx, kind, x, y, s=1.0, t=0.0, mood='day', opt=None):
             xx = rnd.uniform(-x, W - x); yy = (rnd.uniform(-y, H - y) + t * 900) % H - y
             ctx.move_to(xx, yy); ctx.line_to(xx - 12, yy + 40); ctx.stroke()
     elif k == 'stink':
-        for i in range(4):
-            off = i * 90
-            pts = [(-200 + off + math.sin(t * 3 + j) * 25, -j * 60 - i * 20) for j in range(6)]
-            line(ctx, pts, lw=10, c='#8aa83a')
+        for i in range(5):
+            x = -360 + i * 180; pts = [(x + math.sin(t * 2.6 + j * .9 + i) * 26, 60 - j * 44 - (t * 30) % 60) for j in range(8)]
+            ctx.move_to(*pts[0])
+            for a, b in zip(pts, pts[1:]): ctx.curve_to(a[0], (a[1] + b[1]) / 2, b[0], (a[1] + b[1]) / 2, *b)
+            p_ = ctx.copy_path(); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_source_rgba(.25, .36, .1, .85); ctx.set_line_width(22); ctx.stroke(); ctx.append_path(p_); ctx.set_source_rgba(.66, .8, .3, .95); ctx.set_line_width(11); ctx.stroke()
     elif k == 'notes':
         for i in range(4):
             xx = -200 + i * 140 + math.sin(t * 2 + i) * 20; yy = -i * 50 - (t * 40 % 120)
@@ -415,10 +524,11 @@ def prop(ctx, kind, x, y, s=1.0, t=0.0, mood='day', opt=None):
         flat(ctx, ellipse_path(0, -10, 220, 40), '#3a2a20', ink=False)
         ctx.set_source_rgba(0.6, 1, 0.6, 0.35 + 0.2 * math.sin(t * 4)); ctx.arc(0, -40, 200, 0, 7); ctx.fill()
     elif k == 'tripod':
-        for sx in (-1, 0, 1):
-            line(ctx, [(0, -500), (sx * 260, 300)], lw=14, c='#3a3a44')
-        cel(ctx, ellipse_path(0, -520, 160, 70), '#5a5a66')
-        flat(ctx, ellipse_path(40, -520, 30, 20), '#8cff7a', lw=4)
+        sw = math.sin(t * 1.4) * 14; ctx.set_source_rgba(.6, 1, .5, .22); ctx.move_to(30, -600); ctx.line_to(-420, 330); ctx.line_to(-120, 330); ctx.close_path(); ctx.fill()
+        for a in (-250, -40, 230):
+            for w, c in ((36, INK), (22, '#6a6a80')): line(ctx, [(0, -560), (a * .75, -270 + sw), (a + sw, 330)], lw=w, c=c)
+            cel(ctx, ellipse_path(a * .75, -270 + sw, 22, 22), '#8a8aa0')
+        cel(ctx, P(('M', -210, -560), ('C', -200, -720, 200, -720, 210, -560), ('C', 160, -500, -160, -500, -210, -560), ('Z',)), '#8a8aa0', light=(12, -18), lw=8); cel(ctx, ellipse_path(0, -580, 70, 44), '#a8ff8a', lw=7); flat(ctx, ellipse_path(math.sin(t * 2) * 24, -580, 20, 24), '#2a5a2a', ink=False)
     elif k == 'statue':
         pass
     elif k == 'painting':
@@ -436,55 +546,77 @@ def prop(ctx, kind, x, y, s=1.0, t=0.0, mood='day', opt=None):
     elif k == 'blueprint':
         draw_held(ctx, 'blueprint', 0, 0)
     elif k == 'stone':
-        cel(ctx, poly_path([(-200, 0), (-210, -150), (200, -160), (210, 0)], smooth=False), '#b8a58a')
-        if opt == 'broken':
-            line(ctx, [(-20, -160), (10, -80), (-10, 0)], lw=7)
+        cel(ctx, P(('M', -240, 0), ('L', -250, -150), ('Q', -240, -180, -200, -182), ('L', 206, -190), ('Q', 246, -186, 246, -150), ('L', 240, 0), ('Z',)), '#c4ae90', light=(16, -16), lw=7)
+        for xx in (-200, 200): line(ctx, [(xx, -110), (xx, -86)], lw=14, c='#4a4454'); ellipse_path(xx, -64, 22, 26)(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(12); ctx.stroke()
+        for a, b in (((-120, -60), (-90, -56)), ((60, -120), (100, -116)), ((-40, -140), (-14, -136)), ((110, -50), (134, -52))): line(ctx, [a, b], lw=5, c='#8a7464')
+        if opt == 'broken': flat(ctx, P(('M', 30, -200), ('L', 60, -130), ('L', 34, -90), ('L', 64, -40), ('L', 44, 10), ('L', 66, 10), ('L', 88, -44), ('L', 58, -88), ('L', 84, -134), ('L', 58, -200), ('Z',)), '#3a2c34', lw=5)
     elif k == 'screen':
-        cel(ctx, poly_path([(-300, 0), (-300, -400), (300, -400), (300, 0)]), '#1f2a30')
-        flat(ctx, poly_path([(-270, -30), (-270, -370), (270, -370), (270, -30)]), '#2a1515' if opt else '#123018', lw=4)
-        if opt:
-            text(ctx, opt, 0, -170, 110 if len(opt) < 8 else 70, '#ff4a4a', font='Luckiest Guy', stroke=0, shadow=False)
+        cel(ctx, poly_path([(-360, 10), (-370, -470), (370, -470), (360, 10)]), '#5a6470', light=(12, -14), lw=8); on = opt and math.sin(t * 7) > -.3
+        flat(ctx, P(('M', -316, -46), ('Q', -330, -240, -318, -424), ('Q', 0, -444, 318, -424), ('Q', 330, -240, 316, -46), ('Q', 0, -30, -316, -46), ('Z',)), '#7a1c24' if on else '#3a1218', lw=7)
+        for yy in range(-410, -50, 24): line(ctx, [(-308, yy), (308, yy)], lw=3, c='#5a141c')
+        if opt: text(ctx, opt, 0, -190, 170 if len(opt) < 8 else 110, '#ffd0c0' if on else '#c84a4a', font='Bangers', stroke=0, shadow=False)
+        for q in range(5): flat(ctx, ellipse_path(-120 + q * 60, -12, 12, 12), ('#e84a3c', '#f4c03c', '#6ac07a')[int(q + t * 3) % 3], lw=4.5)
     elif k == 'car':
-        cel(ctx, poly_path([(-220, -40), (-200, -160), (60, -170), (120, -80), (230, -70), (230, -10), (-220, -10)], smooth=False), opt or '#6b3a2a')
-        for xx in (-140, 150):
-            flat(ctx, ellipse_path(xx, 0, 55, 55), '#2a2026', lw=5)
-            flat(ctx, ellipse_path(xx, 0, 18, 18), '#c9a14a', lw=3)
-        line(ctx, [(60, -170), (40, -240)], lw=6)
+        c = opt or '#8a3a34'; b = math.sin(t * 22) * 3; ctx.translate(0, b)
+        cel(ctx, P(('M', -230, -30), ('L', -240, -170), ('C', -230, -210, -90, -210, -90, -170), ('L', -80, -110), ('L', 90, -110), ('L', 110, -170), ('L', 230, -160), ('L', 240, -30), ('Z',)), c, light=(14, -14), lw=7)
+        cel(ctx, P(('M', -220, -150), ('C', -200, -190, -100, -190, -100, -150), ('L', -96, -100), ('L', -214, -100), ('Z',)), '#5a3a30'); line(ctx, [(70, -110), (30, -230)], lw=14); line(ctx, [(70, -110), (30, -230)], lw=6, c='#e0b040'); cel(ctx, ellipse_path(26, -236, 16, 46, -.35), '#4a4454')
+        cel(ctx, ellipse_path(236, -130, 26, 30), '#ffe49a', lw=6)
+        ctx.translate(0, -b)
+        for xx in (-150, 160):
+            cel(ctx, ellipse_path(xx, -20, 78, 78), '#3a3444', lw=7); flat(ctx, ellipse_path(xx, -20, 56, 56), '#e8dcc6', lw=5)
+            for q in range(5): a = t * 5 + q * 1.257; line(ctx, [(xx, -20), (xx + math.cos(a) * 54, -20 + math.sin(a) * 54)], lw=6)
+            flat(ctx, ellipse_path(xx, -20, 13, 13), '#e0b040', lw=5)
     elif k == 'bicycle':
-        for xx in (-110, 110):
-            ellipse_path(xx, 0, 80, 80)(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(7); ctx.stroke()
-        line(ctx, [(-110, 0), (-20, -110), (110, 0), (60, -110), (-20, -110), (0, 0), (-110, 0)], lw=7, c='#3d7fd1')
+        for xx in (-150, 150):
+            for w, c in ((22, INK), (9, '#8a8894')): ctx.new_sub_path(); ctx.arc(xx, 0, 108, 0, 7); ctx.set_source_rgb(*col(c)); ctx.set_line_width(w); ctx.stroke()
+            for q in range(6): a = t * 4 + q * .5236; line(ctx, [(xx - math.cos(a) * 100, -math.sin(a) * 100), (xx + math.cos(a) * 100, math.sin(a) * 100)], lw=3, c='#5a5664')
+        fr = [(-150, 0), (-50, -170), (110, -170), (0, 0), (-150, 0)]
+        for w, c in ((26, INK), (13, '#d8323c')): line(ctx, fr, lw=w, c=c); line(ctx, [(-50, -170), (0, 0)], lw=w, c=c); line(ctx, [(150, 0), (104, -220), (150, -250)], lw=w, c=c); line(ctx, [(-50, -170), (-62, -214)], lw=w, c=c)
+        cel(ctx, ellipse_path(-66, -222, 52, 18), '#4a3a34', lw=6)
     elif k == 'plane':
         cel(ctx, poly_path([(-260, 0), (200, -30), (260, 0), (200, 30)], smooth=True), '#c9ced5')
         cel(ctx, poly_path([(-40, -10), (80, -10), (-20, -150), (-80, -150)]), '#9aa0a8')
         cel(ctx, poly_path([(-230, -10), (-170, -10), (-230, -90), (-260, -90)]), '#9aa0a8')
     elif k == 'train':
-        cel(ctx, poly_path([(-300, 0), (-300, -220), (100, -220), (100, -320), (220, -320), (220, -160), (300, -140), (300, 0)]), opt or '#2f4a6a')
-        for xx in (-200, -60, 100, 230):
-            flat(ctx, ellipse_path(xx, 10, 50, 50), '#2a2026', lw=5)
+        for i in range(5): flat(ctx, ellipse_path(190 - i * 80 - (t * 40) % 80, -400 - i * 30, 44 + i * 12, 36 + i * 9), '#e4e0e8', lw=5)
+        c = opt or '#3a5a4a'
+        cel(ctx, poly_path([(-360, -40), (-360, -300), (-150, -300), (-150, -40)]), c, light=(16, 0), lw=6); cel(ctx, poly_path([(-384, -330), (-130, -330), (-130, -296), (-384, -296)]), '#b8404a', lw=6); flat(ctx, poly_path([(-320, -260), (-200, -260), (-200, -170), (-320, -170)]), '#bfdde2', lw=5)
+        cel(ctx, P(('M', -150, -220), ('L', 260, -220), ('Q', 300, -150, 260, -60), ('L', -150, -60), ('Z',)), c, light=(0, -26), lw=6); cel(ctx, poly_path([(160, -220), (150, -350), (234, -350), (222, -220)]), '#2a2638'); cel(ctx, ellipse_path(20, -224, 44, 34), '#e0b040')
+        cel(ctx, poly_path([(260, -60), (370, 40), (240, 40)]), '#b8404a'); flat(ctx, ellipse_path(286, -170, 22, 26), '#ffe49a', lw=5)
+        for xx, r in ((-300, 56), (-190, 56), (-50, 70), (100, 70), (220, 44)):
+            cel(ctx, ellipse_path(xx, 40 - r + 26, r, r), '#4a4454', lw=7); a = t * 5
+            for q in range(4): line(ctx, [(xx - math.cos(a + q * .785) * r * .8, 66 - r - math.sin(a + q * .785) * r * .8), (xx + math.cos(a + q * .785) * r * .8, 66 - r + math.sin(a + q * .785) * r * .8)], lw=5, c='#c8a868')
     elif k == 'sled':
-        cel(ctx, poly_path([(-200, 0), (180, 0), (240, -40), (220, 10), (-200, 20)], smooth=True), '#8a5a3a')
-        cel(ctx, poly_path([(-160, -10), (120, -10), (120, -90), (-160, -90)]), '#c9a27a')
+        for y, c in ((26, INK), (14, '#a8683c')): curve(ctx, (-330, 40), (-100, 50), (200, 50), (330, -40), lw=y, c=c)
+        for xx in (-240, -80, 80, 220): line(ctx, [(xx, 40), (xx + 10, -40)], lw=22); line(ctx, [(xx, 40), (xx + 10, -40)], lw=12, c='#a8683c')
+        cel(ctx, poly_path([(-300, -30), (260, -30), (280, -62), (-300, -62)]), '#a8683c', lw=6); cel(ctx, poly_path([(-250, -62), (190, -62), (180, -200), (-240, -200)]), '#e8dcc6', light=(16, -14), lw=7)
+        for xx in (-150, 90): line(ctx, [(xx, -62), (xx, -200)], lw=14, c='#7a5038')
+        cel(ctx, ellipse_path(-30, -132, 48, 48), '#fffaf2', lw=5); flat(ctx, poly_path([(-42, -166), (-18, -166), (-18, -144), (4, -144), (4, -120), (-18, -120), (-18, -98), (-42, -98), (-42, -120), (-64, -120), (-64, -144), (-42, -144)]), '#d8323c', lw=4)
     elif k == 'raft':
-        cel(ctx, poly_path([(-220, 0), (220, 0), (200, 50), (-200, 50)], smooth=True), '#d9a43a')
+        ctx.rotate(math.sin(t * 1.6) * .03); cel(ctx, P(('M', -260, -40), ('C', -300, 10, -280, 80, -210, 86), ('L', 210, 86), ('C', 280, 80, 300, 10, 260, -40), ('Q', 0, 0, -260, -40), ('Z',)), '#7a8a96', light=(10, -18), lw=7)
+        for xx in range(-200, 220, 80): line(ctx, [(xx, -16), (xx + 8, 78)], lw=6); [line(ctx, [(xx - 8, y), (xx + 14, y)], lw=4) for y in (10, 34, 58)]
     elif k == 'gavel':
         cel(ctx, poly_path([(-120, -40), (60, -40), (60, 30), (-120, 30)]), '#6b4a33')
     elif k == 'lifeboat':
-        cel(ctx, poly_path([(-260, 0), (260, 0), (200, 90), (-200, 90)], smooth=True), '#f4ead6')
+        ctx.rotate(math.sin(t * 1.8) * .05); cel(ctx, P(('M', -330, -60), ('Q', 0, 40, 330, -60), ('C', 310, 60, 220, 120, 160, 124), ('L', -160, 124), ('C', -220, 120, -310, 60, -330, -60), ('Z',)), '#f0e2c8', light=(12, -20), lw=7); curve(ctx, (-318, 0), (-150, 70), (150, 70), (318, 0), lw=7); curve(ctx, (-290, 50), (-150, 100), (150, 100), (290, 50), lw=5, c='#a8907c')
     elif k == 'dino':
-        for i in range(9):
-            flat(ctx, ellipse_path(-300 + i * 70, -100 - 40 * math.sin(i * 0.5), 28, 18), '#efe6d0', lw=4)
-        for i in range(6):
-            line(ctx, [(-200 + i * 60, -100), (-210 + i * 60, 0)], lw=10, c='#efe6d0'); line(ctx, [(-200 + i * 60, -100), (-210 + i * 60, 0)], lw=4, c=INK)
-        cel(ctx, poly_path([(260, -150), (360, -170), (380, -120), (280, -100)], smooth=True), '#efe6d0')
+        b = '#f2e6cc'
+        def bone(pts, w=20):
+            line(ctx, pts, lw=w + 12); line(ctx, pts, lw=w, c=b)
+        n = 22; sp_ = [(-430 + i * 38, -150 - 130 * math.sin(max(0, min(1, (i - 1) / 17)) * math.pi) - (max(0, i - 15) ** 1.7) * 8) for i in range(n)]
+        for i in range(7, 15): x, y = sp_[i]; curve(ctx, (x, y), (x - 26, y + 60), (x - 22, y + 110), (x + 6, y + 140), lw=20); curve(ctx, (x, y), (x - 26, y + 60), (x - 22, y + 110), (x + 6, y + 140), lw=9, c=b)
+        for x, y in ((-150, -240), (110, -270)): bone([(x, y), (x + 30, y + 130), (x - 10, y + 240)], 26); bone([(x - 24, y + 246), (x + 50, y + 246)], 20)
+        for i, (x, y) in enumerate(sp_): cel(ctx, ellipse_path(x, y, 16 + 10 * math.sin(i / n * math.pi), 14 + 8 * math.sin(i / n * math.pi)), b, light=(3, -4), lw=5)
+        x, y = sp_[-1]; cel(ctx, P(('M', x - 26, y - 34), ('C', x + 40, y - 74, x + 120, y - 40, x + 170, y - 6), ('L', x + 160, y + 22), ('L', x + 20, y + 34), ('Z',)), b, light=(4, -8), lw=6); flat(ctx, ellipse_path(x + 44, y - 18, 16, 14), '#3a2a34', lw=4)
+        for q in range(5): flat(ctx, poly_path([(x + 60 + q * 20, y + 28), (x + 74 + q * 20, y + 26), (x + 67 + q * 20, y + 46)]), '#ffffff', lw=3.5)
     elif k == 'wire':
-        for xx in (-450, -150, 150, 450):
-            cel(ctx, poly_path([(xx - 12, 0), (xx + 12, 0), (xx + 8, -520), (xx - 8, -520)]), '#7a5a3a')
-            line(ctx, [(xx - 50, -490), (xx + 50, -490)], lw=8)
-        curve(ctx, (-600, -470), (-300, -420), (0, -420), (300, -470), lw=4)
-        curve(ctx, (300, -470), (450, -440), (550, -440), (700, -470), lw=4)
-        sx = ((t * 600) % 1300) - 650
-        ctx.set_source_rgba(1, 0.95, 0.4, 0.9); ctx.arc(sx, -440 - 20 * math.sin(sx / 300), 22, 0, 7); ctx.fill()
+        for xx in (-520, -180, 180, 520):
+            cel(ctx, poly_path([(xx - 14, 40), (xx + 14, 40), (xx + 10, -560), (xx - 10, -560)]), '#8a5a3c', light=(8, 0), lw=6); cel(ctx, poly_path([(xx - 76, -520), (xx + 76, -520), (xx + 76, -496), (xx - 76, -496)]), '#8a5a3c', lw=6)
+            for q in (-60, 60): cel(ctx, ellipse_path(xx + q, -534, 11, 15), '#a8dcf0', lw=5)
+        for q in (-60, 60):
+            for a in (-860, -520, -180, 180, 520): curve(ctx, (a + q, -540), (a + q + 110, -470), (a + q + 230, -470), (a + q + 340, -540), lw=5)
+        sx = ((t * 620) % 1500) - 750; ctx.translate(sx, -510); ctx.rotate(t * 9)
+        for r, c in ((56, '#f8a03c'), (34, '#fff4a8')): flat(ctx, poly_path([(math.cos(i * .628) * (r if i % 2 else r * .42), math.sin(i * .628) * (r if i % 2 else r * .42)) for i in range(10)]), c, lw=5 if r > 40 else .1)
     elif k == 'medal':
         flat(ctx, poly_path([(-30, -120), (30, -120), (30, -40), (-30, -40)]), '#c62828', lw=4)
         flat(ctx, ellipse_path(0, 0, 60, 60), '#f1b53a', lw=5)
@@ -494,14 +626,13 @@ def prop(ctx, kind, x, y, s=1.0, t=0.0, mood='day', opt=None):
         a = t * 2
         line(ctx, [(0, 0), (math.sin(a) * 100, -math.cos(a) * 100)], lw=8); line(ctx, [(0, 0), (math.sin(a / 12) * 60, -math.cos(a / 12) * 60)], lw=10)
     elif k == 'ruins':
-        for i, (xx, hh) in enumerate(((-350, 220), (-150, 140), (80, 260), (300, 160))):
-            cel(ctx, poly_path([(xx - 70, 0), (xx - 70, -hh), (xx - 20, -hh - 30), (xx + 30, -hh + 10), (xx + 70, -hh - 20), (xx + 70, 0)]), '#8a8078')
-        smoke = True
+        for i, (xx, hh) in enumerate(((-420, 260), (-250, 160), (-70, 330), (120, 210), (290, 380), (440, 200))):
+            cel(ctx, P(('M', xx - 86, 10), ('L', xx - 86, -hh), ('L', xx - 50, -hh - 44), ('L', xx - 24, -hh + 6), ('L', xx + 16, -hh - 30), ('L', xx + 44, -hh + 30), ('L', xx + 86, -hh - 8), ('L', xx + 86, 10), ('Z',)), ('#6a5a62', '#7c6a6c')[i % 2], light=(16, -8), lw=6); flat(ctx, P(('M', xx - 24, -hh * .35), ('L', xx - 24, -hh * .6), ('Q', xx, -hh * .75, xx + 24, -hh * .6), ('L', xx + 24, -hh * .35), ('Z',)), '#3a2a34', lw=5)
     elif k == 'island':
-        cel(ctx, poly_path([(-400, 0), (-250, -120), (0, -180), (250, -110), (400, 0)], smooth=True), '#8a8a78')
+        cel(ctx, P(('M', -460, 20), ('C', -380, -70, -260, -90, -210, -170), ('L', -130, -150), ('L', -60, -270), ('L', 20, -210), ('L', 90, -240), ('C', 160, -120, 320, -90, 460, 20), ('Z',)), '#7c7488', light=(24, -10), lw=7)
+        for a in (((-60, -240), (-80, -120)), ((30, -190), (50, -90)), ((-200, -140), (-220, -60)), ((150, -100), (180, -30))): line(ctx, a, lw=6, c='#4a4258')
     elif k == 'iceblock':
-        cel(ctx, poly_path([(-300, 0), (-260, -200), (-60, -260), (120, -220), (300, 0)]), '#e6f2f8')
-        line(ctx, [(-150, -180), (-120, -60)], lw=3, c='#a8c8dc')
+        cel(ctx, P(('M', -320, 0), ('L', -290, -170), ('L', -170, -270), ('L', -60, -210), ('L', 40, -300), ('L', 190, -200), ('L', 310, 0), ('Z',)), '#eaf6fc', shade='#9cc8e0', light=(26, -14), lw=7); line(ctx, [(-170, -260), (-150, -150), (-200, -60)], lw=5, c='#8cbcd8'); line(ctx, [(40, -290), (60, -160), (20, -50)], lw=5, c='#8cbcd8')
     elif k == 'hydrant':
         cel(ctx, poly_path([(-40, 0), (-40, -120), (40, -120), (40, 0)], smooth=False), '#c62828')
         cel(ctx, ellipse_path(0, -125, 48, 28), '#c62828')
@@ -509,8 +640,34 @@ def prop(ctx, kind, x, y, s=1.0, t=0.0, mood='day', opt=None):
         cel(ctx, poly_path([(-160, 0), (-160, -200), (160, -200), (160, 0)]), '#efe6d6')
         flat(ctx, poly_path([(-80, -200), (80, -200), (80, -185), (-80, -185)]), INK, ink=False)
     elif k == 'phone':
-        cel(ctx, poly_path([(-90, 0), (-90, -80), (90, -80), (90, 0)], smooth=True), '#c62828')
-        cel(ctx, poly_path([(-110, -90), (110, -90), (100, -130), (-100, -130)], smooth=True), '#c62828')
+        cel(ctx, P(('M', -130, 0), ('C', -130, -90, -80, -120, -70, -130), ('L', 70, -130), ('C', 80, -120, 130, -90, 130, 0), ('Z',)), '#c8323c', light=(12, -12), lw=7); cel(ctx, ellipse_path(0, -58, 48, 44), '#f6ede0', lw=5); flat(ctx, ellipse_path(0, -58, 18, 16), '#c8323c', lw=4)
+        for q in range(8): flat(ctx, ellipse_path(math.cos(q * .785) * 33, -58 + math.sin(q * .785) * 30, 6, 6), '#4a4454', ink=False)
+        cel(ctx, P(('M', -150, -130), ('C', -160, -190, -90, -190, -80, -160), ('L', 80, -160), ('C', 90, -190, 160, -190, 150, -130), ('L', 90, -128), ('L', 76, -142), ('L', -76, -142), ('L', -90, -128), ('Z',)), '#d84650', light=(8, -10), lw=7)
+    elif k == 'post':
+        cel(ctx, P(('M', -95, 420), ('L', -90, -330), ('Q', 0, -372, 95, -330), ('L', 100, 420), ('Z',)), '#a8784c', light=(26, -6), lw=8); cel(ctx, ellipse_path(2, -338, 92, 26), '#c89a68', lw=6)
+        for a in ((-50, -280, 300), (30, -200, 380), (62, -300, 200)): curve(ctx, (a[0], a[1]), (a[0] + 12, a[1] + 100), (a[0] - 10, a[1] + 220), (a[0] + 4, a[2]), lw=5, c='#7a5234')
+        for q, ch in enumerate(opt or ''): text(ctx, ch, 0, -236 + q * 78, 84, '#3a2018', font='Bangers', stroke=0, shadow=False)
+    elif k == 'rock':
+        cel(ctx, P(('M', -250, 0), ('C', -270, -90, -210, -190, -110, -200), ('L', 20, -230), ('L', 160, -190), ('C', 250, -140, 260, -60, 240, 0), ('Z',)), '#9a90a0', light=(20, -18), lw=7)
+        for a in (((-120, -160), (-60, -110), (-80, -60)), ((60, -180), (90, -120), (150, -110)), ((-10, -90), (40, -50))): line(ctx, a, lw=6, c='#6a6078')
+    elif k == 'poster':
+        cel(ctx, poly_path([(-330, -520), (330, -540), (344, 420), (-320, 440)]), '#ecd6a4', light=(10, -10), lw=9)
+        for q, (w_, sz) in enumerate((('WANTED', 190), ('YOUNG, SKINNY,', 96), ('WIRY FELLOWS', 96), ('ORPHANS PREFERRED', 84))): text(ctx, w_, 6, -340 + (0, 160, 270, 390)[q], sz, '#4a2c20', font='Bangers', stroke=0, shadow=False)
+        for q in range(3): line(ctx, [(-220, 130 + q * 52), (230, 122 + q * 52)], lw=9, c='#a88a5c')
+        p_ = min(1, max(0, (t - 2.4) / .18))
+        if p_ > 0: ctx.save(); ctx.translate(20, 190); ctx.rotate(-.2); ctx.scale(2 - p_, 2 - p_); cel(ctx, poly_path([(-310, -80), (310, -80), (310, 80), (-310, 80)]), '#d8323c', light=(5, -6), lw=9); text(ctx, 'PROBABLY FAKE', 0, 40, 112, '#fff4e0', font='Bangers', stroke=0, shadow=False); ctx.restore()
+    elif k == 'ruler':
+        cel(ctx, poly_path([(-60, 0), (-60, -760), (60, -760), (60, 0)]), '#e8b860', light=(14, 0), lw=7)
+        for q in range(1, 25): line(ctx, [(60, -q * 30), (60 - (60 if q % 4 == 0 else 28), -q * 30)], lw=5)
+        for q in range(1, 7): text(ctx, str(q), -24, -q * 120 + 22, 62, '#3a2018', font='Bangers', stroke=0, shadow=False)
+    elif k == 'perch':
+        for w, c in ((34, INK), (20, '#a8683c')): line(ctx, [(0, 0), (0, 420)], lw=w, c=c); line(ctx, [(-190, 0), (190, 0)], lw=w, c=c)
+        cel(ctx, ellipse_path(0, 430, 130, 30), '#8a5030', lw=7)
+    elif k == 'speech':
+        for q in range(3): cel(ctx, poly_path([(-250 + q * 14, -420 + q * 12), (190 + q * 14, -440 + q * 12), (214 + q * 14, 190 + q * 12), (-226 + q * 14, 210 + q * 12)]), '#f8f0de', light=(8, -8), lw=7)
+        for q in range(9): line(ctx, [(-180, -330 + q * 54), (180 - (q % 3) * 50, -344 + q * 54)], lw=8, c='#a89aa0')
+        for r, c in ((66, '#6a4a3a'), (46, '#c89a68'), (34, '#241a20')): flat(ctx, blob(20, -80, r, r, 9, .16, 4), c, lw=5)
+        cel(ctx, P(('M', 60, 120), ('C', 60, 60, 340, 40, 360, 100), ('C', 380, 170, 350, 220, 220, 226), ('C', 100, 232, 60, 190, 60, 120), ('Z',)), '#7a8a9a', light=(10, -14), lw=8); curve(ctx, (66, 130), (160, 150), (270, 140), (360, 112), lw=6); flat(ctx, blob(230, 170, 24, 22, 8, .2, 2), '#241a20', lw=6)
     ctx.restore()
 
 def map_bg(ctx, labels=(), pin=None, route=None, t=0.0, water='#7bbed3', land='#e9d19e', seed=1, shape='coast'):
@@ -539,9 +696,9 @@ def map_bg(ctx, labels=(), pin=None, route=None, t=0.0, water='#7bbed3', land='#
         xm, ym = x0 + (x1 - x0) * prog, y0 + (y1 - y0) * prog
         ctx.set_dash([24, 18]); line(ctx, [(x0, y0), (xm, ym)], lw=9, c='#c8323a'); ctx.set_dash([])
     for (s, x, y) in labels:
-        sz = min(66, 66 * (W * 0.7) / max(1, text_width(ctx, s.upper(), 66, 'Luckiest Guy')))
-        xx = min(max(x, text_width(ctx, s.upper(), sz, 'Luckiest Guy') / 2 + 90), W - text_width(ctx, s.upper(), sz, 'Luckiest Guy') / 2 - 90)
-        text(ctx, s.upper(), xx, y, sz, '#6b5038', font='Luckiest Guy', stroke=0, shadow=False)
+        sz = min(66, 66 * (W * 0.7) / max(1, text_width(ctx, s.upper(), 66, 'Bangers')))
+        xx = min(max(x, text_width(ctx, s.upper(), sz, 'Bangers') / 2 + 90), W - text_width(ctx, s.upper(), sz, 'Bangers') / 2 - 90)
+        text(ctx, s.upper(), xx, y, sz, '#6b5038', font='Bangers', stroke=0, shadow=False)
     if pin:
         bounce = abs(math.sin(min(t, 1.2) * 5)) * 30 * max(0, 1 - t)
         prop(ctx, 'map_pin', pin[0], pin[1] - bounce, 1.4)

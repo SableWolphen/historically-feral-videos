@@ -8,7 +8,7 @@ _k = None
 MODEL = os.environ.get('HF_KOKORO', '/home/claude/tts/kokoro-v1.0.onnx')
 VOICES = os.environ.get('HF_VOICES', '/home/claude/tts/voices-v1.0.bin')
 VOICE = os.environ.get('HF_VOICE', 'af_heart')
-SPEED = float(os.environ.get('HF_SPEED', '0.88'))
+SPEED = float(os.environ.get('HF_SPEED', '0.96'))
 
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'zero ten twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -29,14 +29,22 @@ def say_year(n):
 
 def spoken(text):
     t = text
+    for a, b in SAY.items(): t = t.replace(a, b)
     t = re.sub(r"\b(\d{1,2})(st|nd|rd|th)\b", lambda m: {1: 'first', 2: 'second', 3: 'third', 11: 'eleventh', 12: 'twelfth', 13: 'thirteenth'}.get(int(m.group(1)), say_int(int(m.group(1))) + 'th'), t)
     t = re.sub(r"\b(1[0-9]{3}|20[0-9]{2})s\b", lambda m: (lambda y: y[:-1] + 'ies' if y.endswith('y') else y + 's')(say_year(int(m.group(1)))), t)
     t = re.sub(r"(?<![\d,])\b(1[0-9]{3}|20[0-9]{2})\b(?!,\d)", lambda m: say_year(int(m.group(1))), t)
     t = re.sub(r"\b\d{1,3}(,\d{3})+\b", lambda m: say_int(int(m.group(0).replace(',', ''))), t)
     t = re.sub(r"\b\d+\b", lambda m: say_int(int(m.group(0))), t)
-    t = t.replace('U.S.', 'U S').replace('BC', 'B C').replace('Mr.', 'Mister')
+    t = t.replace('U.S.', 'U S').replace(' BC', ' B C').replace('Mr.', 'Mister')
     t = t.replace('&', 'and')
     return t
+
+SAY = {'Cher Ami': 'Share Ah-mee', 'Lubang': 'Loo-bahng', 'Hiroo Onoda': 'Hee-roh Oh-noh-dah', 'Onoda': 'Oh-noh-dah', 'Norio Suzuki': 'Noh-ree-oh Soo-zoo-kee', 'Bazalgette': 'Bazzle-jet', 'Thames': 'Tems',
+       'Argonne': 'Ar-gon', 'Peruggia': 'Peh-roo-jah', 'Vincenzo': 'Vin-chen-zoh', 'Louvre': 'Loove', 'Scone': 'Skoon', 'Kashasha': 'Kah-shah-shah', 'Tanganyika': 'Tan-gan-yee-kah', 'Incitatus': 'In-sih-tah-tus', 'Suetonius': 'Swee-toh-nee-us',
+       'Zheng Yi Sao': 'Jung Yee Sow', 'Ching Shih': 'Ching Shur', 'Zheng He': 'Jung Huh', 'Krakatoa': 'Krack-uh-toh-uh', 'Rodrigues': 'Roh-dree-gez', 'Hidesaburo Ueno': 'Hee-deh-sah-boo-roh Oo-eh-noh', 'Hachiko': 'Hah-chee-koh', 'Hachi': 'Hah-chee', 'Shibuya': 'Shih-boo-yah',
+       'Seppala': 'Seh-pah-lah', 'Leonhard': 'Leonard', 'Cannae': 'Can-eye', 'Diogenes': 'Dye-oj-uh-neez', 'Othniel': 'Oth-nee-ul', 'Elasmosaurus': 'Ee-laz-muh-sore-us', 'Pepys': 'Peeps', 'Qilin': 'Chee-lin', 'qilin': 'chee-lin', 'Malindi': 'Mah-lin-dee', 'Sunol': 'Suh-nole',
+       'Croatoan': 'Kroh-uh-toh-an', 'CROATOAN': 'Kroh-uh-toh-an', 'CRO ': 'C R O ', 'Pisa': 'Pee-zah', 'Tambora': 'Tam-bor-uh', 'Polidori': 'Polly-dor-ee', 'Vampyre': 'Vampire', 'Vespertilio-homo': 'Vesper-tilly-oh hoh-moh', 'Mansa Musa': 'Mahn-sah Moo-sah', 'defenestration': 'dee-fen-uh-stray-shun',
+       'Ming': 'Ming', 'Iditarod': 'Eye-dit-uh-rod', 'Stanislav': 'Stan-iss-lahv', 'Sophia': 'So-fee-uh'}
 
 def kokoro():
     global _k
@@ -60,7 +68,7 @@ def synth(text):
     a, sr = k.create(spoken(text), voice=VOICE, speed=SPEED, lang='en-us')
     return trim(np.asarray(a, dtype=np.float32))
 
-def narrate(rows, cache_dir):
+def narrate(rows, cache_dir, serious=False):
     """rows: list of narration strings. Returns (audio, row_spans, words) where
     row_spans = [(start, end)] seconds and words = [(word, start, end, row)]."""
     os.makedirs(cache_dir, exist_ok=True)
@@ -72,7 +80,7 @@ def narrate(rows, cache_dir):
             # a "..." inside a sentence becomes a dramatic pause: speak the halves separately
             pieces = [p.strip() for p in re.split(r'\.\.\.|…', sent) if p.strip()]
             for pi, piece in enumerate(pieces):
-                key = re.sub(r'[^a-z0-9]+', '_', (VOICE + str(SPEED) + piece).lower())[:120] + '_' + str(abs(hash(piece)) % 10**8)
+                key = re.sub(r'[^a-z0-9]+', '_', (VOICE + str(SPEED) + piece).lower())[:120] + '_' + __import__('hashlib').md5(spoken(piece).encode()).hexdigest()[:10]
                 fn = os.path.join(cache_dir, key + '.npy')
                 if os.path.exists(fn): a = np.load(fn)
                 else:
@@ -83,9 +91,9 @@ def narrate(rows, cache_dir):
                 for w, wt in zip(ws, weights):
                     ws0 = t + d * acc / tot; acc += wt; words.append((w, ws0, t + d * acc / tot, ri))
                 out.append(a); t += d
-                gap = 0.55 if pi < len(pieces) - 1 else 0.2
+                gap = 0.55 if pi < len(pieces) - 1 else (0.42 if serious else 0.30)
                 out.append(np.zeros(int(gap * SR), np.float32)); t += gap
         spans.append((r0, t))
-        g = 0.22
+        g = 0.36 if serious else 0.24
         out.append(np.zeros(int(g * SR), np.float32)); t += g
     return np.concatenate(out), spans, words

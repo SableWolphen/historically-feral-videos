@@ -8,11 +8,11 @@ CAST = {
 ROWS = [
     dict(bg='speed:e4886c', chars=['nap:angry:fist'], shots='wc'),
     dict(bg='map:continent', labels=[('France', 540, 960), ('Paris', 560, 760)], pin=(560, 700)),
-    dict(bg='room:e8dcc8:floor:window', chars=['nap:shock:down'], props=[('scroll', 820, 1150, 1.0)]),
-    dict(bg='room:e8dcc8:floor:window', chars=['nap:smug:point'], props=[('tower', 880, 1500, 0.45, 0)]),
+    dict(bg='room:e8dcc8:floor:window', chars=['nap:shock:down'], props=[('ruler', 900, 1500, 1.05)]),
+    dict(bg='room:e8dcc8:floor:window', chars=['nap:smug:point'], props=[('ruler', 900, 1500, 1.05)]),
     dict(bg='room:b8a58a:floor:shelf', chars=['cart:grin:hold:pen', 'sol:laugh:down']),
     dict(bg='sky:day:grass:hills', chars=['sol:happy:cheer', 'nap:happy:wave'], bubble_char='sol'),
-    dict(bg='sky:day:grass:hills', chars=['guard:neutral:down', 'nap:tired:down', 'guard:neutral:down']),
+    dict(bg='sky:day:grass:hills', chars=['nap:tired:down', 'guard:neutral:down', 'guard:neutral:down'], lower=90),
     dict(bg='burst:gold', chars=['nap:smug:down']),
-    dict(bg='room:e8dcc8:floor:window', chars=['nap:angry:hold:phone'], shots='wc'),
+    dict(bg='room:e8dcc8:floor:window', chars=['nap:angry:hold:smartphone'], shots='wc'),
 ]

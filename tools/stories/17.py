@@ -1,7 +1,7 @@
 MOOD = 'warm'
 CAST = {
     'cub1': ('cheetah', dict(outfit='dress', oc='#3d7fd1', oc2='#f4f1ea', lashes=True, hairstyle='bun')),
-    'cub2': ('lion', dict(outfit='dress', oc='#3d7fd1', oc2='#f4f1ea', lashes=True, fur='#e0b06a', hairstyle='curly', hair='#7a4a2a')),
+    'cub2': ('lion', dict(outfit='dress', oc='#3d7fd1', oc2='#f4f1ea', lashes=True, fur='#e0b06a', hairstyle='curly', hair='#7a4a2a', mane=False)),
     'cub3': ('cheetah', dict(outfit='dress', oc='#3d7fd1', oc2='#f4f1ea', lashes=True, fur='#d9a858', hairstyle='long', hair='#2a2026')),
     'teacher': ('jackal', dict(outfit='dress', oc='#2f6e49', oc2='#f1b53a', lashes=True, fur='#c9a16a', hairstyle='bun', hair='#3e2f28')),
     'doc': ('elephant', dict(outfit='coat', oc='#f4f1ea', oc2='#3d7fd1', glasses=True, hairstyle=None)),

@@ -7,372 +7,310 @@ import sys, os, re, math, random, subprocess, importlib.util
 import numpy as np
 import cairo
 import soundfile as sf
-import draw as D
-import scene as S
-import voice as V
-import music as M
+from PIL import Image, ImageFilter
+import draw as D, rig as R, scene as S, maps as MP, animals as A, voice as V, music as M
 
 W, H, FPS = S.W, S.H, 30
-STOP = set('the a an and or but of to in on at for with from by as is are was were be been it its it\'s that this these those he she they them his her their you your we our i my so just then than there here into out up down over about all some what when who how not no yes do did does had has have'.split())
+STOP = set("the a an and or but of to in on at for with from by as is are was were be been it its it's that this these those he she they them his her their you your we our i my so just then than there here into out up down over about all some what when who how not no yes do did does had has have".split())
 
-# ---------------------------------------------------------------- script parsing
 def parse_script(path):
-    rows = []
-    meta = {}
+    rows, meta = [], {}
     for ln in open(path, encoding='utf-8'):
         m = re.match(r'- \*\*(\w[\w ]*):\*\* (.*)', ln.strip())
         if m: meta[m.group(1).lower()] = m.group(2)
-        if not ln.startswith('| ') or ln.startswith('| Time') or ln.startswith('|---'):
-            continue
-        cells = [c.strip() for c in ln.strip().strip('|').split(' | ')]
-        if len(cells) < 3: continue
-        onscreen, narr = cells[1], cells[2]
-        narr = narr.strip().strip('"').strip()
+        if not ln.startswith('| ') or ln.startswith('| Time') or ln.startswith('|---'): continue
+        c = [x.strip() for x in ln.strip().strip('|').split(' | ')]
+        if len(c) < 3: continue
         def grab(label):
-            mm = re.search(label + r':\s*\*\*"?(.+?)"?\*\*', onscreen)
-            return mm.group(1) if mm else None
-        rows.append(dict(narr=narr, tag=grab('Tag'), sfx=grab('SFX'), bubble=grab('Speech bubble'),
-                         big=grab('Big text'), question=grab('On screen'), see=onscreen))
+            mm = re.search(label + r':?\s*\*\*(.+?)\*\*', c[1])
+            if not mm: return None
+            v = mm.group(1); return v[1:-1] if v.startswith('"') and v.endswith('"') else v
+        rows.append(dict(narr=c[2].strip().strip('"').strip(), tag=grab('Tag'), sfx=grab('SFX'), bubble=grab('[Ss]peech bubble') or grab('bubble'), big=grab('Big text') or grab('Text'), question=grab('On screen'), see=c[1]))
     return meta, rows
 
 def load_story(path):
-    spec_ = importlib.util.spec_from_file_location('story', path)
-    mod = importlib.util.module_from_spec(spec_); spec_.loader.exec_module(mod)
-    return mod
+    sp = importlib.util.spec_from_file_location('story', path); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m
 
-# ---------------------------------------------------------------- cast
-def make_cast(castdef):
-    cast = {}
-    for cid, (sp, kw) in castdef.items():
-        kw = dict(kw)
-        sover = {k: kw.pop(k) for k in list(kw) if k in ('fur', 'light', 'hair', 'eye', 'nose', 'hairstyle', 'cheekc', 'snoutc', 'mustc', 'earcolor', 'lashes', 'scar', 'maskc', 'face', 'tailc', 'ears', 'snout', 'pawc', 'beakc', 'browc')}
-        cast[cid] = (D.spec(sp, **sover), kw)
-    return cast
+SPEC = ('mane', 'fur', 'light', 'hair', 'eye', 'nose', 'hairstyle', 'cheekc', 'snoutc', 'mustc', 'beardc', 'earcolor', 'lashes', 'scar', 'maskc', 'face', 'tailc', 'ears', 'snout', 'pawc', 'beakc', 'browc')
+def make_cast(cd):
+    out = {}
+    for cid, (sp, kw) in cd.items():
+        kw = dict(kw); so = {k: kw.pop(k) for k in list(kw) if k in SPEC}; s = D.spec(sp, **so)
+        if 'hairstyle' in so and so['hairstyle'] is None: s['hairstyle'] = None
+        out[cid] = (s, dict(outfit_=kw.get('outfit', 'tunic'), oc=kw.get('oc'), oc2=kw.get('oc2'), hatk=kw.get('hat'), hc=kw.get('hc'), glasses=kw.get('glasses', False), acc=kw.get('acc', ()), hold=kw.get('hold')))
+    return out
 
 def parse_char(tok):
-    p = tok.split(':')
-    d = dict(id=p[0], expr=p[1] if len(p) > 1 and p[1] else 'neutral', pose=p[2] if len(p) > 2 and p[2] else 'down',
-             hold=p[3] if len(p) > 3 and p[3] else None, face=p[4] if len(p) > 4 and p[4] else None)
-    return d
+    p = tok.split(':') + [''] * 5
+    return dict(id=p[0], expr=p[1] or 'neutral', pose=p[2] or 'down', hold=p[3] or None, face=p[4] or None)
 
-# ---------------------------------------------------------------- backgrounds
-def draw_bg(ctx, row, t, mood_default):
-    bg = row.get('bg', 'sky:day:grass')
-    parts = bg.split(':')
-    kind = parts[0]
-    mood = row.get('mood') or (parts[1] if kind == 'sky' and len(parts) > 1 else mood_default)
+# ------------------------------------------------------------------ backgrounds
+STILL = ('sky', 'room', 'plain')
+def draw_bg(ctx, row, t, layer='all'):
+    parts = row.get('bg', 'sky:day:grass').split(':'); kind = parts[0]
     if kind == 'sky':
-        top, bot = S.SKY.get(mood, S.SKY['day'])
-        S.grad(ctx, top, bot, 0, H * 0.7)
-        layers = parts[2:]
-        gy = H * 0.64
-        if mood == 'night': S.stars(ctx)
-        if 'moon' in layers: S.prop(ctx, 'moon', 800, 330, 0.9)
-        if 'sun' in layers: S.prop(ctx, 'sun', 820, 360, 1.0)
-        if mood in ('day', 'sunset', 'dusk', 'snow') and 'noclouds' not in layers:
-            S.clouds(ctx, t, seed=len(bg), tint='#ffffff' if mood != 'sunset' else '#f8d0b0', y1=600)
-        if 'snowmountains' in layers: S.mountains(ctx, gy, '#9aa8b8', snowcap=True)
-        if 'mountains' in layers: S.mountains(ctx, gy, '#7e9a7a' if mood == 'day' else '#5a5070')
-        if 'volcano' in layers: S.mountains(ctx, gy, '#7a7088', volcano=True)
-        if 'volcanosmoke' in layers: S.mountains(ctx, gy, '#6a6070', volcano=True, smoke=1.0)
-        if 'hills' in layers: S.hills(ctx, gy, '#9cc98a' if mood == 'day' else '#5a7060')
+        mood = parts[1]; L = parts[2:]; gy = H * .64; m = S.moody(mood)
+        a, b, c = S.SKY.get(mood, S.SKY['day']); S.grad(ctx, a, c, 0, gy, b)
+        if mood == 'night': S.stars(ctx, t=t)
+        if 'moon' in L: S.prop(ctx, 'moon', 800, 420, .9)
+        if 'sun' in L: S.prop(ctx, 'sun', 830, 420, 1.0)
+        if 'noclouds' not in L: S.clouds(ctx, t, seed=len(row['bg']), tint={'day': '#ffffff', 'sunset': '#fbdcbc', 'night': '#4a4478', 'dusk': '#c88a90', 'storm': '#8a92a2', 'snow': '#f4f8fc', 'red': '#7a3038', 'gold': '#fff'}[mood])
+        if 'snowmountains' in L: S.mountains(ctx, gy, m('#8a9cb8'), snowcap=True)
+        if 'mountains' in L: S.mountains(ctx, gy, m('#b08468' if 'sand' in L else '#7e9a7a'), big=.8)
+        if 'volcano' in L or 'volcanosmoke' in L: S.mountains(ctx, gy, m('#7c6470'), volcano=True, smoke=1.0 if 'volcanosmoke' in L else 0, t=t)
+        if 'hills' in L: S.hills(ctx, gy + 8, m('#dcb87c' if 'sand' in L else '#e8eef4' if 'snow' in L else '#8fb070'))
         for st in ('euro', 'roman', 'asia', 'modern'):
-            if st in layers: S.buildings(ctx, gy + 10, st, seed=len(bg), mood=mood)
-        ground = next((g for g in ('grass', 'sand', 'snow', 'sea', 'street', 'mud', 'ice', 'floor') if g in layers), 'grass')
-        S.ground(ctx, ground, gy, mood)
-        if 'trees' in layers: S.trees(ctx, gy + 30, 'round', mood=mood)
-        if 'pines' in layers: S.trees(ctx, gy + 30, 'pine', mood=mood)
-        if 'palms' in layers: S.trees(ctx, gy + 30, 'palm', mood=mood)
-        if 'jungle' in layers:
-            S.trees(ctx, gy + 30, 'jungle', n=9, mood=mood)
+            if st in L: S.buildings(ctx, gy + 6, st, seed=len(row['bg']), mood=mood)
+        for k, tr in (('pines', 'pine'), ('palms', 'palm'), ('trees', 'round'), ('jungle', 'jungle')):
+            if k in L: S.trees(ctx, gy + 14, tr, n=7 if k == 'jungle' else 6 if k == 'pines' else 4, mood=mood)
+        g = next((g for g in ('grass', 'sand', 'snow', 'sea', 'street', 'mud', 'ice', 'floor', 'stage', 'cloudsea', 'soil') if g in L), 'grass'); S.ground(ctx, g, gy, mood, t)
+        if 'jungle' in L:
+            for k in range(9):
+                x = k * 140 - 20; S.cel(ctx, R.P(('M', x - 110, gy + 70), *R.jag([(x - 110, gy + 70), (x - 96, gy - 40), (x - 50, gy + 14), (x - 12, gy - 90), (x + 26, gy + 14), (x + 86, gy - 50), (x + 110, gy + 70)], 10), ('Z',)), m(('#5f8f4a', '#4c7c48')[k % 2]), lw=6)
     elif kind == 'room':
-        wall = '#' + parts[1] if len(parts) > 1 and parts[1] else '#c9a27a'
-        floor = parts[2] if len(parts) > 2 and parts[2] else 'floor'
-        feats = parts[3].split(',') if len(parts) > 3 and parts[3] else ()
-        S.interior(ctx, wall, floor, row.get('mood', 'day'), feats)
-    elif kind == 'map':
-        S.map_bg(ctx, labels=row.get('labels', ()), pin=row.get('pin'), route=row.get('route'), t=t,
-                 shape=parts[1] if len(parts) > 1 else 'coast', seed=len(row.get('labels', ())) + 1)
+        S.interior(ctx, '#' + (parts[1] or 'c9a27a'), parts[2] if len(parts) > 2 and parts[2] else 'floor', row.get('mood', 'day'), parts[3].split(',') if len(parts) > 3 and parts[3] else (), t)
     elif kind == 'burst':
-        c = parts[1] if len(parts) > 1 else 'gold'
-        pal = {'gold': ('#f9cd69', '#f1b53a'), 'red': ('#d9534f', '#b8323a'), 'blue': ('#8bc8e4', '#5aa0cc'), 'night': ('#3d3650', '#2a2638'), 'sunset': ('#f5c08a', '#e4886c'), 'green': ('#a8d8a0', '#7fbf6a')}[c]
-        S.sunburst(ctx, *pal, rot=t * 0.05)
-    elif kind == 'plain':
-        S.grad(ctx, '#' + parts[1], '#' + (parts[2] if len(parts) > 2 else parts[1]))
+        pal = {'gold': ('#ffd75e', '#f6bc3c'), 'red': ('#e0605a', '#c8443f'), 'blue': ('#9ad4ea', '#6fb8d8'), 'night': ('#4a4478', '#38325f'), 'sunset': ('#f7c08a', '#ec9670'), 'green': ('#aeddA4', '#86c480')}[parts[1] if len(parts) > 1 else 'gold']
+        S.sunburst(ctx, *pal, rot=t * .10)
+    elif kind == 'plain': S.grad(ctx, '#' + parts[1], '#' + (parts[2] if len(parts) > 2 else parts[1]))
     elif kind == 'speed':
-        c = parts[1] if len(parts) > 1 else 'e4886c'
-        ctx.set_source_rgb(*D.hexc('#' + c)); ctx.paint()
-        rnd = random.Random(4)
-        for i in range(40):
-            a = rnd.uniform(0, 2 * math.pi)
-            ctx.move_to(W / 2 + math.cos(a) * 380, H * 0.45 + math.sin(a) * 380)
-            ctx.line_to(W / 2 + math.cos(a) * 1600, H * 0.45 + math.sin(a) * 1600)
-            ctx.set_source_rgba(1, 1, 1, 0.35); ctx.set_line_width(rnd.uniform(6, 18)); ctx.stroke()
+        c = '#' + (parts[1] if len(parts) > 1 else 'e4886c'); ctx.set_source_rgb(*D.hexc(c)); ctx.paint(); rnd = random.Random(int(t * 10)); 
+        for i in range(34):
+            a = rnd.uniform(0, 2 * math.pi); r = rnd.uniform(420, 640); w = rnd.uniform(.012, .035)
+            ctx.move_to(W / 2 + math.cos(a) * r, H * .45 + math.sin(a) * r)
+            for q in (-w, w): ctx.line_to(W / 2 + math.cos(a + q) * 2200, H * .45 + math.sin(a + q) * 2200)
+            ctx.close_path(); ctx.set_source_rgba(1, 1, 1, .42); ctx.fill()
 
-def draw_props(ctx, row, t, front=False):
+BOB = ('ship', 'junk', 'lifeboat', 'raft', 'boat')
+def draw_props(ctx, cast, row, t, front):
     for pr in row.get('props', ()):
-        kind, x, y, s = pr[0], pr[1], pr[2], pr[3] if len(pr) > 3 else 1.0
-        opt = pr[4] if len(pr) > 4 else None
-        isfront = len(pr) > 5 and pr[5]
-        if bool(isfront) != front: continue
+        kind, x, y, s = pr[0], pr[1], pr[2], pr[3] if len(pr) > 3 else 1.0; opt = pr[4] if len(pr) > 4 else None
+        if bool(len(pr) > 5 and pr[5]) != front: continue
+        if kind in BOB: y += math.sin(t * 1.5 + x) * 10
+        if kind in ('car', 'train', 'sled') and row.get('drive'): x += t * row['drive']
+        if kind in ('painting', 'paper', 'scroll', 'medal') and y < 900 and not front:   # pictured in a little cloud
+            y = max(y, 560); bp = [(x + 230 * s * (1 if i % 2 == 0 else .84) * math.cos(i * math.pi / 14 + t * .1), y - 90 * s + 230 * s * (1 if i % 2 == 0 else .84) * math.sin(i * math.pi / 14 + t * .1)) for i in range(29)]
+            S.flat(ctx, R.P(('M', *bp[0]), *R.jag(bp, 4), ('Z',)), '#fff6dc', lw=7)
         S.prop(ctx, kind, x, y, s, t, opt=opt)
     if not front:
         for q in row.get('quads', ()):
-            kind, x, y, s, c = q[:5]; flip = len(q) > 5 and q[5]
-            ctx.save(); ctx.translate(x, y); ctx.scale(-s if flip else s, s)
-            D.draw_quadruped(ctx, kind, c, blink=False)
+            kind, x, y, s, c = q[:5]; o = q[5] if len(q) > 5 else {}
+            ctx.save(); ctx.translate(x + t * o.get('drive', 0), y); ctx.scale(-s if o.get('flip') else s, s); rd = o.get('rider')
+            if rd:
+                ch = parse_char(rd); sp, kw = cast[ch['id']]; g = math.sin(t * o.get('gait', 0) * 2) * 9
+                ctx.save(); ctx.rectangle(-900, -1400, 1800, 1400 - 10 + g); ctx.clip(); ctx.translate(-6, -330 + g); ctx.scale(.62, .62); R.character(ctx, sp, t=t, **{**kw, 'expr': ch['expr'], 'pose': ch['pose'], 'hold': ch['hold'] or kw['hold']}, lean=.07); ctx.restore()
+            A.quadruped(ctx, kind, c, t, o.get('gait', 0), o.get('tack'))
+            if rd:
+                g = math.sin(t * o.get('gait', 0) * 2) * 9; pc = '#6a4a38'
+                R.limb(ctx, ((-6, -70 + g), (52, 10 + g), (26, 118 + g)), 86, pc, w2=60); R.cel(ctx, R.P(('M', -6, 100 + g), ('L', 56, 100 + g), ('L', 60, 140 + g), ('C', 100, 146 + g, 110, 176 + g, 96, 180 + g), ('L', -8, 180 + g), ('Z',)), '#3a2a2a', lw=7)
             ctx.restore()
         for b in row.get('birds', ()):
-            kind, x, y, s = b[:4]; flip = len(b) > 4 and b[4]
-            ctx.save(); ctx.translate(x, y); ctx.scale(-s if flip else s, s)
-            D.draw_bird(ctx, kind); ctx.restore()
+            kind, x, y, s = b[:4]; o = b[4] if len(b) > 4 and isinstance(b[4], dict) else dict(flip=bool(len(b) > 4 and b[4]))
+            fly = o.get('fly', kind in ('pigeon', 'eagle') and row.get('bg', '').startswith('sky') and y < 1000)
+            if fly: x += math.sin(t * .9) * 40; y += math.sin(t * 1.7) * 30
+            ctx.save(); ctx.translate(x, y); ctx.scale(-s if o.get('flip') else s, s); A.bird(ctx, kind, t, fly, o.get('ex', 'neutral'), o.get('medal', False)); ctx.restore()
 
 def draw_fx(ctx, row, t):
     for f in row.get('fx', ()):
-        if f == 'snow': S.prop(ctx, 'snowfall', 0, 0, 1, t)
-        elif f == 'rain': S.prop(ctx, 'rain', 0, 0, 1, t)
-        elif f == 'stink': S.prop(ctx, 'stink', 560, 900, 1.2, t)
-        elif f == 'notes': S.prop(ctx, 'notes', 560, 700, 1.2, t)
-        elif f == 'sparkles': S.prop(ctx, 'sparkles', 540, 800, 1.3, t)
-        elif f == 'fire': S.prop(ctx, 'fire', 540, 1250, 2.0, t)
-        elif f == 'dark':
-            ctx.set_source_rgba(0.08, 0.06, 0.16, 0.42); ctx.paint()
-        elif f == 'red':
-            ctx.set_source_rgba(0.9, 0.2, 0.1, 0.18); ctx.paint()
-        elif f == 'sepia':
-            ctx.set_source_rgba(0.85, 0.65, 0.4, 0.22); ctx.paint()
+        if f in ('snow', 'rain'): S.prop(ctx, 'snowfall' if f == 'snow' else 'rain', 0, 0, 1, t + 3)
+        elif f == 'stink': S.prop(ctx, 'stink', 560, 760, 1.25, t)
+        elif f == 'sparkles': S.prop(ctx, 'sparkles', 540, 800, 2.0, t)
+        elif f == 'dark': ctx.set_source_rgba(.08, .05, .22, .34); ctx.paint()
+        elif f == 'red': ctx.set_source_rgba(.95, .25, .1, .10 + .05 * math.sin(t * 5)); ctx.paint()
+        elif f == 'sepia': ctx.set_source_rgba(.85, .65, .4, .22); ctx.paint()
         elif f == 'flash':
-            a = max(0, 1 - t * 2.5)
-            ctx.set_source_rgba(1, 1, 0.9, a * 0.85); ctx.paint()
+            a = max(0, 1 - (t % 2.4) * 3) * (1 if t < 2.4 else .55); ctx.set_source_rgba(1, 1, .92, a * .85); ctx.paint()
 
-# ---------------------------------------------------------------- characters
-def layout(nchars, shot):
-    if shot == 'c':
-        return [(W * 0.44, H * 0.53, 1.9)]
-    if shot == 'x':
-        return [(W * 0.56, H * 0.53, 1.9)]
-    if shot == 't':
-        return [(W * 0.3, H * 0.5, 1.45), (W * 0.74, H * 0.5, 1.45)]
-    if nchars <= 1: return [(W * 0.5, H * 0.5, 1.4)]
-    if nchars == 2: return [(W * 0.29, H * 0.52, 1.12), (W * 0.73, H * 0.52, 1.12)]
-    if nchars == 3: return [(W * 0.19, H * 0.55, 0.9), (W * 0.5, H * 0.53, 0.9), (W * 0.81, H * 0.55, 0.9)]
-    xs = np.linspace(0.13, 0.87, nchars)
-    return [(W * x, H * (0.57 if i % 2 else 0.55), 0.74) for i, x in enumerate(xs)]
+# ------------------------------------------------------------------ staging, like videos 01 to 05: waist up, big in frame
+def layout(n, shot):
+    if shot == 'c': return [(W * .45, 1330, 1.34, 1)]
+    if shot == 'x': return [(W * .55, 1330, 1.34, -1)]
+    if shot == 't': return [(W * .22, 1290, .98, 1), (W * .78, 1290, .98, -1)]
+    if n <= 1: return [(W * .47, 1240, 1.0, 1)]
+    if n == 2: return [(W * .25, 1230, .84, 1), (W * .76, 1230, .84, -1)]
+    if n == 3: return [(W * .47, 1330, .90, 1), (W * .15, 1090, .74, 1), (W * .87, 1090, .74, -1)]
+    return [(W * .27, 1330, .80, 1), (W * .74, 1330, .80, -1), (W * .10, 1080, .66, 1), (W * .90, 1080, .66, -1)]
 
-def draw_chars(ctx, cast, chars, shot, blink, t, sil=False, lower=0):
-    if shot == 'p' or not chars: return []
-    if shot == 'c': sel = [chars[0]]
-    elif shot == 'x': sel = [chars[1] if len(chars) > 1 else chars[0]]
-    elif shot == 't': sel = chars[:2]
-    else: sel = chars
-    pos = layout(len(sel), shot)
-    if lower: pos = [(x, y + lower, s) for (x, y, s) in pos]
-    heads = []
-    for i, (c, (x, y, s)) in enumerate(zip(sel, pos)):
-        sp, kw = cast[c['id']]
-        face = c['face']
-        flip = (face == 'L') if face else (x > W * 0.55 and shot != 'c')
-        if shot == 'x' and not face: flip = True
-        if shot == 'c' and not face: flip = False
-        ctx.save(); ctx.translate(x, y); ctx.scale(-s if flip else s, s)
-        b = 0.5 + 0.5 * math.sin(t * 2.2 + i)
-        kw2 = dict(kw); kw2['expr'] = c['expr']; kw2['pose'] = c['pose']
-        if c['hold']: kw2['hold'] = c['hold']
-        if sil:
-            # silhouette for 'shadow' rows
-            pass
-        D.draw_character(ctx, sp, blink=blink, breathe=b, **kw2)
-        ctx.restore()
-        heads.append((x + (90 if not flip else -90) * s, y - 260 * s, s, flip))
+LIGHT = {'day': ('#fff2c0', .22, '#3a3a8a', .20), 'sunset': ('#ffb060', .36, '#6a2050', .30), 'night': ('#9ab4ff', .26, '#141040', .46), 'dusk': ('#ffa070', .30, '#2a1a5a', .38), 'storm': ('#c8dcf0', .16, '#1a2440', .36), 'snow': ('#f0f8ff', .24, '#4a6a9a', .24), 'gold': ('#fff0a0', .34, '#a04010', .22), 'red': ('#ffa070', .3, '#4a0a20', .34)}
+def mood_of(row, default='day'):
+    p = row.get('bg', '').split(':')
+    if row.get('mood'): return row['mood']
+    return p[1] if p[0] == 'sky' and p[1] in LIGHT else {'gold': 'gold', 'night': 'night', 'sunset': 'sunset'}.get(p[1] if len(p) > 1 else '', 'day') if p[0] == 'burst' else 'day'
+def light_chars(ctx, g, mood):
+    a, ka, b, kb = LIGHT.get(mood, LIGHT['day'])
+    L = cairo.LinearGradient(W, H * .22, W * .1, H * 1.0); L.add_color_stop_rgba(0, *D.hexc(a), ka); L.add_color_stop_rgba(.45, *D.hexc(a), 0); L.add_color_stop_rgba(.55, *D.hexc(b), 0); L.add_color_stop_rgba(1, *D.hexc(b), kb)
+    ctx.save(); ctx.push_group(); ctx.set_source(g); ctx.paint(); ctx.set_operator(cairo.OPERATOR_IN); ctx.set_source(L); ctx.paint(); ctx.pop_group_to_source(); ctx.paint(); ctx.restore()
+
+_ov = {}
+def overlay(mood):
+    """Finishing layer: window light, vignette and printed comic dots in the corners."""
+    if mood in _ov: return _ov[mood]
+    a, ka, b, kb = LIGHT.get(mood, LIGHT['day'])
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s)
+    g = cairo.RadialGradient(W * .5, H * .45, H * .30, W * .5, H * .48, H * .66); g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(1, *D.hexc(b), min(.6, kb * 1.3)); c.set_source(g); c.paint()
+    st = 19
+    for iy in range(0, H // st + 2):
+        for ix in range(0, W // st + 2):
+            x, y = ix * st + (st / 2 if iy % 2 else 0), iy * st; d = math.hypot((x - W / 2) / (W * .62), (y - H * .46) / (H * .60)); r = (d - .86) * 17
+            if r > .8: c.arc(x, y, min(r, 8.2), 0, 7); c.set_source_rgba(*D.hexc(b), .26); c.fill()
+    s.flush(); _ov[mood] = s; return s
+
+_sh = {}
+def shafts(mood):
+    """Soft light coming in from the top right, painted behind the characters."""
+    if mood in _sh: return _sh[mood]
+    a, ka, b, kb = LIGHT.get(mood, LIGHT['day']); q = 6
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W // q, H // q); c = cairo.Context(s); c.scale(1 / q, 1 / q)
+    g = cairo.LinearGradient(W * .95, 0, W * .35, H * .66); g.add_color_stop_rgba(0, *D.hexc(a), min(.75, ka * (1.0 if mood in ('night', 'storm', 'dusk') else 1.8))); g.add_color_stop_rgba(1, *D.hexc(a), 0)
+    for x0, w0 in ((560, 150), (800, 90), (960, 230)): c.move_to(x0, -20); c.line_to(x0 + w0, -20); c.line_to(x0 + w0 * 1.9 - 860, H * .78); c.line_to(x0 - 900, H * .78); c.close_path(); c.set_source(g); c.fill()
+    s.flush(); im = Image.frombuffer('RGBA', (s.get_width(), s.get_height()), bytes(s.get_data()), 'raw', 'RGBA', 0, 1).filter(ImageFilter.GaussianBlur(2.6)); s = cairo.ImageSurface.create_for_data(bytearray(im.tobytes()), cairo.FORMAT_ARGB32, im.width, im.height); _sh[mood] = s; return s
+
+def motes(ctx, mood, t):
+    rnd = random.Random(12); c = {'night': '#ffe890', 'sunset': '#ffd890', 'dusk': '#ffc890', 'gold': '#ffffff', 'red': '#ff9050'}.get(mood, '#ffffff')
+    for i in range(16):
+        x = (rnd.uniform(0, W) + math.sin(t * .5 + i) * 60 + t * 9) % W; y = (rnd.uniform(0, H) - t * rnd.uniform(14, 40)) % H; r = rnd.uniform(3, 7); a = .35 + .35 * math.sin(t * 1.6 + i * 2)
+        ctx.set_source_rgba(*D.hexc(c), max(0, a) * .25); ctx.arc(x, y, r * 2.6, 0, 7); ctx.fill(); ctx.set_source_rgba(*D.hexc(c), max(0, a)); ctx.arc(x, y, r, 0, 7); ctx.fill()
+
+def ease(x): x = max(0, min(1, x)); return 1 - (1 - x) ** 3
+def draw_chars(ctx, cast, chars, shot, t, tshot, enter, low):
+    if shot in 'pq' or not chars: return []
+    sel = [chars[0]] if shot == 'c' else [chars[min(1, len(chars) - 1)]] if shot == 'x' else chars[:2] if shot == 't' else chars[:4]
+    pos = layout(len(sel), shot); heads = [None] * len(sel); order = list(range(len(sel)))
+    if len(sel) >= 3: order = order[2:] + order[:2] if len(sel) == 4 else [1, 2, 0]
+    for i in order:
+        c = sel[i]; x, y, s, f = pos[i]; sp, kw = cast[c['id']]
+        if c['face']: f = -1 if c['face'] == 'L' else 1
+        y += low
+        if enter:
+            e = ease((tshot - i * .07) / .38); y += (1 - e) * 420; x += (1 - e) * (-160 if x < W / 2 else 160)
+        kw = dict(kw); kw['hold'] = c['hold'] or (kw['hold'] if c['pose'] == 'hold' else None)
+        seed = sum(map(ord, c['id'])) % 13 + i; bl = (t + seed * .77) % 3.3; blink = 1.0 if bl < .11 else 0
+        look = (math.sin(t * .7 + seed) * .5, math.sin(t * .5 + seed) * .25)
+        ctx.save(); ctx.translate(x, y); ctx.scale(f * s, s); R.character(ctx, sp, t=t, blink=blink, look=look, seed=seed, expr=c['expr'], pose=c['pose'], **kw); ctx.restore()
+        heads[i] = (x + 90 * s * f, y - 470 * s, s, f, c['id'])
     return heads
 
-# ---------------------------------------------------------------- captions
+# ------------------------------------------------------------------ captions
 def chunk_words(words):
-    chunks = []; cur = []
-    for w in words:
-        cur.append(w)
-        end = re.search(r'[.,!?;:]$', w[0]) is not None
-        if len(cur) >= 4 or (end and len(cur) >= 1) or (len(cur) >= 3 and len(w[0]) > 7):
-            chunks.append(cur); cur = []
-    if cur: chunks.append(cur)
+    ch, cur = [], []
+    for i, w in enumerate(words):
+        cur.append(w); end = re.search(r'[.,!?;:]["\']?$', w[0]); L = sum(len(x[0]) for x in cur); nxt = len(words[i + 1][0]) if i + 1 < len(words) else 0
+        if end or len(cur) >= 4 or L + nxt > 19 or (i + 1 < len(words) and words[i + 1][3] != w[3]): ch.append(cur); cur = []
+    if cur: ch.append(cur)
     out = []
-    for ch in chunks:
-        txt = [w[0] for w in ch]
-        cand = [(i, re.sub(r'[^\w\'-]', '', x)) for i, x in enumerate(txt)]
-        score = []
-        for i, x in cand:
-            sc = len(x)
-            if x.lower() in STOP: sc -= 10
-            if re.search(r'\d', x): sc += 6
-            if x[:1].isupper() and i > 0: sc += 3
-            score.append((sc, i))
-        key = max(score)[1] if score and max(score)[0] >= 4 else -1
-        out.append((txt, key, ch[0][1], ch[-1][2]))
-    # extend each chunk to the next one's start so captions don't flicker
-    res = []
-    for i, (txt, key, a, b) in enumerate(out):
-        nb = out[i + 1][2] if i + 1 < len(out) else b + 0.6
-        res.append((txt, key, a, min(nb, b + 0.7)))
-    return res
+    for c in ch:
+        sc = []
+        for i, w in enumerate(c):
+            x = re.sub(r"[^\w'-]", '', w[0]); v = len(x) - (10 if x.lower() in STOP else 0) + (6 if re.search(r'\d', x) else 0) + (3 if x[:1].isupper() and i else 0); sc.append((v, i))
+        out.append(([w[0] for w in c], max(sc)[1] if max(sc)[0] >= 3 else -1, c[0][1], c[-1][2]))
+    return [(a, k, s, min(out[i + 1][2] if i + 1 < len(out) else e + .6, e + .7)) for i, (a, k, s, e) in enumerate(out)]
 
-def pop(t, dur=0.22):
+def pop(t, d=.26):
     if t < 0: return 0
-    if t > dur: return 1
-    x = t / dur
-    return 1 + 0.25 * math.sin(x * math.pi) - (1 - x) * 1.0 * (1 - x)
+    if t > d: return 1
+    x = t / d; return (1 - (1 - x) ** 3) * (1 + .22 * math.sin(x * math.pi))
 
-# ---------------------------------------------------------------- main render
-def build_timeline(story, rows, spans, total):
-    shots = []
+def timeline(story, rows, spans, total):
+    out = []
     for ri, (row, (a, b)) in enumerate(zip(story.ROWS, spans)):
-        b2 = spans[ri + 1][0] if ri + 1 < len(spans) else total
-        d = b2 - a
-        chars = [parse_char(x) for x in row.get('chars', ())]
-        pat = row.get('shots')
-        if not pat:
-            n = max(1, round(d / 3.3))
-            if row.get('bg', '').startswith(('map', 'burst')) and not chars: pat = 'p' * n
-            elif not chars: pat = 'p' * n
-            elif len(chars) == 1: pat = ('wc' * 4)[:n]
-            else: pat = ('wcxt' * 3)[:n]
-        n = len(pat)
-        for k, sh in enumerate(pat):
-            s0 = a + d * k / n; s1 = a + d * (k + 1) / n
-            if ri == 0 and k == 0: s0 = 0
-            shots.append(dict(row=ri, kind=sh, t0=s0, t1=s1, chars=chars, idx=k))
-    return shots
+        a = 0 if ri == 0 else a - .1; b2 = spans[ri + 1][0] - .1 if ri + 1 < len(spans) else total; d = b2 - a
+        ch = [parse_char(x) for x in row.get('chars', ())]; n = max(1, round(d / 3.4)); pat = row.get('shots')
+        if not pat: pat = 'p' * n if not ch else ('wcwc' * 3)[:n] if len(ch) == 1 else ('wcxwt' * 3)[:n] if len(ch) == 2 else ('wcwx' * 3)[:n]
+        while len(pat) > 1 and d / len(pat) < 1.7: pat = pat[:-1]
+        if row.get('bg', '').startswith('map'): pat = pat if ch else 'p'
+        for k, sh in enumerate(pat): out.append(dict(row=ri, kind=sh, t0=a + d * k / len(pat), t1=a + d * (k + 1) / len(pat), chars=ch, idx=k, first=k == 0))
+    rnd = random.Random(7)
+    for s in out: s['cam'] = rnd.choice(['in', 'in', 'out', 'l', 'r'] if s['kind'] in 'wpt' else ['in', 'in', 'out'])
+    return out
 
-def camera_for(shot, rnd):
-    kind = shot['kind']
-    mode = rnd.choice(['in', 'in', 'out', 'panl', 'panr'])
-    if kind in ('c', 'x'): mode = rnd.choice(['in', 'in', 'out'])
-    return mode
-
-def apply_camera(ctx, mode, u, focus=(W / 2, H * 0.45)):
-    fx, fy = focus
-    if mode == 'in': z = 1.0 + 0.07 * u; cx, cy = W / 2 + (fx - W / 2) * 0.3 * u, H / 2 + (fy - H / 2) * 0.3 * u
-    elif mode == 'out': z = 1.08 - 0.07 * u; cx, cy = W / 2, H / 2
-    elif mode == 'panl': z = 1.1; cx, cy = W / 2 + 40 - 80 * u, H / 2
-    elif mode == 'panr': z = 1.1; cx, cy = W / 2 - 40 + 80 * u, H / 2
-    else: z = 1.0; cx, cy = W / 2, H / 2
-    ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-cx, -cy)
+def camera(ctx, mode, u, k=1.0, focus=None):
+    z = {'in': 1.02 + .07 * u * k, 'out': 1.09 - .06 * u * k}.get(mode, 1.07); dx = {'l': 34 - 68 * u, 'r': -34 + 68 * u}.get(mode, 0) * k
+    ctx.translate(W / 2 + dx, H * .48); ctx.scale(z, z); ctx.translate(-W / 2, -H * .48)
 
 def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
-    meta, rows = parse_script(script_md)
-    story = load_story(story_py)
+    meta, rows = parse_script(script_md); story = load_story(story_py); num = os.path.basename(story_py)[:2]
     assert len(story.ROWS) == len(rows), (len(story.ROWS), len(rows))
-    cast = make_cast(story.CAST)
-    os.makedirs(workdir, exist_ok=True)
-    audio, spans, words = V.narrate([r['narr'] for r in rows], os.path.join(workdir, 'tts'))
-    end_hold = 2.6
-    total = len(audio) / V.SR + end_hold
-    if total < 62:
-        end_hold += 62 - total; total = 62
-    audio = np.concatenate([audio, np.zeros(int(end_hold * V.SR), np.float32)])
-    total = len(audio) / V.SR
-    mus = M.make(getattr(story, 'MOOD', 'playful'), total, seed=len(meta.get('title', '')))
-    # quieter music under the last line
-    if len(spans) > 1:
-        a0 = int(spans[-1][0] * V.SR); a1 = int(spans[-1][1] * V.SR)
-        env = np.ones(len(mus), np.float32); env[a0:a1] = 0.45
-        mus = mus * env
-    if len(mus) < len(audio): mus = np.concatenate([mus, np.zeros(len(audio) - len(mus), np.float32)])
-    mix = audio * 0.92 + mus[:len(audio)]
-    mix = mix / max(1.0, np.abs(mix).max() / 0.97)
-    wav = os.path.join(workdir, 'mix.wav'); sf.write(wav, mix, V.SR)
-    shots = build_timeline(story, rows, spans, total)
-    caps = chunk_words(words)
-    rnd = random.Random(7)
-    for sh in shots: sh['cam'] = camera_for(sh, rnd)
-    nframes = int(total * FPS)
-    if preview:
-        frames = set(int(((sh['t0'] + sh['t1']) / 2) * FPS) for sh in shots)
-    cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-           '-i', wav, '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k',
-           '-shortest', '-movflags', '+faststart', out_mp4]
-    proc = None if preview else subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
-    cache = {}
-    def layer(sh, blink):
-        key = (id(sh), blink)
-        if key in cache: return cache[key]
-        for k in [k for k in cache if k[0] != id(sh)]: del cache[k]
-        row = story.ROWS[sh['row']]
-        bg = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(bg)
-        if sh['kind'] in ('c', 'x', 't'):
-            # zoomed background behind close shots
-            c.save(); c.translate(W / 2, H * 0.4); c.scale(1.35, 1.35); c.translate(-W / 2, -H * 0.4)
-            draw_bg(c, row, 0.0, getattr(story, 'MOOD_BG', 'day'))
-            c.restore()
-        else:
-            draw_bg(c, row, 0.0, 'day')
-            draw_props(c, row, 0.0)
-        heads = draw_chars(c, cast, sh['chars'], sh['kind'], blink, 0.0, lower=row.get('lower', 260 if rows[sh['row']]['big'] else 0))
-        if sh['kind'] not in ('c', 'x', 't'):
-            draw_props(c, row, 0.0, front=True)
-        cache[key] = (bg, heads)
-        return cache[key]
-    shot_i = 0
-    out_preview = []
+    cast = make_cast(story.CAST); os.makedirs(workdir, exist_ok=True); mood = getattr(story, 'MOOD', 'playful')
+    audio, spans, words = V.narrate([r['narr'] for r in rows], os.path.join(workdir, 'tts'), serious=mood == 'serious')
+    hold = max(2.8, 62.5 - len(audio) / V.SR); audio = np.concatenate([audio, np.zeros(int(hold * V.SR), np.float32)]); total = len(audio) / V.SR
+    shots = timeline(story, rows, spans, total); caps = chunk_words(words); nframes = int(total * FPS)
+    gmaps = {ri: MP.GeoMap(v) for ri, v in MP.MAPS.get(num, {}).items() if rows and story.ROWS[ri].get('bg', '').startswith('map')}
+    wav = os.path.join(workdir, 'mix.wav'); proc = None
+    if not preview:
+        cues = [(s['t0'], 'whoosh' if s['first'] else 'tick') for s in shots[1:]] + [(max(.05, spans[i][0] + .12), 'pop') for i, r in enumerate(rows) if r['tag'] or r['sfx'] or r['big'] or r['bubble']]
+        M.mixdown(audio, mood, total, cues, spans, wav, seed=int(num) if num.isdigit() else 0)
+        proc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', wav, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out_mp4 + '.part.mp4'], stdin=subprocess.PIPE)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cache = [None, None]; out = []; si = 0
+    want = {int((s['t0'] + min(1.3, (s['t1'] - s['t0']) * .6)) * FPS) for s in shots}
     for fi in range(nframes):
         t = fi / FPS
-        while shot_i + 1 < len(shots) and t >= shots[shot_i + 1]['t0']: shot_i += 1
-        sh = shots[shot_i]
-        if preview and fi not in frames: continue
-        row = story.ROWS[sh['row']]; rd = rows[sh['row']]
-        ts = t - sh['t0']; u = min(1, ts / max(0.1, sh['t1'] - sh['t0']))
-        blink = (int((t + sh['row'] * 0.7) * 10) % 37) in (0, 1)
-        animated = row.get('animate', False) or row.get('bg', '').startswith(('map', 'burst')) or row.get('fx') or row.get('props_anim')
-        bgsurf, heads = layer(sh, blink)
-        ctx = cairo.Context(surf)
-        ctx.save()
-        apply_camera(ctx, sh['cam'], u, heads[0][:2] if heads else (W / 2, H * 0.45))
-        if sh['kind'] == 'q':
-            fx_, fy_ = row.get('focus', (W / 2, H * 0.55)); ctx.translate(fx_, fy_); ctx.scale(1.45, 1.45); ctx.translate(-fx_, -fy_)
-        if animated and sh['kind'] not in ('c', 'x', 't'):
-            draw_bg(ctx, row, ts, 'day'); draw_props(ctx, row, ts)
-            draw_chars(ctx, cast, sh['chars'], sh['kind'], blink, t, lower=row.get('lower', 260 if rd['big'] else 0))
-            draw_props(ctx, row, ts, front=True)
+        while si + 1 < len(shots) and t >= shots[si + 1]['t0']: si += 1
+        if preview and fi not in want: continue
+        sh = shots[si]; ri = sh['row']; row = story.ROWS[ri]; rd = rows[ri]; ts = t - sh['t0']; u = min(1, ts / max(.1, sh['t1'] - sh['t0'])); k = sh['kind']; rs = 0 if ri == 0 else spans[ri][0] - .1; tr = t - rs
+        ctx = cairo.Context(surf); ctx.identity_matrix(); bg = row.get('bg', ''); close = k in 'cxt'
+        low = row.get('lower', 130 if rd['bubble'] else 170 if rd['big'] and rd['question'] else 90 if rd['big'] else 0) if not close else (60 if rd['bubble'] or rd['big'] else 0)
+        if ri in gmaps: gmaps[ri].paint(ctx, tr, S.text, S.text_width)
         else:
-            ctx.set_source_surface(bgsurf, 0, 0); ctx.get_source().set_filter(cairo.FILTER_GOOD); ctx.paint()
-        draw_fx(ctx, row, ts)
-        ctx.restore()
-        # overlays (not moved by the camera)
-        rs, re_ = spans[sh['row']][0], (spans[sh['row'] + 1][0] if sh['row'] + 1 < len(spans) else total)
-        tr = t - rs
-        if rd['tag'] and not rd['big']:
-            S.tag(ctx, rd['tag'], W / 2, 250, scale=pop(tr - 0.15), rot=-0.045)
-        if rd['sfx'] and tr < 2.2:
-            sx = W * (0.7 if sh['row'] % 2 else 0.3)
-            S.sfx(ctx, rd['sfx'], sx, 470 if rd['tag'] else 330, 170, rot=-0.12 if sh['row'] % 2 else 0.1, scale=pop(tr - 0.05), gold=sh['row'] % 3 == 1)
-        if rd['big']:
-            S.bigtext(ctx, rd['big'], 250, 150, scale=pop(tr - 0.2))
-        if rd['bubble'] and heads and sh['kind'] in ('c', 'x', 't', 'w') and tr > 0.4:
-            hx, hy, hs, flip = heads[0]
-            bx = W * 0.5; by = 520 if not rd['tag'] else 640
-            S.bubble(ctx, rd['bubble'], bx, by, hx, hy - 40, scale=pop(tr - 0.4))
-        if sh['row'] == len(rows) - 1 and rd['question']:
-            last_end = spans[-1][1]
-            qt = t - (last_end - 1.2)
-            if qt > 0:
-                S.tag(ctx, rd['question'], W / 2, 330, size=66, rot=0.0, scale=pop(qt), fill='#ffffff')
+            ctx.save(); camera(ctx, sh['cam'], u, .45)
+            if k == 'q': fx, fy = row.get('focus', (W / 2, H * .55)); ctx.translate(W / 2, H * .5); ctx.scale(1.5, 1.5); ctx.translate(-fx, -fy)
+            live = bg.startswith(('burst', 'speed')) or 'cloudsea' in bg or 'fireplace' in bg or 'clock' in bg or 'volcanosmoke' in bg or 'sea' in bg.split(':')
+            if close: ctx.translate(W / 2, H * .42); ctx.scale(1.28, 1.28); ctx.translate(-W / 2, -H * .42)
+            soft = 0 if not sh['chars'] or k in 'pq' or bg.startswith(('burst', 'speed')) else 2 if close else 1
+            if live and not soft: draw_bg(ctx, row, tr)
+            elif live:
+                q = .22 if soft == 2 else .5; b = cairo.ImageSurface(cairo.FORMAT_ARGB32, int(W * 1.2 * q), int(H * 1.2 * q)); c = cairo.Context(b); c.scale(q, q); c.translate(W * .1, H * .1); draw_bg(c, row, tr); b.flush()
+                ctx.translate(-W * .1, -H * .1); ctx.scale(1 / q, 1 / q); ctx.set_source_surface(b, 0, 0); ctx.get_source().set_filter(cairo.FILTER_BILINEAR); ctx.paint()
+            else:
+                if cache[0] != ri: cache = [ri, {}]
+                if soft not in cache[1]:
+                    b = cairo.ImageSurface(cairo.FORMAT_ARGB32, int(W * 1.2), int(H * 1.2)); c = cairo.Context(b); c.translate(W * .1, H * .1); draw_bg(c, row, 1.0); b.flush()
+                    if soft:
+                        im = Image.frombuffer('RGBA', (b.get_width(), b.get_height()), bytes(b.get_data()), 'raw', 'RGBA', 0, 1).filter(ImageFilter.GaussianBlur(9 if soft == 2 else 3)); raw = bytearray(im.tobytes()); b = cairo.ImageSurface.create_for_data(raw, cairo.FORMAT_ARGB32, im.width, im.height)
+                    cache[1][soft] = b
+                ctx.set_source_surface(cache[1][soft], -W * .1, -H * .1); ctx.get_source().set_filter(cairo.FILTER_BILINEAR); ctx.paint()
+            ctx.restore()
+        if ri not in gmaps and not bg.startswith(('burst', 'speed')): ctx.save(); ctx.scale(6, 6); ctx.set_source_surface(shafts(mood_of(row)), math.sin(t * .4) * 3, 0); ctx.get_source().set_filter(cairo.FILTER_BILINEAR); ctx.paint(); ctx.restore()
+        ctx.save(); camera(ctx, sh['cam'], u, 1.0)
+        if k == 'q': fx, fy = row.get('focus', (W / 2, H * .55)); ctx.translate(W / 2, H * .5); ctx.scale(1.5, 1.5); ctx.translate(-fx, -fy)
+        if not close: draw_props(ctx, cast, row, tr, False)
+        if sh['chars'] and k not in 'pq':
+            ctx.push_group(); heads = draw_chars(ctx, cast, sh['chars'], k, t, ts, sh['first'] and ri > 0, low); g = ctx.pop_group()
+            ctx.save(); ctx.translate(-22, 14); ctx.set_source_rgba(.08, .03, .16, .30); ctx.mask(g); ctx.restore()
+            ctx.set_source(g); ctx.paint(); light_chars(ctx, g, mood_of(row, mood))
+        else: heads = []
+        if not close: draw_props(ctx, cast, row, tr, True)
+        draw_fx(ctx, row, tr); ctx.restore()
+        if ri not in gmaps:
+            md = mood_of(row)
+            if bg.startswith(('sky', 'burst')): motes(ctx, md, t)
+            ctx.set_source_surface(overlay(md), 0, 0); ctx.paint()
+        flip = 1 if ri % 2 else -1; ty = 250
+        if rd['tag']: S.tag(ctx, rd['tag'], W / 2, ty, scale=pop(tr - .15), rot=-.04 * flip, fill='#efe6d8' if mood == 'serious' else ('#ffcd3a', '#8fe0a0', '#ffcd3a', '#ff8f78')[ri % 4])
+        if rd['sfx'] and tr < 2.8:
+            wob = math.sin(t * 24) * .012; S.sfx(ctx, rd['sfx'], W * (.5 + .12 * flip), 470 if rd['tag'] else 330, 200, rot=-.07 * flip + wob, scale=pop(tr - .05), color=S.SFXC[ri % 6])
+        if rd['big']: S.bigtext(ctx, rd['big'], 470 if rd['tag'] else 330, scale=pop(tr - .2))
+        if rd['bubble'] and heads and tr > .4:
+            who = row.get('bubble_char'); h = next((h for h in heads if h[4] == who), heads[0] if not who else None)
+            if h: S.bubble(ctx, rd['bubble'], W * .5 + (h[0] - W / 2) * .35, 520 if rd['tag'] or rd['sfx'] else 380, h[0], h[1] + 40, scale=pop(tr - .4))
+        if row.get('say') and tr > .5 and k in 'pqw':
+            wd, bx, by, tx, ty_ = row['say']; q = 1 if k != 'q' else 0
+            if q: S.bubble(ctx, wd if int(t * 3) % 2 else wd[::-1], bx, by, tx, ty_, size=96, scale=pop(tr - .5) * (1 + .04 * math.sin(t * 14)))
+        if ri == len(rows) - 1 and rd['question']:
+            qt = t - (spans[-1][1] - .3)
+            if qt > 0 and not rd['big']: S.tag(ctx, rd['question'], W / 2, 330, scale=pop(qt), rot=.02, fill='#ffffff')
+            elif qt > 0: S.tag(ctx, rd['question'], W / 2, 560 if len(rd['big']) < 13 else 740, scale=pop(qt), rot=.02, fill='#ffffff')
         for (txt, key, a, b) in caps:
-            if a <= t < b:
-                S.caption(ctx, txt, key); break
+            if a <= t < b: S.caption(ctx, txt, key, pop=.9 + .1 * min(1, (t - a) / .09)); break
         surf.flush()
-        if preview:
-            out_preview.append((t, fi))
-            fn = os.path.join(workdir, f'pv_{fi:05d}.png'); surf.write_to_png(fn)
-        else:
-            proc.stdin.write(bytes(surf.get_data()))
+        if preview: fn = os.path.join(workdir, f'pv_{fi:05d}.png'); surf.write_to_png(fn); out.append((t, fn, ri, k))
+        else: proc.stdin.write(surf.get_data())
     if proc:
-        proc.stdin.close(); proc.wait()
-    return total, out_preview
+        proc.stdin.close()
+        if proc.wait() == 0: os.replace(out_mp4 + '.part.mp4', out_mp4)
+        else: raise SystemExit('ffmpeg failed')
+    return total, out
 
 if __name__ == '__main__':
-    a = sys.argv[1:]
-    pv = '--preview' in a
-    a = [x for x in a if x != '--preview']
+    a = sys.argv[1:]; pv = '--preview' in a; a = [x for x in a if x != '--preview']
     wd = os.environ.get('HF_WORK', '/tmp/hfwork_' + os.path.basename(a[2]).split('.')[0])
-    tot, pvs = render(a[0], a[1], a[2], preview=pv, workdir=wd)
-    print('seconds', round(tot, 1), 'preview frames', len(pvs))
+    tot, pvs = render(a[0], a[1], a[2], preview=pv, workdir=wd); print('seconds', round(tot, 1), 'stills', len(pvs))

@@ -10,7 +10,7 @@
 
 | Time | On screen | Narrator |
 |---|---|---|
-| 0–3s | A wooden ship squeezed by giant ice slabs, timbers bending. SFX: **CREEEAK** | "Their ship was being crushed by ice. And they were thousands of miles from anyone." |
+| 0–3s | A wooden ship squeezed by giant ice slabs, timbers bending. SFX: **CREEEAK** | "Their ship was being crushed by ice. And nobody on Earth knew where they were." |
 | 3–11s | Map of Antarctica, a ship icon stuck in the sea. Tag: **ANTARCTICA, 1915** | "In 1914, explorer Ernest Shackleton sailed for Antarctica on a ship called Endurance. The plan: walk across the whole continent." |
 | 11–20s | The ship frozen in place; crew play football on the ice, dogs pulling sleds. | "They never even landed. The sea froze around the ship and held it for months. So the crew played football on the ice." |
 | 20–30s | Night. The ship cracks and sinks; crew watch from tents. SFX: **CRACK** | "Then the ice crushed the ship. It sank. Twenty eight men were left camping on floating ice." |

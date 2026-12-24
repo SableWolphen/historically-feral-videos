@@ -687,7 +687,8 @@ def draw_held(ctx, what, x, y):
     elif what == 'pen' or what == 'quill':
         cel(ctx, poly_path([(x, y), (x + 15, y - 10), (x + 90, y - 170), (x + 60, y - 160)], smooth=True), '#f4f1ea')
     elif what == 'phone':
-        cel(ctx, poly_path([(x - 50, y - 40), (x + 50, y - 40), (x + 40, y + 10), (x - 40, y + 10)], smooth=True), '#c62828')
+        cel(ctx, poly_path([(x - 22, y + 20), (x - 34, y - 130), (x + 16, y - 140), (x + 26, y + 10)]), '#c8323c')
+        cel(ctx, poly_path([(x - 44, y - 170), (x + 58, y - 178), (x + 62, y - 124), (x - 38, y - 116)], smooth=True), '#c8323c'); cel(ctx, poly_path([(x - 30, y - 4), (x + 62, y - 12), (x + 66, y + 38), (x - 24, y + 44)], smooth=True), '#c8323c')
     elif what == 'mic':
         line(ctx, [(x, y), (x + 10, y - 80)], lw=10)
         cel(ctx, ellipse_path(x + 12, y - 110, 26, 34), '#8a8f99')
@@ -714,10 +715,40 @@ def draw_held(ctx, what, x, y):
         for k in range(4): line(ctx, [(x - 90, y - 130 + k * 40), (x + 80, y - 135 + k * 40)], lw=3, c='#d8ecff')
         line(ctx, [(x - 60, y - 140), (x - 50, y + 20)], lw=3, c='#d8ecff')
     elif what == 'painting':
-        cel(ctx, poly_path([(x - 90, y - 220), (x + 80, y - 225), (x + 85, y + 20), (x - 85, y + 25)]), '#b8873a')
-        flat(ctx, poly_path([(x - 70, y - 200), (x + 62, y - 204), (x + 66, y + 2), (x - 66, y + 6)]), '#6e7a4a', lw=3)
-        flat(ctx, ellipse_path(x, y - 120, 30, 40), '#d9b07a', ink=False)
-        flat(ctx, poly_path([(x - 45, y), (x - 30, y - 70), (x + 30, y - 70), (x + 45, y)], smooth=True), '#4a3a2a', ink=False)
+        cel(ctx, poly_path([(x - 100, y - 236), (x + 92, y - 240), (x + 96, y + 26), (x - 96, y + 30)]), '#c8963c')
+        in_ = poly_path([(x - 76, y - 212), (x + 68, y - 215), (x + 71, y + 3), (x - 73, y + 6)])
+        flat(ctx, in_, '#8a9a5c', lw=4)
+        ctx.save(); in_(ctx); ctx.clip()
+        flat(ctx, poly_path([(x - 90, y - 230), (x + 90, y - 230), (x + 90, y - 140), (x + 30, y - 128), (x - 30, y - 146), (x - 90, y - 126)], smooth=True), '#b8c49a', ink=False)
+        flat(ctx, poly_path([(x - 90, y - 60), (x - 50, y - 100), (x - 60, y - 40), (x - 90, y + 10)], smooth=True), '#c9a868', ink=False)
+        flat(ctx, poly_path([(x - 70, y + 30), (x - 62, y - 40), (x - 34, y - 74), (x + 30, y - 74), (x + 58, y - 40), (x + 66, y + 30)], smooth=True), '#3f3a2c', lw=3.5)
+        flat(ctx, poly_path([(x - 44, y - 60), (x - 46, y - 160), (x - 4, y - 196), (x + 38, y - 160), (x + 38, y - 60)], smooth=True), '#33241c', lw=3.5)
+        flat(ctx, poly_path([(x - 20, y - 60), (x - 14, y - 96), (x + 10, y - 96), (x + 18, y - 60), (x, y - 44)], smooth=True), '#e6bd86', ink=False)
+        flat(ctx, ellipse_path(x - 2, y - 128, 25, 36), '#e9c48e', lw=3)
+        line(ctx, [(x - 14, y - 134), (x - 6, y - 134)], lw=3); line(ctx, [(x + 5, y - 134), (x + 13, y - 134)], lw=3)
+        curve(ctx, (x - 10, y - 110), (x - 4, y - 106), (x + 4, y - 106), (x + 9, y - 111), lw=3)
+        flat(ctx, poly_path([(x - 40, y - 14), (x + 30, y - 24), (x + 40, y - 8), (x - 30, y + 2)], smooth=True), '#e6bd86', lw=3)
+        ctx.restore(); in_(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(4); ctx.stroke()
+    elif what == 'smartphone':
+        cel(ctx, poly_path([(x - 40, y - 130), (x + 36, y - 132), (x + 38, y + 14), (x - 38, y + 16)]), '#2a2638')
+        flat(ctx, poly_path([(x - 32, y - 118), (x + 28, y - 120), (x + 30, y - 2), (x - 30, y)]), '#a8dcf0', lw=3)
+    elif what == 'headline':
+        cel(ctx, poly_path([(x - 96, y - 190), (x + 88, y - 198), (x + 94, y + 36), (x - 90, y + 44)]), '#f0e9da')
+        flat(ctx, poly_path([(x - 76, y - 170), (x + 70, y - 176), (x + 71, y - 140), (x - 75, y - 134)]), '#2a2638', ink=False)
+        flat(ctx, poly_path([(x - 72, y - 116), (x + 4, y - 119), (x + 6, y - 40), (x - 70, y - 37)]), '#a89a9e', lw=3)
+        for k in range(4): line(ctx, [(x + 20, y - 112 + k * 22), (x + 72, y - 114 + k * 22)], lw=4, c='#8a8088')
+        for k in range(3): line(ctx, [(x - 66, y - 14 + k * 20), (x + 74, y - 18 + k * 20)], lw=4, c='#8a8088')
+    elif what == 'redflag':
+        line(ctx, [(x, y + 60), (x + 6, y - 250)], lw=15); line(ctx, [(x, y + 60), (x + 6, y - 250)], lw=7, c='#a8683c')
+        cel(ctx, poly_path([(x + 6, y - 248), (x + 70, y - 262), (x + 160, y - 236), (x + 154, y - 140), (x + 74, y - 160), (x + 4, y - 146)]), '#d8323c')
+    elif what == 'chicken':
+        for dx in (-16, 18): line(ctx, [(x + dx, y - 20), (x + dx + 6, y + 40)], lw=13); line(ctx, [(x + dx, y - 20), (x + dx + 6, y + 40)], lw=6, c='#f0a92e')
+        cel(ctx, poly_path([(x - 70, y - 60), (x - 40, y - 120), (x + 20, y - 130), (x + 60, y - 80), (x + 40, y - 20), (x - 40, y - 14)], smooth=True), '#f4bfa4')
+        cel(ctx, poly_path([(x + 20, y - 110), (x + 30, y - 180), (x + 62, y - 190), (x + 60, y - 100)], smooth=True), '#f4bfa4'); cel(ctx, ellipse_path(x + 50, y - 196, 28, 26), '#f4bfa4')
+        flat(ctx, poly_path([(x + 30, y - 216), (x + 36, y - 244), (x + 48, y - 224), (x + 58, y - 246), (x + 66, y - 220)], smooth=True), '#d8323c', lw=4); cel(ctx, poly_path([(x + 74, y - 204), (x + 104, y - 192), (x + 74, y - 182)]), '#f0a92e')
+        flat(ctx, ellipse_path(x + 58, y - 202, 9, 10), '#ffffff', lw=3); flat(ctx, ellipse_path(x + 60, y - 202, 4, 5), INK, ink=False)
+        cel(ctx, poly_path([(x - 30, y - 90), (x + 10, y - 86), (x + 4, y - 50), (x - 34, y - 56)], smooth=True), '#e8a88c')
+        for dx, dy in ((-46, -84), (-20, -110), (24, -70), (-10, -30)): line(ctx, [(x + dx, y + dy), (x + dx + 5, y + dy)], lw=3, c='#c07a60')
     elif what == 'puppy':
         cel(ctx, ellipse_path(x, y - 40, 60, 45), '#efe1c8'); cel(ctx, ellipse_path(x + 30, y - 85, 38, 34), '#efe1c8')
         flat(ctx, ellipse_path(x + 62, y - 85, 8, 7), INK, ink=False)

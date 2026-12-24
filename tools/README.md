@@ -4,10 +4,15 @@ Code that makes the comic videos from a script in `comic/scripts/` and a scene f
 
 ## What it does
 
-- **Art:** `hf/draw.py` draws the furry characters (big fluffy heads, chunky bodies, period clothes, thin dark outlines, flat color with one hard shadow). `hf/scene.py` draws skies, rooms, maps, the gold sunburst, props, captions, date tags, sound words and speech bubbles.
-- **Voice:** `hf/voice.py` reads the narration with Kokoro, a free voice model that runs on your own computer (voice `af_heart`). Years and numbers are turned into words first so they're read naturally.
-- **Music:** `hf/music.py` makes light background music from scratch, so there's nothing to license.
-- **Video:** `hf/render.py` puts it together: 1080x1920, 30 fps, captions two thirds of the way down, at least 62 seconds.
+Everything is drawn in the look of comic videos 01 to 05 and moves on every frame.
+
+- **Characters:** `hf/rig.py` draws the furry characters (head, eyes, ears, fur, clothes, hats, arms and paws) and animates breathing, blinking, gestures and tails.
+- **Animals:** `hf/animals.py` draws horses, elephants, giraffes and birds.
+- **Scenes:** `hf/scene.py` draws backgrounds, props, captions, date tags, sound words and speech bubbles. `hf/draw.py` has the shape helpers and held items.
+- **Maps:** `hf/maps.py` draws real coastlines from Natural Earth (public domain) stored in `data/`.
+- **Voice:** `hf/voice.py` reads the narration with Kokoro, a free voice model that runs on your own computer (voice `af_heart`), with a list of how to say hard names.
+- **Sound:** `hf/music.py` makes the music and sound effects from scratch, so there's nothing to license.
+- **Video:** `hf/render.py` puts it together: 1080x1920, 30 fps, at least 62 seconds.
 
 ## Set up once
 
@@ -18,7 +23,7 @@ curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-fil
 curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
 ```
 
-Install the fonts Luckiest Guy and Nunito (both free from Google Fonts). Set `HF_KOKORO` and `HF_VOICES` to the two files' paths if they aren't in `/home/claude/tts`. You also need `ffmpeg`.
+Install the fonts Bangers and Comic Relief (both free from Google Fonts). Set `HF_KOKORO` and `HF_VOICES` to the two files' paths if they aren't in `/home/claude/tts`. You also need `ffmpeg`.
 
 ## Make a video
 

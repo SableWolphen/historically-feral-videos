@@ -13,7 +13,7 @@ ROWS = [
     dict(bg='sky:day:street:euro', chars=['ian:determined:point', 'kay:smug:down', 'badger:happy:down']),
     dict(bg='room:5a5060:floor:columns', chars=['ian:worried:hold', 'otter:worried:hold'], props=[('stone', 540, 1520, 1.3, None, True)], mood='night'),
     dict(bg='room:5a5060:floor:columns', chars=['ian:shock:cheer', 'badger:shock:cheer'], props=[('stone', 540, 1520, 1.3, 'broken', True)], mood='night'),
-    dict(bg='sky:night:street:euro', chars=['kay:determined:down', 'cop:angry:point'], props=[('car', 540, 1400, 1.3, '#3a5a7a', True)]),
+    dict(bg='sky:night:street:euro', chars=['kay:determined:down', 'cop:angry:point'], props=[('car', 540, 1640, 1.7, '#3a5a7a', True)]),
     dict(bg='room:7a6a5a:floor:stone', chars=['mason:determined:hold'], props=[('stone', 540, 1520, 1.3, None, True)]),
     dict(bg='sky:day:grass:hills', chars=['cop:shock:down'], props=[('ruins', 540, 1230, 1.2), ('stone', 760, 1300, 0.7)]),
     dict(bg='burst:blue', chars=['ian:happy:cheer', 'kay:happy:cheer']),

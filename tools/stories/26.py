@@ -13,7 +13,7 @@ ROWS = [
     dict(bg='sky:day:sand:hills', chars=['hann:determined:point', 'hy:happy:down'], quads=[('elephant', 540, 1100, 0.5, '#9aa0a8')]),
     dict(bg='sky:day:sea:hills', quads=[('elephant', 540, 1150, 0.8, '#9aa0a8')], props=[('raft', 540, 1450, 1.8)], focus=(540, 1100), shots='pq'),
     dict(bg='sky:snow:snow:snowmountains', chars=['jack:worried:down', 'hy:sad:down'], fx=['snow']),
-    dict(bg='sky:snow:snow:snowmountains', chars=['jack:determined:hold', 'hy:shock:down'], props=[('fire', 540, 1450, 0.8, None, True), ('stone', 540, 1380, 1.0, 'broken', True)], animate=True),
+    dict(bg='sky:snow:snow:snowmountains', chars=['jack:determined:hold', 'hy:shock:down'], props=[('fire', 540, 1700, 1.0, None, True), ('rock', 540, 1660, 1.3, None, True)], animate=True),
     dict(bg='sky:day:grass:hills', chars=['rom:shock:down', 'rom2:shock:cover'], bubble_char='rom'),
     dict(bg='map:continent', labels=[('Cannae', 760, 1150), ('Italy', 760, 900)], pin=(760, 1080)),
     dict(bg='burst:gold', chars=['hann:smug:down'], quads=[('elephant', 880, 1400, 0.5, '#9aa0a8')]),

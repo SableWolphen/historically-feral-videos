@@ -12,7 +12,7 @@ ROWS = [
     dict(bg='map:sea', labels=[('Portugal', 900, 300), ('Azores', 300, 1000), ('Atlantic Ocean', 540, 700)], pin=(500, 900)),
     dict(bg='sky:day:sea', chars=['otter:shock:point', 'otter2:worried:down'], props=[('ship', 540, 1100, 0.7, '#d9cfc0')]),
     dict(bg='room:8a6a4a:floor:window', chars=['otter:shock:down'], props=[('barrel', 300, 1350, 0.9), ('barrel', 800, 1350, 0.9)]),
-    dict(bg='sky:day:sea', chars=['otter2:worried:point'], props=[('lifeboat', 540, 1500, 0.8, None, True)]),
+    dict(bg='sky:day:sea', chars=['otter2:worried:point'], props=[('ship', 250, 1210, 0.55, '#d9cfc0')]),
     dict(bg='sky:sunset:sea:modern', chars=['briggs:happy:wave', 'sarah:happy:wave']),
     dict(bg='sky:storm:sea:noclouds', props=[('barrel', 300, 1300, 1.0), ('lifeboat', 700, 1300, 0.8)], fx=['sepia'], shots='pp'),
     dict(bg='room:6a5a4a:floor:shelf', chars=['doyle:smug:hold:pen']),

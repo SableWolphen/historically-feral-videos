@@ -56,3 +56,25 @@ def make(mood, seconds, seed=0):
     # gentle fade in and out
     f = int(1.0 * SR); out[:f] *= np.linspace(0, 1, f); out[-f * 2:] *= np.linspace(1, 0, f * 2)
     return out
+
+def cue(kind, rng):
+    """Small synthesized sound effects."""
+    if kind == 'whoosh':
+        n = int(.34 * SR); t = np.arange(n) / SR; x = rng.standard_normal(n); k = 1 - np.exp(-np.linspace(.12, .9, n)); y = np.zeros(n); a = 0.
+        for i in range(n): a += k[i] * (x[i] - a) * .5; y[i] = a
+        return (y * np.sin(np.pi * t / .34) ** 2 * .16).astype(np.float32)
+    if kind == 'pop':
+        n = int(.11 * SR); t = np.arange(n) / SR; return (np.sin(2 * np.pi * (420 * t + 2600 * t * t)) * np.exp(-t * 38) * .20).astype(np.float32)
+    n = int(.05 * SR); t = np.arange(n) / SR; return (np.sin(2 * np.pi * 900 * t) * np.exp(-t * 110) * .035).astype(np.float32)
+
+def mixdown(voice, mood, total, cues, spans, wav, seed=0):
+    import soundfile as sf
+    n = len(voice); mus = make(mood, total + .1, seed)[:n]; mus = np.pad(mus, (0, n - len(mus))) * 1.5
+    # duck the music under the voice
+    w = int(.12 * SR); e = np.convolve((np.abs(voice) > .02).astype(np.float32), np.ones(w) / w, 'same'); mus = mus * (1 - .55 * np.clip(e, 0, 1))
+    fxs = np.zeros(n, np.float32); rng = np.random.default_rng(seed); g = .45 if mood == 'serious' else 1
+    for t, k in cues:
+        if mood == 'serious' and k == 'pop': continue
+        c = cue(k, rng) * g; i = int(max(0, t - (.1 if k == 'whoosh' else 0)) * SR); c = c[:max(0, n - i)]; fxs[i:i + len(c)] += c
+    d = int(.011 * SR); L = voice * .95 + mus + fxs; R = voice * .95 + np.roll(mus, d) + np.roll(fxs, d // 3)
+    y = np.stack([L, R], 1); y /= max(1, np.abs(y).max() / .97); sf.write(wav, y, SR)

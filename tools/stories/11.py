@@ -14,5 +14,5 @@ ROWS = [
     dict(bg='sky:storm:sea', chars=['shack:determined:fist', 'crew2:worried:down'], props=[('lifeboat', 540, 1560, 1.6, None, True)]),
     dict(bg='sky:snow:snow:snowmountains', chars=['shack:tired:down', 'whaler:shock:down'], bubble_char='whaler'),
     dict(bg='burst:blue', chars=['shack:happy:cheer', 'crew:happy:cheer', 'crew2:happy:cheer']),
-    dict(bg='plain:1a2a4a:0a1020', props=[('ship', 540, 1150, 1.1, '#d9cfc0')], shots='pp'),
+    dict(bg='plain:1a2a4a:0a1020', props=[('ship', 540, 1210, 1.1, '#d9cfc0'), ('rock', 220, 1420, 1.2), ('rock', 880, 1440, 1.0)], shots='pp', fx=['dark']),
 ]

@@ -6,12 +6,12 @@ CAST = {
     'owl': ('owl', dict(outfit='coat', oc='#3a4a3a', glasses=True, hairstyle=None)),
 }
 ROWS = [
-    dict(bg='sky:day:sand:mountains', quads=[('horse', 540, 1250, 1.0, '#8a5a3a')], focus=(700, 1000), shots='pq'),
+    dict(bg='sky:day:sand:mountains', quads=[('horse', 470, 1330, 1.25, '#8a5a3a', dict(gait=9, rider='rider:determined:fist'))], shots='pp'),
     dict(bg='map:continent', labels=[('Missouri', 820, 900), ('California', 220, 800)], route=((820, 950), (240, 850)), pin=(240, 830)),
-    dict(bg='sky:day:sand:hills', chars=['rider:determined:point'], quads=[('horse', 760, 1300, 0.6, '#8a5a3a')]),
+    dict(bg='sky:day:sand:hills', chars=['rider:determined:point'], quads=[('horse', 760, 1230, 0.75, '#8a5a3a', dict(gait=9))]),
     dict(bg='sky:sunset:sand:hills', chars=['rider:determined:down', 'pd:happy:wave'], props=[('house', 820, 1250, 0.7, '#a8865a')]),
-    dict(bg='plain:e9d6a8:d9c08a', props=[('paper', 540, 1200, 2.4)], shots='p'),
-    dict(bg='sky:night:sand:hills', chars=['rider:determined:hold:letter'], quads=[('horse', 760, 1330, 0.6, '#5a3a24')]),
+    dict(bg='plain:e9d6a8:d9c08a', props=[('poster', 540, 960, 1.15)], shots='p'),
+    dict(bg='sky:night:sand:hills', quads=[('horse', 470, 1330, 1.25, '#5a3a24', dict(gait=9, rider='rider:determined:hold:letter'))], shots='pp'),
     dict(bg='sky:day:grass:hills', chars=['bea:happy:cheer'], props=[('wire', 540, 1300, 1.0)], animate=True),
     dict(bg='sky:day:sand:hills', chars=['rider:shock:down'], props=[('wire', 540, 1250, 0.7)], animate=True, bubble_char='rider'),
     dict(bg='burst:sunset', chars=['rider:happy:wave']),

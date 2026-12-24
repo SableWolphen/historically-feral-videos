@@ -16,5 +16,5 @@ ROWS = [
     dict(bg='room:c98a5a:floor:columns', chars=['painter:happy:hold:pen', 'off:happy:cheer']),
     dict(bg='room:c98a5a:floor:curtain,columns', chars=['emp:smug:wave'], bubble_char='emp', shots='wc'),
     dict(bg='sky:day:sand:asia', quads=[('giraffe', 540, 1180, 0.8, '#e8b85a')], props=[('junk', 900, 1350, 0.5)], shots='pp'),
-    dict(bg='burst:gold', quads=[('giraffe', 460, 1500, 1.0, '#e8b85a')], focus=(640, 1100), shots='pq'),
+    dict(bg='burst:gold', quads=[('giraffe', 440, 1500, 1.0, '#e8b85a')], shots='p'),
 ]

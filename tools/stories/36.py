@@ -10,7 +10,7 @@ ROWS = [
     dict(bg='room:7a2a2a:floor:curtain', chars=['teddy:determined:hold:paper', 'crowd:shock:cheer']),
     dict(bg='map:continent', labels=[('Wisconsin', 540, 800), ('Milwaukee', 620, 1100)], pin=(620, 1020)),
     dict(bg='sky:night:street:modern', chars=['teddy:happy:wave', 'crowd:angry:point'], fx=['flash'], animate=True),
-    dict(bg='plain:c9a27a:a8865a', props=[('paper', 540, 1200, 2.2)], shots='p'),
+    dict(bg='plain:c9a27a:a8865a', props=[('speech', 510, 1080, 1.25)], shots='p'),
     dict(bg='sky:night:street:modern', chars=['teddy:determined:chin', 'aide:shock:down']),
     dict(bg='room:7a2a2a:floor:curtain', chars=['teddy:determined:hold:paper'], shots='wc'),
     dict(bg='room:7a2a2a:floor:curtain,clock', chars=['teddy:shout:point', 'aide:worried:shrug', 'aide2:worried:down']),
