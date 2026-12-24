@@ -279,3 +279,83 @@ YouTube setting: not made for kids.
 - Title: The Pony Express Only Lasted a Year and a Half 🐎
 - Caption: Everyone knows it. Almost nobody knows how short it was. Would you have signed up to ride?
 - Hashtags: #historytok #history #wildwest #americanhistory #furrytok
+
+## Next 12 (46 to 57)
+
+Made from the scripts in `comic/scripts`. TikTok times are Central time. 47, 48, 54, 55 and 56 are scheduled on TikTok. The other seven are not: TikTok reached its limit on December 24.
+YouTube setting: not made for kids.
+
+## 46-eiffel-tower-con.mp4
+- TikTok: not scheduled yet (planned for Jan 19, 2027, 11 AM)
+- Title: He Sold the Eiffel Tower. It Wasn't His. 🗼
+- Caption: Paris, 1925. One buyer was too embarrassed to tell anyone. Would you have fallen for it?
+- Hashtags: #historytok #weirdhistory #funnyhistory #paris #furrytok
+
+## 47-wojtek-the-bear.mp4
+- TikTok: Jan 18, 2027, 7 PM
+- Title: The Army Enlisted an Actual Bear 🐻
+- Caption: He had a rank, a paybook and a favorite drink. Would you want him in your unit?
+- Hashtags: #historytok #ww2history #weirdhistory #poland #furrytok
+
+## 48-pig-war.mp4
+- TikTok: Jan 15, 2027, 7 PM
+- Title: Two Countries Almost Went to War Over a Pig 🐷
+- Caption: 1859. Warships, cannons and one garden full of potatoes. Whose side are you on?
+- Hashtags: #historytok #weirdhistory #funnyhistory #americanhistory #furrytok
+
+## 49-fake-country.mp4
+- TikTok: not scheduled yet (planned for Jan 21, 2027, 7 PM)
+- Title: He Made Up a Country and Sold It 🗺️
+- Caption: 1822. It had a guidebook, its own money and a capital city. It did not exist. Would you have checked first?
+- Hashtags: #historytok #history #truestory #scotland #furrytok
+- Note: Serious video. No jokes in the caption or replies.
+
+## 50-violet-jessop.mp4
+- TikTok: not scheduled yet (planned for Jan 20, 2027, 7 PM)
+- Title: She Survived the Titanic. And Its Sister Ship. 🚢
+- Caption: Three ships. Three disasters. She kept going back to work. Would you ever get on a boat again?
+- Hashtags: #historytok #titanic #history #truestory #furrytok
+- Note: Serious video. No jokes in the caption or replies.
+
+## 51-clever-hans.mp4
+- TikTok: not scheduled yet (planned for Jan 21, 2027, 11 AM)
+- Title: This Horse Could Do Math. Sort Of. 🐴
+- Caption: Thirteen experts looked for the trick and couldn't find one. Is Hans still clever?
+- Hashtags: #historytok #weirdhistory #science #horsetok #furrytok
+
+## 52-berners-street-hoax.mp4
+- TikTok: not scheduled yet (planned for Jan 20, 2027, 11 AM)
+- Title: He Pranked One House and Broke London 🚪
+- Caption: 1810. It started with one chimney sweep at 5 in the morning. Best prank ever, or too far?
+- Hashtags: #historytok #weirdhistory #funnyhistory #london #furrytok
+
+## 53-green-children.mp4
+- TikTok: not scheduled yet (planned for Jan 19, 2027, 7 PM)
+- Title: Two Green Children Appeared Out of Nowhere 🌿
+- Caption: England, the 1100s. They only wanted beans. What do you think happened?
+- Hashtags: #historytok #mystery #medieval #folklore #furrytok
+
+## 54-db-cooper.mp4
+- TikTok: Jan 14, 2027, 7 PM
+- Title: He Jumped Out of a Plane With $200,000 🪂
+- Caption: November 1971. Nobody has ever proved who he was. Did he survive the jump?
+- Hashtags: #historytok #mystery #dbcooper #unsolved #furrytok
+
+## 55-napoleon-rabbits.mp4
+- TikTok: Jan 14, 2027, 11 AM
+- Title: Napoleon Got Chased Off by Bunnies 🐰
+- Caption: July 1807. The rabbits did not run away. How many bunnies could you take?
+- Hashtags: #historytok #weirdhistory #funnyhistory #napoleon #furrytok
+
+## 56-molasses-flood.mp4
+- TikTok: Jan 15, 2027, 11 AM
+- Title: A Wave of Molasses Hit Boston
+- Caption: January 15, 1919. The warning signs had been there for years. Had you heard of this one?
+- Hashtags: #historytok #history #boston #truestory #furrytok
+- Note: Serious video. No jokes in the caption or replies.
+
+## 57-tycho-brahe.mp4
+- TikTok: not scheduled yet (planned for Jan 22, 2027, 11 AM)
+- Title: He Lost His Nose Fighting About Math 👃
+- Caption: A sword fight, a private island and a moose at a party. Which part is the weirdest?
+- Hashtags: #historytok #weirdhistory #funnyhistory #astronomy #furrytok
