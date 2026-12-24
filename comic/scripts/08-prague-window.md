@@ -1,7 +1,7 @@
 # 08 · Thrown Out a Window, and Lived
 
 - **Video file:** comic/08-prague-window.mp4
-- **Title:** They Got Thrown Out a Castle Window. All Three Lived. 🪟
+- **Title:** They Threw Three Officials Out a Castle Window 🪟
 - **Caption:** 1618. Seventy feet down. Everyone had a different explanation. Which one do you believe?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #prague #furrytok
 - **Tone:** funny, then a quiet serious ending

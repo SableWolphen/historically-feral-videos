@@ -2,7 +2,7 @@
 
 These are the scripts for comic videos 06 to 45. Each one is ready to turn into a video in the same look as the five comic videos (Caesar, Berlin Wall, straw hat riot, survived both bombs, Pompeii) and the Historically Feral look guide.
 
-Videos are not made yet. When one is made, save it as `comic/NN-slug.mp4` with the same name as its script, and copy its title, caption and hashtags into `comic/captions.md`.
+The videos are made: each is `comic/NN-slug.mp4`, with the same name as its script, and its title, caption and hashtags are in `comic/captions.md`. The code that drew and voiced them is in `tools/`.
 
 ## How to make each video
 
@@ -28,7 +28,7 @@ None of these 40 topics is in this repo already. Checked against all 43 numbered
 |---|---|---|---|
 | 06 | [06-great-stink](06-great-stink.md) | Parliament Got Chased Out by a Smell 🤢 | funny |
 | 07 | [07-onoda-kept-fighting](07-onoda-kept-fighting.md) | His War Ended in 1945. He Kept Fighting Until 1974. | serious |
-| 08 | [08-prague-window](08-prague-window.md) | They Got Thrown Out a Castle Window. All Three Lived. 🪟 | funny |
+| 08 | [08-prague-window](08-prague-window.md) | They Threw Three Officials Out a Castle Window 🪟 | funny |
 | 09 | [09-sergeant-stubby](09-sergeant-stubby.md) | A Stray Dog Snuck Into the Army and Became a Sergeant 🐶 | warm |
 | 10 | [10-cher-ami](10-cher-ami.md) | One Pigeon Saved 194 Soldiers 🕊️ | tense |
 | 11 | [11-endurance](11-endurance.md) | Their Ship Sank in Antarctica. Nobody Was Coming. 🧊 | adventure |

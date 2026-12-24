@@ -1,0 +1,91 @@
+"""Narration with a free, local voice (Kokoro, af_heart) plus caption timing."""
+import re, os
+import numpy as np
+import soundfile as sf
+
+SR = 24000
+_k = None
+MODEL = os.environ.get('HF_KOKORO', '/home/claude/tts/kokoro-v1.0.onnx')
+VOICES = os.environ.get('HF_VOICES', '/home/claude/tts/voices-v1.0.bin')
+VOICE = os.environ.get('HF_VOICE', 'af_heart')
+SPEED = float(os.environ.get('HF_SPEED', '0.88'))
+
+ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
+TENS = 'zero ten twenty thirty forty fifty sixty seventy eighty ninety'.split()
+
+def say_int(n):
+    if n < 20: return ONES[n]
+    if n < 100: return TENS[n // 10] + ('' if n % 10 == 0 else ' ' + ONES[n % 10])
+    if n < 1000: return ONES[n // 100] + ' hundred' + ('' if n % 100 == 0 else ' ' + say_int(n % 100))
+    if n < 1000000: return say_int(n // 1000) + ' thousand' + ('' if n % 1000 == 0 else ' ' + say_int(n % 1000))
+    return say_int(n // 1000000) + ' million' + ('' if n % 1000000 == 0 else ' ' + say_int(n % 1000000))
+
+def say_year(n):
+    if 2000 <= n <= 2009: return 'two thousand' + ('' if n == 2000 else ' ' + ONES[n - 2000])
+    hi, lo = divmod(n, 100)
+    if lo == 0: return say_int(hi) + ' hundred'
+    if lo < 10: return say_int(hi) + ' oh ' + ONES[lo]
+    return say_int(hi) + ' ' + say_int(lo)
+
+def spoken(text):
+    t = text
+    t = re.sub(r"\b(\d{1,2})(st|nd|rd|th)\b", lambda m: {1: 'first', 2: 'second', 3: 'third', 11: 'eleventh', 12: 'twelfth', 13: 'thirteenth'}.get(int(m.group(1)), say_int(int(m.group(1))) + 'th'), t)
+    t = re.sub(r"\b(1[0-9]{3}|20[0-9]{2})s\b", lambda m: (lambda y: y[:-1] + 'ies' if y.endswith('y') else y + 's')(say_year(int(m.group(1)))), t)
+    t = re.sub(r"(?<![\d,])\b(1[0-9]{3}|20[0-9]{2})\b(?!,\d)", lambda m: say_year(int(m.group(1))), t)
+    t = re.sub(r"\b\d{1,3}(,\d{3})+\b", lambda m: say_int(int(m.group(0).replace(',', ''))), t)
+    t = re.sub(r"\b\d+\b", lambda m: say_int(int(m.group(0))), t)
+    t = t.replace('U.S.', 'U S').replace('BC', 'B C').replace('Mr.', 'Mister')
+    t = t.replace('&', 'and')
+    return t
+
+def kokoro():
+    global _k
+    if _k is None:
+        from kokoro_onnx import Kokoro
+        _k = Kokoro(MODEL, VOICES)
+    return _k
+
+def trim(a, thr=0.012):
+    idx = np.where(np.abs(a) > thr)[0]
+    if len(idx) == 0: return a
+    s = max(0, idx[0] - int(0.02 * SR)); e = min(len(a), idx[-1] + int(0.06 * SR))
+    return a[s:e]
+
+def sentences(text):
+    parts = re.split(r'(?<=[.!?])\s+(?=[A-Z"\'])', text.strip())
+    return [p for p in parts if p.strip()]
+
+def synth(text):
+    k = kokoro()
+    a, sr = k.create(spoken(text), voice=VOICE, speed=SPEED, lang='en-us')
+    return trim(np.asarray(a, dtype=np.float32))
+
+def narrate(rows, cache_dir):
+    """rows: list of narration strings. Returns (audio, row_spans, words) where
+    row_spans = [(start, end)] seconds and words = [(word, start, end, row)]."""
+    os.makedirs(cache_dir, exist_ok=True)
+    out = [np.zeros(int(0.25 * SR), np.float32)]
+    t = 0.25; spans = []; words = []
+    for ri, row in enumerate(rows):
+        r0 = t
+        for si, sent in enumerate(sentences(row)):
+            # a "..." inside a sentence becomes a dramatic pause: speak the halves separately
+            pieces = [p.strip() for p in re.split(r'\.\.\.|…', sent) if p.strip()]
+            for pi, piece in enumerate(pieces):
+                key = re.sub(r'[^a-z0-9]+', '_', (VOICE + str(SPEED) + piece).lower())[:120] + '_' + str(abs(hash(piece)) % 10**8)
+                fn = os.path.join(cache_dir, key + '.npy')
+                if os.path.exists(fn): a = np.load(fn)
+                else:
+                    a = synth(piece); np.save(fn, a)
+                d = len(a) / SR
+                ws = piece.split()
+                weights = [len(w) + 2 for w in ws]; tot = sum(weights); acc = 0
+                for w, wt in zip(ws, weights):
+                    ws0 = t + d * acc / tot; acc += wt; words.append((w, ws0, t + d * acc / tot, ri))
+                out.append(a); t += d
+                gap = 0.55 if pi < len(pieces) - 1 else 0.2
+                out.append(np.zeros(int(gap * SR), np.float32)); t += gap
+        spans.append((r0, t))
+        g = 0.22
+        out.append(np.zeros(int(g * SR), np.float32)); t += g
+    return np.concatenate(out), spans, words
