@@ -1,4 +1,4 @@
-"""Side view animals that move: horse, giraffe, elephant, and birds."""
+"""Side view animals that move: horse, giraffe, elephant, pig, moose, and birds."""
 import math
 from rig import P, jag, cel, flat, line, curve, ellipse_path, blob, limb, shade, lite, dark, eye, INK, col, OUT
 import cairo
@@ -8,6 +8,7 @@ def _legs(ctx, xs, y0, y1, w, c, hoof, t, gait, far):
         ph = t * gait + (i * math.pi if len(xs) == 2 else 0) + (math.pi / 2 if far else 0)
         a = math.sin(ph) * (0 if not gait else 1)
         lift = max(0, math.cos(ph)) * (26 if gait else 0)
+        if gait == -1: a = 0; lift = max(0, math.sin(t * 7)) * 90 if i and not far else 0   # tapping one hoof
         fx, fy = x + a * (w * 1.5), y1 - lift
         kx, ky = x + a * w * .55 + (10 if i else -6), (y0 + y1) / 2 - lift * .6
         cc = dark(c, .18) if far else c
@@ -21,7 +22,7 @@ def quadruped(ctx, kind, c, t=0.0, gait=0.0, tack=None):
     if kind == 'horse':
         mane = '#2e1c1a'
         a = math.sin(t * (gait or 1.6)) * .16
-        ctx.save(); ctx.translate(-190, -50 + b); ctx.rotate(a + (.5 if gait else 0))
+        ctx.save(); ctx.translate(-190, -50 + b); ctx.rotate(a + (.5 if gait > 0 else 0))
         cel(ctx, P(('M', 20, -26), ('C', -70, -50, -110, 40, -96, 130), *jag([(-96, 130), (-80, 200), (-62, 160), (-44, 220), (-30, 150), (-8, 170)], 5), ('C', -20, 90, -30, 50, 24, 16), ('Z',)), mane); ctx.restore()
         _legs(ctx, (-118, 128), 40, 300, 62, c, '#3a2a28', t, gait, True)
         body = P(('M', -196, -50 + b), ('C', -176, -124 + b, -90, -112 + b, -20, -92 + b), ('C', 40, -76 + b, 70, -100 + b, 104, -136 + b), ('C', 140, -190 + b, 166, -260 + b, 208, -300 + b),
@@ -41,6 +42,34 @@ def quadruped(ctx, kind, c, t=0.0, gait=0.0, tack=None):
                 x, y = 128 + r * 78, 10 - r * 40 + b
             for i in range(7):
                 a = i / 6; flat(ctx, ellipse_path(108 + a * 122, -128 + math.sin(a * math.pi) * 96 + a * 20 + b, 13, 13), ('#c62f36', '#f0b638', '#3d7fd1')[i % 3], lw=4)
+    elif kind == 'pig':
+        _legs(ctx, (-120, 110), 110, 296, 62, c, '#7a4a44', t, gait, True)
+        body = P(('M', -236, 20 + b), ('C', -240, -130 + b, -110, -170 + b, 20, -160 + b), ('C', 110, -156 + b, 150, -176 + b, 210, -166 + b), ('C', 296, -150 + b, 330, -90 + b, 330, -40 + b), ('C', 326, 40 + b, 260, 70 + b, 200, 90 + b), ('C', 130, 190 + b, -120, 196 + b, -190, 140 + b), ('C', -226, 110 + b, -236, 70 + b, -236, 20 + b), ('Z',))
+        cel(ctx, body, c, light=(8, -22))
+        _legs(ctx, (-150, 146), 120, 300, 68, c, '#7a4a44', t, gait, False)
+        ctx.save(); body(ctx); ctx.clip(); flat(ctx, ellipse_path(-150, 110, 80, 66), c, ink=False); flat(ctx, ellipse_path(140, 104, 74, 60), c, ink=False)
+        for x, y, r in ((-90, -90, 46), (20, 30, 40), (-180, 20, 30)): flat(ctx, blob(x, y + b, r, r * .8, 8, .12, x), shade(c, .34), ink=False)
+        ctx.restore()
+        cel(ctx, P(('M', 316, -96 + b), ('C', 360, -100 + b, 384, -80 + b, 384, -40 + b), ('C', 384, 0 + b, 356, 14 + b, 316, 6 + b), ('C', 300, -30 + b, 300, -70 + b, 316, -96 + b), ('Z',)), lite(c, .16), light=(5, -8))
+        for y in (-62, -24): flat(ctx, ellipse_path(364, y + b, 7, 11), '#5a2a30', ink=False)
+        cel(ctx, P(('M', 170, -150 + b), ('L', 176, -246 + b), ('C', 230, -236 + b, 262, -190 + b, 250, -140 + b), ('Q', 210, -120 + b, 170, -150 + b), ('Z',)), dark(c, .1), light=(6, -6))
+        eye(ctx, 270, -84 + b, 14, 17, es, 'neutral', (.4, 0), bl)
+        m = abs(math.sin(t * 7)) * 8; curve(ctx, (316, 24 + b), (290, 44 + b + m), (260, 40 + b + m), (244, 24 + b), lw=6)
+        w = math.sin(t * 6) * 10; curve(ctx, (-234, -10 + b), (-300, -40 + w), (-250, -90 + w), (-286, -100 + w), lw=18); curve(ctx, (-234, -10 + b), (-300, -40 + w), (-250, -90 + w), (-286, -100 + w), lw=8, c=c)
+    elif kind == 'moose':
+        ant = '#d8b07a'
+        def antler(k):
+            cel(ctx, P(('M', 262, -330 + b), ('C', 250 + k, -390 + b, 180 + k, -400 + b, 120 + k, -420 + b), *jag([(120 + k, -420 + b), (70 + k, -520 + b), (116 + k, -490 + b), (110 + k, -580 + b), (166 + k, -510 + b), (190 + k, -600 + b), (220 + k, -508 + b), (276 + k, -570 + b), (272 + k, -470 + b)], 6), ('C', 290 + k, -420 + b, 296, -370 + b, 286, -330 + b), ('Z',)), dark(ant, .16) if k else ant, light=(6, -8))
+        antler(120)
+        _legs(ctx, (-126, 104), 40, 330, 56, c, '#2a1c18', t, gait, True)
+        body = P(('M', -210, -30 + b), ('C', -196, -120 + b, -100, -120 + b, -20, -130 + b), ('C', 40, -190 + b, 110, -210 + b, 150, -210 + b), ('C', 180, -260 + b, 210, -330 + b, 270, -340 + b), ('C', 330, -336 + b, 360, -270 + b, 400, -230 + b), ('C', 440, -200 + b, 440, -140 + b, 400, -132 + b), ('C', 360, -126 + b, 320, -160 + b, 290, -180 + b), ('C', 270, -130 + b, 250, -60 + b, 210, 0 + b), ('C', 190, 70 + b, 130, 96 + b, 60, 92 + b), ('C', -30, 110 + b, -120, 106 + b, -160, 96 + b), ('C', -206, 80 + b, -214, 30 + b, -210, -30 + b), ('Z',))
+        cel(ctx, body, c, light=(8, -18))
+        _legs(ctx, (-158, 140), 46, 334, 62, lite(c, .1), '#2a1c18', t, gait, False)
+        ctx.save(); body(ctx); ctx.clip(); flat(ctx, ellipse_path(-150, 40, 74, 66), c, ink=False); flat(ctx, ellipse_path(130, 40, 70, 62), c, ink=False)
+        flat(ctx, P(('M', 372, -260 + b), ('C', 420, -220 + b, 450, -120 + b, 380, -120 + b), ('C', 340, -150 + b, 350, -220 + b, 372, -260 + b), ('Z',)), lite(c, .2), ink=False); ctx.restore(); body(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(7); ctx.stroke()
+        cel(ctx, P(('M', 262, -176 + b), ('C', 250, -120 + b, 268, -80 + b, 278, -60 + b), ('C', 296, -90 + b, 300, -140 + b, 296, -170 + b), ('Z',)), dark(c, .2), light=(4, -4))
+        cel(ctx, P(('M', 236, -320 + b), ('C', 190, -340 + b, 150, -320 + b, 140, -296 + b), ('C', 170, -270 + b, 214, -276 + b, 240, -290 + b), ('Z',)), lite(c, .08)); antler(0)
+        eye(ctx, 308, -274 + b, 13, 16, es, 'neutral', (.4, 0), bl); flat(ctx, ellipse_path(406, -196 + b, 9, 11), INK, ink=False); curve(ctx, (424, -152 + b), (396, -146 + b), (372, -156 + b), (356, -172 + b), lw=6)
     elif kind == 'giraffe':
         _legs(ctx, (-96, 88), 40, 356, 50, c, '#5a3a2a', t, gait, True)
         sw = math.sin(t * 1.1) * 12

@@ -729,6 +729,21 @@ def draw_held(ctx, what, x, y):
         curve(ctx, (x - 10, y - 110), (x - 4, y - 106), (x + 4, y - 106), (x + 9, y - 111), lw=3)
         flat(ctx, poly_path([(x - 40, y - 14), (x + 30, y - 24), (x + 40, y - 8), (x - 30, y + 2)], smooth=True), '#e6bd86', lw=3)
         ctx.restore(); in_(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(4); ctx.stroke()
+    elif what == 'beans':
+        for i, a in enumerate((-.7, -.2, .35)):
+            ctx.save(); ctx.translate(x, y); ctx.rotate(a); cel(ctx, blob(0, -62, 20, 74, 10, 0, i), '#6fae4a')
+            for q in (-104, -72, -40): flat(ctx, ellipse_path(0, q, 11, 13), '#a4d67a', lw=3)
+            ctx.restore()
+    elif what == 'cash':
+        for q in (0, 1, 2):
+            yy = y - q * 26; cel(ctx, poly_path([(x - 78, yy), (x + 78, yy), (x + 78, yy - 46), (x - 78, yy - 46)]), '#9ac08a'); flat(ctx, poly_path([(x - 18, yy), (x + 18, yy), (x + 18, yy - 46), (x - 18, yy - 46)]), '#f4ecd4', lw=3)
+    elif what == 'tartplate':
+        cel(ctx, ellipse_path(x, y, 104, 20), '#c8ccd6')
+        for q in (-1, 0, 1): cel(ctx, poly_path([(x + q * 62 - 30, y - 40), (x + q * 62 + 30, y - 40), (x + q * 62 + 22, y - 6), (x + q * 62 - 22, y - 6)]), '#e0a458'); cel(ctx, ellipse_path(x + q * 62, y - 42, 30, 13), '#c8284a')
+    elif what == 'brush':
+        cel(ctx, poly_path([(x - 8, y + 120), (x + 8, y + 120), (x + 8, y - 130), (x - 8, y - 130)]), '#8a5a3a')
+        for q in range(12): a = q * math.pi / 6; line(ctx, [(x, y - 150), (x + math.cos(a) * 74, y - 150 + math.sin(a) * 60)], lw=11)
+        flat(ctx, ellipse_path(x, y - 150, 26, 22), '#4a4450', lw=4)
     elif what == 'smartphone':
         cel(ctx, poly_path([(x - 40, y - 130), (x + 36, y - 132), (x + 38, y + 14), (x - 38, y + 16)]), '#2a2638')
         flat(ctx, poly_path([(x - 32, y - 118), (x + 28, y - 120), (x + 30, y - 2), (x - 30, y)]), '#a8dcf0', lw=3)

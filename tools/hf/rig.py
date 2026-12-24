@@ -342,7 +342,8 @@ def nose(ctx, s, X):
         for d in (-12, 14): flat(ctx, ellipse_path(x + 12 + d, y + 8, 7, 12), INK, ink=False)
         return
     c = '#3a1f26' if sum(col(c)) < .6 else '#d4707e'
-    if s['sp'] in ('cat', 'lynx', 'panther', 'mouse', 'rat', 'rabbit', 'hare', 'hamster', 'poodle', 'polarbear'): c = '#d4707e'
+    if s.get('metalnose'): c = '#f2b52c'
+    elif s['sp'] in ('cat', 'lynx', 'panther', 'mouse', 'rat', 'rabbit', 'hare', 'hamster', 'poodle', 'polarbear'): c = '#d4707e'
     cel(ctx, P(('M', x - 40 * k, y - 12 * k), ('C', x - 36 * k, y - 40 * k, x + 34 * k, y - 34 * k, x + 41 * k, y + 2), ('C', x + 44 * k, y + 28 * k, x + 12 * k, y + 38 * k, x - 10 * k, y + 32 * k), ('C', x - 32 * k, y + 24 * k, x - 44 * k, y + 8 * k, x - 40 * k, y - 12 * k), ('Z',)), c, light=(4, -10), lw=OUT)
     flat(ctx, ellipse_path(x - 2, y - 17 * k, 14 * k, 6 * k, .15), '#ffffff', ink=False, alpha=.75)
 

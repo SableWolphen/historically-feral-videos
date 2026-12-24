@@ -39,7 +39,8 @@ def spoken(text):
     t = t.replace('&', 'and')
     return t
 
-SAY = {'Cher Ami': 'Share Ah-mee', 'Lubang': 'Loo-bahng', 'Hiroo Onoda': 'Hee-roh Oh-noh-dah', 'Onoda': 'Oh-noh-dah', 'Norio Suzuki': 'Noh-ree-oh Soo-zoo-kee', 'Bazalgette': 'Bazzle-jet', 'Thames': 'Tems',
+SAY = {'Lustig': 'Loo-stig', 'André Poisson': 'Ahn-dray Pwah-sohn', 'Wojtek': 'Voy-tek', 'Hamadan': 'Hah-mah-dahn', 'Monte Cassino': 'Mon-tay Cass-ee-no', 'Cassino': 'Cass-ee-no', 'Lyman Cutlar': 'Lye-mun Cutler', 'Poyais': 'Poy-ayz', 'Violet Jessop': 'Violet Jess-up', 'von Osten': 'fon Oh-sten', 'Von Osten': 'Fon Oh-sten', 'Wilhelm': 'Vil-helm', 'Pfungst': 'Foongst', 'Berners': 'Burners', 'Woolpit': 'Wool-pit', 'Berthier': 'Bair-tee-ay', 'Tilsit': 'Till-sit', 'Paul Thiébault': 'Paul Tee-ay-boh', 'Tycho Brahe': 'Tye-koh Brah', 'Tycho': 'Tye-koh', 'Johannes Kepler': 'Yo-hah-nes Kepler', 'D.B. Cooper': 'D B Cooper', 'FBI': 'F B I', 'Aegean': 'Uh-jee-un',
+       'Cher Ami': 'Share Ah-mee', 'Lubang': 'Loo-bahng', 'Hiroo Onoda': 'Hee-roh Oh-noh-dah', 'Onoda': 'Oh-noh-dah', 'Norio Suzuki': 'Noh-ree-oh Soo-zoo-kee', 'Bazalgette': 'Bazzle-jet', 'Thames': 'Tems',
        'Argonne': 'Ar-gon', 'Peruggia': 'Peh-roo-jah', 'Vincenzo': 'Vin-chen-zoh', 'Louvre': 'Loove', 'Scone': 'Skoon', 'Kashasha': 'Kah-shah-shah', 'Tanganyika': 'Tan-gan-yee-kah', 'Incitatus': 'In-sih-tah-tus', 'Suetonius': 'Swee-toh-nee-us',
        'Zheng Yi Sao': 'Jung Yee Sow', 'Ching Shih': 'Ching Shur', 'Zheng He': 'Jung Huh', 'Krakatoa': 'Krack-uh-toh-uh', 'Rodrigues': 'Roh-dree-gez', 'Hidesaburo Ueno': 'Hee-deh-sah-boo-roh Oo-eh-noh', 'Hachiko': 'Hah-chee-koh', 'Hachi': 'Hah-chee', 'Shibuya': 'Shih-boo-yah',
        'Seppala': 'Seh-pah-lah', 'Leonhard': 'Leonard', 'Cannae': 'Can-eye', 'Diogenes': 'Dye-oj-uh-neez', 'Othniel': 'Oth-nee-ul', 'Elasmosaurus': 'Ee-laz-muh-sore-us', 'Pepys': 'Peeps', 'Qilin': 'Chee-lin', 'qilin': 'chee-lin', 'Malindi': 'Mah-lin-dee', 'Sunol': 'Suh-nole',

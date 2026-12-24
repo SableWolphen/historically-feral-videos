@@ -31,7 +31,7 @@ def parse_script(path):
 def load_story(path):
     sp = importlib.util.spec_from_file_location('story', path); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m
 
-SPEC = ('mane', 'fur', 'light', 'hair', 'eye', 'nose', 'hairstyle', 'cheekc', 'snoutc', 'mustc', 'beardc', 'earcolor', 'lashes', 'scar', 'maskc', 'face', 'tailc', 'ears', 'snout', 'pawc', 'beakc', 'browc')
+SPEC = ('metalnose', 'mane', 'fur', 'light', 'hair', 'eye', 'nose', 'hairstyle', 'cheekc', 'snoutc', 'mustc', 'beardc', 'earcolor', 'lashes', 'scar', 'maskc', 'face', 'tailc', 'ears', 'snout', 'pawc', 'beakc', 'browc')
 def make_cast(cd):
     out = {}
     for cid, (sp, kw) in cd.items():
