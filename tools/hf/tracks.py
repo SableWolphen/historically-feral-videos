@@ -120,12 +120,13 @@ def ticking(sec):
         if k == 3: M.add(riser(4 * st), t0 + 12 * st, .13, 0, .3)
     return M.out(1.8)
 TRACKS = dict(sneaky=sneaky, bouncy=bouncy, beat=beat, haunted=haunted, ticking=ticking)
-def under(voice, sr, name, fx=None, start=0., level=.2):
+def under(voice, sr, name, fx=None, start=0., level=.2, bass=0.):
     """Voice with a track under it: the music dips while she talks and comes back up in the gaps."""
     from scipy.signal import resample_poly
     from math import gcd
     g = gcd(SR, sr); up = lambda x: resample_poly(x, SR // g, sr // g); v = up(voice); n = len(v); m = TRACKS[name](n / SR + .1)[:n]
     m = np.stack([m[:, c] - .45 * filt(m[:, c], [900, 3600], 'band', 1) for c in (0, 1)], 1)   # leave room for the voice
+    lo = np.stack([filt(m[:, c], 130, o=2) for c in (0, 1)], 1) * bass   # deep bass does not cover a voice, so it can stay up
     w = int(.18 * SR); e = np.convolve((np.abs(v) > .02).astype(float), np.ones(w) / w, 'same').clip(0, 1); vr = np.sqrt((v[np.abs(v) > .02] ** 2).mean())
-    m *= vr / .12 * level * 2 * (1 - .5 * e)[:, None]; f = int(.05 * SR); m[:f] *= np.linspace(0, 1, f)[:, None]; m[-SR:] *= np.linspace(1, 0, SR)[:, None]
+    m = (m * (1 - .5 * e)[:, None] + lo) * vr / .12 * level * 2; f = int(.05 * SR); m[:f] *= np.linspace(0, 1, f)[:, None]; m[-SR:] *= np.linspace(1, 0, SR)[:, None]
     y = v[:, None] * .95 + m + (0 if fx is None else up(fx)[:n, None]); return y / max(1, np.abs(y).max() / .97)

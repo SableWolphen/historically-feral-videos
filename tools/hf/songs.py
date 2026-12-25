@@ -342,11 +342,11 @@ def lurk(sec, lead='pluck'):
         if full and k in (1, 3): s.line('clar', [(8, H[-2][1], 3), (12, H[-1][1], 4)], a, 82)
         if b >= 2 or low: s.chord('choir' if B2 or low else 'str', _GC[k], a, 15.4, 74)
         if q % 4 >= 2: [s.n('vc', a + j, _GC[k][0] - 12, 1.3, 92 if j == 0 else 74) for j in (0, 3, 6, 8, 11, 14)]
-        if low: s.synth(sub(r, 15 * s.st), a, .26, 0, 0); [s.synth(K.tick(j == 0), a + j, .09, .3, .2) for j in (0, 4, 8, 12)]
+        if low: s.synth(sub(r, 15 * s.st), a, .62, 0, 0); [s.synth(K.tick(j == 0), a + j, .09, .3, .2) for j in (0, 4, 8, 12)]
         else:
             for i, j in enumerate(KP[k]):
-                nx = (KP[k] + (16,))[i + 1]; s.synth(sub(r + (12 if (k == 3 and i == 2) else 0), min(7, nx - j) * s.st * .98), a + j, .32, 0, 0)
-                if b >= 2: s.synth(K.kick(), a + j, .34); s.kicks.append((a + j) * s.st)
+                nx = (KP[k] + (16,))[i + 1]; s.synth(sub(r + (12 if (k == 3 and i == 2) else 0), min(7, nx - j) * s.st * .98), a + j, .78, 0, 0)
+                if b >= 2: s.synth(K.kick(), a + j, .62); s.kicks.append((a + j) * s.st)
             if b >= 2: s.synth(K.clap(), a + 8, .30, 0, .22); s.synth(K.snare(), a + 8, .16, 0, .15)
             else: s.synth(K.snap(), a + 8, .20, .1, .3)
             if b >= 2: [s.synth(K.hat(), a + j, .055 if j % 4 == 0 else .032, .2, .04) for j in range(0, 16, 2)]
