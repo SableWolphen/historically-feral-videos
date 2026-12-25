@@ -4,7 +4,7 @@
 - **Title:** He Left His Fortune to Whoever Had the Most Babies 👶
 - **Hook:** The baby race of Toronto
 - **Caption:** He died, and his will started a ten year baby race. Best prank ever, or the worst?
-- **Hashtags:** #historytok #weirdhistory #truestory #toronto #furrytok
+- **Hashtags:** #history #historytok #furrytok #toronto #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Great Stork Derby"; Snopes
 

@@ -4,7 +4,7 @@
 - **Title:** The Truth About King Tut's Curse 🪦
 - **Hook:** King Tut's curse is fake
 - **Caption:** They opened the tomb, and then people started dying. Or did they? Would you go in?
-- **Hashtags:** #historytok #egypt #kingtut #mythbusting #furrytok
+- **Hashtags:** #history #historytok #furrytok #egypt #mythbusting
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Curse of the pharaohs"
 

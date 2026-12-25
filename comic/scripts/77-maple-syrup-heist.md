@@ -4,7 +4,7 @@
 - **Title:** Thieves Stole $18 Million of Maple Syrup 🍁
 - **Hook:** They stole $18M of syrup
 - **Caption:** Nearly 3,000 tonnes of syrup, gone, one barrel at a time. What would you steal?
-- **Hashtags:** #historytok #weirdhistory #truecrime #canada #furrytok
+- **Hashtags:** #history #historytok #furrytok #canada #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Great Canadian Maple Syrup Heist"
 

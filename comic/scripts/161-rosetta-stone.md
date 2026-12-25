@@ -4,7 +4,7 @@
 - **Title:** One Broken Rock Cracked a Lost Language 🪨
 - **Hook:** The rock that cracked the code
 - **Caption:** Nobody could read hieroglyphs for about 1,400 years. Then a soldier found this. Should it go back to Egypt?
-- **Hashtags:** #historytok #ancientegypt #language #archaeology #furrytok
+- **Hashtags:** #history #historytok #furrytok #ancientegypt #weirdhistory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Rosetta Stone"; British Museum
 

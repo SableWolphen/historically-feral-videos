@@ -4,7 +4,7 @@
 - **Title:** The Lake That Killed 1,700 People in One Night 🌫️
 - **Hook:** The lake that killed
 - **Caption:** No fire. No flood. Just silence. Had you ever heard of Lake Nyos?
-- **Hashtags:** #historytok #darkhistory #lakenyos #science #furrytok
+- **Hashtags:** #history #historytok #furrytok #lakenyos #darkhistory
 - **Tone:** serious
 - **Checked against:** Wikipedia, "Lake Nyos disaster"; IFLScience, on Lake Nyos (survivor Ephriam Che)
 

@@ -4,7 +4,7 @@
 - **Title:** He Robbed a Town With Just a Costume 🎖️
 - **Hook:** He robbed a town in a costume
 - **Caption:** A used uniform, ten confused soldiers, and 4,000 marks. Would you have followed his orders?
-- **Hashtags:** #historytok #weirdhistory #germany #heist #furrytok
+- **Hashtags:** #history #historytok #furrytok #germany #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Wilhelm Voigt"
 

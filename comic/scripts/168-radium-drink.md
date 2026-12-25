@@ -4,7 +4,7 @@
 - **Title:** He Drank 1,400 Bottles of Radioactive Water ☢️
 - **Hook:** He drank radium every day
 - **Caption:** His doctor told him to. Would you have tried it?
-- **Hashtags:** #historytok #darkhistory #radium #medicalhistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #radium #darkhistory
 - **Tone:** dark
 - **Checked against:** Wikipedia, "Eben Byers", "Radithor" and "William J. A. Bailey"
 

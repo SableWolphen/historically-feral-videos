@@ -4,7 +4,7 @@
 - **Title:** He Flew to 16,000 Feet in a Lawn Chair 🎈
 - **Hook:** He flew in a lawn chair
 - **Caption:** 42 balloons, a pellet gun and some sandwiches. Would you get in?
-- **Hashtags:** #historytok #weirdhistory #lawnchairlarry #losangeles #furrytok
+- **Hashtags:** #history #historytok #furrytok #lawnchairlarry #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Lawnchair Larry flight"; Smithsonian National Air and Space Museum
 

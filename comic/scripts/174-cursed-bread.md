@@ -4,7 +4,7 @@
 - **Title:** The Bread That Made a Town Go Mad 🍞
 - **Hook:** The cursed bread
 - **Caption:** Over 250 people, one bakery, and still no final answer. What do you think it was?
-- **Hashtags:** #historytok #darkhistory #france #mystery #furrytok
+- **Hashtags:** #history #historytok #furrytok #france #darkhistory
 - **Tone:** dark
 - **Checked against:** Wikipedia, "1951 Pont-Saint-Esprit mass poisoning"
 

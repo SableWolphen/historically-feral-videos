@@ -1,6 +1,6 @@
 ### 76 bat-bombs | America Built a Bat Bomb 🦇 | America built a bat bomb | playful | 140
 caption: A dentist sent the idea to the White House. And it burned down the wrong building. Genius or crazy?
-tags: #historytok #weirdhistory #ww2history #bats #furrytok
+tags: #history #historytok #furrytok #bats #weirdhistory
 src: Wikipedia, "Bat bomb"; Atlas Obscura; National Park Service, Carlsbad Caverns
 cast: den=weasel.suit.brown.glasses fdr=lion.suit.navy gen=bear.mil.olive.officer sol=retriever.mil.olive sci=otter.robe.white
 - cavern | den:laugh:point | fx=bats shots=wcw | S: SCREECH | In World War Two, America spent about two million dollars trying to build a bomb full of live bats.
@@ -15,7 +15,7 @@ cast: den=weasel.suit.brown.glasses fdr=lion.suit.navy gen=bear.mil.olive.office
 
 ### 77 maple-syrup-heist | Thieves Stole $18 Million of Maple Syrup 🍁 | They stole $18M of syrup | playful | 138
 caption: Nearly 3,000 tonnes of syrup, gone, one barrel at a time. What would you steal?
-tags: #historytok #weirdhistory #truecrime #canada #furrytok
+tags: #history #historytok #furrytok #canada #weirdhistory
 src: Wikipedia, "Great Canadian Maple Syrup Heist"
 cast: thi=raccoon.sweater.black thi2=fox.sweater.green ins=badger.suit.brown.glasses cop=husky.mil.navy.officer jud=walrus.suit.black
 map1: -72,46.8,9; Quebec City,-71.21,46.81,0; Montreal,-73.57,45.5,0; Saint-Louis-de-Blandford,-72,46.25,1
@@ -31,7 +31,7 @@ map1: -72,46.8,9; Quebec City,-71.21,46.81,0; Montreal,-73.57,45.5,0; Saint-Loui
 
 ### 78 bobbie-wonder-dog | This Lost Dog Walked 2,500 Miles Home 🐕 | He walked 2,500 miles home | adventure | 124
 caption: Rivers, mountains, and a whole winter. He still found his way home. Could your dog do it?
-tags: #historytok #dogsoftiktok #truestory #oregon #furrytok
+tags: #history #historytok #furrytok #dogsoftiktok #truestory
 src: Wikipedia, "Bobbie the Wonder Dog"; Oregon Encyclopedia
 cast: bob=retriever.sweater.brown dad=bear.suit.green mom=rabbit.suit.pink wom=poodle.sweater.purple hum=badger.suit.navy.glasses
 map3: -104,42.5,48; Silverton,-122.78,45,1; Wolcott,-87.04,40.76,0; Rocky Mountains,-109,38.5,2; route -87.04,40.76 -93.6,41.6 -100,41.5 -104.9,39.8 -111,41.5 -116.2,43.6 -122.78,45
@@ -47,7 +47,7 @@ map3: -104,42.5,48; Silverton,-122.78,45,1; Wolcott,-87.04,40.76,0; Rocky Mounta
 
 ### 79 timothy-dexter | He Was So Bad at Business That He Got Rich 💰 | Bad ideas made him rich | playful | 138
 caption: He shipped coal to a coal town. It worked. Luckiest man ever, or secret genius?
-tags: #historytok #weirdhistory #funnyhistory #money #furrytok
+tags: #history #historytok #furrytok #money #weirdhistory
 src: Wikipedia, "Timothy Dexter"; Museum of Old Newbury
 cast: dex=boar.suit.purple.tophat riv=greyhound.suit.black.tophat sai=otter.mil.navy wife=cat.suit.green guy=badger.suit.brown
 - harbor | dex:laugh:cheer | fx=confetti shots=wcw | S: CHA-CHING | This man had some of the worst business ideas in history. And they kept making him rich.
@@ -62,7 +62,7 @@ cast: dex=boar.suit.purple.tophat riv=greyhound.suit.black.tophat sai=otter.mil.
 
 ### 80 pigeon-missile | They Trained Pigeons to Steer Bombs 🐦 | Pigeons steered bombs | playful | 140
 caption: It worked in tests. The military just couldn't stop laughing. Would you trust the pigeons?
-tags: #historytok #weirdhistory #ww2history #science #furrytok
+tags: #history #historytok #furrytok #ww2history #weirdhistory
 src: Wikipedia, "Project Pigeon"; B. F. Skinner, "Pigeons in a Pelican" (1960); Smithsonian
 cast: ski=wolf.suit.brown.glasses gen=walrus.mil.olive.officer gen2=badger.mil.olive.officer lab=mouse.robe.white
 - lab | ski:grin:point | back=pigeons shots=pwc | S: COO | In World War Two, a famous scientist trained pigeons to steer bombs.
@@ -77,7 +77,7 @@ cast: ski=wolf.suit.brown.glasses gen=walrus.mil.olive.officer gen2=badger.mil.o
 
 ### 81 stork-derby | He Left His Fortune to Whoever Had the Most Babies 👶 | The baby race of Toronto | playful | 134
 caption: He died, and his will started a ten year baby race. Best prank ever, or the worst?
-tags: #historytok #weirdhistory #truestory #toronto #furrytok
+tags: #history #historytok #furrytok #toronto #weirdhistory
 src: Wikipedia, "Great Stork Derby"; Snopes
 cast: mil=fox.suit.black.tophat law=badger.suit.navy.glasses mom=rabbit.suit.pink mom2=hamster.suit.green mom3=hare.suit.purple prie=goat.suit.black jud=walrus.suit.black.glasses en=boar.suit.brown en2=greyhound.suit.grey
 - street | mom:happy:hold:baby mom2:happy:hold:baby mom3:determined:hold:baby | fx=confetti shots=wcx | S: WAAAH | A rich man once left his fortune to whoever in Toronto could have the most babies.
@@ -92,7 +92,7 @@ cast: mil=fox.suit.black.tophat law=badger.suit.navy.glasses mom=rabbit.suit.pin
 
 ### 82 lightning-man | He Got Struck by Lightning 7 Times ⚡ | Struck by lightning 7 times | adventure | 126
 caption: Seven strikes. And then a bear showed up. Would you stand next to him?
-tags: #historytok #weirdhistory #truestory #nationalpark #furrytok
+tags: #history #historytok #furrytok #nationalpark #weirdhistory
 src: Wikipedia, "Roy Sullivan"; Guinness World Records
 cast: roy=husky.mil.green.officer bear=bear.sweater.brown wife=retriever.suit.pink
 map1: -79,38.3,7; Shenandoah,-78.45,38.53,1; Washington,-77.04,38.9,0; Virginia,-78.6,37.3,2
@@ -108,7 +108,7 @@ map1: -79,38.3,7; Shenandoah,-78.45,38.53,1; Washington,-77.04,38.9,0; Virginia,
 
 ### 83 raising-chicago | Chicago Lifted Its Buildings With People Inside 🏙️ | They lifted a whole city | adventure | 138
 caption: 6,000 jacks, 600 men, and the shops stayed open. Would you have stayed in the hotel?
-tags: #historytok #weirdhistory #chicago #engineering #furrytok
+tags: #history #historytok #furrytok #chicago #weirdhistory
 src: Wikipedia, "Raising of Chicago"; Encyclopedia of Chicago
 cast: eng=badger.suit.brown.tophat wor=bear.sweater.orange wor2=raccoon.sweater.blue gue=greyhound.suit.purple.tophat lady=poodle.suit.pink doc=otter.suit.black.glasses
 map1: -87.7,41.9,4; Chicago,-87.63,41.88,1; Lake Michigan,-87.0,42.6,2; Illinois,-88.8,41.2,2
@@ -124,7 +124,7 @@ map1: -87.7,41.9,4; Chicago,-87.63,41.88,1; Lake Michigan,-87.0,42.6,2; Illinois
 
 ### 84 whisky-war | Canada and Denmark Fought a War With Whisky 🥃 | A war fought with whisky | playful | 136
 caption: For almost 40 years, they fought by leaving each other bottles. Should all wars work like this?
-tags: #historytok #weirdhistory #canada #denmark #furrytok
+tags: #history #historytok #furrytok #canada #weirdhistory
 src: Wikipedia, "Whisky War"; Government of Canada statement, June 14, 2022
 cast: can=bear.mil.red.officer dan=husky.mil.navy.officer min=fox.suit.red min2=wolf.suit.navy
 map1: -58,77.5,60; Hans Island,-66.46,80.83,1; Greenland,-42,73,2; Canada,-90,72,2
@@ -140,7 +140,7 @@ map1: -58,77.5,60; Hans Island,-66.46,80.83,1; Greenland,-42,73,2; Canada,-90,72
 
 ### 85 operation-mincemeat | The Fake Officer Who Fooled Hitler 🕵️ | A fake officer fooled Hitler | adventure | 124
 caption: He never existed, and he helped win the war. His real name was Glyndwr Michael. Did you know about him?
-tags: #historytok #ww2history #spy #truestory #furrytok
+tags: #history #historytok #furrytok #spy #ww2history
 src: Wikipedia, "Operation Mincemeat"; Commonwealth War Graves Commission
 cast: spy=fox.mil.navy.officer spy2=otter.suit.brown.glasses cap=seal.mil.navy.officer spa=retriever.mil.green.officer ger=wolf.mil.grey.officer chu=badger.suit.black sol=bear.mil.olive
 map1: 8,40,40; Huelva,-6.95,37.26,1; Sicily,14.1,37.5,0; Greece,22.5,39.3,2; Sardinia,9,40.1,0
@@ -156,7 +156,7 @@ map1: 8,40,40; Huelva,-6.95,37.26,1; Sicily,14.1,37.5,0; Greece,22.5,39.3,2; Sar
 
 ### 86 dagen-h | A Whole Country Switched Sides of the Road Overnight 🚗 | A country switched sides | playful | 134
 caption: On September 3, 1967, at 5 AM, all of Sweden changed lanes. Could your country pull this off?
-tags: #historytok #weirdhistory #sweden #cars #furrytok
+tags: #history #historytok #furrytok #sweden #weirdhistory
 src: Wikipedia, "Dagen H"
 cast: dri=husky.sweater.blue wif=shiba.sweater.yellow pol=bear.mil.navy.officer min=goat.suit.brown.glasses sin=fox.sweater.red
 - road | dri:shock:cheer wif:shock:cover | back=cars shots=pwc | S: HOOOONK | One morning in 1967, every driver in Sweden had to switch to the other side of the road. At the exact same time.
@@ -171,7 +171,7 @@ cast: dri=husky.sweater.blue wif=shiba.sweater.yellow pol=bear.mil.navy.officer 
 
 ### 87 mammoth-cheese | The President Got a 1,235 Pound Cheese 🧀 | A 1,235 pound cheese | playful | 140
 caption: Every cow in town helped. Except the ones with the wrong politics. What would you do with it?
-tags: #historytok #weirdhistory #whitehouse #cheese #furrytok
+tags: #history #historytok #furrytok #whitehouse #weirdhistory
 src: Wikipedia, "Cheshire Mammoth Cheese"; Monticello, Thomas Jefferson Encyclopedia
 cast: jef=retriever.suit.blue lel=goat.suit.black far=badger.sweater.green far2=rabbit.sweater.red gue=poodle.suit.purple
 map4: -74.5,41,9; Washington,-77.04,38.9,1; Cheshire,-73.16,42.56,0; New York,-74,40.71,0; route -73.16,42.56 -73.8,42.2 -74,40.71 -74.3,39.4 -75,38.4 -76.1,37 -76.3,38.3 -76.6,39.25 -77.04,38.9
@@ -187,7 +187,7 @@ map4: -74.5,41,9; Washington,-77.04,38.9,1; Cheshire,-73.16,42.56,0; New York,-7
 
 ### 88 ghost-army | America's Secret Balloon Army 🎈 | They fought with fake tanks | adventure | 130
 caption: 1,100 artists and sound guys pretended to be thousands of soldiers. Would you have fallen for it?
-tags: #historytok #ww2history #weirdhistory #truestory #furrytok
+tags: #history #historytok #furrytok #weirdhistory #ww2history
 src: Wikipedia, "Ghost Army"; National WWII Museum, "Ghost Army"
 cast: art=fox.mil.olive art2=raccoon.mil.olive off=bear.mil.olive.officer ger=wolf.mil.grey.officer rad=mouse.mil.olive.headset
 - sunny | art:grin:cheer art2:laugh:cheer | back=tanklift shots=pwc | S: BOING | In World War Two, America had a secret army, with inflatable tanks.
@@ -202,7 +202,7 @@ cast: art=fox.mil.olive art2=raccoon.mil.olive off=bear.mil.olive.officer ger=wo
 
 ### 89 tomato-pills | Tomatoes Used to Be Sold as Medicine 🍅 | Tomatoes were medicine | playful | 138
 caption: First people thought they were poison. Then a doctor sold them as a cure. Do you like tomatoes?
-tags: #historytok #weirdhistory #foodhistory #ketchup #furrytok
+tags: #history #historytok #furrytok #foodhistory #weirdhistory
 src: JSTOR Daily, "Tomatoes as Medicine"; Mental Floss; Andrew F. Smith, "Tomato Pills Will Cure All Your Ills" (1991)
 cast: ben=weasel.suit.black.tophat mil=fox.suit.green.tophat lady=rabbit.suit.pink man=bear.suit.brown doc=badger.suit.navy.glasses kid=hamster.sweater.red
 - store | mil:grin:hold:glass | fx=confetti shots=wcw | S: STEP RIGHT UP | In the 1830s, Americans bought tomatoes as medicine. In a pill.
@@ -217,7 +217,7 @@ cast: ben=weasel.suit.black.tophat mil=fox.suit.green.tophat lady=rabbit.suit.pi
 
 ### 90 pizza-funeral | He Held a Funeral for 30,000 Pizzas 🍕 | A funeral for 30,000 pizzas | playful | 126
 caption: The governor came. There were flowers. And the pizzas were fine. What would you say at a pizza funeral?
-tags: #historytok #weirdhistory #pizza #michigan #furrytok
+tags: #history #historytok #furrytok #pizza #weirdhistory
 src: Wikipedia, "Great Michigan Pizza Funeral"; Atlas Obscura
 cast: mar=bear.suit.brown gov=greyhound.suit.navy ins=goat.suit.grey.glasses mou=mouse.sweater.yellow lady=retriever.suit.black
 map1: -84.5,44.4,9; Ossineke,-83.43,44.9,1; Detroit,-83.05,42.33,0; Michigan,-84.9,43.6,2

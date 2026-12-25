@@ -4,7 +4,7 @@
 - **Title:** Chicago Lifted Its Buildings With People Inside 🏙️
 - **Hook:** They lifted a whole city
 - **Caption:** 6,000 jacks, 600 men, and the shops stayed open. Would you have stayed in the hotel?
-- **Hashtags:** #historytok #weirdhistory #chicago #engineering #furrytok
+- **Hashtags:** #history #historytok #furrytok #chicago #weirdhistory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Raising of Chicago"; Encyclopedia of Chicago
 

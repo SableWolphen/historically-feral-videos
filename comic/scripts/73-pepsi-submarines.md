@@ -4,7 +4,7 @@
 - **Title:** Pepsi Once Got Paid in Submarines 🥤
 - **Hook:** Pepsi got 17 submarines
 - **Caption:** The Soviet Union had no money Pepsi could use. So they paid in warships. What would you do with a submarine?
-- **Hashtags:** #historytok #weirdhistory #pepsi #coldwar #furrytok
+- **Hashtags:** #history #historytok #furrytok #pepsi #weirdhistory
 - **Tone:** playful
 - **Checked against:** History.com, "How Pepsi Ended Up With Soviet Submarines"; Foreign Policy, "The Doomed Voyage of Pepsi's Soviet Navy"
 

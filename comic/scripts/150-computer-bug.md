@@ -4,7 +4,7 @@
 - **Title:** The First Computer Bug Was a Real Bug 🦋
 - **Hook:** The first bug was a moth
 - **Caption:** They taped it into the logbook, and it's in a museum. What's the worst bug you've dealt with?
-- **Hashtags:** #historytok #computer #coding #didyouknow #furrytok
+- **Hashtags:** #history #historytok #furrytok #computer #funnyhistory
 - **Tone:** playful
 - **Checked against:** JSTOR Daily, "The Bug in the Computer Bug Story"; Smithsonian National Museum of American History
 

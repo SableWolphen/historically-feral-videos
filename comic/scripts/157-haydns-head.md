@@ -4,7 +4,7 @@
 - **Title:** They Stole a Famous Composer's Head 🎼
 - **Hook:** They stole Haydn's head
 - **Caption:** It was missing for 145 years. And now there are two heads in his grave. What?!
-- **Hashtags:** #historytok #weirdhistory #classicalmusic #truecrime #furrytok
+- **Hashtags:** #history #historytok #furrytok #classicalmusic #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Haydn's head"
 

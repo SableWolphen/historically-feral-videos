@@ -4,7 +4,7 @@
 - **Title:** Parents Used to Mail Their Kids 📦
 - **Hook:** Parents mailed their kids
 - **Caption:** 15 cents of postage, and the baby was insured for $50. Who would you mail?
-- **Hashtags:** #historytok #weirdhistory #funnyhistory #mail #furrytok
+- **Hashtags:** #history #historytok #furrytok #mail #weirdhistory
 - **Tone:** playful
 - **Checked against:** Smithsonian Magazine, "A Brief History of Children Sent Through the Mail"; National Postal Museum
 

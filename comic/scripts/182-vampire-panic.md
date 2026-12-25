@@ -4,7 +4,7 @@
 - **Title:** They Thought She Was a Vampire 🧛
 - **Hook:** Rhode Island's vampire
 - **Caption:** 1892. Rhode Island. This really happened. Would you visit her grave?
-- **Hashtags:** #historytok #darkhistory #vampire #newengland #furrytok
+- **Hashtags:** #history #historytok #furrytok #vampire #darkhistory
 - **Tone:** dark
 - **Checked against:** Wikipedia, "Mercy Brown vampire incident"; Smithsonian Magazine, "The Great New England Vampire Panic"
 

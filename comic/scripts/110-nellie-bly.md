@@ -4,7 +4,7 @@
 - **Title:** She Raced Around the World in 72 Days 🌍
 - **Hook:** Around the world in 72 days
 - **Caption:** One dress, one bag, and a secret rival. Could you pack that light?
-- **Hashtags:** #historytok #womenshistory #travel #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #womenshistory #truestory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Around the World in Seventy-Two Days"; Library of Congress
 

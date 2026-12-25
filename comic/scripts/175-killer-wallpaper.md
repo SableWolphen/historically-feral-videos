@@ -4,7 +4,7 @@
 - **Title:** The Color That Killed People 💚
 - **Hook:** The killer color
 - **Caption:** It was in wallpaper, toys, and even candy. Would you have worn it?
-- **Hashtags:** #historytok #darkhistory #victorian #fashionhistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #victorian #darkhistory
 - **Tone:** dark
 - **Checked against:** Wikipedia, "Scheele's green" and "Paris green"
 

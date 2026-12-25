@@ -4,7 +4,7 @@
 - **Title:** A Baboon Worked for the Railway 🚂
 - **Hook:** A baboon worked for the railway
 - **Caption:** Nine years on the job, paid partly in beer, and reportedly zero mistakes. Would you ride his train?
-- **Hashtags:** #historytok #weirdhistory #baboon #trains #furrytok
+- **Hashtags:** #history #historytok #furrytok #baboon #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Jack (baboon)"; Nature letter by Nisbet, 1990; Albany Museum
 

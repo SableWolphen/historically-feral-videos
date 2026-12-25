@@ -4,7 +4,7 @@
 - **Title:** Shakespeare Put a Curse on His Own Grave 💀
 - **Hook:** Shakespeare's cursed grave
 - **Caption:** Then in 2016, scientists scanned it. Something's off. Where do you think his head is?
-- **Hashtags:** #historytok #shakespeare #mystery #booktok #furrytok
+- **Hashtags:** #history #historytok #furrytok #shakespeare #mystery
 - **Tone:** adventure
 - **Checked against:** Smithsonian Magazine, "Did Shakespeare Lose His Head?" (2016)
 

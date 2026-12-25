@@ -4,7 +4,7 @@
 - **Title:** The Cook Who Made Everyone Sick 🍳
 - **Hook:** Everyone she fed got sick
 - **Caption:** She never felt sick a day. They locked her up for 26 years. Was that fair?
-- **Hashtags:** #historytok #darkhistory #typhoidmary #newyorkhistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #typhoidmary #darkhistory
 - **Tone:** dark
 - **Checked against:** Wikipedia, "Mary Mallon"
 

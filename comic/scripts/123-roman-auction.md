@@ -4,7 +4,7 @@
 - **Title:** The Roman Empire Was Sold at an Auction 🔨
 - **Hook:** They auctioned the Roman Empire
 - **Caption:** The winner paid 25,000 coins per soldier. He lasted 66 days. Worth it?
-- **Hashtags:** #historytok #ancientrome #romanempire #weirdhistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #ancientrome #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Didius Julianus"; Cassius Dio, Roman History, book 74
 

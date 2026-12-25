@@ -4,7 +4,7 @@
 - **Title:** The First Strike Ever Was Over Late Paychecks 🌾
 - **Hook:** The first strike in history
 - **Caption:** Pyramids were old news by then. They just wanted their grain. Would you have walked out?
-- **Hashtags:** #historytok #ancientegypt #work #didyouknow #furrytok
+- **Hashtags:** #history #historytok #furrytok #ancientegypt #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Deir el-Medina"; Museo Egizio, Turin (Strike Papyrus)
 

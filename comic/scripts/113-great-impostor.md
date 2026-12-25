@@ -4,7 +4,7 @@
 - **Title:** A Fake Doctor Did Real Surgery on a Warship 🩺
 - **Hook:** The fake doctor who saved lives
 - **Caption:** He was never a doctor. Or a monk. Or a professor. But he got the jobs. Hero or criminal?
-- **Hashtags:** #historytok #truestory #conman #koreanwar #furrytok
+- **Hashtags:** #history #historytok #furrytok #conman #truestory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Ferdinand Waldo Demara"; Legion Magazine
 

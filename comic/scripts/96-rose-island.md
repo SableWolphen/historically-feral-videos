@@ -4,7 +4,7 @@
 - **Title:** He Built His Own Country. Italy Blew It Up. 🌹
 - **Hook:** Italy blew up his country
 - **Caption:** A platform, a bar, a post office, and a president. It lasted less than two months. Would you move there?
-- **Hashtags:** #historytok #weirdhistory #italy #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #italy #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Republic of Rose Island"
 

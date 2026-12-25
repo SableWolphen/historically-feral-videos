@@ -4,7 +4,7 @@
 - **Title:** He Cooked an Omelet on a Tightrope Over Niagara 🍳
 - **Hook:** He cooked on a tightrope
 - **Caption:** Then he carried his manager across on his back. Would you have trusted him?
-- **Hashtags:** #historytok #circus #niagarafalls #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #circus #truestory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Charles Blondin"; Smithsonian Magazine, "The Daredevil of Niagara Falls"
 

@@ -4,7 +4,7 @@
 - **Title:** He Was So Bad at Business That He Got Rich 💰
 - **Hook:** Bad ideas made him rich
 - **Caption:** He shipped coal to a coal town. It worked. Luckiest man ever, or secret genius?
-- **Hashtags:** #historytok #weirdhistory #funnyhistory #money #furrytok
+- **Hashtags:** #history #historytok #furrytok #money #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Timothy Dexter"; Museum of Old Newbury
 

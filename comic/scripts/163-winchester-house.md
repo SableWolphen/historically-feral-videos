@@ -4,7 +4,7 @@
 - **Title:** The Truth About the Winchester Mystery House 👻
 - **Hook:** The haunted house lie
 - **Caption:** 160 rooms, stairs to nowhere, and a ghost story someone made up. Would you spend the night?
-- **Hashtags:** #historytok #haunted #mythbusting #california #furrytok
+- **Hashtags:** #history #historytok #furrytok #haunted #mythbusting
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Winchester Mystery House"; Mary Jo Ignoffo, Captive of the Labyrinth
 

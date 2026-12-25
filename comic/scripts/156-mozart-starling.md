@@ -4,7 +4,7 @@
 - **Title:** Mozart Held a Funeral for His Bird 🐦
 - **Hook:** Mozart's bird knew his song
 - **Caption:** There was a procession, veils, and a poem. What would you do for your pet?
-- **Hashtags:** #historytok #mozart #classicalmusic #birdtok #furrytok
+- **Hashtags:** #history #historytok #furrytok #mozart #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Mozart's starling"
 

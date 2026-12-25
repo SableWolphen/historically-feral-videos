@@ -1,6 +1,6 @@
 ### 106 carrington | A Solar Storm Set the Telegraphs Sparking ☀️ | The sun broke the internet of 1859 | adventure | 112
 caption: The sky glowed so bright that people got up and made breakfast. What would you do with no internet?
-tags: #historytok #space #solarstorm #science #furrytok
+tags: #history #historytok #furrytok #space #science
 src: Wikipedia, "Carrington Event"; Lloyd's of London and AER, 2013
 cast: car=goat.suit.brown.glasses ope=fox.suit.green ope2=raccoon.suit.blue min=bear.sweater.orange min2=badger.sweater.green sci=otter.robe.white.glasses
 - aurora | ope:shock:cheer | fx=sparks shots=wcw | S: ZZZAP | In 1859, a storm from the sun hit Earth so hard that telegraph machines threw sparks.
@@ -15,7 +15,7 @@ cast: car=goat.suit.brown.glasses ope=fox.suit.green ope2=raccoon.suit.blue min=
 
 ### 107 tunguska | Something Exploded Over Siberia in 1908 ☄️ | It flattened a forest | adventure | 142
 caption: No crater. Just millions of trees, all lying flat. What do you think it was?
-tags: #historytok #mystery #space #science #furrytok
+tags: #history #historytok #furrytok #space #mystery
 src: Wikipedia, "Tunguska event"; NASA
 cast: wit=bear.sweater.brown kul=wolf.suit.olive.glasses kul2=badger.sweater.green sco=lynx.suit.blue sci=otter.robe.white.glasses
 map1: 97,58,60; Tunguska,101.9,60.89,1; Moscow,37.6,55.75,0; Siberia,100,66.5,2
@@ -31,7 +31,7 @@ map1: 97,58,60; Tunguska,101.9,60.89,1; Moscow,37.6,55.75,0; Siberia,100,66.5,2
 
 ### 108 baarle | This Town Is in Two Countries at Once 🇧🇪🇳🇱 | One house, two countries | playful | 134
 caption: The border goes through living rooms, shops, and one front door. Which side would you sleep on?
-tags: #historytok #geography #didyouknow #weirdhistory #furrytok
+tags: #history #historytok #furrytok #geography #weirdhistory
 src: Wikipedia, "Baarle-Nassau" and "Baarle-Hertog"
 cast: bel=fox.suit.yellow dut=rabbit.suit.orange lor=lion.mil.purple duk=boar.mil.red.crown lady=retriever.sweater.pink off=goat.suit.navy.glasses
 map1: 4.8,51.5,4.5; Baarle,4.93,51.44,1; Antwerp,4.4,51.22,0; Rotterdam,4.48,51.92,0; The Netherlands,5.6,51.95,2; Belgium,5.0,50.95,2
@@ -47,7 +47,7 @@ map1: 4.8,51.5,4.5; Baarle,4.93,51.44,1; Antwerp,4.4,51.22,0; Rotterdam,4.48,51.
 
 ### 109 bir-tawil | The Land No Country Wants 🏜️ | The land nobody wants | playful | 142
 caption: 795 square miles, totally unclaimed. Would you plant a flag?
-tags: #historytok #geography #didyouknow #egypt #furrytok
+tags: #history #historytok #furrytok #geography #funnyhistory
 src: Wikipedia, "Bir Tawil"
 cast: egy=greyhound.suit.red.glasses sud=lynx.suit.green bri=walrus.suit.navy.tophat tra=raccoon.sweater.orange kin=hamster.robe.purple.crown
 map1: 34,22.5,14; Bir Tawil,33.74,21.87,1; Egypt,31,25.5,2; Sudan,31.5,18.6,2; Red Sea,38,21.5,2
@@ -63,7 +63,7 @@ map1: 34,22.5,14; Bir Tawil,33.74,21.87,1; Egypt,31,25.5,2; Sudan,31.5,18.6,2; R
 
 ### 110 nellie-bly | She Raced Around the World in 72 Days 🌍 | Around the world in 72 days | adventure | 122
 caption: One dress, one bag, and a secret rival. Could you pack that light?
-tags: #historytok #womenshistory #travel #truestory #furrytok
+tags: #history #historytok #furrytok #womenshistory #truestory
 src: Wikipedia, "Around the World in Seventy-Two Days"; Library of Congress
 cast: nel=fox.suit.brown bos=boar.suit.black.glasses ver=badger.suit.navy riv=poodle.suit.purple off=walrus.mil.navy.officer mon=monkey.sweater.red
 map5: 0,20,300; New York,-74,40.7,1; London,0,51.5,0; Singapore,103.8,1.35,0; Hong Kong,114.2,22.3,0; San Francisco,-122.4,37.8,0
@@ -79,7 +79,7 @@ map5: 0,20,300; New York,-74,40.7,1; London,0,51.5,0; Singapore,103.8,1.35,0; Ho
 
 ### 111 niagara-barrel | She Went Over Niagara Falls in a Barrel. At 63. 🛢️ | She was 63. In a barrel. | playful | 134
 caption: She tested it on her cat first. (The cat was okay.) Would you do it for a million dollars?
-tags: #historytok #womenshistory #niagarafalls #weirdhistory #furrytok
+tags: #history #historytok #furrytok #womenshistory #weirdhistory
 src: Wikipedia, "Annie Edson Taylor"; Niagara Falls Museum
 cast: ann=rabbit.suit.purple.glasses man=raccoon.suit.black.tophat cat=cat.sweater.grey fri=bear.sweater.green res=otter.sweater.orange
 - niagara | . | back=barrelfall shots=pp | S: AAAAAH | In 1901, a woman went over Niagara Falls in a wooden barrel. On her sixty third birthday.
@@ -94,7 +94,7 @@ cast: ann=rabbit.suit.purple.glasses man=raccoon.suit.black.tophat cat=cat.sweat
 
 ### 112 blondin | He Cooked an Omelet on a Tightrope Over Niagara 🍳 | He cooked on a tightrope | adventure | 136
 caption: Then he carried his manager across on his back. Would you have trusted him?
-tags: #historytok #circus #niagarafalls #truestory #furrytok
+tags: #history #historytok #furrytok #circus #truestory
 src: Wikipedia, "Charles Blondin"; Smithsonian Magazine, "The Daredevil of Niagara Falls"
 cast: blo=squirrel.sweater.pink col=badger.suit.brown lady=poodle.suit.purple man=bear.suit.navy.tophat che=squirrel.sweater.pink
 map1: -78.5,43.3,6; Niagara Falls,-79.07,43.08,1; Toronto,-79.38,43.65,0; Buffalo,-78.88,42.89,0; New York,-76.4,42.9,2
@@ -110,7 +110,7 @@ map1: -78.5,43.3,6; Niagara Falls,-79.07,43.08,1; Toronto,-79.38,43.65,0; Buffal
 
 ### 113 great-impostor | A Fake Doctor Did Real Surgery on a Warship 🩺 | The fake doctor who saved lives | adventure | 116
 caption: He was never a doctor. Or a monk. Or a professor. But he got the jobs. Hero or criminal?
-tags: #historytok #truestory #conman #koreanwar #furrytok
+tags: #history #historytok #furrytok #conman #truestory
 src: Wikipedia, "Ferdinand Waldo Demara"; Legion Magazine
 cast: dem=tanuki.suit.brown mon=tanuki.robe.brown doc=tanuki.robe.white sol=retriever.mil.green cap=husky.mil.navy.officer cyr=badger.robe.white.glasses war=bear.mil.grey.officer
 - sub | doc:worried:hold:glass | shots=wcw | S: UH OH | In the Korean War, a Navy ship had a surgeon who saved lives. There was just one problem. He wasn't a doctor.
@@ -125,7 +125,7 @@ cast: dem=tanuki.suit.brown mon=tanuki.robe.brown doc=tanuki.robe.white sol=retr
 
 ### 114 captain-kopenick | He Robbed a Town With Just a Costume 🎖️ | He robbed a town in a costume | playful | 122
 caption: A used uniform, ten confused soldiers, and 4,000 marks. Would you have followed his orders?
-tags: #historytok #weirdhistory #germany #heist #furrytok
+tags: #history #historytok #furrytok #germany #weirdhistory
 src: Wikipedia, "Wilhelm Voigt"
 cast: voi=weasel.mil.navy.officer old=weasel.suit.brown sol=husky.mil.blue.officer sol2=retriever.mil.blue.officer may=boar.suit.black.glasses kai=lion.mil.white.crown cop=bear.mil.green.officer
 map1: 11.8,52.3,9; Berlin,13.4,52.52,1; Hamburg,10,53.55,0; Germany,10.2,51.2,2
@@ -141,7 +141,7 @@ map1: 11.8,52.3,9; Berlin,13.4,52.52,1; Hamburg,10,53.55,0; Germany,10.2,51.2,2
 
 ### 115 princess-caraboo | A Fake Princess Fooled a Whole Town 👑 | The fake princess | playful | 150
 caption: Nobody could understand a word she said. Because she made it all up. Would you have believed her?
-tags: #historytok #weirdhistory #princess #england #furrytok
+tags: #history #historytok #furrytok #princess #weirdhistory
 src: Wikipedia, "Princess Caraboo"; Bristol Museums
 cast: car=cat.robe.purple mar=cat.suit.brown lady=poodle.suit.pink wor=boar.suit.navy.tophat sai=raccoon.mil.blue.tricorn doc=goat.suit.black.glasses nea=rabbit.suit.green.glasses
 map1: -2.8,51.5,4.5; Almondsbury,-2.57,51.55,1; London,-.12,51.5,0; England,-1.6,52.1,2
@@ -157,7 +157,7 @@ map1: -2.8,51.5,4.5; Almondsbury,-2.57,51.55,1; London,-.12,51.5,0; England,-1.6
 
 ### 116 tichborne | A Butcher Said He Was Her Long Lost Son ⚖️ | He said he was her dead son | adventure | 126
 caption: The body didn't match. The voice didn't match. She believed him anyway. Would you?
-tags: #historytok #truecrime #truestory #victorian #furrytok
+tags: #history #historytok #furrytok #victorian #truecrime
 src: Wikipedia, "Tichborne case"
 cast: rog=greyhound.suit.navy mum=hare.suit.black but=walrus.suit.brown law=fox.suit.green.glasses bro=badger.suit.grey jud=goat.suit.black.glasses
 map1: 60,0,190; Lost at sea,-38,-20,0; Wagga Wagga,147.4,-35.1,1; Paris,2.35,48.86,0; Australia,134,-25,2; Africa,20,8,2
@@ -173,7 +173,7 @@ map1: 60,0,190; Lost at sea,-38,-20,0; Wagga Wagga,147.4,-35.1,1; Paris,2.35,48.
 
 ### 117 otzi | Hikers Found a Body. It Was 5,000 Years Old. 🧊 | A 5,000 year old murder | adventure | 128
 caption: We know his last meal, his tattoos, and how he died. We just don't know who did it. Any theories?
-tags: #historytok #archaeology #mystery #truecrime #furrytok
+tags: #history #historytok #furrytok #archaeology #mystery
 src: Wikipedia, "Ötzi"; South Tyrol Museum of Archaeology
 cast: hik=husky.sweater.blue hik2=rabbit.sweater.red cop=bear.mil.green.officer sci=otter.robe.white.glasses otz=lynx.robe.brown off=fox.suit.navy
 map1: 11.2,46.8,7; Found here,10.84,46.78,1; Innsbruck,11.4,47.27,0; Italy,11.6,45.4,2; Austria,13.3,47.5,2
@@ -189,7 +189,7 @@ map1: 11.2,46.8,7; Found here,10.84,46.78,1; Innsbruck,11.4,47.27,0; Italy,11.6,
 
 ### 118 terracotta-army | Farmers Digging a Well Found 8,000 Soldiers 🗿 | They dug a well. Found an army. | adventure | 118
 caption: And the emperor's real tomb still hasn't been opened. Should they open it?
-tags: #historytok #china #archaeology #terracottaarmy #furrytok
+tags: #history #historytok #furrytok #china #weirdhistory
 src: Wikipedia, "Terracotta Army"; National Geographic
 cast: far=bear.sweater.blue far2=tanuki.sweater.brown emp=tiger.robe.red.crown sci=otter.robe.white.glasses art=panda.robe.green arc=cat.suit.brown.glasses
 map1: 110,33.5,24; Xi'an,108.94,34.34,1; Beijing,116.4,39.9,0; China,105,30.2,2
@@ -205,7 +205,7 @@ map1: 110,33.5,24; Xi'an,108.94,34.34,1; Beijing,116.4,39.9,0; China,105,30.2,2
 
 ### 119 lascaux | Four Teenagers Found a 17,000 Year Old Secret 🐂 | Teens found a secret cave | adventure | 132
 caption: One dog, one hole in the ground, and 600 ancient paintings. Would you have gone in?
-tags: #historytok #archaeology #cave #truestory #furrytok
+tags: #history #historytok #furrytok #archaeology #truestory
 src: Wikipedia, "Lascaux"; French Ministry of Culture, Lascaux
 cast: mar=fox.sweater.green jac=raccoon.sweater.blue sim=hamster.sweater.yellow tea=goat.suit.brown.glasses tou=bear.suit.navy sci=otter.robe.white.glasses anc=lynx.robe.brown
 map1: 2,46.3,14; Lascaux,1.17,45.05,1; Paris,2.35,48.86,0; France,3.4,47.2,2
@@ -221,7 +221,7 @@ map1: 2,46.3,14; Lascaux,1.17,45.05,1; Paris,2.35,48.86,0; France,3.4,47.2,2
 
 ### 120 mummys-curse | The Truth About King Tut's Curse 🪦 | King Tut's curse is fake | playful | 142
 caption: They opened the tomb, and then people started dying. Or did they? Would you go in?
-tags: #historytok #egypt #kingtut #mythbusting #furrytok
+tags: #history #historytok #furrytok #egypt #mythbusting
 src: Wikipedia, "Curse of the pharaohs"
 cast: how=badger.suit.brown.glasses car=greyhound.suit.grey.tophat rep=fox.suit.green con=walrus.suit.navy.glasses sci=otter.robe.white tut=lion.robe.yellow.crown
 map1: 31,27,11; Valley of the Kings,32.6,25.74,1; Cairo,31.24,30.04,0; Egypt,28.6,27.6,2

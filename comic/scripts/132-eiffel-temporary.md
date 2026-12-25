@@ -4,7 +4,7 @@
 - **Title:** Paris Was Going to Tear Down the Eiffel Tower 🗼
 - **Hook:** They hated the Eiffel Tower
 - **Caption:** Famous artists called it useless and monstrous. A radio antenna saved it. Pretty or ugly?
-- **Hashtags:** #historytok #paris #eiffeltower #didyouknow #furrytok
+- **Hashtags:** #history #historytok #furrytok #paris #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Eiffel Tower"; official site of the Eiffel Tower
 

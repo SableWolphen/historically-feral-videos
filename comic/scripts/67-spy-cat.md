@@ -4,7 +4,7 @@
 - **Title:** The CIA Tried to Make a Cat a Spy 🐈
 - **Hook:** The CIA built a spy cat
 - **Caption:** Millions of dollars, one microphone, and a cat who did not care. Would your cat make a good spy?
-- **Hashtags:** #historytok #weirdhistory #cia #cattok #furrytok
+- **Hashtags:** #history #historytok #furrytok #cia #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Acoustic Kitty"; CIA memo of March 1967, National Security Archive
 

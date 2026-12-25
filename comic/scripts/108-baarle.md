@@ -4,7 +4,7 @@
 - **Title:** This Town Is in Two Countries at Once 🇧🇪🇳🇱
 - **Hook:** One house, two countries
 - **Caption:** The border goes through living rooms, shops, and one front door. Which side would you sleep on?
-- **Hashtags:** #historytok #geography #didyouknow #weirdhistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #geography #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Baarle-Nassau" and "Baarle-Hertog"
 

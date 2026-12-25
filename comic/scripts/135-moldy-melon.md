@@ -4,7 +4,7 @@
 - **Title:** A Moldy Melon Saved Millions of Lives 🍈
 - **Hook:** A moldy melon saved millions
 - **Caption:** From a fruit market in Peoria, Illinois. Next time, check the fridge. What's growing in yours?
-- **Hashtags:** #historytok #science #penicillin #ww2history #furrytok
+- **Hashtags:** #history #historytok #furrytok #penicillin #science
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "History of penicillin"; USDA ARS, "The Enduring Mystery of Moldy Mary"; Smithsonian Magazine
 

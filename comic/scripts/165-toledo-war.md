@@ -4,7 +4,7 @@
 - **Title:** Ohio and Michigan Went to War Over Toledo 🏈
 - **Hook:** Ohio and Michigan went to war
 - **Caption:** One injury. One penknife. And Michigan got the better deal. Whose side are you on?
-- **Hashtags:** #historytok #ohio #michigan #funnyhistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #ohio #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Toledo War"
 

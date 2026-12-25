@@ -4,7 +4,7 @@
 - **Title:** Hikers Found a Body. It Was 5,000 Years Old. 🧊
 - **Hook:** A 5,000 year old murder
 - **Caption:** We know his last meal, his tattoos, and how he died. We just don't know who did it. Any theories?
-- **Hashtags:** #historytok #archaeology #mystery #truecrime #furrytok
+- **Hashtags:** #history #historytok #furrytok #archaeology #mystery
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Ötzi"; South Tyrol Museum of Archaeology
 

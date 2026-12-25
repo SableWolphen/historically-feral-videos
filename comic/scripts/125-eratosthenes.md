@@ -4,7 +4,7 @@
 - **Title:** He Measured the Earth With a Stick 🌍
 - **Hook:** He measured Earth with a stick
 - **Caption:** No satellites, no planes, over 2,200 years ago. How close do you think he got?
-- **Hashtags:** #historytok #science #ancientgreece #math #furrytok
+- **Hashtags:** #history #historytok #furrytok #ancientgreece #science
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Eratosthenes"
 

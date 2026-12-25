@@ -4,7 +4,7 @@
 - **Title:** Australia Gave NASA a Ticket for Littering 🎫
 - **Hook:** NASA got a littering ticket
 - **Caption:** A space station fell on their town. So they fined NASA $400. Would you have paid it?
-- **Hashtags:** #historytok #space #nasa #australia #furrytok
+- **Hashtags:** #history #historytok #furrytok #space #funnyhistory
 - **Tone:** playful
 - **Checked against:** Mental Floss, "NASA's Unpaid $400 Littering Ticket"; Guinness World Records, "First fine for littering from space"; Esperance Museum
 

@@ -4,7 +4,7 @@
 - **Title:** He Mailed a Dead Moose to France to Win an Argument 🫎
 - **Hook:** He mailed a moose to France
 - **Caption:** A French scientist said American animals were tiny. So Thomas Jefferson sent proof. How petty are you?
-- **Hashtags:** #historytok #weirdhistory #funnyhistory #moose #furrytok
+- **Hashtags:** #history #historytok #furrytok #moose #weirdhistory
 - **Tone:** playful
 - **Checked against:** Monticello, Thomas Jefferson Encyclopedia, "American Moose"
 

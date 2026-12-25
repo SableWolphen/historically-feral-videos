@@ -4,7 +4,7 @@
 - **Title:** The Medicine That Tasted Like Raspberries ☠️
 - **Hook:** The raspberry poison
 - **Caption:** They checked the flavor. They never checked if it was safe. Did you know this one?
-- **Hashtags:** #historytok #darkhistory #medicalhistory #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #medicalhistory #darkhistory
 - **Tone:** dark
 - **Checked against:** FDA, "Sulfanilamide Disaster"; Wikipedia, "Elixir sulfanilamide"
 

@@ -4,7 +4,7 @@
 - **Title:** They Fell Asleep for Decades 😴
 - **Hook:** The living statues
 - **Caption:** It showed up, froze people in place, and disappeared. Did you know about this one?
-- **Hashtags:** #historytok #darkhistory #medicalhistory #mystery #furrytok
+- **Hashtags:** #history #historytok #furrytok #medicalhistory #darkhistory
 - **Tone:** dark
 - **Checked against:** Wikipedia, "Encephalitis lethargica", "Awakenings (book)" and "Oliver Sacks"
 

@@ -4,7 +4,7 @@
 - **Title:** Iceland Beat Britain in a War Over Fish 🐟
 - **Hook:** Iceland won a war over fish
 - **Caption:** Tiny coast guard, huge navy, one secret weapon: scissors. Who were you rooting for?
-- **Hashtags:** #historytok #weirdhistory #iceland #fish #furrytok
+- **Hashtags:** #history #historytok #furrytok #iceland #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Cod Wars"
 

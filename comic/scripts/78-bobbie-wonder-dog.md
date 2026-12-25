@@ -4,7 +4,7 @@
 - **Title:** This Lost Dog Walked 2,500 Miles Home 🐕
 - **Hook:** He walked 2,500 miles home
 - **Caption:** Rivers, mountains, and a whole winter. He still found his way home. Could your dog do it?
-- **Hashtags:** #historytok #dogsoftiktok #truestory #oregon #furrytok
+- **Hashtags:** #history #historytok #furrytok #dogsoftiktok #truestory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Bobbie the Wonder Dog"; Oregon Encyclopedia
 

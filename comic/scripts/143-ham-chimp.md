@@ -4,7 +4,7 @@
 - **Title:** A Chimp Went to Space Before Any American 🐵
 - **Hook:** The first chimp in space
 - **Caption:** He did his job at 5,000 miles an hour, and he did it well. Did you know about Ham?
-- **Hashtags:** #historytok #space #nasa #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #space #truestory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Ham (chimpanzee)"; NASA History
 

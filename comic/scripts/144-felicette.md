@@ -4,7 +4,7 @@
 - **Title:** The Only Cat to Ever Go to Space 🐈‍⬛
 - **Hook:** The only cat in space
 - **Caption:** Her name was Félicette. It took 56 years for her to get a statue. Did you know about her?
-- **Hashtags:** #historytok #space #cattok #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #space #truestory
 - **Tone:** serious
 - **Checked against:** Wikipedia, "Félicette"; International Space University
 

@@ -4,7 +4,7 @@
 - **Title:** The Fake Skull That Fooled Science for 41 Years 💀
 - **Hook:** It fooled science for 41 years
 - **Caption:** Part human, part orangutan, 100% fake. Who's the best liar in history?
-- **Hashtags:** #historytok #science #hoax #weirdhistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #hoax #science
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Piltdown Man"; Royal Society Open Science, 2016; Natural History Museum
 

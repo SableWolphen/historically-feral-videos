@@ -4,7 +4,7 @@
 - **Title:** Play-Doh Used to Be Wallpaper Cleaner 🎨
 - **Hook:** Play-Doh cleaned wallpaper
 - **Caption:** A preschool teacher saved the whole company. Did you ever taste it? Be honest.
-- **Hashtags:** #historytok #toys #invention #didyouknow #furrytok
+- **Hashtags:** #history #historytok #furrytok #toys #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Play-Doh"
 

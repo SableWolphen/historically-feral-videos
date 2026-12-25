@@ -4,7 +4,7 @@
 - **Title:** This Submarine Was Sunk by Its Toilet 🚽
 - **Hook:** Sunk by its own toilet
 - **Caption:** One wrong flush, 200 feet down. Whose fault do you think it was?
-- **Hashtags:** #historytok #weirdhistory #ww2history #submarine #furrytok
+- **Hashtags:** #history #historytok #furrytok #submarine #weirdhistory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "German submarine U-1206"; Historic Environment Scotland wreck record
 

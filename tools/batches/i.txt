@@ -1,6 +1,6 @@
 ### 186 twelve-grapes | Why Spain Eats 12 Grapes at Midnight 🍇 | 12 grapes at midnight | playful | 134
 caption: One grape for every ring of the clock. How many could you finish?
-tags: #historytok #newyearseve #spain #newyear #furrytok
+tags: #history #historytok #furrytok #newyearseve #funnyhistory
 src: Wikipedia, "Twelve Grapes"; The Olive Press, December 31, 2022 (researcher Gabriel Medina Vílchez)
 cast: wom=cat.suit.red man=fox.suit.green.tophat may=boar.suit.navy.tophat wor=bear.sweater.tan wor2=raccoon.sweater.brown far=badger.sweater.green his=goat.suit.brown.glasses
 map1: -3.7,40.0,13; Madrid,-3.7,40.42,1; Barcelona,2.17,41.38,0; Spain,-4.0,39.0,2
@@ -16,7 +16,7 @@ map1: -3.7,40.0,13; Madrid,-3.7,40.42,1; Barcelona,2.17,41.38,0; Spain,-4.0,39.0
 
 ### 187 slapped-king | The King Who Got Slapped Every New Year 👋 | They slapped the king | adventure | 134
 caption: And if he didn't cry, everybody was in trouble. Who would you nominate?
-tags: #historytok #newyear #babylon #ancienthistory #furrytok
+tags: #history #historytok #furrytok #newyear #weirdhistory
 src: The Ancient Near East Today (ASOR), "Ritual Humiliation of the King"; Wikipedia, "Akitu"
 cast: kin=lion.robe.purple.crown bare=lion.robe.purple pri=goat.robe.white pri2=badger.robe.blue man=bear.sweater.brown wom=cat.sweater.green his=otter.sweater.teal.glasses
 map1: 45,33,14; Babylon,44.42,32.54,1; Baghdad (today),44.37,33.31,0; Mesopotamia,42.2,34.8,2
@@ -32,7 +32,7 @@ map1: 45,33,14; Babylon,44.42,32.54,1; Baghdad (today),44.37,33.31,0; Mesopotami
 
 ### 188 longest-year | The Year That Lasted 445 Days 📅 | The 445 day year | playful | 134
 caption: Blame Julius Caesar. Could you survive a 445 day year?
-tags: #historytok #newyear #ancientrome #juliuscaesar #furrytok
+tags: #history #historytok #furrytok #newyear #funnyhistory
 src: Wikipedia, "Julian calendar" and "New Year's Day"
 cast: cae=greyhound.robe.red.laurel pri=goat.robe.white pri2=boar.robe.blue sos=otter.robe.green.glasses cit=raccoon.sweater.brown cit2=rabbit.sweater.tan aug=retriever.robe.purple.laurel
 - temple | cit:shock:cover cit2:tired:cover | fx=pages shots=wcx | S: STILL?! | The longest year in history had four hundred and forty five days. And it was Julius Caesar's fault.

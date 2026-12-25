@@ -4,7 +4,7 @@
 - **Title:** A Dead Philosopher Sits in a London University 🪑
 - **Hook:** He's been sitting there since he died
 - **Caption:** He asked for it in his will. You can go visit him today. Would you want this?
-- **Hashtags:** #historytok #weirdhistory #london #philosophy #furrytok
+- **Hashtags:** #history #historytok #furrytok #london #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Jeremy Bentham" (auto-icon); UCL Bentham Project
 

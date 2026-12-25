@@ -4,7 +4,7 @@
 - **Title:** He Never Finished School. He Gave Us the Microwave. 🍿
 - **Hook:** The candy bar that changed kitchens
 - **Caption:** The first one weighed 750 pounds. And his bonus was two dollars. What's the first thing you'd cook?
-- **Hashtags:** #historytok #science #invention #microwave #furrytok
+- **Hashtags:** #history #historytok #furrytok #invention #science
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Percy Spencer"
 

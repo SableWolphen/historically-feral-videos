@@ -4,7 +4,7 @@
 - **Title:** A Whole Country Switched Sides of the Road Overnight 🚗
 - **Hook:** A country switched sides
 - **Caption:** On September 3, 1967, at 5 AM, all of Sweden changed lanes. Could your country pull this off?
-- **Hashtags:** #historytok #weirdhistory #sweden #cars #furrytok
+- **Hashtags:** #history #historytok #furrytok #sweden #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Dagen H"
 

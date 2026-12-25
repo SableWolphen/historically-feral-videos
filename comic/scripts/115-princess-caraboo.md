@@ -4,7 +4,7 @@
 - **Title:** A Fake Princess Fooled a Whole Town 👑
 - **Hook:** The fake princess
 - **Caption:** Nobody could understand a word she said. Because she made it all up. Would you have believed her?
-- **Hashtags:** #historytok #weirdhistory #princess #england #furrytok
+- **Hashtags:** #history #historytok #furrytok #princess #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Princess Caraboo"; Bristol Museums
 

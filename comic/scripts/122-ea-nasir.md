@@ -4,7 +4,7 @@
 - **Title:** The Worst Reviewed Business in History ⭐
 - **Hook:** The first bad review ever
 - **Caption:** His copper was terrible 3,700 years ago, and we're still talking about it. What's the worst thing you ever bought?
-- **Hashtags:** #historytok #funnyhistory #eanasir #archaeology #furrytok
+- **Hashtags:** #history #historytok #furrytok #eanasir #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Complaint tablet to Ea-nāṣir"; British Museum; Guinness World Records
 

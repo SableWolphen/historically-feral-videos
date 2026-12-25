@@ -4,7 +4,7 @@
 - **Title:** Farmers Digging a Well Found 8,000 Soldiers 🗿
 - **Hook:** They dug a well. Found an army.
 - **Caption:** And the emperor's real tomb still hasn't been opened. Should they open it?
-- **Hashtags:** #historytok #china #archaeology #terracottaarmy #furrytok
+- **Hashtags:** #history #historytok #furrytok #china #weirdhistory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Terracotta Army"; National Geographic
 

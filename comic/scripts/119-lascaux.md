@@ -4,7 +4,7 @@
 - **Title:** Four Teenagers Found a 17,000 Year Old Secret 🐂
 - **Hook:** Teens found a secret cave
 - **Caption:** One dog, one hole in the ground, and 600 ancient paintings. Would you have gone in?
-- **Hashtags:** #historytok #archaeology #cave #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #archaeology #truestory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Lascaux"; French Ministry of Culture, Lascaux
 

@@ -4,7 +4,7 @@
 - **Title:** America Once Had an Emperor 👑
 - **Hook:** America had an emperor
 - **Caption:** He declared himself Emperor of the United States, and San Francisco just went with it. What would your first law be?
-- **Hashtags:** #historytok #weirdhistory #sanfrancisco #emperornorton #furrytok
+- **Hashtags:** #history #historytok #furrytok #sanfrancisco #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Emperor Norton" (Emperor Norton Trust research on the bridge, the dogs and the funeral)
 

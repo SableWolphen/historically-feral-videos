@@ -4,7 +4,7 @@
 - **Title:** Someone Hijacked Live TV and Was Never Caught 📺
 - **Hook:** Someone hijacked live TV
 - **Caption:** Two stations in one night, in Chicago, 1987. Still unsolved. Who do you think did it?
-- **Hashtags:** #historytok #unsolvedmystery #chicago #weirdhistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #chicago #unsolvedmystery
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Max Headroom signal hijacking"
 

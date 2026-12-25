@@ -4,7 +4,7 @@
 - **Title:** Vikings Never Wore Horned Helmets 🪖
 - **Hook:** Vikings had no horns
 - **Caption:** Blame an opera from the 1800s. What else did movies teach us wrong?
-- **Hashtags:** #historytok #vikings #mythbusting #didyouknow #furrytok
+- **Hashtags:** #history #historytok #furrytok #vikings #mythbusting
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Horned helmet" and "Viking Age arms and armour"; National Museum of Denmark
 

@@ -4,7 +4,7 @@
 - **Title:** America Built a Bat Bomb 🦇
 - **Hook:** America built a bat bomb
 - **Caption:** A dentist sent the idea to the White House. And it burned down the wrong building. Genius or crazy?
-- **Hashtags:** #historytok #weirdhistory #ww2history #bats #furrytok
+- **Hashtags:** #history #historytok #furrytok #bats #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Bat bomb"; Atlas Obscura; National Park Service, Carlsbad Caverns
 

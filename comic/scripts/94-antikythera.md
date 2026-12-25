@@ -4,7 +4,7 @@
 - **Title:** Divers Found a 2,000 Year Old Computer ⚙️
 - **Hook:** A 2,000 year old computer
 - **Caption:** It predicted eclipses, and nothing like it showed up again for over 1,000 years. What else did we lose?
-- **Hashtags:** #historytok #ancientgreece #mystery #science #furrytok
+- **Hashtags:** #history #historytok #furrytok #ancientgreece #mystery
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Antikythera mechanism"; National Archaeological Museum, Athens
 

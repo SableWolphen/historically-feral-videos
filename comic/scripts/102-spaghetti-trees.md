@@ -4,7 +4,7 @@
 - **Title:** The BBC Said Spaghetti Grows on Trees 🍝
 - **Hook:** Spaghetti grows on trees
 - **Caption:** April Fools, 1957. Hundreds of people called to ask how to plant one. Would you have fallen for it?
-- **Hashtags:** #historytok #funnyhistory #aprilfools #spaghetti #furrytok
+- **Hashtags:** #history #historytok #furrytok #aprilfools #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Spaghetti-tree hoax"; BBC, "On This Day: 1 April 1957"
 

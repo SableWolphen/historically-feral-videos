@@ -4,7 +4,7 @@
 - **Title:** Why Plague Doctors Wore That Mask 💀
 - **Hook:** Inside the plague mask
 - **Caption:** There were flowers inside. Would you let him treat you?
-- **Hashtags:** #historytok #darkhistory #plaguedoctor #medicalhistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #plaguedoctor #darkhistory
 - **Tone:** dark
 - **Checked against:** Wikipedia, "Plague doctor costume" and "Plague doctor"
 

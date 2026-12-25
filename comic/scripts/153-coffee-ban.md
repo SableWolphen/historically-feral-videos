@@ -4,7 +4,7 @@
 - **Title:** The King Tried to Ban Coffee Shops ☕
 - **Hook:** The king banned coffee shops
 - **Caption:** It lasted 10 days, and it never even started. How long could you go without coffee?
-- **Hashtags:** #historytok #coffee #funnyhistory #england #furrytok
+- **Hashtags:** #history #historytok #furrytok #coffee #funnyhistory
 - **Tone:** playful
 - **Checked against:** Ancient Pages, "King Charles II Of England Banned Coffeehouses In 1675"; National Archives proclamation of December 29, 1675
 

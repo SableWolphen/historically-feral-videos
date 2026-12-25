@@ -4,7 +4,7 @@
 - **Title:** They Sold Bodies to a Medical School 💀
 - **Hook:** They sold the bodies
 - **Caption:** He said he had no idea. Do you think the doctor knew?
-- **Hashtags:** #historytok #darkhistory #edinburgh #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #edinburgh #darkhistory
 - **Tone:** dark
 - **Checked against:** Wikipedia, "Burke and Hare murders"
 

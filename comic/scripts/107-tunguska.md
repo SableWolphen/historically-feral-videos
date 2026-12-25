@@ -4,7 +4,7 @@
 - **Title:** Something Exploded Over Siberia in 1908 ☄️
 - **Hook:** It flattened a forest
 - **Caption:** No crater. Just millions of trees, all lying flat. What do you think it was?
-- **Hashtags:** #historytok #mystery #space #science #furrytok
+- **Hashtags:** #history #historytok #furrytok #space #mystery
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Tunguska event"; NASA
 

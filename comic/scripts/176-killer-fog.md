@@ -4,7 +4,7 @@
 - **Title:** The Fog That Killed Thousands 🌫️
 - **Hook:** The killer fog of London
 - **Caption:** It lasted 5 days, and people kept going to work. Would you have gone outside?
-- **Hashtags:** #historytok #darkhistory #london #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #london #darkhistory
 - **Tone:** dark
 - **Checked against:** Met Office, "The Great Smog of 1952"; The National Archives, "The Great Smog of 1952"; Wikipedia, "Great Smog of London"
 

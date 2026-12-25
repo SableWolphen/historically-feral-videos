@@ -1,6 +1,6 @@
 ### 66 exploding-whale | Oregon Blew Up a Dead Whale 🐋💥 | They blew up a dead whale | playful | 132
 caption: Half a ton of dynamite. One whale. What could go wrong? Would you have stood there and watched?
-tags: #historytok #weirdhistory #explodingwhale #oregon #furrytok
+tags: #history #historytok #furrytok #explodingwhale #weirdhistory
 src: Oregon Encyclopedia, "Florence Whale Explosion"
 cast: eng=badger.suit.brown.glasses rep=fox.suit.blue mom=retriever.sweater.pink kid=mouse.sweater.yellow
 map1: -121.5,44.2,11; Florence,-124.1,43.98,1; Portland,-122.68,45.52,0; Oregon,-120.6,43.6,2
@@ -16,7 +16,7 @@ map1: -121.5,44.2,11; Florence,-124.1,43.98,1; Portland,-122.68,45.52,0; Oregon,
 
 ### 67 spy-cat | The CIA Tried to Make a Cat a Spy 🐈 | The CIA built a spy cat | playful | 140
 caption: Millions of dollars, one microphone, and a cat who did not care. Would your cat make a good spy?
-tags: #historytok #weirdhistory #cia #cattok #furrytok
+tags: #history #historytok #furrytok #cia #weirdhistory
 src: Wikipedia, "Acoustic Kitty"; CIA memo of March 1967, National Security Archive
 cast: cat=cat.suit.black boss=wolf.suit.navy.glasses vet=otter.robe.white man=bear.suit.brown man2=badger.suit.grey
 - night | cat:smug:down | fx=motes shots=wcw | S: MEOW | In the 1960s, the CIA had a plan to spy on the Soviets with a cat.
@@ -31,7 +31,7 @@ cast: cat=cat.suit.black boss=wolf.suit.navy.glasses vet=otter.robe.white man=be
 
 ### 68 emperor-norton | America Once Had an Emperor 👑 | America had an emperor | playful | 140
 caption: He declared himself Emperor of the United States, and San Francisco just went with it. What would your first law be?
-tags: #historytok #weirdhistory #sanfrancisco #emperornorton #furrytok
+tags: #history #historytok #furrytok #sanfrancisco #weirdhistory
 src: Wikipedia, "Emperor Norton" (Emperor Norton Trust research on the bridge, the dogs and the funeral)
 cast: nor=lion.mil.blue.tophat poor=lion.suit.brown ed=raccoon.suit.green.glasses cop=bear.mil.navy.officer lady=rabbit.suit.pink guard=boar.suit.black
 map1: -121.9,37.9,4.5; San Francisco,-122.42,37.77,1; Sacramento,-121.49,38.58,0; California,-120.9,37.2,2
@@ -47,7 +47,7 @@ map1: -121.9,37.9,4.5; San Francisco,-122.42,37.77,1; Sacramento,-121.49,38.58,0
 
 ### 69 baboon-signalman | A Baboon Worked for the Railway 🚂 | A baboon worked for the railway | playful | 124
 caption: Nine years on the job, paid partly in beer, and reportedly zero mistakes. Would you ride his train?
-tags: #historytok #weirdhistory #baboon #trains #furrytok
+tags: #history #historytok #furrytok #baboon #weirdhistory
 src: Wikipedia, "Jack (baboon)"; Nature letter by Nisbet, 1990; Albany Museum
 cast: jack=monkey.mil.blue.officer wide=shiba.mil.brown boss=walrus.suit.black.tophat lady=greyhound.suit.purple
 map1: 25,-31.5,17; Uitenhage,25.4,-33.77,1; Cape Town,18.42,-33.92,0; South Africa,23.5,-29.6,2
@@ -63,7 +63,7 @@ map1: 25,-31.5,17; Uitenhage,25.4,-33.77,1; Cape Town,18.42,-33.92,0; South Afri
 
 ### 70 mailed-kids | Parents Used to Mail Their Kids 📦 | Parents mailed their kids | playful | 136
 caption: 15 cents of postage, and the baby was insured for $50. Who would you mail?
-tags: #historytok #weirdhistory #funnyhistory #mail #furrytok
+tags: #history #historytok #furrytok #mail #weirdhistory
 src: Smithsonian Magazine, "A Brief History of Children Sent Through the Mail"; National Postal Museum
 cast: post=retriever.mil.blue.officer dad=bear.suit.brown mom=cat.suit.pink gran=rabbit.suit.purple.glasses may=hamster.sweater.red boss=walrus.suit.black.glasses clerk=shiba.mil.navy.officer
 - village | post:shock:hold:baby mom:happy:cheer | shots=wcx | S: SPECIAL DELIVERY | In 1913, some American parents figured out you could send your kids through the mail.
@@ -78,7 +78,7 @@ cast: post=retriever.mil.blue.officer dad=bear.suit.brown mom=cat.suit.pink gran
 
 ### 71 lawn-chair-flight | He Flew to 16,000 Feet in a Lawn Chair 🎈 | He flew in a lawn chair | playful | 140
 caption: 42 balloons, a pellet gun and some sandwiches. Would you get in?
-tags: #historytok #weirdhistory #lawnchairlarry #losangeles #furrytok
+tags: #history #historytok #furrytok #lawnchairlarry #weirdhistory
 src: Wikipedia, "Lawnchair Larry flight"; Smithsonian National Air and Space Museum
 cast: lar=raccoon.sweater.green pilot=husky.mil.navy.officer cop=bear.mil.blue.officer jud=badger.suit.black.glasses gf=fox.sweater.pink
 - sky | . | back=chair shots=pp | S: WHOOSH | In 1982, a truck driver tied forty two balloons to a lawn chair, and flew to sixteen thousand feet.
@@ -93,7 +93,7 @@ cast: lar=raccoon.sweater.green pilot=husky.mil.navy.officer cop=bear.mil.blue.o
 
 ### 72 toilet-submarine | This Submarine Was Sunk by Its Toilet 🚽 | Sunk by its own toilet | adventure | 140
 caption: One wrong flush, 200 feet down. Whose fault do you think it was?
-tags: #historytok #weirdhistory #ww2history #submarine #furrytok
+tags: #history #historytok #furrytok #submarine #weirdhistory
 src: Wikipedia, "German submarine U-1206"; Historic Environment Scotland wreck record
 cast: cap=wolf.mil.navy.officer sai=weasel.sweater.grey eng=badger.mil.brown brit=retriever.mil.blue.officer
 map1: -2,57,9; Peterhead,-1.78,57.5,1; Edinburgh,-3.19,55.95,0; Scotland,-4.4,56.9,2
@@ -109,7 +109,7 @@ map1: -2,57,9; Peterhead,-1.78,57.5,1; Edinburgh,-3.19,55.95,0; Scotland,-4.4,56
 
 ### 73 pepsi-submarines | Pepsi Once Got Paid in Submarines 🥤 | Pepsi got 17 submarines | playful | 138
 caption: The Soviet Union had no money Pepsi could use. So they paid in warships. What would you do with a submarine?
-tags: #historytok #weirdhistory #pepsi #coldwar #furrytok
+tags: #history #historytok #furrytok #pepsi #weirdhistory
 src: History.com, "How Pepsi Ended Up With Soviet Submarines"; Foreign Policy, "The Doomed Voyage of Pepsi's Soviet Navy"
 cast: ceo=retriever.suit.blue.glasses sov=bear.suit.red vip=boar.suit.grey nix=badger.suit.navy sai=otter.mil.white.officer
 - sea | ceo:grin:shrug | back=subs shots=pwc | S: DEAL | In 1989, Pepsi got its hands on seventeen Soviet submarines.
@@ -124,7 +124,7 @@ cast: ceo=retriever.suit.blue.glasses sov=bear.suit.red vip=boar.suit.grey nix=b
 
 ### 74 hanoi-rat-tails | They Paid People to Kill Rats. It Backfired. 🐀 | They paid for rat tails | playful | 138
 caption: The city paid one cent per tail. So people got creative. Genius or terrible?
-tags: #historytok #weirdhistory #funnyhistory #vietnam #furrytok
+tags: #history #historytok #furrytok #vietnam #weirdhistory
 src: Wikipedia, "Great Hanoi Rat Massacre"; Michael G. Vann, "Of Rats, Rice, and Race"
 cast: gov=poodle.suit.navy.glasses hun=shiba.sweater.brown rat=rat.sweater.grey rat2=mouse.sweater.red hun2=tanuki.sweater.green ins=greyhound.suit.white
 map1: 106,18,18; Hanoi,105.85,21.03,1; Vietnam,107.2,14.4,2
@@ -140,7 +140,7 @@ map1: 106,18,18; Hanoi,105.85,21.03,1; Vietnam,107.2,14.4,2
 
 ### 75 vanishing-lake | They Drilled One Hole and the Lake Disappeared 🌀 | One hole drained a lake | adventure | 140
 caption: One drill, one salt mine, one very bad day. All 55 miners made it out. What would you do if the lake started spinning?
-tags: #historytok #weirdhistory #louisiana #disaster #furrytok
+tags: #history #historytok #furrytok #louisiana #weirdhistory
 src: Wikipedia, "Lake Peigneur"; 64 Parishes, "Lake Peigneur Drilling Accident"
 cast: dri=bear.sweater.orange min=badger.sweater.yellow min2=otter.sweater.blue fis=raccoon.sweater.green ins=greyhound.suit.navy.glasses
 map1: -91.8,30.4,5.5; Lake Peigneur,-91.98,29.98,1; New Orleans,-90.07,29.95,0; Louisiana,-92.3,31.3,2

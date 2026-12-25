@@ -4,7 +4,7 @@
 - **Title:** The Glowing Powder That Poisoned a City 💙
 - **Hook:** The glowing blue powder
 - **Caption:** She figured it out before anyone else did. Remember her name: Maria Gabriela Ferreira.
-- **Hashtags:** #historytok #darkhistory #brazil #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #brazil #darkhistory
 - **Tone:** serious
 - **Checked against:** Wikipedia, "Goiânia accident"
 

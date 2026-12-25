@@ -4,7 +4,7 @@
 - **Title:** The Year That Lasted 445 Days 📅
 - **Hook:** The 445 day year
 - **Caption:** Blame Julius Caesar. Could you survive a 445 day year?
-- **Hashtags:** #historytok #newyear #ancientrome #juliuscaesar #furrytok
+- **Hashtags:** #history #historytok #furrytok #newyear #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Julian calendar" and "New Year's Day"
 

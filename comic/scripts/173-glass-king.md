@@ -4,7 +4,7 @@
 - **Title:** The King Who Thought He Was Made of Glass 👑
 - **Hook:** The glass king
 - **Caption:** He sewed iron rods into his clothes so he wouldn't break. Why do you think it spread?
-- **Hashtags:** #historytok #darkhistory #medieval #france #furrytok
+- **Hashtags:** #history #historytok #furrytok #medieval #darkhistory
 - **Tone:** dark
 - **Checked against:** Wikipedia, "Charles VI of France" and "Glass delusion"
 

@@ -4,7 +4,7 @@
 - **Title:** He Sold Poison Candy to a Whole Town 🍬
 - **Hook:** The poison candy man
 - **Caption:** Two barrels. One label, on the bottom. Do you check your candy?
-- **Hashtags:** #historytok #darkhistory #victorian #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #victorian #darkhistory
 - **Tone:** dark
 - **Checked against:** Wikipedia, "1858 Bradford sweets poisoning"
 

@@ -4,7 +4,7 @@
 - **Title:** Canada and Denmark Fought a War With Whisky 🥃
 - **Hook:** A war fought with whisky
 - **Caption:** For almost 40 years, they fought by leaving each other bottles. Should all wars work like this?
-- **Hashtags:** #historytok #weirdhistory #canada #denmark #furrytok
+- **Hashtags:** #history #historytok #furrytok #canada #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Whisky War"; Government of Canada statement, June 14, 2022
 

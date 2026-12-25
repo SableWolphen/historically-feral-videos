@@ -4,7 +4,7 @@
 - **Title:** Vikings Beat Columbus by 471 Years ⛵
 - **Hook:** Vikings got here first
 - **Caption:** They cut down a tree in Canada in the year 1021. We can prove it. Did they teach you this in school?
-- **Hashtags:** #historytok #vikings #canada #archaeology #furrytok
+- **Hashtags:** #history #historytok #furrytok #vikings #weirdhistory
 - **Tone:** adventure
 - **Checked against:** NPR, October 21, 2021 (Nature study by Kuitems and Dee); Wikipedia, "Helge Ingstad"
 

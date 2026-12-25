@@ -4,7 +4,7 @@
 - **Title:** He Held a Funeral for 30,000 Pizzas 🍕
 - **Hook:** A funeral for 30,000 pizzas
 - **Caption:** The governor came. There were flowers. And the pizzas were fine. What would you say at a pizza funeral?
-- **Hashtags:** #historytok #weirdhistory #pizza #michigan #furrytok
+- **Hashtags:** #history #historytok #furrytok #pizza #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Great Michigan Pizza Funeral"; Atlas Obscura
 

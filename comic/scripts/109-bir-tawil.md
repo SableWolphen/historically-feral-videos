@@ -4,7 +4,7 @@
 - **Title:** The Land No Country Wants 🏜️
 - **Hook:** The land nobody wants
 - **Caption:** 795 square miles, totally unclaimed. Would you plant a flag?
-- **Hashtags:** #historytok #geography #didyouknow #egypt #furrytok
+- **Hashtags:** #history #historytok #furrytok #geography #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Bir Tawil"
 

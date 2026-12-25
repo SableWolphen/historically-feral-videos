@@ -4,7 +4,7 @@
 - **Title:** An 11 Year Old Invented the Popsicle by Accident 🧊
 - **Hook:** A kid invented the Popsicle
 - **Caption:** He forgot his drink outside. That's it. That's the invention. What flavor was your favorite?
-- **Hashtags:** #historytok #invention #foodhistory #didyouknow #furrytok
+- **Hashtags:** #history #historytok #furrytok #invention #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Frank Epperson"; NPR, "Frozen in Memory: The Popsicle"
 

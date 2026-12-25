@@ -4,7 +4,7 @@
 - **Title:** A 72 Second Signal From Space 📡
 - **Hook:** A signal from space
 - **Caption:** One scientist circled it and wrote Wow. We've been listening ever since. Aliens, or not?
-- **Hashtags:** #historytok #space #aliens #mystery #furrytok
+- **Hashtags:** #history #historytok #furrytok #space #mystery
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Wow! signal"
 

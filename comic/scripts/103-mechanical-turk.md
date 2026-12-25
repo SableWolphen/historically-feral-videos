@@ -4,7 +4,7 @@
 - **Title:** A Chess Robot Beat Napoleon. In the 1800s. ♟️
 - **Hook:** A robot beat Napoleon
 - **Caption:** It toured the world for over 80 years. How do you think it worked?
-- **Hashtags:** #historytok #weirdhistory #chess #napoleon #furrytok
+- **Hashtags:** #history #historytok #furrytok #chess #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Mechanical Turk"
 

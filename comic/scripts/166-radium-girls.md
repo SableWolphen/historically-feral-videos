@@ -4,7 +4,7 @@
 - **Title:** The Girls Who Glowed in the Dark ☢️
 - **Hook:** They glowed in the dark
 - **Caption:** They were told the paint was harmless. It was radium. Would you have trusted the boss?
-- **Hashtags:** #historytok #darkhistory #radiumgirls #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #radiumgirls #darkhistory
 - **Tone:** dark
 - **Checked against:** Wikipedia, "Radium Girls"
 

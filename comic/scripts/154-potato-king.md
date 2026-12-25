@@ -4,7 +4,7 @@
 - **Title:** He Tricked People Into Stealing Potatoes. Or Did He? 🥔
 - **Hook:** The potato king myth
 - **Caption:** People still leave potatoes on his grave. It's a great story. It's just not true. Did you know this one?
-- **Hashtags:** #historytok #mythbusting #germany #potato #furrytok
+- **Hashtags:** #history #historytok #furrytok #germany #mythbusting
 - **Tone:** playful
 - **Checked against:** Associated Press, July 2, 2025 (historian Jürgen Luh, Prussian Palaces and Gardens Foundation)
 

@@ -4,7 +4,7 @@
 - **Title:** They Trained Pigeons to Steer Bombs 🐦
 - **Hook:** Pigeons steered bombs
 - **Caption:** It worked in tests. The military just couldn't stop laughing. Would you trust the pigeons?
-- **Hashtags:** #historytok #weirdhistory #ww2history #science #furrytok
+- **Hashtags:** #history #historytok #furrytok #ww2history #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Project Pigeon"; B. F. Skinner, "Pigeons in a Pelican" (1960); Smithsonian
 

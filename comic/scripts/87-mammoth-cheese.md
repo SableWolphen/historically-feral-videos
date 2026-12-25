@@ -4,7 +4,7 @@
 - **Title:** The President Got a 1,235 Pound Cheese 🧀
 - **Hook:** A 1,235 pound cheese
 - **Caption:** Every cow in town helped. Except the ones with the wrong politics. What would you do with it?
-- **Hashtags:** #historytok #weirdhistory #whitehouse #cheese #furrytok
+- **Hashtags:** #history #historytok #furrytok #whitehouse #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Cheshire Mammoth Cheese"; Monticello, Thomas Jefferson Encyclopedia
 

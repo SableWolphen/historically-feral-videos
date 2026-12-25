@@ -4,7 +4,7 @@
 - **Title:** He Took Over a Sea Fort and Called It a Country 🏴
 - **Hook:** A family owns this country
 - **Caption:** One old fort, one royal family, and an actual invasion. Would you be a prince of Sealand?
-- **Hashtags:** #historytok #weirdhistory #sealand #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #sealand #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Principality of Sealand"
 

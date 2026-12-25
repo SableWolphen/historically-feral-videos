@@ -4,7 +4,7 @@
 - **Title:** Oregon Blew Up a Dead Whale 🐋💥
 - **Hook:** They blew up a dead whale
 - **Caption:** Half a ton of dynamite. One whale. What could go wrong? Would you have stood there and watched?
-- **Hashtags:** #historytok #weirdhistory #explodingwhale #oregon #furrytok
+- **Hashtags:** #history #historytok #furrytok #explodingwhale #weirdhistory
 - **Tone:** playful
 - **Checked against:** Oregon Encyclopedia, "Florence Whale Explosion"
 

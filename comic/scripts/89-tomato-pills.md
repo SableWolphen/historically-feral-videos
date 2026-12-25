@@ -4,7 +4,7 @@
 - **Title:** Tomatoes Used to Be Sold as Medicine 🍅
 - **Hook:** Tomatoes were medicine
 - **Caption:** First people thought they were poison. Then a doctor sold them as a cure. Do you like tomatoes?
-- **Hashtags:** #historytok #weirdhistory #foodhistory #ketchup #furrytok
+- **Hashtags:** #history #historytok #furrytok #foodhistory #weirdhistory
 - **Tone:** playful
 - **Checked against:** JSTOR Daily, "Tomatoes as Medicine"; Mental Floss; Andrew F. Smith, "Tomato Pills Will Cure All Your Ills" (1991)
 

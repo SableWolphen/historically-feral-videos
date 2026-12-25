@@ -1,6 +1,6 @@
 ### 121 first-strike | The First Strike Ever Was Over Late Paychecks 🌾 | The first strike in history | playful | 126
 caption: Pyramids were old news by then. They just wanted their grain. Would you have walked out?
-tags: #historytok #ancientegypt #work #didyouknow #furrytok
+tags: #history #historytok #furrytok #ancientegypt #funnyhistory
 src: Wikipedia, "Deir el-Medina"; Museo Egizio, Turin (Strike Papyrus)
 cast: wor=hare.sweater.brown wor2=badger.sweater.tan wor3=tanuki.sweater.green boss=boar.robe.white.glasses kin=lion.robe.yellow.crown scr=goat.robe.white
 map1: 31,27,11; Deir el-Medina,32.6,25.73,1; Cairo,31.24,30.04,0; Egypt,28.6,27.6,2
@@ -16,7 +16,7 @@ map1: 31,27,11; Deir el-Medina,32.6,25.73,1; Cairo,31.24,30.04,0; Egypt,28.6,27.
 
 ### 122 ea-nasir | The Worst Reviewed Business in History ⭐ | The first bad review ever | playful | 136
 caption: His copper was terrible 3,700 years ago, and we're still talking about it. What's the worst thing you ever bought?
-tags: #historytok #funnyhistory #eanasir #archaeology #furrytok
+tags: #history #historytok #furrytok #eanasir #funnyhistory
 src: Wikipedia, "Complaint tablet to Ea-nāṣir"; British Museum; Guinness World Records
 cast: ea=weasel.robe.orange nan=boar.robe.blue ser=mouse.sweater.tan cus=bear.robe.green arc=badger.suit.brown.glasses web=raccoon.sweater.purple
 map1: 45.5,31.5,10; Ur,46.1,30.96,1; Baghdad,44.36,33.31,0; Iraq,43.2,32.6,2
@@ -32,7 +32,7 @@ map1: 45.5,31.5,10; Ur,46.1,30.96,1; Baghdad,44.36,33.31,0; Iraq,43.2,32.6,2
 
 ### 123 roman-auction | The Roman Empire Was Sold at an Auction 🔨 | They auctioned the Roman Empire | playful | 118
 caption: The winner paid 25,000 coins per soldier. He lasted 66 days. Worth it?
-tags: #historytok #ancientrome #romanempire #weirdhistory #furrytok
+tags: #history #historytok #furrytok #ancientrome #weirdhistory
 src: Wikipedia, "Didius Julianus"; Cassius Dio, Roman History, book 74
 cast: gua=wolf.mil.red.officer gua2=bear.mil.red.officer jul=boar.robe.purple.laurel sul=greyhound.robe.blue per=goat.robe.white.laurel cit=raccoon.sweater.brown cit2=rabbit.sweater.green
 map1: 14,42,16; Rome,12.5,41.9,1; Italy,15.2,41.2,2
@@ -48,7 +48,7 @@ map1: 14,42,16; Rome,12.5,41.9,1; Italy,15.2,41.2,2
 
 ### 124 archimedes-claw | He Built a Giant Claw to Grab Ships 🦞 | A giant claw that ate ships | adventure | 126
 caption: One math genius versus the whole Roman navy. Do you think the claw was real?
-tags: #historytok #ancientgreece #science #ancientrome #furrytok
+tags: #history #historytok #furrytok #ancientgreece #science
 src: Wikipedia, "Claw of Archimedes" and "Archimedes"; Polybius, Histories, book 8
 cast: arc=goat.robe.white kin=lion.robe.purple.crown mar=boar.mil.red.officer sai=badger.mil.red sai2=weasel.mil.red eng=otter.suit.blue.glasses sol=wolf.mil.red.officer
 map1: 14.5,38.5,11; Syracuse,15.29,37.07,1; Rome,12.5,41.9,0; Sicily,13.9,37.65,2; Italy,15.2,41.3,2
@@ -64,7 +64,7 @@ map1: 14.5,38.5,11; Syracuse,15.29,37.07,1; Rome,12.5,41.9,0; Sicily,13.9,37.65,
 
 ### 125 eratosthenes | He Measured the Earth With a Stick 🌍 | He measured Earth with a stick | playful | 116
 caption: No satellites, no planes, over 2,200 years ago. How close do you think he got?
-tags: #historytok #science #ancientgreece #math #furrytok
+tags: #history #historytok #furrytok #ancientgreece #science
 src: Wikipedia, "Eratosthenes"
 cast: era=otter.robe.white.glasses tea=badger.robe.brown wal=hare.sweater.tan cam=greyhound.sweater.green kid=mouse.sweater.yellow
 map3: 31.5,27.5,14; Alexandria,29.92,31.2,1; Syene,32.9,24.09,0; Egypt,28.6,27.4,2; route 29.92,31.2 31.2,30 30.8,28 32.6,26 32.9,24.09
@@ -80,7 +80,7 @@ map3: 31.5,27.5,14; Alexandria,29.92,31.2,1; Syene,32.9,24.09,0; Egypt,28.6,27.4
 
 ### 126 ancient-vending | Ancient Greeks Had a Vending Machine 🪙 | A 2,000 year old vending machine | playful | 112
 caption: It took coins, and it sold holy water. What would yours sell?
-tags: #historytok #ancientgreece #invention #didyouknow #furrytok
+tags: #history #historytok #furrytok #ancientgreece #funnyhistory
 src: Wikipedia, "Hero of Alexandria"; Smithsonian Magazine
 cast: her=raccoon.robe.white pri=goat.robe.blue cus=bear.robe.tan cus2=rabbit.robe.pink kid=hamster.sweater.red man=badger.suit.black.tophat
 map1: 30.5,30.5,8; Alexandria,29.92,31.2,1; Cairo,31.24,30.04,0; Egypt,29.4,28.4,2
@@ -96,7 +96,7 @@ map1: 30.5,30.5,8; Alexandria,29.92,31.2,1; Cairo,31.24,30.04,0; Egypt,29.4,28.4
 
 ### 127 nero-fiddle | Nero Didn't Play the Fiddle While Rome Burned 🎻 | Nero had no fiddle | playful | 142
 caption: Fiddles weren't even invented yet. So what was he really doing? Did you believe this one?
-tags: #historytok #ancientrome #mythbusting #romanempire #furrytok
+tags: #history #historytok #furrytok #ancientrome #mythbusting
 src: Wikipedia, "Great Fire of Rome"; Tacitus, Annals, book 15
 cast: ner=lion.robe.purple.laurel mes=hare.sweater.brown cit=retriever.sweater.tan cit2=mouse.sweater.green tac=goat.robe.white.glasses sen=boar.robe.blue
 map2: 13,41.8,5; Rome,12.5,41.9,0; Antium,12.63,41.45,1; Italy,14.1,41.9,2
@@ -112,7 +112,7 @@ map2: 13,41.8,5; Rome,12.5,41.9,0; Antium,12.63,41.45,1; Italy,14.1,41.9,2
 
 ### 128 viking-horns | Vikings Never Wore Horned Helmets 🪖 | Vikings had no horns | playful | 142
 caption: Blame an opera from the 1800s. What else did movies teach us wrong?
-tags: #historytok #vikings #mythbusting #didyouknow #furrytok
+tags: #history #historytok #furrytok #vikings #mythbusting
 src: Wikipedia, "Horned helmet" and "Viking Age arms and armour"; National Museum of Denmark
 cast: vik=bear.robe.brown.horns rea=bear.robe.brown.viking fri=wolf.robe.grey.viking art=poodle.suit.purple.glasses sin=boar.robe.white.horns arc=badger.suit.green.glasses pri=lynx.robe.tan.horns
 - sea | vik:angry:fist | back=longship shots=wcw | S: RAAAH | Here's a Viking, ready for battle, with big horns on his helmet. And those horns are completely made up.
@@ -127,7 +127,7 @@ cast: vik=bear.robe.brown.horns rea=bear.robe.brown.viking fri=wolf.robe.grey.vi
 
 ### 129 vikings-america | Vikings Beat Columbus by 471 Years ⛵ | Vikings got here first | adventure | 138
 caption: They cut down a tree in Canada in the year 1021. We can prove it. Did they teach you this in school?
-tags: #historytok #vikings #canada #archaeology #furrytok
+tags: #history #historytok #furrytok #vikings #weirdhistory
 src: NPR, October 21, 2021 (Nature study by Kuitems and Dee); Wikipedia, "Helge Ingstad"
 cast: vik=bear.robe.brown.viking lei=wolf.robe.blue.viking hel=husky.suit.brown ann=rabbit.sweater.green.glasses fis=otter.sweater.orange sci=cat.robe.white.glasses col=greyhound.suit.red.tricorn
 map2: -58,51,24; L'Anse aux Meadows,-55.53,51.6,1; Newfoundland,-56.4,48.6,2; Canada,-64.5,53.2,2
@@ -143,7 +143,7 @@ map2: -58,51,24; L'Anse aux Meadows,-55.53,51.6,1; Newfoundland,-56.4,48.6,2; Ca
 
 ### 130 bluetooth-name | Bluetooth Is Named After a Viking King 🦷 | Bluetooth was a Viking king | playful | 126
 caption: And his initials are hiding in the logo. Did you already know this one?
-tags: #historytok #didyouknow #vikings #tech #furrytok
+tags: #history #historytok #furrytok #didyouknow #funnyhistory
 src: Wikipedia, "Bluetooth" and "Harald Bluetooth"; Bluetooth SIG, "Origin of the Name"
 cast: har=wolf.robe.blue.crown jim=raccoon.sweater.green.glasses sve=husky.sweater.blue mar=fox.suit.grey cus=rabbit.sweater.yellow dan=bear.robe.brown.viking
 map2: 10.5,56.2,8; Jelling,9.42,55.76,1; Copenhagen,12.57,55.68,0; Denmark,9.3,56.8,2
@@ -159,7 +159,7 @@ map2: 10.5,56.2,8; Jelling,9.42,55.76,1; Copenhagen,12.57,55.68,0; Denmark,9.3,5
 
 ### 131 brown-liberty | The Statue of Liberty Used to Be Brown 🗽 | Lady Liberty was brown | playful | 142
 caption: And the government tried to paint her. Which color do you like better?
-tags: #historytok #newyork #statueofliberty #didyouknow #furrytok
+tags: #history #historytok #furrytok #newyork #funnyhistory
 src: Wikipedia, "Statue of Liberty"; National Park Service
 cast: bar=lion.suit.brown pul=badger.suit.navy.glasses kid=hamster.sweater.red lady=poodle.suit.purple gen=walrus.mil.navy.officer ny=raccoon.sweater.orange
 - harbor | . | back=libertyfade shots=p | S: WAIT... WHAT? | When the Statue of Liberty was new, she wasn't green. She was brown, and shiny, like a penny.
@@ -174,7 +174,7 @@ cast: bar=lion.suit.brown pul=badger.suit.navy.glasses kid=hamster.sweater.red l
 
 ### 132 eiffel-temporary | Paris Was Going to Tear Down the Eiffel Tower 🗼 | They hated the Eiffel Tower | playful | 128
 caption: Famous artists called it useless and monstrous. A radio antenna saved it. Pretty or ugly?
-tags: #historytok #paris #eiffeltower #didyouknow #furrytok
+tags: #history #historytok #furrytok #paris #funnyhistory
 src: Wikipedia, "Eiffel Tower"; official site of the Eiffel Tower
 cast: eif=goat.suit.brown.tophat art=poodle.suit.purple art2=fox.suit.green.glasses mau=badger.suit.black wai=rabbit.suit.black off=boar.suit.navy.glasses rad=mouse.mil.blue.headset ger=wolf.mil.grey.officer
 - street | off:angry:point eif:shock:cover | back=eiffel shots=pwx | S: TIMBER? | Paris was going to tear down the Eiffel Tower. It was never supposed to stay.
@@ -189,7 +189,7 @@ cast: eif=goat.suit.brown.tophat art=poodle.suit.purple art2=fox.suit.green.glas
 
 ### 133 hedy-lamarr | A Movie Star Helped Invent Wi-Fi 🎬 | A movie star invented this | adventure | 134
 caption: The Navy told her to go sell war bonds instead. Did you know her name?
-tags: #historytok #womenshistory #hedylamarr #invention #furrytok
+tags: #history #historytok #furrytok #womenshistory #weirdhistory
 src: Wikipedia, "Hedy Lamarr"; National Inventors Hall of Fame
 cast: hed=cat.suit.purple ant=fox.suit.brown adm=walrus.mil.navy.officer hus=boar.suit.black dir=raccoon.suit.green sci=otter.robe.white.glasses
 - stage | hed:smug:cheer | fx=confetti shots=wcw | S: ACTION! | She was one of the biggest movie stars in the world. And she helped invent the technology behind Bluetooth and early Wi-Fi.
@@ -204,7 +204,7 @@ cast: hed=cat.suit.purple ant=fox.suit.brown adm=walrus.mil.navy.officer hus=boa
 
 ### 134 shark-repellent | Before Cooking, Julia Child Worked on Shark Repellent 🦈 | Her first recipe: shark repellent | playful | 112
 caption: It smelled like a dead shark, and it worked about 60% of the time. Would you trust it?
-tags: #historytok #ww2history #sharks #juliachild #furrytok
+tags: #history #historytok #furrytok #sharks #ww2history
 src: CIA.gov, "Julia Child and the OSS Recipe for Shark Repellent"
 cast: jul=greyhound.suit.blue boss=bear.mil.olive.officer sci=otter.robe.white.glasses sai=retriever.mil.white cap=badger.mil.navy.officer pau=fox.suit.brown
 - deep | . | back=sharks shots=pp | S: CHOMP? | Before she was a famous chef, Julia Child worked for a spy agency. And one of its projects was shark repellent.
@@ -219,7 +219,7 @@ cast: jul=greyhound.suit.blue boss=bear.mil.olive.officer sci=otter.robe.white.g
 
 ### 135 moldy-melon | A Moldy Melon Saved Millions of Lives 🍈 | A moldy melon saved millions | adventure | 122
 caption: From a fruit market in Peoria, Illinois. Next time, check the fridge. What's growing in yours?
-tags: #historytok #science #penicillin #ww2history #furrytok
+tags: #history #historytok #furrytok #penicillin #science
 src: Wikipedia, "History of penicillin"; USDA ARS, "The Enduring Mystery of Moldy Mary"; Smithsonian Magazine
 cast: fle=goat.robe.white.glasses flo=badger.robe.white hea=otter.robe.white.glasses pol=retriever.mil.navy.officer mar=rabbit.suit.green lab=mouse.robe.white doc=cat.mil.olive
 map4: -89.5,40.5,8; Peoria,-89.59,40.69,1; Chicago,-87.63,41.88,0; Illinois,-89.2,39.3,2

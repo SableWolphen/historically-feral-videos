@@ -4,7 +4,7 @@
 - **Title:** Nero Didn't Play the Fiddle While Rome Burned 🎻
 - **Hook:** Nero had no fiddle
 - **Caption:** Fiddles weren't even invented yet. So what was he really doing? Did you believe this one?
-- **Hashtags:** #historytok #ancientrome #mythbusting #romanempire #furrytok
+- **Hashtags:** #history #historytok #furrytok #ancientrome #mythbusting
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Great Fire of Rome"; Tacitus, Annals, book 15
 

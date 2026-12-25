@@ -4,7 +4,7 @@
 - **Title:** This Mighty Warship Sank Before Leaving Home ⛵
 - **Hook:** It sank on day one
 - **Caption:** Everybody knew it was too wobbly. Nobody told the king. Would you have spoken up?
-- **Hashtags:** #historytok #weirdhistory #sweden #ship #furrytok
+- **Hashtags:** #history #historytok #furrytok #sweden #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Vasa (ship)"; Vasa Museum
 

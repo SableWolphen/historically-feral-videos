@@ -4,7 +4,7 @@
 - **Title:** The Fake Officer Who Fooled Hitler 🕵️
 - **Hook:** A fake officer fooled Hitler
 - **Caption:** He never existed, and he helped win the war. His real name was Glyndwr Michael. Did you know about him?
-- **Hashtags:** #historytok #ww2history #spy #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #spy #ww2history
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Operation Mincemeat"; Commonwealth War Graves Commission
 

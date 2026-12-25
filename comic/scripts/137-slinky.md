@@ -4,7 +4,7 @@
 - **Title:** The Slinky Was a Mistake on a Navy Ship Project 🌀
 - **Hook:** The Slinky was a mistake
 - **Caption:** He invented it, then left it all behind. She saved it. Did you have one of these?
-- **Hashtags:** #historytok #toys #invention #womenshistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #toys #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Slinky"; New York Times obituary of Betty James, 2008
 

@@ -4,7 +4,7 @@
 - **Title:** Bluetooth Is Named After a Viking King 🦷
 - **Hook:** Bluetooth was a Viking king
 - **Caption:** And his initials are hiding in the logo. Did you already know this one?
-- **Hashtags:** #historytok #didyouknow #vikings #tech #furrytok
+- **Hashtags:** #history #historytok #furrytok #didyouknow #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Bluetooth" and "Harald Bluetooth"; Bluetooth SIG, "Origin of the Name"
 

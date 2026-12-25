@@ -4,7 +4,7 @@
 - **Title:** The Metal Ball That Killed Two Scientists ☠️
 - **Hook:** The demon core
 - **Caption:** One slip of a screwdriver. Would you have stayed in the room?
-- **Hashtags:** #historytok #darkhistory #demoncore #science #furrytok
+- **Hashtags:** #history #historytok #furrytok #demoncore #darkhistory
 - **Tone:** dark
 - **Checked against:** Wikipedia, "Demon core" and "Louis Slotin"
 

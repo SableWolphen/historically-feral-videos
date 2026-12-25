@@ -4,7 +4,7 @@
 - **Title:** They Drilled One Hole and the Lake Disappeared 🌀
 - **Hook:** One hole drained a lake
 - **Caption:** One drill, one salt mine, one very bad day. All 55 miners made it out. What would you do if the lake started spinning?
-- **Hashtags:** #historytok #weirdhistory #louisiana #disaster #furrytok
+- **Hashtags:** #history #historytok #furrytok #louisiana #weirdhistory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Lake Peigneur"; 64 Parishes, "Lake Peigneur Drilling Accident"
 

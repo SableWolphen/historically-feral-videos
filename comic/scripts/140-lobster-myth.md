@@ -4,7 +4,7 @@
 - **Title:** Did Prisoners Really Refuse to Eat Lobster? 🦞
 - **Hook:** The big lobster lie
 - **Caption:** Everybody tells this story. Food historians can't find any proof. Did you believe it?
-- **Hashtags:** #historytok #foodhistory #mythbusting #lobster #furrytok
+- **Hashtags:** #history #historytok #furrytok #foodhistory #mythbusting
 - **Tone:** playful
 - **Checked against:** New England Historical Society, "7 Fun Facts About the Lobster" (food historian Sandy Oliver)
 

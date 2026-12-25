@@ -4,7 +4,7 @@
 - **Title:** He Sold Tickets to See a Fake Mermaid 🧜
 - **Hook:** The ugliest mermaid ever
 - **Caption:** Half monkey, half fish, all lies. Would you have bought a ticket?
-- **Hashtags:** #historytok #weirdhistory #mermaid #circus #furrytok
+- **Hashtags:** #history #historytok #furrytok #mermaid #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Fiji mermaid"
 

@@ -4,7 +4,7 @@
 - **Title:** The Statue of Liberty Used to Be Brown 🗽
 - **Hook:** Lady Liberty was brown
 - **Caption:** And the government tried to paint her. Which color do you like better?
-- **Hashtags:** #historytok #newyork #statueofliberty #didyouknow #furrytok
+- **Hashtags:** #history #historytok #furrytok #newyork #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Statue of Liberty"; National Park Service
 

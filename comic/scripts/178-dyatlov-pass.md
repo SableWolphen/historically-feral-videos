@@ -4,7 +4,7 @@
 - **Title:** Why Did 9 Hikers Cut Their Way Out? 🏔️
 - **Hook:** They cut their way out
 - **Caption:** Aliens? Secret weapons? Or something much simpler? Do you buy it?
-- **Hashtags:** #historytok #unsolvedmystery #dyatlovpass #mystery #furrytok
+- **Hashtags:** #history #historytok #furrytok #dyatlovpass #unsolvedmystery
 - **Tone:** dark
 - **Checked against:** Wikipedia, "Dyatlov Pass incident"; Smithsonian Magazine (2021), on the Communications Earth & Environment study
 

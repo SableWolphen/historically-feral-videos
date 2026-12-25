@@ -1,6 +1,6 @@
 ### 166 radium-girls | The Girls Who Glowed in the Dark ☢️ | They glowed in the dark | dark | 132
 caption: They were told the paint was harmless. It was radium. Would you have trusted the boss?
-tags: #historytok #darkhistory #radiumgirls #truestory #furrytok
+tags: #history #historytok #furrytok #radiumgirls #darkhistory
 src: Wikipedia, "Radium Girls"
 cast: gra=rabbit.sweater.pink g2=fox.sweater.teal g3=cat.sweater.yellow bos=boar.suit.brown.tophat doc=goat.suit.navy.glasses jud=walrus.robe.black
 - night | gra:happy:hold:glowbrush | fx=glowdust shots=wcw | T: NEW JERSEY, 1917 | These women glowed in the dark. And nobody told them why that was a problem.
@@ -14,7 +14,7 @@ cast: gra=rabbit.sweater.pink g2=fox.sweater.teal g3=cat.sweater.yellow bos=boar
 
 ### 167 poison-candy | He Sold Poison Candy to a Whole Town 🍬 | The poison candy man | dark | 134
 caption: Two barrels. One label, on the bottom. Do you check your candy?
-tags: #historytok #darkhistory #victorian #truestory #furrytok
+tags: #history #historytok #furrytok #victorian #darkhistory
 src: Wikipedia, "1858 Bradford sweets poisoning"
 cast: bil=raccoon.suit.green.tophat nea=bear.sweater.tan asi=weasel.sweater.brown dru=goat.suit.black.glasses kid=mouse.sweater.yellow jud=walrus.robe.black
 map1: -1.75,53.8,5; Bradford,-1.75,53.79,1; London,-.12,51.5,0; England,-1.0,52.75,2
@@ -30,7 +30,7 @@ map1: -1.75,53.8,5; Bradford,-1.75,53.79,1; London,-.12,51.5,0; England,-1.0,52.
 
 ### 168 radium-drink | He Drank 1,400 Bottles of Radioactive Water ☢️ | He drank radium every day | dark | 134
 caption: His doctor told him to. Would you have tried it?
-tags: #historytok #darkhistory #radium #medicalhistory #furrytok
+tags: #history #historytok #furrytok #radium #darkhistory
 src: Wikipedia, "Eben Byers", "Radithor" and "William J. A. Bailey"
 cast: ebe=retriever.suit.navy doc=badger.suit.black.glasses bai=fox.suit.green.tophat law=goat.suit.brown.glasses sci=otter.robe.white.glasses
 - home | ebe:happy:hold:radbottle | fx=glowdust shots=cwc | S: GLUG GLUG | This rich guy drank radioactive water every single day. Because his doctor said it was a good idea.
@@ -45,7 +45,7 @@ cast: ebe=retriever.suit.navy doc=badger.suit.black.glasses bai=fox.suit.green.t
 
 ### 169 typhoid-mary | The Cook Who Made Everyone Sick 🍳 | Everyone she fed got sick | dark | 134
 caption: She never felt sick a day. They locked her up for 26 years. Was that fair?
-tags: #historytok #darkhistory #typhoidmary #newyorkhistory #furrytok
+tags: #history #historytok #furrytok #typhoidmary #darkhistory
 src: Wikipedia, "Mary Mallon"
 cast: mar=cat.sweater.blue sop=badger.suit.brown.glasses cop=husky.mil.navy.officer lady=poodle.suit.pink man=lion.suit.green nur=rabbit.sweater.white
 - kitchen | mar:happy:hold:mug | shots=wcw | T: NEW YORK, 1906 | Everywhere this cook worked, people got sick. And she never felt a thing.
@@ -60,7 +60,7 @@ cast: mar=cat.sweater.blue sop=badger.suit.brown.glasses cop=husky.mil.navy.offi
 
 ### 170 demon-core | The Metal Ball That Killed Two Scientists ☠️ | The demon core | dark | 134
 caption: One slip of a screwdriver. Would you have stayed in the room?
-tags: #historytok #darkhistory #demoncore #science #furrytok
+tags: #history #historytok #furrytok #demoncore #darkhistory
 src: Wikipedia, "Demon core" and "Louis Slotin"
 cast: slo=fox.suit.navy.glasses dag=wolf.sweater.green fer=goat.suit.brown sc1=otter.robe.white.glasses sc2=badger.robe.white gua=bear.mil.olive.officer
 map1: -106,35.4,7; Los Alamos,-106.3,35.88,1; Santa Fe,-105.94,35.69,0; New Mexico,-106,34.4,2
@@ -76,7 +76,7 @@ map1: -106,35.4,7; Los Alamos,-106.3,35.88,1; Santa Fe,-105.94,35.69,0; New Mexi
 
 ### 171 blue-glow | The Glowing Powder That Poisoned a City 💙 | The glowing blue powder | serious | 134
 caption: She figured it out before anyone else did. Remember her name: Maria Gabriela Ferreira.
-tags: #historytok #darkhistory #brazil #truestory #furrytok
+tags: #history #historytok #furrytok #brazil #darkhistory
 src: Wikipedia, "Goiânia accident"
 cast: rob=raccoon.sweater.orange wag=weasel.sweater.green dev=bear.sweater.tan mar=cat.sweater.purple fri=otter.sweater.yellow doc=goat.robe.white.glasses exp=badger.suit.navy.glasses
 map1: -49.25,-16.7,14; Goiânia,-49.25,-16.68,1; Rio de Janeiro,-43.2,-22.9,0; Brazil,-52,-11,2
@@ -92,7 +92,7 @@ map1: -49.25,-16.7,14; Goiânia,-49.25,-16.68,1; Rio de Janeiro,-43.2,-22.9,0; B
 
 ### 172 blue-family | The Real Blue People of Kentucky 💙 | The family with blue skin | adventure | 134
 caption: Real blue skin, for over 100 years. Did you know about them?
-tags: #historytok #weirdhistory #kentucky #genetics #furrytok
+tags: #history #historytok #furrytok #kentucky #weirdhistory
 src: Wikipedia, "Blue Fugates"; ABC News, "Fugates of Kentucky: Skin Bluer than Lake Louise"
 cast: mar=bluebear.sweater.brown eli=fox.sweater.cream kid=bluecat.sweater.green caw=badger.suit.brown.glasses nur=rabbit.sweater.white gma=raccoon.sweater.purple.glasses doc=goat.robe.white.glasses
 map1: -83.6,37.3,5; Hazard,-83.19,37.25,1; Lexington,-84.5,38.04,0; Kentucky,-85.2,37.4,2
@@ -108,7 +108,7 @@ map1: -83.6,37.3,5; Hazard,-83.19,37.25,1; Lexington,-84.5,38.04,0; Kentucky,-85
 
 ### 173 glass-king | The King Who Thought He Was Made of Glass 👑 | The glass king | dark | 134
 caption: He sewed iron rods into his clothes so he wouldn't break. Why do you think it spread?
-tags: #historytok #darkhistory #medieval #france #furrytok
+tags: #history #historytok #furrytok #medieval #darkhistory
 src: Wikipedia, "Charles VI of France" and "Glass delusion"
 cast: cha=lynx.suit.blue.crown kn=bear.mil.grey kn2=wolf.mil.navy que=cat.suit.red.crown pop=goat.robe.cream sch=badger.suit.black.glasses sch2=weasel.suit.green
 - throne | cha:shock:cover | fx=shards shots=wcw | B: DON'T TOUCH ME! | This king of France thought he was made of glass.
@@ -123,7 +123,7 @@ cast: cha=lynx.suit.blue.crown kn=bear.mil.grey kn2=wolf.mil.navy que=cat.suit.r
 
 ### 174 cursed-bread | The Bread That Made a Town Go Mad 🍞 | The cursed bread | dark | 134
 caption: Over 250 people, one bakery, and still no final answer. What do you think it was?
-tags: #historytok #darkhistory #france #mystery #furrytok
+tags: #history #historytok #furrytok #france #darkhistory
 src: Wikipedia, "1951 Pont-Saint-Esprit mass poisoning"
 cast: bak=bear.sweater.white man=raccoon.sweater.brown wom=cat.sweater.pink doc=goat.suit.black.glasses cop=husky.mil.navy.officer his=badger.suit.green.glasses spy=weasel.suit.black
 map1: 4.0,45.2,7; Pont-Saint-Esprit,4.65,44.26,1; Paris,2.35,48.86,0; France,2.4,46.6,2
@@ -139,7 +139,7 @@ map1: 4.0,45.2,7; Pont-Saint-Esprit,4.65,44.26,1; Paris,2.35,48.86,0; France,2.4
 
 ### 175 killer-wallpaper | The Color That Killed People 💚 | The killer color | dark | 134
 caption: It was in wallpaper, toys, and even candy. Would you have worn it?
-tags: #historytok #darkhistory #victorian #fashionhistory #furrytok
+tags: #history #historytok #furrytok #victorian #darkhistory
 src: Wikipedia, "Scheele's green" and "Paris green"
 cast: sch=badger.suit.brown.glasses lad=poodle.suit.green lad2=cat.suit.green wor=rabbit.sweater.olive nap=greyhound.mil.navy.bicorne doc=goat.suit.black.glasses far=raccoon.sweater.tan
 - greenroom | lad:happy:down | shots=cwc | T: THE 1800s | The prettiest color of the eighteen hundreds was killing people.
@@ -154,7 +154,7 @@ cast: sch=badger.suit.brown.glasses lad=poodle.suit.green lad2=cat.suit.green wo
 
 ### 176 killer-fog | The Fog That Killed Thousands 🌫️ | The killer fog of London | dark | 134
 caption: It lasted 5 days, and people kept going to work. Would you have gone outside?
-tags: #historytok #darkhistory #london #truestory #furrytok
+tags: #history #historytok #furrytok #london #darkhistory
 src: Met Office, "The Great Smog of 1952"; The National Archives, "The Great Smog of 1952"; Wikipedia, "Great Smog of London"
 cast: man=fox.suit.brown lad=rabbit.suit.purple cop=bear.mil.navy.officer far=raccoon.sweater.green doc=goat.suit.black.glasses min=boar.suit.navy sci=otter.suit.green.glasses
 - smogtown | man:worried:hold:lantern | fx=smog shots=wcw | T: LONDON, 1952 | In 1952, a fog rolled into London. And it killed thousands of people.
@@ -169,7 +169,7 @@ cast: man=fox.suit.brown lad=rabbit.suit.purple cop=bear.mil.navy.officer far=ra
 
 ### 177 lighthouse-vanish | 3 Men Vanished From This Lighthouse 🌊 | Three men vanished | dark | 134
 caption: Half of what you've heard about this one is made up. What do you think happened?
-tags: #historytok #unsolvedmystery #lighthouse #scotland #furrytok
+tags: #history #historytok #furrytok #lighthouse #unsolvedmystery
 src: Wikipedia, "Flannan Isles Lighthouse" (Muirhead report, 1901; Mike Dash, Fortean Times)
 cast: duc=bear.mil.navy mars=badger.sweater.cream mac=wolf.sweater.brown moo=otter.mil.navy.officer inv=goat.suit.black.glasses sai=walrus.mil.blue.officer
 map1: -5.5,57.6,7; Flannan Isles,-7.59,58.28,1; Glasgow,-4.25,55.86,0; Scotland,-4.2,56.9,2
@@ -185,7 +185,7 @@ map1: -5.5,57.6,7; Flannan Isles,-7.59,58.28,1; Glasgow,-4.25,55.86,0; Scotland,
 
 ### 178 dyatlov-pass | Why Did 9 Hikers Cut Their Way Out? 🏔️ | They cut their way out | dark | 134
 caption: Aliens? Secret weapons? Or something much simpler? Do you buy it?
-tags: #historytok #unsolvedmystery #dyatlovpass #mystery #furrytok
+tags: #history #historytok #furrytok #dyatlovpass #unsolvedmystery
 src: Wikipedia, "Dyatlov Pass incident"; Smithsonian Magazine (2021), on the Communications Earth & Environment study
 cast: igo=husky.sweater.red h2=fox.sweater.blue h3=bear.sweater.green sea=wolf.mil.olive off=boar.mil.brown.officer sci=goat.sweater.teal.glasses sci2=otter.sweater.orange.glasses con=raccoon.sweater.black
 map1: 62,58.8,13; Dyatlov Pass,59.46,61.75,1; Moscow,37.6,55.75,0; Yekaterinburg,60.6,56.84,0; Russia,68,61,2
@@ -201,7 +201,7 @@ map1: 62,58.8,13; Dyatlov Pass,59.46,61.75,1; Moscow,37.6,55.75,0; Yekaterinburg
 
 ### 179 killer-lake | The Lake That Killed 1,700 People in One Night 🌫️ | The lake that killed | serious | 134
 caption: No fire. No flood. Just silence. Had you ever heard of Lake Nyos?
-tags: #historytok #darkhistory #lakenyos #science #furrytok
+tags: #history #historytok #furrytok #lakenyos #darkhistory
 src: Wikipedia, "Lake Nyos disaster"; IFLScience, on Lake Nyos (survivor Ephriam Che)
 cast: eph=lion.sweater.orange sci=badger.suit.brown.glasses sci2=otter.sweater.teal.glasses eng=bear.sweater.yellow
 map1: 11.5,5.6,9; Lake Nyos,10.3,6.44,1; Yaoundé,11.5,3.87,0; Cameroon,12.6,5.4,2
@@ -217,7 +217,7 @@ map1: 11.5,5.6,9; Lake Nyos,10.3,6.44,1; Yaoundé,11.5,3.87,0; Cameroon,12.6,5.4
 
 ### 180 body-sellers | They Sold Bodies to a Medical School 💀 | They sold the bodies | dark | 134
 caption: He said he had no idea. Do you think the doctor knew?
-tags: #historytok #darkhistory #edinburgh #truestory #furrytok
+tags: #history #historytok #furrytok #edinburgh #darkhistory
 src: Wikipedia, "Burke and Hare murders"
 cast: bur=weasel.suit.brown har=raccoon.suit.green.tophat kno=goat.suit.black.glasses stu=otter.suit.navy lod=rabbit.sweater.tan cop=husky.mil.navy.officer jud=walrus.robe.red
 map1: -3.6,55.4,5; Edinburgh,-3.19,55.95,1; London,-.12,51.5,0; Scotland,-4.2,56.9,2
@@ -233,7 +233,7 @@ map1: -3.6,55.4,5; Edinburgh,-3.19,55.95,1; London,-.12,51.5,0; Scotland,-4.2,56
 
 ### 181 raspberry-poison | The Medicine That Tasted Like Raspberries ☠️ | The raspberry poison | dark | 134
 caption: They checked the flavor. They never checked if it was safe. Did you know this one?
-tags: #historytok #darkhistory #medicalhistory #truestory #furrytok
+tags: #history #historytok #furrytok #medicalhistory #darkhistory
 src: FDA, "Sulfanilamide Disaster"; Wikipedia, "Elixir sulfanilamide"
 cast: che=badger.robe.white.glasses own=boar.suit.brown mom=cat.sweater.blue doc=goat.suit.black.glasses ins=husky.suit.navy ins2=fox.suit.green con=walrus.suit.navy.glasses
 - store | che:happy:hold:elixir | shots=cwc | T: 1937 | In 1937, a company sold a new medicine that tasted like raspberries. It was full of poison.
@@ -248,7 +248,7 @@ cast: che=badger.robe.white.glasses own=boar.suit.brown mom=cat.sweater.blue doc
 
 ### 182 vampire-panic | They Thought She Was a Vampire 🧛 | Rhode Island's vampire | dark | 134
 caption: 1892. Rhode Island. This really happened. Would you visit her grave?
-tags: #historytok #darkhistory #vampire #newengland #furrytok
+tags: #history #historytok #furrytok #vampire #darkhistory
 src: Wikipedia, "Mercy Brown vampire incident"; Smithsonian Magazine, "The Great New England Vampire Panic"
 cast: mer=cat.sweater.cream geo=bear.suit.brown edw=raccoon.sweater.blue nei=boar.sweater.green nei2=weasel.sweater.tan doc=goat.suit.black.glasses bra=lion.suit.black.tophat
 map1: -71.55,41.7,1.6; Exeter,-71.54,41.58,1; Providence,-71.41,41.82,0; Rhode Island,-71.6,41.72,2
@@ -264,7 +264,7 @@ map1: -71.55,41.7,1.6; Exeter,-71.54,41.58,1; Providence,-71.41,41.82,0; Rhode I
 
 ### 183 plague-doctor | Why Plague Doctors Wore That Mask 💀 | Inside the plague mask | dark | 134
 caption: There were flowers inside. Would you let him treat you?
-tags: #historytok #darkhistory #plaguedoctor #medicalhistory #furrytok
+tags: #history #historytok #furrytok #plaguedoctor #darkhistory
 src: Wikipedia, "Plague doctor costume" and "Plague doctor"
 cast: pla=weasel.puritan.black.plague pl2=raccoon.puritan.brown.plague lor=badger.suit.red.glasses pat=rabbit.sweater.tan may=lion.suit.purple his=goat.sweater.teal.glasses
 - moor | pla:neutral:down | fx=fog shots=wcw | T: THE PLAGUE DOCTOR | This is the creepiest doctor in history. But there was a reason for the beak.
@@ -279,7 +279,7 @@ cast: pla=weasel.puritan.black.plague pl2=raccoon.puritan.brown.plague lor=badge
 
 ### 184 sleeping-village | The Village That Couldn't Stay Awake 😴 | The sleeping village | dark | 134
 caption: About 150 people, 20,000 tests, and one old mine. Would you have stayed?
-tags: #historytok #weirdhistory #mystery #kazakhstan #furrytok
+tags: #history #historytok #furrytok #kazakhstan #weirdhistory
 src: Wikipedia, "Sleeping sickness of Kalachi, Kazakhstan" and "Kalachi, Kazakhstan"; Smithsonian Magazine (2015)
 cast: man=bear.sweater.brown wom=cat.sweater.red kid=mouse.sweater.yellow doc=goat.robe.white.glasses sci=badger.suit.green.glasses off=husky.suit.navy gma=raccoon.sweater.purple
 map1: 68,50.5,12; Kalachi,66.5,51.95,1; Almaty,76.9,43.25,0; Kazakhstan,68,47.5,2
@@ -295,7 +295,7 @@ map1: 68,50.5,12; Kalachi,66.5,51.95,1; Almaty,76.9,43.25,0; Kazakhstan,68,47.5,
 
 ### 185 living-statues | They Fell Asleep for Decades 😴 | The living statues | dark | 134
 caption: It showed up, froze people in place, and disappeared. Did you know about this one?
-tags: #historytok #darkhistory #medicalhistory #mystery #furrytok
+tags: #history #historytok #furrytok #medicalhistory #darkhistory
 src: Wikipedia, "Encephalitis lethargica", "Awakenings (book)" and "Oliver Sacks"
 cast: eco=badger.suit.brown.glasses pat=cat.sweater.cream pa2=bear.sweater.blue pa3=rabbit.sweater.pink nur=raccoon.sweater.white sac=lion.robe.white.glasses doc=goat.suit.black.glasses
 - ward | pat:tired:down | shots=wcw | S: ZZZZZ | About a hundred years ago, a strange disease put people to sleep. And some of them never really woke up.

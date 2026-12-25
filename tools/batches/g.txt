@@ -1,6 +1,6 @@
 ### 151 phineas-gage | An Iron Bar Went Through His Head. He Walked Away. 🧠 | He survived the impossible | adventure | 128
 caption: He was talking within minutes, and he lived almost 12 more years. Did you learn about him in school?
-tags: #historytok #science #psychology #truestory #furrytok
+tags: #history #historytok #furrytok #psychology #science
 src: Wikipedia, "Phineas Gage"; Warren Anatomical Museum, Harvard
 cast: pg=bear.suit.brown wor=raccoon.sweater.orange doc=goat.suit.black.glasses tea=badger.suit.navy.glasses pas=rabbit.suit.pink sci=otter.robe.white.glasses
 - sunny | pg:determined:point wor:happy:down | shots=wcx | S: UH OH | In 1848, a railroad worker survived one of the most famous accidents in the history of medicine.
@@ -15,7 +15,7 @@ cast: pg=bear.suit.brown wor=raccoon.sweater.orange doc=goat.suit.black.glasses 
 
 ### 152 fiji-mermaid | He Sold Tickets to See a Fake Mermaid 🧜 | The ugliest mermaid ever | playful | 134
 caption: Half monkey, half fish, all lies. Would you have bought a ticket?
-tags: #historytok #weirdhistory #mermaid #circus #furrytok
+tags: #history #historytok #furrytok #mermaid #weirdhistory
 src: Wikipedia, "Fiji mermaid"
 cast: bar=lion.suit.purple.tophat cap=walrus.mil.navy.officer lym=fox.suit.black.glasses fan=rabbit.suit.pink fan2=bear.suit.brown nat=goat.suit.green.glasses
 - stage | . | back=mermaid shots=pp | S: TA-DA | In 1842, huge crowds in New York paid to see a real mermaid. This is about what it looked like.
@@ -30,7 +30,7 @@ cast: bar=lion.suit.purple.tophat cap=walrus.mil.navy.officer lym=fox.suit.black
 
 ### 153 coffee-ban | The King Tried to Ban Coffee Shops ☕ | The king banned coffee shops | playful | 128
 caption: It lasted 10 days, and it never even started. How long could you go without coffee?
-tags: #historytok #coffee #funnyhistory #england #furrytok
+tags: #history #historytok #furrytok #coffee #funnyhistory
 src: Ancient Pages, "King Charles II Of England Banned Coffeehouses In 1675"; National Archives proclamation of December 29, 1675
 cast: cha=poodle.suit.red.crown cus=raccoon.suit.brown.tricorn cus2=badger.suit.green.tricorn cus3=fox.suit.blue own=bear.sweater.tan min=boar.suit.navy
 - throne | cha:angry:point | fx=papers shots=wcw | S: NO MORE COFFEE! | In 1675, the king of England tried to shut down every coffee shop in the country. It went about how you'd expect.
@@ -45,7 +45,7 @@ cast: cha=poodle.suit.red.crown cus=raccoon.suit.brown.tricorn cus2=badger.suit.
 
 ### 154 potato-king | He Tricked People Into Stealing Potatoes. Or Did He? 🥔 | The potato king myth | playful | 150
 caption: People still leave potatoes on his grave. It's a great story. It's just not true. Did you know this one?
-tags: #historytok #mythbusting #germany #potato #furrytok
+tags: #history #historytok #furrytok #germany #mythbusting
 src: Associated Press, July 2, 2025 (historian Jürgen Luh, Prussian Palaces and Gardens Foundation)
 cast: fre=greyhound.mil.blue.tricorn gua=bear.mil.navy.shako gua2=boar.mil.navy.shako pea=raccoon.sweater.brown pea2=rabbit.sweater.green his=badger.suit.green.glasses tou=hamster.sweater.yellow
 - sunny | fre:smug:point | back=potatopile shots=pwc | S: PSST | This king is famous for tricking a whole country into eating potatoes.
@@ -60,7 +60,7 @@ cast: fre=greyhound.mil.blue.tricorn gua=bear.mil.navy.shako gua2=boar.mil.navy.
 
 ### 155 shakespeare-curse | Shakespeare Put a Curse on His Own Grave 💀 | Shakespeare's cursed grave | adventure | 134
 caption: Then in 2016, scientists scanned it. Something's off. Where do you think his head is?
-tags: #historytok #shakespeare #mystery #booktok #furrytok
+tags: #history #historytok #furrytok #shakespeare #mystery
 src: Smithsonian Magazine, "Did Shakespeare Lose His Head?" (2016)
 cast: sha=badger.suit.navy vic=goat.robe.black.glasses arc=otter.sweater.green.glasses arc2=husky.sweater.orange rob=weasel.sweater.black doc=boar.suit.brown.tophat
 map1: -1.2,52.0,5; Stratford-upon-Avon,-1.71,52.19,1; London,-.12,51.5,0; England,-1.0,52.75,2
@@ -76,7 +76,7 @@ map1: -1.2,52.0,5; Stratford-upon-Avon,-1.71,52.19,1; London,-.12,51.5,0; Englan
 
 ### 156 mozart-starling | Mozart Held a Funeral for His Bird 🐦 | Mozart's bird knew his song | playful | 134
 caption: There was a procession, veils, and a poem. What would you do for your pet?
-tags: #historytok #mozart #classicalmusic #birdtok #furrytok
+tags: #history #historytok #furrytok #mozart #funnyhistory
 src: Wikipedia, "Mozart's starling"
 cast: moz=retriever.suit.red shop=raccoon.suit.brown fri=poodle.suit.purple fri2=badger.suit.black fri3=rabbit.suit.black exp=goat.suit.green.glasses
 map1: 14.5,47.8,9; Vienna,16.37,48.21,1; Salzburg,13.04,47.8,0; Austria,14.4,47.2,2
@@ -92,7 +92,7 @@ map1: 14.5,47.8,9; Vienna,16.37,48.21,1; Salzburg,13.04,47.8,0; Austria,14.4,47.
 
 ### 157 haydns-head | They Stole a Famous Composer's Head 🎼 | They stole Haydn's head | playful | 140
 caption: It was missing for 145 years. And now there are two heads in his grave. What?!
-tags: #historytok #weirdhistory #classicalmusic #truecrime #furrytok
+tags: #history #historytok #furrytok #classicalmusic #weirdhistory
 src: Wikipedia, "Haydn's head"
 cast: ros=fox.suit.green pet=weasel.suit.black.glasses gra=bear.sweater.brown pri=lion.mil.red.crown cop=wolf.mil.navy.officer wif=cat.suit.pink off=badger.suit.navy
 - night | . | back=skull shots=pp | S: SNATCH | When the famous composer Joseph Haydn died, somebody stole his head.
@@ -107,7 +107,7 @@ cast: ros=fox.suit.green pet=weasel.suit.black.glasses gra=bear.sweater.brown pr
 
 ### 158 jeremy-bentham | A Dead Philosopher Sits in a London University 🪑 | He's been sitting there since he died | playful | 112
 caption: He asked for it in his will. You can go visit him today. Would you want this?
-tags: #historytok #weirdhistory #london #philosophy #furrytok
+tags: #history #historytok #furrytok #london #weirdhistory
 src: Wikipedia, "Jeremy Bentham" (auto-icon); UCL Bentham Project
 cast: ben=goat.suit.black doc=badger.suit.brown.glasses stu=raccoon.sweater.purple stu2=fox.sweater.green tou=rabbit.sweater.pink pro=walrus.suit.navy.glasses
 - study | ben:smug:down tou:shock:point | shots=wcx | S: HELLO | There's a man sitting in a university in London. He died in 1832. He's still there.
@@ -122,7 +122,7 @@ cast: ben=goat.suit.black doc=badger.suit.brown.glasses stu=raccoon.sweater.purp
 
 ### 159 jenkins-ear | They Fought a War Over a Guy's Ear 👂 | A war over an ear | playful | 150
 caption: It's really called the War of Jenkins' Ear. Best war name ever, or worst?
-tags: #historytok #weirdhistory #funnyhistory #pirates #furrytok
+tags: #history #historytok #furrytok #pirates #weirdhistory
 src: Wikipedia, "War of Jenkins' Ear"
 cast: jen=otter.mil.blue.tricorn spa=wolf.mil.red.officer pol=boar.suit.navy pol2=goat.suit.brown.glasses kin=lion.mil.red.crown law=retriever.mil.blue.tricorn wri=badger.suit.black.glasses
 map1: -76,20,34; Cuba,-79.5,22,1; Cartagena,-75.5,10.4,0; Jamaica,-77.4,18.1,0; Florida,-81.6,28,2
@@ -138,7 +138,7 @@ map1: -76,20,34; Cuba,-79.5,22,1; Cartagena,-75.5,10.4,0; Jamaica,-77.4,18.1,0; 
 
 ### 160 cod-wars | Iceland Beat Britain in a War Over Fish 🐟 | Iceland won a war over fish | playful | 126
 caption: Tiny coast guard, huge navy, one secret weapon: scissors. Who were you rooting for?
-tags: #historytok #weirdhistory #iceland #fish #furrytok
+tags: #history #historytok #furrytok #iceland #weirdhistory
 src: Wikipedia, "Cod Wars"
 cast: ice=husky.sweater.blue ice2=polar.mil.blue.officer bri=badger.mil.navy.officer fis=walrus.sweater.orange min=boar.suit.black gen=lion.mil.olive.officer
 map1: -12,60,34; Iceland,-18.8,64.9,1; Britain,-2.5,54,0; Norway,8.5,61,2
@@ -154,7 +154,7 @@ map1: -12,60,34; Iceland,-18.8,64.9,1; Britain,-2.5,54,0; Norway,8.5,61,2
 
 ### 161 rosetta-stone | One Broken Rock Cracked a Lost Language 🪨 | The rock that cracked the code | adventure | 122
 caption: Nobody could read hieroglyphs for about 1,400 years. Then a soldier found this. Should it go back to Egypt?
-tags: #historytok #ancientegypt #language #archaeology #furrytok
+tags: #history #historytok #furrytok #ancientegypt #weirdhistory
 src: Wikipedia, "Rosetta Stone"; British Museum
 cast: sol=retriever.mil.blue.bicorne wor=bear.sweater.brown eng=badger.mil.red.officer you=goat.suit.navy.glasses cha=fox.suit.brown bro=rabbit.suit.green pri=lynx.robe.white
 map1: 31,30.3,7; Rosetta,30.42,31.4,1; Cairo,31.24,30.04,0; Egypt,30.2,28.6,2
@@ -170,7 +170,7 @@ map1: 31,30.3,7; Rosetta,30.42,31.4,1; Cairo,31.24,30.04,0; Egypt,30.2,28.6,2
 
 ### 162 cleopatra-time | Cleopatra Lived Closer to the iPhone Than the Pyramids 📱 | Cleopatra will break your brain | playful | 112
 caption: Do the math. It checks out. What other history fact broke your brain?
-tags: #historytok #cleopatra #ancientegypt #didyouknow #furrytok
+tags: #history #historytok #furrytok #cleopatra #funnyhistory
 src: Wikipedia, "Cleopatra" and "Great Pyramid of Giza"
 cast: cle=cat.robe.yellow.crown pha=lion.robe.white.crown tea=badger.suit.green.glasses kid=hamster.sweater.red cae=boar.robe.red.laurel tou=raccoon.sweater.blue mam=polar.sweater.white
 - egypt | cle:smug:hold:smartphone | shots=wcw | S: WAIT, WHAT? | Cleopatra lived closer in time to the iPhone than to the building of the pyramids.
@@ -185,7 +185,7 @@ cast: cle=cat.robe.yellow.crown pha=lion.robe.white.crown tea=badger.suit.green.
 
 ### 163 winchester-house | The Truth About the Winchester Mystery House 👻 | The haunted house lie | playful | 134
 caption: 160 rooms, stairs to nowhere, and a ghost story someone made up. Would you spend the night?
-tags: #historytok #haunted #mythbusting #california #furrytok
+tags: #history #historytok #furrytok #haunted #mythbusting
 src: Wikipedia, "Winchester Mystery House"; Mary Jo Ignoffo, Captive of the Labyrinth
 cast: sar=cat.suit.black wor=bear.sweater.orange wor2=raccoon.sweater.green gho=weasel.robe.white his=badger.suit.green.glasses tou=rabbit.sweater.pink bro=fox.suit.purple.tophat
 map3: -121.4,37.7,5; San Jose,-121.95,37.32,1; San Francisco,-122.42,37.77,0; California,-120.4,36.9,2
@@ -201,7 +201,7 @@ map3: -121.4,37.7,5; San Jose,-121.95,37.32,1; San Francisco,-122.42,37.77,0; Ca
 
 ### 164 jeffersons-moose | He Mailed a Dead Moose to France to Win an Argument 🫎 | He mailed a moose to France | playful | 126
 caption: A French scientist said American animals were tiny. So Thomas Jefferson sent proof. How petty are you?
-tags: #historytok #weirdhistory #funnyhistory #moose #furrytok
+tags: #history #historytok #furrytok #moose #weirdhistory
 src: Monticello, Thomas Jefferson Encyclopedia, "American Moose"
 cast: jef=retriever.suit.blue buf=poodle.suit.purple.glasses sul=bear.mil.blue.tricorn hel=raccoon.sweater.brown ass=mouse.suit.green
 - study | jef:smug:point | back=moose shots=pwc | S: THUD | Thomas Jefferson got so mad at a scientist, that he had a dead moose sent across the ocean, to prove him wrong.
@@ -216,7 +216,7 @@ cast: jef=retriever.suit.blue buf=poodle.suit.purple.glasses sul=bear.mil.blue.t
 
 ### 165 toledo-war | Ohio and Michigan Went to War Over Toledo 🏈 | Ohio and Michigan went to war | playful | 122
 caption: One injury. One penknife. And Michigan got the better deal. Whose side are you on?
-tags: #historytok #ohio #michigan #funnyhistory #furrytok
+tags: #history #historytok #furrytok #ohio #funnyhistory
 src: Wikipedia, "Toledo War"
 cast: ohi=badger.mil.red.shako mic=wolf.mil.blue.shako two=fox.suit.brown she=bear.mil.navy.officer jud=goat.suit.black.glasses jac=greyhound.suit.navy min=otter.sweater.orange
 map1: -84.5,43.2,11; Toledo,-83.54,41.65,1; Ohio,-82.9,40.4,2; Michigan,-84.6,43.4,2; Upper Peninsula,-87.4,46.35,0

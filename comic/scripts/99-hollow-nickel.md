@@ -4,7 +4,7 @@
 - **Title:** A Paperboy Dropped a Nickel and Found a Spy 🪙
 - **Hook:** A nickel caught a spy
 - **Caption:** The FBI spent four years on that coin. What's the weirdest thing you've found in your change?
-- **Hashtags:** #historytok #spy #coldwar #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #spy #truestory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Hollow Nickel Case"; FBI History, "Hollow Nickel / Rudolf Abel"
 

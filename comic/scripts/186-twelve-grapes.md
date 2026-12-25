@@ -4,7 +4,7 @@
 - **Title:** Why Spain Eats 12 Grapes at Midnight 🍇
 - **Hook:** 12 grapes at midnight
 - **Caption:** One grape for every ring of the clock. How many could you finish?
-- **Hashtags:** #historytok #newyearseve #spain #newyear #furrytok
+- **Hashtags:** #history #historytok #furrytok #newyearseve #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Twelve Grapes"; The Olive Press, December 31, 2022 (researcher Gabriel Medina Vílchez)
 

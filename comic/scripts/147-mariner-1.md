@@ -4,7 +4,7 @@
 - **Title:** One Tiny Typo Destroyed an $18 Million Rocket 🚀
 - **Hook:** One typo blew up a rocket
 - **Caption:** A single missing line. In 1962. What's the worst typo you ever made?
-- **Hashtags:** #historytok #space #nasa #coding #furrytok
+- **Hashtags:** #history #historytok #furrytok #space #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Mariner 1"; NASA Space Science Data Coordinated Archive
 

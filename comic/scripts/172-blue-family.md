@@ -4,7 +4,7 @@
 - **Title:** The Real Blue People of Kentucky 💙
 - **Hook:** The family with blue skin
 - **Caption:** Real blue skin, for over 100 years. Did you know about them?
-- **Hashtags:** #historytok #weirdhistory #kentucky #genetics #furrytok
+- **Hashtags:** #history #historytok #furrytok #kentucky #weirdhistory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Blue Fugates"; ABC News, "Fugates of Kentucky: Skin Bluer than Lake Louise"
 

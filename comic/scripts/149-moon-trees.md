@@ -4,7 +4,7 @@
 - **Title:** NASA Lost Track of Trees That Went to the Moon 🌳
 - **Hook:** They lost the moon trees
 - **Caption:** There might be one near you, and nobody noticed. Have you ever seen one?
-- **Hashtags:** #historytok #space #nasa #didyouknow #furrytok
+- **Hashtags:** #history #historytok #furrytok #space #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Moon tree"; NASA, "The Moon Trees"
 

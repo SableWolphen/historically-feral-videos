@@ -4,7 +4,7 @@
 - **Title:** Cleopatra Lived Closer to the iPhone Than the Pyramids 📱
 - **Hook:** Cleopatra will break your brain
 - **Caption:** Do the math. It checks out. What other history fact broke your brain?
-- **Hashtags:** #historytok #cleopatra #ancientegypt #didyouknow #furrytok
+- **Hashtags:** #history #historytok #furrytok #cleopatra #funnyhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Cleopatra" and "Great Pyramid of Giza"
 

@@ -4,7 +4,7 @@
 - **Title:** He Built a Giant Claw to Grab Ships 🦞
 - **Hook:** A giant claw that ate ships
 - **Caption:** One math genius versus the whole Roman navy. Do you think the claw was real?
-- **Hashtags:** #historytok #ancientgreece #science #ancientrome #furrytok
+- **Hashtags:** #history #historytok #furrytok #ancientgreece #science
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Claw of Archimedes" and "Archimedes"; Polybius, Histories, book 8
 

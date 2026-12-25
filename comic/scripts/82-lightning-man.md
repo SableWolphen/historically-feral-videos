@@ -4,7 +4,7 @@
 - **Title:** He Got Struck by Lightning 7 Times ⚡
 - **Hook:** Struck by lightning 7 times
 - **Caption:** Seven strikes. And then a bear showed up. Would you stand next to him?
-- **Hashtags:** #historytok #weirdhistory #truestory #nationalpark #furrytok
+- **Hashtags:** #history #historytok #furrytok #nationalpark #weirdhistory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Roy Sullivan"; Guinness World Records
 

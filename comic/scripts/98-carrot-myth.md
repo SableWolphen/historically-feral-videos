@@ -4,7 +4,7 @@
 - **Title:** Carrots Don't Help You See in the Dark 🥕
 - **Hook:** The carrot lie
 - **Caption:** Your parents fell for World War 2 propaganda. Who told you this one?
-- **Hashtags:** #historytok #ww2history #didyouknow #mythbusting #furrytok
+- **Hashtags:** #history #historytok #furrytok #didyouknow #ww2history
 - **Tone:** playful
 - **Checked against:** Smithsonian Magazine, "A WWII Propaganda Campaign Popularized the Myth That Carrots Help You See in the Dark"
 

@@ -2,7 +2,7 @@ STYLE = 'painted'
 MOOD = 'adventure'
 HOOK_SIZE = 138
 CAST = {'ann': ('rabbit', {'coat': '#3f8a64', 'coatdk': '#123040', 'glasses': True, 'scarf': 'knit', 'trim': '#fff0d8'}),
- 'col': ('greyhound', {'coat': '#c8343c', 'coatdk': '#54103a', 'hat': 'tricorn', 'scarf': 'doublet', 'trim': '#f0c040'}),
+ 'col': ('greyhound', {'coat': '#c8343c', 'coatdk': '#54103a', 'hat': 'tricorn', 'scarf': 'tunic', 'trim': '#f0c040'}),
  'fis': ('otter', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'scarf': 'knit', 'trim': '#fff0d8'}),
  'hel': ('husky', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit', 'trim': '#e0a840'}),
  'lei': ('wolf', {'coat': '#3f62b0', 'coatdk': '#141c58', 'hat': 'viking', 'scarf': 'tunic', 'trim': '#f0b43c'}),

@@ -1,6 +1,6 @@
 ### 136 microwave-candy | He Never Finished School. He Gave Us the Microwave. 🍿 | The candy bar that changed kitchens | playful | 112
 caption: The first one weighed 750 pounds. And his bonus was two dollars. What's the first thing you'd cook?
-tags: #historytok #science #invention #microwave #furrytok
+tags: #history #historytok #furrytok #invention #science
 src: Wikipedia, "Percy Spencer"
 cast: per=bear.suit.brown boss=badger.suit.navy.glasses cow=otter.robe.white.glasses sol=retriever.mil.olive lady=rabbit.suit.pink kid=hamster.sweater.yellow
 - lab | per:shock:cheer | fx=popcorn shots=wcw | S: POP POP POP | The microwave was made by accident, by a man who never finished grammar school. At least, that's how the story goes.
@@ -15,7 +15,7 @@ cast: per=bear.suit.brown boss=badger.suit.navy.glasses cow=otter.robe.white.gla
 
 ### 137 slinky | The Slinky Was a Mistake on a Navy Ship Project 🌀 | The Slinky was a mistake | playful | 136
 caption: He invented it, then left it all behind. She saved it. Did you have one of these?
-tags: #historytok #toys #invention #womenshistory #furrytok
+tags: #history #historytok #furrytok #toys #funnyhistory
 src: Wikipedia, "Slinky"; New York Times obituary of Betty James, 2008
 cast: ric=raccoon.suit.brown bet=rabbit.suit.green cus=bear.sweater.blue kid=hamster.sweater.red kid2=mouse.sweater.yellow sol=retriever.mil.olive ast=husky.space.white
 - home | . | back=slinky shots=pp | S: SHINK SHINK | One of the most famous toys ever started as a spring falling off a shelf.
@@ -30,7 +30,7 @@ cast: ric=raccoon.suit.brown bet=rabbit.suit.green cus=bear.sweater.blue kid=ham
 
 ### 138 play-doh | Play-Doh Used to Be Wallpaper Cleaner 🎨 | Play-Doh cleaned wallpaper | playful | 128
 caption: A preschool teacher saved the whole company. Did you ever taste it? Be honest.
-tags: #historytok #toys #invention #didyouknow #furrytok
+tags: #history #historytok #furrytok #toys #funnyhistory
 src: Wikipedia, "Play-Doh"
 cast: joe=fox.suit.brown noa=goat.suit.navy.glasses kay=cat.sweater.pink kid=hamster.sweater.red kid2=mouse.sweater.yellow lady=retriever.suit.green sal=badger.suit.black
 - store | kid:happy:cheer kid2:laugh:cheer | back=doh shots=pwx | S: SQUISH | Play-Doh was never meant to be a toy. It was made to clean walls.
@@ -45,7 +45,7 @@ cast: joe=fox.suit.brown noa=goat.suit.navy.glasses kay=cat.sweater.pink kid=ham
 
 ### 139 popsicle | An 11 Year Old Invented the Popsicle by Accident 🧊 | A kid invented the Popsicle | playful | 132
 caption: He forgot his drink outside. That's it. That's the invention. What flavor was your favorite?
-tags: #historytok #invention #foodhistory #didyouknow #furrytok
+tags: #history #historytok #furrytok #invention #funnyhistory
 src: Wikipedia, "Frank Epperson"; NPR, "Frozen in Memory: The Popsicle"
 cast: fra=raccoon.sweater.red fr2=raccoon.suit.brown kid=hamster.sweater.yellow kid2=rabbit.sweater.green man=bear.suit.navy off=goat.suit.black.glasses
 map1: -121.4,37.7,5; San Francisco Bay,-122.35,37.75,1; Sacramento,-121.49,38.58,0; California,-120.5,37.0,2
@@ -61,7 +61,7 @@ map1: -121.4,37.7,5; San Francisco Bay,-122.35,37.75,1; Sacramento,-121.49,38.58
 
 ### 140 lobster-myth | Did Prisoners Really Refuse to Eat Lobster? 🦞 | The big lobster lie | playful | 150
 caption: Everybody tells this story. Food historians can't find any proof. Did you believe it?
-tags: #historytok #foodhistory #mythbusting #lobster #furrytok
+tags: #history #historytok #furrytok #foodhistory #mythbusting
 src: New England Historical Society, "7 Fun Facts About the Lobster" (food historian Sandy Oliver)
 cast: ser=raccoon.sweater.brown boss=boar.suit.navy.tricorn gov=goat.suit.black.puritan his=badger.suit.green.glasses fis=bear.sweater.orange lady=poodle.suit.purple can=otter.sweater.blue
 - kitchen | ser:gag:cover boss:angry:point | back=lobster shots=wcx | B: LOBSTER? AGAIN?! | You've probably heard this one. Lobster used to be so gross that servants made their bosses promise not to serve it too often.
@@ -76,7 +76,7 @@ cast: ser=raccoon.sweater.brown boss=boar.suit.navy.tricorn gov=goat.suit.black.
 
 ### 141 pineapple-rental | People Used to Rent a Pineapple for Parties 🍍 | They rented pineapples | playful | 138
 caption: Up to $8,000 in today's money, for one fruit. What would you rent to show off?
-tags: #historytok #weirdhistory #foodhistory #funnyhistory #furrytok
+tags: #history #historytok #furrytok #foodhistory #weirdhistory
 src: Mental Floss, "The Super Luxe History of Pineapples"; Ian Visits, "When Londoners would rent pineapples"
 cast: lady=poodle.suit.purple man=fox.suit.green.tophat kin=lion.mil.red.crown gar=badger.sweater.brown mer=raccoon.suit.brown.tophat gue=rabbit.suit.pink gue2=boar.suit.navy
 - throne | lady:smug:point | back=pineapple shots=pwc | S: OOOOH | A few hundred years ago, people rented pineapples. Not to eat. Just to show off at parties.
@@ -91,7 +91,7 @@ cast: lady=poodle.suit.purple man=fox.suit.green.tophat kin=lion.mil.red.crown g
 
 ### 142 seacat-simon | The Navy Cat Who Won a Medal 🐈 | This cat won a war medal | adventure | 136
 caption: He's the only cat to ever get it. His name was Simon. Leave a 🐾 for him.
-tags: #historytok #cattok #navy #truestory #furrytok
+tags: #history #historytok #furrytok #cattok #truestory
 src: Wikipedia, "Simon (cat)"; PDSA Dickin Medal
 cast: sim=cat.mil.navy.officer cap=bear.mil.navy.officer doc=otter.robe.white.glasses sai=retriever.mil.white rat=rat.sweater.black sai2=raccoon.mil.white
 map1: 116,31.5,18; Yangtze River,119.6,32.2,1; Shanghai,121.47,31.23,0; Hong Kong,114.17,22.3,0; China,109.5,29.2,2
@@ -107,7 +107,7 @@ map1: 116,31.5,18; Yangtze River,119.6,32.2,1; Shanghai,121.47,31.23,0; Hong Kon
 
 ### 143 ham-chimp | A Chimp Went to Space Before Any American 🐵 | The first chimp in space | adventure | 140
 caption: He did his job at 5,000 miles an hour, and he did it well. Did you know about Ham?
-tags: #historytok #space #nasa #truestory #furrytok
+tags: #history #historytok #furrytok #space #truestory
 src: Wikipedia, "Ham (chimpanzee)"; NASA History
 cast: ham=monkey.space.white sci=otter.robe.white.glasses sci2=badger.robe.white ast=husky.space.sky nav=bear.mil.navy.officer kid=hamster.sweater.red
 - launch | . | back=launchup shots=pp | S: 3... 2... 1... | Before America sent a person to space, it sent a chimpanzee.
@@ -122,7 +122,7 @@ cast: ham=monkey.space.white sci=otter.robe.white.glasses sci2=badger.robe.white
 
 ### 144 felicette | The Only Cat to Ever Go to Space 🐈‍⬛ | The only cat in space | serious | 142
 caption: Her name was Félicette. It took 56 years for her to get a statue. Did you know about her?
-tags: #historytok #space #cattok #truestory #furrytok
+tags: #history #historytok #furrytok #space #truestory
 src: Wikipedia, "Félicette"; International Space University
 cast: fel=cat.space.white sci=goat.robe.white.glasses sci2=poodle.robe.white pil=badger.mil.blue.officer guy=fox.sweater.green
 map2: 3,37,26; Launch site,-2.0,30.9,1; Paris,2.35,48.86,0; Algeria,3.2,27.2,2; France,2.5,46.4,2
@@ -138,7 +138,7 @@ map2: 3,37,26; Launch site,-2.0,30.9,1; Paris,2.35,48.86,0; Algeria,3.2,27.2,2; 
 
 ### 145 apollo-12-lightning | Lightning Hit Their Moon Rocket. Twice. ⚡🚀 | Lightning hit a moon rocket | adventure | 128
 caption: One engineer. One weird sentence. He saved the whole mission. Could you stay that calm?
-tags: #historytok #space #nasa #apollo #furrytok
+tags: #history #historytok #furrytok #space #weirdhistory
 src: Wikipedia, "Apollo 12"; NASA History
 cast: con=husky.space.white bea=fox.space.white gor=bear.space.white aar=raccoon.suit.white.headset fli=badger.suit.navy.headset boss=boar.suit.white.headset
 - storm | . | back=rocketzap shots=pp | S: CRACK | In 1969, lightning hit a rocket on its way to the moon. Twice. With three astronauts inside.
@@ -153,7 +153,7 @@ cast: con=husky.space.white bea=fox.space.white gor=bear.space.white aar=raccoon
 
 ### 146 moon-customs | Astronauts Filled Out a Customs Form for the Moon 📋 | Moon rocks went through customs | playful | 112
 caption: Departure: Cape Kennedy. Stop: the moon. Cargo: moon rocks. Real form. What would you declare?
-tags: #historytok #space #nasa #funnyhistory #furrytok
+tags: #history #historytok #furrytok #space #funnyhistory
 src: Space.com, "Back from the Moon, Apollo Astronauts Had to Go Through Customs"; U.S. Customs and Border Protection
 cast: nei=retriever.space.white buz=fox.space.white mic=badger.space.white off=walrus.mil.navy.officer doc=otter.robe.white.glasses
 map5: -156,24,34; Honolulu,-157.86,21.31,1; Splashdown,-169.15,13.3,0; Pacific Ocean,-146,30,2
@@ -169,7 +169,7 @@ map5: -156,24,34; Honolulu,-157.86,21.31,1; Splashdown,-169.15,13.3,0; Pacific O
 
 ### 147 mariner-1 | One Tiny Typo Destroyed an $18 Million Rocket 🚀 | One typo blew up a rocket | playful | 128
 caption: A single missing line. In 1962. What's the worst typo you ever made?
-tags: #historytok #space #nasa #coding #furrytok
+tags: #history #historytok #furrytok #space #funnyhistory
 src: Wikipedia, "Mariner 1"; NASA Space Science Data Coordinated Archive
 cast: eng=raccoon.suit.white.glasses eng2=mouse.suit.navy.headset saf=bear.mil.navy.officer rep=fox.suit.green tec=weasel.sweater.brown wri=goat.suit.brown.glasses
 - launch | . | back=launchup shots=pp | S: UH OH | In 1962, a tiny typo helped destroy a rocket worth eighteen and a half million dollars.
@@ -184,7 +184,7 @@ cast: eng=raccoon.suit.white.glasses eng2=mouse.suit.navy.headset saf=bear.mil.n
 
 ### 148 skylab-fine | Australia Gave NASA a Ticket for Littering 🎫 | NASA got a littering ticket | playful | 132
 caption: A space station fell on their town. So they fined NASA $400. Would you have paid it?
-tags: #historytok #space #nasa #australia #furrytok
+tags: #history #historytok #furrytok #space #funnyhistory
 src: Mental Floss, "NASA's Unpaid $400 Littering Ticket"; Guinness World Records, "First fine for littering from space"; Esperance Museum
 cast: nas=badger.suit.white.glasses ran=bear.mil.green.officer far=hare.sweater.orange kid=hamster.sweater.red dj=raccoon.sweater.purple.headset may=walrus.suit.navy
 map3: 124,-29,30; Esperance,121.89,-33.86,1; Perth,115.86,-31.95,0; Australia,130,-25,2
@@ -200,7 +200,7 @@ map3: 124,-29,30; Esperance,121.89,-33.86,1; Perth,115.86,-31.95,0; Australia,13
 
 ### 149 moon-trees | NASA Lost Track of Trees That Went to the Moon 🌳 | They lost the moon trees | playful | 142
 caption: There might be one near you, and nobody noticed. Have you ever seen one?
-tags: #historytok #space #nasa #didyouknow #furrytok
+tags: #history #historytok #furrytok #space #funnyhistory
 src: Wikipedia, "Moon tree"; NASA, "The Moon Trees"
 cast: roo=bear.space.white for=hare.mil.green.officer sci=otter.robe.white.glasses kid=hamster.sweater.red tea=cat.sweater.pink dav=raccoon.suit.white.glasses pre=lion.suit.navy
 - moon | . | fx=motes shots=p | S: SPROUT | There are trees growing on Earth right now that went to the moon. And for years, NASA forgot where they were.
@@ -215,7 +215,7 @@ cast: roo=bear.space.white for=hare.mil.green.officer sci=otter.robe.white.glass
 
 ### 150 computer-bug | The First Computer Bug Was a Real Bug 🦋 | The first bug was a moth | playful | 134
 caption: They taped it into the logbook, and it's in a museum. What's the worst bug you've dealt with?
-tags: #historytok #computer #coding #didyouknow #furrytok
+tags: #history #historytok #furrytok #computer #funnyhistory
 src: JSTOR Daily, "The Bug in the Computer Bug Story"; Smithsonian National Museum of American History
 cast: eng=raccoon.suit.brown.glasses eng2=mouse.robe.white hop=badger.mil.navy.officer edi=bear.suit.black gam=fox.sweater.purple.headset
 - lab | . | back=moth shots=pp | S: FLAP FLAP | A famous early computer once stopped working. When they opened it up, there was an actual bug inside.

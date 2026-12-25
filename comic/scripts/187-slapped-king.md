@@ -4,7 +4,7 @@
 - **Title:** The King Who Got Slapped Every New Year 👋
 - **Hook:** They slapped the king
 - **Caption:** And if he didn't cry, everybody was in trouble. Who would you nominate?
-- **Hashtags:** #historytok #newyear #babylon #ancienthistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #newyear #weirdhistory
 - **Tone:** adventure
 - **Checked against:** The Ancient Near East Today (ASOR), "Ritual Humiliation of the King"; Wikipedia, "Akitu"
 

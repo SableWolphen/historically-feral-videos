@@ -4,7 +4,7 @@
 - **Title:** The Village That Couldn't Stay Awake 😴
 - **Hook:** The sleeping village
 - **Caption:** About 150 people, 20,000 tests, and one old mine. Would you have stayed?
-- **Hashtags:** #historytok #weirdhistory #mystery #kazakhstan #furrytok
+- **Hashtags:** #history #historytok #furrytok #kazakhstan #weirdhistory
 - **Tone:** dark
 - **Checked against:** Wikipedia, "Sleeping sickness of Kalachi, Kazakhstan" and "Kalachi, Kazakhstan"; Smithsonian Magazine (2015)
 

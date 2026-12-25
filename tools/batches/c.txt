@@ -1,6 +1,6 @@
 ### 91 lost-eleven-days | Britain Skipped 11 Days in 1752 📅 | 11 days never happened | playful | 138
 caption: They went to bed on September 2nd and woke up on the 14th. Would you want your 11 days back?
-tags: #historytok #weirdhistory #didyouknow #calendar #furrytok
+tags: #history #historytok #furrytok #didyouknow #weirdhistory
 src: Wikipedia, "Calendar (New Style) Act 1750"; UK Parliament
 cast: man=badger.suit.brown wife=rabbit.suit.pink pope=lion.robe.white king=boar.mil.red.crown clerk=goat.suit.black.glasses pain=fox.suit.green
 - night | man:shock:cheer | shots=wcw | S: ZZZ... HUH? | In 1752, people in Britain went to bed on September second, and woke up on September fourteenth.
@@ -15,7 +15,7 @@ cast: man=badger.suit.brown wife=rabbit.suit.pink pope=lion.robe.white king=boar
 
 ### 92 tv-hijack | Someone Hijacked Live TV and Was Never Caught 📺 | Someone hijacked live TV | adventure | 136
 caption: Two stations in one night, in Chicago, 1987. Still unsolved. Who do you think did it?
-tags: #historytok #unsolvedmystery #chicago #weirdhistory #furrytok
+tags: #history #historytok #furrytok #chicago #unsolvedmystery
 src: Wikipedia, "Max Headroom signal hijacking"
 cast: anc=retriever.suit.navy fam=bear.sweater.green kid=mouse.sweater.yellow eng=raccoon.sweater.orange.headset mas=weasel.suit.black.glasses fed=wolf.suit.grey.glasses
 - home | . | back=tv fx=static shots=pp | S: BZZZT | In 1987, somebody broke into live TV. Twice, in one night. And nobody ever found out who it was.
@@ -30,7 +30,7 @@ cast: anc=retriever.suit.navy fam=bear.sweater.green kid=mouse.sweater.yellow en
 
 ### 93 voynich | Nobody Can Read This Book 📖 | Nobody can read this book | adventure | 136
 caption: 600 years old, 240 pages, and the best codebreakers in the world gave up. Secret language, or a prank?
-tags: #historytok #mystery #unsolvedmystery #booktok #furrytok
+tags: #history #historytok #furrytok #booktok #mystery
 src: Wikipedia, "Voynich manuscript"; Yale Beinecke Library
 cast: voy=fox.suit.brown.glasses mon=goat.robe.brown alc=weasel.robe.purple.glasses cod=badger.mil.olive.glasses cod2=cat.suit.navy sci=otter.robe.white
 - study | . | back=book fx=motes shots=pp | S: HUH? | There's a book from the fourteen hundreds that nobody has ever been able to read. Nobody.
@@ -45,7 +45,7 @@ cast: voy=fox.suit.brown.glasses mon=goat.robe.brown alc=weasel.robe.purple.glas
 
 ### 94 antikythera | Divers Found a 2,000 Year Old Computer ⚙️ | A 2,000 year old computer | adventure | 130
 caption: It predicted eclipses, and nothing like it showed up again for over 1,000 years. What else did we lose?
-tags: #historytok #ancientgreece #mystery #science #furrytok
+tags: #history #historytok #furrytok #ancientgreece #mystery
 src: Wikipedia, "Antikythera mechanism"; National Archaeological Museum, Athens
 cast: div=otter.sweater.blue cap=bear.mil.navy.officer sta=goat.suit.brown.glasses sci=husky.robe.white.glasses gre=lion.robe.white
 map1: 23.2,37.2,9; Antikythera,23.3,35.86,1; Athens,23.73,37.98,0; Greece,21.9,39.3,2
@@ -61,7 +61,7 @@ map1: 23.2,37.2,9; Antikythera,23.3,35.86,1; Athens,23.73,37.98,0; Greece,21.9,3
 
 ### 95 wow-signal | A 72 Second Signal From Space 📡 | A signal from space | adventure | 138
 caption: One scientist circled it and wrote Wow. We've been listening ever since. Aliens, or not?
-tags: #historytok #space #aliens #mystery #furrytok
+tags: #history #historytok #furrytok #space #mystery
 src: Wikipedia, "Wow! signal"
 cast: ehm=otter.sweater.brown.glasses sci=badger.robe.white.glasses sci2=fox.robe.white ali=cat.space.teal
 map1: -83,40.6,6; Big Ear,-83.05,40.25,1; Cleveland,-81.69,41.5,0; Ohio,-83.2,39.4,2
@@ -77,7 +77,7 @@ map1: -83,40.6,6; Big Ear,-83.05,40.25,1; Cleveland,-81.69,41.5,0; Ohio,-83.2,39
 
 ### 96 rose-island | He Built His Own Country. Italy Blew It Up. 🌹 | Italy blew up his country | playful | 130
 caption: A platform, a bar, a post office, and a president. It lasted less than two months. Would you move there?
-tags: #historytok #weirdhistory #italy #truestory #furrytok
+tags: #history #historytok #furrytok #italy #weirdhistory
 src: Wikipedia, "Republic of Rose Island"
 cast: gio=raccoon.suit.orange.glasses pol=bear.mil.navy.officer gov=boar.suit.black tou=poodle.suit.pink wai=fox.suit.green
 map1: 12.8,43.9,6; Rose Island,12.62,44.18,1; Rimini,12.57,44.06,0; Italy,12.3,43.0,2
@@ -93,7 +93,7 @@ map1: 12.8,43.9,6; Rose Island,12.62,44.18,1; Rimini,12.57,44.06,0; Italy,12.3,4
 
 ### 97 sealand | He Took Over a Sea Fort and Called It a Country 🏴 | A family owns this country | playful | 134
 caption: One old fort, one royal family, and an actual invasion. Would you be a prince of Sealand?
-tags: #historytok #weirdhistory #sealand #truestory #furrytok
+tags: #history #historytok #furrytok #sealand #weirdhistory
 src: Wikipedia, "Principality of Sealand"
 cast: roy=lion.mil.red.officer mic=lion.sweater.blue jud=walrus.suit.black.glasses ach=wolf.suit.grey dip=greyhound.suit.navy
 map1: 1.2,51.9,4; Sealand,1.48,51.9,1; London,-.12,51.5,0; England,.3,52.4,2
@@ -109,7 +109,7 @@ map1: 1.2,51.9,4; Sealand,1.48,51.9,1; London,-.12,51.5,0; England,.3,52.4,2
 
 ### 98 carrot-myth | Carrots Don't Help You See in the Dark 🥕 | The carrot lie | playful | 150
 caption: Your parents fell for World War 2 propaganda. Who told you this one?
-tags: #historytok #ww2history #didyouknow #mythbusting #furrytok
+tags: #history #historytok #furrytok #didyouknow #ww2history
 src: Smithsonian Magazine, "A WWII Propaganda Campaign Popularized the Myth That Carrots Help You See in the Dark"
 cast: pil=cat.mil.navy.officer kid=rabbit.sweater.yellow mom=hare.suit.pink gov=badger.suit.black.glasses rad=otter.mil.blue.headset ger=wolf.mil.grey.officer
 - night | pil:smug:point | fx=carrots shots=wcw | S: CRUNCH | You know how carrots help you see in the dark? That was World War Two propaganda.
@@ -124,7 +124,7 @@ cast: pil=cat.mil.navy.officer kid=rabbit.sweater.yellow mom=hare.suit.pink gov=
 
 ### 99 hollow-nickel | A Paperboy Dropped a Nickel and Found a Spy 🪙 | A nickel caught a spy | adventure | 136
 caption: The FBI spent four years on that coin. What's the weirdest thing you've found in your change?
-tags: #historytok #spy #coldwar #truestory #furrytok
+tags: #history #historytok #furrytok #spy #truestory
 src: Wikipedia, "Hollow Nickel Case"; FBI History, "Hollow Nickel / Rudolf Abel"
 cast: jim=hamster.sweater.red lady=poodle.suit.purple cop=bear.mil.navy.officer fbi=greyhound.suit.black.glasses vic=boar.suit.brown abel=goat.suit.grey.glasses
 - street | jim:shock:hold:coin | shots=wcw | S: CLINK... POP | In 1953, a paperboy in Brooklyn dropped a nickel. It popped open, and there was a secret code inside.
@@ -139,7 +139,7 @@ cast: jim=hamster.sweater.red lady=poodle.suit.purple cop=bear.mil.navy.officer 
 
 ### 100 cottingley-fairies | Two Girls Tricked the Creator of Sherlock Holmes 🧚 | Two girls fooled everyone | playful | 134
 caption: Paper cutouts and hatpins. It took 66 years for them to admit it. Would you have confessed?
-tags: #historytok #weirdhistory #fairies #sherlockholmes #furrytok
+tags: #history #historytok #furrytok #fairies #weirdhistory
 src: Wikipedia, "Cottingley Fairies"
 cast: els=fox.suit.green fra=mouse.sweater.pink dad=badger.suit.brown con=walrus.suit.navy.glasses exp=greyhound.suit.black.glasses
 - sunny | fra:happy:cheer els:smug:point | back=fairies shots=wcx | S: SPARKLE | In 1917, two girls in England took photos of real fairies. And one of the smartest men in the world believed them.
@@ -154,7 +154,7 @@ cast: els=fox.suit.green fra=mouse.sweater.pink dad=badger.suit.brown con=walrus
 
 ### 101 piltdown-man | The Fake Skull That Fooled Science for 41 Years 💀 | It fooled science for 41 years | playful | 122
 caption: Part human, part orangutan, 100% fake. Who's the best liar in history?
-tags: #historytok #science #hoax #weirdhistory #furrytok
+tags: #history #historytok #furrytok #hoax #science
 src: Wikipedia, "Piltdown Man"; Royal Society Open Science, 2016; Natural History Museum
 cast: daw=fox.suit.brown.tophat woo=badger.suit.black.glasses sci=walrus.suit.navy sci2=goat.suit.grey.glasses lab=otter.robe.white dna=cat.robe.white.glasses
 - hall | daw:smug:hold:bone | shots=wcw | S: DUN DUN DUN | In 1912, a man in England dug up the missing link between apes and humans. It was completely fake.
@@ -169,7 +169,7 @@ cast: daw=fox.suit.brown.tophat woo=badger.suit.black.glasses sci=walrus.suit.na
 
 ### 102 spaghetti-trees | The BBC Said Spaghetti Grows on Trees 🍝 | Spaghetti grows on trees | playful | 134
 caption: April Fools, 1957. Hundreds of people called to ask how to plant one. Would you have fallen for it?
-tags: #historytok #funnyhistory #aprilfools #spaghetti #furrytok
+tags: #history #historytok #furrytok #aprilfools #funnyhistory
 src: Wikipedia, "Spaghetti-tree hoax"; BBC, "On This Day: 1 April 1957"
 cast: far=rabbit.sweater.red far2=hamster.sweater.green nar=lion.suit.navy cam=raccoon.sweater.orange man=bear.sweater.blue lady=retriever.suit.pink ope=poodle.suit.purple.headset
 - sunny | far:happy:cheer far2:happy:cheer | back=sptrees shots=pwx | S: PLUCK | In 1957, the BBC told millions of people that spaghetti grows on trees. And a lot of them believed it.
@@ -184,7 +184,7 @@ cast: far=rabbit.sweater.red far2=hamster.sweater.green nar=lion.suit.navy cam=r
 
 ### 103 mechanical-turk | A Chess Robot Beat Napoleon. In the 1800s. ♟️ | A robot beat Napoleon | playful | 140
 caption: It toured the world for over 80 years. How do you think it worked?
-tags: #historytok #weirdhistory #chess #napoleon #furrytok
+tags: #history #historytok #furrytok #chess #weirdhistory
 src: Wikipedia, "Mechanical Turk"
 cast: rob=lynx.mil.purple kem=goat.suit.black.glasses emp=cat.suit.red.crown nap=badger.mil.navy.bicorne ben=bear.suit.brown.glasses hid=weasel.sweater.grey
 - throne | rob:smug:down | fx=turk shots=wcw | S: CHECKMATE | More than two hundred years ago, a machine was beating people at chess. It beat Napoleon.
@@ -199,7 +199,7 @@ cast: rob=lynx.mil.purple kem=goat.suit.black.glasses emp=cat.suit.red.crown nap
 
 ### 104 poon-lim | He Survived 133 Days Alone on a Raft 🌊 | 133 days alone at sea | adventure | 134
 caption: No motor, no radio, and ships that didn't stop. His name was Poon Lim. How long would you last?
-tags: #historytok #survivalstory #truestory #ww2history #furrytok
+tags: #history #historytok #furrytok #survivalstory #truestory
 src: Wikipedia, "Poon Lim"
 cast: poon=otter.sweater.blue sub=wolf.mil.grey.officer pil=husky.mil.navy.officer fis=bear.sweater.orange kin=lion.mil.red.crown
 map1: -36,4,40; Benlomond sinks,-38.75,.5,0; Rescue,-47.4,-.4,1; Brazil,-49,-7,2; Africa,-9,9,2
@@ -215,7 +215,7 @@ map1: -36,4,40; Benlomond sinks,-38.75,.5,0; Rescue,-47.4,-.4,1; Brazil,-49,-7,2
 
 ### 105 vasa-ship | This Mighty Warship Sank Before Leaving Home ⛵ | It sank on day one | playful | 146
 caption: Everybody knew it was too wobbly. Nobody told the king. Would you have spoken up?
-tags: #historytok #weirdhistory #sweden #ship #furrytok
+tags: #history #historytok #furrytok #sweden #weirdhistory
 src: Wikipedia, "Vasa (ship)"; Vasa Museum
 cast: kin=lion.mil.blue.crown bui=badger.suit.brown adm=walrus.mil.navy.tricorn sai=otter.sweater.grey sai2=weasel.sweater.red lady=rabbit.suit.pink jud=goat.suit.black.glasses
 map1: 18,59.3,7; Stockholm,18.07,59.33,1; Sweden,15.6,60.2,2

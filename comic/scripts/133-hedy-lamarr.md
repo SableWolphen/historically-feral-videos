@@ -4,7 +4,7 @@
 - **Title:** A Movie Star Helped Invent Wi-Fi 🎬
 - **Hook:** A movie star invented this
 - **Caption:** The Navy told her to go sell war bonds instead. Did you know her name?
-- **Hashtags:** #historytok #womenshistory #hedylamarr #invention #furrytok
+- **Hashtags:** #history #historytok #furrytok #womenshistory #weirdhistory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Hedy Lamarr"; National Inventors Hall of Fame
 

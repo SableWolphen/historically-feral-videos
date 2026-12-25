@@ -4,7 +4,7 @@
 - **Title:** A Solar Storm Set the Telegraphs Sparking ☀️
 - **Hook:** The sun broke the internet of 1859
 - **Caption:** The sky glowed so bright that people got up and made breakfast. What would you do with no internet?
-- **Hashtags:** #historytok #space #solarstorm #science #furrytok
+- **Hashtags:** #history #historytok #furrytok #space #science
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Carrington Event"; Lloyd's of London and AER, 2013
 

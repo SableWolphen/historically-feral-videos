@@ -4,7 +4,7 @@
 - **Title:** The Navy Cat Who Won a Medal 🐈
 - **Hook:** This cat won a war medal
 - **Caption:** He's the only cat to ever get it. His name was Simon. Leave a 🐾 for him.
-- **Hashtags:** #historytok #cattok #navy #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #cattok #truestory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Simon (cat)"; PDSA Dickin Medal
 

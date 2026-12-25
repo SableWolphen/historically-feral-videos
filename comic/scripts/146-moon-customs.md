@@ -4,7 +4,7 @@
 - **Title:** Astronauts Filled Out a Customs Form for the Moon 📋
 - **Hook:** Moon rocks went through customs
 - **Caption:** Departure: Cape Kennedy. Stop: the moon. Cargo: moon rocks. Real form. What would you declare?
-- **Hashtags:** #historytok #space #nasa #funnyhistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #space #funnyhistory
 - **Tone:** playful
 - **Checked against:** Space.com, "Back from the Moon, Apollo Astronauts Had to Go Through Customs"; U.S. Customs and Border Protection
 

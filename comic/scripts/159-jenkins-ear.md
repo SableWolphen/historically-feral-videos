@@ -4,7 +4,7 @@
 - **Title:** They Fought a War Over a Guy's Ear 👂
 - **Hook:** A war over an ear
 - **Caption:** It's really called the War of Jenkins' Ear. Best war name ever, or worst?
-- **Hashtags:** #historytok #weirdhistory #funnyhistory #pirates #furrytok
+- **Hashtags:** #history #historytok #furrytok #pirates #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "War of Jenkins' Ear"
 

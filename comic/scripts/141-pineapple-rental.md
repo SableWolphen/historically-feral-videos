@@ -4,7 +4,7 @@
 - **Title:** People Used to Rent a Pineapple for Parties 🍍
 - **Hook:** They rented pineapples
 - **Caption:** Up to $8,000 in today's money, for one fruit. What would you rent to show off?
-- **Hashtags:** #historytok #weirdhistory #foodhistory #funnyhistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #foodhistory #weirdhistory
 - **Tone:** playful
 - **Checked against:** Mental Floss, "The Super Luxe History of Pineapples"; Ian Visits, "When Londoners would rent pineapples"
 

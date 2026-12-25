@@ -4,7 +4,7 @@
 - **Title:** He Survived 133 Days Alone on a Raft 🌊
 - **Hook:** 133 days alone at sea
 - **Caption:** No motor, no radio, and ships that didn't stop. His name was Poon Lim. How long would you last?
-- **Hashtags:** #historytok #survivalstory #truestory #ww2history #furrytok
+- **Hashtags:** #history #historytok #furrytok #survivalstory #truestory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Poon Lim"
 

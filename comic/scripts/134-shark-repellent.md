@@ -4,7 +4,7 @@
 - **Title:** Before Cooking, Julia Child Worked on Shark Repellent 🦈
 - **Hook:** Her first recipe: shark repellent
 - **Caption:** It smelled like a dead shark, and it worked about 60% of the time. Would you trust it?
-- **Hashtags:** #historytok #ww2history #sharks #juliachild #furrytok
+- **Hashtags:** #history #historytok #furrytok #sharks #ww2history
 - **Tone:** playful
 - **Checked against:** CIA.gov, "Julia Child and the OSS Recipe for Shark Repellent"
 

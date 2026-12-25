@@ -4,7 +4,7 @@
 - **Title:** Nobody Can Read This Book 📖
 - **Hook:** Nobody can read this book
 - **Caption:** 600 years old, 240 pages, and the best codebreakers in the world gave up. Secret language, or a prank?
-- **Hashtags:** #historytok #mystery #unsolvedmystery #booktok #furrytok
+- **Hashtags:** #history #historytok #furrytok #booktok #mystery
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Voynich manuscript"; Yale Beinecke Library
 

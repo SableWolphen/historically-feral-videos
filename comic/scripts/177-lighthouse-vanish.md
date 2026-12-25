@@ -4,7 +4,7 @@
 - **Title:** 3 Men Vanished From This Lighthouse 🌊
 - **Hook:** Three men vanished
 - **Caption:** Half of what you've heard about this one is made up. What do you think happened?
-- **Hashtags:** #historytok #unsolvedmystery #lighthouse #scotland #furrytok
+- **Hashtags:** #history #historytok #furrytok #lighthouse #unsolvedmystery
 - **Tone:** dark
 - **Checked against:** Wikipedia, "Flannan Isles Lighthouse" (Muirhead report, 1901; Mike Dash, Fortean Times)
 

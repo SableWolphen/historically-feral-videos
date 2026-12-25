@@ -4,7 +4,7 @@
 - **Title:** Two Girls Tricked the Creator of Sherlock Holmes 🧚
 - **Hook:** Two girls fooled everyone
 - **Caption:** Paper cutouts and hatpins. It took 66 years for them to admit it. Would you have confessed?
-- **Hashtags:** #historytok #weirdhistory #fairies #sherlockholmes #furrytok
+- **Hashtags:** #history #historytok #furrytok #fairies #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Cottingley Fairies"
 

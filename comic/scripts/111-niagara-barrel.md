@@ -4,7 +4,7 @@
 - **Title:** She Went Over Niagara Falls in a Barrel. At 63. 🛢️
 - **Hook:** She was 63. In a barrel.
 - **Caption:** She tested it on her cat first. (The cat was okay.) Would you do it for a million dollars?
-- **Hashtags:** #historytok #womenshistory #niagarafalls #weirdhistory #furrytok
+- **Hashtags:** #history #historytok #furrytok #womenshistory #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Annie Edson Taylor"; Niagara Falls Museum
 

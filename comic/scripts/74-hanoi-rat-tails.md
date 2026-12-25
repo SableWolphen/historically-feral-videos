@@ -4,7 +4,7 @@
 - **Title:** They Paid People to Kill Rats. It Backfired. 🐀
 - **Hook:** They paid for rat tails
 - **Caption:** The city paid one cent per tail. So people got creative. Genius or terrible?
-- **Hashtags:** #historytok #weirdhistory #funnyhistory #vietnam #furrytok
+- **Hashtags:** #history #historytok #furrytok #vietnam #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Great Hanoi Rat Massacre"; Michael G. Vann, "Of Rats, Rice, and Race"
 

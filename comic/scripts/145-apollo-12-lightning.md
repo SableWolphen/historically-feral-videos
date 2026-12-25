@@ -4,7 +4,7 @@
 - **Title:** Lightning Hit Their Moon Rocket. Twice. ⚡🚀
 - **Hook:** Lightning hit a moon rocket
 - **Caption:** One engineer. One weird sentence. He saved the whole mission. Could you stay that calm?
-- **Hashtags:** #historytok #space #nasa #apollo #furrytok
+- **Hashtags:** #history #historytok #furrytok #space #weirdhistory
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Apollo 12"; NASA History
 

@@ -4,7 +4,7 @@
 - **Title:** An Iron Bar Went Through His Head. He Walked Away. 🧠
 - **Hook:** He survived the impossible
 - **Caption:** He was talking within minutes, and he lived almost 12 more years. Did you learn about him in school?
-- **Hashtags:** #historytok #science #psychology #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #psychology #science
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Phineas Gage"; Warren Anatomical Museum, Harvard
 

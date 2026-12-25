@@ -4,7 +4,7 @@
 - **Title:** America's Secret Balloon Army 🎈
 - **Hook:** They fought with fake tanks
 - **Caption:** 1,100 artists and sound guys pretended to be thousands of soldiers. Would you have fallen for it?
-- **Hashtags:** #historytok #ww2history #weirdhistory #truestory #furrytok
+- **Hashtags:** #history #historytok #furrytok #weirdhistory #ww2history
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Ghost Army"; National WWII Museum, "Ghost Army"
 

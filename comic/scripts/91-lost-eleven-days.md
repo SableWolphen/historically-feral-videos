@@ -4,7 +4,7 @@
 - **Title:** Britain Skipped 11 Days in 1752 📅
 - **Hook:** 11 days never happened
 - **Caption:** They went to bed on September 2nd and woke up on the 14th. Would you want your 11 days back?
-- **Hashtags:** #historytok #weirdhistory #didyouknow #calendar #furrytok
+- **Hashtags:** #history #historytok #furrytok #didyouknow #weirdhistory
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Calendar (New Style) Act 1750"; UK Parliament
 

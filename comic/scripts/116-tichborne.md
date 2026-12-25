@@ -4,7 +4,7 @@
 - **Title:** A Butcher Said He Was Her Long Lost Son ⚖️
 - **Hook:** He said he was her dead son
 - **Caption:** The body didn't match. The voice didn't match. She believed him anyway. Would you?
-- **Hashtags:** #historytok #truecrime #truestory #victorian #furrytok
+- **Hashtags:** #history #historytok #furrytok #victorian #truecrime
 - **Tone:** adventure
 - **Checked against:** Wikipedia, "Tichborne case"
 
