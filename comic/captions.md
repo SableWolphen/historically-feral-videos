@@ -20,7 +20,7 @@ YouTube setting: not made for kids.
 - Hashtags: #historytok #weirdhistory #funnyhistory #nychistory #furrytok
 
 ## 04-survived-both-bombs.mp4
-- YouTube: Jan 26, 2027 12:00 PM
+- YouTube: Dec 30, 2026 1:30 PM
 - Title: He Survived Hiroshima. Then He Went Home to Nagasaki.
 - Caption: His name was Tsutomu Yamaguchi. Remember him.
 - Hashtags: #historytok #history #ww2history #truestory
@@ -302,21 +302,21 @@ YouTube setting: not made for kids.
 
 ## 43-first-speeding-ticket.mp4
 - TikTok: not scheduled yet (planned for Jan 12, 2027, 3 PM)
-- YouTube: Jan 25, 2027 6:00 PM
+- YouTube: Dec 28, 2026 1:30 PM
 - Title: The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗
 - Caption: 1896. The speed limit was 2. What's your slowest-ever "need for speed" moment?
 - Hashtags: #historytok #funnyhistory #cars #weirdhistory #furrytok
 
 ## 44-leaning-tower.mp4
 - TikTok: not scheduled yet (planned for Jan 13, 2027, 3 PM)
-- YouTube: Jan 27, 2027 12:00 PM
+- YouTube: Dec 27, 2026 1:30 PM
 - Title: The Leaning Tower Started Leaning Before It Was Finished 🗼
 - Caption: It took 199 years to build. A war saved it. Would you climb it?
 - Hashtags: #historytok #history #italy #architecture #furrytok
 
 ## 45-pony-express.mp4
 - TikTok: not scheduled yet (planned for Jan 13, 2027, 11 AM)
-- YouTube: Jan 26, 2027 6:00 PM
+- YouTube: Dec 26, 2026 1:30 PM
 - Title: The Pony Express Only Lasted a Year and a Half 🐎
 - Caption: Everyone knows it. Almost nobody knows how short it was. Would you have signed up to ride?
 - Hashtags: #historytok #history #wildwest #americanhistory #furrytok
@@ -506,3 +506,13 @@ TikTok stops at 50 waiting posts. Add these once 17 or more have gone out (Decem
 - Jan 13, 2027, 3 PM: comic 44
 - Jan 13, 2027, 7 PM: video-07.mp4 (Dead Pope on Trial)
 - Jan 15, 2027, 11 AM: comic 56
+
+## Taken off TikTok on Dec 25 to make room for Christmas videos (put back when spots open)
+
+- Jan 16, 2027, 3 PM: comic 01 (He told his kidnappers to charge MORE)
+- Jan 16, 2027, 5 PM: comic 03 (New York rioted for 8 days over hats)
+- Jan 17, 2027, 9 AM: comic 05 (The part of Pompeii nobody tells you)
+- Jan 17, 2027, 1 PM: comic 02 (The Berlin Wall opened by mistake)
+- Jan 18, 2027, 11 AM: comic 04 (He survived Hiroshima)
+
+YouTube: the headless chicken video moved from Jan 27, 2027 to Dec 29, 2026, 1:30 PM. December gets filled before January.
