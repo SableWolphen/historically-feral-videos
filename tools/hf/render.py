@@ -8,7 +8,7 @@ import numpy as np
 import cairo
 import soundfile as sf
 from PIL import Image, ImageFilter
-import draw as D, rig as R, scene as S, maps as MP, animals as A, paint as PT, voice as V, music as M
+import paint, paint2, draw as D, rig as R, scene as S, maps as MP, animals as A, paint as PT, voice as V, music as M
 
 W, H, FPS = S.W, S.H, 30
 HOOK_T = 3.4   # seconds the opening headline stays up
@@ -295,6 +295,7 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
         ctx.save(); camera(ctx, sh['cam'], u, 1.0)
         if k == 'q': fx, fy = row.get('focus', (W / 2, H * .55)); ctx.translate(W / 2, H * .5); ctx.scale(1.5, 1.5); ctx.translate(-fx, -fy)
         if not close and not pt: draw_props(ctx, cast, row, tr, False)
+        if pt: [PT.particles(ctx, f_, tr) for f_ in row.get('back', ())]
         if pt and sh['chars'] and k not in 'pq': heads = draw_chars(ctx, cast, sh['chars'], k, t, ts, sh['first'] and ri > 0, low, PT.BGS[bg][1])
         elif sh['chars'] and k not in 'pq':
             ctx.push_group(); heads = draw_chars(ctx, cast, sh['chars'], k, t, ts, sh['first'] and ri > 0, low); g = ctx.pop_group()

@@ -288,8 +288,7 @@ def character(ctx, kind, kw, expr, pose, hold, t, light, flip, seed=0, blink=Fal
     ex = EXPR.get(expr, 'open'); r = sprites(kind, kw, ex, pose if pose in ARMS else 'down', hold, light, flip); tt = t + seed * 1.37; br = math.sin(tt * 2.2) * 4; quick = pose in ('cheer', 'fist'); sw = math.sin(tt * (9 if quick else 1.6)); bounce = abs(math.sin(tt * 5)) * 10 if ex == 'laugh' or pose == 'cheer' else 0
     ctx.save(); ctx.scale(.92, .92); ctx.translate(0, -190 - bounce)
     def put(n, px=0, py=0, a=0, dy=0): ctx.save(); ctx.translate(px, py + dy); ctx.rotate(a); ctx.translate(-px, -py); ctx.scale(1 / CS, 1 / CS); ctx.translate(-OX, -OY); ctx.set_source_surface(r[n]); ctx.get_source().set_filter(cairo.FILTER_BILINEAR); ctx.paint(); ctx.restore()
-    put('tail', -120, 760, math.sin(tt * 1.8) * .055); put('far', 212, 320, sw * (.07 if quick else .02)); put('body'); put('head', 0, 150, .015 + math.sin(tt * 1.5) * .025 + (math.sin(tt * 10) * .015 if ex == 'laugh' else 0), br); put('near', -196, 340, -sw * (.07 if pose == 'cheer' else .012), br * .7)
-    if 'blink' in r and blink and ex != 'laugh': put('blink', 0, 150, .015 + math.sin(tt * 1.5) * .025, br)
+    put('tail', -120, 760, math.sin(tt * 1.8) * .055); put('far', 212, 320, sw * (.07 if quick else .02)); put('body'); put('blink' if blink and ex != 'laugh' else 'head', 0, 150, .015 + math.sin(tt * 1.5) * .025 + (math.sin(tt * 10) * .015 if ex == 'laugh' else 0), br); put('near', -196, 340, -sw * (.07 if pose == 'cheer' else .012), br * .7)
     ctx.restore()
 
 # ------------------------------------------------------------------ painted backgrounds
