@@ -354,4 +354,44 @@ def lurk(sec, lead='pluck'):
         if b % 8 == 7: s.synth(K.riser(6 * s.st), a + 10, .06)
     return s.out(1.2)
 def creep(sec): return lurk(sec, 'harp')
-SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce, feral=feral, tiptoe=tiptoe, pocket=pocket, lurk=lurk, creep=creep); K.TRACKS.update(SONGS)
+def dash(sec):
+    """Fast dance beat with the harpsichord riff first and the hummable tune answering on marimba and clarinet."""
+    s = Song(136, sec, 51)
+    s.part('drums', 'drums', .8, 0, .05).part('harp', 6, .85, -.1, .15, hp=170, lp=6000, duck=.22).part('mar', 12, .8, .2, .16).part('pizz', 45, .6, .3, .18).part('clar', 71, .42, -.15, .2, lp=4000).part('uke', 24, .36, .35, .1, hp=260, duck=.45).part('bass', 38, .75, 0, .02, lp=1500, duck=.55).part('str', 48, .4, 0, .28, hp=220, lp=5000, duck=.6).part('box', 10, .5, -.1, .35, lp=5500).part('brass', 61, .36, .1, .2, hp=200, duck=.3)
+    rf = lambda *m: [(t, n, l) for (t, l), n in zip(((0, 1.3), (2, 1), (3, 2), (6, 1.3), (8, 1.4), (10, 1.4), (12, 2.4)), m)]
+    F = [rf(69, 69, 72, 69, 76, 72, 69), rf(67, 67, 71, 67, 74, 71, 67), rf(65, 65, 69, 65, 72, 69, 65), rf(64, 64, 68, 71, 69, 69, 69)[:5]]
+    H = [[(0, 76, 2), (2, 76, 1.6), (4, 79, 2), (6, 76, 2), (8, 74, 2), (10, 72, 2), (12, 74, 3)], [(0, 74, 2), (2, 74, 1.6), (4, 76, 2), (6, 74, 2), (8, 71, 2), (10, 69, 2), (12, 67, 3)], [(0, 72, 2), (2, 72, 1.6), (4, 76, 2), (6, 72, 2), (8, 77, 3), (12, 76, 3)], [(0, 76, 2), (2, 76, 1.6), (4, 74, 2), (6, 71, 2), (8, 69, 6)]]
+    R = [(45, 45), (43, 43), (41, 41), (40, 45)]
+    for b in range(bars(s)):
+        a = b * 16; k = b % 4; e = b % 16; low = b >= 8 and e in (8, 9); tune = e in (4, 5, 6, 7, 12, 13, 14, 15); full = b >= 12 and not low
+        s.line('harp', F[k], a, 98); s.line('pizz', F[k], a, 86, 12)
+        if tune: s.line('mar', H[k], a, 98); s.line('clar', H[k], a, 82, -12, 0, .85)
+        if low or full: s.line('box', H[k] if tune or low else F[k], a, 80, 12 if not (tune or low) else 0)
+        for j in range(0, 16, 4):
+            s.n('bass', a + j + 2, R[k][j // 8], 1.6, 106)
+            if not low: s.hit(36, a + j, 114); s.synth(K.hat(1), a + j + 2, .055, .2, .03); s.synth(K.hat(), a + j + 3, .025, -.2, .03); s.synth(K.hat(), a + j, .025, .2, .03); s.chord('uke', [m + 12 for m in _C[k][j // 8]], a + j + 2, 1., 80, .06)
+        for j in (4, 12): s.synth(K.snap(), a + j, .12, .1, .25); not low and b >= 1 and s.synth(K.clap(), a + j, .17, 0, .2)
+        if b >= 4 and not low: [s.chord('str', _C[k][h], a + h * 8, 7.8, 74) for h in (0, 1)]
+        if full and k % 2 == 0: s.chord('brass', _C[k][0], a, 1.4, 100)
+        if b % 8 == 7 or (b == 3): [s.hit(38, a + 12 + j, 48 + j * 12) for j in range(4)]
+    return s.out(.8)
+def scamper(sec):
+    """Very fast tiptoe chase: running strings, walking bass, brushes."""
+    s = Song(160, sec, 52)
+    s.part('drums', 'drums', .6, 0, .06).part('pizz', 45, 1., -.15, .18).part('bass', 32, .85, 0, .03, duck=.2).part('clar', 71, .55, .2, .2, lp=4500).part('bsn', 70, .42, -.3, .16).part('harp', 6, .5, .15, .15, hp=170, lp=5500, duck=.2).part('gtr', 24, .4, .35, .1, hp=220, duck=.35).part('xyl', 13, .34, -.25, .2, lp=5500).part('str', 48, .34, 0, .28, hp=220, lp=4500, duck=.4)
+    H = [[(0, 69, 1.4), (2, 71, 1.4), (4, 72, 1.4), (6, 71, 1.4), (8, 69, 1.4), (12, 76, 2.4)], [(0, 74, 1.4), (2, 76, 1.4), (4, 74, 1.4), (6, 72, 1.4), (8, 71, 1.4), (12, 67, 2.4)], [(0, 69, 1.4), (2, 71, 1.4), (4, 72, 1.4), (6, 74, 1.4), (8, 76, 1.4), (10, 77, 1.4), (12, 76, 2.4)], [(0, 74, 1.4), (2, 72, 1.4), (4, 71, 1.4), (6, 68, 1.4), (8, 69, 3)]]
+    N = [[(0, 81, 3), (4, 76, 3), (8, 79, 2), (10, 77, 2), (12, 76, 3)], [(0, 79, 3), (4, 74, 3), (8, 77, 2), (10, 76, 2), (12, 74, 3)], [(0, 77, 3), (4, 72, 3), (8, 76, 2), (10, 74, 2), (12, 72, 3)], [(0, 71, 2), (2, 72, 2), (4, 74, 2), (6, 71, 2), (8, 69, 5)]]
+    W = [(45, 52, 48, 52), (43, 50, 47, 50), (41, 48, 45, 48), (40, 47, 45, 40)]
+    for b in range(bars(s)):
+        a = b * 16; k = b % 4; q = b // 8; low = q % 4 == 2 and b % 8 < 4; two = b % 8 >= 4; full = q % 4 in (1, 3) or (q % 4 == 2 and not low)
+        s.line('pizz', H[k], a, 100); s.line('pizz', H[k], a, 80, 12) if not low else None; [s.n('bass', a + j * 4, W[k][j], 2.6, 98) for j in range(4)]
+        if two and not low: s.line('clar', N[k], a, 90, -0 if q % 2 else -0, 0, .85)
+        if full: s.line('harp', H[k], a, 90); not two and s.line('xyl', H[k], a, 78, 12); s.chord('str', _C[k][0], a, 7.8, 72); s.chord('str', _C[k][1], a + 8, 7.8, 72)
+        for j in range(0, 16, 4):
+            not low and s.chord('gtr', _C[k][j // 8], a + j + 2, .9, 80, .05); full and s.chord('bsn', (_C[k][j // 8][0] - 12,), a + j, 1.2, 84)
+            if b >= 1 and not low: s.synth(K.kick(), a + j, .30 if j % 8 == 0 else .16); j % 8 == 0 and s.kicks.append((a + j) * s.st)
+        for j in (4, 12): s.synth(K.snap(), a + j, .15, .1, .25); b >= 2 and not low and s.synth(K.snare(), a + j, .16, -.05, .12)
+        if b >= 2: [s.synth(K.shaker(), a + j, .09 if j % 4 == 2 else .05, .3, .03) for j in range(0, 16, 2)]
+        if b % 8 == 7: [s.synth(K.snare(), a + 8 + j, .05 + .015 * j, -.05, .12) for j in range(8)]
+    return s.out(.8)
+SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce, feral=feral, tiptoe=tiptoe, pocket=pocket, lurk=lurk, creep=creep, dash=dash, scamper=scamper); K.TRACKS.update(SONGS)
