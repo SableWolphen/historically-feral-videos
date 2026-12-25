@@ -283,7 +283,7 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
         sh = shots[si]; ri = sh['row']; row = story.ROWS[ri]; rd = rows[ri]; ts = t - sh['t0']; u = min(1, ts / max(.1, sh['t1'] - sh['t0'])); k = sh['kind']; rs = 0 if ri == 0 else spans[ri][0] - .1; tr = t - rs
         ctx = cairo.Context(surf); ctx.identity_matrix(); bg = row.get('bg', ''); close = k in 'cxt'
         if cv and t < tc:
-            cover.draw(ctx, cv, story, t); ctx.set_source_rgba(1, 1, 1, max(0, (t - tc + .12) / .12) * .85); ctx.paint(); surf.flush()
+            cover.draw(ctx, cv, story, t); ctx.set_source_rgba(1, 1, 1, max(0, (t - tc + .12) / .12) * .3); ctx.paint(); surf.flush()
             if preview: p_ = os.path.join(workdir, f'pv_{fi:05d}.png'); surf.write_to_png(p_); out.append(p_)
             else: proc.stdin.write(bytes(surf.get_data()))
             continue

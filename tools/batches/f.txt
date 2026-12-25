@@ -219,8 +219,8 @@ tags: #history #historytok #furrytok #computer #funnyhistory
 src: JSTOR Daily, "The Bug in the Computer Bug Story"; Smithsonian National Museum of American History
 cast: eng=raccoon.suit.brown.glasses eng2=mouse.robe.white hop=badger.mil.navy.officer edi=bear.suit.black gam=fox.sweater.purple.headset
 - lab | . | back=moth shots=pp | S: FLAP FLAP | A famous early computer once stopped working. When they opened it up, there was an actual bug inside.
-- control | eng:tired:down | shots=wcw | T: SEPTEMBER 9, 1947 | It's 1947, at Harvard. The computer is called the Mark II. It fills up a room, and it runs on thousands of clicking metal switches.
-- control | eng:worried:shrug eng2:shock:point | shots=wcx | T: ERROR | And it keeps getting things wrong. So the engineers start checking it, one part at a time.
+- sub | eng:tired:down | shots=wcw | T: SEPTEMBER 9, 1947 | It's 1947, at Harvard. The computer is called the Mark II. It fills up a room, and it runs on thousands of clicking metal switches.
+- sub | eng:worried:shrug eng2:shock:point | shots=wcx | T: ERROR | And it keeps getting things wrong. So the engineers start checking it, one part at a time.
 - lab | . | back=mothbig shots=p | T: PANEL F, RELAY 70 | And there it is. Stuck inside switch number seventy. A dead moth.
 - office | eng:laugh:hold:pen eng2:laugh:cheer | shots=wcx | B: FIRST ACTUAL CASE OF BUG BEING FOUND. | They pulled it out, taped it into their notebook, and wrote, first actual case of bug being found.
 - study | eng2:smug:shrug | shots=wcw | T: WHY THAT'S FUNNY | But look at the joke. First actual case. That only makes sense if they already called problems bugs. And they did.

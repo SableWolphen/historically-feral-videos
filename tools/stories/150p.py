@@ -8,8 +8,8 @@ CAST = {'edi': ('bear', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'suit'
  'hop': ('badger', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'})}
 ROWS = [
     {'bg': 'lab', 'back': ['moth'], 'shots': 'pp'},
-    {'bg': 'control', 'chars': ['eng:tired:down'], 'shots': 'wcw'},
-    {'bg': 'control', 'chars': ['eng:worried:shrug', 'eng2:shock:point'], 'shots': 'wcx'},
+    {'bg': 'sub', 'chars': ['eng:tired:down'], 'shots': 'wcw'},
+    {'bg': 'sub', 'chars': ['eng:worried:shrug', 'eng2:shock:point'], 'shots': 'wcx'},
     {'bg': 'lab', 'back': ['mothbig'], 'shots': 'p'},
     {'bg': 'office', 'chars': ['eng:laugh:hold:pen', 'eng2:laugh:cheer'], 'shots': 'wcx'},
     {'bg': 'study', 'chars': ['eng2:smug:shrug'], 'shots': 'wcw'},
