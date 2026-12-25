@@ -72,4 +72,4 @@ def tusks(c, P, X):
         for x, y, w, L in ((112, 106, 17, 52),): shape(c, lock(X(x), y, X(x) - 16, y - L, w, .22), '#fff4dc', [(ell(X(x), y, 14, 12), '#c890a0', .7, 6)], 4.5)
 P2.SP['walrus']['tusk'] = 'walrus'
 P2.tusks = tusks
-BEHIND = {'papers', 'carrots', 'potatoes', 'shards', 'candies', 'loaves', 'bats', 'fog', 'smog', 'gas', 'fairies'}
+BEHIND = {'grapesfall', 'pages', 'slap', 'papers', 'carrots', 'potatoes', 'shards', 'candies', 'loaves', 'bats', 'fog', 'smog', 'gas', 'fairies'}

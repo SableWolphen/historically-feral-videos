@@ -118,3 +118,6 @@
 183 | 1619 | WHAT'S INSIDE THE | MASK? | green | pla:neutral |
 184 | 2013 | THE VILLAGE THAT FELL | ASLEEP | purple | man:tired |
 185 | 1917 | FROZEN LIKE LIVING | STATUES | teal | pat:neutral |
+186 | 1882 | SPAIN'S MIDNIGHT | GRAPES | green | wom:happy | grapes*5
+187 | ANCIENT BABYLON | THEY SLAPPED THE | KING | purple | kin:shock |
+188 | 46 BC | THE YEAR HAD | 445 DAYS | gold | cae:smug | page*5

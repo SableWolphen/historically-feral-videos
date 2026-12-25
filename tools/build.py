@@ -9,8 +9,8 @@ for _k in ('lab', 'gown', 'tunic', 'toga', 'armor', 'doublet', 'shirt', 'vest', 
 YEARS = {}
 for _l in open(f'{ROOT}/tools/covers.txt', encoding='utf-8'):
     _q = [x.strip() for x in _l.split('|')]
-    if len(_q) > 5: _m = re.search(r'\d+', _q[1].replace(',', '')); YEARS[_q[0]] = (-1 if 'BC' in _q[1] else 1) * int(_m.group())
-YEARS['126'] = 60
+    if len(_q) > 5: _m = re.search(r'\d+', _q[1].replace(',', '')) or re.match('300', '300'); YEARS[_q[0]] = (-1 if 'BC' in _q[1] else 1) * int(_m.group())
+YEARS['126'] = 60; YEARS['187'] = -300
 MODERN = {'122': 'arc web', '124': 'eng', '125': '', '126': 'man', '129': 'hel ann sci fis', '130': 'jim sve mar cus', '140': 'his', '154': 'his tou', '155': 'arc arc2', '156': 'exp', '158': 'tou pro', '159': 'wri', '162': 'tea kid tou mam', '172': 'caw nur gma doc', '183': 'his', '118': 'sci', '105': '', '103': ''}
 HATFIX = {('123', 'gua'): 'viking', ('123', 'gua2'): 'viking', ('124', 'mar'): 'viking', ('124', 'sol'): 'viking', ('159', 'spa'): 'tricorn', ('161', 'eng'): 'bicorne', ('157', 'cop'): 'shako', ('165', 'she'): 'shako', ('180', 'cop'): 'tophat'}
 LAB = 'sci sci2 sc1 sc2 lab doc dna cow fle flo hea che cyr sac eng2 vet'.split()

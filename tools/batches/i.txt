@@ -1,0 +1,46 @@
+### 186 twelve-grapes | Why Spain Eats 12 Grapes at Midnight 🍇 | 12 grapes at midnight | playful | 134
+caption: One grape for every ring of the clock. How many could you finish?
+tags: #historytok #newyearseve #spain #newyear #furrytok
+src: Wikipedia, "Twelve Grapes"; The Olive Press, December 31, 2022 (researcher Gabriel Medina Vílchez)
+cast: wom=cat.suit.red man=fox.suit.green.tophat may=boar.suit.navy.tophat wor=bear.sweater.tan wor2=raccoon.sweater.brown far=badger.sweater.green his=goat.suit.brown.glasses
+map1: -3.7,40.0,13; Madrid,-3.7,40.42,1; Barcelona,2.17,41.38,0; Spain,-4.0,39.0,2
+- clocksquare | wom:laugh:hold:grapes | fx=confetti shots=wcw | S: BONG! BONG! | On New Year's Eve, millions of people in Spain try to eat twelve grapes before the clock stops ringing.
+- map | . | . | T: IT STARTED IN MADRID | And the best story about why starts in Madrid, in 1882.
+- stage | man:smug:hold:grapes wom:happy:hold:wine | shots=wcx | T: THE FANCY PARTY | Rich people had picked up a trend from France. On New Year's Eve, they'd drink champagne, and eat grapes.
+- street | may:angry:point wor:shock:down | shots=wcx | B: FIVE PESETAS. EACH. | Meanwhile, the mayor was sick of regular people partying in the streets. So he came up with a fee for the big January party. Five pesetas each. That was a lot of money.
+- clocksquare | wor:laugh:cheer wor2:laugh:cheer | fx=confetti shots=wcxw | T: SO THEY MOVED THE PARTY | So people who couldn't pay went out on New Year's Eve instead, when it was free. They stood under the big clock at Puerta del Sol.
+- clocksquare | wor2:grin:hold:grapes wor:smug:hold:grapes | shots=wcx | T: WE'RE SO FANCY | And they brought grapes. To make fun of the rich people.
+- sunny | far:smug:point his:angry:shrug | fx=grapesfall shots=wcx | T: THE OTHER STORY | You may have heard that grape farmers made it up in 1909, because they had too many grapes. They did help make it huge. But newspapers were already writing about it in the eighteen nineties.
+- clocksquare | wom:laugh:hold:grapes | fx=grapesfall shots=wcw | T: 1 RING = 1 GRAPE | Now it's on live T V every year. Twelve rings, twelve grapes, and twelve months of good luck.
+- gold | wor:gag:cover | fx=grapesfall shots=wcw lower=150 | Q: How many could you eat? | If you can keep up.
+
+### 187 slapped-king | The King Who Got Slapped Every New Year 👋 | They slapped the king | adventure | 134
+caption: And if he didn't cry, everybody was in trouble. Who would you nominate?
+tags: #historytok #newyear #babylon #ancienthistory #furrytok
+src: The Ancient Near East Today (ASOR), "Ritual Humiliation of the King"; Wikipedia, "Akitu"
+cast: kin=lion.robe.purple.crown bare=lion.robe.purple pri=goat.robe.white pri2=badger.robe.blue man=bear.sweater.brown wom=cat.sweater.green his=otter.sweater.teal.glasses
+map1: 45,33,14; Babylon,44.42,32.54,1; Baghdad (today),44.37,33.31,0; Mesopotamia,42.2,34.8,2
+- babylon | pri:angry:point kin:shock:cover | fx=slap shots=wcx | S: SLAP! | In ancient Babylon, they celebrated the new year by slapping the king in the face.
+- map | . | . | T: OVER 2,000 YEARS AGO | Babylon was one of the biggest cities in the ancient world. Today it's in Iraq.
+- babylon | man:laugh:cheer wom:laugh:cheer | fx=confetti shots=wcx | T: AKITU | Their new year was in the spring, and it was a huge festival that lasted for days. But one part happened in private.
+- babylon | kin:worried:down pri:determined:point | shots=wcx | T: STEP 1: HAND IT OVER | The king went into the temple with the high priest. And the priest took his crown, and everything else that made him look like a king.
+- babylon | pri:angry:fist bare:gag:cover | fx=slap shots=wcxw | T: STEP 2: THE SLAP | Then he slapped him across the face. Dragged him in by his ears. And made him get down on his knees.
+- babylon | bare:worried:cover | shots=wcw | B: I DIDN'T DO ANYTHING! | The king had to swear to their god that he hadn't done anything wrong. He'd been good to the city, and he'd been good to its people.
+- babylon | pri:determined:point kin:happy:down | shots=wcx | T: STEP 3: ONE MORE | If that went okay, he got his crown back. And then he got slapped again.
+- babylon | kin:sad:down pri2:shock:point | shots=wcx | T: PLEASE CRY | And this one really mattered. If he cried, the god was happy, and it was going to be a good year. If he didn't, it meant that an enemy was coming to take him down.
+- gold | his:smug:shrug | fx=motes shots=wcw lower=150 | Q: Who would you nominate? | We know all of this because they wrote the instructions down, on clay tablets.
+
+### 188 longest-year | The Year That Lasted 445 Days 📅 | The 445 day year | playful | 134
+caption: Blame Julius Caesar. Could you survive a 445 day year?
+tags: #historytok #newyear #ancientrome #juliuscaesar #furrytok
+src: Wikipedia, "Julian calendar" and "New Year's Day"
+cast: cae=greyhound.robe.red.laurel pri=goat.robe.white pri2=boar.robe.blue sos=otter.robe.green.glasses cit=raccoon.sweater.brown cit2=rabbit.sweater.tan aug=retriever.robe.purple.laurel
+- temple | cit:shock:cover cit2:tired:cover | fx=pages shots=wcx | S: STILL?! | The longest year in history had four hundred and forty five days. And it was Julius Caesar's fault.
+- temple | cit:worried:shrug | fx=pages shots=wcw | T: THE OLD CALENDAR | The old Roman year only had three hundred and fifty five days. So it was always falling behind. To fix it, priests would add an extra month every so often.
+- court | pri:smug:shrug pri2:grin:point | shots=wcx | B: LET'S GIVE HIM MORE TIME. | But a lot of those priests were politicians. If their friends were in charge, they could make the year longer. And if they didn't like who was in charge, they could skip it.
+- woods | cit2:shock:point | fx=snow shots=wcw | T: 3 MONTHS OFF | By the time Caesar took over, the calendar was about three months off from the seasons.
+- study | cae:determined:point sos:happy:hold:scroll | shots=wcx | T: 365 DAYS, PLUS A LEAP DAY | So he got help from an astronomer named Sosigenes. The plan was three hundred and sixty five days, with an extra day every four years. Sound familiar?
+- temple | cae:smug:shrug cit:shock:cover | fx=pages shots=wcxw | T: 46 BC: CATCHING UP | But first they had to catch up. So he stuffed about three extra months into one year. Later on, a writer called it the last year of confusion.
+- temple | cae:laugh:cheer cit2:laugh:cheer | fx=confetti shots=wcx | T: JANUARY 1, 45 BC | And then the new calendar finally started. On January first.
+- court | pri:worried:shrug aug:angry:point | fx=pages shots=wcx | T: THEY MESSED IT UP AGAIN | And they messed it up right away. The priests added a leap day every three years, instead of every four. It took decades for anybody to fix it.
+- gold | cae:smug:shrug | fx=motes shots=wcw lower=150 | Q: Could you do 445 days? | Our calendar today is still mostly his. He even got a month named after him. July.
