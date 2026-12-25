@@ -15,7 +15,7 @@
 | 3 | Scene: sunny. SFX: **CLUNK**. | "One of them hit something hard. It was a piece of a clay figure. They had no idea what was under their feet." |
 | 4 | Scene: throne. Tag: **CHINA'S FIRST EMPEROR**. | "It all belonged to Qin Shi Huang, the first emperor of China. He died more than two thousand years ago, and he wanted an army to guard him after death." |
 | 5 | Scene: cavern. Tag: **NO TWO ALIKE**. | "So they made him one. Life sized soldiers, horses, and chariots. And no two faces are exactly the same." |
-| 6 | Scene: kitchen. Tag: **THEY WERE COLORFUL**. | "They weren't always gray, either. They were painted red, blue, and green. But after they're dug up, the paint can start curling in fifteen seconds, and flake off in minutes." |
+| 6 | Scene: lab. Tag: **THEY WERE COLORFUL**. | "They weren't always gray, either. They were painted red, blue, and green. But after they're dug up, the paint can start curling in fifteen seconds, and flake off in minutes." |
 | 7 | Scene: cavern. Tag: **STILL DIGGING**. | "So archaeologists have to go really slowly, and a lot of them are still underground today." |
 | 8 | Scene: night. Tag: **THE TOMB IS STILL SHUT**. | "And the emperor's actual tomb? It's never been opened. An ancient writer said it has rivers of liquid mercury. And tests of the soil found a lot of mercury." |
 | 9 | Scene: gold. On screen: **Should they open it?**. | "They're afraid of ruining whatever's inside. So for now, nobody knows." |

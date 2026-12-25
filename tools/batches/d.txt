@@ -7,7 +7,7 @@ cast: car=goat.suit.brown.glasses ope=fox.suit.green ope2=raccoon.suit.blue min=
 - study | car:shock:point | shots=wcw | T: SEPTEMBER 1, 1859 | It started with an astronomer in England, Richard Carrington. He was drawing sunspots when he saw a sudden, blinding white flash on the sun.
 - orbit | . | fx=embers shots=p | T: 17.6 HOURS LATER | He'd just seen a solar flare. And about eighteen hours later, the blast reached us.
 - aurora | min:happy:cheer min2:worried:shrug | shots=wcx | B: GOOD MORNING! | The night sky lit up red and green. In the Rocky Mountains it got so bright that gold miners thought it was morning, and started making breakfast.
-- beach | . | . | T: SEEN NEAR THE EQUATOR | People saw the northern lights in Cuba, in Hawaii, and even in Colombia, close to the equator.
+- aurora | . | . | T: SEEN NEAR THE EQUATOR | People saw the northern lights in Cuba, in Hawaii, and even in Colombia, close to the equator.
 - oldoffice | ope:shock:cover ope2:shock:cheer | fx=sparks shots=wcxw | T: THE TELEGRAPH WENT CRAZY | Telegraphs were the internet back then, and lines failed all over the world. Some operators got shocked by their own machines.
 - oldoffice | ope:smug:point ope2:grin:cheer | fx=sparks shots=wcx | T: UNPLUGGED, AND STILL WORKING | Then two operators, in Boston and Portland, tried something wild. They disconnected their batteries. And for about two hours, they sent messages using only the power from the storm.
 - scope | sci:worried:point | shots=wcw | T: JULY 2012: A NEAR MISS | It could happen again. In 2012, a storm that big crossed Earth's path. It missed us by about nine days.
@@ -198,7 +198,7 @@ map1: 110,33.5,24; Xi'an,108.94,34.34,1; Beijing,116.4,39.9,0; China,105,30.2,2
 - sunny | far:shock:hold:shovel far2:shock:point | shots=wcx | S: CLUNK | One of them hit something hard. It was a piece of a clay figure. They had no idea what was under their feet.
 - throne | emp:determined:point | shots=wcw | T: CHINA'S FIRST EMPEROR | It all belonged to Qin Shi Huang, the first emperor of China. He died more than two thousand years ago, and he wanted an army to guard him after death.
 - cavern | arc:shock:down | back=soldiers shots=pwc | T: NO TWO ALIKE | So they made him one. Life sized soldiers, horses, and chariots. And no two faces are exactly the same.
-- kitchen | art:happy:hold:brush | shots=wcw | T: THEY WERE COLORFUL | They weren't always gray, either. They were painted red, blue, and green. But after they're dug up, the paint can start curling in fifteen seconds, and flake off in minutes.
+- lab | art:happy:hold:brush | shots=wcw | T: THEY WERE COLORFUL | They weren't always gray, either. They were painted red, blue, and green. But after they're dug up, the paint can start curling in fifteen seconds, and flake off in minutes.
 - cavern | sci:worried:point | back=soldiers shots=wcw | T: STILL DIGGING | So archaeologists have to go really slowly, and a lot of them are still underground today.
 - night | sci:worried:shrug arc:determined:point | shots=wcx | T: THE TOMB IS STILL SHUT | And the emperor's actual tomb? It's never been opened. An ancient writer said it has rivers of liquid mercury. And tests of the soil found a lot of mercury.
 - gold | arc:worried:shrug | fx=motes shots=wcw lower=150 | Q: Should they open it? | They're afraid of ruining whatever's inside. So for now, nobody knows.

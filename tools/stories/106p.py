@@ -12,7 +12,7 @@ ROWS = [
     {'bg': 'study', 'chars': ['car:shock:point'], 'shots': 'wcw'},
     {'bg': 'orbit', 'fx': ['embers'], 'shots': 'p'},
     {'bg': 'aurora', 'chars': ['min:happy:cheer', 'min2:worried:shrug'], 'shots': 'wcx'},
-    {'bg': 'beach'},
+    {'bg': 'aurora'},
     {'bg': 'oldoffice', 'chars': ['ope:shock:cover', 'ope2:shock:cheer'], 'fx': ['sparks'], 'shots': 'wcxw'},
     {'bg': 'oldoffice', 'chars': ['ope:smug:point', 'ope2:grin:cheer'], 'fx': ['sparks'], 'shots': 'wcx'},
     {'bg': 'scope', 'chars': ['sci:worried:point'], 'shots': 'wcw'},

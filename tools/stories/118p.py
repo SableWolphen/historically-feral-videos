@@ -14,7 +14,7 @@ ROWS = [
     {'bg': 'sunny', 'chars': ['far:shock:hold:shovel', 'far2:shock:point'], 'shots': 'wcx'},
     {'bg': 'throne', 'chars': ['emp:determined:point'], 'shots': 'wcw'},
     {'bg': 'cavern', 'chars': ['arc:shock:down'], 'back': ['soldiers'], 'shots': 'pwc'},
-    {'bg': 'kitchen', 'chars': ['art:happy:hold:brush'], 'shots': 'wcw'},
+    {'bg': 'lab', 'chars': ['art:happy:hold:brush'], 'shots': 'wcw'},
     {'bg': 'cavern', 'chars': ['sci:worried:point'], 'back': ['soldiers'], 'shots': 'wcw'},
     {'bg': 'night', 'chars': ['sci:worried:shrug', 'arc:determined:point'], 'shots': 'wcx'},
     {'bg': 'gold', 'chars': ['arc:worried:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
