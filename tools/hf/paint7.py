@@ -46,6 +46,11 @@ def particles(ctx, kind, t):
     elif kind == 'tablet': place(ctx, 'tablet', 540, 760, 1.35, math.sin(t) * .02)
     elif kind == 'claw':
         u = min(1, t / 2.2); ctx.save(); ctx.rectangle(0, 0, W, 1240); ctx.clip(); place(ctx, 'ship', 700, 1130 - 170 * u, .55, -.55 * u); ctx.restore(); place(ctx, 'claw', 430, 860, 1.0); soft_wave(ctx, 1240, t)
+    elif kind == 'fins':
+        for i, (y, s_, v) in enumerate(((1010, .8, 60), (1090, 1.15, 95), (1050, .95, -75))):
+            x = (i * 470 + 120 + t * v) % 1500 - 200; d = 1 if v > 0 else -1; ctx.save(); ctx.translate(x, y + math.sin(t * 2 + i * 2) * 8); ctx.scale(s_ * d, s_)
+            shape(ctx, fur([(-90, 0), (-50, -70), (30, -150), (44, -140), (36, -70), (60, 0)]), '#6a7a9c', [(ell(-50, -10, 60, 60), '#241c50', .7, 18), (ell(10, -110, 14, 34), '#ffffff', .6, 8)], 8)
+            shape(ctx, fur([(-140, 2), (-70, -14), (0, -4), (70, -14), (120, 2), (60, 16), (-70, 16)]), '#e4f4ff', [], 0); ctx.restore()
     elif kind == 'sharks': [place(ctx, 'shark', (i * 520 + t * v) % 1700 - 300, y, s, math.sin(t * 2 + i) * .04) for i, (y, s, v) in enumerate(((520, .7, 90), (820, 1.0, 130), (1120, .8, 70)))]
     elif kind == 'melon': place(ctx, 'melon', 540, 900, 1.6)
     elif kind == 'torpedo': place(ctx, 'torpedo', 480 + t * 26, 860 + math.sin(t * 2) * 14, 1.1, .03); [(ctx.arc(120 + (i * 53) % 260 - t * 20 % 90, 860 + math.sin(t * 5 + i) * 50, 7 + i % 4 * 4, 0, 7), ctx.set_source_rgba(.85, .97, 1, .7), ctx.set_line_width(4), ctx.stroke()) for i in range(12)]

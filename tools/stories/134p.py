@@ -11,7 +11,7 @@ ROWS = [
     {'bg': 'deep', 'back': ['sharks'], 'shots': 'pp'},
     {'bg': 'office', 'chars': ['jul:determined:hold:paper', 'boss:shock:down'], 'shots': 'wcx'},
     {'bg': 'office', 'chars': ['jul:happy:hold:letter'], 'fx': ['papers'], 'shots': 'wcw'},
-    {'bg': 'sea', 'chars': ['sai:worried:cover'], 'back': ['sharks'], 'shots': 'wcw'},
+    {'bg': 'sea', 'chars': ['sai:worried:cover'], 'back': ['fins'], 'shots': 'wcw'},
     {'bg': 'lab', 'chars': ['sci:gag:cover', 'jul:happy:hold:glass'], 'shots': 'wcxw'},
     {'bg': 'kitchen', 'chars': ['jul:laugh:hold:mug', 'sci:determined:point'], 'shots': 'wcx'},
     {'bg': 'deep', 'back': ['sharks'], 'shots': 'p'},

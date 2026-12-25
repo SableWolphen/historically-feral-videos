@@ -78,7 +78,7 @@ cast: ser=raccoon.sweater.brown boss=boar.suit.navy.tricorn gov=goat.suit.black.
 caption: Up to $8,000 in today's money, for one fruit. What would you rent to show off?
 tags: #history #historytok #furrytok #foodhistory #weirdhistory
 src: Mental Floss, "The Super Luxe History of Pineapples"; Ian Visits, "When Londoners would rent pineapples"
-cast: lady=poodle.suit.purple man=fox.suit.green.tophat kin=lion.mil.red.crown gar=badger.sweater.brown mer=raccoon.suit.brown.tophat gue=rabbit.suit.pink gue2=boar.suit.navy
+cast: lady=poodle.suit.purple man=fox.suit.green kin=lion.mil.red.crown gar=badger.sweater.brown mer=raccoon.suit.brown.tricorn gue=rabbit.suit.pink gue2=boar.suit.navy
 - throne | lady:smug:point | back=pineapple shots=pwc | S: OOOOH | A few hundred years ago, people rented pineapples. Not to eat. Just to show off at parties.
 - beach | man:shock:point | shots=wcw | T: 1493 | Europeans first saw one in 1493, when Columbus landed on a Caribbean island. They were sweet, spiky, and like nothing back home.
 - sea | . | back=ship shots=p | T: MOST OF THEM ROTTED | But the trip across the ocean was so long, that most of them went bad on the way.

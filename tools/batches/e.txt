@@ -210,7 +210,7 @@ cast: jul=greyhound.suit.blue boss=bear.mil.olive.officer sci=otter.robe.white.g
 - deep | . | back=sharks shots=pp | S: CHOMP? | Before she was a famous chef, Julia Child worked for a spy agency. And one of its projects was shark repellent.
 - office | jul:determined:hold:paper boss:shock:down | shots=wcx | T: TOO TALL FOR THE ARMY | When World War Two started, she wanted to join the military. She was six foot two, and they said she was too tall. So she went to the OSS, which later became the CIA.
 - office | jul:happy:hold:letter | fx=papers shots=wcw | T: FIRST, FILING | She started out typing names on little cards. Then she got moved to the team in charge of rescuing people at sea.
-- sea | sai:worried:cover | back=sharks shots=wcw | T: THE SHARK PROBLEM | Sailors and pilots were scared of ending up in the water with sharks. And sharks kept bumping into underwater bombs, and setting them off too early.
+- sea | sai:worried:cover | back=fins shots=wcw | T: THE SHARK PROBLEM | Sailors and pilots were scared of ending up in the water with sharks. And sharks kept bumping into underwater bombs, and setting them off too early.
 - lab | sci:gag:cover jul:happy:hold:glass | shots=wcxw | T: OVER 100 INGREDIENTS | So the team tested more than a hundred things. Poisons, acids, and rotten shark meat.
 - kitchen | jul:laugh:hold:mug sci:determined:point | shots=wcx | T: THE WINNING RECIPE | The winner was a copper salt mixed with black dye, pressed into a little cake. It smelled like a dead shark.
 - deep | . | back=sharks shots=p | T: ABOUT 60% | In tests, it stopped bites more than sixty percent of the time.
