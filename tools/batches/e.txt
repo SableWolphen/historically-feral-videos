@@ -1,0 +1,234 @@
+### 121 first-strike | The First Strike Ever Was Over Late Paychecks 🌾 | The first strike in history | playful | 126
+caption: Pyramids were old news by then. They just wanted their grain. Would you have walked out?
+tags: #historytok #ancientegypt #work #didyouknow #furrytok
+src: Wikipedia, "Deir el-Medina"; Museo Egizio, Turin (Strike Papyrus)
+cast: wor=hare.sweater.brown wor2=badger.sweater.tan wor3=tanuki.sweater.green boss=boar.robe.white.glasses kin=lion.robe.yellow.crown scr=goat.robe.white
+map1: 31,27,11; Deir el-Medina,32.6,25.73,1; Cairo,31.24,30.04,0; Egypt,28.6,27.6,2
+- egypt | wor:angry:fist wor2:angry:fist wor3:angry:fist | shots=wcx | S: NO PAY, NO WORK! | The first strike we know about happened more than three thousand years ago, in ancient Egypt. Because payday was late.
+- map | . | . | T: ABOUT 1170 BC | These workers lived in a village near the Valley of the Kings. Their job was carving and painting tombs for the pharaohs.
+- tomb | wor:happy:hold:brush wor2:happy:down | shots=wcx | T: PAID IN GRAIN | They were skilled, and they got paid in food. Mostly wheat, for bread and beer.
+- egypt | wor3:sad:shrug | shots=wcw | T: 18 DAYS LATE | But the king was spending money faster than he had it, and the grain stopped showing up. One day, it was eighteen days late.
+- egypt | wor:angry:point boss:worried:down | shots=wcx | B: WE ARE HUNGRY! | So they put down their tools and walked off the job. They told the officials, we are hungry.
+- temple | wor:angry:down wor2:smug:down wor3:angry:down | shots=wcxw | T: SIT DOWN STRIKE | And they sat down, and wouldn't go back until somebody fixed it. The bosses had no idea what to do. This had never happened before.
+- throne | kin:worried:shrug boss:worried:hold:scroll | shots=wcx | T: IT WORKED | It worked. They got their grain. And whenever the pay was late again, they did it again.
+- study | scr:determined:hold:scroll | fx=papers shots=wcw | T: EXCUSES, 1170 BC STYLE | We know all this because somebody wrote it down. They also wrote down why people missed work. One excuse was brewing beer. Another was a hangover.
+- gold | wor:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you have walked out? | People haven't changed at all.
+
+### 122 ea-nasir | The Worst Reviewed Business in History ⭐ | The first bad review ever | playful | 136
+caption: His copper was terrible 3,700 years ago, and we're still talking about it. What's the worst thing you ever bought?
+tags: #historytok #funnyhistory #eanasir #archaeology #furrytok
+src: Wikipedia, "Complaint tablet to Ea-nāṣir"; British Museum; Guinness World Records
+cast: ea=weasel.robe.orange nan=boar.robe.blue ser=mouse.sweater.tan cus=bear.robe.green arc=badger.suit.brown.glasses web=raccoon.sweater.purple
+map1: 45.5,31.5,10; Ur,46.1,30.96,1; Baghdad,44.36,33.31,0; Iraq,43.2,32.6,2
+- desert | . | back=tablet shots=pp | S: 1 STAR | This is one of the oldest complaint letters in the world. It's about thirty seven hundred years old, and it's about a guy named Ea-nasir.
+- map | . | . | T: UR, ABOUT 1750 BC | He sold copper in the city of Ur, in what's now Iraq.
+- egypt | ea:grin:hold:gold nan:happy:down | shots=wcx | B: ONLY THE BEST FOR YOU. | A customer named Nanni ordered some good quality copper, and sent his servant with the money.
+- egypt | ser:shock:shrug ea:smug:shrug | shots=wcx | B: TAKE IT OR LEAVE IT. | But the copper was bad. And when the servant complained, Ea-nasir basically said, take it or leave it.
+- night | nan:angry:hold:scroll | shots=wcw | T: SO HE WROTE A LETTER | Nanni was furious. So he had his complaint pressed into a clay tablet. He said, what do you take me for, that you treat me like this?
+- desert | nan:angry:point | back=tablet shots=pwc | T: I WANT MY MONEY BACK | He wanted his money back, and he said that from now on, he'd pick out the copper himself.
+- desert | arc:shock:hold:brush | shots=wcw | T: FOUND IN THE 1920s OR 30s | Thousands of years later, archaeologists dug it up, in what was probably Ea-nasir's own house.
+- cavern | arc:laugh:point cus:angry:fist | back=tablet shots=wcx | T: THERE WERE MORE | And it wasn't the only one. They found other angry letters. Another customer said he was tired of getting bad copper.
+- gold | ea:smug:shrug | fx=motes shots=wcw lower=150 | Q: Worst thing you ever bought? | So the man kept his bad reviews. And now he's a meme.
+
+### 123 roman-auction | The Roman Empire Was Sold at an Auction 🔨 | They auctioned the Roman Empire | playful | 118
+caption: The winner paid 25,000 coins per soldier. He lasted 66 days. Worth it?
+tags: #historytok #ancientrome #romanempire #weirdhistory #furrytok
+src: Wikipedia, "Didius Julianus"; Cassius Dio, Roman History, book 74
+cast: gua=wolf.mil.red.officer gua2=bear.mil.red.officer jul=boar.robe.purple.laurel sul=greyhound.robe.blue per=goat.robe.white.laurel cit=raccoon.sweater.brown cit2=rabbit.sweater.green
+map1: 14,42,16; Rome,12.5,41.9,1; Italy,15.2,41.2,2
+- temple | gua:grin:point jul:happy:cheer sul:determined:point | fx=confetti shots=wcx | S: SOLD! | In the year 193, the Roman Empire was sold to the highest bidder. The whole thing.
+- temple | per:worried:down gua:angry:point | shots=wcx | T: MARCH 28, 193 AD | The emperor back then was Pertinax. He tried to make his own bodyguards behave. So they killed him.
+- temple | gua:smug:shrug gua2:grin:down | shots=wcx | B: WHO WANTS TO BE EMPEROR? | Now they needed a new one. So they had an idea. Whoever would pay them the most could have the job.
+- temple | sul:determined:point jul:determined:point | shots=wcxw | T: GOING ONCE... | Two rich men showed up. One was inside the camp. The other, Didius Julianus, was stuck outside, shouting his bids over the wall.
+- temple | sul:determined:hold:gold | shots=wcw | T: 20,000 PER SOLDIER | The first guy offered twenty thousand coins to every single soldier.
+- temple | jul:laugh:cheer gua:happy:cheer | fx=confetti shots=wcx | T: 25,000! SOLD! | Then Julianus jumped to twenty five thousand. That was several years' pay. Sold.
+- temple | cit:angry:fist cit2:angry:fist jul:shock:cover | shots=wcxw | T: EVERYBODY HATED HIM | The people of Rome were furious. They yelled at him in the street, called him a robber, and threw rocks at him.
+- night | jul:shock:cover | shots=wcw | T: 66 DAYS | Three generals heard about it, and one of them marched on Rome. His guards gave up on him. He was emperor for sixty six days.
+- gold | jul:worried:shrug | fx=motes shots=wcw lower=150 | Q: Was it worth it? | A Roman historian says his last words were, what evil have I done? Whom have I killed?
+
+### 124 archimedes-claw | He Built a Giant Claw to Grab Ships 🦞 | A giant claw that ate ships | adventure | 126
+caption: One math genius versus the whole Roman navy. Do you think the claw was real?
+tags: #historytok #ancientgreece #science #ancientrome #furrytok
+src: Wikipedia, "Claw of Archimedes" and "Archimedes"; Polybius, Histories, book 8
+cast: arc=goat.robe.white kin=lion.robe.purple.crown mar=boar.mil.red.officer sai=badger.mil.red sai2=weasel.mil.red eng=otter.suit.blue.glasses sol=wolf.mil.red.officer
+map1: 14.5,38.5,11; Syracuse,15.29,37.07,1; Rome,12.5,41.9,0; Sicily,13.9,37.65,2; Italy,15.2,41.3,2
+- sea | . | back=claw shots=pp | S: CRUNCH | More than two thousand years ago, a mathematician built a giant claw that picked Roman ships up out of the water.
+- map | . | . | T: SYRACUSE, SICILY | It was the city of Syracuse, on the island of Sicily. The Romans wanted it.
+- harbor | mar:smug:point | back=ship shots=wcw | T: 60 WARSHIPS | They showed up with sixty warships. They figured it would be over in a few days.
+- study | arc:determined:hold:blueprint | shots=wcw | T: ARCHIMEDES | But Syracuse had Archimedes. One of the smartest people who ever lived. He was old by then, and he'd been building machines to defend the city.
+- sea | sai:shock:cheer sai2:shock:cover | back=claw shots=pwx | T: THE CLAW | When a ship got close, a huge arm swung out over the wall. It grabbed the front of the ship, lifted it up, and dropped it.
+- storm | sai2:shock:cheer | fx=chunks shots=wcw | S: SPLASH | Other machines threw giant rocks. Ancient writers say the Romans got so scared that if they saw a rope on the wall, they'd run.
+- harbor | mar:angry:fist | shots=wcw | B: WE'LL JUST WAIT. | So the general gave up on attacking. He surrounded the city, and waited them out.
+- sunset | arc:neutral:down sol:angry:down | shots=wcx | T: 212 BC | It took about two years. When the city finally fell, a soldier killed Archimedes. The general had given orders to keep him alive.
+- gold | eng:worried:shrug | fx=motes shots=wcw lower=150 | Q: Do you think it was real? | Nobody knows exactly how the claw worked. But in 2005, engineers built one, and it really did tip over a ship.
+
+### 125 eratosthenes | He Measured the Earth With a Stick 🌍 | He measured Earth with a stick | playful | 116
+caption: No satellites, no planes, over 2,200 years ago. How close do you think he got?
+tags: #historytok #science #ancientgreece #math #furrytok
+src: Wikipedia, "Eratosthenes"
+cast: era=otter.robe.white.glasses tea=badger.robe.brown wal=hare.sweater.tan cam=greyhound.sweater.green kid=mouse.sweater.yellow
+map3: 31.5,27.5,14; Alexandria,29.92,31.2,1; Syene,32.9,24.09,0; Egypt,28.6,27.4,2; route 29.92,31.2 31.2,30 30.8,28 32.6,26 32.9,24.09
+- egypt | era:smug:point | shots=wcw | S: BOOP | Over two thousand years ago, a librarian measured the whole planet. With a stick, a shadow, and some math.
+- study | era:happy:hold:scroll | fx=papers shots=wcw | T: ERATOSTHENES | His name was Eratosthenes. He ran the famous Library of Alexandria, in Egypt.
+- desert | era:shock:point | shots=wcw | T: THE WELL WITH NO SHADOW | He heard about a town in the south called Syene. At noon, on the longest day of the year, the sun shone straight down a well there. Nothing had a shadow.
+- map | . | . | T: BUT NOT IN ALEXANDRIA | But up in Alexandria, at that same moment, things did have shadows. So the sun was hitting at a different angle. That only makes sense if the Earth is curved.
+- egypt | era:determined:point | shots=wcw | T: 7.2 DEGREES | So he measured the shadow. The angle was about seven degrees. That's one fiftieth of a full circle.
+- desert | wal:tired:down cam:tired:down | shots=wcx | T: PROFESSIONAL WALKERS | Then he needed the distance between the two cities. There were people whose actual job was walking with perfectly even steps, and counting.
+- school | era:determined:hold:quill tea:shock:down | shots=wcx | T: TIMES 50 | He took that distance, and multiplied it by fifty. And that's how big around the Earth is.
+- orbit | . | fx=motes shots=p | T: SO HOW CLOSE WAS HE? | We're not totally sure how long his unit was. But by one estimate, he got about twenty five thousand miles. The real answer is about twenty four thousand nine hundred.
+- gold | era:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Could you have figured it out? | And people called him Beta. Second best at everything.
+
+### 126 ancient-vending | Ancient Greeks Had a Vending Machine 🪙 | A 2,000 year old vending machine | playful | 112
+caption: It took coins, and it was built because people were stealing holy water. What would yours sell?
+tags: #historytok #ancientgreece #invention #didyouknow #furrytok
+src: Wikipedia, "Hero of Alexandria"; Smithsonian Magazine
+cast: her=raccoon.robe.white pri=goat.robe.blue cus=bear.robe.tan cus2=rabbit.robe.pink kid=hamster.sweater.red man=badger.suit.black.tophat
+map1: 30.5,30.5,8; Alexandria,29.92,31.2,1; Cairo,31.24,30.04,0; Egypt,29.4,28.4,2
+- temple | cus:happy:hold:coin | back=urn shots=pwc | S: CLINK | About two thousand years ago, you could put a coin in a machine, and get something out. It was a vending machine.
+- map | . | . | T: HERO OF ALEXANDRIA | It was designed by an inventor named Hero. And yes, that was really his name.
+- temple | pri:angry:point cus2:smug:cover | shots=wcx | T: IT SOLD HOLY WATER | It was for temples. People washed with holy water before they went in. The machine made sure that everybody only got what they paid for.
+- temple | . | back=urn shots=pp | T: HOW IT WORKED | The coin fell on a little tray. The weight tipped the tray, and that opened a valve. Water came out. Then the coin slid off, and it closed again.
+- temple | her:laugh:point cus:shock:cheer | shots=wcx | T: MAGIC DOORS | He designed temple doors that opened by themselves when the priest lit a fire on the altar. People must have thought it was the gods.
+- stage | kid:happy:cheer | fx=notes shots=wcw | T: ROBOT THEATER | He built a puppet show that ran on its own for almost ten minutes. With sound effects.
+- temple | . | back=steam shots=pp | S: PSSSHHH | And he described a metal ball that spun around using steam. A steam engine, about sixteen hundred years before they changed the world.
+- study | her:smug:shrug | fx=papers shots=wcw | T: SO WHY NO STEAM TRAINS? | As far as we know, nobody used it for anything. It was basically a cool toy.
+- gold | her:laugh:hold:coin | fx=motes shots=wcw lower=150 | Q: What would yours sell? | He was so close.
+
+### 127 nero-fiddle | Nero Didn't Play the Fiddle While Rome Burned 🎻 | Nero had no fiddle | playful | 142
+caption: Fiddles weren't even invented yet. So what was he really doing? Did you believe this one?
+tags: #historytok #ancientrome #mythbusting #romanempire #furrytok
+src: Wikipedia, "Great Fire of Rome"; Tacitus, Annals, book 15
+cast: ner=lion.robe.purple.laurel mes=hare.sweater.brown cit=retriever.sweater.tan cit2=mouse.sweater.green tac=goat.robe.white.glasses sen=boar.robe.blue
+map2: 13,41.8,5; Rome,12.5,41.9,0; Antium,12.63,41.45,1; Italy,14.1,41.9,2
+- temple | ner:smug:cheer | fx=fire,notes shots=wcw | S: FWOOSH | They say Emperor Nero played the fiddle while Rome burned. He didn't. Fiddles hadn't been invented yet.
+- temple | cit:shock:cover cit2:shock:cheer | fx=fire,smoke shots=wcx | T: JULY, 64 AD | But the fire was real. It started one summer night, near the big chariot racing stadium, and it burned for nine days in all.
+- map | . | . | T: WHERE WAS NERO? | So where was Nero? According to one of our best sources, he was at his beach house, about thirty five miles away.
+- temple | mes:shock:point ner:shock:down | shots=wcx | T: HE CAME BACK | When he heard, he came back to Rome.
+- sunny | ner:determined:point cit:happy:down | shots=wcx | T: HE ACTUALLY HELPED | He opened up his gardens for people who'd lost their homes. And he brought in food, and made it cheap.
+- temple | sen:angry:point tac:worried:shrug | shots=wcxw | B: I HEARD HE WAS SINGING! | But a rumor went around that he'd been singing on a private stage while the city burned. He did love to perform. If he played anything, it was a lyre, like a small harp.
+- throne | ner:laugh:cheer | fx=confetti shots=wcw | T: IT LOOKED BAD | And afterward, he built a giant golden palace on some of the burned land. So people said he started the fire himself.
+- night | ner:angry:point tac:sad:down | fx=embers shots=wcx | T: HE NEEDED SOMEBODY TO BLAME | So he blamed the Christians, and had many of them killed. He was no hero.
+- gold | tac:worried:shrug | fx=motes shots=wcw lower=150 | Q: Did you believe this one? | Most historians think it was just an accident, in a crowded city. But the fiddle? Never happened.
+
+### 128 viking-horns | Vikings Never Wore Horned Helmets 🪖 | Vikings had no horns | playful | 142
+caption: Blame an opera from the 1800s. What else did movies teach us wrong?
+tags: #historytok #vikings #mythbusting #didyouknow #furrytok
+src: Wikipedia, "Horned helmet" and "Viking Age arms and armour"; National Museum of Denmark
+cast: vik=bear.robe.brown.horns rea=bear.robe.brown.viking fri=wolf.robe.grey.viking art=poodle.suit.purple.glasses sin=boar.robe.white.horns arc=badger.suit.green.glasses pri=lynx.robe.tan.horns
+- sea | vik:angry:fist | back=ship shots=wcw | S: RAAAH | Here's a Viking, ready for battle, with big horns on his helmet. And those horns are completely made up.
+- sea | rea:angry:shrug | back=ship shots=wcw | T: THAT'S BETTER | Nobody has ever found a Viking helmet with horns. And nobody who met the Vikings ever mentioned them.
+- woods | vik:shock:cover fri:angry:fist | shots=wcx | S: CLONK | Which makes sense. In a fight, horns are just handles for your enemy to grab.
+- study | arc:happy:point | shots=wcw | T: WHAT THEY REALLY WORE | The best one we've found is a round iron cap, with a guard over the eyes. It was in Norway. A lot of Vikings probably just wore leather, or nothing.
+- study | art:determined:hold:brush | shots=wcw | T: SO WHO DID THIS? | So where did the horns come from? Artists in the eighteen hundreds. Vikings were in fashion, and they wanted them to look wild.
+- stage | sin:laugh:cheer | fx=notes shots=wcw | S: LAAAAA | And then came the opera. In 1876, Richard Wagner put on a giant show about old Norse legends, and the costumes had horns and wings on them.
+- curtain | art:happy:cheer sin:smug:shrug | fx=confetti shots=wcx | T: IT STUCK | It was a huge hit. After that, everybody just knew that's how Vikings looked.
+- night | pri:neutral:down | fx=embers shots=wcw | T: BUT THESE ARE REAL | Real horned helmets do exist in Denmark. But they're almost two thousand years older than the Vikings, and they were probably for ceremonies.
+- gold | rea:worried:shrug | fx=motes shots=wcw lower=150 | Q: What else did movies get wrong? | So next Halloween, you can ruin it for everybody.
+
+### 129 vikings-america | Vikings Beat Columbus by 471 Years ⛵ | Vikings got here first | adventure | 138
+caption: They cut down a tree in Canada in the year 1021. We can prove it. Did they teach you this in school?
+tags: #historytok #vikings #canada #archaeology #furrytok
+src: NPR, October 21, 2021 (Nature study by Kuitems and Dee); Wikipedia, "Helge Ingstad"
+cast: vik=bear.robe.brown.viking lei=wolf.robe.blue.viking hel=husky.suit.brown ann=rabbit.sweater.green.glasses fis=otter.sweater.orange sci=cat.robe.white.glasses col=greyhound.suit.red.tricorn
+map2: -58,51,24; L'Anse aux Meadows,-55.53,51.6,1; Newfoundland,-56.4,48.6,2; Canada,-64.5,53.2,2
+- sea | vik:happy:point lei:happy:cheer | back=ship shots=wcx | S: LAND HO! | Columbus didn't get to America first. Vikings beat him by four hundred and seventy one years. And we can prove it with a piece of wood.
+- study | ann:happy:hold:scroll | shots=wcw | T: OLD STORIES | Old Icelandic stories said that Leif Erikson sailed west, and found a new land. But for a long time, nobody could prove it.
+- map | . | . | T: CANADA, 1960 | Then in 1960, a Norwegian explorer named Helge Ingstad went looking along the coast of Canada.
+- beach | fis:happy:point hel:shock:down | shots=wcx | B: YOU MEAN THOSE OLD BUMPS? | At a tiny fishing village in Newfoundland, he found some bumps in the grass, in the shape of old buildings.
+- sunny | ann:determined:hold:shovel hel:happy:down | shots=wcx | T: ANNE STINE INGSTAD | His wife, Anne Stine, was an archaeologist. She dug for years. She found houses, a place for working iron, and boat rivets.
+- lab | ann:shock:hold:coin | shots=wcw | T: THE LITTLE THINGS | And a bronze pin, and part of a tool for spinning wool. Just like the ones back home. These were Vikings.
+- lab | sci:determined:point | shots=wcw | T: THE SPACE CLUE | But when? In 2021, scientists looked at wood that the Vikings had cut with metal tools. A burst of energy from space, in the year 993, had left a mark in every tree on Earth.
+- lab | sci:happy:cheer | shots=wcw | T: EXACTLY 1021 | So they found that ring, and counted out to the bark. Every tree they could date was cut in the same year. 1021.
+- gold | lei:smug:shrug | fx=motes shots=wcw lower=150 | Q: Did you learn this in school? | Of course, millions of Native people already lived here. So the Vikings weren't first either.
+
+### 130 bluetooth-name | Bluetooth Is Named After a Viking King 🦷 | Bluetooth was a Viking king | playful | 126
+caption: And his initials are hiding in the logo. Did you already know this one?
+tags: #historytok #didyouknow #vikings #tech #furrytok
+src: Wikipedia, "Bluetooth" and "Harald Bluetooth"; Bluetooth SIG, "Origin of the Name"
+cast: har=wolf.robe.blue.crown jim=raccoon.sweater.green.glasses sve=husky.sweater.blue mar=fox.suit.grey cus=rabbit.sweater.yellow dan=bear.robe.brown.viking
+map2: 10.5,56.2,8; Jelling,9.42,55.76,1; Copenhagen,12.57,55.68,0; Denmark,9.3,56.8,2
+- throne | har:smug:hold:phone | fx=notes shots=wcw | S: BLOOP | Your headphones are named after a Viking king. A real one, from a thousand years ago.
+- sea | har:determined:point dan:happy:cheer | back=ship shots=wcx | T: HARALD BLUETOOTH | His name was Harald Bluetooth, and he was king of Denmark. The usual story is that he had a bad tooth that looked dark blue. Nobody knows for sure.
+- map | . | . | T: ABOUT 958 TO 986 AD | What he's famous for is bringing people together. He united the tribes of Denmark. And for a little while, he ruled Norway too.
+- office | jim:worried:down sve:worried:shrug | shots=wcx | T: 1997 | Now jump ahead a thousand years. Tech companies were trying to make one wireless system that every phone and computer could use.
+- night | jim:laugh:hold:mug sve:laugh:hold:mug | shots=wcx | T: NERDS TALKING HISTORY | Two of the engineers, Jim Kardach and Sven Mattisson, got to talking about Viking history. And Jim read about King Harald.
+- lab | jim:happy:point | shots=wcw | B: HE UNITED THEM! | He thought, that's what we're doing. Uniting all the devices. So he called it Bluetooth.
+- office | mar:tired:shrug jim:worried:down | shots=wcx | T: IT WAS TEMPORARY | It was only supposed to be a placeholder. The marketing people wanted names like PAN, or RadioWire.
+- office | mar:shock:hold:paper | fx=papers shots=wcw | T: TOO LATE | But one name was already all over the internet, and they ran out of time to check the other. So Bluetooth stuck.
+- gold | har:laugh:hold:phone | fx=motes shots=wcw lower=150 | Q: Did you know this one? | And look at the logo. It's two old Viking letters stuck together. H and B. Harald Bluetooth.
+
+### 131 brown-liberty | The Statue of Liberty Used to Be Brown 🗽 | Lady Liberty was brown | playful | 142
+caption: And the government tried to paint her. Which color do you like better?
+tags: #historytok #newyork #statueofliberty #didyouknow #furrytok
+src: Wikipedia, "Statue of Liberty"; National Park Service
+cast: bar=lion.suit.brown pul=badger.suit.navy.glasses kid=hamster.sweater.red lady=poodle.suit.purple gen=walrus.mil.navy.officer ny=raccoon.sweater.orange
+- harbor | . | back=libertyfade shots=p | S: WAIT... WHAT? | When the Statue of Liberty was new, she wasn't green. She was brown, and shiny, like a penny.
+- harbor | bar:happy:point | back=liberty shots=wcw | T: MADE OF COPPER | That's because she's made of copper. And the copper is super thin. Less than an eighth of an inch.
+- harbor | ny:shock:down | back=ship shots=wcw | T: 214 BOXES | She was a gift from France. In 1885 she came across the ocean in two hundred and fourteen wooden boxes.
+- office | pul:determined:point kid:happy:hold:coin | shots=wcx | T: SHE HAD NOWHERE TO STAND | But America hadn't finished paying for the base. So a newspaper owner, Joseph Pulitzer, asked regular people to help. And he printed every single name.
+- street | kid:happy:cheer lady:happy:hold:coin | fx=confetti shots=wcx | T: 120,000 PEOPLE GAVE | About a hundred and twenty thousand people sent money. Most gave less than a dollar.
+- harbor | . | back=libertyfade shots=pp | T: THEN SHE TURNED GREEN | She opened in 1886. But rain and salty air slowly change copper. Shortly after 1900, green spots started to spread. By 1906, she was green all over.
+- office | gen:determined:hold:brush | shots=wcw | T: $62,800 TO FIX IT | The government thought she was rotting. So Congress set aside money to repair her, and paint her.
+- street | ny:angry:fist lady:angry:point | fx=papers shots=wcx | B: DON'T YOU DARE! | And people were mad. They liked her green. Then the Army's engineers checked, and found out that the green layer actually protects her.
+- gold | kid:laugh:cheer | back=liberty2 fx=motes shots=wcw lower=150 | Q: Brown or green? | So they only painted the inside. And she's been green ever since.
+
+### 132 eiffel-temporary | Paris Was Going to Tear Down the Eiffel Tower 🗼 | They hated the Eiffel Tower | playful | 128
+caption: Famous artists called it useless and monstrous. A radio antenna saved it. Pretty or ugly?
+tags: #historytok #paris #eiffeltower #didyouknow #furrytok
+src: Wikipedia, "Eiffel Tower"; official site of the Eiffel Tower
+cast: eif=goat.suit.brown.tophat art=poodle.suit.purple art2=fox.suit.green.glasses mau=badger.suit.black wai=rabbit.suit.black off=boar.suit.navy.glasses rad=mouse.mil.blue.headset ger=wolf.mil.grey.officer
+- street | off:angry:point eif:shock:cover | back=eiffel shots=pwx | S: TIMBER? | Paris was going to tear down the Eiffel Tower. It was never supposed to stay.
+- office | eif:happy:hold:blueprint | shots=wcw | T: 1889 | It was built for a world's fair in 1889. Gustave Eiffel got to keep it for twenty years. After that, the city could take it apart.
+- street | art:angry:fist art2:angry:point | back=eiffel shots=wcx | B: USELESS AND MONSTROUS! | And a lot of people couldn't wait. Before it was even finished, famous artists and writers signed a letter, calling it useless and monstrous.
+- store | mau:angry:hold:mug wai:worried:shrug | shots=wcx | T: THE BEST SEAT IN PARIS | The story goes that one writer who hated it had lunch in the tower's restaurant all the time. It was the only place in Paris where he couldn't see it.
+- night | eif:worried:cover | shots=wcw | T: 1909: TIME'S UP | So Eiffel needed a reason to keep it. And he was smart. He let people use it for science experiments.
+- radar | rad:happy:point eif:laugh:cheer | shots=wcx | T: A GIANT ANTENNA | Then radio was invented. And what do you need for radio? Something really, really tall. The army decided it was too useful to knock down.
+- radar | rad:smug:point ger:angry:shrug | fx=static shots=wcx | T: 1914: IT WENT TO WAR | When World War One started, the tower was used to jam German radio messages.
+- street | off:smug:hold:scissors | back=eiffel shots=wcw | S: SNIP | And in 1940, when the Germans took Paris, the French cut the elevator cables. If they wanted to go up, they had to take the stairs.
+- gold | eif:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Pretty or ugly? | So the most famous building in France was saved because it made a good antenna.
+
+### 133 hedy-lamarr | A Movie Star Helped Invent Wi-Fi 🎬 | A movie star invented this | adventure | 134
+caption: The Navy told her to go sell war bonds instead. Did you know her name?
+tags: #historytok #womenshistory #hedylamarr #invention #furrytok
+src: Wikipedia, "Hedy Lamarr"; National Inventors Hall of Fame
+cast: hed=cat.suit.purple ant=fox.suit.brown adm=walrus.mil.navy.officer hus=boar.suit.black dir=raccoon.suit.green sci=otter.robe.white.glasses
+- stage | hed:smug:cheer | fx=confetti shots=wcw | S: ACTION! | She was one of the biggest movie stars in the world. And she helped invent the technology behind Bluetooth and early Wi-Fi.
+- night | hed:determined:down hus:angry:point | shots=wcx | T: VIENNA, 1930s | Hedy Lamarr was born in Austria. Her first husband sold weapons, and she sat through his business meetings, listening. In 1937 she left him, and went to Hollywood.
+- lab | hed:happy:hold:blueprint | shots=wcw | T: INVENTING FOR FUN | Between movies, she invented things. A better traffic light. A tablet that turned water into soda.
+- deep | . | back=torpedo shots=pp | T: WORLD WAR 2 | Then the war came. She'd heard that torpedoes could be steered by radio. But if the enemy found your signal, they could just block it.
+- home | hed:determined:point ant:happy:hold:quill | fx=notes shots=wcx | T: THE PIANO TRICK | So she teamed up with a composer named George Antheil. What if the signal kept jumping from one frequency to another, like a player piano hitting keys?
+- radar | hed:happy:cheer | shots=wcw | T: FREQUENCY HOPPING | If you both have the same song, you both know where to jump. Nobody else does. They got a patent in 1942.
+- office | adm:laugh:shrug hed:angry:down | shots=wcx | B: GO SELL WAR BONDS. | The Navy said no. They reportedly told her that she'd be more help selling war bonds.
+- lab | sci:happy:hold:phone | shots=wcw | T: 20 YEARS LATER | Similar technology only got used from the sixties on, after her patent ran out. Today, that jumping idea is in Bluetooth, and it was in early Wi-Fi.
+- gold | hed:smug:shrug | fx=motes shots=wcw lower=150 | Q: Did you know her name? | She finally got an award for it in 1997. In 2014, she was put in the Inventors Hall of Fame.
+
+### 134 shark-repellent | Before Cooking, Julia Child Worked on Shark Repellent 🦈 | Her first recipe: shark repellent | playful | 112
+caption: It smelled like a dead shark, and it worked about 60% of the time. Would you trust it?
+tags: #historytok #ww2history #sharks #juliachild #furrytok
+src: CIA.gov, "Julia Child and the OSS Recipe for Shark Repellent"
+cast: jul=greyhound.suit.blue boss=bear.mil.olive.officer sci=otter.robe.white.glasses sai=retriever.mil.white cap=badger.mil.navy.officer pau=fox.suit.brown
+- deep | . | back=sharks shots=pp | S: CHOMP? | Before she was a famous chef, Julia Child worked for a spy agency. And one of its projects was shark repellent.
+- office | jul:determined:hold:paper boss:shock:down | shots=wcx | T: TOO TALL FOR THE ARMY | When World War Two started, she wanted to join the military. She was six foot two, and they said she was too tall. So she went to the OSS, which later became the CIA.
+- office | jul:happy:hold:letter | fx=papers shots=wcw | T: FIRST, FILING | She started out typing names on little cards. Then she got moved to the team in charge of rescuing people at sea.
+- sea | sai:worried:cover | back=sharks shots=wcw | T: THE SHARK PROBLEM | Sailors and pilots were scared of ending up in the water with sharks. And sharks kept bumping into underwater bombs, and setting them off too early.
+- lab | sci:gag:cover jul:happy:hold:glass | shots=wcxw | T: OVER 100 INGREDIENTS | So the team tested more than a hundred things. Poisons, acids, and rotten shark meat.
+- kitchen | jul:laugh:hold:mug sci:determined:point | shots=wcx | T: THE WINNING RECIPE | The winner was a copper salt mixed with black dye, pressed into a little cake. It smelled like a dead shark.
+- deep | . | back=sharks shots=p | T: ABOUT 60% | In tests, it stopped bites more than sixty percent of the time.
+- harbor | cap:worried:shrug sai:happy:hold:gift | shots=wcx | T: SHARK CHASER | Not everybody believed in it. But the Navy handed it out until the 1970s.
+- gold | jul:laugh:hold:bucket | fx=motes shots=wcw lower=150 | Q: Would you trust it? | Then she met a man named Paul at work, married him, and they moved to France. That's where she learned to cook.
+
+### 135 moldy-melon | A Moldy Melon Saved Millions of Lives 🍈 | A moldy melon saved millions | adventure | 122
+caption: From a fruit market in Peoria, Illinois. Next time, check the fridge. What's growing in yours?
+tags: #historytok #science #penicillin #ww2history #furrytok
+src: Wikipedia, "History of penicillin"; USDA ARS, "The Enduring Mystery of Moldy Mary"; Smithsonian Magazine
+cast: fle=goat.robe.white.glasses flo=badger.robe.white hea=otter.robe.white.glasses pol=retriever.mil.navy.officer mar=rabbit.suit.green lab=mouse.robe.white doc=cat.mil.olive
+map4: -89.5,40.5,8; Peoria,-89.59,40.69,1; Chicago,-87.63,41.88,0; Illinois,-89.2,39.3,2
+- lab | mar:happy:point | back=melon shots=pwc | S: EWW | A moldy cantaloupe from a market in Illinois helped save millions of lives.
+- lab | fle:shock:hold:glass | shots=wcw | T: LONDON, 1928 | It starts with a mess. A scientist named Alexander Fleming found mold growing in one of his lab dishes. And around the mold, all the germs were gone.
+- lab | fle:worried:shrug | shots=wcw | T: PENICILLIN | He called it penicillin. But he couldn't make enough of it to use.
+- study | pol:sad:down flo:worried:down | shots=wcx | T: 1941: THEY RAN OUT | In 1941, doctors in England tried it on a policeman with a terrible infection. He started getting better. Then they ran out, and he died.
+- map | . | . | T: SO THEY WENT TO PEORIA | So the scientists took it to America, to a government farm lab in Peoria. They had to find a mold that made a lot more.
+- store | mar:determined:point | shots=wcw | T: THE GREAT MOLD HUNT | They tested mold from all over the world. And one of the best ones came from a rotten cantaloupe, at a fruit market right there in town.
+- lab | lab:happy:cheer hea:shock:hold:glass | back=melon shots=wcx | T: JACKPOT | It made far more penicillin than Fleming's mold. Then scientists improved it, over and over again.
+- night | doc:determined:hold:glass | shots=wcw | T: IN TIME FOR THE WAR | By the end of World War Two, there was enough to treat wounded soldiers. Before that, a tiny cut could kill you.
+- gold | mar:laugh:shrug | fx=motes shots=wcw lower=150 | Q: What's growing in your fridge? | And a lot of penicillin today still traces back to that one melon. But please, don't eat yours.

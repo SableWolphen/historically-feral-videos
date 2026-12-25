@@ -6,7 +6,7 @@ CAST = {'cop': ('husky', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'office
  'jud': ('walrus', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'suit', 'trim': '#d03a44'}),
  'thi': ('raccoon', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'sweater', 'trim': '#d03a44'}),
  'thi2': ('fox', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'sweater', 'trim': '#fff0d8'})}
-MAPS = {1: (-72.0, 46.8, 9.0, [('Quebec City', -71.21, 46.81, 0), ('Montreal', -73.57, 45.5, 0), ('Saint-Louis-de-Blandford', -72.0, 46.25, 1)], None)}
+MAPS = {2: (-72.0, 46.8, 9.0, [('Quebec City', -71.21, 46.81, 0), ('Montreal', -73.57, 45.5, 0), ('Saint-Louis-de-Blandford', -72.0, 46.25, 1)], None)}
 ROWS = [
     {'bg': 'store', 'chars': ['thi:smug:point'], 'back': ['barrels'], 'shots': 'pwc'},
     {'bg': 'study', 'chars': ['ins:happy:point'], 'shots': 'wcw'},

@@ -7,7 +7,7 @@ cast: den=weasel.suit.brown.glasses fdr=lion.suit.navy gen=bear.mil.olive.office
 - cavern | den:shock:point | fx=bats shots=wcw | T: LYTLE ADAMS, DENTIST | It was a dentist's idea. Lytle Adams had been on a trip to Carlsbad Caverns, and he'd watched the bats there.
 - office | fdr:smug:hold:letter | shots=wcw | B: THIS MAN IS NOT A NUT. | After Pearl Harbor, he wrote to the White House. And President Roosevelt passed it on, with a note saying, this man is not a nut.
 - lab | sci:determined:hold:blueprint den:happy:point | back=bomb shots=pwxc | T: 1,040 BATS EACH | The plan was a metal case holding over a thousand sleeping bats, each one carrying a tiny fire bomb.
-- dawn2 | . | fx=bats shots=pp | T: DROPPED AT DAWN | It would drop at sunrise and open up in the air. The bats would fly off and hide in roofs all over the city. Then the timers would go off.
+- sunset | . | fx=bats shots=pp | T: DROPPED AT DAWN | It would drop at sunrise and open up in the air. The bats would fly off and hide in roofs all over the city. Then the timers would go off.
 - night | sol:shock:cheer gen:shock:cover | fx=bats shots=wcx | T: OOPS. MAY 1943 | Then in a test in New Mexico, some armed bats got out. They went and hid under a fuel tank.
 - night | gen:angry:down sol:worried:shrug | fx=boom shots=wcx | S: BOOM | And they burned down part of their own base.
 - lab | sci:happy:hold:scroll | shots=wcw | T: IT KIND OF WORKED | And here's the crazy part. Tests said it worked. One report even said a load of bats could start way more fires than normal bombs.

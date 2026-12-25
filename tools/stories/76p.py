@@ -11,7 +11,7 @@ ROWS = [
     {'bg': 'cavern', 'chars': ['den:shock:point'], 'fx': ['bats'], 'shots': 'wcw'},
     {'bg': 'office', 'chars': ['fdr:smug:hold:letter'], 'shots': 'wcw'},
     {'bg': 'lab', 'chars': ['sci:determined:hold:blueprint', 'den:happy:point'], 'back': ['bomb'], 'shots': 'pwxc'},
-    {'bg': 'dawn2', 'fx': ['bats'], 'shots': 'pp'},
+    {'bg': 'sunset', 'fx': ['bats'], 'shots': 'pp'},
     {'bg': 'night', 'chars': ['sol:shock:cheer', 'gen:shock:cover'], 'fx': ['bats'], 'shots': 'wcx'},
     {'bg': 'night', 'chars': ['gen:angry:down', 'sol:worried:shrug'], 'fx': ['boom'], 'shots': 'wcx'},
     {'bg': 'lab', 'chars': ['sci:happy:hold:scroll'], 'shots': 'wcw'},

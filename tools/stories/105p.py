@@ -8,7 +8,6 @@ CAST = {'adm': ('walrus', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'trico
  'lady': ('rabbit', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'suit', 'trim': '#fff0e8'}),
  'sai': ('otter', {'coat': '#7a86a8', 'coatdk': '#2f2a5e', 'scarf': 'sweater', 'trim': '#d03a44'}),
  'sai2': ('weasel', {'coat': '#c8343c', 'coatdk': '#54103a', 'scarf': 'sweater', 'trim': '#f0c040'})}
-MAPS = {1: (18.0, 59.3, 7.0, [('Stockholm', 18.07, 59.33, 1), ('Sweden', 15.6, 60.2, 2)], None)}
 ROWS = [
     {'bg': 'harbor', 'chars': ['lady:shock:cover'], 'back': ['shipsink'], 'shots': 'pwc'},
     {'bg': 'throne', 'chars': ['kin:determined:point', 'bui:worried:hold:blueprint'], 'shots': 'wcx'},

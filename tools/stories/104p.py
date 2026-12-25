@@ -6,7 +6,7 @@ CAST = {'fis': ('bear', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'scarf': 'sweat
  'pil': ('husky', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'}),
  'poon': ('otter', {'coat': '#3f62b0', 'coatdk': '#141c58', 'scarf': 'sweater', 'trim': '#f0b43c'}),
  'sub': ('wolf', {'coat': '#7a86a8', 'coatdk': '#2f2a5e', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'})}
-MAPS = {1: (-36.0, 4.0, 40.0, [('Benlomond sinks', -38.75, 0.5, 0), ('Rescue', -47.4, -0.4, 1), ('Brazil', -49.0, -7.0, 2), ('Africa', -9.0, 9.0, 2)], None)}
+MAPS = {2: (-36.0, 4.0, 40.0, [('Benlomond sinks', -38.75, 0.5, 0), ('Rescue', -47.4, -0.4, 1), ('Brazil', -49.0, -7.0, 2), ('Africa', -9.0, 9.0, 2)], None)}
 ROWS = [
     {'bg': 'sea', 'back': ['raftman'], 'shots': 'pp'},
     {'bg': 'storm', 'chars': ['poon:shock:cheer'], 'fx': ['flood'], 'shots': 'wcw'},

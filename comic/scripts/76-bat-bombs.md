@@ -14,7 +14,7 @@
 | 2 | Scene: cavern. Tag: **LYTLE ADAMS, DENTIST**. | "It was a dentist's idea. Lytle Adams had been on a trip to Carlsbad Caverns, and he'd watched the bats there." |
 | 3 | Scene: office. Speech bubble: **"THIS MAN IS NOT A NUT."**. | "After Pearl Harbor, he wrote to the White House. And President Roosevelt passed it on, with a note saying, this man is not a nut." |
 | 4 | Scene: lab. Tag: **1,040 BATS EACH**. | "The plan was a metal case holding over a thousand sleeping bats, each one carrying a tiny fire bomb." |
-| 5 | Scene: dawn2. Tag: **DROPPED AT DAWN**. | "It would drop at sunrise and open up in the air. The bats would fly off and hide in roofs all over the city. Then the timers would go off." |
+| 5 | Scene: sunset. Tag: **DROPPED AT DAWN**. | "It would drop at sunrise and open up in the air. The bats would fly off and hide in roofs all over the city. Then the timers would go off." |
 | 6 | Scene: night. Tag: **OOPS. MAY 1943**. | "Then in a test in New Mexico, some armed bats got out. They went and hid under a fuel tank." |
 | 7 | Scene: night. SFX: **BOOM**. | "And they burned down part of their own base." |
 | 8 | Scene: lab. Tag: **IT KIND OF WORKED**. | "And here's the crazy part. Tests said it worked. One report even said a load of bats could start way more fires than normal bombs." |

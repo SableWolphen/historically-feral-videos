@@ -149,7 +149,7 @@ map1: -91.8,30.4,5.5; Lake Peigneur,-91.98,29.98,1; New Orleans,-90.07,29.95,0; 
 - sea | dri:worried:point | shots=wcw | T: THE DRILL IS STUCK | A crew was drilling for oil when their drill got stuck. A couple of hours later, their whole platform started to lean.
 - cavern | min:shock:cover min2:worried:down | fx=flood shots=wxcw | T: THERE'S A MINE UNDER IT | Because right under the lake was a giant salt mine, with fifty five people working in it. And the drill had gone right through.
 - sea | . | fx=vortex shots=pp | T: A GIANT WHIRLPOOL | The water rushed in and dissolved the salt, so the hole got bigger and bigger. The lake turned into a whirlpool.
-- storm | dri:shock:cheer fis:shock:cover | fx=vortex shots=wx | T: 11 BARGES, GONE | It swallowed the platform, eleven barges, a tugboat, trees, and sixty five acres of land.
+- storm | dri:shock:cheer fis:shock:cover | back=vortex fx=rain shots=wx | T: 11 BARGES, GONE | It swallowed the platform, eleven barges, a tugboat, trees, and sixty five acres of land.
 - sea | fis:shock:point | shots=wcw | T: A 164 FOOT WATERFALL | It pulled so hard that a canal started flowing backwards, bringing in water from the Gulf. For a few days, Louisiana had a waterfall a hundred and sixty four feet tall.
 - sunset | min:happy:cheer min2:laugh:cheer | shots=wcx | T: ALL 55 GOT OUT | And here's the amazing part. All fifty five miners got out. So did the drilling crew, and a fisherman out on the lake.
 - gold | ins:worried:shrug | fx=motes shots=wcw lower=150 | Q: What would you do? | Investigators could never say for sure whose fault it was. Days later, nine of the barges popped back up. The lake is about two hundred feet deep now.

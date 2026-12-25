@@ -13,7 +13,7 @@ ROWS = [
     {'bg': 'sea', 'chars': ['dri:worried:point'], 'shots': 'wcw'},
     {'bg': 'cavern', 'chars': ['min:shock:cover', 'min2:worried:down'], 'fx': ['flood'], 'shots': 'wxcw'},
     {'bg': 'sea', 'fx': ['vortex'], 'shots': 'pp'},
-    {'bg': 'storm', 'chars': ['dri:shock:cheer', 'fis:shock:cover'], 'fx': ['vortex'], 'shots': 'wx'},
+    {'bg': 'storm', 'chars': ['dri:shock:cheer', 'fis:shock:cover'], 'back': ['vortex'], 'fx': ['rain'], 'shots': 'wx'},
     {'bg': 'sea', 'chars': ['fis:shock:point'], 'shots': 'wcw'},
     {'bg': 'sunset', 'chars': ['min:happy:cheer', 'min2:laugh:cheer'], 'shots': 'wcx'},
     {'bg': 'gold', 'chars': ['ins:worried:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},

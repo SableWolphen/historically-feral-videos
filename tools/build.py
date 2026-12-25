@@ -32,6 +32,7 @@ def build(path):
                 rt = next((q for q in p[1:] if q.startswith('route')), None); maps[int(k[3:])] = (*a, lab, [tuple(float(z) for z in w.split(',')) for w in rt[6:].split()] if rt else None)
             else: k, v = ln.split(':', 1); M[k] = v.strip()
         assert len(rows) >= 7, num
+        at = [i for i, (r, _, _) in enumerate(rows) if r['bg'] == 'map']; assert len(at) <= len(maps), (num, at, list(maps)); maps = dict(zip(at, [maps[k] for k in sorted(maps)]))   # maps go with the map scenes, in order
         md = [f'# {num} · {h[1]}', '', f'- **Video file:** comic/painted/{num}-{slug}.mp4', f'- **Title:** {h[1]}', f'- **Hook:** {h[2]}', f"- **Caption:** {M['caption']}", f"- **Hashtags:** {M['tags']}", f"- **Tone:** {h[3]}", f"- **Checked against:** {M['src']}", '', '| Time | On screen | Narrator |', '|---|---|---|']
         for i, (r, w, nar) in enumerate(rows):
             see = f"Scene: {r['bg']}."
