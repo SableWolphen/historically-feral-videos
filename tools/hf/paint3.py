@@ -268,17 +268,18 @@ def particles(ctx, kind, t):
             an = math.pi * (1.12 + .76 * r.random()); d_ = r.uniform(80, 980) * u; c, dk = (('#ffe27a', '#d86a2c'), ('#ff9a4a', '#a82c3c'), ('#e8c890', '#8a5a6a'), ('#a89ab8', '#4a3a68'))[i % 4]; puff(ctx, 540 + math.cos(an) * d_ * .75, 1180 + math.sin(an) * d_ + max(0, t - .5) * 60, r.uniform(70, 170) * (.4 + .8 * u), c, dk, a)
         chunks(ctx, t, True)
     elif kind == 'chunks': chunks(ctx, t, False)
+    elif kind == 'rocks': chunks(ctx, t, False, 2)
     elif kind in ('chair', 'balloons'):
         x = 540 + math.sin(t * .8) * 24; y = (960 - t * 16) if kind == 'chair' else 900; place(ctx, 'chair', x, y, 1.25)
         ctx.save(); ctx.rectangle(0, 0, W, y + 330); ctx.clip(); ctx.translate(x + 2, y + 260); ctx.scale(.36, .36); PT.character(ctx, 'raccoon', dict(coat='#3f8a64', coatdk='#123040', trim='#fff0d8', scarf='sweater'), 'shock' if t < 2 else 'laugh', 'cheer', None, t, 'day', 1, 3); ctx.restore()
     else: _p4(ctx, kind, t)
-def chunks(ctx, t, up):
+def chunks(ctx, t, up, k0=0):
     r = random.Random(7)
     for i in range(26):
         x = r.uniform(40, W - 40); q = r.uniform(24, 64); v = r.uniform(500, 1000)
         if up: x = 540 + (x - 540) * min(1.4, t * .9); y = 1180 - r.uniform(900, 1900) * t + 700 * t * t
         else: y = (r.uniform(-H, 0) + t * v) % (H + 400) - 200
-        ctx.save(); ctx.translate(x, y); ctx.rotate(t * r.uniform(-4, 4) + i); ctx.scale(q / 60, q / 60); ctx.set_source_surface(sprite('chunk%d' % (i % 2), 180, 180, lambda c, i=i: (c.translate(90, 90), shape(c, fur([(-62, -20), (-20, -56), (44, -44), (64, 14), (20, 54), (-44, 44)]), ('#6a7a9c', '#e8a0a8')[i % 2], [(ell(-24, 28, 44, 30), ('#241c50', '#8a3a60')[i % 2], .7, 14), (ell(20, -26, 26, 14), '#ffffff', .6, 8)], 7))), -90, -90); ctx.paint(); ctx.restore()
+        ctx.save(); ctx.translate(x, y); ctx.rotate(t * r.uniform(-4, 4) + i); ctx.scale(q / 60, q / 60); ctx.set_source_surface(sprite('chunk%d' % (k0 + i % 2), 180, 180, lambda c, i=k0 + i % 2: (c.translate(90, 90), shape(c, fur([(-62, -20), (-20, -56), (44, -44), (64, 14), (20, 54), (-44, 44)]), ('#6a7a9c', '#e8a0a8', '#8a92a8', '#a89a8c')[i], [(ell(-24, 28, 44, 30), ('#241c50', '#8a3a60', '#241c50', '#3a2448')[i], .7, 14), (ell(20, -26, 26, 14), '#ffffff', .6, 8)], 7))), -90, -90); ctx.paint(); ctx.restore()
 PT.particles = particles
 _heldp = PT.held
 def held(ctx, what):

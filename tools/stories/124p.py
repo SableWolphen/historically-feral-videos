@@ -15,7 +15,7 @@ ROWS = [
     {'bg': 'harbor', 'chars': ['mar:smug:point'], 'back': ['galley'], 'shots': 'wcw'},
     {'bg': 'study', 'chars': ['arc:determined:hold:blueprint'], 'shots': 'wcw'},
     {'bg': 'sea', 'chars': ['sai:shock:cheer', 'sai2:shock:cover'], 'back': ['claw'], 'shots': 'pwx'},
-    {'bg': 'storm', 'chars': ['sai2:shock:cheer'], 'fx': ['chunks'], 'shots': 'wcw'},
+    {'bg': 'storm', 'chars': ['sai2:shock:cheer'], 'fx': ['rocks'], 'shots': 'wcw'},
     {'bg': 'harbor', 'chars': ['mar:angry:fist'], 'shots': 'wcw'},
     {'bg': 'sunset', 'chars': ['arc:neutral:down', 'sol:angry:down'], 'shots': 'wcx'},
     {'bg': 'gold', 'chars': ['eng:worried:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},

@@ -57,7 +57,7 @@ map1: 14.5,38.5,11; Syracuse,15.29,37.07,1; Rome,12.5,41.9,0; Sicily,13.9,37.65,
 - harbor | mar:smug:point | back=galley shots=wcw | T: 60 WARSHIPS | They showed up with sixty warships. They figured it would be over in a few days.
 - study | arc:determined:hold:blueprint | shots=wcw | T: ARCHIMEDES | But Syracuse had Archimedes. One of the smartest people who ever lived. He was old by then, and he'd been building machines to defend the city.
 - sea | sai:shock:cheer sai2:shock:cover | back=claw shots=pwx | T: THE CLAW | When a ship got close, a huge arm swung out over the wall. It grabbed the front of the ship, lifted it up, and dropped it.
-- storm | sai2:shock:cheer | fx=chunks shots=wcw | S: SPLASH | Other machines threw giant rocks. The Romans had never seen anything like it. Their whole attack fell apart.
+- storm | sai2:shock:cheer | fx=rocks shots=wcw | S: SPLASH | Other machines threw giant rocks. The Romans had never seen anything like it. Their whole attack fell apart.
 - harbor | mar:angry:fist | shots=wcw | B: WE'LL JUST WAIT. | So the general gave up on attacking. He surrounded the city, and waited them out.
 - sunset | arc:neutral:down sol:angry:down | shots=wcx | T: 212 BC | It took more than a year. When the city finally fell, a soldier killed Archimedes. The general had given orders to keep him alive.
 - gold | eng:worried:shrug | fx=motes shots=wcw lower=150 | Q: Do you think it was real? | Nobody knows exactly how the claw worked. But in 2005, engineers built one, and it really did tip over a ship.
