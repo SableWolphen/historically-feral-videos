@@ -1,0 +1,236 @@
+### 106 carrington | A Solar Storm Set the Telegraphs Sparking ☀️ | The sun broke the internet of 1859 | adventure | 112
+caption: The sky glowed so bright that people got up and made breakfast. What would you do with no internet?
+tags: #historytok #space #solarstorm #science #furrytok
+src: Wikipedia, "Carrington Event"; Lloyd's of London and AER, 2013
+cast: car=goat.suit.brown.glasses ope=fox.suit.green ope2=raccoon.suit.blue min=bear.sweater.orange min2=badger.sweater.green sci=otter.robe.white.glasses
+- aurora | ope:shock:cheer | fx=sparks shots=wcw | S: ZZZAP | In 1859, a storm from the sun hit Earth so hard that telegraph machines threw sparks.
+- study | car:shock:point | shots=wcw | T: SEPTEMBER 1, 1859 | It started with an astronomer in England, Richard Carrington. He was drawing sunspots when he saw a sudden, blinding white flash on the sun.
+- orbit | . | fx=embers shots=p | T: 17.6 HOURS LATER | He'd just seen a solar flare. And about eighteen hours later, the blast reached us.
+- aurora | min:happy:cheer min2:worried:shrug | shots=wcx | B: GOOD MORNING! | The night sky lit up red and green. In the Rocky Mountains it got so bright that gold miners thought it was morning, and started making breakfast.
+- beach | . | . | T: SEEN NEAR THE EQUATOR | People saw the northern lights in Cuba, in Hawaii, and even in Colombia, close to the equator.
+- office | ope:shock:cover ope2:shock:cheer | fx=sparks shots=wcxw | T: THE TELEGRAPH WENT CRAZY | Telegraphs were the internet back then, and lines failed all over the world. Some operators got shocked by their own machines.
+- office | ope:smug:point ope2:grin:cheer | fx=sparks shots=wcx | T: UNPLUGGED, AND STILL WORKING | Then two operators, in Boston and Portland, tried something wild. They disconnected their batteries. And for about two hours, they sent messages using only the power from the storm.
+- radar | sci:worried:point | shots=wcw | T: JULY 2012: A NEAR MISS | It could happen again. In 2012, a storm that big crossed Earth's path. It missed us by about nine days.
+- gold | sci:worried:shrug | fx=motes shots=wcw lower=150 | Q: What would you do offline? | Today it could knock out power and satellites, and do more than two trillion dollars of damage in the US alone.
+
+### 107 tunguska | Something Exploded Over Siberia in 1908 ☄️ | It flattened a forest | adventure | 142
+caption: No crater. Just millions of trees, all lying flat. What do you think it was?
+tags: #historytok #mystery #space #science #furrytok
+src: Wikipedia, "Tunguska event"; NASA
+cast: wit=bear.sweater.brown kul=wolf.suit.olive.glasses kul2=badger.sweater.green sco=lynx.suit.blue sci=otter.robe.white.glasses
+map1: 97,58,60; Tunguska,101.9,60.89,1; Moscow,37.6,55.75,0; Siberia,100,66.5,2
+- sunset | . | back=meteor shots=pp | S: KABOOM | In 1908, something exploded in the sky over Siberia, and flattened a whole forest.
+- map | . | . | T: JUNE 30, 1908. 7:14 AM | Luckily, it was in the middle of nowhere. Hardly anybody lived there.
+- cabin | wit:shock:cover | shots=wcw | T: 40 MILES AWAY | A man forty miles away said the sky split in two, and it was covered with fire. He felt so hot that he thought his shirt was burning. Then the blast threw him off his feet.
+- night | sco:shock:hold:newspaper | shots=wcw | T: NIGHTS THAT GLOWED | For days, the night sky glowed all over Europe and Asia. People said you could take pictures at midnight.
+- office | kul:determined:hold:blueprint | shots=wcw | T: NOBODY WENT TO LOOK | It took nineteen years for a scientist to finally reach it. In 1927, Leonid Kulik went looking for a giant crater.
+- sunset | kul:shock:down kul2:shock:cover | back=fallentrees shots=pwcx | T: 830 SQUARE MILES | There wasn't one. Instead he found trees lying flat, in every direction, for eight hundred and thirty square miles.
+- sunset | kul2:worried:point | back=fallentrees shots=wcw | B: WHY ARE THESE STANDING? | And the strangest part? Right in the center, the trees were still standing. Burned, with no branches, like telephone poles.
+- lab | sci:determined:point | shots=wcw | T: IT NEVER LANDED | Scientists think it was a space rock, about as wide as half a football field. It never hit the ground. It blew up in the air, and the blast came straight down.
+- gold | sci:worried:shrug | fx=motes shots=wcw lower=150 | Q: What do you think it was? | That's why June thirtieth is now Asteroid Day. If it had hit a city, the city would be gone.
+
+### 108 baarle | This Town Is in Two Countries at Once 🇧🇪🇳🇱 | One house, two countries | playful | 134
+caption: The border goes through living rooms, shops, and one front door. Which side would you sleep on?
+tags: #historytok #geography #didyouknow #weirdhistory #furrytok
+src: Wikipedia, "Baarle-Nassau" and "Baarle-Hertog"
+cast: bel=fox.suit.yellow dut=rabbit.suit.orange lor=lion.mil.purple duk=boar.mil.red.crown lady=retriever.sweater.pink off=goat.suit.navy.glasses
+map1: 4.8,51.5,4.5; Baarle,4.93,51.44,1; Antwerp,4.4,51.22,0; Rotterdam,4.48,51.92,0; The Netherlands,5.6,51.95,2; Belgium,5.0,50.95,2
+- sunny | bel:happy:cheer dut:happy:cheer | back=halfhouse shots=pwx | S: HOP | There's a town in Europe where the border goes right through people's houses. You can walk into another country in your own kitchen.
+- map | . | . | T: BAARLE | It's called Baarle. It's in the Netherlands. Except for the parts that are in Belgium.
+- village | bel:smug:shrug dut:worried:shrug | shots=wcx | T: 22 BITS OF BELGIUM | There are twenty two little pieces of Belgium scattered around in it. And inside some of those, there are little pieces of the Netherlands.
+- throne | lor:determined:hold:scroll duk:smug:hold:scroll | fx=papers shots=wcxw | T: BLAME THE MIDDLE AGES | It goes back to the Middle Ages. A lord and a duke kept trading, selling, and splitting up land. And they were really picky about it.
+- office | off:tired:cover | fx=papers shots=wcw | T: 1843 | In 1843, the two countries tried to clean up their border. When they got to Baarle, they mostly just left it like it was.
+- street | dut:happy:point | shots=wcw | T: LOOK DOWN | So today the border is marked on the streets. And every house has a number with a flag, so you know where you are.
+- sunny | lady:laugh:point | back=halfhouse shots=pwc | T: 1 DOOR, 2 ADDRESSES | One house has the border going right through its front door. So it has two house numbers, one for each country.
+- village | bel:laugh:hold:mug dut:laugh:hold:mug | fx=confetti shots=wcx | T: PEOPLE LOVE IT | You'd think it would be a nightmare. But now it's what the town is famous for.
+- gold | lady:happy:shrug | fx=motes shots=wcw lower=150 | Q: Which side would you sleep on? | Two mayors, two police forces, and one very confusing town.
+
+### 109 bir-tawil | The Land No Country Wants 🏜️ | The land nobody wants | playful | 142
+caption: 795 square miles, totally unclaimed. Would you plant a flag?
+tags: #historytok #geography #didyouknow #egypt #furrytok
+src: Wikipedia, "Bir Tawil"
+cast: egy=greyhound.suit.red.glasses sud=lynx.suit.green bri=walrus.suit.navy.tophat tra=raccoon.sweater.orange kin=hamster.robe.purple.crown
+map1: 34,22.5,14; Bir Tawil,33.74,21.87,1; Egypt,31,25.5,2; Sudan,31.5,18.6,2; Red Sea,38,21.5,2
+- desert | egy:angry:shrug sud:angry:shrug | shots=wcx | B: YOU TAKE IT. | Countries fight wars over land. But there's one piece that two countries keep trying to give to each other.
+- map | . | . | T: BIR TAWIL | It's called Bir Tawil. It's a patch of desert between Egypt and Sudan, almost eight hundred square miles.
+- study | bri:smug:hold:pen | shots=wcw | T: 1899: A STRAIGHT LINE | It all started with the British, who ran the area back then. In 1899, they drew the border as a straight line on a map.
+- desert | bri:worried:hold:scroll | shots=wcw | T: 1902: A WIGGLY LINE | Then they noticed that people actually lived there, and their grazing land crossed the line. So in 1902, they drew a second, wiggly line.
+- harbor | egy:determined:point sud:determined:point | shots=wcx | T: THE GOOD PART | Now, there's another piece of land next door, called Halaib. It's on the Red Sea, and it's ten times bigger. Both countries want that one.
+- office | egy:smug:hold:scroll | shots=wcw | T: EGYPT'S MAP | With the first line, Egypt gets Halaib. But then Bir Tawil belongs to Sudan.
+- office | sud:smug:hold:scroll | shots=wcw | T: SUDAN'S MAP | With the second line, Sudan gets Halaib. But then Bir Tawil belongs to Egypt.
+- desert | egy:angry:point sud:angry:point | shots=wcx | T: IT'S A TRAP | So if either one claims Bir Tawil, it's admitting that the other side's map is right. So they both say, not mine.
+- gold | kin:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you claim it? | People keep going there, or just going online, and naming themselves king. So far, no country has agreed.
+
+### 110 nellie-bly | She Raced Around the World in 72 Days 🌍 | Around the world in 72 days | adventure | 122
+caption: One dress, one bag, and a secret rival. Could you pack that light?
+tags: #historytok #womenshistory #travel #truestory #furrytok
+src: Wikipedia, "Around the World in Seventy-Two Days"; Library of Congress
+cast: nel=fox.suit.brown bos=boar.suit.black.glasses ver=badger.suit.navy riv=poodle.suit.purple off=walrus.mil.navy.officer mon=monkey.sweater.red
+map5: 0,20,300; New York,-74,40.7,1; London,0,51.5,0; Singapore,103.8,1.35,0; Hong Kong,114.2,22.3,0; San Francisco,-122.4,37.8,0
+- harbor | nel:determined:cheer | back=ship shots=wcw | S: ALL ABOARD | In 1889, a reporter set out to go around the world faster than anybody ever had. By herself.
+- office | nel:determined:point bos:laugh:shrug | shots=wcx | T: NELLIE BLY | Her name was Nellie Bly. There was a hit book called Around the World in Eighty Days. She told her newspaper she could beat it.
+- office | bos:angry:point nel:angry:down | shots=wcx | B: SEND A MAN. | At first her boss said no. He said she'd need a man to protect her, and too many suitcases. She said, go ahead, and I'll beat him.
+- harbor | nel:smug:hold:gift | shots=wcw | T: ONE SMALL BAG | So on November fourteenth she left New Jersey, with one dress, one coat, and one small bag.
+- study | ver:happy:cheer nel:happy:down | shots=wcx | T: SHE MET JULES VERNE | In France, she stopped to meet the man who wrote the book.
+- map | . | . | T: SHIPS, TRAINS, AND A RICKSHAW | Then Italy, Egypt, Sri Lanka, Singapore. She bought a monkey in Singapore.
+- harbor | off:worried:point nel:shock:down | shots=wcx | T: SURPRISE: IT'S A RACE | In Hong Kong, somebody told her she was going to lose. Lose what? It turned out that a magazine had sent another woman, Elizabeth Bisland, racing the other way.
+- train | nel:determined:point mon:laugh:cheer | back=loco shots=wcxw | T: 2,577 MILES IN 69 HOURS | Then storms made her two days late to San Francisco. So her newspaper rented a special train, and it broke speed records getting her to Chicago.
+- gold | nel:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Could you pack that light? | She made it in seventy two days, six hours, and eleven minutes. She won by more than four days.
+
+### 111 niagara-barrel | She Went Over Niagara Falls in a Barrel. At 63. 🛢️ | She was 63. In a barrel. | playful | 134
+caption: She tested it on her cat first. (The cat was okay.) Would you do it for a million dollars?
+tags: #historytok #womenshistory #niagarafalls #weirdhistory #furrytok
+src: Wikipedia, "Annie Edson Taylor"; Niagara Falls Museum
+cast: ann=rabbit.suit.purple.glasses man=raccoon.suit.black.tophat cat=cat.sweater.grey fri=bear.sweater.green res=otter.sweater.orange
+- niagara | . | back=barrelfall shots=pp | S: AAAAAH | In 1901, a woman went over Niagara Falls in a wooden barrel. On her sixty third birthday.
+- school | ann:worried:down | shots=wcw | T: ANNIE EDSON TAYLOR | Annie Edson Taylor was a teacher, and she was running out of money. She figured that if she did something nobody had ever survived, she'd be rich and famous.
+- store | ann:determined:hold:blueprint fri:worried:shrug | shots=wcx | T: OAK, IRON, AND A MATTRESS | She had a special barrel made out of oak and iron, with a mattress inside.
+- niagara | cat:angry:down ann:worried:shrug | back=barrelfall shots=wcx | T: TEST PILOT: THE CAT | Two days before, she sent a cat over the falls in it. The cat lived. It had a cut on its head, and probably some opinions.
+- harbor | fri:determined:fist | back=barrelfloat shots=pwc | T: OCTOBER 24, 1901 | Then it was her turn. She got in with her lucky pillow. Her friends screwed the lid shut, and pumped in air with a bicycle pump.
+- niagara | . | back=barrelfall shots=pp | S: SPLASH | They let her go. She floated down the river, and dropped over the edge.
+- harbor | res:shock:point ann:gag:cover | back=barrelfloat shots=wcx | T: ALIVE | About twenty minutes later, they pulled the barrel out and opened it up. She was alive. She just had a small cut on her head.
+- curtain | man:smug:cover ann:shock:point | shots=wcx | T: THEN HE STOLE THE BARREL | But she never got rich. Her manager ran off with her barrel, and she spent a lot of her savings trying to find it.
+- gold | ann:angry:point | fx=motes shots=wcw lower=150 | Q: Would you do it? | She said she'd rather walk up to a loaded cannon than do it again.
+
+### 112 blondin | He Cooked an Omelet on a Tightrope Over Niagara 🍳 | He cooked on a tightrope | adventure | 136
+caption: Then he carried his manager across on his back. Would you have trusted him?
+tags: #historytok #circus #niagarafalls #truestory #furrytok
+src: Wikipedia, "Charles Blondin"; Smithsonian Magazine, "The Daredevil of Niagara Falls"
+cast: blo=squirrel.sweater.pink col=badger.suit.brown lady=poodle.suit.purple man=bear.suit.navy.tophat che=squirrel.sweater.pink
+map1: -78.5,43.3,6; Niagara Falls,-79.07,43.08,1; Toronto,-79.38,43.65,0; Buffalo,-78.88,42.89,0; New York,-76.4,42.9,2
+- niagara | . | back=ropewalk shots=pp | S: SIZZLE | In 1859, a man walked out on a rope near Niagara Falls, and stopped in the middle to cook an omelet.
+- map | . | . | T: CHARLES BLONDIN | He was a French circus performer, who went by the name Charles Blondin.
+- niagara | blo:smug:point | back=rope shots=pwc | T: 160 FEET UP | He stretched a rope across the river gorge. It was eleven hundred feet long, three inches thick, and a hundred and sixty feet above the water. No net.
+- street | lady:shock:cover man:shock:point | shots=wcx | T: JUNE 30, 1859 | Huge crowds came. A lot of them were sure he was going to fall.
+- niagara | . | back=ropewalk shots=pp | T: HE GOT BORED | He made it. Then he did it again, and it wasn't hard enough. So he did it blindfolded. Then in a sack. Then on stilts. Then pushing a wheelbarrow.
+- kitchen | che:happy:hold:sandwich | shots=wcw | T: LUNCH TIME | One time he carried out a little stove, sat down in the middle, and made himself an omelet.
+- office | blo:smug:point col:shock:cover | shots=wcx | B: GET ON MY BACK. | And then he asked his manager, Harry Colcord, to climb on his back.
+- niagara | . | back=ropecarry shots=ppp | T: DON'T LOOK DOWN | He told him, be a part of me. If I sway, sway with me. Don't try to balance yourself. And he carried him all the way across.
+- gold | blo:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you get on his back? | He was still doing it at seventy one years old. And he died at home, at seventy two.
+
+### 113 great-impostor | A Fake Doctor Did Real Surgery on a Warship 🩺 | The fake doctor who saved lives | adventure | 116
+caption: He was never a doctor. Or a monk. Or a professor. But he got the jobs. Hero or criminal?
+tags: #historytok #truestory #conman #koreanwar #furrytok
+src: Wikipedia, "Ferdinand Waldo Demara"; Legion Magazine
+cast: dem=tanuki.suit.brown mon=tanuki.robe.brown doc=tanuki.robe.white sol=retriever.mil.green cap=husky.mil.navy.officer mom=rabbit.suit.pink war=bear.mil.grey.officer
+- sub | doc:worried:hold:glass | shots=wcw | S: UH OH | In the Korean War, a Navy ship had a surgeon who saved lives. There was just one problem. He wasn't a doctor.
+- study | dem:smug:hold:letter | fx=papers shots=wcw | T: FERDINAND DEMARA | His name was Ferdinand Demara, and pretending was his whole life. He borrowed other people's names and papers, and just showed up for work.
+- cabin | mon:neutral:down | shots=wcw | T: MONK. PROFESSOR. DEPUTY. | He'd been a monk, a psychology professor, and a sheriff's deputy. All fake.
+- office | dem:smug:hold:letter cap:happy:down | shots=wcx | T: 1951 | In 1951, he joined the Canadian navy, using a real doctor's name. Joseph Cyr. They put him on a warship, and sent him to Korea.
+- sub | sol:tired:down doc:shock:down | shots=wxcw | B: DOCTOR, WE NEED YOU! | Then badly wounded men were brought on board. They needed surgery right away. And everybody looked at him.
+- study | doc:determined:hold:scroll | shots=wcw | T: HE READ A TEXTBOOK | The story goes that he ran to his cabin, speed read a medical textbook, came back, and operated. And his patients survived.
+- curtain | cap:happy:hold:newspaper | shots=wcw | T: TOO GOOD | The Navy was so proud that they put out the news. Which was a big mistake.
+- home | mom:shock:hold:newspaper cap:shock:down | shots=wcx | B: THAT'S NOT MY SON. | Because the real doctor's family saw it. The ship got a message that their hero was a fake. His captain couldn't believe it.
+- gold | dem:smug:shrug | fx=motes shots=wcw lower=150 | Q: Hero or criminal? | They sent him home, and never charged him. Later he worked in a Texas prison under a fake name, until a prisoner recognized him from a magazine.
+
+### 114 captain-kopenick | He Robbed a Town With Just a Costume 🎖️ | He robbed a town in a costume | playful | 122
+caption: A used uniform, ten confused soldiers, and 4,000 marks. Would you have followed his orders?
+tags: #historytok #weirdhistory #germany #heist #furrytok
+src: Wikipedia, "Wilhelm Voigt"
+cast: voi=weasel.mil.navy.officer old=weasel.suit.brown sol=husky.mil.blue.officer sol2=retriever.mil.blue.officer may=boar.suit.black.glasses kai=lion.mil.white.crown cop=bear.mil.green.officer
+map1: 11.8,52.3,9; Berlin,13.4,52.52,1; Hamburg,10,53.55,0; Germany,10.2,51.2,2
+- street | voi:determined:point sol:worried:down | shots=wcx | S: ATTENTION! | In 1906, a man robbed a town hall near Berlin. His only weapon was a used costume.
+- night | old:worried:down | shots=wcw | T: WILHELM VOIGT, SHOEMAKER | Wilhelm Voigt was an old shoemaker who'd spent a lot of his life in prison.
+- map | . | . | T: OCTOBER 16, 1906 | But he'd noticed something. In Germany back then, people did whatever a uniform told them to do.
+- store | old:smug:hold:cash | shots=wcw | T: SHOPPING TRIP | So he bought pieces of an army captain's uniform, from different second hand shops. He put it on, and he went outside.
+- street | voi:determined:point sol:shock:down sol2:worried:down | shots=wcxw | B: YOU THERE. FOLLOW ME. | He stopped some soldiers on the street, and just told them to come with him. And they did. He ended up with about ten of them.
+- train | voi:smug:down sol:neutral:down | back=loco shots=wcx | T: THEY TOOK THE TRAIN | They all took the train to a town called Köpenick, and marched into the town hall.
+- office | voi:angry:point may:shock:cheer | shots=wcxw | T: YOU'RE UNDER ARREST | He had the soldiers block the doors. He arrested the mayor. Then he took four thousand marks from the town's money, and even gave them a receipt.
+- street | old:smug:hold:cash cop:shock:point | shots=wcx | T: 10 DAYS OF FREEDOM | Then he told the soldiers to stay there, changed his clothes, and left. They caught him ten days later.
+- gold | old:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you have followed him? | He got four years in prison. But everybody thought it was so funny that the emperor let him out early. And he went on tour, as the Captain.
+
+### 115 princess-caraboo | A Fake Princess Fooled a Whole Town 👑 | The fake princess | playful | 150
+caption: Nobody could understand a word she said. Because she made it all up. Would you have believed her?
+tags: #historytok #weirdhistory #princess #england #furrytok
+src: Wikipedia, "Princess Caraboo"; Bristol Museums
+cast: car=cat.robe.purple mar=cat.suit.brown lady=poodle.suit.pink wor=boar.suit.navy.tophat sai=raccoon.mil.blue.tricorn doc=goat.suit.black.glasses nea=rabbit.suit.green.glasses
+map1: -2.8,51.5,4.5; Almondsbury,-2.57,51.55,1; London,-.12,51.5,0; England,-1.6,52.1,2
+- village | car:smug:cheer lady:shock:down | fx=confetti shots=wcx | S: OOOOH | In 1817, a princess from a faraway island showed up in a little English village. She fooled everybody for ten weeks.
+- map | . | . | T: APRIL 3, 1817 | A shoemaker found her wandering around. She had on strange clothes, and nobody could understand what she was saying.
+- home | car:worried:point wor:worried:shrug | shots=wcx | T: ONE CLUE | A rich couple took her in. She called herself Caraboo. When she saw a picture of a pineapple, she got excited, and said a word for it in another language.
+- harbor | sai:smug:point car:determined:cheer | shots=wcx | B: I SPEAK HER LANGUAGE. | Then a Portuguese sailor came along and said he could translate. He said she was a princess, from an island called Javasu.
+- storm | car:shock:cheer | fx=rain back=ship shots=wcw | T: KIDNAPPED BY PIRATES | And that pirates had kidnapped her, and she'd jumped off their ship and swum to shore.
+- throne | car:smug:hold:saber lady:happy:cheer doc:happy:down | shots=wcxw | T: CELEBRITY | People loved her. She fenced, she danced, she climbed trees. An expert even said she was the real thing.
+- office | nea:shock:hold:newspaper | shots=wcw | B: THAT'S MARY! | Then her picture got in the newspaper. And a woman who ran a boarding house said, wait. I know her.
+- village | mar:worried:shrug | shots=wcw | T: MARY WILLCOCKS | She was Mary Willcocks, a shoemaker's daughter from Devon. There was no island. She had invented the whole language.
+- gold | mar:laugh:shrug | fx=motes shots=wcw lower=150 | Q: Would you have believed her? | She wasn't really punished. They put her on a ship to America. Later she came back to England, and sold leeches to a hospital.
+
+### 116 tichborne | A Butcher Said He Was Her Long Lost Son ⚖️ | He said he was her dead son | adventure | 126
+caption: The body didn't match. The voice didn't match. She believed him anyway. Would you?
+tags: #historytok #truecrime #truestory #victorian #furrytok
+src: Wikipedia, "Tichborne case"
+cast: rog=greyhound.suit.navy mum=hare.suit.black but=walrus.suit.brown law=fox.suit.green.glasses bro=badger.suit.grey jud=goat.suit.black.glasses
+map1: 60,0,190; Lost at sea,-38,-20,0; Wagga Wagga,147.4,-35.1,1; Paris,2.35,48.86,0; Australia,134,-25,2; Africa,20,8,2
+- home | but:smug:cheer mum:shock:cover | shots=wcx | B: MOTHER! IT'S ME! | A rich woman's son was lost at sea. Eleven years later, a butcher in Australia said, that's me.
+- storm | rog:sad:down | back=ship fx=rain shots=wcw | T: 1854 | The son was Roger Tichborne. He'd get a title, and a fortune. But in 1854, his ship disappeared off the coast of Brazil.
+- study | mum:sad:hold:letter | shots=wcw | T: SHE NEVER GAVE UP | His mother refused to believe he was dead. So she put ads in newspapers around the world, asking if anybody had seen him.
+- map | . | . | T: WAGGA WAGGA, 1865 | And somebody answered. A broke butcher, from a small town in Australia.
+- street | rog:neutral:down but:grin:shrug | shots=wcxw | T: SPOT THE DIFFERENCE | Roger was skinny. The butcher ended up at almost three hundred pounds. And Roger grew up speaking French. The butcher couldn't speak any.
+- home | mum:happy:cheer bro:angry:point | shots=wcx | B: THAT IS NOT ROGER! | They met in Paris. And she looked at him and said, that's my son. The rest of the family was furious.
+- court | jud:tired:down law:determined:point | fx=papers shots=wcxw | T: 188 DAYS IN COURT | After she died, he went to court to get the fortune. He lost, and then he was put on trial for lying. That trial took a hundred and eighty eight days.
+- court | jud:angry:point but:shock:down | shots=wcx | T: 14 YEARS | They decided he was really Arthur Orton, a butcher's son from London. He got fourteen years, and served ten.
+- gold | but:worried:shrug | fx=motes shots=wcw lower=150 | Q: Would you have believed him? | He died poor in 1898. But the family let them put Roger's name on his coffin. And some people still wonder.
+
+### 117 otzi | Hikers Found a Body. It Was 5,000 Years Old. 🧊 | A 5,000 year old murder | adventure | 128
+caption: We know his last meal, his tattoos, and how he died. We just don't know who did it. Any theories?
+tags: #historytok #archaeology #mystery #truecrime #furrytok
+src: Wikipedia, "Ötzi"; South Tyrol Museum of Archaeology
+cast: hik=husky.sweater.blue hik2=rabbit.sweater.red cop=bear.mil.green.officer sci=otter.robe.white.glasses otz=lynx.robe.brown off=fox.suit.navy
+map1: 11.2,46.8,7; Found here,10.84,46.78,1; Innsbruck,11.4,47.27,0; Italy,11.6,45.4,2; Austria,13.3,47.5,2
+- alps | hik:shock:point hik2:shock:cover | shots=wcx | S: GASP | In 1991, two hikers found a frozen body in the Alps. It turned out to be a five thousand year old murder.
+- map | . | . | T: SEPTEMBER 19, 1991 | They were high up in the mountains, right by the border of Austria and Italy.
+- alps | cop:worried:down hik:worried:down | shots=wcx | T: A LOST CLIMBER? | At first everybody thought it was a modern climber who'd had an accident. Then they saw his axe. It was made of copper.
+- lab | sci:shock:point | shots=wcw | T: MEET ÖTZI | Scientists tested him. He died more than five thousand years ago. He was older than the pyramids of Egypt.
+- cabin | otz:neutral:down | fx=embers shots=wcw | T: 61 TATTOOS | So we know a lot about him. He was about forty five. He had sixty one tattoos, bad teeth, and sore knees. He was carrying a bow, arrows, and a pouch of tools.
+- alps | cop:determined:point off:determined:point | shots=wcx | T: ITALY, BY 101 YARDS | Then Italy and Austria both wanted him. So they measured. He was inside of Italy, by about a hundred yards.
+- lab | sci:shock:hold:scroll | shots=wcw | B: THERE'S AN ARROW IN HIM. | And ten years later, a scan found what everybody had missed. There was an arrowhead in his shoulder. Somebody had shot him from behind.
+- cabin | otz:worried:down | fx=embers shots=wcw | T: HIS LAST MEAL | About two hours before that, he'd eaten a big meal. Wild goat, deer, and wheat. So he probably didn't know anybody was after him.
+- gold | sci:worried:shrug | fx=motes shots=wcw lower=150 | Q: Who do you think did it? | It's the oldest cold case in the world. In every way.
+
+### 118 terracotta-army | Farmers Digging a Well Found 8,000 Soldiers 🗿 | They dug a well. Found an army. | adventure | 118
+caption: And the emperor's real tomb still hasn't been opened. Should they open it?
+tags: #historytok #china #archaeology #terracottaarmy #furrytok
+src: Wikipedia, "Terracotta Army"; National Geographic
+cast: far=bear.sweater.blue far2=tanuki.sweater.brown emp=tiger.robe.red.crown sci=otter.robe.white.glasses art=panda.robe.green arc=cat.suit.brown.glasses
+map1: 110,33.5,24; Xi'an,108.94,34.34,1; Beijing,116.4,39.9,0; China,105,30.2,2
+- cavern | . | back=soldiers fx=motes shots=pp | S: WHOA | In 1974, some farmers in China were digging a well. They found an army of eight thousand soldiers, made of clay.
+- map | . | . | T: MARCH 1974 | They were just looking for water, near the city of Xi'an.
+- sunny | far:shock:hold:shovel far2:shock:point | shots=wcx | S: CLUNK | One of them hit something hard. It was a piece of a clay figure. They had no idea what was under their feet.
+- throne | emp:determined:point | shots=wcw | T: CHINA'S FIRST EMPEROR | It all belonged to Qin Shi Huang, the first emperor of China. He died more than two thousand years ago, and he wanted an army to guard him after death.
+- cavern | arc:shock:down | back=soldiers shots=pwc | T: NO TWO ALIKE | So they made him one. Life sized soldiers, horses, and chariots. And no two faces are exactly the same.
+- kitchen | art:happy:hold:brush | shots=wcw | T: THEY WERE COLORFUL | They weren't always gray, either. They were painted red, blue, and green. But after they're dug up, the paint can start curling in fifteen seconds, and flake off in minutes.
+- cavern | sci:worried:point | back=soldiers shots=wcw | T: STILL DIGGING | So archaeologists have to go really slowly, and a lot of them are still underground today.
+- night | sci:worried:shrug arc:determined:point | shots=wcx | T: THE TOMB IS STILL SHUT | And the emperor's actual tomb? It's never been opened. An ancient writer said it has rivers of liquid mercury. And tests of the soil found a lot of mercury.
+- gold | arc:worried:shrug | fx=motes shots=wcw lower=150 | Q: Should they open it? | They're afraid of ruining whatever's inside. So for now, nobody knows.
+
+### 119 lascaux | Four Teenagers Found a 17,000 Year Old Secret 🐂 | Teens found a secret cave | adventure | 132
+caption: One dog, one hole in the ground, and 600 ancient paintings. Would you have gone in?
+tags: #historytok #archaeology #cave #truestory #furrytok
+src: Wikipedia, "Lascaux"; French Ministry of Culture, Lascaux
+cast: mar=fox.sweater.green jac=raccoon.sweater.blue sim=hamster.sweater.yellow tea=goat.suit.brown.glasses tou=bear.suit.navy sci=otter.robe.white.glasses anc=lynx.robe.brown
+map1: 2,46.3,14; Lascaux,1.17,45.05,1; Paris,2.35,48.86,0; France,3.4,47.2,2
+- cave | mar:shock:point | fx=motes shots=wcw | S: WHOA | In 1940, some teenagers climbed into a hole in the ground. They were the first people to see these paintings in thousands of years.
+- map | . | . | T: SEPTEMBER 12, 1940 | It was in the south of France, during World War Two.
+- sunny | mar:worried:point | shots=wcw | T: FOLLOW THE DOG | Marcel Ravidat was eighteen. His dog was sniffing around a hole, where a tree had fallen over. And it looked deep.
+- cavern | mar:determined:hold:lamp jac:worried:down sim:shock:down | shots=wcxw | T: ONE LAMP | So he went in with three friends, and a lamp. They slid down a long, dark tunnel. And then they held up the light.
+- cave | jac:laugh:cheer sim:happy:cheer | shots=wcx | T: 600 PAINTINGS | The walls were covered in animals. Horses, deer, and giant bulls. More than six hundred paintings.
+- cave | anc:happy:hold:brush | fx=embers shots=wcw | T: 17,000 YEARS OLD | People had made them at least seventeen thousand years ago. That's more than three times as old as the pyramids.
+- cave | tou:happy:point tea:happy:cheer | shots=wcx | T: 1,200 VISITORS A DAY | After the war it opened to tourists, and around twelve hundred people came every day. And that almost destroyed it.
+- cave | sci:worried:cover | shots=wcw | T: EVERYBODY OUT. 1963 | All that breathing, heat, and sweat was hurting the paintings. Things started growing on the walls. So in 1963, they closed it to the public for good.
+- gold | mar:happy:cheer | fx=motes shots=wcw lower=150 | Q: Would you have gone in? | They built an exact copy next door, so you can still see it. Not bad for four kids and a dog.
+
+### 120 mummys-curse | The Truth About King Tut's Curse 🪦 | King Tut's curse is fake | playful | 142
+caption: They opened the tomb, and then people started dying. Or did they? Would you go in?
+tags: #historytok #egypt #kingtut #mythbusting #furrytok
+src: Wikipedia, "Curse of the pharaohs"
+cast: how=badger.suit.brown.glasses car=greyhound.suit.grey.tophat rep=fox.suit.green con=walrus.suit.navy.glasses sci=otter.robe.white tut=lion.robe.yellow.crown
+map1: 31,27,11; Valley of the Kings,32.6,25.74,1; Cairo,31.24,30.04,0; Egypt,28.6,27.6,2
+- tomb | how:shock:hold:lamp | fx=motes shots=wcw | S: CREEEAK | They opened King Tut's tomb, and then people started dying. So is the curse real?
+- map | . | . | T: NOVEMBER 1922 | It was 1922. Howard Carter had been searching for years, and he finally found it.
+- tomb | how:shock:point car:happy:cheer | shots=wcxw | T: 3,000 YEARS OLD | A tomb full of gold, that almost nobody had touched in more than three thousand years. The man paying for it all was Lord Carnarvon.
+- home | car:tired:cover | shots=wcw | T: 4 MONTHS LATER, HE DIED | About four months later, Carnarvon was dead. He'd been bitten by a mosquito, and he cut the bite while shaving. It got infected.
+- curtain | rep:laugh:hold:newspaper con:shock:point | fx=papers shots=wcxw | B: IT'S THE CURSE! | Newspapers went crazy. The author of Sherlock Holmes said that evil spirits might've done it.
+- tomb | tut:angry:point | shots=wcw | T: THE WARNING THAT WASN'T | They said there was a curse carved on the wall. There wasn't. Nobody ever found one in that tomb.
+- lab | sci:determined:hold:scroll | shots=wcw | T: LET'S DO THE MATH | So somebody checked. Fifty eight people were there when the tomb and the coffin were opened. Within twelve years, eight had died. That's pretty normal.
+- study | how:smug:shrug | shots=wcw | T: HOWARD CARTER | And Howard Carter? The first one in? He lived another sixteen years.
+- gold | tut:smug:shrug | fx=motes shots=wcw lower=150 | Q: Would you go in? | So the curse was mostly a mosquito, and some very happy newspapers.
