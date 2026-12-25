@@ -8,7 +8,7 @@ import numpy as np
 import cairo
 import soundfile as sf
 from PIL import Image, ImageFilter
-import draw as D, rig as R, scene as S, maps as MP, animals as A, voice as V, music as M
+import draw as D, rig as R, scene as S, maps as MP, animals as A, paint as PT, voice as V, music as M
 
 W, H, FPS = S.W, S.H, 30
 HOOK_T = 3.4   # seconds the opening headline stays up
@@ -175,17 +175,20 @@ def motes(ctx, mood, t):
         ctx.set_source_rgba(*D.hexc(c), max(0, a) * .25); ctx.arc(x, y, r * 2.6, 0, 7); ctx.fill(); ctx.set_source_rgba(*D.hexc(c), max(0, a)); ctx.arc(x, y, r, 0, 7); ctx.fill()
 
 def ease(x): x = max(0, min(1, x)); return 1 - (1 - x) ** 3
-def draw_chars(ctx, cast, chars, shot, t, tshot, enter, low):
+def draw_chars(ctx, cast, chars, shot, t, tshot, enter, low, painted=None):
     if shot in 'pq' or not chars: return []
     sel = [chars[0]] if shot == 'c' else [chars[min(1, len(chars) - 1)]] if shot == 'x' else chars[:2] if shot == 't' else chars[:4]
     pos = layout(len(sel), shot); heads = [None] * len(sel); order = list(range(len(sel)))
     if len(sel) >= 3: order = order[2:] + order[:2] if len(sel) == 4 else [1, 2, 0]
     for i in order:
         c = sel[i]; x, y, s, f = pos[i]; sp, kw = cast[c['id']]
+        if painted and shot in 'cx': y += 40
         if c['face']: f = -1 if c['face'] == 'L' else 1
         y += low
         if enter:
             e = ease((tshot - i * .07) / .38); y += (1 - e) * 420; x += (1 - e) * (-160 if x < W / 2 else 160)
+        if painted:
+            seed = sum(map(ord, c['id'])) % 13 + i; ctx.save(); ctx.translate(x, y); ctx.scale(f * s, s); PT.character(ctx, sp, kw, c['expr'], c['pose'], c['hold'], t, painted, f, seed, (t + seed * .77) % 3.3 < .12); ctx.restore(); heads[i] = (x + 90 * s * f, y - 470 * s, s, f, c['id']); continue
         kw = dict(kw); kw['hold'] = c['hold'] or (kw['hold'] if c['pose'] == 'hold' else None)
         seed = sum(map(ord, c['id'])) % 13 + i; bl = (t + seed * .77) % 3.3; blink = 1.0 if bl < .11 else 0
         look = (math.sin(t * .7 + seed) * .5, math.sin(t * .5 + seed) * .25)
@@ -233,7 +236,7 @@ def camera(ctx, mode, u, k=1.0, focus=None):
 def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
     meta, rows = parse_script(script_md); story = load_story(story_py); num = os.path.basename(story_py)[:2]
     assert len(story.ROWS) == len(rows), (len(story.ROWS), len(rows))
-    cast = make_cast(story.CAST); os.makedirs(workdir, exist_ok=True); mood = getattr(story, 'MOOD', 'playful')
+    P_ = getattr(story, 'STYLE', '') == 'painted'; cast = story.CAST if P_ else make_cast(story.CAST); os.makedirs(workdir, exist_ok=True); mood = getattr(story, 'MOOD', 'playful')
     hook = meta.get('hook'); qrow = rows[-1].get('question'); outro = None
     if hook:   # hook cut: headline from frame 0, spoken question and follow line, no dead air, at least 61 seconds
         base = [r['narr'] for r in rows]; ask = (qrow or '').strip(); fol = 'Follow for more true history.' if mood == 'serious' else 'Follow for more true, weird history.'
@@ -265,7 +268,10 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
         sh = shots[si]; ri = sh['row']; row = story.ROWS[ri]; rd = rows[ri]; ts = t - sh['t0']; u = min(1, ts / max(.1, sh['t1'] - sh['t0'])); k = sh['kind']; rs = 0 if ri == 0 else spans[ri][0] - .1; tr = t - rs
         ctx = cairo.Context(surf); ctx.identity_matrix(); bg = row.get('bg', ''); close = k in 'cxt'
         low = row.get('lower', 130 if rd['bubble'] else 170 if rd['big'] and rd['question'] else 90 if rd['big'] else 0) if not close else (60 if rd['bubble'] or rd['big'] else 0)
+        pt = P_ and ri not in gmaps
         if ri in gmaps: gmaps[ri].paint(ctx, tr, S.text, S.text_width)
+        elif pt:
+            name = bg; ctx.save(); camera(ctx, sh['cam'], u, .45); z = 1.36 if close else 1.10; ctx.translate(W / 2, H * .46); ctx.scale(z, z); ctx.translate(-W / 2, -H * .46); ctx.set_source_surface(PT.background(name, 9 if close else 2.5 if sh['chars'] else 0), 0, 0); ctx.get_source().set_filter(cairo.FILTER_BILINEAR); ctx.paint(); ctx.restore()
         else:
             ctx.save(); camera(ctx, sh['cam'], u, .45)
             if k == 'q': fx, fy = row.get('focus', (W / 2, H * .55)); ctx.translate(W / 2, H * .5); ctx.scale(1.5, 1.5); ctx.translate(-fx, -fy)
@@ -285,18 +291,21 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
                     cache[1][soft] = b
                 ctx.set_source_surface(cache[1][soft], -W * .1, -H * .1); ctx.get_source().set_filter(cairo.FILTER_BILINEAR); ctx.paint()
             ctx.restore()
-        if ri not in gmaps and not bg.startswith(('burst', 'speed')): ctx.save(); ctx.scale(6, 6); ctx.set_source_surface(shafts(mood_of(row)), math.sin(t * .4) * 3, 0); ctx.get_source().set_filter(cairo.FILTER_BILINEAR); ctx.paint(); ctx.restore()
+        if ri not in gmaps and not pt and not bg.startswith(('burst', 'speed')): ctx.save(); ctx.scale(6, 6); ctx.set_source_surface(shafts(mood_of(row)), math.sin(t * .4) * 3, 0); ctx.get_source().set_filter(cairo.FILTER_BILINEAR); ctx.paint(); ctx.restore()
         ctx.save(); camera(ctx, sh['cam'], u, 1.0)
         if k == 'q': fx, fy = row.get('focus', (W / 2, H * .55)); ctx.translate(W / 2, H * .5); ctx.scale(1.5, 1.5); ctx.translate(-fx, -fy)
-        if not close: draw_props(ctx, cast, row, tr, False)
-        if sh['chars'] and k not in 'pq':
+        if not close and not pt: draw_props(ctx, cast, row, tr, False)
+        if pt and sh['chars'] and k not in 'pq': heads = draw_chars(ctx, cast, sh['chars'], k, t, ts, sh['first'] and ri > 0, low, PT.BGS[bg][1])
+        elif sh['chars'] and k not in 'pq':
             ctx.push_group(); heads = draw_chars(ctx, cast, sh['chars'], k, t, ts, sh['first'] and ri > 0, low); g = ctx.pop_group()
             ctx.save(); ctx.translate(-22, 14); ctx.set_source_rgba(.08, .03, .16, .30); ctx.mask(g); ctx.restore()
             ctx.set_source(g); ctx.paint(); light_chars(ctx, g, mood_of(row, mood))
         else: heads = []
-        if not close: draw_props(ctx, cast, row, tr, True)
-        draw_fx(ctx, row, tr + (1.2 if hook and ri == 0 and 'flash' in row.get('fx', ()) else 0)); ctx.restore()
-        if ri not in gmaps:
+        if not close and not pt: draw_props(ctx, cast, row, tr, True)
+        if pt: [PT.particles(ctx, f_, tr) for f_ in row.get('fx', ())]
+        else: draw_fx(ctx, row, tr + (1.2 if hook and ri == 0 and 'flash' in row.get('fx', ()) else 0)); ctx.restore()
+        if pt: PT.vignette(ctx)
+        elif ri not in gmaps:
             md = mood_of(row)
             if bg.startswith(('sky', 'burst')): motes(ctx, md, t)
             ctx.set_source_surface(overlay(md), 0, 0); ctx.paint()

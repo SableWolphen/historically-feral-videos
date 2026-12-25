@@ -699,6 +699,22 @@ def draw_held(ctx, what, x, y):
         line(ctx, [(x, y + 20), (x + 6, y - 150)], lw=22); line(ctx, [(x, y + 20), (x + 6, y - 150)], lw=12, c='#8a4a2a')
         for dx, dy in ((-34, -30), (38, -50), (-32, -90), (42, -112), (6, -160)):
             cel(ctx, ellipse_path(x + dx, y + dy, 27, 27), '#f1b53a'); line(ctx, [(x + dx - 13, y + dy + 6), (x + dx + 13, y + dy + 6)], lw=5)
+    elif what == 'card':
+        cel(ctx, poly_path([(x - 96, y - 132), (x + 92, y - 140), (x + 96, y - 14), (x - 92, y - 6)]), '#fbf2dc')
+        flat(ctx, poly_path([(x - 84, y - 120), (x + 80, y - 127), (x + 83, y - 26), (x - 81, y - 19)]), '#c9dcb4', lw=4)
+        for dx, c in ((-52, '#c8323a'), (-18, '#4a6a9a'), (16, '#b8783a'), (50, '#6a4a8a')): flat(ctx, ellipse_path(x + dx, y - 56, 17, 22), c, lw=3.5); flat(ctx, ellipse_path(x + dx, y - 86, 12, 12), '#e8b888', lw=3.5)
+        flat(ctx, poly_path([(x - 78, y - 44), (x + 80, y - 50), (x + 82, y - 28), (x - 78, y - 21)]), '#fffaf2', lw=3.5)
+    elif what == 'wine':
+        line(ctx, [(x, y + 6), (x, y - 62)], lw=9); cel(ctx, poly_path([(x - 38, y - 140), (x + 38, y - 140), (x + 30, y - 84), (x, y - 60), (x - 30, y - 84)], smooth=False), '#d8eef4'); flat(ctx, poly_path([(x - 34, y - 116), (x + 34, y - 116), (x + 27, y - 84), (x, y - 64), (x - 27, y - 84)]), '#a8203a', lw=4); cel(ctx, ellipse_path(x, y + 8, 34, 9), '#d8eef4')
+    elif what == 'drumstick':
+        line(ctx, [(x - 6, y + 16), (x + 10, y - 60)], lw=30); line(ctx, [(x - 6, y + 16), (x + 10, y - 60)], lw=19, c='#fbf2dc')
+        for q in (-13, 5): cel(ctx, ellipse_path(x + q, y + 22, 13, 13), '#fbf2dc')
+        cel(ctx, poly_path([(x - 40, y - 60), (x - 46, y - 120), (x - 6, y - 168), (x + 44, y - 156), (x + 66, y - 110), (x + 44, y - 58), (x + 8, y - 40)], smooth=True), '#c87a34')
+        for a, b in ((-12, -110), (18, -132), (34, -92), (4, -76)): line(ctx, [(x + a, y + b), (x + a + 9, y + b + 5)], lw=5, c='#8a4a20')
+    elif what == 'bucket':
+        for a, b in ((-40, -118), (4, -138), (42, -116)): cel(ctx, ellipse_path(x + a, y + b, 34, 28), '#c87a34')
+        cel(ctx, poly_path([(x - 82, y - 108), (x + 82, y - 112), (x + 62, y + 30), (x - 60, y + 34)]), '#2f8a5a'); flat(ctx, poly_path([(x - 78, y - 80), (x + 78, y - 84), (x + 74, y - 54), (x - 74, y - 50)]), '#f8d048', lw=4)
+        flat(ctx, poly_path([(x + math.sin(i * math.pi / 5) * (30 if i % 2 == 0 else 13), y - 16 - math.cos(i * math.pi / 5) * (30 if i % 2 == 0 else 13)) for i in range(10)]), '#fff2cc', lw=4)
     elif what == 'gift':
         cel(ctx, poly_path([(x - 72, y - 120), (x + 72, y - 126), (x + 74, y + 12), (x - 70, y + 16)]), '#2f8a5a')
         flat(ctx, poly_path([(x - 14, y - 123), (x + 14, y - 124), (x + 16, y + 13), (x - 12, y + 14)]), '#f8d048', lw=4)

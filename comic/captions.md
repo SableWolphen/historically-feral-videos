@@ -441,6 +441,34 @@ YouTube setting: not made for kids.
 - Caption: One wrong number in 1955, and the military has tracked Santa ever since. Did you track him as a kid?
 - Hashtags: #historytok #christmas #santa #truestory #furrytok
 
+## 62-first-christmas-card.mp4
+- TikTok: not posted yet
+- YouTube: not posted yet
+- Title: The First Christmas Card Caused a Scandal 💌🍷
+- Caption: He just wanted to skip writing letters. Do you still send Christmas cards?
+- Hashtags: #historytok #christmas #funnyhistory #victorian #furrytok
+
+## 63-washington-christmas.mp4
+- TikTok: not posted yet
+- YouTube: not posted yet
+- Title: Washington Attacked on Christmas Night 🎄⚔️
+- Caption: An icy river, a winter storm and one last chance. Would you have crossed?
+- Hashtags: #historytok #christmas #americanhistory #georgewashington #furrytok
+
+## 64-japan-christmas-chicken.mp4
+- TikTok: not posted yet
+- YouTube: not posted yet
+- Title: Why Japan Eats KFC on Christmas 🍗🎄
+- Caption: One ad campaign in 1974 created a national tradition. What do you eat on Christmas?
+- Hashtags: #historytok #christmas #japan #kfc #furrytok
+
+## 65-times-square-ball.mp4
+- TikTok: not posted yet
+- YouTube: not posted yet
+- Title: Why We Drop a Giant Ball on New Year's Eve 🎆
+- Caption: It started because fireworks got banned. Do you stay up until midnight?
+- Hashtags: #historytok #newyearseve #newyork #timessquare #furrytok
+
 ## Older videos already scheduled on TikTok
 
 - Jan 3, 2027, 2 PM: video-02.mp4 (He Won Olympic Gold on Rat Poison)

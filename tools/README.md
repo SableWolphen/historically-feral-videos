@@ -6,6 +6,8 @@ Code that makes the comic videos from a script in `comic/scripts/` and a scene f
 
 Everything is drawn in the look of comic videos 01 to 05 and moves on every frame.
 
+A scene file with `STYLE = 'painted'` uses `hf/paint.py` instead: airbrushed shading, layered fur and painted backgrounds.
+
 - **Characters:** `hf/rig.py` draws the furry characters (head, eyes, ears, fur, clothes, hats, arms and paws) and animates breathing, blinking, gestures and tails.
 - **Animals:** `hf/animals.py` draws horses, elephants, giraffes and birds.
 - **Scenes:** `hf/scene.py` draws backgrounds, props, captions, date tags, sound words and speech bubbles. `hf/draw.py` has the shape helpers and held items.

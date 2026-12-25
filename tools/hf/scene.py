@@ -448,6 +448,35 @@ def prop(ctx, kind, x, y, s=1.0, t=0.0, mood='day', opt=None):
     elif k == 'tree':
         cel(ctx, poly_path([(-20, 0), (-14, -220), (14, -220), (20, 0)]), '#7a5a3a')
         cel(ctx, blob(0, -300, 170, 150, 10, 0.12, 3), '#5e9a4e')
+    elif k == 'ball':
+        gl = .24 + .06 * math.sin(t * 5)
+        for r_ in (330, 260): ctx.set_source_rgba(1, .92, .5, gl * 1.1); ctx.arc(0, 0, r_, 0, 7); ctx.fill()
+        line(ctx, [(0, -900), (0, 700)], lw=26); line(ctx, [(0, -900), (0, 700)], lw=14, c='#9aa0ac')
+        cel(ctx, ellipse_path(0, 0, 180, 180), '#e0a83c', light=(20, -22), lw=9)
+        for w_ in (60, 125): ellipse_path(0, 0, w_, 180)(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke()
+        for y_ in (-100, 0, 100): line(ctx, [(-math.sqrt(180 ** 2 - y_ * y_), y_), (math.sqrt(180 ** 2 - y_ * y_), y_)], lw=6)
+        for q in range(-3, 4):
+            for p_ in range(-3, 4):
+                x_, y_ = q * 48 + (24 if p_ % 2 else 0), p_ * 48
+                if x_ * x_ + y_ * y_ < 165 ** 2:
+                    on = math.sin(t * 6 + q * 2.1 + p_ * 3.3) > -.5; ctx.set_source_rgba(1, .9, .4, .45 if on else .1); ctx.arc(x_, y_, 25, 0, 7); ctx.fill(); flat(ctx, ellipse_path(x_, y_, 13, 13), '#fffbe0' if on else '#f0cc60', lw=3)
+    elif k == 'fireworks':
+        for q, (x_, y_, c_) in enumerate(((-280, 40, '#ff8f78'), (240, -60, '#ffd75e'), (0, 200, '#8fe0a0'), (330, 260, '#8bc8f4'), (-300, 330, '#d8a0ff'))):
+            f_ = (t * .55 + q * .23) % 1; r_ = 40 + 190 * (1 - (1 - f_) ** 2); a_ = max(0, 1 - f_ ** 2)
+            for i in range(14):
+                an = i * math.pi / 7 + q; ctx.set_source_rgba(*hexc(c_), a_); ctx.set_line_width(10); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.move_to(x_ + math.cos(an) * r_ * .55, y_ + math.sin(an) * r_ * .55); ctx.line_to(x_ + math.cos(an) * r_, y_ + math.sin(an) * r_ + f_ * 24); ctx.stroke()
+    elif k == 'bigcard':
+        ctx.scale(5, 5); draw_held(ctx, 'card', 0, 0)
+        for x_ in (-52, -18, 16, 50): line(ctx, [(x_ + 12, -62), (x_ + 14, -98)], lw=4); flat(ctx, poly_path([(x_ + 9, -112), (x_ + 19, -112), (x_ + 14, -99)]), '#a8203a', lw=2)
+        flat(ctx, ellipse_path(0, -50, 12, 14), '#f0b8c8', lw=3); flat(ctx, ellipse_path(0, -68, 9, 9), '#e8b888', lw=3); flat(ctx, poly_path([(6, -72), (17, -72), (12, -59)]), '#a8203a', lw=2); line(ctx, [(12, -59), (12, -50)], lw=3)
+        r_ = 27 + math.sin(t * 5) * 2; ellipse_path(3, -60, r_, r_)(ctx); ctx.set_source_rgb(*hexc('#e8323c')); ctx.set_line_width(4); ctx.stroke()
+    elif k == 'floes':
+        for q in range(7):
+            x_ = ((q * 211 + t * (30 + q * 4)) % 1500) - 750; y_ = (q % 3) * 90 - 60; cel(ctx, blob(x_, y_, 120 + q % 3 * 24, 34, 8, .14, q), '#e8f4fa', light=(4, -10), lw=6)
+    elif k == 'durham':
+        ctx.rotate(math.sin(t * 1.5) * .025); cel(ctx, P(('M', -470, -96), ('Q', -440, 40, -330, 84), ('L', 330, 84), ('Q', 440, 40, 470, -96), ('Q', 0, 0, -470, -96), ('Z',)), '#5a4238', light=(10, -18), lw=9)
+        for y_ in (6, 42): curve(ctx, (-420, y_ - 26), (-150, y_ + 12), (150, y_ + 12), (420, y_ - 26), lw=6)
+        for x_, s_ in ((-300, 1), (260, -1)): r_ = math.sin(t * 2.2) * 40; line(ctx, [(x_, -60), (x_ - 90 * s_ + r_, 170)], lw=22); line(ctx, [(x_, -60), (x_ - 90 * s_ + r_, 170)], lw=12, c='#a8784c')
     elif k == 'capsule':
         ctx.rotate(-.10 + .03 * math.sin(t)); cel(ctx, poly_path([(-250, -170), (-250, 170), (-150, 190), (-150, -190)]), '#f4f4f6', light=(8, -14), lw=8)
         cel(ctx, poly_path([(-150, -190), (-150, 190), (190, 84), (190, -84)]), '#3a3e4c', light=(10, -26), lw=8); cel(ctx, poly_path([(190, -84), (190, 84), (300, 66), (300, -66)]), '#5a6070', light=(6, -14), lw=8)
