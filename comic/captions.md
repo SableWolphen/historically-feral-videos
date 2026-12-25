@@ -413,6 +413,34 @@ YouTube setting: not made for kids.
 - Caption: A sword fight, a private island and a moose at a party. Which part is the weirdest?
 - Hashtags: #historytok #weirdhistory #funnyhistory #astronomy #furrytok
 
+## 58-eggnog-riot.mp4
+- TikTok: not posted yet (Christmas video)
+- YouTube: not posted yet (Christmas video)
+- Title: Army Cadets Rioted Over Eggnog on Christmas 🥛
+- Caption: Christmas 1826: no alcohol allowed. It did not go well. Would you have joined in?
+- Hashtags: #historytok #christmas #funnyhistory #eggnog #furrytok
+
+## 59-christmas-ban.mp4
+- TikTok: not posted yet (Christmas video)
+- YouTube: not posted yet (Christmas video)
+- Title: Christmas Was Illegal in Boston 🚫🎄
+- Caption: Five shillings for celebrating Christmas. Would you have risked the fine?
+- Hashtags: #historytok #christmas #weirdhistory #boston #furrytok
+
+## 60-jingle-bells-in-space.mp4
+- TikTok: not posted yet (Christmas video)
+- YouTube: not posted yet (Christmas video)
+- Title: Astronauts Reported Santa as a UFO 🛸🎅
+- Caption: The first song ever played in space was a Christmas prank. What song would you play?
+- Hashtags: #historytok #christmas #space #nasa #furrytok
+
+## 61-santa-hotline.mp4
+- TikTok: not posted yet (Christmas video)
+- YouTube: not posted yet (Christmas video)
+- Title: A Kid Called the Military Asking for Santa ☎️🎅
+- Caption: One wrong number in 1955, and the military has tracked Santa ever since. Did you track him as a kid?
+- Hashtags: #historytok #christmas #santa #truestory #furrytok
+
 ## Older videos already scheduled on TikTok
 
 - Jan 3, 2027, 2 PM: video-02.mp4 (He Won Olympic Gold on Rat Poison)

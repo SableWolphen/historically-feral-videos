@@ -73,6 +73,8 @@ def draw_bg(ctx, row, t, layer='all'):
     elif kind == 'burst':
         pal = {'gold': ('#ffd75e', '#f6bc3c'), 'red': ('#e0605a', '#c8443f'), 'blue': ('#9ad4ea', '#6fb8d8'), 'night': ('#4a4478', '#38325f'), 'sunset': ('#f7c08a', '#ec9670'), 'green': ('#aeddA4', '#86c480')}[parts[1] if len(parts) > 1 else 'gold']
         S.sunburst(ctx, *pal, rot=t * .10)
+    elif kind == 'space': S.grad(ctx, '#0e0c26', '#2f2c5c', 0, H, '#1a1838'); S.stars(ctx, t=t); S.stars(ctx, 9, 90, t)
+    elif kind == 'spaceship': S.spaceship(ctx, t)
     elif kind == 'plain': S.grad(ctx, '#' + parts[1], '#' + (parts[2] if len(parts) > 2 else parts[1]))
     elif kind == 'speed':
         c = '#' + (parts[1] if len(parts) > 1 else 'e4886c'); ctx.set_source_rgb(*D.hexc(c)); ctx.paint(); rnd = random.Random(int(t * 10)); 
@@ -250,6 +252,8 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
     wav = os.path.join(workdir, 'mix.wav'); proc = None
     if not preview:
         cues = [(s['t0'], 'whoosh' if s['first'] else 'tick') for s in shots[1:]] + [(max(.05, spans[i][0] + .12), 'pop') for i, r in enumerate(rows) if r['tag'] or r['sfx'] or r['big'] or r['bubble']]
+        for ri, vol in getattr(story, 'JINGLE', ()):   # "Jingle Bells" (1857, public domain) on a harmonica, under the voice
+            tune = M.harmonica_jingle(V.SR); a0 = int((spans[ri][0] + .1) * V.SR); m_ = tune[:max(0, len(audio) - a0)]; audio[a0:a0 + len(m_)] += m_ * vol
         M.mixdown(audio, mood, total, cues, spans, wav, seed=int(num) if num.isdigit() else 0)
         proc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', wav, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out_mp4 + '.part.mp4'], stdin=subprocess.PIPE)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cache = [None, None]; out = []; si = 0

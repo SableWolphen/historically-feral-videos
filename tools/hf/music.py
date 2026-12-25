@@ -78,3 +78,18 @@ def mixdown(voice, mood, total, cues, spans, wav, seed=0):
         c = cue(k, rng) * g; i = int(max(0, t - (.1 if k == 'whoosh' else 0)) * SR); c = c[:max(0, n - i)]; fxs[i:i + len(c)] += c
     d = int(.011 * SR); L = voice * .95 + mus + fxs; R = voice * .95 + np.roll(mus, d) + np.roll(fxs, d // 3)
     y = np.stack([L, R], 1); y /= max(1, np.abs(y).max() / .97); sf.write(wav, y, SR)
+
+
+def harmonica_jingle(sr):
+    """Two lines of Jingle Bells (James Pierpont, 1857) on a synthesized harmonica with sleigh bells."""
+    E, G, C, D, F = 659.26, 783.99, 523.25, 587.33, 698.46; q = .27
+    seq = [(E, 1), (E, 1), (E, 2), (E, 1), (E, 1), (E, 2), (E, 1), (G, 1), (C, 1.5), (D, .5), (E, 4), (F, 1), (F, 1), (F, 1.5), (F, .5), (F, 1), (E, 1), (E, 1), (E, .5), (E, .5), (E, 1), (D, 1), (D, 1), (E, 1), (D, 2), (G, 2)]
+    out = []; rng = np.random.default_rng(5)
+    for f, d in seq:
+        n = int(d * q * sr); t = np.arange(n) / sr; vib = 1 + .004 * np.sin(2 * np.pi * 5.5 * t); ph = 2 * np.pi * f * np.cumsum(vib) / sr
+        w = sum(np.sin(k * ph) * a for k, a in ((1, 1), (2, .55), (3, .5), (4, .22), (5, .2), (6, .08))) / 2.4
+        env = np.minimum(1, t / .03) * np.minimum(1, (d * q - t) / .05).clip(0); out.append(w * env)
+    x = np.concatenate(out).astype(np.float32); step = int(q * sr)
+    for i in range(0, len(x) - 1, step):
+        n = min(int(.12 * sr), len(x) - i); t = np.arange(n) / sr; x[i:i + n] += sum(np.sin(2 * np.pi * f * t + rng.uniform(0, 6)) for f in (4200, 5370, 6810)).astype(np.float32) * np.exp(-t * 34).astype(np.float32) * .12
+    return x * .5

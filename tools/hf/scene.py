@@ -448,8 +448,51 @@ def prop(ctx, kind, x, y, s=1.0, t=0.0, mood='day', opt=None):
     elif k == 'tree':
         cel(ctx, poly_path([(-20, 0), (-14, -220), (14, -220), (20, 0)]), '#7a5a3a')
         cel(ctx, blob(0, -300, 170, 150, 10, 0.12, 3), '#5e9a4e')
+    elif k == 'capsule':
+        ctx.rotate(-.10 + .03 * math.sin(t)); cel(ctx, poly_path([(-250, -170), (-250, 170), (-150, 190), (-150, -190)]), '#f4f4f6', light=(8, -14), lw=8)
+        cel(ctx, poly_path([(-150, -190), (-150, 190), (190, 84), (190, -84)]), '#3a3e4c', light=(10, -26), lw=8); cel(ctx, poly_path([(190, -84), (190, 84), (300, 66), (300, -66)]), '#5a6070', light=(6, -14), lw=8)
+        for q in range(5): line(ctx, [(-140, -140 + q * 70), (184, -62 + q * 31)], lw=5, c='#23252f')
+        cel(ctx, poly_path([(0, -96), (84, -72), (84, -22), (0, -22)]), '#a9d9ea', light=(6, -6), lw=7); cel(ctx, poly_path([(0, 22), (84, 22), (84, 72), (0, 96)]), '#a9d9ea', light=(6, -6), lw=7)
+    elif k == 'earth':
+        ctx.set_source_rgba(.55, .8, 1, .25); ctx.arc(0, 0, 940, 0, 7); ctx.fill(); cel(ctx, ellipse_path(0, 0, 880, 880), '#4a9ac8', light=(30, -40), lw=9); ctx.save(); ellipse_path(0, 0, 874, 874)(ctx); ctx.clip()
+        for (xx, yy, w_, h_) in ((-320, -560, 260, 150), (240, -640, 300, 120), (520, -330, 180, 190), (-620, -260, 170, 210)): cel(ctx, blob(xx, yy, w_, h_, 9, .16, int(w_)), '#7ab070', lw=6)
+        for (xx, yy) in ((-120, -700), (330, -470), (-480, -420), (80, -420)): flat(ctx, ellipse_path(xx + t * 6, yy, 170, 26), '#f4faff', ink=False)
+        ctx.restore()
+    elif k == 'sleigh':
+        ctx.translate(0, math.sin(t * 2) * 16); c_ = '#2a2244' if opt == 'shadow' else None
+        for q in range(2):
+            x_ = 190 + q * 190; y_ = -40 - q * 26; g_ = math.sin(t * 9 + q) * 22; b_ = c_ or '#a8713c'
+            for lx, k_ in ((-46, 1), (-28, -1), (44, 1), (60, -1)): line(ctx, [(x_ + lx, y_), (x_ + lx + g_ * k_, y_ + 92)], lw=20); line(ctx, [(x_ + lx, y_), (x_ + lx + g_ * k_, y_ + 88)], lw=11, c=b_)
+            cel(ctx, ellipse_path(x_, y_ - 20, 84, 42), b_, lw=6); cel(ctx, poly_path([(x_ + 46, y_ - 30), (x_ + 80, y_ - 116), (x_ + 120, y_ - 110), (x_ + 90, y_ - 10)], smooth=True), b_, lw=6); cel(ctx, ellipse_path(x_ + 116, y_ - 118, 42, 24, .2), b_, lw=6)
+            flat(ctx, ellipse_path(x_ + 156, y_ - 112, 11, 11), c_ or '#d0303a', lw=4)
+            for a_ in (-1, 1): line(ctx, [(x_ + 92, y_ - 138), (x_ + 92 + a_ * 26, y_ - 190), (x_ + 92 + a_ * 46, y_ - 214)], lw=9, c=c_ or '#5a3a24'); line(ctx, [(x_ + 92 + a_ * 26, y_ - 190), (x_ + 92 + a_ * 8, y_ - 218)], lw=8, c=c_ or '#5a3a24')
+        line(ctx, [(-40, -70), (190, -70), (380, -96)], lw=7, c='#5a3a24')
+        curve(ctx, (-330, 40), (-200, 66), (-20, 66), (70, 0), lw=16, c=c_ or '#c8963c'); 
+        cel(ctx, ellipse_path(-236, -170, 92, 86), c_ or '#8a5a3c', lw=7); cel(ctx, ellipse_path(-120, -170, 66, 74), c_ or '#d0303a', lw=7); cel(ctx, ellipse_path(-108, -262, 46, 44), c_ or '#f0ebe4', lw=6)
+        if not c_:
+            cel(ctx, ellipse_path(-78, -252, 25, 17), '#ffffff', lw=5); flat(ctx, ellipse_path(-56, -258, 9, 8), INK, ink=False); cel(ctx, ellipse_path(-150, -286, 15, 15), '#f0ebe4', lw=5)
+            for x_ in (-112, -86): flat(ctx, ellipse_path(x_, -274, 6, 8), INK, ink=False)
+            cel(ctx, poly_path([(-146, -248), (-120, -240), (-92, -236), (-66, -234), (-72, -198), (-96, -176), (-124, -188), (-144, -214)], smooth=True), '#ffffff', lw=6)
+        cel(ctx, poly_path([(-156, -282), (-140, -340), (-100, -356), (-64, -286)], smooth=True), c_ or '#d0303a', lw=6); cel(ctx, ellipse_path(-160, -330, 16, 16), c_ or '#fffaf2', lw=5)
+        cel(ctx, P(('M', -320, -190), ('C', -330, -60, -290, 20, -190, 20), ('L', -30, 20), ('C', 20, 0, 40, -60, 24, -120), ('C', -20, -60, -60, -80, -130, -86), ('C', -220, -90, -260, -110, -320, -190), ('Z',)), c_ or '#b8283a', light=(10, -14), lw=8)
+    elif k == 'bigmap':
+        cel(ctx, poly_path([(-420, 20), (-420, -640), (420, -640), (420, 20)]), '#4a5468', light=(10, -12), lw=9); flat(ctx, poly_path([(-384, -14), (-384, -606), (384, -606), (384, -14)]), '#173a40', lw=6)
+        for q in range(1, 6): line(ctx, [(-384 + q * 128, -606), (-384 + q * 128, -14)], lw=3, c='#2f6a68')
+        for q in range(1, 5): line(ctx, [(-384, -606 + q * 118), (384, -606 + q * 118)], lw=3, c='#2f6a68')
+        flat(ctx, P(('M', -270, -470), ('C', -120, -520, 60, -490, 210, -500), ('C', 290, -430, 250, -330, 170, -260), ('C', 150, -190, 120, -160, 90, -140), ('C', 20, -190, -80, -150, -120, -120), ('C', -190, -210, -290, -330, -270, -470), ('Z',)), '#2f7a68', lw=5)
+        if opt: ctx.save(); ctx.translate(-60 + math.sin(t * .8) * 90, -330 - t * 5); ctx.scale(.52, .52); prop(ctx, 'sleigh', 0, 0, 1, t); ctx.restore()
+        a_ = t * 1.6; ctx.set_source_rgba(.5, 1, .8, .5); ctx.set_line_width(8); ctx.move_to(0, -310); ctx.line_to(math.cos(a_) * 285, -310 + math.sin(a_) * 285); ctx.stroke()
+    elif k == 'brokenwindow':
+        cel(ctx, poly_path([(-190, 20), (-190, -520), (190, -520), (190, 20)]), '#e8d8be', light=(6, -8), lw=8); flat(ctx, poly_path([(-150, -20), (-150, -480), (150, -480), (150, -20)]), '#1e1a44', lw=6)
+        for (x_, y_) in ((-150, -480), (4, -480), (-150, -246), (4, -246)):
+            cel(ctx, poly_path([(x_, y_), (x_ + 146, y_), (x_ + 146, y_ + 60), (x_ + 100, y_ + 30), (x_ + 82, y_ + 96), (x_ + 48, y_ + 44), (x_ + 22, y_ + 150), (x_, y_ + 130)]), '#bfe0ec', light=(5, 5), lw=4)
+        for w_ in (16, 7): line(ctx, [(0, -480), (0, -20)], lw=w_, c=INK if w_ == 16 else '#e8d8be'); line(ctx, [(-150, -250), (150, -250)], lw=w_, c=INK if w_ == 16 else '#e8d8be')
+        for q in range(9):
+            u_ = (t * .9 + q / 9) % 1; x_ = -170 + q * 42 + u_ * (q - 4) * 26; y_ = -240 + u_ * u_ * 420; ctx.save(); ctx.translate(x_, y_); ctx.rotate(t * 3 + q); cel(ctx, poly_path([(-16, 12), (2, -24), (18, 10)]), '#d8f0f8', lw=4); ctx.restore()
     elif k == 'xmastree':
-        cel(ctx, poly_path([(-120, 0), (0, -300), (120, 0)]), '#2f6e49')
+        cel(ctx, poly_path([(-20, 40), (-20, -20), (20, -20), (20, 40)]), '#7a4e38')
+        for (y_, w_, h_) in ((0, 134, 140), (-90, 108, 130), (-180, 78, 130)): cel(ctx, P(('M', -w_, y_), ('Q', -w_ * .35, y_ - h_ * .4, 0, y_ - h_), ('Q', w_ * .35, y_ - h_ * .4, w_, y_), ('Q', 0, y_ + 26, -w_, y_), ('Z',)), '#2f7a4e', light=(10, -6))
+        flat(ctx, poly_path([(math.sin(i * math.pi / 5) * (34 if i % 2 == 0 else 14), -322 - math.cos(i * math.pi / 5) * (34 if i % 2 == 0 else 14)) for i in range(10)]), '#f8d048', lw=5)
         for (xx, yy, c) in ((-40, -60, '#f8d048'), (30, -120, '#e04a5a'), (-10, -200, '#8bc8e4'), (50, -40, '#f8d048')):
             ctx.set_source_rgba(1, 0.9, 0.4, 0.4); ctx.arc(xx, yy, 30, 0, 7); ctx.fill()
             flat(ctx, ellipse_path(xx, yy, 12, 12), c, lw=3)
@@ -540,6 +583,8 @@ def prop(ctx, kind, x, y, s=1.0, t=0.0, mood='day', opt=None):
         pass
     elif k == 'painting':
         draw_held(ctx, 'painting', 0, 0)
+    elif k in ('harmonica', 'bells'):
+        draw_held(ctx, k, 0, 0)
     elif k == 'cheese':
         draw_held(ctx, 'cheese', 0, 0)
     elif k == 'paper':
@@ -802,3 +847,23 @@ def map_bg(ctx, labels=(), pin=None, route=None, t=0.0, water='#7bbed3', land='#
     if pin:
         bounce = abs(math.sin(min(t, 1.2) * 5)) * 30 * max(0, 1 - t)
         prop(ctx, 'map_pin', pin[0], pin[1] - bounce, 1.4)
+
+
+def spaceship(ctx, t=0.0):
+    """Inside a small 1960s space capsule: two windows onto the stars and a wall of dials."""
+    grad(ctx, '#5a6478', '#343b4c', 0, H, '#49536a')
+    for x0 in (70, 590):
+        for g_, c in ((30, '#8a94a6'), (0, '#141230')):
+            q = P(('M', x0 - g_, 420 - g_), ('Q', x0 + 210, 360 - g_, x0 + 420 + g_, 420 - g_), ('L', x0 + 380 + g_, 800 + g_), ('Q', x0 + 210, 840 + g_, x0 + 40 - g_, 800 + g_), ('Z',))
+            if g_: cel(ctx, q, c, light=(8, -10), lw=9)
+            else:
+                ctx.save(); q(ctx); ctx.clip(); grad(ctx, '#141230', '#2f2c5c', 380, 840); stars(ctx, 5, 160); flat(ctx, ellipse_path(540, 1500, 900, 800), '#4a9ac8', lw=7); flat(ctx, ellipse_path(400 + x0 * .4, 790, 120, 40), '#7ab070', lw=5); ctx.restore(); q(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(9); ctx.stroke()
+    cel(ctx, poly_path([(-40, 930), (W + 40, 930), (W + 40, H + 40), (-40, H + 40)]), '#6a7488', light=(0, -12), lw=9); rnd = random.Random(4)
+    for r in range(6):
+        for c in range(9):
+            x, y = 70 + c * 118, 1010 + r * 130; k = rnd.random()
+            if k < .4: cel(ctx, ellipse_path(x, y, 38, 38), '#f4ecd8', lw=6); line(ctx, [(x, y), (x + math.cos(c + r) * 26, y + math.sin(c + r) * 26)], lw=6, c='#c8323a')
+            elif k < .7: cel(ctx, ellipse_path(x, y, 20, 20), rnd.choice(('#e84a3c', '#f4c03c', '#6ac07a')), lw=6)
+            else: cel(ctx, poly_path([(x - 30, y - 24), (x + 30, y - 24), (x + 30, y + 24), (x - 30, y + 24)]), '#2a3040', lw=6); line(ctx, [(x, y), (x + 8, y - 34)], lw=12, c='#e8ecf2')
+    for x in (30, 540, 1050):
+        for y in range(60, 900, 120): flat(ctx, ellipse_path(x, y, 9, 9), '#2e3444', ink=False)
