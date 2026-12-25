@@ -12,7 +12,7 @@ ROWS = [
     {'bg': 'storm', 'chars': ['roy:angry:down'], 'fx': ['rain', 'lightning'], 'shots': 'wcw'},
     {'bg': 'night', 'chars': ['roy:worried:hold:mug'], 'fx': ['embers'], 'shots': 'wcw'},
     {'bg': 'home', 'chars': ['roy:tired:shrug', 'wife:worried:down'], 'shots': 'wcx'},
-    {'bg': 'river', 'chars': ['roy:shock:cheer'], 'fx': ['lightning'], 'shots': 'wcw'},
-    {'bg': 'woods', 'chars': ['bear:smug:point', 'roy:angry:fist'], 'shots': 'wcx'},
+    {'bg': 'night', 'chars': ['roy:shock:cheer'], 'fx': ['lightning'], 'shots': 'wcw'},
+    {'bg': 'jungle', 'chars': ['bear:smug:point', 'roy:angry:fist'], 'shots': 'wcx'},
     {'bg': 'gold', 'chars': ['roy:laugh:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

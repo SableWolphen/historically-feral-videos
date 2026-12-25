@@ -102,8 +102,8 @@ map1: -79,38.3,7; Shenandoah,-78.45,38.53,1; Washington,-77.04,38.9,0; Virginia,
 - storm | roy:angry:down | fx=rain,lightning shots=wcw | T: 1969, 1970, 1972, 1973 | Then nothing for years. Then it hit him in his truck. In his own front yard. Inside a ranger station. And out on patrol.
 - night | roy:worried:hold:mug | fx=embers shots=wcw | S: SSSSS | His hair caught fire so many times that he started carrying a can of water.
 - home | roy:tired:shrug wife:worried:down | shots=wcx | T: EVEN HIS WIFE | His wife got struck once too, while they were outside hanging up laundry.
-- river | roy:shock:cheer | fx=lightning shots=wcw | T: NUMBER 7. JUNE 1977 | Number seven hit while he was fishing. His hair was on fire again.
-- woods | bear:smug:point roy:angry:fist | shots=wcx | S: GRRR | And right then, a bear came to steal his fish. So he hit it with a branch.
+- night | roy:shock:cheer | fx=lightning shots=wcw | T: NUMBER 7. JUNE 1977 | Number seven hit while he was fishing. His hair was on fire again.
+- jungle | bear:smug:point roy:angry:fist | shots=wcx | S: GRRR | And right then, a bear came to steal his fish. So he hit it with a branch.
 - gold | roy:laugh:shrug | fx=motes shots=wcw lower=150 | Q: Would you stand next to him? | Nobody actually saw all seven. But the head of the park wrote them down, and Guinness says he still holds the record.
 
 ### 83 raising-chicago | Chicago Lifted Its Buildings With People Inside 🏙️ | They lifted a whole city | adventure | 138

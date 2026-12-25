@@ -1,0 +1,231 @@
+### 151 phineas-gage | An Iron Bar Went Through His Head. He Walked Away. 🧠 | He survived the impossible | adventure | 128
+caption: He was talking within minutes, and he lived almost 12 more years. Did you learn about him in school?
+tags: #historytok #science #psychology #truestory #furrytok
+src: Wikipedia, "Phineas Gage"; Warren Anatomical Museum, Harvard
+cast: pg=bear.suit.brown wor=raccoon.sweater.orange doc=goat.suit.black.glasses tea=badger.suit.navy.glasses pas=rabbit.suit.pink sci=otter.robe.white.glasses
+- sunny | pg:determined:point wor:happy:down | shots=wcx | S: UH OH | In 1848, a railroad worker survived one of the most famous accidents in the history of medicine.
+- sunny | pg:happy:down | shots=wcw | T: CAVENDISH, VERMONT | His name was Phineas Gage. He was twenty five, and he was blasting rock to make way for a railroad.
+- sunny | wor:shock:cover | fx=boom shots=wcw | S: BOOM | He was packing down gunpowder with an iron bar, over three and a half feet long. There was a spark. The bar shot through his cheek, and out the top of his head.
+- street | pg:tired:down doc:shock:cover | shots=wcx | B: HERE'S BUSINESS FOR YOU. | And within minutes, he was talking. He rode into town sitting up in a cart. When the doctor came, he was waiting for him outside the hotel.
+- home | doc:worried:down pg:tired:down | shots=wcx | T: NOBODY EXPECTED THIS | He got a terrible infection, and he lost the sight in one eye. But he lived.
+- school | tea:determined:point | shots=wcw | T: NO LONGER GAGE | You may have heard that it turned him into a different person. His doctor wrote that he got rude and stubborn. His friends said he was no longer Gage.
+- road | pg:happy:hold:mug pas:happy:down | shots=wcx | T: THE PART THEY LEAVE OUT | But that story got exaggerated. A few years later he moved to Chile, and drove stagecoaches with six horses. A doctor who knew him there said his mind was fine.
+- lab | sci:shock:point | shots=wcw | T: HE CHANGED SCIENCE | He helped show scientists that different parts of the brain do different jobs.
+- gold | pg:happy:shrug | fx=motes shots=wcw lower=150 | Q: Did you learn about him? | And he kept the iron bar with him for the rest of his life. He called it his constant companion.
+
+### 152 fiji-mermaid | He Sold Tickets to See a Fake Mermaid 🧜 | The ugliest mermaid ever | playful | 134
+caption: Half monkey, half fish, all lies. Would you have bought a ticket?
+tags: #historytok #weirdhistory #mermaid #circus #furrytok
+src: Wikipedia, "Fiji mermaid"
+cast: bar=lion.suit.purple.tophat cap=walrus.mil.navy.officer lym=fox.suit.black.glasses fan=rabbit.suit.pink fan2=bear.suit.brown nat=goat.suit.green.glasses
+- stage | . | back=mermaid shots=pp | S: TA-DA | In 1842, huge crowds in New York paid to see a real mermaid. This is about what it looked like.
+- harbor | cap:happy:hold:gold | shots=wcw | T: 1822: $6,000 | It started with a sea captain. He bought it from Japanese sailors for six thousand dollars. And he used his ship's money to pay for it.
+- lab | nat:shock:point | back=mermaid shots=pwc | T: HALF MONKEY. HALF FISH. | It was the top half of a monkey, sewn onto the back half of a fish. That's it. That's the mermaid.
+- office | bar:smug:point | shots=wcw | T: P. T. BARNUM | Twenty years later it got to P. T. Barnum, the greatest showman in America. He rented it for twelve dollars and fifty cents a week. He probably knew it was a fake.
+- office | bar:grin:hold:letter | fx=papers shots=wcw | T: STEP 1: FAKE LETTERS | First, he had letters sent to newspapers from different cities, about an English scientist who had caught a mermaid.
+- curtain | lym:smug:hold:scroll fan2:shock:down | shots=wcx | B: I AM DR. GRIFFIN. | Then he had a friend pretend to be that scientist.
+- street | bar:laugh:cheer fan:shock:point | fx=papers shots=wcx | T: STEP 2: 10,000 FLYERS | He printed ten thousand pamphlets, with drawings of beautiful mermaids. Which looked nothing like it.
+- stage | fan:gag:cover fan2:shock:cover | back=mermaid shots=wcx | T: SOLD OUT | People lined up for it. And then they saw what they'd paid for.
+- gold | bar:laugh:hold:cash | fx=motes shots=wcw lower=150 | Q: Would you have bought a ticket? | Nobody knows for sure where it went. It probably burned up when his museum caught fire.
+
+### 153 coffee-ban | The King Tried to Ban Coffee Shops ☕ | The king banned coffee shops | playful | 128
+caption: It lasted 10 days, and it never even started. How long could you go without coffee?
+tags: #historytok #coffee #funnyhistory #england #furrytok
+src: Ancient Pages, "King Charles II Of England Banned Coffeehouses In 1675"; National Archives proclamation of December 29, 1675
+cast: cha=poodle.suit.red.crown cus=raccoon.suit.brown.tricorn cus2=badger.suit.green.tricorn cus3=fox.suit.blue own=bear.sweater.tan min=boar.suit.navy
+- throne | cha:angry:point | fx=papers shots=wcw | S: NO MORE COFFEE! | In 1675, the king of England tried to shut down every coffee shop in the country. It went about how you'd expect.
+- store | own:happy:hold:mug cus:happy:hold:mug | shots=wcx | T: THE HOT NEW THING | Coffee was pretty new in England, and people were obsessed. London had coffeehouses all over the place.
+- store | cus:determined:point cus2:laugh:hold:mug cus3:shock:hold:newspaper | fx=papers shots=wcxw | T: OLD SCHOOL INTERNET | You'd buy a cup, sit down with strangers, read the news, and argue. All day. And a lot of that was about the king.
+- throne | cha:worried:cover | shots=wcw | T: KING CHARLES II | King Charles the Second didn't love that. His father was also king, and people had chopped off his head.
+- office | cha:determined:hold:quill | shots=wcw | T: DECEMBER 29, 1675 | So right after Christmas, he banned them. He said they were full of lazy people, spreading lies about the government.
+- street | cus:angry:fist cus2:angry:fist own:shock:cover | shots=wcx | S: BOOOO | People were furious.
+- throne | min:worried:hold:mug cha:angry:down | shots=wcx | B: SIR... WE LIKE COFFEE TOO. | And his own ministers were on their side. They loved coffee too.
+- store | cus3:laugh:cheer own:laugh:cheer | fx=confetti shots=wcx | T: JANUARY 8, 1676 | So ten days later he took it back. Two days before the ban was even supposed to start.
+- gold | cus:laugh:hold:mug | fx=motes shots=wcw lower=150 | Q: Could you quit coffee? | Even a king can't get between people and their coffee.
+
+### 154 potato-king | He Tricked People Into Stealing Potatoes. Or Did He? 🥔 | The potato king myth | playful | 150
+caption: People still leave potatoes on his grave. It's a great story. It's just not true. Did you know this one?
+tags: #historytok #mythbusting #germany #potato #furrytok
+src: Associated Press, July 2, 2025 (historian Jürgen Luh, Prussian Palaces and Gardens Foundation)
+cast: fre=greyhound.mil.blue.tricorn gua=bear.mil.navy.shako gua2=boar.mil.navy.shako pea=raccoon.sweater.brown pea2=rabbit.sweater.green his=badger.suit.green.glasses tou=hamster.sweater.yellow
+- sunny | fre:smug:point | back=potatopile shots=pwc | S: PSST | This king is famous for tricking a whole country into eating potatoes.
+- throne | fre:determined:point | shots=wcw | T: THE STORY | Here's the story. Frederick the Great, king of Prussia, wanted his people to grow potatoes. But they thought potatoes were weird, and wouldn't touch them.
+- sunny | gua:angry:down gua2:angry:down | back=potatopile shots=wcx | T: ROYAL POTATOES. KEEP OUT. | So he planted a field, and put soldiers around it. Like it was full of treasure.
+- night | pea:smug:cover pea2:grin:cover | back=potatopile shots=wcxw | T: THEN, AT NIGHT... | At night, the guards went home on purpose. So everybody snuck in and stole them, and planted them. Genius.
+- study | his:angry:shrug | shots=wcw | B: NONSENSE. | Except it never happened. The historian who looks after the king's palaces says it's nonsense.
+- kitchen | fre:gag:cover | shots=wcw | T: HE NEVER ATE ONE | He even checked the old royal menus. The king never ate a potato. Not boiled. Not fried. He liked Italian food.
+- sunny | pea:happy:hold:shovel | shots=wcw | T: THEY ALREADY HAD THEM | Germans were already growing potatoes about a hundred years before that. And they only got really popular after the king was dead.
+- sunset | tou:happy:down | back=potatopile shots=wcw | T: BUT GO TO HIS GRAVE... | But if you go to his grave today, it's covered in potatoes. Visitors leave them there, to say thank you.
+- gold | his:tired:shrug | fx=potatoes shots=wcw lower=150 | Q: Did you know this one? | The historian has mostly given up correcting people. He says the legend has beaten the truth.
+
+### 155 shakespeare-curse | Shakespeare Put a Curse on His Own Grave 💀 | Shakespeare's cursed grave | adventure | 134
+caption: Then in 2016, scientists scanned it. Something's off. Where do you think his head is?
+tags: #historytok #shakespeare #mystery #booktok #furrytok
+src: Smithsonian Magazine, "Did Shakespeare Lose His Head?" (2016)
+cast: sha=badger.suit.navy vic=goat.robe.black.glasses arc=otter.sweater.green.glasses arc2=husky.sweater.orange rob=weasel.sweater.black doc=boar.suit.brown.tophat
+map1: -1.2,52.0,5; Stratford-upon-Avon,-1.71,52.19,1; London,-.12,51.5,0; England,-1.0,52.75,2
+- night | . | back=skull shots=pp | S: CREEEAK | There's a curse on Shakespeare's grave. And his head might be missing.
+- map | . | . | T: 1616 | He died in 1616, and he was buried inside the church in his hometown.
+- study | sha:determined:hold:quill | shots=wcw | T: THE WARNING | Most gravestones say your name. His says, bless the man who leaves these stones alone. And cursed be he that moves my bones.
+- night | rob:worried:hold:shovel | shots=wcw | T: WHY SO SCARY? | He had a good reason. Back then, old graves got dug up all the time, to make room for new ones.
+- cavern | rob:shock:hold:lamp doc:smug:hold:cash | shots=wcx | T: THE RUMOR | Then, in 1879, a magazine told a wild story. It said that a doctor had paid grave robbers to steal his skull, back in 1794. Everybody thought it was made up.
+- cavern | arc:determined:point arc2:worried:down | fx=static shots=wcx | T: 2016: THE SCAN | In 2016, archaeologists were allowed to scan the grave with radar. They didn't touch a thing.
+- radar | arc:shock:point | shots=wcw | B: SOMETHING'S WRONG HERE. | He was only about three feet down, with no sign of a coffin. And right where his head should be, the ground had been messed with.
+- cavern | vic:angry:shrug arc2:worried:shrug | shots=wcx | T: SO IS IT GONE? | It looks like somebody dug there, and filled it back in. But radar can't really see bones. So nobody can say for sure.
+- gold | sha:smug:shrug | fx=motes shots=wcw lower=150 | Q: Where do you think it is? | And the church won't open it up to check. Would you?
+
+### 156 mozart-starling | Mozart Held a Funeral for His Bird 🐦 | Mozart's bird knew his song | playful | 134
+caption: There was a procession, veils, and a poem. What would you do for your pet?
+tags: #historytok #mozart #classicalmusic #birdtok #furrytok
+src: Wikipedia, "Mozart's starling"
+cast: moz=retriever.suit.red shop=raccoon.suit.brown fri=poodle.suit.purple fri2=badger.suit.black fri3=rabbit.suit.black exp=goat.suit.green.glasses
+map1: 14.5,47.8,9; Vienna,16.37,48.21,1; Salzburg,13.04,47.8,0; Austria,14.4,47.2,2
+- home | . | back=starling fx=notes shots=pp | S: TWEEEET | Mozart had a pet bird that could sing his music. And when it died, he gave it a real funeral.
+- map | . | . | T: MAY 27, 1784 | He lived in Vienna, and one day he went to a pet shop.
+- store | moz:shock:point shop:happy:down | back=starling fx=notes shots=wcx | B: THAT'S MY SONG! | There was a starling in there, whistling a tune. And it sounded almost exactly like a piano concerto that he'd just finished.
+- study | moz:laugh:hold:quill | fx=notes shots=wcw | T: 2 NOTES WRONG | He wrote the bird's version down in his notebook. It held one note too long, and it sang another one a little too high. Next to it he wrote, that was beautiful.
+- curtain | exp:worried:shrug | fx=notes shots=wcw | T: WAIT. HOW? | So how did a bird know a song that hadn't been performed yet? Nobody knows. Maybe he'd been in there before, whistling it. Starlings copy everything.
+- home | moz:happy:hold:gift | back=starling shots=wcw | T: SOLD | He bought it on the spot. And it lived with him for three years.
+- sunset | moz:sad:down fri:sad:down fri2:sad:cover | shots=wcxw | T: JUNE 4, 1787 | When it died, he buried it in the garden. He got his friends to walk in a line, wearing heavy veils, and singing.
+- sunset | moz:sad:hold:scroll | shots=wcw | T: HE WROTE A POEM | Then he read a poem he'd written about it. It was part sad, and part joke. He called him a little fool.
+- gold | moz:happy:down | back=starling fx=motes shots=wcw lower=150 | Q: What would you do for your pet? | You can still hear that bird's song today. It's in piano concerto number seventeen.
+
+### 157 haydns-head | They Stole a Famous Composer's Head 🎼 | They stole Haydn's head | playful | 140
+caption: It was missing for 145 years. And now there are two heads in his grave. What?!
+tags: #historytok #weirdhistory #classicalmusic #truecrime #furrytok
+src: Wikipedia, "Haydn's head"
+cast: ros=fox.suit.green pet=weasel.suit.black.glasses gra=bear.sweater.brown pri=lion.mil.red.crown cop=wolf.mil.navy.officer wif=cat.suit.pink off=badger.suit.navy
+- night | . | back=skull shots=pp | S: SNATCH | When the famous composer Joseph Haydn died, somebody stole his head.
+- night | gra:worried:hold:shovel ros:smug:hold:cash | shots=wcx | T: VIENNA, JUNE 1809 | It was two of his fans. A few days after the funeral, they paid the gravedigger to go and get it for them.
+- lab | pet:happy:point | back=skull shots=wcw | T: WHY?! | They were into a fake science that said you could tell how smart somebody was from the bumps on their head. They wanted to find the music bump.
+- lab | pet:laugh:cheer | back=skull shots=wcw | B: I FOUND THE MUSIC BUMP! | They said they found it, and that it was very well developed.
+- throne | pri:shock:cover | shots=wcw | T: 1820. UH OH. | Eleven years later, a prince decided to move Haydn to a nicer grave. They opened it up. And there was a wig, but no head.
+- home | cop:angry:point wif:worried:shrug ros:worried:cover | shots=wcxw | T: IT'S IN THE MATTRESS | The police searched the thief's house. He'd hidden the skull in the mattress, and it's said that his wife lay down on top of it, and told them to go away.
+- throne | ros:smug:hold:gift pri:happy:down | back=skull shots=wcx | T: THE SWITCH | The prince offered money for it. So they gave him a skull. Somebody else's skull.
+- temple | off:happy:point | fx=confetti shots=wcw | T: 1954 | The real one got passed around for generations. Finally, in 1954, they put Haydn back together.
+- cavern | . | back=skulls fx=motes shots=pp lower=150 | Q: Would you have noticed? | But nobody ever took out the fake one. So today, there are two skulls in Haydn's grave.
+
+### 158 jeremy-bentham | A Dead Philosopher Sits in a London University 🪑 | He's been sitting there since he died | playful | 112
+caption: He asked for it in his will. You can go visit him today. Would you want this?
+tags: #historytok #weirdhistory #london #philosophy #furrytok
+src: Wikipedia, "Jeremy Bentham" (auto-icon); UCL Bentham Project
+cast: ben=goat.suit.black doc=badger.suit.brown.glasses stu=raccoon.sweater.purple stu2=fox.sweater.green tou=rabbit.sweater.pink pro=walrus.suit.navy.glasses
+- study | ben:smug:down tou:shock:point | shots=wcx | S: HELLO | There's a man sitting in a university in London. He died in 1832. He's still there.
+- study | ben:happy:point | shots=wcw | T: JEREMY BENTHAM | He was Jeremy Bentham, a famous philosopher. He believed in doing whatever helps the most people.
+- office | ben:determined:hold:scroll doc:shock:down | shots=wcx | B: STUFF ME. | So he thought, why waste a perfectly good body? He wrote it in his will. Use me for science. And then dress me up, and put me on display.
+- lab | doc:worried:down | shots=wcw | T: SO THEY DID | His friend, a doctor, did exactly that. They padded his skeleton with hay, put him in one of his black suits, and sat him down in his favorite chair.
+- lab | doc:gag:cover | shots=wcw | T: ONE PROBLEM: THE HEAD | He also wanted his real head on there. The doctor tried to preserve it. It went very wrong. It came out so creepy that they made him a new one, out of wax.
+- school | stu:grin:cover stu2:laugh:cheer | shots=wcx | T: COLLEGE KIDS FOUND IT | For years, the real head was kept in there with him. Then students kept pulling pranks with it, so it got locked away.
+- office | pro:worried:shrug ben:smug:down | shots=wcx | T: THE MYTH | People say he still goes to all the college meetings, and gets marked down as present, but not voting. That's a myth. He's only been to one, in 2013.
+- city | tou:happy:cheer | shots=wcw | T: YOU CAN VISIT HIM | In 2020 they moved him to the student center. He's right by the front door.
+- gold | ben:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you want this? | He looks great for a guy who's over two hundred and seventy.
+
+### 159 jenkins-ear | They Fought a War Over a Guy's Ear 👂 | A war over an ear | playful | 150
+caption: It's really called the War of Jenkins' Ear. Best war name ever, or worst?
+tags: #historytok #weirdhistory #funnyhistory #pirates #furrytok
+src: Wikipedia, "War of Jenkins' Ear"
+cast: jen=otter.mil.blue.tricorn spa=wolf.mil.red.officer pol=boar.suit.navy pol2=goat.suit.brown.glasses kin=lion.mil.red.crown law=retriever.mil.blue.tricorn wri=badger.suit.black.glasses
+map1: -76,20,34; Cuba,-79.5,22,1; Cartagena,-75.5,10.4,0; Jamaica,-77.4,18.1,0; Florida,-81.6,28,2
+- court | jen:angry:hold:gift pol:shock:cover | shots=wcx | S: EWWWW | England and Spain once fought a war that's named after a guy's ear.
+- map | . | . | T: 1731 | The guy was Robert Jenkins, a British ship captain. He was sailing near Cuba.
+- sea | spa:angry:point jen:worried:down | back=ship shots=wcx | T: STOP THAT SHIP | A Spanish patrol stopped him, to search for smuggled goods. There was a fight. And Jenkins said the captain cut off his ear.
+- sea | spa:smug:point | shots=wcw | B: TELL YOUR KING HE'S NEXT. | The story goes that he told Jenkins, take that to your king, and tell him I'd do the same to him.
+- harbor | jen:tired:shrug | shots=wcw | T: AND THEN... NOTHING | He went home and complained. And nobody really cared.
+- court | pol:determined:point jen:happy:hold:gift | fx=papers shots=wcxw | T: 7 YEARS LATER | Then in 1738, some politicians wanted a war with Spain. And they remembered him. The famous story is that he stood up in Parliament, and showed them his ear, in a jar.
+- study | wri:worried:shrug | shots=wcw | T: DID HE REALLY? | There's no solid proof he brought the jar. But it worked. The war started in 1739.
+- storm | law:shock:cover kin:worried:shrug | back=ship fx=smoke shots=wcx | T: NOBODY WON | It dragged on for years, and thousands of people died, mostly from disease. When it was over, almost nothing had changed.
+- gold | jen:worried:shrug | fx=motes shots=wcw lower=150 | Q: Best war name ever? | George Washington's brother fought in it. He named his house after his admiral, Vernon. That's Mount Vernon.
+
+### 160 cod-wars | Iceland Beat Britain in a War Over Fish 🐟 | Iceland won a war over fish | playful | 126
+caption: Tiny coast guard, huge navy, one secret weapon: scissors. Who were you rooting for?
+tags: #historytok #weirdhistory #iceland #fish #furrytok
+src: Wikipedia, "Cod Wars"
+cast: ice=husky.sweater.blue ice2=polar.mil.blue.officer bri=badger.mil.navy.officer fis=walrus.sweater.orange min=boar.suit.black gen=lion.mil.olive.officer
+map1: -12,60,34; Iceland,-18.8,64.9,1; Britain,-2.5,54,0; Norway,8.5,61,2
+- storm | . | back=ram shots=pp | S: CRUNCH | Iceland once took on the British navy in a war over fish. And Iceland won. Three times.
+- map | . | . | T: 1958 TO 1976 | Iceland is tiny. It has no army. But a lot of its money came from one thing. Cod.
+- harbor | fis:happy:hold:bucket ice:angry:point | shots=wcx | T: THAT'S OUR FISH | And British boats kept coming over, and catching tons of it. So Iceland drew a line in the ocean, and said, stay out.
+- office | min:smug:shrug | shots=wcw | B: NO. | Britain ignored it, and sent the navy to protect its fishermen. So Iceland moved the line farther out. Twelve miles. Then fifty. Then two hundred.
+- storm | ice2:smug:hold:scissors | back=gunboats shots=wcw | S: SNIP | Iceland only had a few small patrol boats. But they had a secret weapon. A cutter that they dragged behind them, to slice the British nets right off.
+- storm | bri:angry:fist ice2:angry:fist | back=ram shots=wcx | T: 55 CRASHES | So the ships started ramming each other. In the last Cod War alone, there were fifty five crashes.
+- office | ice:determined:point gen:shock:cover | shots=wcx | T: THE REAL SECRET WEAPON | Then Iceland played its best card. It hosted a really important base, for watching Soviet submarines. And it said, fine. We'll quit NATO.
+- curtain | min:tired:hold:paper ice:laugh:cheer | fx=confetti shots=wcx | T: 1976: ICELAND WINS | Britain backed down. Today, that two hundred mile limit is the rule for pretty much the whole world.
+- gold | ice:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Who were you rooting for? | One Icelandic engineer did lose his life. But almost all of it was just very angry boats.
+
+### 161 rosetta-stone | One Broken Rock Cracked a Lost Language 🪨 | The rock that cracked the code | adventure | 122
+caption: Nobody could read hieroglyphs for about 1,400 years. Then a soldier found this. Should it go back to Egypt?
+tags: #historytok #ancientegypt #language #archaeology #furrytok
+src: Wikipedia, "Rosetta Stone"; British Museum
+cast: sol=retriever.mil.blue.bicorne wor=bear.sweater.brown eng=badger.mil.red.officer you=goat.suit.navy.glasses cha=fox.suit.brown bro=rabbit.suit.green pri=lynx.robe.white
+map1: 31,30.3,7; Rosetta,30.42,31.4,1; Cairo,31.24,30.04,0; Egypt,30.2,28.6,2
+- desert | . | back=rstone shots=pp | S: CLUNK | For about fourteen hundred years, nobody on Earth could read ancient Egyptian. Then somebody found a broken rock.
+- map | . | . | T: JULY 1799 | Napoleon's army was in Egypt. His soldiers were fixing up an old fort, near a town called Rosetta.
+- desert | sol:shock:point wor:shock:hold:shovel | back=rstone shots=wcx | B: STOP! LOOK AT THIS! | And built into it was a dark stone, covered in writing. An officer saw it, and knew right away that it was important.
+- desert | sol:happy:point | back=rstone shots=pwc | T: SAME TEXT, 3 WAYS | It had the same message written three ways. Hieroglyphs. Another kind of Egyptian. And Greek. And people could still read Greek.
+- harbor | eng:smug:point | back=ship shots=wcw | T: THEN BRITAIN TOOK IT | Then the British beat the French, and took the stone home with them. It's been in the British Museum since 1802.
+- study | you:determined:hold:scroll cha:determined:hold:scroll | fx=papers shots=wcx | T: THE RACE | It still took more than twenty years. An Englishman, Thomas Young, figured out a king's name. But the one who really cracked it was a Frenchman, Jean-François Champollion.
+- study | cha:laugh:cheer bro:shock:down | fx=papers shots=wcx | B: I'VE GOT IT! | In 1822, the story goes, he ran to his brother, yelled, I've got it, and passed out on the floor.
+- temple | pri:tired:hold:scroll | shots=wcw | T: SO WHAT DOES IT SAY? | And the message itself? It's a very boring announcement, about how great the young king was.
+- gold | cha:happy:cheer | back=rstone fx=motes shots=wcw lower=150 | Q: Should it go back to Egypt? | But it gave us back three thousand years of history.
+
+### 162 cleopatra-time | Cleopatra Lived Closer to the iPhone Than the Pyramids 📱 | Cleopatra will break your brain | playful | 112
+caption: Do the math. It checks out. What other history fact broke your brain?
+tags: #historytok #cleopatra #ancientegypt #didyouknow #furrytok
+src: Wikipedia, "Cleopatra" and "Great Pyramid of Giza"
+cast: cle=cat.robe.yellow.crown pha=lion.robe.white.crown tea=badger.suit.green.glasses kid=hamster.sweater.red cae=boar.robe.red.laurel tou=raccoon.sweater.blue mam=polar.sweater.white
+- egypt | cle:smug:hold:phone | shots=wcw | S: WAIT, WHAT? | Cleopatra lived closer in time to the iPhone than to the building of the pyramids.
+- school | tea:determined:point kid:shock:down | shots=wcx | T: LET'S DO THE MATH | The Great Pyramid was finished around 2560 BC. Cleopatra was born around 69 BC. That's about twenty five hundred years.
+- city | tou:happy:hold:phone | shots=wcw | T: 2007 | The first iPhone came out in 2007. That's only about two thousand years after her.
+- egypt | cle:happy:point cae:shock:down | shots=wcx | B: THOSE? THEY'RE ANCIENT. | So to her, the pyramids were already ancient. Egypt already had tourists going to look at them.
+- throne | cle:determined:hold:scroll | shots=wcw | T: SHE WAS GREEK | And here's another one. Her family wasn't originally Egyptian. They were Greek. One of Alexander the Great's generals took over Egypt, and she came from him.
+- throne | cle:smug:point pha:shock:down | shots=wcx | T: ABOUT 300 YEARS | Her family ruled for about three hundred years. And as far as we know, she was the first one who bothered to learn the Egyptian language.
+- night | cle:smug:cover cae:shock:cheer | shots=wcx | T: SMUGGLED IN A SACK | To meet Julius Caesar, she's said to have had herself snuck into the palace. Not in a rug, like the movies. In a bed sack.
+- snowtown | mam:worried:down | fx=snow shots=wcw | T: BONUS | And while the pyramids were being built, there were still woolly mammoths alive, on an island near Siberia.
+- gold | cle:laugh:hold:phone | fx=motes shots=wcw lower=150 | Q: What fact broke your brain? | Ancient history is a lot longer than you think.
+
+### 163 winchester-house | The Truth About the Winchester Mystery House 👻 | The haunted house lie | playful | 134
+caption: 160 rooms, stairs to nowhere, and a ghost story someone made up. Would you spend the night?
+tags: #historytok #haunted #mythbusting #california #furrytok
+src: Wikipedia, "Winchester Mystery House"; Mary Jo Ignoffo, Captive of the Labyrinth
+cast: sar=cat.suit.black wor=bear.sweater.orange wor2=raccoon.sweater.green gho=weasel.robe.white his=badger.suit.green.glasses tou=rabbit.sweater.pink bro=fox.suit.purple.tophat
+map3: -121.4,37.7,5; San Jose,-121.95,37.32,1; San Francisco,-122.42,37.77,0; California,-120.4,36.9,2
+- sunset | . | back=mansion shots=pp | S: BOOOO | This house has a hundred and sixty rooms, stairs that don't make sense, and doors that open onto nothing. And they say it was built for ghosts.
+- night | sar:worried:down gho:angry:point | shots=wcx | T: THE LEGEND | The story goes that Sarah Winchester was the widow of the rifle king. A psychic told her that she was haunted by everybody those guns had killed. If she ever stopped building, she'd die.
+- sunny | wor:tired:hold:shovel wor2:tired:down | shots=wcx | T: 24 HOURS A DAY, 38 YEARS? | So they say that workers hammered day and night, for thirty eight years.
+- map | . | . | T: THE REAL SARAH | The real Sarah did move to San Jose, California, and she really did buy a small farmhouse there, and keep adding to it.
+- study | his:angry:shrug | fx=papers shots=wcw | B: THERE WAS NO PSYCHIC. | But historians can't find that psychic anywhere. The first time his name shows up is in a book from 1967. And she gave her workers breaks, sometimes for months.
+- home | sar:happy:point | shots=wcw | T: THE WEIRD STAIRS | The strange little stairs? They have tiny steps because she was small, and in poor health.
+- night | sar:shock:cover | fx=smoke shots=wcw | S: RUMBLE | And the doors to nowhere? In 1906, a huge earthquake wrecked part of the house. She cleaned it up, and never rebuilt it. So now some doors open into thin air.
+- stage | bro:smug:hold:cash tou:shock:down | back=mansion shots=wcx | T: 9 MONTHS LATER | Nine months after she died, it opened as a tourist attraction. And a ghost story sells a lot more tickets.
+- gold | sar:smug:shrug | fx=motes shots=wcw lower=150 | Q: Would you spend the night? | She was really just a smart, private, very rich woman, who liked building things.
+
+### 164 jeffersons-moose | He Mailed a Dead Moose to France to Win an Argument 🫎 | He mailed a moose to France | playful | 126
+caption: A French scientist said American animals were tiny. So Thomas Jefferson sent proof. How petty are you?
+tags: #historytok #weirdhistory #funnyhistory #moose #furrytok
+src: Monticello, Thomas Jefferson Encyclopedia, "American Moose"
+cast: jef=retriever.suit.blue buf=poodle.suit.purple.glasses sul=bear.mil.blue.tricorn hel=raccoon.sweater.brown ass=mouse.suit.green
+- study | jef:smug:point | back=moose shots=pwc | S: THUD | Thomas Jefferson got so mad at a scientist, that he had a dead moose sent across the ocean, to prove him wrong.
+- curtain | buf:smug:shrug | shots=wcw | B: AMERICA'S ANIMALS? TINY. | The scientist was the Count de Buffon, the most famous naturalist in France. He'd written that animals in America were smaller and weaker, because the whole continent was just bad for living things.
+- office | jef:angry:fist | fx=papers shots=wcw | T: JEFFERSON WAS NOT HAPPY | Jefferson took that very personally. He wrote pages of numbers about bears, and beavers. He had their weights and everything.
+- office | jef:determined:hold:quill | shots=wcw | T: JANUARY 1786 | Then he moved to Paris, as America's minister. And he wrote to a friend in New Hampshire. Please send me a moose. A big one.
+- snowtown | sul:tired:hold:shovel hel:tired:down | fx=snow shots=wcx | T: POOR JOHN SULLIVAN | His friend, General John Sullivan, had to actually go and do it. He said it was difficult.
+- sea | . | back=ship shots=p | T: MORE THAN A YEAR LATER | After more than a year, a box finally got to Paris, with skin, bones, and horns inside.
+- study | jef:worried:shrug ass:gag:cover | back=moose shots=wcx | T: IT WAS GOING BALD | But most of its hair had fallen out. And the horns weren't even from the same moose.
+- study | jef:worried:hold:letter | shots=wcw | B: SORRY ABOUT THE HORNS. | Jefferson sent it over anyway, with a note, apologizing for the hair. And saying that the horns are usually much bigger. Really.
+- gold | jef:laugh:cheer | back=moose fx=motes shots=wcw lower=150 | Q: How petty are you? | Jefferson said that Buffon promised to fix it in his next book. But he died before he could.
+
+### 165 toledo-war | Ohio and Michigan Went to War Over Toledo 🏈 | Ohio and Michigan went to war | playful | 122
+caption: One injury. One penknife. And Michigan got the better deal. Whose side are you on?
+tags: #historytok #ohio #michigan #funnyhistory #furrytok
+src: Wikipedia, "Toledo War"
+cast: ohi=badger.mil.red.shako mic=wolf.mil.blue.shako two=fox.suit.brown she=bear.mil.navy.officer jud=goat.suit.black.glasses jac=greyhound.suit.navy min=otter.sweater.orange
+map1: -84.5,43.2,11; Toledo,-83.54,41.65,1; Ohio,-82.9,40.4,2; Michigan,-84.6,43.4,2; Upper Peninsula,-87.4,46.35,0
+- sunny | ohi:angry:fist mic:angry:fist | shots=wcx | S: CHARGE! | Ohio and Michigan hate each other in football. But in 1835, they actually went to war. Over Toledo.
+- map | . | . | T: THE TOLEDO STRIP | There was a thin strip of land on the border, and old maps and laws didn't agree on who owned it. Both sides wanted it, because of the river.
+- sunny | mic:determined:point ohi:determined:point | shots=wcx | T: SEND IN THE TROOPS | So both governors sent soldiers. They mostly got lost, and yelled at each other.
+- jungle | mic:angry:point ohi:shock:cheer | shots=wcx | S: BANG | The one big battle was when Michigan caught some Ohio surveyors, and fired a few shots. They say they aimed at the sky.
+- night | jud:worried:cover | shots=wcw | T: THE MIDNIGHT COURT | Ohio needed to hold a court in Toledo, to prove it was theirs. So the judges snuck in at midnight, did it as fast as they could, and ran.
+- street | she:shock:cover two:angry:point | shots=wcx | T: THE ONLY CASUALTY | In the whole war, one person got hurt. A Michigan deputy, stabbed with a little penknife. The guy who did it was named Two Stickney. His brother was named One.
+- office | jac:determined:point mic:angry:down | shots=wcx | B: MICHIGAN, HERE'S THE DEAL. | Finally, the government stepped in. Michigan could become a state if it gave up Toledo. And as a consolation prize, it got the Upper Peninsula.
+- woods | mic:shock:hold:gold min:laugh:cheer | shots=wcx | T: MICHIGAN WAS FURIOUS... | They thought it was a frozen wasteland. Then people found huge amounts of copper and iron up there. It was worth a fortune.
+- gold | ohi:worried:shrug | fx=motes shots=wcw lower=150 | Q: Whose side are you on? | So Ohio won the war. And Michigan won the prize.

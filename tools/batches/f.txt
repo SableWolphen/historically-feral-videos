@@ -1,0 +1,229 @@
+### 136 microwave-candy | He Never Finished School. He Gave Us the Microwave. 🍿 | The candy bar that changed kitchens | playful | 112
+caption: The first one weighed 750 pounds. And his bonus was two dollars. What's the first thing you'd cook?
+tags: #historytok #science #invention #microwave #furrytok
+src: Wikipedia, "Percy Spencer"
+cast: per=bear.suit.brown boss=badger.suit.navy.glasses cow=otter.robe.white.glasses sol=retriever.mil.olive lady=rabbit.suit.pink kid=hamster.sweater.yellow
+- lab | per:shock:cheer | fx=popcorn shots=wcw | S: POP POP POP | The microwave was made by accident, by a man who never finished grammar school. At least, that's how the story goes.
+- study | per:determined:hold:scroll | shots=wcw | T: PERCY SPENCER | His name was Percy Spencer. He joined the Navy, and taught himself science from textbooks, while he was standing guard at night.
+- radar | per:determined:point sol:neutral:down | shots=wcx | T: WORLD WAR 2 | Then he worked at a company called Raytheon, on radar. The kind that spotted enemy planes.
+- lab | per:shock:down | shots=wcw | T: SOMETHING'S STICKY | The legend says he was standing next to a running radar machine, when he felt something weird. The candy bar in his pocket had melted.
+- lab | per:happy:point cow:worried:down | shots=wcx | T: OTHER PEOPLE NOTICED TOO | Other workers had noticed the heat before. But Percy wanted to know what else it could do.
+- kitchen | per:laugh:cheer | fx=popcorn shots=wcw | T: TEST 1: POPCORN | So he tried popcorn. It popped all over the place.
+- lab | cow:shock:cover per:laugh:shrug | shots=wcx | S: SPLAT | Then somebody tried an egg. Supposedly, it blew up right in a coworker's face.
+- store | lady:shock:point | back=micro shots=pwc | T: 6 FEET TALL. 750 POUNDS | The first microwave you could buy came out around 1947. It was as big as a refrigerator, and it cost about five thousand dollars.
+- gold | per:smug:hold:cash | fx=motes shots=wcw lower=150 | Q: What would you cook first? | And his bonus from the company, for the patent? Two dollars.
+
+### 137 slinky | The Slinky Was a Mistake on a Navy Ship Project 🌀 | The Slinky was a mistake | playful | 136
+caption: He invented it, then left it all behind. She saved it. Did you have one of these?
+tags: #historytok #toys #invention #womenshistory #furrytok
+src: Wikipedia, "Slinky"; New York Times obituary of Betty James, 2008
+cast: ric=raccoon.suit.brown bet=rabbit.suit.green cus=bear.sweater.blue kid=hamster.sweater.red kid2=mouse.sweater.yellow sol=retriever.mil.olive ast=husky.space.white
+- home | . | back=slinky shots=pp | S: SHINK SHINK | One of the most famous toys ever started as a spring falling off a shelf.
+- lab | ric:shock:point | shots=wcw | T: 1943 | It was World War Two. Richard James was an engineer, working with springs for the Navy. He knocked one off a shelf. And instead of just falling, it walked down.
+- home | ric:laugh:cheer bet:happy:down | shots=wcx | B: I THINK IT'S A TOY! | He spent about a year finding the perfect kind of wire. And his wife Betty came up with the name. Slinky.
+- store | ric:worried:down bet:worried:down | shots=wcx | T: NOVEMBER 27, 1945 | They got to show it off at a department store in Philadelphia. They were scared nobody would buy one.
+- store | cus:happy:cheer kid:laugh:cheer kid2:happy:cheer | fx=confetti shots=wcx | T: 400 IN 90 MINUTES | They set up a ramp, and let it walk. All four hundred of them sold out in ninety minutes.
+- night | ric:determined:down bet:shock:down | shots=wcx | T: 1960 | Then, in 1960, Richard left. He moved to Bolivia to join a religious group. Betty had six kids, and a company to run.
+- office | bet:determined:point | shots=wcw | T: SHE TOOK OVER | So she ran it. For almost forty years. She turned it into one of the best known toys in the world.
+- jungle | sol:smug:point | shots=wcw | T: EVEN IN WAR | In Vietnam, soldiers used metal Slinkys as radio antennas. And in 1985, one flew on the space shuttle.
+- gold | bet:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Did you have one? | It didn't walk very well up there. No gravity.
+
+### 138 play-doh | Play-Doh Used to Be Wallpaper Cleaner 🎨 | Play-Doh cleaned wallpaper | playful | 128
+caption: A preschool teacher saved the whole company. Did you ever taste it? Be honest.
+tags: #historytok #toys #invention #didyouknow #furrytok
+src: Wikipedia, "Play-Doh"
+cast: joe=fox.suit.brown noa=goat.suit.navy.glasses kay=cat.sweater.pink kid=hamster.sweater.red kid2=mouse.sweater.yellow lady=retriever.suit.green sal=badger.suit.black
+- store | kid:happy:cheer kid2:laugh:cheer | back=doh shots=pwx | S: SQUISH | Play-Doh was never meant to be a toy. It was made to clean walls.
+- home | lady:tired:cover | fx=smoke shots=wcw | T: CINCINNATI, 1930s | Back in the 1930s, a lot of people heated their homes by burning coal. It left black soot all over the wallpaper. And you couldn't get wallpaper wet.
+- home | lady:happy:point | shots=wcw | T: THE SOLUTION | So a soap company made a soft, squishy putty. You just rolled it over the wall, and the soot came off.
+- office | joe:worried:down noa:sad:down | fx=papers shots=wcx | T: UH OH | But after World War Two, people switched to cleaner heat, and washable wallpaper. Nobody needed the putty anymore. The company was about to go broke.
+- school | kay:happy:point kid:happy:down | shots=wcx | T: KAY ZUFALL, TEACHER | Then came Kay Zufall, who taught nursery school. She'd read that you could use the putty for art projects. So she gave it to her kids. They loved it.
+- office | kay:determined:point joe:shock:down | shots=wcx | B: IT'S A TOY! | She told the owners, stop selling this as cleaner. Sell it as a toy.
+- office | joe:smug:hold:scroll kay:angry:shrug | shots=wcx | T: ALMOST A TERRIBLE NAME | They wanted to call it Rainbow Modeling Compound. Kay and her husband said no. Call it Play-Doh.
+- store | sal:laugh:hold:cash | back=doh shots=wcw | T: $3 MILLION BY 1958 | By 1958 they were selling almost three million dollars' worth. Since then, it's been billions of cans.
+- gold | kid:smug:hold:mug | fx=motes shots=wcw lower=150 | Q: Did you ever taste it? | And that smell? It's so famous that it's officially trademarked.
+
+### 139 popsicle | An 11 Year Old Invented the Popsicle by Accident 🧊 | A kid invented the Popsicle | playful | 132
+caption: He forgot his drink outside. That's it. That's the invention. What flavor was your favorite?
+tags: #historytok #invention #foodhistory #didyouknow #furrytok
+src: Wikipedia, "Frank Epperson"; NPR, "Frozen in Memory: The Popsicle"
+cast: fra=raccoon.sweater.red fr2=raccoon.suit.brown kid=hamster.sweater.yellow kid2=rabbit.sweater.green man=bear.suit.navy off=goat.suit.black.glasses
+map1: -121.4,37.7,5; San Francisco Bay,-122.35,37.75,1; Sacramento,-121.49,38.58,0; California,-120.5,37.0,2
+- home | . | back=popsicle shots=pp | S: BRRR | The Popsicle was invented by an eleven year old kid. Because he forgot to clean up.
+- map | . | . | T: 1905 | It was 1905, in the San Francisco Bay Area. The kid's name was Frank Epperson.
+- home | fra:happy:hold:glass | shots=wcw | T: SODA POWDER AND WATER | The story goes that he was mixing powdered soda with water on his back porch. He had a wooden stick in the cup, to stir it. Then he got distracted, and went inside.
+- snowtown | fra:tired:down | fx=snow shots=wcw | T: A VERY COLD NIGHT | And that night, it got really cold.
+- home | fra:shock:cheer | back=popsicle shots=wcw | B: IT'S FROZEN! | In the morning, it was frozen solid, with the stick standing straight up. So he pulled it out, and licked it.
+- school | fra:laugh:cheer kid:happy:cheer kid2:happy:cheer | shots=wcx | T: THE EPSICLE | He called it the Epsicle. Epperson, plus icicle. Then he just sort of kept it to himself, for years.
+- stage | fr2:happy:point man:happy:cheer | fx=popsicles shots=wcx | T: 17 YEARS LATER | He grew up, and in 1922 he served them at a fireman's ball. People went crazy for them.
+- office | fr2:smug:hold:scroll off:happy:down | shots=wcx | T: PATENTED IN 1924 | He got a patent in 1924. And the name changed to Popsicle. Pop's 'sicle.
+- gold | fr2:worried:shrug | fx=popsicles shots=wcw lower=150 | Q: What's your favorite flavor? | Then the Great Depression hit, and he needed money. So he sold the rights to one of the most famous treats on Earth.
+
+### 140 lobster-myth | Did Prisoners Really Refuse to Eat Lobster? 🦞 | The big lobster lie | playful | 150
+caption: Everybody tells this story. Food historians can't find any proof. Did you believe it?
+tags: #historytok #foodhistory #mythbusting #lobster #furrytok
+src: New England Historical Society, "7 Fun Facts About the Lobster" (food historian Sandy Oliver)
+cast: ser=raccoon.sweater.brown boss=boar.suit.navy.tricorn gov=goat.suit.black.puritan his=badger.suit.green.glasses fis=bear.sweater.orange lady=poodle.suit.purple can=otter.sweater.blue
+- kitchen | ser:gag:cover boss:angry:point | back=lobster shots=wcx | B: LOBSTER? AGAIN?! | You've probably heard this one. Lobster used to be so gross that servants made their bosses promise not to serve it too often.
+- beach | . | back=lobsters shots=pp | T: THIS PART IS TRUE | Here's what's true. When the English got to New England in the sixteen hundreds, lobsters were everywhere. They piled up on the beach, up to two feet deep.
+- beach | fis:shock:cheer | back=lobsters shots=wcw | T: 25 POUNDS | Some of them reportedly weighed twenty five pounds.
+- village | gov:worried:shrug | shots=wcw | T: PLYMOUTH | And yes, it was kind of embarrassing. When new people arrived, the governor apologized, because lobster and water was the best he could offer them.
+- study | his:angry:shrug | fx=papers shots=wcw | T: BUT THE PRISONER STORY? | But the story about servants and prisoners refusing to eat it? Food historians went looking for it. No contracts. No laws. No court records.
+- court | his:determined:point ser:worried:shrug | shots=wcx | B: WHERE'S THE PROOF? | It gets repeated all the time. But nobody has ever found the proof.
+- store | can:happy:hold:gift | shots=wcw | T: 1842: LOBSTER IN A CAN | What changed lobster was cans. Factories started canning it in Maine in the 1840s, and sent it all over the country.
+- kitchen | lady:happy:cheer | back=lobster shots=wcw | T: FANCY NOW | They caught so many that the big ones got hard to find. By 1880, they were canning tiny ones. And then it got expensive.
+- gold | his:laugh:shrug | fx=motes shots=wcw lower=150 | Q: Did you believe this one? | So it went from the beach, to a can, to a fancy restaurant.
+
+### 141 pineapple-rental | People Used to Rent a Pineapple for Parties 🍍 | They rented pineapples | playful | 138
+caption: Up to $8,000 in today's money, for one fruit. What would you rent to show off?
+tags: #historytok #weirdhistory #foodhistory #funnyhistory #furrytok
+src: Mental Floss, "The Super Luxe History of Pineapples"; Ian Visits, "When Londoners would rent pineapples"
+cast: lady=poodle.suit.purple man=fox.suit.green.tophat kin=lion.mil.red.crown gar=badger.sweater.brown mer=raccoon.suit.brown.tophat gue=rabbit.suit.pink gue2=boar.suit.navy
+- throne | lady:smug:point | back=pineapple shots=pwc | S: OOOOH | A few hundred years ago, people rented pineapples. Not to eat. Just to show off at parties.
+- beach | man:shock:point | shots=wcw | T: 1493 | Europeans first saw one in 1493, when Columbus landed on a Caribbean island. They were sweet, spiky, and like nothing back home.
+- sea | . | back=ship shots=p | T: MOST OF THEM ROTTED | But the trip across the ocean was so long, that most of them went bad on the way.
+- throne | kin:happy:hold:scroll gar:happy:down | back=pineapple shots=wcx | T: KING CHARLES II | So having a fresh one meant you were seriously rich. King Charles the Second of England had a painting made of himself, just getting handed a pineapple.
+- kitchen | gar:tired:hold:shovel | fx=embers shots=wcw | T: HEATED BY MANURE | Rich people tried growing them in England. They built special hot houses, and kept them warm with piles of rotting horse manure.
+- store | mer:grin:hold:cash | back=pineapple shots=wcw | T: UP TO $8,000 EACH | In the American colonies, one pineapple could cost as much as eight thousand dollars in today's money.
+- store | mer:smug:point lady:happy:hold:coin | shots=wcx | B: HAVE IT BACK BY MORNING. | So if you weren't that rich, you could rent one for the night. You'd bring it to a party, let everybody stare at it, and give it back.
+- home | gue:gag:cover gue2:shock:point | back=pineapple shots=wcx | T: THE SAME PINEAPPLE | The same one would go to party after party, until it started to rot. Then somebody finally got to eat it.
+- gold | lady:laugh:cheer | fx=motes shots=wcw lower=150 | Q: What would you rent? | Then big farms in Hawaii made them cheap. And now we put them on pizza.
+
+### 142 seacat-simon | The Navy Cat Who Won a Medal 🐈 | This cat won a war medal | adventure | 136
+caption: He's the only cat to ever get it. His name was Simon. Leave a 🐾 for him.
+tags: #historytok #cattok #navy #truestory #furrytok
+src: Wikipedia, "Simon (cat)"; PDSA Dickin Medal
+cast: sim=cat.mil.navy.officer cap=bear.mil.navy.officer doc=otter.robe.white.glasses sai=retriever.mil.white rat=rat.sweater.black sai2=raccoon.mil.white
+map1: 116,31.5,18; Yangtze River,119.6,32.2,1; Shanghai,121.47,31.23,0; Hong Kong,114.17,22.3,0; China,109.5,29.2,2
+- sea | sim:determined:point | shots=wcw | S: MEOW | Only one cat has ever won the medal for animal bravery in war. His name was Simon.
+- harbor | sai:happy:down sim:happy:cheer | shots=wcx | T: HIS JOB: RATS | Simon lived on a British warship, the Amethyst. A sailor had found him at the docks in Hong Kong. His job was catching rats, and he slept in the captain's hat.
+- map | . | . | T: APRIL 1949 | In 1949, during the Chinese civil war, the ship sailed up the Yangtze River. And it came under fire.
+- storm | sim:shock:cover cap:shock:cheer | fx=smoke shots=wcx | S: BOOM | A shell tore through the captain's cabin. The captain died from his wounds. Simon was burned, and hit with four pieces of metal.
+- lab | doc:determined:down sim:tired:down | shots=wcx | T: THEY DIDN'T THINK HE'D MAKE IT | The medical crew cleaned him up. They weren't sure he'd live. But he did.
+- sub | rat:smug:cheer sai2:shock:cover | shots=wcx | T: TRAPPED, AND FULL OF RATS | The ship was stuck in the river for weeks. And rats took over, getting into the little food they had left.
+- sub | sim:angry:fist rat:shock:cheer | shots=wcxw | T: BACK TO WORK | So Simon went back to work. He even took out the biggest, meanest one. And he sat with the wounded sailors, to cheer them up.
+- harbor | sai:happy:cheer sim:smug:hold:gift | fx=confetti shots=wcx | T: ABLE SEACAT SIMON | When they finally escaped, he was famous. They gave him a rank. Able Seacat.
+- sunset | sim:happy:down | fx=motes shots=wcw lower=100 | Q: Would you leave a paw for him? | He died that November, before he could be given his medal. The whole crew came to his funeral.
+
+### 143 ham-chimp | A Chimp Went to Space Before Any American 🐵 | The first chimp in space | adventure | 140
+caption: He did his job at 5,000 miles an hour, and he did it well. Did you know about Ham?
+tags: #historytok #space #nasa #truestory #furrytok
+src: Wikipedia, "Ham (chimpanzee)"; NASA History
+cast: ham=monkey.space.white sci=otter.robe.white.glasses sci2=badger.robe.white ast=husky.space.sky nav=bear.mil.navy.officer kid=hamster.sweater.red
+- launch | . | back=launchup shots=pp | S: 3... 2... 1... | Before America sent a person to space, it sent a chimpanzee.
+- lab | sci:worried:point | shots=wcw | T: CAN YOU EVEN THINK UP THERE? | It was 1961. Nobody knew what space would do to a brain. Could you still think? Could you still push the right button?
+- lab | ham:happy:point sci2:happy:down | shots=wcx | T: NUMBER 65 | So they trained a chimp to pull a lever when a light came on. If he got it right, he got a banana treat. They only called him Number 65, because nobody wanted a headline with a name if he died.
+- launch | ham:determined:down | back=launchup shots=wcw | T: JANUARY 31, 1961 | On January thirty first, he launched from Florida.
+- orbit | ham:shock:cheer | fx=embers shots=wcw | S: BEEP BEEP BEEP | And it went wrong. The rocket pushed too hard, and he went higher and faster than they had planned.
+- orbit | ham:determined:point | shots=wcw | T: HE DID HIS JOB | But when the light came on, he pulled the lever. Almost as fast as he did back home.
+- sea | nav:shock:point ham:happy:cheer | shots=wcx | T: 16 MINUTES AND 39 SECONDS | After sixteen minutes, he splashed down in the ocean. He was alive, and okay. And that's when they gave him a real name. Ham.
+- launch | ast:determined:cheer | back=rocket shots=wcw | T: HE WENT FIRST | Three months later, Alan Shepard became the first American in space.
+- gold | ham:happy:down | fx=motes shots=wcw lower=150 | Q: Did you know about Ham? | Ham lived in zoos for another twenty years or so. He's buried at the Space Hall of Fame in New Mexico.
+
+### 144 felicette | The Only Cat to Ever Go to Space 🐈‍⬛ | The only cat in space | serious | 142
+caption: Her name was Félicette. It took 56 years for her to get a statue. Did you know about her?
+tags: #historytok #space #cattok #truestory #furrytok
+src: Wikipedia, "Félicette"; International Space University
+cast: fel=cat.space.white sci=goat.robe.white.glasses sci2=poodle.robe.white pil=badger.mil.blue.officer guy=fox.sweater.green
+map2: 3,37,26; Launch site,-2.0,30.9,1; Paris,2.35,48.86,0; Algeria,3.2,27.2,2; France,2.5,46.4,2
+- night | fel:neutral:down | fx=motes shots=wcw | T: OCTOBER 18, 1963 | Only one cat has ever gone to space and come home alive. Almost nobody knows her name.
+- lab | sci:neutral:down sci2:worried:down | shots=wcx | T: FRANCE, 1963 | The Soviets had sent dogs. The Americans had sent chimps. The French decided to send a cat.
+- map | . | . | T: THE SAHARA DESERT | They bought fourteen cats and trained them for about two months, to handle noise, spinning, and small spaces. One was picked for the flight.
+- launch | . | back=launchup shots=pp | T: 8:09 AM | They launched her from a base in the Sahara Desert, early in the morning.
+- orbit | fel:neutral:down | fx=motes shots=wcw | T: 94 MILES UP | She went ninety four miles up. For about five minutes, she was weightless.
+- desert | pil:happy:point | shots=wcw | T: 13 MINUTES | Thirteen minutes after launch, her capsule came down on a parachute. A helicopter picked her up. She was alive.
+- sunset | sci2:sad:down | shots=wcw | T: SHE GAVE EVERYTHING | It didn't end the way you'd want. About two months later, scientists put her down, to study her brain. She was called Félicette.
+- city | guy:determined:point | shots=wcw | T: 2017 | For years, she was forgotten. Some stamps even said she was a different cat. Then, in 2017, a man started raising money for a statue.
+- sunset | fel:happy:down | fx=motes shots=wcw lower=100 | Q: Did you know about her? | It went up in France in 2019. She's sitting on top of the Earth, looking up at the sky.
+
+### 145 apollo-12-lightning | Lightning Hit Their Moon Rocket. Twice. ⚡🚀 | Lightning hit a moon rocket | adventure | 128
+caption: One engineer. One weird sentence. He saved the whole mission. Could you stay that calm?
+tags: #historytok #space #nasa #apollo #furrytok
+src: Wikipedia, "Apollo 12"; NASA History
+cast: con=husky.space.white bea=fox.space.white gor=bear.space.white aar=raccoon.suit.white.headset fli=badger.suit.navy.headset boss=boar.suit.white.headset
+- storm | . | back=rocketzap shots=pp | S: CRACK | In 1969, lightning hit a rocket on its way to the moon. Twice. With three astronauts inside.
+- launch | con:happy:cheer | back=rocket fx=rain shots=wcw | T: APOLLO 12 | It was Apollo 12, the second trip to land on the moon. They launched in the rain.
+- storm | . | back=rocketzap shots=pp | T: 36 SECONDS IN | Thirty six seconds after launch, lightning hit. Sixteen seconds later, it hit again.
+- orbit | con:shock:cheer bea:shock:cover gor:shock:down | shots=wcxw | T: EVERY WARNING LIGHT | Inside, everything went crazy. Almost every warning light came on at once. Their main power dropped out. They had no idea what had happened.
+- control | fli:shock:down boss:worried:down | shots=wcx | T: IN MISSION CONTROL | Back in Houston, the numbers on the screens turned into garbage. They might have to call it off, and send the crew home.
+- control | aar:determined:point | shots=wcw | B: TRY SCE TO AUX. | Then an engineer named John Aaron spoke up. He was in his twenties. He said, try S C E to aux.
+- control | fli:worried:shrug con:shock:down | shots=wcx | B: WHAT IS THAT? | Nobody knew what that meant. Not the flight director. Not the commander. But John had seen this exact garbage once before, in a test.
+- orbit | bea:happy:point | shots=wcw | S: CLICK | Alan Bean, on the ship, knew the switch. He flipped it. And the screens came back.
+- moon | con:laugh:cheer bea:happy:cheer | shots=wcx lower=150 | Q: Could you stay that calm? | Five days later, they were walking on the moon. All because one guy remembered one little switch.
+
+### 146 moon-customs | Astronauts Filled Out a Customs Form for the Moon 📋 | Moon rocks went through customs | playful | 112
+caption: Departure: Cape Kennedy. Stop: the moon. Cargo: moon rocks. Real form. What would you declare?
+tags: #historytok #space #nasa #funnyhistory #furrytok
+src: Space.com, "Back from the Moon, Apollo Astronauts Had to Go Through Customs"; U.S. Customs and Border Protection
+cast: nei=retriever.space.white buz=fox.space.white mic=badger.space.white off=walrus.mil.navy.officer doc=otter.robe.white.glasses
+map5: -156,24,34; Honolulu,-157.86,21.31,1; Splashdown,-169.15,13.3,0; Pacific Ocean,-146,30,2
+- moon | nei:happy:cheer buz:laugh:cheer | shots=wcx | S: ONE SMALL STEP... | They were the first people on the moon. And when they got home, there was paperwork.
+- office | off:determined:hold:paper | shots=wcw | B: ANYTHING TO DECLARE? | It's a customs form. The same kind of thing you sign when you fly in from another country.
+- office | nei:happy:hold:pen | shots=wcw | T: SIGNED BY ALL THREE | It's signed by Neil Armstrong, Buzz Aldrin, and Michael Collins. July twenty fourth, 1969.
+- moon | buz:grin:point | shots=wcw | T: FLIGHT ROUTE | Where did your flight start? Cape Kennedy, Florida. Any stops? The moon.
+- lab | nei:happy:hold:glass | shots=wcw | T: CARGO | And what are you bringing with you? Moon rock and moon dust samples.
+- map | . | . | T: ARRIVING IN HONOLULU | The form says they arrived in Hawaii. They had really splashed down in the middle of the Pacific Ocean.
+- sub | doc:worried:cover mic:tired:down | shots=wcx | T: MOON GERMS? | There was a line on it about spreading disease. That was no joke. NASA was so worried about moon germs that they kept them locked up for about three weeks.
+- curtain | off:laugh:shrug buz:laugh:shrug | shots=wcx | T: SO WAS IT REAL? | So was the form real? Yes, NASA says it's authentic. But they also said it was a little joke at the time.
+- gold | buz:laugh:hold:paper | fx=motes shots=wcw lower=150 | Q: What would you declare? | You can go to the moon. You still have to do the paperwork.
+
+### 147 mariner-1 | One Tiny Typo Destroyed an $18 Million Rocket 🚀 | One typo blew up a rocket | playful | 128
+caption: A single missing line. In 1962. What's the worst typo you ever made?
+tags: #historytok #space #nasa #coding #furrytok
+src: Wikipedia, "Mariner 1"; NASA Space Science Data Coordinated Archive
+cast: eng=raccoon.suit.white.glasses eng2=mouse.suit.navy.headset saf=bear.mil.navy.officer rep=fox.suit.green tec=weasel.sweater.brown wri=goat.suit.brown.glasses
+- launch | . | back=launchup shots=pp | S: UH OH | In 1962, a tiny typo helped destroy a rocket worth eighteen and a half million dollars.
+- control | eng:happy:cheer eng2:happy:down | shots=wcx | T: DESTINATION: VENUS | It was called Mariner 1, and it was supposed to be America's first trip to Venus.
+- launch | . | back=launchup shots=p | T: JULY 22, 1962 | It launched just fine. For a few minutes, everything looked good.
+- control | eng2:shock:point eng:shock:cover | fx=static shots=wcxw | S: BEEP BEEP BEEP | Then it started swerving. The computer was sending it the wrong directions, and it was heading down, toward the busy shipping lanes in the Atlantic.
+- control | saf:determined:fist | shots=wcw | T: SIX SECONDS LEFT | So the safety officer had to blow it up. If he'd waited six more seconds, it would've been too late.
+- sky | . | fx=boom shots=p | S: BOOM | It had been flying for less than five minutes.
+- office | tec:shock:hold:paper eng:angry:point | fx=papers shots=wcxw | T: FOUND IT | It took five days to find the mistake. A piece of equipment had failed. And in the backup math, somebody had left out one little line, drawn over one letter.
+- curtain | rep:shock:hold:newspaper wri:smug:shrug | shots=wcx | T: THE MOST EXPENSIVE HYPHEN IN HISTORY | Newspapers said it was a missing hyphen. A famous writer called it the most expensive hyphen in history. It was really an overline.
+- gold | eng:worried:shrug | fx=motes shots=wcw lower=150 | Q: What's your worst typo? | They fixed it, and launched a twin five weeks later. And that one made it to Venus.
+
+### 148 skylab-fine | Australia Gave NASA a Ticket for Littering 🎫 | NASA got a littering ticket | playful | 132
+caption: A space station fell on their town. So they fined NASA $400. Would you have paid it?
+tags: #historytok #space #nasa #australia #furrytok
+src: Mental Floss, "NASA's Unpaid $400 Littering Ticket"; Guinness World Records, "First fine for littering from space"; Esperance Museum
+cast: nas=badger.suit.white.glasses ran=bear.mil.green.officer far=hare.sweater.orange kid=hamster.sweater.red dj=raccoon.sweater.purple.headset may=walrus.suit.navy
+map3: 124,-29,30; Esperance,121.89,-33.86,1; Perth,115.86,-31.95,0; Australia,130,-25,2
+- night | . | back=meteor shots=pp | S: WHOOOSH | In 1979, America's space station fell out of the sky, all over Australia. So Australia wrote NASA a ticket. For littering.
+- orbit | . | fx=motes shots=p | T: SKYLAB | It was called Skylab. It was about as big as a house, and it weighed more than seventy tons.
+- control | nas:worried:shrug | shots=wcw | B: IT'LL BE FINE. | Nobody had a good way to bring it down. NASA tried to aim it at the ocean.
+- map | . | . | T: JULY 1979. THEY MISSED | Most of it did land in the ocean. The rest came down in Western Australia, near a town called Esperance.
+- night | far:shock:cover kid:shock:cheer | back=meteor shots=wcx | S: BOOM | People heard loud booms, and saw pieces burning across the sky. Nobody got hurt.
+- sunny | far:shock:point | shots=wcw | T: SPACE JUNK | The next day, they found chunks of a space station all over their farms.
+- sunny | ran:determined:hold:paper nas:worried:down | shots=wcx | T: $400 FOR LITTERING | So when NASA's people came to look at it, the town had a ticket ready for them. Four hundred dollars. It was a joke. Mostly.
+- office | nas:smug:shrug | shots=wcw | T: UNPAID FOR 30 YEARS | NASA never paid it. Thirty years later, in 2009, a radio host in California asked his listeners to chip in. And they paid the fine.
+- gold | may:laugh:hold:cash | fx=motes shots=wcw lower=150 | Q: Would you have paid it? | Guinness calls it the first fine ever for littering from space.
+
+### 149 moon-trees | NASA Lost Track of Trees That Went to the Moon 🌳 | They lost the moon trees | playful | 142
+caption: There might be one near you, and nobody noticed. Have you ever seen one?
+tags: #historytok #space #nasa #didyouknow #furrytok
+src: Wikipedia, "Moon tree"; NASA, "The Moon Trees"
+cast: roo=bear.space.white for=hare.mil.green.officer sci=otter.robe.white.glasses kid=hamster.sweater.red tea=cat.sweater.pink dav=raccoon.suit.white.glasses pre=lion.suit.navy
+- moon | . | fx=motes shots=p | S: SPROUT | There are trees growing on Earth right now that went to the moon. And for years, NASA forgot where they were.
+- orbit | roo:happy:hold:gift | shots=wcw | T: APOLLO 14, 1971 | In 1971, an astronaut named Stuart Roosa took about five hundred seeds with him. He used to fight forest fires, and the Forest Service had asked for his help.
+- lab | sci:worried:point for:worried:down | shots=wcx | B: WILL THEY GROW? | Redwoods, pines, sycamores. They wanted to find out if a trip around the moon would change them.
+- sunny | sci:happy:cheer for:laugh:cheer | shots=wcx | T: ABOUT 420 SEEDLINGS | Almost all of them grew. They looked exactly like normal trees.
+- city | pre:happy:cheer | fx=confetti shots=wcw | T: AMERICA'S 200TH BIRTHDAY | So for the country's two hundredth birthday, they gave them away. One went to the White House. One went to the emperor of Japan. The rest went to parks and schools.
+- office | dav:worried:shrug | fx=papers shots=wcw | T: OOPS | And nobody kept a good list.
+- school | kid:happy:point tea:shock:down | shots=wcxw | T: 1996: A THIRD GRADE CLASS | Twenty years later, a third grade teacher in Indiana and her class found a tree with a little sign. Moon tree. So they emailed NASA.
+- office | dav:shock:hold:paper | shots=wcw | B: WE HAVE MOON TREES?! | The scientist who answered had never even heard of them. So he put up a website, asking people to help find the rest.
+- gold | kid:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Have you ever seen one? | People are still finding them. And in 2022, NASA sent up new seeds, to make more.
+
+### 150 computer-bug | The First Computer Bug Was a Real Bug 🦋 | The first bug was a moth | playful | 134
+caption: They taped it into the logbook, and it's in a museum. What's the worst bug you've dealt with?
+tags: #historytok #computer #coding #didyouknow #furrytok
+src: JSTOR Daily, "The Bug in the Computer Bug Story"; Smithsonian National Museum of American History
+cast: eng=raccoon.suit.brown.glasses eng2=mouse.robe.white hop=badger.mil.navy.officer edi=bear.suit.black gam=fox.sweater.purple.headset
+- lab | . | back=moth shots=pp | S: FLAP FLAP | A famous early computer once stopped working. When they opened it up, there was an actual bug inside.
+- control | eng:tired:down | shots=wcw | T: SEPTEMBER 9, 1947 | It's 1947, at Harvard. The computer is called the Mark II. It fills up a room, and it runs on thousands of clicking metal switches.
+- control | eng:worried:shrug eng2:shock:point | shots=wcx | T: ERROR | And it keeps getting things wrong. So the engineers start checking it, one part at a time.
+- lab | . | back=mothbig shots=p | T: PANEL F, RELAY 70 | And there it is. Stuck inside switch number seventy. A dead moth.
+- office | eng:laugh:hold:pen eng2:laugh:cheer | shots=wcx | B: FIRST ACTUAL CASE OF BUG BEING FOUND. | They pulled it out, taped it into their notebook, and wrote, first actual case of bug being found.
+- study | eng2:smug:shrug | shots=wcw | T: WHY THAT'S FUNNY | But look at the joke. First actual case. That only makes sense if they already called problems bugs. And they did.
+- lab | edi:angry:point | shots=wcw | T: EDISON SAID IT IN 1878 | Thomas Edison was complaining about bugs in his inventions, all the way back in 1878.
+- curtain | hop:happy:point | shots=wcw | T: GRACE HOPPER | So who made it famous? Grace Hopper, a computer pioneer who worked in that lab. She loved telling this story. She didn't find the moth herself, though.
+- gold | gam:tired:shrug | back=moth fx=motes shots=wcw lower=150 | Q: What's your worst bug? | The notebook is at the Smithsonian. And the moth is still taped inside.
