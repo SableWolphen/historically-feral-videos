@@ -324,4 +324,34 @@ def pocket(sec):
             [s.synth(K.hat(), a + j + (w if j % 4 == 2 else 0), .045 if j % 4 else .03, .2, .04) for j in range(0, 16, 2)]
         if full: [s.n('gtr', a + j + (w if j % 4 == 2 else 0), V[k][i] + 12, 1.6, 64) for j, i in ((2, 0), (6, 2), (10, 1), (14, 3))]; e >= 4 and s.chord('str', V[k][:3], a, 15.5, 70)
     return s.out(1.1)
-SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce, feral=feral, tiptoe=tiptoe, pocket=pocket); K.TRACKS.update(SONGS)
+def sub(m, d):
+    """Deep bass with enough edge to be heard on a phone."""
+    t = T(d); f = K.hz(m); ph = 2 * np.pi * np.cumsum(f * (1 + .9 * np.exp(-t * 55))) / SR; x = np.sin(ph) * np.exp(-t * .9); return (np.tanh(2.6 * x) * .75 + .18 * filt(np.tanh(6 * x), [180, 900], 'band')) * np.minimum(1, t / .004) * np.minimum(1, (d - t) / .06).clip(0)
+_GH = [[(0, 67, 1.6), (3, 70, 1.6), (6, 74, 1.6), (8, 73, 1.6), (11, 74, 1.6), (14, 70, 1.6)], [(0, 67, 1.6), (3, 70, 1.6), (6, 75, 1.6), (8, 74, 2.5), (12, 70, 2.5)], [(0, 67, 1.6), (3, 70, 1.6), (6, 74, 1.6), (8, 73, 1.6), (11, 74, 1.6), (14, 79, 1.6)], [(0, 78, 1.6), (3, 74, 1.6), (6, 72, 1.6), (8, 69, 2.5), (12, 66, 2.5)]]
+_GC = [(55, 58, 62), (55, 58, 63), (55, 58, 62), (54, 57, 62)]; _GR = [31, 27, 31, 26]
+def _low(m): return m if m >= 29 else m + 12
+def lurk(sec, lead='pluck'):
+    """Slow dark beat, very deep bass, and one small sneaky tune that keeps coming back."""
+    s = Song(136, sec, 41)
+    s.part('drums', 'drums', .4, 0, .05).part('pizz', 45, .85, -.12, .22).part('box', 10, .42, .18, .38, lp=5500).part('harp', 6, .5 if lead == 'pluck' else .8, .1, .16, hp=170, lp=5000, duck=.2).part('mar', 12, .45, -.25, .2).part('choir', 52, .3, 0, .45, hp=200, lp=2500, duck=.45).part('str', 48, .3, 0, .35, hp=220, lp=3000, duck=.45).part('vc', 42, .4, .25, .22, lp=2500).part('clar', 71, .36, .2, .25, lp=3500)
+    KP = [(0, 7, 11), (0, 6, 14), (0, 7, 11), (0, 3, 10)]
+    for b in range(bars(s)):
+        a = b * 16; k = b % 4; e = b % 16; low = b >= 8 and e in (8, 9); q = b // 4; B2 = q % 4 == 1; full = b >= 12 and not low; H = _GH[k]; r = _low(_GR[k])
+        main, other = ('pizz', 'harp') if lead == 'pluck' else ('harp', 'pizz')
+        s.line(main, H, a, 98); (q % 2 == 1 or low) and s.line('box', H, a, 80, 12); full and s.line(other, H, a, 84, -12 if lead == 'pluck' else 0); B2 and s.line('mar', H, a, 82, 12 if lead == 'pluck' else 0)
+        if full and k in (1, 3): s.line('clar', [(8, H[-2][1], 3), (12, H[-1][1], 4)], a, 82)
+        if b >= 2 or low: s.chord('choir' if B2 or low else 'str', _GC[k], a, 15.4, 74)
+        if q % 4 >= 2: [s.n('vc', a + j, _GC[k][0] - 12, 1.3, 92 if j == 0 else 74) for j in (0, 3, 6, 8, 11, 14)]
+        if low: s.synth(sub(r, 15 * s.st), a, .26, 0, 0); [s.synth(K.tick(j == 0), a + j, .09, .3, .2) for j in (0, 4, 8, 12)]
+        else:
+            for i, j in enumerate(KP[k]):
+                nx = (KP[k] + (16,))[i + 1]; s.synth(sub(r + (12 if (k == 3 and i == 2) else 0), min(7, nx - j) * s.st * .98), a + j, .32, 0, 0)
+                if b >= 2: s.synth(K.kick(), a + j, .34); s.kicks.append((a + j) * s.st)
+            if b >= 2: s.synth(K.clap(), a + 8, .30, 0, .22); s.synth(K.snare(), a + 8, .16, 0, .15)
+            else: s.synth(K.snap(), a + 8, .20, .1, .3)
+            if b >= 2: [s.synth(K.hat(), a + j, .055 if j % 4 == 0 else .032, .2, .04) for j in range(0, 16, 2)]
+            if b >= 4 and k in (1, 3): [s.synth(K.hat(), a + 12 + j * (2 / 3), .022 + .005 * j, .2, .04) for j in range(6)]
+        if b % 8 == 7: s.synth(K.riser(6 * s.st), a + 10, .06)
+    return s.out(1.2)
+def creep(sec): return lurk(sec, 'harp')
+SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce, feral=feral, tiptoe=tiptoe, pocket=pocket, lurk=lurk, creep=creep); K.TRACKS.update(SONGS)
