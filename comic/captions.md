@@ -74,7 +74,7 @@ YouTube setting: not made for kids.
 - Note: Serious video. No jokes in the caption or replies.
 
 ## 11-endurance.mp4
-- TikTok: not scheduled yet (planned for Jan 2, 2027, 7 PM)
+- TikTok: Jan 2, 2027, 7 PM
 - YouTube: Jan 12, 2027 12:00 PM
 - Title: Their Ship Sank in Antarctica. Nobody Was Coming. 🧊
 - Caption: Stuck on the ice for over a year, and nobody knew where they were. Would you have gotten in the little boat?
@@ -116,7 +116,7 @@ YouTube setting: not made for kids.
 - Hashtags: #historytok #weirdhistory #scotland #funnyhistory #furrytok
 
 ## 17-laughter-epidemic.mp4
-- TikTok: not scheduled yet (planned for Jan 5, 2027, 11 AM)
+- TikTok: Jan 5, 2027, 11 AM
 - YouTube: Jan 14, 2027 6:00 PM
 - Title: A Laughing Outbreak Shut Down Schools 😂
 - Caption: It started with three students in 1962. It lasted over a year. Have you ever been unable to stop laughing?
@@ -144,7 +144,7 @@ YouTube setting: not made for kids.
 - Hashtags: #historytok #history #pirates #womenshistory #furrytok
 
 ## 21-krakatoa.mp4
-- TikTok: not scheduled yet (planned for Jan 4, 2027, 11 AM)
+- TikTok: Jan 4, 2027, 11 AM
 - YouTube: Jan 13, 2027 6:00 PM
 - Title: This Sound Was Heard 3,000 Miles Away 🌋
 - Caption: August 27, 1883. The whole planet felt it. Where were you when you heard the loudest thing you've ever heard?
@@ -174,14 +174,14 @@ YouTube setting: not made for kids.
 - Hashtags: #historytok #history #alaska #dogtok #furrytok
 
 ## 25-tulip-mania.mp4
-- TikTok: not scheduled yet (planned for Jan 2, 2027, 10 AM)
+- TikTok: Jan 2, 2027, 10 AM
 - YouTube: Jan 11, 2027 6:00 PM
 - Title: A Single Flower Cost More Than a House 🌷
 - Caption: The Netherlands, 1637. And then one day, nobody showed up to buy. Would you have bought one?
 - Hashtags: #historytok #weirdhistory #funnyhistory #money #furrytok
 
 ## 26-hannibal-elephants.mp4
-- TikTok: not scheduled yet (planned for Jan 5, 2027, 3 PM)
+- TikTok: Jan 5, 2027, 3 PM
 - YouTube: Jan 16, 2027 5:00 PM
 - Title: He Marched War Elephants Over Snowy Mountains 🐘
 - Caption: 218 BC. Rome thought nobody could come that way. Would you have followed him?
@@ -195,49 +195,49 @@ YouTube setting: not made for kids.
 - Hashtags: #historytok #weirdhistory #ancientgreece #philosophy #furrytok
 
 ## 28-napoleon-height.mp4
-- TikTok: not scheduled yet (planned for Jan 4, 2027, 3 PM)
+- TikTok: Jan 4, 2027, 3 PM
 - YouTube: Jan 14, 2027 12:00 PM
 - Title: Napoleon Wasn't Actually Short 📏
 - Caption: Everybody "knows" he was tiny. Here's where that came from. What else did history get wrong?
 - Hashtags: #historytok #napoleon #history #mythbusting #furrytok
 
 ## 29-greenland-name.mp4
-- TikTok: not scheduled yet (planned for Jan 3, 2027, 10 AM)
+- TikTok: Jan 3, 2027, 10 AM
 - YouTube: Jan 12, 2027 6:00 PM
 - Title: Greenland Got Its Name to Trick People Into Moving There 🧊
 - Caption: It's mostly ice. He knew. What would you name it?
 - Hashtags: #historytok #weirdhistory #vikings #funnyhistory #furrytok
 
 ## 30-bone-wars.mp4
-- TikTok: not scheduled yet (planned for Jan 8, 2027, 11 AM)
+- TikTok: Jan 8, 2027, 11 AM
 - YouTube: Jan 19, 2027 6:00 PM
 - Title: Two Scientists Fought So Hard They Named 136 New Species 🦕
 - Caption: They started as friends. It did not last. Who would you have worked for?
 - Hashtags: #historytok #dinosaurs #funnyhistory #science #furrytok
 
 ## 31-great-fire-cheese.mp4
-- TikTok: not scheduled yet (planned for Jan 6, 2027, 11 AM)
+- TikTok: Jan 6, 2027, 11 AM
 - YouTube: Jan 17, 2027 11:00 AM
 - Title: London Was Burning. He Saved His Cheese. 🧀
 - Caption: 1666. He wrote it all down in his diary. What would you save first?
 - Hashtags: #historytok #weirdhistory #london #funnyhistory #furrytok
 
 ## 32-alcatraz-escape.mp4
-- TikTok: not scheduled yet (planned for Jan 7, 2027, 3 PM)
+- TikTok: Jan 7, 2027, 3 PM
 - YouTube: Jan 19, 2027 12:00 PM
 - Title: They Escaped Alcatraz With Fake Heads and Raincoats 🏝️
 - Caption: 1962. They were never found. Did they make it?
 - Hashtags: #historytok #truecrime #alcatraz #mystery #furrytok
 
 ## 33-franklin-turkey.mp4
-- TikTok: not scheduled yet (planned for Jan 7, 2027, 11 AM)
+- TikTok: Jan 7, 2027, 11 AM
 - YouTube: Jan 18, 2027 6:00 PM
 - Title: Ben Franklin Thought the Turkey Was Better Than the Eagle 🦃
 - Caption: Everyone says he wanted it as America's symbol. That's not quite what happened. Team turkey or team eagle?
 - Hashtags: #historytok #funnyhistory #benfranklin #americanhistory #furrytok
 
 ## 34-zheng-he-giraffe.mp4
-- TikTok: not scheduled yet (planned for Jan 8, 2027, 3 PM)
+- TikTok: Jan 8, 2027, 3 PM
 - YouTube: Jan 20, 2027 6:00 PM
 - Title: A Giraffe Arrived in China and People Thought It Was Magic 🦒
 - Caption: 1414. The emperor's court had never seen anything like it. What would you have called it?
@@ -272,7 +272,7 @@ YouTube setting: not made for kids.
 - Hashtags: #historytok #history #frankenstein #books #furrytok
 
 ## 39-petrov-false-alarm.mp4
-- TikTok: not scheduled yet (planned for Jan 6, 2027, 3 PM)
+- TikTok: Jan 6, 2027, 3 PM
 - YouTube: Jan 17, 2027 5:00 PM
 - Title: The Computer Said Missiles Were Coming. He Didn't Believe It.
 - Caption: September 26, 1983. Most people have never heard his name. What would you have done?
@@ -348,7 +348,7 @@ YouTube setting: not made for kids.
 - Hashtags: #historytok #weirdhistory #funnyhistory #americanhistory #furrytok
 
 ## 49-fake-country.mp4
-- TikTok: not scheduled yet (planned for Jan 2, 2027, 2 PM)
+- TikTok: Jan 2, 2027, 2 PM
 - YouTube: Jan 22, 2027 12:00 PM
 - Title: He Made Up a Country and Sold It 🗺️
 - Caption: 1822. It had a guidebook, its own money and a capital city. It did not exist. Would you have checked first?
@@ -356,7 +356,7 @@ YouTube setting: not made for kids.
 - Note: Serious video. No jokes in the caption or replies.
 
 ## 50-violet-jessop.mp4
-- TikTok: not scheduled yet (planned for Jan 3, 2027, 7 PM)
+- TikTok: Jan 3, 2027, 7 PM
 - YouTube: Jan 18, 2027 12:00 PM
 - Title: She Survived the Titanic. And Its Sister Ship. 🚢
 - Caption: Three ships. Three disasters. She kept going back to work. Would you ever get on a boat again?
@@ -413,30 +413,18 @@ YouTube setting: not made for kids.
 - Caption: A sword fight, a private island and a moose at a party. Which part is the weirdest?
 - Hashtags: #historytok #weirdhistory #funnyhistory #astronomy #furrytok
 
-## TikTok plan from January 2, 2027
+## Older videos already scheduled on TikTok
 
-TikTok allows 30 scheduled posts at a time, so these get added as earlier ones go out. Three a day, Central time. Hashtags must be picked from TikTok's list one at a time, or they save as plain text. Captions for the older videos are in `short/captions.md` and `new/captions.md`.
-
-- Jan 2, 2027, 10 AM: comic 25
-- Jan 2, 2027, 2 PM: comic 49
-- Jan 2, 2027, 7 PM: comic 11
-- Jan 3, 2027, 10 AM: comic 29
 - Jan 3, 2027, 2 PM: video-02.mp4 (He Won Olympic Gold on Rat Poison)
-- Jan 3, 2027, 7 PM: comic 50
-- Jan 4, 2027, 11 AM: comic 21
-- Jan 4, 2027, 3 PM: comic 28
 - Jan 4, 2027, 7 PM: video-03.mp4 (It Rained Meat in Kentucky)
-- Jan 5, 2027, 11 AM: comic 17
-- Jan 5, 2027, 3 PM: comic 26
 - Jan 5, 2027, 7 PM: new/03-38-minute-war.mp4
-- Jan 6, 2027, 11 AM: comic 31
-- Jan 6, 2027, 3 PM: comic 39
 - Jan 6, 2027, 7 PM: video-04.mp4 (Emu War)
-- Jan 7, 2027, 11 AM: comic 33
-- Jan 7, 2027, 3 PM: comic 32
 - Jan 7, 2027, 7 PM: new/04-war-of-the-bucket.mp4
-- Jan 8, 2027, 11 AM: comic 30
-- Jan 8, 2027, 3 PM: comic 34
+
+## Still to add to TikTok
+
+TikTok stops at 50 waiting posts. Add these once 16 or more have gone out (December 30). Central time. Hashtags must be picked from TikTok's list one at a time, or they save as plain text. Captions for the older videos are in `short/captions.md` and `new/captions.md`.
+
 - Jan 8, 2027, 7 PM: video-05.mp4 (Penguin Major General)
 - Jan 9, 2027, 10 AM: comic 35
 - Jan 9, 2027, 2 PM: comic 41
