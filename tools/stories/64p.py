@@ -1,5 +1,6 @@
 STYLE = 'painted'
 MOOD = 'playful'
+HOOK_SIZE = 152
 CAST = {
     'tak': ('tanuki', dict(coat='#d8444c', coatdk='#54103a', trim='#fff0d8', scarf=False)), 'san': ('tanuki', dict(coat='#d8303c', coatdk='#54103a', trim='#fff4e4', scarf='sweater', hat='santa')),
     'suit': ('tanuki', dict(coat='#4a62a0', coatdk='#161c4c', trim='#d03a44', scarf='suit')), 'dad': ('shiba', dict(coat='#3f8a64', coatdk='#123040', trim='#fff0d8', scarf='sweater')),

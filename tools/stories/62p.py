@@ -1,6 +1,6 @@
 STYLE = 'painted'
 MOOD = 'playful'
-HOOK_SIZE = 150
+HOOK_SIZE = 134
 CAST = {
     'cole': ('hare', dict(coat='#3f7a5c', coatdk='#142c3c', trim='#c8323c', scarf='suit')), 'art': ('otter', dict(coat='#6a86c0', coatdk='#20285c', trim='#f0b43c')),
     'lady': ('poodle', dict(coat='#8a5aac', coatdk='#2c1650', trim='#ffe0f0', scarf='sweater')), 'man': ('goat', dict(coat='#4a4470', coatdk='#16122e', trim='#c8323c', scarf='suit', hat='tophat')),
