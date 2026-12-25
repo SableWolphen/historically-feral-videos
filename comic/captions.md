@@ -323,11 +323,11 @@ YouTube setting: not made for kids.
 
 ## Next 12 (46 to 57)
 
-Made from the scripts in `comic/scripts`. TikTok times are Central time. 47, 48, 54, 55 and 56 are scheduled on TikTok. The other seven are not: TikTok reached its limit on December 24.
+Made from the scripts in `comic/scripts`. TikTok times are Central time. 47, 48, 54, 55 and 56 are scheduled on TikTok. The other seven are posted live, because TikTok's scheduling limit is full.
 YouTube setting: not made for kids.
 
 ## 46-eiffel-tower-con.mp4
-- TikTok: not scheduled yet (planned for Jan 19, 2027, 11 AM)
+- TikTok: posted Dec 24, 2026, 7:30 PM
 - YouTube: Jan 11, 2027 12:00 PM
 - Title: He Sold the Eiffel Tower. It Wasn't His. 🗼
 - Caption: Paris, 1925. One buyer was too embarrassed to tell anyone. Would you have fallen for it?
@@ -348,7 +348,7 @@ YouTube setting: not made for kids.
 - Hashtags: #historytok #weirdhistory #funnyhistory #americanhistory #furrytok
 
 ## 49-fake-country.mp4
-- TikTok: not scheduled yet (planned for Jan 21, 2027, 7 PM)
+- TikTok: planned live Dec 28, 2026, 9 PM
 - YouTube: Jan 22, 2027 12:00 PM
 - Title: He Made Up a Country and Sold It 🗺️
 - Caption: 1822. It had a guidebook, its own money and a capital city. It did not exist. Would you have checked first?
@@ -356,7 +356,7 @@ YouTube setting: not made for kids.
 - Note: Serious video. No jokes in the caption or replies.
 
 ## 50-violet-jessop.mp4
-- TikTok: not scheduled yet (planned for Jan 20, 2027, 7 PM)
+- TikTok: planned live Dec 27, 2026, 9 PM
 - YouTube: Jan 18, 2027 12:00 PM
 - Title: She Survived the Titanic. And Its Sister Ship. 🚢
 - Caption: Three ships. Three disasters. She kept going back to work. Would you ever get on a boat again?
@@ -364,21 +364,21 @@ YouTube setting: not made for kids.
 - Note: Serious video. No jokes in the caption or replies.
 
 ## 51-clever-hans.mp4
-- TikTok: not scheduled yet (planned for Jan 21, 2027, 11 AM)
+- TikTok: planned live Dec 25, 2026, 3 PM
 - YouTube: Jan 20, 2027 12:00 PM
 - Title: This Horse Could Do Math. Sort Of. 🐴
 - Caption: Thirteen experts looked for the trick and couldn't find one. Is Hans still clever?
 - Hashtags: #historytok #weirdhistory #science #horsetok #furrytok
 
 ## 52-berners-street-hoax.mp4
-- TikTok: not scheduled yet (planned for Jan 20, 2027, 11 AM)
+- TikTok: planned live Dec 24, 2026, 9 PM
 - YouTube: Jan 15, 2027 6:00 PM
 - Title: He Pranked One House and Broke London 🚪
 - Caption: 1810. It started with one chimney sweep at 5 in the morning. Best prank ever, or too far?
 - Hashtags: #historytok #weirdhistory #funnyhistory #london #furrytok
 
 ## 53-green-children.mp4
-- TikTok: not scheduled yet (planned for Jan 19, 2027, 7 PM)
+- TikTok: planned live Dec 25, 2026, 9 PM
 - YouTube: Jan 13, 2027 12:00 PM
 - Title: Two Green Children Appeared Out of Nowhere 🌿
 - Caption: England, the 1100s. They only wanted beans. What do you think happened?
@@ -407,24 +407,24 @@ YouTube setting: not made for kids.
 - Note: Serious video. No jokes in the caption or replies.
 
 ## 57-tycho-brahe.mp4
-- TikTok: not scheduled yet (planned for Jan 22, 2027, 11 AM)
+- TikTok: planned live Dec 26, 2026, 9 PM
 - YouTube: Jan 24, 2027 11:00 AM
 - Title: He Lost His Nose Fighting About Math 👃
 - Caption: A sword fight, a private island and a moose at a party. Which part is the weirdest?
 - Hashtags: #historytok #weirdhistory #funnyhistory #astronomy #furrytok
 
-## Older videos still to add to TikTok
+## Extra TikTok posts
 
-These are on YouTube already. TikTok only takes new scheduled posts once fewer than 30 are waiting. Captions are in `short/captions.md` and `new/captions.md`. Planned times are January 2027, Central.
+Posted live, one each evening at 9 PM Central, because TikTok won't schedule more while 30 or more are waiting. First the comic videos above (52, 51, 53, 57, 50, 49), then these older ones. Captions are in `short/captions.md` and `new/captions.md`.
 
-- video-02.mp4 (He Won Olympic Gold on Rat Poison): Jan 22, 7 PM
-- video-03.mp4 (It Rained Meat in Kentucky): Jan 23, 10 AM
-- new/03-38-minute-war.mp4: Jan 23, 4 PM
-- video-04.mp4 (Emu War): Jan 24, 10 AM
-- new/04-war-of-the-bucket.mp4: Jan 24, 4 PM
-- video-05.mp4 (Penguin Major General): Jan 25, 11 AM
-- new/05-rats-had-a-lawyer.mp4: Jan 25, 7 PM
-- video-06.mp4 (Dancing Plague): Jan 26, 11 AM
-- video-43.mp4 (1.5 Million Balloons): Jan 26, 7 PM
-- video-42.mp4 (Cardiff Giant): Jan 27, 11 AM
-- video-07.mp4 (Dead Pope on Trial): Jan 27, 7 PM
+- video-02.mp4 (He Won Olympic Gold on Rat Poison): Dec 29
+- video-03.mp4 (It Rained Meat in Kentucky): Dec 30
+- new/03-38-minute-war.mp4: Dec 31
+- video-04.mp4 (Emu War): Jan 1
+- new/04-war-of-the-bucket.mp4: Jan 2
+- video-05.mp4 (Penguin Major General): Jan 3
+- new/05-rats-had-a-lawyer.mp4: Jan 4
+- video-06.mp4 (Dancing Plague): Jan 5
+- video-43.mp4 (1.5 Million Balloons): Jan 6
+- video-42.mp4 (Cardiff Giant): Jan 7
+- video-07.mp4 (Dead Pope on Trial): Jan 8
