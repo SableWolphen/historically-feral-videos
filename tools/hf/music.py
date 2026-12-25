@@ -9,6 +9,7 @@ PRESETS = {
     'playful':   dict(bpm=104, chords=[(60, 'maj'), (65, 'maj'), (67, 'maj'), (60, 'maj'), (57, 'min'), (65, 'maj'), (67, 'maj'), (67, 'maj')], pluck=True, pad=0.5, drum=True),
     'adventure': dict(bpm=96, chords=[(62, 'min'), (58, 'maj'), (60, 'maj'), (57, 'maj')], pluck=True, pad=0.7, drum=True),
     'serious':   dict(bpm=66, chords=[(57, 'min'), (53, 'maj'), (60, 'maj'), (55, 'maj')], pluck=False, pad=1.0, drum=False),
+    'dark':      dict(bpm=76, chords=[(57, 'min'), (53, 'maj'), (50, 'min'), (52, 'maj')], pluck=True, pad=0.95, drum=True),
     'mystery':   dict(bpm=72, chords=[(57, 'min'), (57, 'min'), (53, 'maj'), (52, 'maj')], pluck=True, pad=0.8, drum=False),
     'warm':      dict(bpm=80, chords=[(60, 'maj'), (57, 'min'), (65, 'maj'), (67, 'maj')], pluck=True, pad=0.8, drum=False),
 }

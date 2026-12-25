@@ -1,0 +1,309 @@
+### 166 radium-girls | The Girls Who Glowed in the Dark ☢️ | They glowed in the dark | dark | 132
+caption: They were told the paint was harmless. It was radium. Would you have trusted the boss?
+tags: #historytok #darkhistory #radiumgirls #truestory #furrytok
+src: Wikipedia, "Radium Girls"
+cast: gra=rabbit.sweater.pink g2=fox.sweater.teal g3=cat.sweater.yellow bos=boar.suit.brown.tophat doc=goat.suit.navy.glasses jud=walrus.robe.black
+- night | gra:happy:hold:glowbrush | fx=glowdust shots=wcw | T: NEW JERSEY, 1917 | These women glowed in the dark. And nobody told them why that was a problem.
+- store | g2:happy:hold:glowbrush g3:happy:hold:glowbrush | fx=glowdust shots=wcxw | T: WATCHES YOU CAN READ AT NIGHT | They had a pretty good job, painting the numbers on watches with paint that glowed. What made it glow was radium. And radium is radioactive.
+- store | gra:determined:hold:glowbrush | fx=glowdust shots=wcw | T: LIP. DIP. PAINT. | The brushes kept losing their point. So they were taught to fix it with their lips. Over and over, all day. And every time, they swallowed a little radium.
+- office | bos:smug:shrug g2:happy:down | shots=wcx | B: IT'S HARMLESS. | The bosses told them it was perfectly safe. So for fun, they painted it on their nails. And their teeth.
+- ward | g3:sad:cover doc:worried:down | shots=wcx | T: THEN THEY GOT SICK | Then their teeth fell out, and their jaws started to break down. By 1924, fifty of them were sick, and a dozen were dead.
+- office | bos:angry:hold:paper | fx=papers shots=wcw | T: THE COVER UP | The company blamed other diseases. It even gave the state a changed version of a report that said the factory was the problem.
+- court | gra:determined:point jud:shock:down | shots=wcx | T: 1928: THEY FOUGHT BACK | Five of them sued. They were so sick that they could barely make it to court. And they won ten thousand dollars each, plus money every year for life.
+- gold | gra:determined:fist | fx=motes shots=wcw lower=150 | Q: Would you have trusted them? | Because of them, workers got the right to sue when a job makes them sick.
+
+### 167 poison-candy | He Sold Poison Candy to a Whole Town 🍬 | The poison candy man | dark | 134
+caption: Two barrels. One label, on the bottom. Do you check your candy?
+tags: #historytok #darkhistory #victorian #truestory #furrytok
+src: Wikipedia, "1858 Bradford sweets poisoning"
+cast: bil=raccoon.suit.green.tophat nea=bear.sweater.tan asi=weasel.sweater.brown dru=goat.suit.black.glasses kid=mouse.sweater.yellow jud=walrus.robe.black
+map1: -1.75,53.8,5; Bradford,-1.75,53.79,1; London,-.12,51.5,0; England,-1.0,52.75,2
+- street | bil:happy:hold:candy | fx=candies shots=wcw | S: YUM! | In 1858, this guy sold poison candy to a whole town. And he had no idea.
+- map | . | . | T: BRADFORD, ENGLAND | People called him Humbug Billy, and he sold peppermints at the market in Bradford.
+- kitchen | nea:smug:shrug | fx=candies shots=wcw | T: THE CHEAP TRICK | Sugar was expensive back then. So his candy maker did what a lot of people did. He mixed in a cheap white powder. Basically, ground up rock.
+- home | dru:tired:down asi:worried:shrug | shots=wcx | B: IT'S IN THE ATTIC... | One day he ran out, and sent for more. But the druggist was sick in bed. So his assistant went up to the attic to get it.
+- cavern | asi:shock:hold:lantern | back=barrels shots=wcw | T: TWO BARRELS | There were two barrels up there, and they looked exactly the same. One was the powder. The other one was arsenic. And the only label was on the bottom.
+- kitchen | nea:happy:hold:candy | fx=candies shots=wcw | T: 12 POUNDS OF POISON | He grabbed twelve pounds of the wrong one. It went straight into the candy. And there was enough in just one piece to kill you.
+- ward | kid:sad:cover dru:shock:cover | shots=wcx | T: OVER 200 PEOPLE SICK | By the time they figured it out, he'd sold about a thousand. More than two hundred people got sick, and about twenty died.
+- court | jud:tired:shrug nea:worried:down | shots=wcx | T: NOT GUILTY | Three men got arrested. And all three of them walked free.
+- gold | kid:worried:hold:candy | fx=motes shots=wcw lower=150 | Q: Do you check your candy? | But people were so angry that England had to make new laws, about what can go in your food, and who can sell poison.
+
+### 168 radium-drink | He Drank 1,400 Bottles of Radioactive Water ☢️ | He drank radium every day | dark | 134
+caption: His doctor told him to. Would you have tried it?
+tags: #historytok #darkhistory #radium #medicalhistory #furrytok
+src: Wikipedia, "Eben Byers", "Radithor" and "William J. A. Bailey"
+cast: ebe=retriever.suit.navy doc=badger.suit.black.glasses bai=fox.suit.green.tophat law=goat.suit.brown.glasses sci=otter.robe.white.glasses
+- home | ebe:happy:hold:radbottle | back=radbottle fx=glowdust shots=cwc | S: GLUG GLUG | This rich guy drank radioactive water every single day. Because his doctor said it was a good idea.
+- sunny | ebe:smug:cheer | shots=wcw | T: EBEN BYERS | His name was Eben Byers. He ran an iron company in Pennsylvania, and he was a champion golfer.
+- train | ebe:shock:cover | shots=wcw | T: 1927 | In 1927, he fell out of his bunk on a train, and hurt his arm. It wouldn't stop hurting. So a doctor told him to try a drink called Radithor.
+- stage | bai:grin:hold:radbottle | fx=glowdust shots=wcw | B: PERPETUAL SUNSHINE! | It was water, with real radium in it. The ads called it a cure for the living dead. And the guy selling it said he was a doctor. He wasn't.
+- home | ebe:laugh:hold:radbottle | fx=glowdust shots=wcw | T: 1,400 BOTTLES | Byers loved it. He said it made him feel toned up. So he drank a few every day. About fourteen hundred bottles.
+- ward | ebe:sad:down law:shock:cover | shots=wcx | T: THEN IT CAUGHT UP | Then he started losing weight. His teeth fell out. A government lawyer went to see him, and said that holes were forming in his skull.
+- graves | doc:sad:down | back=coffin fx=fog shots=wcw | T: MARCH 31, 1932 | He died in 1932. He was fifty one. And they buried him in a coffin lined with lead.
+- office | law:determined:point bai:worried:cover | fx=papers shots=wcx | T: NO MORE "CURES" | It was all over the news. The government told the company to stop saying it cured people, and radium drinks fell apart.
+- lab | sci:shock:cover | fx=glowdust shots=wcw lower=150 | Q: Would you have tried it? | In 1965, scientists dug him up to check. Thirty three years later, he was still radioactive.
+
+### 169 typhoid-mary | The Cook Who Made Everyone Sick 🍳 | Everyone she fed got sick | dark | 134
+caption: She never felt sick a day. They locked her up for 26 years. Was that fair?
+tags: #historytok #darkhistory #typhoidmary #newyorkhistory #furrytok
+src: Wikipedia, "Mary Mallon"
+cast: mar=cat.sweater.blue sop=badger.suit.brown.glasses cop=husky.mil.navy.officer lady=poodle.suit.pink man=lion.suit.green nur=rabbit.sweater.white
+- kitchen | mar:happy:hold:mug | shots=wcw | T: NEW YORK, 1906 | Everywhere this cook worked, people got sick. And she never felt a thing.
+- home | lady:sad:down man:tired:cover | shots=wcx | T: TYPHOID FEVER | Her name was Mary Mallon. She cooked for rich families. And at one summer house, six people came down with typhoid. Back then, that could easily kill you.
+- study | sop:determined:hold:paper | fx=papers shots=wcw | T: THE DISEASE DETECTIVE | The owner hired a guy named George Soper to figure out why. He tracked down all of her old jobs. Eight families. Twenty six people sick. And always the same cook.
+- kitchen | mar:angry:hold:fork sop:shock:cover | shots=wcxw | B: GET OUT! | So he went to talk to her. And he asked her for samples. She came at him with a carving fork.
+- home | cop:determined:point mar:angry:fist | shots=wcx | T: IT TOOK THE POLICE | When the police showed up, she had the fork ready again. Then she ran, and hid in a shed. She fought them the whole way.
+- isle | mar:sad:cover | shots=wcw | T: LOCKED ON AN ISLAND | It turned out that she carried the germs, without ever getting sick. She was the first person in America anybody had caught doing that. They kept her on an island for three years.
+- office | mar:neutral:shrug nur:worried:down | shots=wcx | T: 1910: ONE PROMISE | They let her go, if she promised never to cook again. She promised.
+- ward | nur:shock:point mar:worried:cover | shots=wcx | T: MRS. BROWN | Five years later, twenty five people got typhoid at a hospital in New York. The cook was a Mrs. Brown. And Mrs. Brown was Mary.
+- gold | mar:sad:down | fx=motes shots=wcw lower=150 | Q: Was that fair to her? | She spent the rest of her life on that island. Twenty three more years.
+
+### 170 demon-core | The Metal Ball That Killed Two Scientists ☠️ | The demon core | dark | 134
+caption: One slip of a screwdriver. Would you have stayed in the room?
+tags: #historytok #darkhistory #demoncore #science #furrytok
+src: Wikipedia, "Demon core" and "Louis Slotin"
+cast: slo=fox.suit.navy.glasses dag=wolf.sweater.green fer=goat.suit.brown sc1=otter.robe.white.glasses sc2=badger.robe.white gua=bear.mil.olive.officer
+map1: -106,35.4,7; Los Alamos,-106.3,35.88,1; Santa Fe,-105.94,35.69,0; New Mexico,-106,34.4,2
+- lab | . | back=core shots=pp | S: HUMMM | This metal ball killed two scientists. They called it the demon core.
+- map | . | . | T: 1945 | It was plutonium, about the size of a softball, made for an atomic bomb. But World War Two ended before they used it.
+- lab | sc1:determined:point sc2:worried:down | back=core shots=wcx | T: TICKLING THE DRAGON | If you surrounded it with the right metal, it would start a nuclear reaction. So scientists tested how close they could get.
+- lab | dag:shock:cover gua:shock:down | fx=blueflash shots=wcxw | T: AUGUST 21, 1945 | Harry Daghlian was stacking heavy bricks around it, with only a guard in the room. He dropped one. He died twenty five days later.
+- lab | slo:smug:hold:screwdriver | shots=wcw | T: THE SCREWDRIVER | Nine months later, Louis Slotin did it another way. He lowered a metal cover over the ball. And the only thing keeping it open was a screwdriver.
+- study | fer:angry:point slo:smug:shrug | shots=wcx | B: YOU'LL BE DEAD IN A YEAR. | He was supposed to use safety spacers. He didn't. A famous scientist, Enrico Fermi, had warned him that he'd be dead within a year.
+- lab | slo:shock:hold:screwdriver sc1:shock:cover | fx=blueflash shots=wcxw | T: MAY 21, 1946 | Then it slipped. There was a blue glow, and a wave of heat. He flipped the cover off with his bare hand, and said, well, that does it.
+- ward | slo:tired:down sc2:sad:cover | shots=wcx | T: 7 OTHERS IN THE ROOM | He took the worst of it. Seven other people were there, and he stopped it before it could kill them too. He died nine days later.
+- gold | sc1:sad:down | fx=motes shots=wcw lower=150 | Q: Would you have stayed? | After that, nobody did it by hand again. And that summer, they melted the core down.
+
+### 171 blue-glow | The Glowing Powder That Poisoned a City 💙 | The glowing blue powder | serious | 134
+caption: She figured it out before anyone else did. Remember her name: Maria Gabriela Ferreira.
+tags: #historytok #darkhistory #brazil #truestory #furrytok
+src: Wikipedia, "Goiânia accident"
+cast: rob=raccoon.sweater.orange wag=weasel.sweater.green dev=bear.sweater.tan mar=cat.sweater.purple fri=otter.sweater.yellow doc=goat.robe.white.glasses exp=badger.suit.navy.glasses
+map1: -49.25,-16.7,14; Goiânia,-49.25,-16.68,1; Rio de Janeiro,-43.2,-22.9,0; Brazil,-52,-11,2
+- night | dev:shock:point | fx=bluedust shots=wcw | T: BRAZIL, 1987 | In 1987, people in Brazil found a powder that glowed blue. They thought it was beautiful.
+- map | . | . | T: GOIÂNIA | A clinic had moved out of its old building, and left a cancer machine behind.
+- hall | rob:determined:hold:screwdriver wag:happy:point | shots=wcx | T: SEPTEMBER 13 | Two men went in, and took it apart, to sell the metal. Deep inside was a little capsule. One of them poked a hole in it, and saw a blue light.
+- home | dev:happy:cheer | fx=bluedust shots=wcw | T: THE BLUE GLOW | They sold it to a man with a junkyard. That night he noticed the glow. So he brought it inside, and invited people over to see it.
+- home | fri:happy:down dev:happy:shrug | fx=bluedust shots=wcx | T: IT WAS CESIUM | He gave some away. People rubbed it on their skin, like glitter. But it was cesium, and it was extremely radioactive.
+- home | mar:worried:hold:paper | shots=wcw | T: MARIA GABRIELA | Then everybody around it started getting sick. His wife, Maria Gabriela, was the one who noticed. So she took it to a hospital.
+- ward | doc:shock:cover mar:sad:down | shots=wcx | T: SHE WAS RIGHT | The next day, an expert checked it, and found out what it was. She saved a lot of people. But she was one of the four who died.
+- city | exp:determined:point | shots=wcw | T: 112,000 PEOPLE TESTED | More than a hundred thousand people got tested. Two hundred and forty nine had it on them or in them. Houses had to be torn down, and the dirt was hauled away.
+- gold | mar:neutral:down | fx=motes shots=wcw lower=150 | Q: Had you heard of her? | It all happened because somebody left a machine behind.
+
+### 172 blue-family | The Real Blue People of Kentucky 💙 | The family with blue skin | adventure | 134
+caption: Real blue skin, for over 100 years. Did you know about them?
+tags: #historytok #weirdhistory #kentucky #genetics #furrytok
+src: Wikipedia, "Blue Fugates"; ABC News, "Fugates of Kentucky: Skin Bluer than Lake Louise"
+cast: mar=bluebear.sweater.brown eli=fox.sweater.cream kid=bluecat.sweater.green caw=badger.suit.brown.glasses nur=rabbit.sweater.white gma=raccoon.sweater.purple.glasses doc=goat.robe.white.glasses
+map1: -83.6,37.3,5; Hazard,-83.19,37.25,1; Lexington,-84.5,38.04,0; Kentucky,-85.2,37.4,2
+- village | mar:happy:down | shots=wcw | T: THIS REALLY HAPPENED | There was a family in Kentucky with blue skin. Actually blue. For more than a hundred years.
+- map | . | . | T: AROUND 1820 | They lived out in the hills, by a place called Troublesome Creek.
+- village | mar:happy:down eli:happy:down | shots=wcx | T: ONE IN A MILLION | It started with Martin Fugate and Elizabeth Smith. By pure bad luck, they both carried the same super rare gene. And some of their kids were born blue.
+- woods | kid:worried:shrug | shots=wcw | T: NO ROADS OUT | It was really hard to travel out there. So people married somebody close by, and a lot of times that was family. And the gene kept coming back.
+- lab | caw:determined:point | shots=wcw | T: SO WERE THEY SICK? | Mostly, no. Their blood just didn't carry oxygen the normal way. It looked brown, and that made their skin look blue. Most of them lived into their eighties and nineties.
+- village | caw:happy:point kid:shock:down | shots=wcx | T: 1960s: THE DOCTOR | In the sixties, a doctor named Madison Cawein went looking for them, and figured out what was missing in their blood.
+- home | nur:happy:hold:glass kid:shock:cover | shots=wcx | B: THE CURE IS... BLUE DYE? | And the cure was even weirder. It's called methylene blue. It's a blue dye. It helped, and the blue faded.
+- ward | doc:shock:cover gma:smug:shrug | shots=wcx | T: 1975 | Then in 1975, a baby was born so blue that he got rushed to another hospital. His grandma just asked if they'd ever heard of the blue Fugates.
+- gold | kid:happy:cheer | fx=motes shots=wcw lower=150 | Q: Did you know about them? | He was totally fine. But when he got cold or mad, his lips and fingertips still turned blue.
+
+### 173 glass-king | The King Who Thought He Was Made of Glass 👑 | The glass king | dark | 134
+caption: He sewed iron rods into his clothes so he wouldn't break. Why do you think it spread?
+tags: #historytok #darkhistory #medieval #france #furrytok
+src: Wikipedia, "Charles VI of France" and "Glass delusion"
+cast: cha=lynx.suit.blue.crown kn=bear.mil.grey kn2=wolf.mil.navy que=cat.suit.red.crown pop=goat.robe.cream sch=badger.suit.black.glasses sch2=weasel.suit.green
+- throne | cha:shock:cover | fx=shards shots=wcw | B: DON'T TOUCH ME! | This king of France thought he was made of glass.
+- throne | cha:happy:cheer | shots=wcw | T: CHARLES VI | His name was Charles the Sixth. He was crowned when he was only eleven. And for a while, everything was fine.
+- woods | kn:shock:cover cha:angry:point | shots=wcx | S: CLANG! | Then one hot day in 1392, he was riding with his knights, when somebody dropped a lance. It banged into a helmet. And something in him snapped.
+- woods | cha:angry:fist kn2:shock:cover | shots=wcxw | T: HE ATTACKED HIS OWN MEN | He pulled his sword and went after his own men. He killed a knight, and several others, before they could stop him.
+- throne | cha:worried:shrug que:sad:down | shots=wcx | T: WHO IS SHE? | After that, it kept coming back. Sometimes he forgot he was king. He'd look at his own wife, and ask who she was.
+- study | cha:worried:cover | fx=shards shots=wcw | T: IRON RODS | Then came the glass. He was sure that if anybody bumped into him, he'd shatter. A pope wrote that he had iron rods sewn into his clothes.
+- school | sch:shock:cover sch2:worried:cover | fx=shards shots=wcx | T: IT WASN'T JUST HIM | And it kept happening to other people. For the next two hundred years or so, doctors in Europe wrote about patients who thought that they were glass too. A lot of them were rich, or scholars.
+- hall | sch:determined:point | fx=shards shots=wcw | T: WHY GLASS? | Clear glass was still new and kind of magical back then. One historian thinks that's why. And today, it's almost unheard of.
+- gold | cha:sad:down | fx=motes shots=wcw lower=150 | Q: Had you ever heard of this? | And he stayed king the whole time. Forty two years.
+
+### 174 cursed-bread | The Bread That Made a Town Go Mad 🍞 | The cursed bread | dark | 134
+caption: Over 250 people, one bakery, and still no final answer. What do you think it was?
+tags: #historytok #darkhistory #france #mystery #furrytok
+src: Wikipedia, "1951 Pont-Saint-Esprit mass poisoning"
+cast: bak=bear.sweater.white man=raccoon.sweater.brown wom=cat.sweater.pink doc=goat.suit.black.glasses cop=husky.mil.navy.officer his=badger.suit.green.glasses spy=weasel.suit.black
+map1: 4.0,45.2,7; Pont-Saint-Esprit,4.65,44.26,1; Paris,2.35,48.86,0; France,2.4,46.6,2
+- village | wom:shock:cover | back=loaf shots=cwc | S: AAAH! | In 1951, a whole town in France started seeing things. And they blamed the bread.
+- map | . | . | T: AUGUST 1951 | It happened in a little town called Pont Saint Esprit.
+- home | man:tired:cover doc:worried:down | shots=wcx | T: IT STARTED SMALL | First, people got stomach aches and chills. The doctors thought it was just bad food. Then it got a lot worse.
+- night | man:shock:cheer wom:shock:cover | fx=bats shots=wcxw | B: I'M AN AIRPLANE! | They started seeing things that weren't there. One man really believed that he was an airplane.
+- ward | doc:shock:cover wom:tired:down | shots=wcx | T: 250 PEOPLE | More than two hundred and fifty people got sick. Fifty of them ended up in asylums. And seven died.
+- store | cop:determined:point bak:worried:shrug | fx=loaves shots=wcx | T: ONE BAKERY | Police traced it to one baker, and one batch of bread. He'd borrowed the flour from other bakers.
+- lab | his:determined:hold:scroll | shots=wcw | T: THE TOP SUSPECT | Most experts blame ergot. It's a fungus that grows on grain, and it can make you see things. Others say it was mercury, or bleach in the flour.
+- office | spy:smug:shrug his:angry:point | shots=wcx | T: WAS IT THE CIA? | Then in 2009, a writer said the C I A did it, with L S D. But that hits you within hours. This took more than a day. So historians aren't buying it.
+- gold | bak:worried:shrug | fx=motes shots=wcw lower=150 | Q: What do you think it was? | More than seventy years later, nobody has proved it for sure.
+
+### 175 killer-wallpaper | The Color That Killed People 💚 | The killer color | dark | 134
+caption: It was in wallpaper, toys, and even candy. Would you have worn it?
+tags: #historytok #darkhistory #victorian #fashionhistory #furrytok
+src: Wikipedia, "Scheele's green" and "Paris green"
+cast: sch=badger.suit.brown.glasses lad=poodle.suit.green lad2=cat.suit.green wor=rabbit.sweater.olive nap=greyhound.mil.navy.bicorne doc=goat.suit.black.glasses far=raccoon.sweater.tan
+- greenroom | lad:happy:down | back=greendress shots=cwc | T: THE 1800s | The prettiest color of the eighteen hundreds was killing people.
+- study | sch:happy:hold:poison | shots=wcw | T: 1775 | It was invented by a chemist named Carl Scheele. A bright, beautiful green. And the secret ingredient was arsenic. As in, the poison.
+- greenroom | lad:happy:cheer lad2:laugh:cheer | shots=wcx | T: EVERYBODY WANTED IT | People went crazy for it. They put it on wallpaper, clothes, candles, and toys. They even used it to color candy.
+- store | wor:sad:down | shots=wcw | T: MATILDA SCHEURER | The workers had it the worst. In 1861, a nineteen year old named Matilda Scheurer died. Her job was dusting that green powder onto fake flowers.
+- home | doc:shock:cover lad2:tired:cover | shots=wcx | T: A CHRISTMAS PARTY | At one Christmas party, they lit green candles. And the smoke poisoned the kids.
+- greenroom | doc:worried:point | fx=fog shots=wcw | T: WAS IT IN THE WALLS? | And if the wallpaper got damp, mold could grow on it, and might've let off a toxic gas. Scientists still argue about that one.
+- greenroom | nap:angry:down | shots=wcw | T: DID IT GET NAPOLEON? | People love to say that it killed Napoleon. His last house did have bright green rooms. But it was most likely stomach cancer.
+- sunny | far:shock:hold:shovel | shots=wcw | T: THEN IT BECAME BUG SPRAY | By the end of the century, green wallpaper like that was finished. But they kept using that green for years. As bug poison.
+- gold | lad:worried:shrug | fx=motes shots=wcw lower=150 | Q: Would you have worn it? | So if you ever find an old green dress, maybe don't try it on.
+
+### 176 killer-fog | The Fog That Killed Thousands 🌫️ | The killer fog of London | dark | 134
+caption: It lasted 5 days, and people kept going to work. Would you have gone outside?
+tags: #historytok #darkhistory #london #truestory #furrytok
+src: Met Office, "The Great Smog of 1952"; The National Archives, "The Great Smog of 1952"; Wikipedia, "Great Smog of London"
+cast: man=fox.suit.brown lad=rabbit.suit.purple cop=bear.mil.navy.officer far=raccoon.sweater.green doc=goat.suit.black.glasses min=boar.suit.navy sci=otter.suit.green.glasses
+- smogtown | man:worried:hold:lantern | fx=smog shots=wcw | T: LONDON, 1952 | In 1952, a fog rolled into London. And it killed thousands of people.
+- home | lad:worried:down man:tired:down | shots=wcx | T: DECEMBER 5 | It was freezing, so everybody was burning coal to stay warm. Then the wind just stopped. And all that smoke had nowhere to go.
+- smogtown | cop:shock:point | fx=smog shots=wcw | T: YOU COULDN'T SEE YOUR FEET | It sat there for five days. In some places, people couldn't see their own feet. The buses stopped running.
+- stage | lad:shock:cover man:worried:cover | fx=smog shots=wcx | B: WHERE'S THE STAGE? | And it got inside, too. Concerts and movies got canceled, because it was coming into the theater.
+- smogtown | far:shock:cover | fx=smog shots=wcw | T: EVEN THE COWS | There was a big cattle show that week. The cows couldn't breathe, and twelve had to be put down.
+- lab | sci:shock:point | shots=wcw | T: IT WAS ACID | This wasn't normal fog. The smoke was turning into acid. About eight hundred tons of it, every day.
+- office | min:worried:down doc:angry:point | fx=papers shots=wcx | T: 4,000... OR 12,000? | At first, the government said four thousand people died. Today, researchers think that it was more like ten or twelve thousand.
+- city | sci:happy:cheer | shots=wcw | T: 1956 | So in 1956, Britain passed the Clean Air Act, and started getting coal smoke out of its cities.
+- gold | man:tired:shrug | fx=motes shots=wcw lower=150 | Q: Would you have gone outside? | London was used to fog. That's why almost nobody saw it coming.
+
+### 177 lighthouse-vanish | 3 Men Vanished From This Lighthouse 🌊 | Three men vanished | dark | 134
+caption: Half of what you've heard about this one is made up. What do you think happened?
+tags: #historytok #unsolvedmystery #lighthouse #scotland #furrytok
+src: Wikipedia, "Flannan Isles Lighthouse" (Muirhead report, 1901; Mike Dash, Fortean Times)
+cast: duc=bear.mil.navy mars=badger.sweater.cream mac=wolf.sweater.brown moo=otter.mil.navy.officer inv=goat.suit.black.glasses sai=walrus.mil.blue.officer
+map1: -5.5,57.6,7; Flannan Isles,-7.59,58.28,1; Glasgow,-4.25,55.86,0; Scotland,-4.2,56.9,2
+- isle | . | fx=fog shots=pp | S: CREEEAK | In 1900, three men vanished from this lighthouse. And nobody ever found them.
+- map | . | . | T: THE FLANNAN ISLES | It's on a tiny, empty island, way out in the ocean off Scotland.
+- storm | sai:worried:point | fx=rain shots=wcw | T: DECEMBER 15 | A ship passed by and noticed that the light was out. But the weather was so bad that help couldn't get there until the day after Christmas.
+- isle | moo:worried:hold:lantern | fx=fog shots=wcw | T: NOBODY HOME | The relief keeper walked up alone. The door was closed. The beds were empty. The clock had stopped. But the lamp was clean, and ready to light.
+- logs | moo:shock:point | shots=wcw | T: ONE COAT LEFT | And one rain coat was still there. So somebody went outside, in December, without it.
+- study | inv:angry:hold:newspaper | fx=papers shots=wcw | T: THE FAKE PARTS | You may have heard about a half eaten meal, or a creepy diary. That's not real. The meal came from a poem, and the diary was made up later.
+- isle | inv:shock:point moo:worried:down | shots=wcx | T: THE REAL CLUE | The real clue was outside. A hundred feet above the water, iron railings were bent, and a rock that weighed over a ton had moved.
+- isle | duc:shock:cover mars:shock:cover | fx=wave shots=wcxw | S: CRASH! | So the investigator thought that they went down to save some ropes. And then a giant wave took them.
+- gold | mac:sad:down | fx=motes shots=wcw lower=150 | Q: What do you think happened? | It's the best answer we have. Their names were James Ducat, Thomas Marshall, and Donald McArthur.
+
+### 178 dyatlov-pass | Why Did 9 Hikers Cut Their Way Out? 🏔️ | They cut their way out | dark | 134
+caption: Aliens? Secret weapons? Or something much simpler? Do you buy it?
+tags: #historytok #unsolvedmystery #dyatlovpass #mystery #furrytok
+src: Wikipedia, "Dyatlov Pass incident"; Smithsonian Magazine (2021), on the Communications Earth & Environment study
+cast: igo=husky.sweater.red h2=fox.sweater.blue h3=bear.sweater.green sea=wolf.mil.olive off=boar.mil.brown.officer sci=goat.sweater.teal.glasses sci2=otter.sweater.orange.glasses con=raccoon.sweater.black
+map1: 62,58.8,13; Dyatlov Pass,59.46,61.75,1; Moscow,37.6,55.75,0; Yekaterinburg,60.6,56.84,0; Russia,68,61,2
+- snowpass | . | back=tent fx=snow shots=pp | S: RIIIP! | In 1959, nine hikers cut their way out of their own tent, in the middle of the night. None of them survived.
+- map | . | . | T: THE URAL MOUNTAINS | They were from a college in Russia, and they were experienced. Their leader was Igor Dyatlov. He was twenty three.
+- snowpass | sea:shock:point | back=tent fx=snow shots=wcw | T: CUT FROM THE INSIDE | When searchers found the tent, it was slashed open from the inside. And there were footprints going down the mountain. Some were in socks. Some were barefoot.
+- snowpass | igo:worried:cover h2:worried:cover | fx=snow shots=wcx | T: ALMOST A MILE | They'd gone almost a mile, to the trees. And it could've been as cold as forty below.
+- snowpass | sea:worried:down | fx=snow shots=wcw | T: THE STRANGE PART | Six of them froze to death. But the other three had broken ribs, or a broken skull.
+- office | off:angry:shrug | fx=papers shots=wcw | B: CASE CLOSED. | The Soviets said it was a compelling natural force. And that was it. So people came up with their own answers.
+- night | con:shock:point | shots=wcw | T: ALIENS? SECRET WEAPONS? | Aliens. Secret weapons. An attack. But the only footprints out there belonged to the hikers.
+- lab | sci:determined:point sci2:shock:down | shots=wcx | T: 2021: A NEW ANSWER | In 2021, scientists ran the numbers. They'd cut into the slope to set up the tent. Hours later, a small slab of snow could've slid onto them. Hard enough to break bones.
+- gold | h3:sad:down | fx=motes shots=wcw lower=150 | Q: Do you buy it? | It doesn't explain everything. But it's the best answer so far.
+
+### 179 killer-lake | The Lake That Killed 1,700 People in One Night 🌫️ | The lake that killed | serious | 134
+caption: No fire. No flood. Just silence. Had you ever heard of Lake Nyos?
+tags: #historytok #darkhistory #lakenyos #science #furrytok
+src: Wikipedia, "Lake Nyos disaster"; IFLScience, on Lake Nyos (survivor Ephriam Che)
+cast: eph=lion.sweater.orange sci=badger.suit.brown.glasses sci2=otter.sweater.teal.glasses eng=bear.sweater.yellow
+map1: 11.5,5.6,9; Lake Nyos,10.3,6.44,1; Yaoundé,11.5,3.87,0; Cameroon,12.6,5.4,2
+- lake | . | fx=gas shots=pp | T: AUGUST 21, 1986 | In 1986, this lake killed more than seventeen hundred people. In one night.
+- map | . | . | T: LAKE NYOS | It's in Cameroon, in West Africa.
+- lake | eph:shock:cover | fx=gas shots=wcw | T: NOT A SOUND | A man named Ephriam Che lived up the hill. In the morning, he walked down, and it was completely silent. No birds. Even the flies were dead.
+- lab | sci:worried:hold:paper | shots=wcw | T: WHAT HAPPENED? | Nothing was broken. Nothing was burned. At first, nobody could figure it out. It wasn't a virus. And there was no lava.
+- lake | sci:determined:point sci2:shock:down | shots=wcx | T: IT WAS THE LAKE | The answer was at the bottom of the lake. Carbon dioxide had been building up in the deep water for years, like a giant bottle of soda.
+- lake | sci2:shock:cover | fx=gas shots=wcw | T: THEN IT BURST | That night, something set it off. A huge cloud came out. It's heavier than air, so it rolled downhill, and pushed the air away. It reached people sixteen miles away.
+- lake | eng:determined:point | fx=jet shots=wcw | T: 2001: THE FIX | So in 2001, engineers ran a pipe down to the bottom. The gas pushed the water up all by itself, over a hundred and sixty feet high.
+- lake | eng:happy:down eph:neutral:down | fx=jet shots=wcx | T: IT STILL WORKS | It doesn't need a pump, or any power. It just lets the gas out, a little at a time.
+- gold | eph:sad:down | fx=motes shots=wcw lower=150 | Q: Had you heard of this one? | So that the lake can never do that again.
+
+### 180 body-sellers | They Sold Bodies to a Medical School 💀 | They sold the bodies | dark | 134
+caption: He said he had no idea. Do you think the doctor knew?
+tags: #historytok #darkhistory #edinburgh #truestory #furrytok
+src: Wikipedia, "Burke and Hare murders"
+cast: bur=weasel.suit.brown har=raccoon.suit.green.tophat kno=goat.suit.black.glasses stu=otter.suit.navy lod=rabbit.sweater.tan cop=husky.mil.navy.officer jud=walrus.robe.red
+map1: -3.6,55.4,5; Edinburgh,-3.19,55.95,1; London,-.12,51.5,0; Scotland,-4.2,56.9,2
+- graves | bur:smug:hold:lantern har:grin:down | fx=fog shots=wcx | T: 1828 | In 1828, two guys in Scotland found a terrible way to make money.
+- map | . | . | T: EDINBURGH, SCOTLAND | Edinburgh had some of the best medical schools in the world.
+- school | kno:determined:point stu:worried:down | back=skull shots=wcx | T: THEY NEEDED BODIES | They needed bodies to study. But the law only let them have a few. So some teachers paid cash, and didn't ask a lot of questions.
+- oldoffice | har:smug:hold:cash bur:happy:hold:cash | shots=wcx | B: SEVEN POUNDS?! | William Hare rented out rooms. One of his renters died, and owed him money. So he and his friend William Burke sold the body.
+- night | bur:smug:shrug har:smug:shrug | shots=wcxw | T: THEN IT GOT DARK | It was easy money. And then they stopped waiting for people to die. In about ten months, they killed sixteen people. The same doctor bought the bodies. His name was Robert Knox.
+- home | lod:shock:cover | shots=wcw | T: HALLOWEEN, 1828 | The last one was on Halloween. Two of the renters found her hidden in some straw, and went to the police.
+- court | har:worried:point bur:shock:cover | shots=wcx | B: HE DID IT! | There wasn't a lot of proof. So Hare told on Burke, to save himself. And he walked free.
+- school | kno:worried:shrug | shots=wcw | T: BURKE'S PUNISHMENT | Burke was hanged. And then his body was given to a medical school. They cut him up in front of a class.
+- gold | stu:shock:down | back=skull fx=motes shots=wcw lower=150 | Q: Did the doctor know? | His skeleton is still in Edinburgh, in the medical school's museum.
+
+### 181 raspberry-poison | The Medicine That Tasted Like Raspberries ☠️ | The raspberry poison | dark | 134
+caption: They checked the flavor. They never checked if it was safe. Did you know this one?
+tags: #historytok #darkhistory #medicalhistory #truestory #furrytok
+src: FDA, "Sulfanilamide Disaster"; Wikipedia, "Elixir sulfanilamide"
+cast: che=badger.robe.white.glasses own=boar.suit.brown mom=cat.sweater.blue doc=goat.suit.black.glasses ins=husky.suit.navy ins2=fox.suit.green con=walrus.suit.navy.glasses
+- store | che:happy:hold:elixir | back=elixir shots=cwc | T: 1937 | In 1937, a company sold a new medicine that tasted like raspberries. It was full of poison.
+- lab | che:determined:point | shots=wcw | T: THE GOOD PART | The drug in it was real, and it worked great on infections. But it came in pills and powder, and people wanted something they could drink.
+- lab | che:happy:hold:elixir | shots=wcw | T: THE BAD PART | So the company's chemist mixed it into a sweet liquid, and added raspberry flavor. That liquid was basically antifreeze. He didn't know it was poison.
+- office | own:smug:shrug | back=elixir shots=wcw | B: TASTES GREAT. SHIP IT. | They checked how it looked, how it smelled, and how it tasted. They never checked if it was safe. And that was totally legal.
+- ward | doc:shock:cover mom:sad:down | shots=wcx | T: 15 STATES | More than a hundred people died, in fifteen states. A lot of them were kids.
+- road | ins:determined:point ins2:determined:hold:paper | fx=papers shots=wcxw | T: THE HUNT | So the F D A sent everybody they had. Two hundred and thirty nine people. They tracked down salesmen, and read through twenty thousand sales slips, looking for every last bottle.
+- store | ins2:happy:hold:elixir | shots=wcw | T: 234 OUT OF 240 GALLONS | And they got almost all of it back.
+- court | own:angry:shrug con:angry:point | shots=wcx | T: THE ONLY CRIME | The owner said that he didn't feel responsible. And the only law he broke was about the name. You couldn't call something an elixir, if there was no alcohol in it.
+- gold | con:determined:hold:scroll | fx=motes shots=wcw lower=150 | Q: Did you know this one? | So in 1938, America changed the law. Now you have to show that a medicine is safe, before you can sell it.
+
+### 182 vampire-panic | They Thought She Was a Vampire 🧛 | Rhode Island's vampire | dark | 134
+caption: 1892. Rhode Island. This really happened. Would you visit her grave?
+tags: #historytok #darkhistory #vampire #newengland #furrytok
+src: Wikipedia, "Mercy Brown vampire incident"; Smithsonian Magazine, "The Great New England Vampire Panic"
+cast: mer=cat.sweater.cream geo=bear.suit.brown edw=raccoon.sweater.blue nei=boar.sweater.green nei2=weasel.sweater.tan doc=goat.suit.black.glasses bra=lion.suit.black.tophat
+map1: -71.55,41.7,1.6; Exeter,-71.54,41.58,1; Providence,-71.41,41.82,0; Rhode Island,-71.6,41.72,2
+- graves | nei:shock:point nei2:worried:hold:shovel | fx=fog shots=wcx | T: THIS IS REAL | In 1892, people in Rhode Island dug up a teenager. Because they thought she was a vampire.
+- map | . | . | T: EXETER, RHODE ISLAND | Her name was Mercy Brown. She was nineteen.
+- home | geo:sad:down edw:tired:cover | shots=wcx | T: ONE BY ONE | First her mother died. Then her sister. Then Mercy. And now, her brother Edwin was sick too.
+- lab | doc:determined:point | shots=wcw | T: IT WAS TUBERCULOSIS | It was tuberculosis. It's a lung disease, and it spreads really easily in a family. But a lot of people around there didn't know that.
+- graves | nei:angry:point geo:sad:shrug | fx=fog shots=wcx | B: ONE OF THEM IS FEEDING ON HIM. | The neighbors were sure that one of the dead was feeding on him. So they talked her father into opening the graves.
+- graves | nei2:shock:cover doc:angry:point | fx=fog shots=wcx | T: MARCH 17, 1892 | Her mother and sister looked like you'd expect. But Mercy looked almost normal. Well, she'd only been dead two months. In the winter. The doctor was right there, and he wasn't surprised.
+- moor | nei:determined:fist | fx=embers shots=wcw | T: THEY DID IT ANYWAY | They burned her heart on a rock. Then they mixed the ashes in water, and gave it to her brother to drink. He died two months later.
+- study | bra:shock:hold:newspaper | fx=bats shots=wcw | T: WAIT, DRACULA? | It made the newspapers. And a story about it was found in the papers of Bram Stoker. The guy who wrote Dracula.
+- gold | mer:neutral:down | fx=motes shots=wcw lower=150 | Q: Would you visit her grave? | She wasn't a monster. She was just a sick kid. And you can still see her grave.
+
+### 183 plague-doctor | Why Plague Doctors Wore That Mask 💀 | Inside the plague mask | dark | 134
+caption: There were flowers inside. Would you let him treat you?
+tags: #historytok #darkhistory #plaguedoctor #medicalhistory #furrytok
+src: Wikipedia, "Plague doctor costume" and "Plague doctor"
+cast: pla=weasel.puritan.black.plague pl2=raccoon.puritan.brown.plague lor=badger.suit.red.glasses pat=rabbit.sweater.tan may=lion.suit.purple his=goat.sweater.teal.glasses
+- moor | pla:neutral:down | fx=fog shots=wcw | T: THE PLAGUE DOCTOR | This is the creepiest doctor in history. But there was a reason for the beak.
+- village | pat:gag:cover | fx=fog shots=wcw | T: THE 1600s | Back then, people thought that you caught the plague from bad smells. Like, if it stank, it could kill you.
+- study | lor:determined:hold:scroll | back=beak shots=wcw | T: 1619 | So a French doctor named Charles de Lorme described the perfect outfit. Gloves, boots, and a hat, all leather. A long waxed robe. And glass over the eyes.
+- moor | pla:neutral:hold:flower | back=beak shots=wcw | T: INSIDE THE BEAK | And the beak was stuffed with roses, mint, and cloves. It was basically an air freshener for your face.
+- home | pla:neutral:point pat:shock:cover | shots=wcx | T: DON'T TOUCH | He carried a cane, so he could check on you without touching you. And so he could keep people away.
+- hall | may:worried:hold:cash pl2:neutral:shrug | shots=wcx | T: NOT GREAT DOCTORS | A lot of them were beginners, or doctors who weren't very good. Cities paid really well, because who else would do it? One of their treatments was putting frogs on you.
+- lab | his:shock:point | shots=wcw | T: IT KIND OF WORKED | But here's the funny part. The plague was spread by fleas. And fleas have a hard time getting through a waxed robe. So the outfit may have helped, by accident.
+- hall | his:smug:shrug | back=beak shots=wcw | T: WHAT MOVIES GET WRONG | And movies put them in the Black Death. That was the thirteen hundreds. There's no proof that anybody wore the beak until about three hundred years later.
+- moor | pla:neutral:shrug | fx=fog shots=wcw lower=150 | Q: Would you let him treat you? | Today, only a couple of those old masks are left.
+
+### 184 sleeping-village | The Village That Couldn't Stay Awake 😴 | The sleeping village | dark | 134
+caption: About 150 people, 20,000 tests, and one old mine. Would you have stayed?
+tags: #historytok #weirdhistory #mystery #kazakhstan #furrytok
+src: Wikipedia, "Sleeping sickness of Kalachi, Kazakhstan" and "Kalachi, Kazakhstan"; Smithsonian Magazine (2015)
+cast: man=bear.sweater.brown wom=cat.sweater.red kid=mouse.sweater.yellow doc=goat.robe.white.glasses sci=badger.suit.green.glasses off=husky.suit.navy gma=raccoon.sweater.purple
+map1: 68,50.5,12; Kalachi,66.5,51.95,1; Almaty,76.9,43.25,0; Kazakhstan,68,47.5,2
+- village | man:tired:down | shots=wcw | S: ZZZZZ | In 2013, people in this village started falling asleep. And some of them didn't wake up for days.
+- map | . | . | T: KAZAKHSTAN | It was a small place called Kalachi, in the north of Kazakhstan.
+- village | wom:shock:cover man:tired:down | shots=wcx | T: ANYBODY, ANYTIME | It could happen to anybody, any time. They'd be in the middle of a normal day, and then they were out.
+- home | kid:shock:point wom:tired:cover | shots=wcx | T: WAKING UP WAS WORSE | When they woke up, their heads hurt, and they couldn't remember what happened. Some of them saw things that weren't there.
+- lab | doc:worried:hold:paper sci:worried:down | fx=papers shots=wcx | T: 20,000 TESTS | Scientists tested everything. The air, the water, the dirt, the food. More than twenty thousand tests.
+- village | sci:determined:point | fx=fog shots=wcw | T: 1 IN 4 PEOPLE | By 2015, about a quarter of the village had gotten it. Some people got it more than once.
+- cavern | sci:shock:hold:lantern | fx=fog shots=wcw | T: THE OLD MINE | And right next door was an old Soviet uranium mine. It had been closed for years, and it was full of water.
+- office | off:determined:hold:scroll sci:worried:shrug | shots=wcx | T: THE ANSWER? | That year, the government said it was carbon monoxide, coming up from the mine, and pushing the oxygen out of the air. But not every scientist agrees.
+- home | gma:angry:fist | shots=wcw lower=150 | Q: Would you have stayed? | They offered everybody a new home somewhere else. And some people still said no.
+
+### 185 living-statues | They Fell Asleep for Decades 😴 | The living statues | dark | 134
+caption: It showed up, froze people in place, and disappeared. Did you know about this one?
+tags: #historytok #darkhistory #medicalhistory #mystery #furrytok
+src: Wikipedia, "Encephalitis lethargica", "Awakenings (book)" and "Oliver Sacks"
+cast: eco=badger.suit.brown.glasses pat=cat.sweater.cream pa2=bear.sweater.blue pa3=rabbit.sweater.pink nur=raccoon.sweater.white sac=lion.robe.white.glasses doc=goat.suit.black.glasses
+- ward | pat:tired:down | shots=wcw | S: ZZZZZ | About a hundred years ago, a strange disease put people to sleep. And some of them never really woke up.
+- study | eco:determined:hold:quill | shots=wcw | T: 1917 | A doctor in Vienna wrote about it in 1917. People got a fever and a sore throat. And then they got so sleepy that they couldn't stay awake.
+- city | doc:shock:cover pa2:tired:down | shots=wcx | T: IT WENT WORLDWIDE | Then it spread around the world. More than a million people caught it, and around half of them died.
+- ward | pa2:neutral:down pa3:neutral:down | shots=wcxw | T: THE LIVING STATUES | Some people got better. But then, sometimes years later, they slowly froze. They could barely move, or talk. Like living statues.
+- hall | nur:sad:down pat:neutral:down | shots=wcx | T: FORGOTTEN | Some of them stayed in hospitals like that for decades.
+- ward | sac:determined:hold:pen nur:worried:down | shots=wcx | T: THE LATE 1960s | Then, in New York, a doctor named Oliver Sacks tried a brand new drug on some of them. It was called L dopa.
+- ward | pat:shock:cheer pa2:laugh:cheer sac:shock:cover | shots=wcxw | T: THEY WOKE UP | And some of them started moving, and talking again. For a lot of them, it didn't last.
+- study | sac:worried:shrug | fx=papers shots=wcw | T: ONE THING TO KNOW | It turned into a famous book, and a movie. But years later, his own private journals came out. And he'd admitted to making some things up in his books. So take the details with a grain of salt.
+- gold | eco:worried:shrug | fx=motes shots=wcw lower=150 | Q: Did you know about this one? | But the disease was real. It faded away by about 1930. And nobody knows for sure what caused it.

@@ -98,3 +98,23 @@
 163 | 1922 | THE LIE ABOUT THE | GHOST HOUSE | purple | sar:smug | mansion
 164 | 1787 | HE MAILED A DEAD | MOOSE | orange | jef:smug | moose
 165 | 1835 | THE WAR OVER | TOLEDO | red | mic:angry |
+166 | 1917 | THE GIRLS WHO | GLOWED | green | gra:happy | glowjar
+167 | 1858 | THE POISON | CANDY | red | bil:grin | candy*5
+168 | 1927 | HE DRANK 1,400 BOTTLES OF | RADIUM | green | ebe:happy | radbottle
+169 | 1907 | THE COOK CALLED | TYPHOID MARY | red | mar:angry | h:fork
+170 | 1946 | THE SCREWDRIVER AND THE | DEMON CORE | blue | slo:shock | core
+171 | 1987 | THE POWDER THAT GLOWED | BLUE | blue | dev:shock |
+172 | 1820 | THE FAMILY WITH SKIN THAT WAS | BLUE | blue | mar:smug |
+173 | 1392 | THE KING MADE OF | GLASS | sky | cha:shock |
+174 | 1951 | THE TOWN THAT ATE | CURSED BREAD | orange | wom:shock | loaf*5
+175 | 1861 | THE COLOR THAT | KILLED | green | lad:smug | greendress
+176 | 1952 | THE FOG THAT KILLED | LONDON | gold | man:worried |
+177 | 1900 | THREE KEEPERS JUST | VANISHED | teal | moo:worried | lhouse
+178 | 1959 | NINE HIKERS NEVER CAME | BACK | sky | igo:shock | tent
+179 | 1986 | 1,700 PEOPLE IN ONE NIGHT | KILLER LAKE | teal | eph:shock |
+180 | 1828 | WE'LL BUY YOUR | BODY | purple | bur:smug | skull
+181 | 1937 | THE RASPBERRY | POISON | pink | che:happy | elixir
+182 | 1892 | THEY DUG UP A | VAMPIRE | red | mer:smug | coffin
+183 | 1619 | WHAT'S INSIDE THE | MASK? | green | pla:neutral |
+184 | 2013 | THE VILLAGE THAT FELL | ASLEEP | purple | man:tired |
+185 | 1917 | FROZEN LIKE LIVING | STATUES | teal | pat:neutral |
