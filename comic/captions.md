@@ -446,29 +446,33 @@ YouTube setting: not made for kids.
 - Hashtags: #historytok #christmas #santa #truestory #furrytok
 
 ## 62-first-christmas-card.mp4
-- TikTok: not posted yet
-- YouTube: not posted yet
+- Version posted: painted/62-first-christmas-card.mp4
+- TikTok: Dec 25, 2026, 2 PM
+- YouTube: Dec 25, 2026 2:30 PM
 - Title: The First Christmas Card Caused a Scandal 💌🍷
 - Caption: He just wanted to skip writing letters. Do you still send Christmas cards?
 - Hashtags: #historytok #christmas #funnyhistory #victorian #furrytok
 
 ## 63-washington-christmas.mp4
-- TikTok: not posted yet
-- YouTube: not posted yet
+- Version posted: painted/63-washington-christmas.mp4
+- TikTok: Dec 25, 2026, 8 PM
+- YouTube: Dec 25, 2026 7:15 PM
 - Title: Washington Attacked on Christmas Night 🎄⚔️
 - Caption: An icy river, a winter storm and one last chance. Would you have crossed?
 - Hashtags: #historytok #christmas #americanhistory #georgewashington #furrytok
 
 ## 64-japan-christmas-chicken.mp4
-- TikTok: not posted yet
-- YouTube: not posted yet
+- Version posted: painted/64-japan-christmas-chicken.mp4
+- TikTok: Dec 25, 2026, 12 PM
+- YouTube: Dec 25, 2026 12:00 PM
 - Title: Why Japan Eats KFC on Christmas 🍗🎄
 - Caption: One ad campaign in 1974 created a national tradition. What do you eat on Christmas?
 - Hashtags: #historytok #christmas #japan #kfc #furrytok
 
 ## 65-times-square-ball.mp4
-- TikTok: not posted yet
-- YouTube: not posted yet
+- Version posted: painted/65-times-square-ball.mp4
+- TikTok: Dec 31, 2026, 1 PM
+- YouTube: Dec 31, 2026 12:00 PM
 - Title: Why We Drop a Giant Ball on New Year's Eve 🎆
 - Caption: It started because fireworks got banned. Do you stay up until midnight?
 - Hashtags: #historytok #newyearseve #newyork #timessquare #furrytok
