@@ -77,6 +77,7 @@ def mixdown(voice, mood, total, cues, spans, wav, seed=0):
     for t, k in cues:
         if mood == 'serious' and k == 'pop': continue
         c = cue(k, rng) * g; i = int(max(0, t - (.1 if k == 'whoosh' else 0)) * SR); c = c[:max(0, n - i)]; fxs[i:i + len(c)] += c
+    import os; np.savez_compressed(os.path.join(os.path.dirname(wav), 'parts.npz'), voice=voice, fx=fxs, mood=mood)
     d = int(.011 * SR); L = voice * .95 + mus + fxs; R = voice * .95 + np.roll(mus, d) + np.roll(fxs, d // 3)
     y = np.stack([L, R], 1); y /= max(1, np.abs(y).max() / .97); sf.write(wav, y, SR)
 
