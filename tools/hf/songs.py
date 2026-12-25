@@ -156,4 +156,37 @@ def chase(sec):
         if e == 0: s.chord('low', (R[k] - 12, R[k] - 5), a, 12, 112); b and s.hit(49, a, 90)
         if e == 7: s.synth(K.riser(16 * s.st), a, .11, 0, .3); [s.n('taiko', a + 8 + j, 45, 1, 66 + j * 6) for j in range(8)]
     return s.out(1.6)
-SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase); K.TRACKS.update(SONGS)
+def theme(sec):
+    """The Historically Feral theme: one tune for every story. Music box and tiptoeing strings (curious, a bit eerie),
+    then harpsichord over a modern beat (fun), a ticking breakdown (tense), and everything together for the ending."""
+    s = Song(140, sec, 7)
+    s.part('drums', 'drums', .75, 0, .06).part('box', 10, .62, .12, .4).part('harp', 6, .8, -.08, .2, hp=170, duck=.22).part('arp', 6, .34, .3, .15, hp=250, duck=.35).part('pizz', 45, .72, -.3, .25).part('clar', 71, .5, .2, .22, hp=180).part('str', 48, .42, 0, .35, hp=220, duck=.45).part('vc', 42, .5, -.2, .18, duck=.25).part('choir', 52, .34, 0, .45, hp=220, duck=.4).part('brass', 61, .42, .1, .25, hp=200).part('cb', 43, .5, 0, .08, duck=.3)
+    H = [[(0, 81, 3), (3, 84, 3), (6, 83, 2), (8, 76, 4), (14, 80, 2)], [(0, 81, 3), (3, 84, 3), (6, 83, 2), (8, 77, 4), (14, 80, 2)], [(0, 81, 3), (3, 86, 3), (6, 84, 2), (8, 77, 3), (12, 81, 3)], [(0, 83, 3), (3, 80, 3), (6, 76, 2), (8, 80, 2), (10, 83, 2), (12, 88, 4)],
+         [(0, 81, 3), (3, 84, 3), (6, 83, 2), (8, 76, 4), (14, 80, 2)], [(0, 81, 3), (3, 84, 3), (6, 88, 2), (8, 86, 3), (12, 84, 3)], [(0, 86, 3), (3, 84, 3), (6, 81, 2), (8, 83, 2), (10, 84, 2), (12, 86, 3)], [(0, 83, 3), (3, 80, 3), (6, 83, 2), (8, 81, 6)]]
+    C = [(57, 60, 64), (57, 60, 65), (57, 62, 65), (56, 59, 64)] * 2; R = [33, 29, 38, 28] * 2; KP = [(0, 6, 11), (0, 10), (0, 6, 11), (0, 3, 10)]
+    for b in range(bars(s)):
+        a = b * 16; k = b % 8; q = b // 8; low = q % 4 == 2; full = q % 4 == 3; soft = q == 0 and b < 4; c2 = C[0] if k == 7 else C[k]
+        s.line('box', H[k], a, 96 if soft or low else 74, 0 if soft or low else 12)
+        if soft or low: s.line('pizz', H[k], a, 82, -12, 0, .5); [s.synth(K.tick(j % 2 == 0), a + j * 4, .10, .3, .25) for j in range(4)]
+        else:
+            s.line('harp', H[k], a, 98); s.line('harp', H[k], a, 78, -12)
+            s.line('arp', [(j, ((C[k] if j < 8 else c2) + ((C[k] if j < 8 else c2)[0] + 12,))[(0, 1, 2, 3, 2, 1, 2, 1)[j // 2]] + 12, 2) for j in range(0, 16, 2)], a, 76)
+            s.line('pizz', [(j, (C[k] if j < 8 else c2)[i], 1) for j, i in ((2, 1), (4, 2), (6, 1), (10, 1), (12, 2), (14, 1))], a, 80, 12)
+        if q % 4 == 1 and b >= 8 or full: s.line('clar', H[k], a, 86, -12, 0, .75)
+        if low or full: s.chord('choir', C[k], a, 7.8, 80); s.chord('choir', c2, a + 8, 7.8, 78)
+        if full or q % 4 == 1: s.chord('str', C[k], a, 7.8, 78); s.chord('str', c2, a + 8, 7.8, 76)
+        if low or full: [s.n('vc', a + j, (R[k] if j < 8 else c2[0] - 24) + (24 if R[k] < 34 else 12) + (0, 0, 7, 0)[j // 2 % 4], 1.4, 98 if j % 8 == 0 else 72) for j in range(0, 16, 2)]
+        if full and k % 2 == 0: s.chord('brass', C[k], a, 2, 104); s.chord('brass', C[k], a + 6, 1.5, 98)
+        s.n('cb', a, R[k] + (12 if R[k] < 34 else 0), 7, 88)
+        if soft: b >= 2 and [s.hit(39, a + j, 70) for j in (8,)]; [s.synth(K.snap(), a + 8, .12, .2, .3)]
+        elif low: s.synth(K.thump(), a, .36, 0, .1); s.synth(K.thump(), a + 3, .22, 0, .1); s.synth(K.snap(), a + 8, .12, .2, .3)
+        else:
+            for j in KP[k % 4]: s.hit(36, a + j, 112); s.synth(K.b808(R[k] if j < 11 else R[k] + 12, min(5, 16 - j) * s.st), a + j, .17, 0, 0)
+            s.hit(39, a + 8, 108); s.hit(38, a + 8, 82); s.synth(K.clap(), a + 8, .11, 0, .2)
+            for j in range(0, 16, 2): s.synth(K.hat(), a + j, .07 if j % 4 == 0 else .045, .2, .03)
+            if k % 2: [s.synth(K.hat(), a + 12 + j * (2 / 3), .032 + .006 * j, .2, .03) for j in range(6)]
+            if full: [s.hit(54, a + j, 50) for j in (4, 12)]
+        if (q == 0 and b == 3) or k == 7: s.synth(K.riser(8 * s.st), a + 8, .10); [s.hit(38, a + 12 + j, 54 + j * 15) for j in range(4)]
+        if b == 4 or (k == 0 and b and not low): s.hit(49, a, 92)
+    return s.out(1.2)
+SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme); K.TRACKS.update(SONGS)
