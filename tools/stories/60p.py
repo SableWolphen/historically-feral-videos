@@ -1,5 +1,6 @@
 STYLE = 'painted'
 MOOD = 'playful'
+HOOK_SIZE = 126
 JINGLE = [(5, .30)]
 A = dict(coat='#e4e8f6', coatdk='#4a4a90', scarf='space')
 CAST = {

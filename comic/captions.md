@@ -414,29 +414,33 @@ YouTube setting: not made for kids.
 - Hashtags: #historytok #weirdhistory #funnyhistory #astronomy #furrytok
 
 ## 58-eggnog-riot.mp4
-- TikTok: not posted yet (Christmas video)
-- YouTube: not posted yet (Christmas video)
+- Version posted: painted/58-eggnog-riot.mp4
+- TikTok: Dec 25, 2026, 9 PM
+- YouTube: Dec 25, 2026 8:30 PM
 - Title: Army Cadets Rioted Over Eggnog on Christmas 🥛
 - Caption: Christmas 1826: no alcohol allowed. It did not go well. Would you have joined in?
 - Hashtags: #historytok #christmas #funnyhistory #eggnog #furrytok
 
 ## 59-christmas-ban.mp4
-- TikTok: not posted yet (Christmas video)
-- YouTube: not posted yet (Christmas video)
+- Version posted: painted/59-christmas-ban.mp4
+- TikTok: Dec 25, 2026, 5 PM
+- YouTube: Dec 25, 2026 6:00 PM
 - Title: Christmas Was Illegal in Boston 🚫🎄
 - Caption: Five shillings for celebrating Christmas. Would you have risked the fine?
 - Hashtags: #historytok #christmas #weirdhistory #boston #furrytok
 
 ## 60-jingle-bells-in-space.mp4
-- TikTok: not posted yet (Christmas video)
-- YouTube: not posted yet (Christmas video)
+- Version posted: painted/60-jingle-bells-in-space.mp4
+- TikTok: Dec 25, 2026, 1 PM
+- YouTube: Dec 25, 2026 1:00 PM
 - Title: Astronauts Reported Santa as a UFO 🛸🎅
 - Caption: The first song ever played in space was a Christmas prank. What song would you play?
 - Hashtags: #historytok #christmas #space #nasa #furrytok
 
 ## 61-santa-hotline.mp4
-- TikTok: not posted yet (Christmas video)
-- YouTube: not posted yet (Christmas video)
+- Version posted: painted/61-santa-hotline.mp4
+- TikTok: Dec 25, 2026, 10 AM
+- YouTube: Dec 25, 2026 10:00 AM
 - Title: A Kid Called the Military Asking for Santa ☎️🎅
 - Caption: One wrong number in 1955, and the military has tracked Santa ever since. Did you track him as a kid?
 - Hashtags: #historytok #christmas #santa #truestory #furrytok

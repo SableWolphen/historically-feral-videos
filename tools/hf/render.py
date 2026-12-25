@@ -188,7 +188,7 @@ def draw_chars(ctx, cast, chars, shot, t, tshot, enter, low, painted=None):
         if enter:
             e = ease((tshot - i * .07) / .38); y += (1 - e) * 420; x += (1 - e) * (-160 if x < W / 2 else 160)
         if painted:
-            seed = sum(map(ord, c['id'])) % 13 + i; ctx.save(); ctx.translate(x, y); ctx.scale(f * s, s); PT.character(ctx, sp, kw, c['expr'], c['pose'], c['hold'], t, painted, f, seed, (t + seed * .77) % 3.3 < .12); ctx.restore(); heads[i] = (x + 90 * s * f, y - 470 * s, s, f, c['id']); continue
+            seed = sum(map(ord, c['id'])) % 13 + i; ctx.save(); ctx.translate(x, y); ctx.scale(f * s, s); PT.character(ctx, sp, kw, c['expr'], c['pose'], c['hold'], t, painted, f, seed, t > 1 and (t + seed * .77) % 3.3 < .12); ctx.restore(); heads[i] = (x + 90 * s * f, y - 470 * s, s, f, c['id']); continue
         kw = dict(kw); kw['hold'] = c['hold'] or (kw['hold'] if c['pose'] == 'hold' else None)
         seed = sum(map(ord, c['id'])) % 13 + i; bl = (t + seed * .77) % 3.3; blink = 1.0 if bl < .11 else 0
         look = (math.sin(t * .7 + seed) * .5, math.sin(t * .5 + seed) * .25)
@@ -312,7 +312,7 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
             ctx.set_source_surface(overlay(md), 0, 0); ctx.paint()
         flip = 1 if ri % 2 else -1; ty = 250
         hk = hook and t < HOOK_T
-        if hk: S.bigtext(ctx, hook, 330, size=176, scale=1 + .05 * math.exp(-t * 7) if t < HOOK_T - .15 else max(0, (HOOK_T - t) / .15))
+        if hk: S.bigtext(ctx, hook, 330, size=getattr(story, 'HOOK_SIZE', 176), scale=1 + .05 * math.exp(-t * 7) if t < HOOK_T - .15 else max(0, (HOOK_T - t) / .15))
         if rd['tag'] and not hk: S.tag(ctx, rd['tag'], W / 2, ty, scale=pop(tr - .15), rot=-.04 * flip, fill='#efe6d8' if mood == 'serious' else ('#ffcd3a', '#8fe0a0', '#ffcd3a', '#ff8f78')[ri % 4])
         if rd['sfx'] and tr < 2.8 and not hk:
             wob = math.sin(t * 24) * .012; S.sfx(ctx, rd['sfx'], W * (.5 + .12 * flip), 470 if rd['tag'] else 330, 200, rot=-.07 * flip + wob, scale=pop(tr - .05), color=S.SFXC[ri % 6])

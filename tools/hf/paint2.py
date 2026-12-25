@@ -192,7 +192,7 @@ BGS.update(cabin=(bg_cabin, 'night'), orbit=(bg_orbit, 'night'), control=(bg_con
 _part = PT.particles
 def particles(ctx, kind, t):
     if kind == 'capsules': capsule(ctx, 400 + t * 10, 640, 1.15, t); capsule(ctx, 780 - t * 8, 1040, .72, t + 2)
-    elif kind.startswith('sleigh'): y = dict(sleigh=760, sleightop=650, sleighbig=700)[kind]; k = dict(sleigh=1.05, sleightop=.95, sleighbig=1.25)[kind]; B.santa(ctx, 430 + t * 16, y + math.sin(t * 1.6) * 18, k, t)
+    elif kind.startswith('sleigh'): y = dict(sleigh=760, sleightop=700, sleighbig=700)[kind]; k = dict(sleigh=1.05, sleightop=.95, sleighbig=1.25)[kind]; B.santa(ctx, 430 + t * 16, y + math.sin(t * 1.6) * 18, k, t)
     elif kind == 'notes':
         for i in range(6):
             u = (t * .28 + i / 6) % 1; x = 540 + math.sin(i * 2.3 + t) * 330; y = 1000 - u * 760; a = math.sin(u * math.pi); ctx.push_group(); ctx.save(); ctx.translate(x, y); ctx.rotate(math.sin(t * 2 + i) * .2); 
