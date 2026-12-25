@@ -287,4 +287,41 @@ def feral(sec):
         if k == 3: _fill(s, a)
         if k == 0 and b and not low: s.hit(49, a, 84)
     return s.out(.9)
-SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce, feral=feral); K.TRACKS.update(SONGS)
+_C = [((57, 60, 64),) * 2, ((55, 59, 62),) * 2, ((57, 60, 65),) * 2, ((56, 59, 64), (57, 60, 64))]
+def tiptoe(sec):
+    """Soft and bouncy: marimba and plucked strings over finger snaps and a round bass. The beat eases in."""
+    s = Song(116, sec, 31); w = .3
+    s.part('drums', 'drums', .55, 0, .05).part('mar', 12, .95, -.12, .16).part('pizz', 45, .7, .25, .2).part('bass', 32, .85, 0, .03, duck=.25).part('box', 10, .5, .15, .35, lp=5000).part('gtr', 24, .4, -.35, .1, hp=220, duck=.4).part('harp', 6, .42, .1, .14, hp=170, lp=4500, duck=.2).part('ep', 4, .4, 0, .2, hp=160, duck=.4).part('clar', 71, .34, -.2, .22, lp=3500)
+    # a two bar question and answer in the middle of the keyboard; the same rhythm every time
+    Q_ = lambda m: [(t, n, l) for (t, l), n in zip(((0, 1.5), (3, 1.5), (6, 1.5), (8, 1.5), (11, 1.5), (14, 1.5)), m)]
+    H = [Q_((69, 72, 76, 74, 72, 69)), Q_((67, 71, 74, 72, 71, 67)), Q_((65, 69, 72, 71, 69, 65)), [(0, 64, 1.5), (3, 68, 1.5), (6, 71, 1.5), (8, 69, 5)]]
+    N = [[(0, 76, 2), (4, 79, 2), (6, 76, 2), (8, 74, 2), (12, 72, 3)], [(0, 74, 2), (4, 76, 2), (6, 74, 2), (8, 71, 5)], [(0, 72, 2), (4, 76, 2), (6, 72, 2), (8, 69, 2), (12, 72, 3)], [(0, 71, 2), (4, 72, 2), (6, 71, 2), (8, 69, 6)]]
+    R = [(45, 45), (43, 43), (41, 41), (40, 45)]
+    for b in range(bars(s)):
+        a = b * 16; k = b % 4; e = b % 16; low = b >= 8 and e in (8, 9, 10, 11); top = e in (4, 5, 6, 7, 12, 13, 14, 15)
+        s.line('mar', H[k], a, 98 if not top else 84, 0, w); s.line('pizz', H[k], a, 86, 0 if low else 12, w, .6)
+        if top or low: s.line('box', N[k], a, 88, 0 if low else 12, w)
+        if top and b >= 8: s.line('harp', H[k], a, 84, 0, w); s.line('clar', N[k], a, 78, -12, w, .9)
+        for j, o, v in ((0, 0, 100), (3, 0, 76), (6, 7, 88), (8, 0, 98), (11, 0, 74), (14, 7, 84)): (j in (0, 6, 8, 14) or not low) and s.n('bass', a + j, R[k][j // 8] + o, 1.9, v)
+        for j in (4, 12): s.synth(K.snap(), a + j, .17, .12, .25); (b >= 4 and not low) and s.synth(K.clap(), a + j, .05, -.1, .25)
+        if b >= 2 and not low: [s.chord('gtr', _C[k][j // 8], a + j + 2 + w, .9, 72, .06) for j in range(0, 16, 4)]; [s.synth(K.shaker(), a + j + (w if j % 4 == 2 else 0), .10 if j % 4 else .06, .3, .03) for j in range(0, 16, 2)]
+        if b >= 4 and not low: [s.synth(K.kick(), a + j, .34) or s.kicks.append((a + j) * s.st) for j in (0, 4, 8, 12)]; s.chord('ep', _C[k][0], a, 7.6, 70); s.chord('ep', _C[k][1], a + 8, 7.6, 70)
+        if k == 3 and (b == 3 or low): s.synth(K.riser(6 * s.st), a + 10, .05)
+    return s.out(.9)
+def pocket(sec):
+    """Laid back head nodder: warm keys, kalimba hook, deep bass and snaps."""
+    s = Song(94, sec, 32); w = .35
+    s.part('drums', 'drums', .5, 0, .05).part('ep', 4, .8, 0, .22, hp=140, duck=.45).part('kal', 108, .85, .12, .28).part('box', 10, .4, -.2, .35, lp=5000).part('pizz', 45, .6, -.3, .22).part('bass', 32, .45, 0, .03, duck=.3).part('gtr', 24, .4, .35, .14, hp=200).part('str', 48, .26, 0, .35, hp=240, lp=4000, duck=.4)
+    H = [[(0, 76, 1.5), (3, 76, 1), (4, 74, 1.5), (6, 72, 1.5), (8, 69, 2), (11, 72, 1), (12, 74, 2)], [(0, 74, 1.5), (3, 74, 1), (4, 72, 1.5), (6, 71, 1.5), (8, 67, 4)], [(0, 76, 1.5), (3, 76, 1), (4, 74, 1.5), (6, 72, 1.5), (8, 69, 2), (11, 72, 1), (12, 76, 2)], [(0, 74, 1.5), (3, 72, 1), (4, 71, 1.5), (6, 68, 1.5), (8, 69, 5)]]
+    V = [(57, 60, 64, 67), (55, 59, 62, 64), (53, 57, 60, 64), (56, 59, 62, 64)]; R = [33, 31, 29, 28]
+    for b in range(bars(s)):
+        a = b * 16; k = b % 4; e = b % 12; low = b >= 8 and e in (8, 9); full = b >= 4 and not low
+        s.line('kal', H[k], a, 96, 0, w); s.line('pizz', [(t, m, l) for t, m, l in H[k] if t % 4 == 0], a, 82, -12, w); full and (e >= 4) and s.line('box', H[k], a, 78, 12, w)
+        s.chord('ep', V[k], a, 6.5, 80, .12); s.chord('ep', V[k] if k < 3 else (57, 60, 64, 67), a + 8 + w * 2, 5, 66, .1)
+        for j in (4, 12): s.synth(K.snap(), a + j, .17, .12, .3); full and s.synth(K.clap(), a + j, .06, -.1, .25)
+        if b >= 1 and not low:
+            for j in ((0, 7, 10) if b % 2 == 0 else (0, 3, 10)): s.synth(K.kick(), a + j, .36); s.kicks.append((a + j) * s.st); s.synth(K.b808(R[k] if (k < 3 or j < 8) else 33, 3.4 * s.st), a + j, .17, 0, 0); s.n('bass', a + j, (R[k] if (k < 3 or j < 8) else 33) + 12, 3, 84)
+            [s.synth(K.hat(), a + j + (w if j % 4 == 2 else 0), .045 if j % 4 else .03, .2, .04) for j in range(0, 16, 2)]
+        if full: [s.n('gtr', a + j + (w if j % 4 == 2 else 0), V[k][i] + 12, 1.6, 64) for j, i in ((2, 0), (6, 2), (10, 1), (14, 3))]; e >= 4 and s.chord('str', V[k][:3], a, 15.5, 70)
+    return s.out(1.1)
+SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce, feral=feral, tiptoe=tiptoe, pocket=pocket); K.TRACKS.update(SONGS)
