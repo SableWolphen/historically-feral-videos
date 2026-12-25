@@ -263,4 +263,28 @@ def bounce(sec):
         if b % 8 == 7 or (low and b % 8 == 3): _fill(s, a)
         if b % 8 == 0 and b: s.hit(49, a, 84)
     return s.out(.8)
-SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce); K.TRACKS.update(SONGS)
+def feral(sec):
+    """The Historically Feral theme: the whistle tune over the harpsichord dance beat."""
+    s = Song(122, sec, 21)
+    s.part('drums', 'drums', .85, 0, .05).part('whis', 78, .74, .05, .28, hp=400).part('harp', 6, .74, -.12, .16, hp=170, duck=.25).part('pizz', 45, .55, .3, .2).part('uke', 24, .36, .35, .1, hp=260, duck=.45).part('bass', 38, .6, 0, .02, lp=1800, duck=.6).part('str', 48, .42, 0, .3, hp=240, duck=.6).part('box', 10, .55, -.1, .38).part('sax', 65, .4, .15, .18, hp=200).part('brass', 61, .42, .1, .2, hp=220, duck=.3).part('choir', 52, .34, 0, .4, hp=220, duck=.3)
+    A = [(0, 76, 2), (2, 76, 1.6), (4, 79, 2), (6, 76, 2), (8, 74, 2), (10, 72, 2), (12, 74, 3)]; H = [A, [(0, 74, 2), (2, 74, 1.6), (4, 76, 2), (6, 74, 2), (8, 71, 2), (10, 69, 2), (12, 67, 3)], A[:4] + [(8, 81, 4), (12, 79, 3)], [(0, 76, 2), (2, 76, 1.6), (4, 74, 2), (6, 71, 2), (8, 69, 6)]]
+    rf = lambda *m: [(t, n, l) for (t, l), n in zip(((0, 1.4), (2, 1), (3, 2.4), (6, 1.4), (8, 1.6), (10, 1.6), (12, 3)), m)]
+    F = [rf(81, 81, 84, 81, 88, 84, 81), rf(79, 79, 83, 79, 86, 83, 79), rf(77, 77, 81, 77, 84, 81, 77), rf(76, 76, 80, 83, 81, 81, 81)[:5]]
+    C = [((57, 60, 64),) * 2, ((55, 59, 62),) * 2, ((57, 60, 65),) * 2, ((56, 59, 64), (57, 60, 64))]; R = [(45, 45), (43, 43), (41, 41), (40, 45)]
+    for b in range(bars(s)):
+        a = b * 16; k = b % 4; e = b % 16; low = b >= 8 and e in (8, 9, 10, 11); riff = e in (4, 5, 6, 7); full = b >= 12 and not low and not riff
+        # tune, answer, quiet, everything
+        if low: s.line('box', H[k], a, 98, 12); s.line('pizz', H[k], a, 80, 0); s.chord('choir', C[k][0], a, 7.8, 80); s.chord('choir', C[k][1], a + 8, 7.8, 80); [s.synth(K.tick(j % 8 == 0), a + j, .10, .3, .2) for j in range(0, 16, 4)]
+        elif riff: s.line('harp', F[k], a, 98); s.line('harp', F[k], a, 84, -12); s.line('sax', F[k], a, 84, -12, 0, .8)
+        else: s.line('whis', H[k], a, 96, 0, 0, .92); s.line('pizz', H[k], a, 84); s.line('harp', F[k] if full else H[k], a, 80 if full else 86, -12 if full else 0)
+        if not low: [s.chord('str', C[k][h], a + h * 8, 7.8, 78 if full or riff else 62) for h in (0, 1)]; [s.chord('uke', [m + 12 for m in C[k][j // 8]], a + j + 2, 1., 80, .07) for j in range(0, 16, 4)]
+        if full or riff: s.chord('brass', C[k][0], a, 1.4, 104); full and s.chord('brass', C[k][1], a + 8, 1.4, 98)
+        for j in range(0, 16, 4):
+            if not low: s.hit(36, a + j, 116); s.n('bass', a + j + 2, R[k][j // 8], 1.6, 104); s.synth(K.hat(1), a + j + 2, .065, .2, .03); s.synth(K.hat(), a + j, .03, .2, .03); s.synth(K.hat(), a + j + 3, .03, -.2, .03)
+            else: s.n('bass', a + j, R[k][j // 8], 1.2, 88)
+        for j in (4, 12): s.synth(K.snap(), a + j, .15, .1, .25) if low else (s.hit(39, a + j, 110), s.synth(K.clap(), a + j, .13, 0, .2))
+        if k in (1, 3) and not low: s.synth(hey(), a + 14, .15, 0, .3)
+        if k == 3: _fill(s, a)
+        if k == 0 and b and not low: s.hit(49, a, 84)
+    return s.out(.9)
+SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce, feral=feral); K.TRACKS.update(SONGS)
