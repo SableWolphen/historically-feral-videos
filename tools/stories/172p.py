@@ -13,7 +13,7 @@ ROWS = [
     {'bg': 'village', 'chars': ['mar:happy:down'], 'shots': 'wcw'},
     {'bg': 'map'},
     {'bg': 'village', 'chars': ['mar:happy:down', 'eli:happy:down'], 'shots': 'wcx'},
-    {'bg': 'woods', 'chars': ['kid:worried:shrug'], 'shots': 'wcw'},
+    {'bg': 'sunny', 'chars': ['kid:worried:shrug'], 'shots': 'wcw'},
     {'bg': 'lab', 'chars': ['caw:determined:point'], 'shots': 'wcw'},
     {'bg': 'village', 'chars': ['caw:happy:point', 'kid:shock:down'], 'shots': 'wcx'},
     {'bg': 'home', 'chars': ['nur:happy:hold:glass', 'kid:shock:cover'], 'shots': 'wcx'},

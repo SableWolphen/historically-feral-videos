@@ -99,7 +99,7 @@ def particles(c, kind, t):
     if kind == 'candies': _rain(c, 'candy', t, .8, 11, 4)
     elif kind == 'loaves': _rain(c, 'loaf', t, .7, 9, 6)
     elif kind in ('fog', 'smog', 'gas'):
-        k, a, y = dict(fog=('#c8d8e8', .30, 1080), smog=('#d8c070', .42, 900), gas=('#f0f8ff', .60, 1060))[kind]
+        k, a, y = dict(fog=('#c8d8e8', .20, 1080), smog=('#d8c070', .33, 900), gas=('#f0f8ff', .42, 1060))[kind]
         for i in range(9): x = (i * 230 + t * (46 + i % 3 * 22)) % 1700 - 300; glow(c, x, y + math.sin(i * 2.1) * 130 + math.sin(t + i) * 14, 330, k, a)
     elif kind == 'glowdust':
         r = random.Random(3)
@@ -114,9 +114,10 @@ def particles(c, kind, t):
     elif kind == 'beam':
         a = math.sin(t * .8) * .5; c.save(); c.translate(560, 360); c.rotate(a); g = cairo.LinearGradient(0, 0, 900, 0); g.add_color_stop_rgba(0, 1, .95, .7, .6); g.add_color_stop_rgba(1, 1, .95, .7, 0); c.move_to(0, -14); c.line_to(900, -170); c.line_to(900, 170); c.line_to(0, 14); c.close_path(); c.set_source(g); c.fill(); c.restore(); glow(c, 560, 362, 130, '#fff0b0', .9)
     elif kind == 'wave': u = min(1, t / 1.6); y = 1300 - 560 * u; shape(c, fur([(-60, H), (-60, y + 200), (160, y + 40), (420, y - 60), (700, y - 90), (900, y - 20), (980, y + 90), (860, y + 60), (900, y + 260), (1140, y + 420), (1140, H)]), '#2f6a98', [(ell(300, y + 420, 420, 260), '#0c1c54', .7, 90), (ell(640, y - 40, 260, 34), '#ffffff', .95, 16)], 8)
-    elif kind == 'jet': h = 560 * min(1, t / 1.2); [glow(c, 540 + math.sin(i * 3 + t * 9) * (6 + i * 1.6), 930 - h * i / 16, 60 + i * 4, '#ffffff', .75) for i in range(17)]; [fill(c, ell(540 + math.sin(i * 5 + t) * (40 + i * 6), 930 - h + ((i * 47 + t * 420) % max(60, h)), 7, 9), '#e8f8ff', .9) for i in range(20)]
+    elif kind == 'skullup': place(c, 'skull', 540, 590 + math.sin(t * 1.6) * 10, .85, math.sin(t) * .04)
+    elif kind in ('jet', 'jetmid'): jx = 860 if kind == 'jet' else 505; h = 560 * min(1, t / 1.2); [glow(c, jx + math.sin(i * 3 + t * 9) * (6 + i * 1.6), 930 - h * i / 16, 60 + i * 4, '#ffffff', .75) for i in range(17)]; [fill(c, ell(jx + math.sin(i * 5 + t) * (40 + i * 6), 930 - h + ((i * 47 + t * 420) % max(60, h)), 7, 9), '#e8f8ff', .9) for i in range(20)]
     elif kind in SPR and kind in ('core', 'glowjar', 'tent', 'coffin', 'poison', 'radbottle', 'elixir', 'greendress', 'beak', 'loaf', 'candy'):
-        x, y, s = dict(core=(540, 760, 1.25), tent=(540, 930, 1.05), coffin=(540, 760, .95), greendress=(540, 760, 1.15), glowjar=(540, 760, 1.2), beak=(540, 760, 1.5), loaf=(540, 800, 1.5), candy=(540, 760, 1.8)).get(kind, (540, 760, 1.15)); kind in ('core', 'glowjar', 'radbottle') and glow(c, x, y, 620, dict(core='#5ab8ff', glowjar='#7aff9a', radbottle='#a8ff7a')[kind], .5 + .15 * math.sin(t * 3)); place(c, kind, x, y + math.sin(t * 1.6) * 12, s, math.sin(t * 1.1) * .03 if kind != 'tent' else 0)
+        x, y, s = dict(core=(540, 600, .95), tent=(540, 930, 1.05), coffin=(540, 620, .8), greendress=(540, 760, 1.15), glowjar=(540, 760, 1.2), beak=(540, 600, 1.0), loaf=(540, 800, 1.5), candy=(540, 760, 1.8)).get(kind, (540, 640, .8)); kind in ('core', 'glowjar', 'radbottle') and glow(c, x, y, 620, dict(core='#5ab8ff', glowjar='#7aff9a', radbottle='#a8ff7a')[kind], .5 + .15 * math.sin(t * 3)); place(c, kind, x, y + math.sin(t * 1.6) * 12, s, math.sin(t * 1.1) * .03 if kind != 'tent' else 0)
     else: _pb(c, kind, t)
 PT.particles = particles
 _hh = PT.held

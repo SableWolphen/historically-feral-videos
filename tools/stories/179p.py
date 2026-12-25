@@ -14,6 +14,6 @@ ROWS = [
     {'bg': 'lake', 'chars': ['sci:determined:point', 'sci2:shock:down'], 'shots': 'wcx'},
     {'bg': 'lake', 'chars': ['sci2:shock:cover'], 'fx': ['gas'], 'shots': 'wcw'},
     {'bg': 'lake', 'chars': ['eng:determined:point'], 'fx': ['jet'], 'shots': 'wcw'},
-    {'bg': 'lake', 'chars': ['eng:happy:down', 'eph:neutral:down'], 'fx': ['jet'], 'shots': 'wcx'},
+    {'bg': 'lake', 'chars': ['eng:happy:down', 'eph:neutral:down'], 'fx': ['jetmid'], 'shots': 'wcx'},
     {'bg': 'gold', 'chars': ['eph:sad:down'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

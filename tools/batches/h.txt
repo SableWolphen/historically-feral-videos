@@ -33,7 +33,7 @@ caption: His doctor told him to. Would you have tried it?
 tags: #historytok #darkhistory #radium #medicalhistory #furrytok
 src: Wikipedia, "Eben Byers", "Radithor" and "William J. A. Bailey"
 cast: ebe=retriever.suit.navy doc=badger.suit.black.glasses bai=fox.suit.green.tophat law=goat.suit.brown.glasses sci=otter.robe.white.glasses
-- home | ebe:happy:hold:radbottle | back=radbottle fx=glowdust shots=cwc | S: GLUG GLUG | This rich guy drank radioactive water every single day. Because his doctor said it was a good idea.
+- home | ebe:happy:hold:radbottle | fx=glowdust shots=cwc | S: GLUG GLUG | This rich guy drank radioactive water every single day. Because his doctor said it was a good idea.
 - sunny | ebe:smug:cheer | shots=wcw | T: EBEN BYERS | His name was Eben Byers. He ran an iron company in Pennsylvania, and he was a champion golfer.
 - train | ebe:shock:cover | shots=wcw | T: 1927 | In 1927, he fell out of his bunk on a train, and hurt his arm. It wouldn't stop hurting. So a doctor told him to try a drink called Radithor.
 - stage | bai:grin:hold:radbottle | fx=glowdust shots=wcw | B: PERPETUAL SUNSHINE! | It was water, with real radium in it. The ads called it a cure for the living dead. And the guy selling it said he was a doctor. He wasn't.
@@ -99,7 +99,7 @@ map1: -83.6,37.3,5; Hazard,-83.19,37.25,1; Lexington,-84.5,38.04,0; Kentucky,-85
 - village | mar:happy:down | shots=wcw | T: THIS REALLY HAPPENED | There was a family in Kentucky with blue skin. Actually blue. For more than a hundred years.
 - map | . | . | T: AROUND 1820 | They lived out in the hills, by a place called Troublesome Creek.
 - village | mar:happy:down eli:happy:down | shots=wcx | T: ONE IN A MILLION | It started with Martin Fugate and Elizabeth Smith. By pure bad luck, they both carried the same super rare gene. And some of their kids were born blue.
-- woods | kid:worried:shrug | shots=wcw | T: NO ROADS OUT | It was really hard to travel out there. So people married somebody close by, and a lot of times that was family. And the gene kept coming back.
+- sunny | kid:worried:shrug | shots=wcw | T: NO ROADS OUT | It was really hard to travel out there. So people married somebody close by, and a lot of times that was family. And the gene kept coming back.
 - lab | caw:determined:point | shots=wcw | T: SO WERE THEY SICK? | Mostly, no. Their blood just didn't carry oxygen the normal way. It looked brown, and that made their skin look blue. Most of them lived into their eighties and nineties.
 - village | caw:happy:point kid:shock:down | shots=wcx | T: 1960s: THE DOCTOR | In the sixties, a doctor named Madison Cawein went looking for them, and figured out what was missing in their blood.
 - home | nur:happy:hold:glass kid:shock:cover | shots=wcx | B: THE CURE IS... BLUE DYE? | And the cure was even weirder. It's called methylene blue. It's a blue dye. It helped, and the blue faded.
@@ -113,8 +113,8 @@ src: Wikipedia, "Charles VI of France" and "Glass delusion"
 cast: cha=lynx.suit.blue.crown kn=bear.mil.grey kn2=wolf.mil.navy que=cat.suit.red.crown pop=goat.robe.cream sch=badger.suit.black.glasses sch2=weasel.suit.green
 - throne | cha:shock:cover | fx=shards shots=wcw | B: DON'T TOUCH ME! | This king of France thought he was made of glass.
 - throne | cha:happy:cheer | shots=wcw | T: CHARLES VI | His name was Charles the Sixth. He was crowned when he was only eleven. And for a while, everything was fine.
-- woods | kn:shock:cover cha:angry:point | shots=wcx | S: CLANG! | Then one hot day in 1392, he was riding with his knights, when somebody dropped a lance. It banged into a helmet. And something in him snapped.
-- woods | cha:angry:fist kn2:shock:cover | shots=wcxw | T: HE ATTACKED HIS OWN MEN | He pulled his sword and went after his own men. He killed a knight, and several others, before they could stop him.
+- sunny | kn:shock:cover cha:angry:point | shots=wcx | S: CLANG! | Then one hot day in 1392, he was riding with his knights, when somebody dropped a lance. It banged into a helmet. And something in him snapped.
+- sunny | cha:angry:fist kn2:shock:cover | shots=wcxw | T: HE ATTACKED HIS OWN MEN | He pulled his sword and went after his own men. He killed a knight, and several others, before they could stop him.
 - throne | cha:worried:shrug que:sad:down | shots=wcx | T: WHO IS SHE? | After that, it kept coming back. Sometimes he forgot he was king. He'd look at his own wife, and ask who she was.
 - study | cha:worried:cover | fx=shards shots=wcw | T: IRON RODS | Then came the glass. He was sure that if anybody bumped into him, he'd shatter. A pope wrote that he had iron rods sewn into his clothes.
 - school | sch:shock:cover sch2:worried:cover | fx=shards shots=wcx | T: IT WASN'T JUST HIM | And it kept happening to other people. For the next two hundred years or so, doctors in Europe wrote about patients who thought that they were glass too. A lot of them were rich, or scholars.
@@ -127,7 +127,7 @@ tags: #historytok #darkhistory #france #mystery #furrytok
 src: Wikipedia, "1951 Pont-Saint-Esprit mass poisoning"
 cast: bak=bear.sweater.white man=raccoon.sweater.brown wom=cat.sweater.pink doc=goat.suit.black.glasses cop=husky.mil.navy.officer his=badger.suit.green.glasses spy=weasel.suit.black
 map1: 4.0,45.2,7; Pont-Saint-Esprit,4.65,44.26,1; Paris,2.35,48.86,0; France,2.4,46.6,2
-- village | wom:shock:cover | back=loaf shots=cwc | S: AAAH! | In 1951, a whole town in France started seeing things. And they blamed the bread.
+- village | wom:shock:cover | fx=loaves shots=cwc | S: AAAH! | In 1951, a whole town in France started seeing things. And they blamed the bread.
 - map | . | . | T: AUGUST 1951 | It happened in a little town called Pont Saint Esprit.
 - home | man:tired:cover doc:worried:down | shots=wcx | T: IT STARTED SMALL | First, people got stomach aches and chills. The doctors thought it was just bad food. Then it got a lot worse.
 - night | man:shock:cheer wom:shock:cover | fx=bats shots=wcxw | B: I'M AN AIRPLANE! | They started seeing things that weren't there. One man really believed that he was an airplane.
@@ -142,7 +142,7 @@ caption: It was in wallpaper, toys, and even candy. Would you have worn it?
 tags: #historytok #darkhistory #victorian #fashionhistory #furrytok
 src: Wikipedia, "Scheele's green" and "Paris green"
 cast: sch=badger.suit.brown.glasses lad=poodle.suit.green lad2=cat.suit.green wor=rabbit.sweater.olive nap=greyhound.mil.navy.bicorne doc=goat.suit.black.glasses far=raccoon.sweater.tan
-- greenroom | lad:happy:down | back=greendress shots=cwc | T: THE 1800s | The prettiest color of the eighteen hundreds was killing people.
+- greenroom | lad:happy:down | shots=cwc | T: THE 1800s | The prettiest color of the eighteen hundreds was killing people.
 - study | sch:happy:hold:poison | shots=wcw | T: 1775 | It was invented by a chemist named Carl Scheele. A bright, beautiful green. And the secret ingredient was arsenic. As in, the poison.
 - greenroom | lad:happy:cheer lad2:laugh:cheer | shots=wcx | T: EVERYBODY WANTED IT | People went crazy for it. They put it on wallpaper, clothes, candles, and toys. They even used it to color candy.
 - store | wor:sad:down | shots=wcw | T: MATILDA SCHEURER | The workers had it the worst. In 1861, a nineteen year old named Matilda Scheurer died. Her job was dusting that green powder onto fake flowers.
@@ -180,7 +180,7 @@ map1: -5.5,57.6,7; Flannan Isles,-7.59,58.28,1; Glasgow,-4.25,55.86,0; Scotland,
 - logs | moo:shock:point | shots=wcw | T: ONE COAT LEFT | And one rain coat was still there. So somebody went outside, in December, without it.
 - study | inv:angry:hold:newspaper | fx=papers shots=wcw | T: THE FAKE PARTS | You may have heard about a half eaten meal, or a creepy diary. That's not real. The meal came from a poem, and the diary was made up later.
 - isle | inv:shock:point moo:worried:down | shots=wcx | T: THE REAL CLUE | The real clue was outside. A hundred feet above the water, iron railings were bent, and a rock that weighed over a ton had moved.
-- isle | duc:shock:cover mars:shock:cover | fx=wave shots=wcxw | S: CRASH! | So the investigator thought that they went down to save some ropes. And then a giant wave took them.
+- isle | . | fx=wave shots=pp | S: CRASH! | So the investigator thought that they went down to save some ropes. And then a giant wave took them.
 - gold | mac:sad:down | fx=motes shots=wcw lower=150 | Q: What do you think happened? | It's the best answer we have. Their names were James Ducat, Thomas Marshall, and Donald McArthur.
 
 ### 178 dyatlov-pass | Why Did 9 Hikers Cut Their Way Out? 🏔️ | They cut their way out | dark | 134
@@ -212,7 +212,7 @@ map1: 11.5,5.6,9; Lake Nyos,10.3,6.44,1; Yaoundé,11.5,3.87,0; Cameroon,12.6,5.4
 - lake | sci:determined:point sci2:shock:down | shots=wcx | T: IT WAS THE LAKE | The answer was at the bottom of the lake. Carbon dioxide had been building up in the deep water for years, like a giant bottle of soda.
 - lake | sci2:shock:cover | fx=gas shots=wcw | T: THEN IT BURST | That night, something set it off. A huge cloud came out. It's heavier than air, so it rolled downhill, and pushed the air away. It reached people sixteen miles away.
 - lake | eng:determined:point | fx=jet shots=wcw | T: 2001: THE FIX | So in 2001, engineers ran a pipe down to the bottom. The gas pushed the water up all by itself, over a hundred and sixty feet high.
-- lake | eng:happy:down eph:neutral:down | fx=jet shots=wcx | T: IT STILL WORKS | It doesn't need a pump, or any power. It just lets the gas out, a little at a time.
+- lake | eng:happy:down eph:neutral:down | fx=jetmid shots=wcx | T: IT STILL WORKS | It doesn't need a pump, or any power. It just lets the gas out, a little at a time.
 - gold | eph:sad:down | fx=motes shots=wcw lower=150 | Q: Had you heard of this one? | So that the lake can never do that again.
 
 ### 180 body-sellers | They Sold Bodies to a Medical School 💀 | They sold the bodies | dark | 134
@@ -223,23 +223,23 @@ cast: bur=weasel.suit.brown har=raccoon.suit.green.tophat kno=goat.suit.black.gl
 map1: -3.6,55.4,5; Edinburgh,-3.19,55.95,1; London,-.12,51.5,0; Scotland,-4.2,56.9,2
 - graves | bur:smug:hold:lantern har:grin:down | fx=fog shots=wcx | T: 1828 | In 1828, two guys in Scotland found a terrible way to make money.
 - map | . | . | T: EDINBURGH, SCOTLAND | Edinburgh had some of the best medical schools in the world.
-- school | kno:determined:point stu:worried:down | back=skull shots=wcx | T: THEY NEEDED BODIES | They needed bodies to study. But the law only let them have a few. So some teachers paid cash, and didn't ask a lot of questions.
+- school | kno:determined:point stu:worried:down | back=skullup shots=wcx | T: THEY NEEDED BODIES | They needed bodies to study. But the law only let them have a few. So some teachers paid cash, and didn't ask a lot of questions.
 - oldoffice | har:smug:hold:cash bur:happy:hold:cash | shots=wcx | B: SEVEN POUNDS?! | William Hare rented out rooms. One of his renters died, and owed him money. So he and his friend William Burke sold the body.
 - night | bur:smug:shrug har:smug:shrug | shots=wcxw | T: THEN IT GOT DARK | It was easy money. And then they stopped waiting for people to die. In about ten months, they killed sixteen people. The same doctor bought the bodies. His name was Robert Knox.
 - home | lod:shock:cover | shots=wcw | T: HALLOWEEN, 1828 | The last one was on Halloween. Two of the renters found her hidden in some straw, and went to the police.
 - court | har:worried:point bur:shock:cover | shots=wcx | B: HE DID IT! | There wasn't a lot of proof. So Hare told on Burke, to save himself. And he walked free.
 - school | kno:worried:shrug | shots=wcw | T: BURKE'S PUNISHMENT | Burke was hanged. And then his body was given to a medical school. They cut him up in front of a class.
-- gold | stu:shock:down | back=skull fx=motes shots=wcw lower=150 | Q: Did the doctor know? | His skeleton is still in Edinburgh, in the medical school's museum.
+- gold | stu:shock:down | fx=motes shots=wcw lower=150 | Q: Did the doctor know? | His skeleton is still in Edinburgh, in the medical school's museum.
 
 ### 181 raspberry-poison | The Medicine That Tasted Like Raspberries ☠️ | The raspberry poison | dark | 134
 caption: They checked the flavor. They never checked if it was safe. Did you know this one?
 tags: #historytok #darkhistory #medicalhistory #truestory #furrytok
 src: FDA, "Sulfanilamide Disaster"; Wikipedia, "Elixir sulfanilamide"
 cast: che=badger.robe.white.glasses own=boar.suit.brown mom=cat.sweater.blue doc=goat.suit.black.glasses ins=husky.suit.navy ins2=fox.suit.green con=walrus.suit.navy.glasses
-- store | che:happy:hold:elixir | back=elixir shots=cwc | T: 1937 | In 1937, a company sold a new medicine that tasted like raspberries. It was full of poison.
+- store | che:happy:hold:elixir | shots=cwc | T: 1937 | In 1937, a company sold a new medicine that tasted like raspberries. It was full of poison.
 - lab | che:determined:point | shots=wcw | T: THE GOOD PART | The drug in it was real, and it worked great on infections. But it came in pills and powder, and people wanted something they could drink.
 - lab | che:happy:hold:elixir | shots=wcw | T: THE BAD PART | So the company's chemist mixed it into a sweet liquid, and added raspberry flavor. That liquid was basically antifreeze. He didn't know it was poison.
-- office | own:smug:shrug | back=elixir shots=wcw | B: TASTES GREAT. SHIP IT. | They checked how it looked, how it smelled, and how it tasted. They never checked if it was safe. And that was totally legal.
+- office | own:smug:shrug | shots=wcw | B: TASTES GREAT. SHIP IT. | They checked how it looked, how it smelled, and how it tasted. They never checked if it was safe. And that was totally legal.
 - ward | doc:shock:cover mom:sad:down | shots=wcx | T: 15 STATES | More than a hundred people died, in fifteen states. A lot of them were kids.
 - road | ins:determined:point ins2:determined:hold:paper | fx=papers shots=wcxw | T: THE HUNT | So the F D A sent everybody they had. Two hundred and thirty nine people. They tracked down salesmen, and read through twenty thousand sales slips, looking for every last bottle.
 - store | ins2:happy:hold:elixir | shots=wcw | T: 234 OUT OF 240 GALLONS | And they got almost all of it back.

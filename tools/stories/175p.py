@@ -9,7 +9,7 @@ CAST = {'doc': ('goat', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': True
  'sch': ('badger', {'coat': '#8a6a54', 'coatdk': '#36203c', 'glasses': True, 'scarf': 'suit', 'trim': '#e0a840'}),
  'wor': ('rabbit', {'coat': '#6a7a5c', 'coatdk': '#20303c', 'scarf': 'sweater', 'trim': '#d0a040'})}
 ROWS = [
-    {'bg': 'greenroom', 'chars': ['lad:happy:down'], 'back': ['greendress'], 'shots': 'cwc'},
+    {'bg': 'greenroom', 'chars': ['lad:happy:down'], 'shots': 'cwc'},
     {'bg': 'study', 'chars': ['sch:happy:hold:poison'], 'shots': 'wcw'},
     {'bg': 'greenroom', 'chars': ['lad:happy:cheer', 'lad2:laugh:cheer'], 'shots': 'wcx'},
     {'bg': 'store', 'chars': ['wor:sad:down'], 'shots': 'wcw'},

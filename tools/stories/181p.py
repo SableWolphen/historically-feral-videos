@@ -9,10 +9,10 @@ CAST = {'che': ('badger', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'glasses': Tr
  'mom': ('cat', {'coat': '#3f62b0', 'coatdk': '#141c58', 'scarf': 'sweater', 'trim': '#f0b43c'}),
  'own': ('boar', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit', 'trim': '#e0a840'})}
 ROWS = [
-    {'bg': 'store', 'chars': ['che:happy:hold:elixir'], 'back': ['elixir'], 'shots': 'cwc'},
+    {'bg': 'store', 'chars': ['che:happy:hold:elixir'], 'shots': 'cwc'},
     {'bg': 'lab', 'chars': ['che:determined:point'], 'shots': 'wcw'},
     {'bg': 'lab', 'chars': ['che:happy:hold:elixir'], 'shots': 'wcw'},
-    {'bg': 'office', 'chars': ['own:smug:shrug'], 'back': ['elixir'], 'shots': 'wcw'},
+    {'bg': 'office', 'chars': ['own:smug:shrug'], 'shots': 'wcw'},
     {'bg': 'ward', 'chars': ['doc:shock:cover', 'mom:sad:down'], 'shots': 'wcx'},
     {'bg': 'road', 'chars': ['ins:determined:point', 'ins2:determined:hold:paper'], 'fx': ['papers'], 'shots': 'wcxw'},
     {'bg': 'store', 'chars': ['ins2:happy:hold:elixir'], 'shots': 'wcw'},

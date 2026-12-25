@@ -12,8 +12,8 @@
 |---|---|---|
 | 1 | Scene: throne. Speech bubble: **"DON'T TOUCH ME!"**. | "This king of France thought he was made of glass." |
 | 2 | Scene: throne. Tag: **CHARLES VI**. | "His name was Charles the Sixth. He was crowned when he was only eleven. And for a while, everything was fine." |
-| 3 | Scene: woods. SFX: **CLANG!**. | "Then one hot day in 1392, he was riding with his knights, when somebody dropped a lance. It banged into a helmet. And something in him snapped." |
-| 4 | Scene: woods. Tag: **HE ATTACKED HIS OWN MEN**. | "He pulled his sword and went after his own men. He killed a knight, and several others, before they could stop him." |
+| 3 | Scene: sunny. SFX: **CLANG!**. | "Then one hot day in 1392, he was riding with his knights, when somebody dropped a lance. It banged into a helmet. And something in him snapped." |
+| 4 | Scene: sunny. Tag: **HE ATTACKED HIS OWN MEN**. | "He pulled his sword and went after his own men. He killed a knight, and several others, before they could stop him." |
 | 5 | Scene: throne. Tag: **WHO IS SHE?**. | "After that, it kept coming back. Sometimes he forgot he was king. He'd look at his own wife, and ask who she was." |
 | 6 | Scene: study. Tag: **IRON RODS**. | "Then came the glass. He was sure that if anybody bumped into him, he'd shatter. A pope wrote that he had iron rods sewn into his clothes." |
 | 7 | Scene: school. Tag: **IT WASN'T JUST HIM**. | "And it kept happening to other people. For the next two hundred years or so, doctors in Europe wrote about patients who thought that they were glass too. A lot of them were rich, or scholars." |

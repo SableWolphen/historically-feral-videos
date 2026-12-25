@@ -16,6 +16,6 @@ ROWS = [
     {'bg': 'logs', 'chars': ['moo:shock:point'], 'shots': 'wcw'},
     {'bg': 'study', 'chars': ['inv:angry:hold:newspaper'], 'fx': ['papers'], 'shots': 'wcw'},
     {'bg': 'isle', 'chars': ['inv:shock:point', 'moo:worried:down'], 'shots': 'wcx'},
-    {'bg': 'isle', 'chars': ['duc:shock:cover', 'mars:shock:cover'], 'fx': ['wave'], 'shots': 'wcxw'},
+    {'bg': 'isle', 'fx': ['wave'], 'shots': 'pp'},
     {'bg': 'gold', 'chars': ['mac:sad:down'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

@@ -10,7 +10,7 @@ CAST = {'bak': ('bear', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': 'sweat
  'wom': ('cat', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'sweater', 'trim': '#fff0e8'})}
 MAPS = {1: (4.0, 45.2, 7.0, [('Pont-Saint-Esprit', 4.65, 44.26, 1), ('Paris', 2.35, 48.86, 0), ('France', 2.4, 46.6, 2)], None)}
 ROWS = [
-    {'bg': 'village', 'chars': ['wom:shock:cover'], 'back': ['loaf'], 'shots': 'cwc'},
+    {'bg': 'village', 'chars': ['wom:shock:cover'], 'fx': ['loaves'], 'shots': 'cwc'},
     {'bg': 'map'},
     {'bg': 'home', 'chars': ['man:tired:cover', 'doc:worried:down'], 'shots': 'wcx'},
     {'bg': 'night', 'chars': ['man:shock:cheer', 'wom:shock:cover'], 'fx': ['bats'], 'shots': 'wcxw'},
