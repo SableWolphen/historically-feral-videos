@@ -37,7 +37,7 @@ Made from the scripts in `comic/scripts`. TikTok times are Central and listed wi
 YouTube setting: not made for kids.
 
 ## 06-great-stink.mp4
-- TikTok: Dec 25, 2026, 7 PM
+- TikTok: Dec 28, 2026, 5 PM (moved from Dec 25)
 - YouTube: Dec 31, 2026 6:00 PM
 - Title: Parliament Got Chased Out by a Smell 🤢
 - Caption: London, summer of 1858. The river fought back. Could you have worked in that?
@@ -415,16 +415,16 @@ YouTube setting: not made for kids.
 
 ## 58-eggnog-riot.mp4
 - Version posted: painted/58-eggnog-riot.mp4
-- TikTok: Dec 25, 2026, 9 PM
-- YouTube: Dec 25, 2026 8:30 PM
+- TikTok: Dec 27, 2026, 5 PM (moved from Dec 25, remade)
+- YouTube: Dec 27, 2026 8:00 PM
 - Title: Army Cadets Rioted Over Eggnog on Christmas 🥛
 - Caption: Christmas 1826: no alcohol allowed. It did not go well. Would you have joined in?
 - Hashtags: #historytok #christmas #funnyhistory #eggnog #furrytok
 
 ## 59-christmas-ban.mp4
 - Version posted: painted/59-christmas-ban.mp4
-- TikTok: Dec 25, 2026, 5 PM
-- YouTube: Dec 25, 2026 6:00 PM
+- TikTok: Dec 26, 2026, 5 PM (moved from Dec 25, remade)
+- YouTube: Dec 26, 2026 8:00 PM
 - Title: Christmas Was Illegal in Boston 🚫🎄
 - Caption: Five shillings for celebrating Christmas. Would you have risked the fine?
 - Hashtags: #historytok #christmas #weirdhistory #boston #furrytok
@@ -516,3 +516,13 @@ TikTok stops at 50 waiting posts. Add these once 17 or more have gone out (Decem
 - Jan 18, 2027, 11 AM: comic 04 (He survived Hiroshima)
 
 YouTube: the headless chicken video moved from Jan 27, 2027 to Dec 29, 2026, 1:30 PM. December gets filled before January.
+
+## New videos scheduled on December 25
+
+- 166-radium-girls: TikTok Dec 29, 2026, 5 PM; YouTube Dec 29, 2026 8:00 PM
+- 167-poison-candy: TikTok Dec 30, 2026, 5 PM (still to add, TikTok was full at 50); YouTube Dec 30, 2026 8:00 PM
+- 186-twelve-grapes: TikTok Dec 31, 2026, 9 PM; YouTube Dec 31, 2026 8:00 PM
+- 187-slapped-king: TikTok Jan 1, 2027, 1 PM; YouTube Jan 1, 2027 10:00 AM
+- 188-longest-year: TikTok Jan 1, 2027, 5 PM; YouTube Jan 1, 2027 3:00 PM
+- 38-minute war on YouTube moved from Dec 25 to Dec 28, 2026 8:00 PM
+- At most 4 posts a day from now on (5 on New Year's Eve and New Year's Day). Hashtags: #history #historytok #furrytok, then the topic, then the type.
