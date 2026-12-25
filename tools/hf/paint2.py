@@ -200,3 +200,111 @@ def particles(ctx, kind, t):
             shape(ctx, ell(0, 4, 27, 20, -.3), '#ffd860', [], 5); ctx.restore(); ctx.pop_group_to_source(); ctx.paint_with_alpha(a)
     else: _part(ctx, kind, t)
 PT.particles = particles
+
+# ---------------- holiday extras: comic props with painted shading, river boats, New York and the ball
+import draw as DR
+_held2 = PT.held
+def held(ctx, what):
+    if what in ('mug', 'scroll', 'gift', 'phone', 'harmonica', 'bells', 'mic'): return _held2(ctx, what)
+    if what == 'saber':
+        shape(ctx, tube([(6, 60), (14, -160), (50, -400)], [22, 24, 4])[0], '#e8ecf8', [(ell(-4, -160, 10, 260), '#6a6aa8', .8, 7)], 5.5); shape(ctx, tube([(-80, 40), (0, 62), (76, 34)], [18, 24, 18])[0], '#f0b43c', [(ell(-30, 72, 60, 12), '#7a3010', .7, 7)], 5.5); return
+    if what == 'spyglass':
+        for a, b, w, c in ((-120, 0, 54, '#f0b43c'), (-6, 90, 66, '#a8643c'), (84, 170, 78, '#f0b43c')): shape(ctx, lambda k, a=a, b=b, w=w: (k.move_to(a, -w / 2 - 40), k.line_to(b, -w / 2 - 44), k.line_to(b, w / 2 - 36), k.line_to(a, w / 2 - 40), k.close_path()), c, [(ell((a + b) / 2, w / 2 - 40, 60, 16), '#4a1430', .8, 9)], 6)
+        return
+    ctx.push_group(); ctx.save(); ctx.translate(0, 20); ctx.scale(1.42, 1.42); DR.draw_held(ctx, what, 0, 0); ctx.restore(); ctx.set_operator(cairo.OPERATOR_ATOP); soft(ctx, ell(-80, 30, 70, 150), '#3a1050', .45, 34); soft(ctx, ell(60, -130, 60, 50), '#fff4d0', .45, 24); ctx.set_operator(cairo.OPERATOR_OVER); ctx.pop_group_to_source(); ctx.paint()
+PT.held = held
+
+def bg_woods(ctx):
+    grad(ctx, (0, '#141842'), (.45, '#3a4688'), (.62, '#7a86c4'), (1, '#8a94d0')); r = random.Random(7); [fill(ctx, ell(r.uniform(0, W), r.uniform(0, 700), 2.4, 2.4), '#fff8e0', r.uniform(.3, 1)) for _ in range(90)]
+    for y, h, c in ((960, 420, '#3a5488'), (1060, 600, '#2a4670')): [pine(ctx, -20 + i * 140 + (y % 70), y + (i % 3) * 26, h - (i % 2) * 110, c, '#141c48', '#b4c4f0', i + 1) for i in range(9)]
+    shape(ctx, fur([(-60, 1070), (260, 1030), (560, 1080), (860, 1030), (1160, 1070), (1160, 2000), (-60, 2000)]), '#d4dcfa', [(ell(400, 1600, 700, 260), '#5a62b0', .7, 100)], 0)
+def bg_harbor(ctx):
+    grad(ctx, (0, '#5ab0f0'), (.55, '#d4ecfa'), (1, '#4a90c8')); r = random.Random(4); [soft(ctx, ell(r.uniform(0, W), r.uniform(140, 620), r.uniform(90, 190), r.uniform(26, 50)), '#ffffff', .9, 18) for _ in range(9)]
+    shape(ctx, fur([(420, 1170), (560, 980), (760, 900), (980, 930), (1160, 890), (1160, 1240), (420, 1240)]), '#7ab884', [(ell(620, 1160, 260, 70), '#2a5a78', .7, 44)], 0)
+    shape(ctx, lambda c: c.rectangle(690, 640, 230, 320), '#e8c8a0', [(ell(700, 800, 60, 180), '#8a5a78', .8, 30)], 5); [(ctx.rectangle(x, 740, 50, 90), ctx.set_source_rgb(*C('#5a6a9a')), ctx.fill()) for x in (730, 830)]; shape(ctx, lambda c: (c.move_to(660, 650), c.line_to(805, 530), c.line_to(950, 650), c.close_path()), '#a84c4c', [(ell(720, 640, 90, 40), '#4a1440', .7, 20)], 5)
+    tline(ctx, [(805, 540), (806, 400), (805, 250)], 16, INKC); shape(ctx, ell(805, 330, 56, 56), '#d83a44', [(ell(785, 355, 44, 38), REDK, .8, 14), (ell(822, 310, 13, 11), '#ffd0c0', .9, 6)], 6)
+    ctx.rectangle(0, 1190, W, 800); g = cairo.LinearGradient(0, 1190, 0, H); g.add_color_stop_rgb(0, *C('#5ab4e0')); g.add_color_stop_rgb(1, *C('#1a4a8a')); ctx.set_source(g); ctx.fill(); [soft(ctx, ell(r.uniform(0, W), y := 1210 + r.random() * 690, 40 + (y - 1190) * .2, 5), '#e4f8ff', .6, 4) for _ in range(60)]
+def bg_nyc(ctx, dark=False):
+    grad(ctx, (0, '#0c0e34'), (.5, '#2a2a70' if not dark else '#181a48'), (1, '#5a3a78' if not dark else '#20204a')); r = random.Random(8); [fill(ctx, ell(r.uniform(0, W), r.uniform(0, 700), 2.4, 2.4), '#fff8e0', r.uniform(.3, 1)) for _ in range(90)]
+    for y, hh, c, d_ in ((1160, 700, '#3a3678', '#1a1648'), (1230, 520, '#5a4078' if not dark else '#2c2a5c', '#1c1240')):
+        x = -30
+        while x < 1100:
+            w = r.uniform(130, 210); h = hh * r.uniform(.6, 1.08)
+            if y == 1160 and 400 < x + w / 2 < 680: h *= .6
+            shape(ctx, lambda k: k.rectangle(x, y - h, w, h + 60), c, [(ell(x + 10, y - h / 2, 50, h * .6), d_, .7, 26)], 0); q = 0
+            for wy in range(int(y - h + 30), int(y - 20), 62):
+                for wx in range(int(x + 20), int(x + w - 34), 44):
+                    on = r.random() < (.62 if not dark else .05); ctx.rectangle(wx, wy, 24, 36); ctx.set_source_rgb(*C('#ffd870' if on else d_)); ctx.fill()
+            x += w + 8
+        if not dark: soft(ctx, ell(540, y, 700, 60), '#ffb050', .35, 40)
+    ctx.rectangle(0, 1240, W, 700); ctx.set_source_rgb(*C('#4a3868' if not dark else '#1c1a40')); ctx.fill(); soft(ctx, ell(540, 1300, 620, 90), '#ffc870' if not dark else '#2a2a5a', .5, 60)
+    for i in range(26): x = i * 44 + r.uniform(-10, 10); y = 1270 + (i % 3) * 22; c = r.choice(('#2a2050', '#3a2458', '#241c48')); fill(ctx, ell(x, y, 30, 34), c); fill(ctx, ell(x, y + 70, 48, 60), c); [fill(ctx, lambda k, s_=s_: (k.move_to(x + s_ * 26, y - 10), k.line_to(x + s_ * 22, y - 52), k.line_to(x + s_ * 4, y - 26), k.close_path()), c) for s_ in (-1, 1)]
+def bg_asia(ctx):
+    bg_nighttown(ctx); 
+    for i, x in enumerate((70, 230, 850, 1010)): y = 560 + (i % 2) * 90; tline(ctx, [(x, 380), (x + 2, y - 90), (x, y - 60)], 6, '#2a1838'); glow(ctx, x, y, 210, '#ff7a4a', .6); shape(ctx, ell(x, y, 54, 66), '#ff5a48', [(ell(x - 24, y + 20, 34, 50), '#8a1440', .7, 16), (ell(x + 8, y, 22, 40), '#ffd890', .8, 16)], 5); [shape(ctx, lambda c, q=q: c.rectangle(x - 26, y + q, 52, 13), '#3a1c34', [], 3) for q in (-74, 60)]
+def bg_shop(ctx):
+    grad(ctx, (0, '#f0c890'), (.6, '#d89068'), (1, '#6a3448')); [soft(ctx, lambda c, x=x: c.rectangle(x, 0, 50, 1240), '#fff0c8', .35, 8) for x in range(20, W, 130)]
+    shape(ctx, lambda c: c.rectangle(90, 210, 900, 230), '#c8303c', [(ell(540, 430, 460, 50), REDK, .7, 34), (ell(400, 240, 300, 24), '#ff9a78', .6, 16)], 7)
+    for i in range(3): x = 230 + i * 310; ctx.save(); ctx.translate(x, 385); ctx.scale(.95, .95); DR.draw_held(ctx, ('drumstick', 'bucket', 'drumstick')[i], 0, 0); ctx.restore()
+    for x in range(90, 990, 100): shape(ctx, lambda c, x=x: (c.move_to(x, 470), c.line_to(x + 100, 470), c.line_to(x + 100, 560), c.curve_to(x + 90, 610, x + 10, 610, x, 560), c.close_path()), '#fff4e4' if (x // 100) % 2 else '#d83a44', [(ell(x + 50, 480, 60, 14), '#5a1a40', .4, 10)], 5)
+    shape(ctx, lambda c: c.rectangle(-20, 1040, 1120, 230), '#a85a40', [(ell(540, 1270, 600, 60), '#4a1838', .8, 36), (ell(540, 1050, 560, 14), '#ffd0a0', .8, 10)], 6); grad_floor(ctx, '#8a5048', '#34182e', 1270); glow(ctx, 540, 600, 700, '#fff0c0', .35)
+def bg_dawn2(ctx):
+    grad(ctx, (0, '#5a5ab0'), (.3, '#e07a9a'), (.52, '#ffc890'), (1, '#e8d0f0')); glow(ctx, 540, 860, 700, '#fff0b0', .9); fill(ctx, ell(540, 900, 100, 100), '#fffbe0')
+    [pine(ctx, x, 1120 + (i % 2) * 40, 560 - (i % 3) * 90, '#5a7a9a', '#3a3878', '#fff4f0', i + 1) for i, x in enumerate((40, 190, 330, 780, 920, 1050))]
+    shape(ctx, fur([(-60, 1090), (240, 1050), (560, 1090), (860, 1050), (1160, 1090), (1160, 2000), (-60, 2000)]), '#f8f0ff', [(ell(540, 1110, 340, 40), '#ffd8b0', .8, 34), (ell(400, 1600, 700, 200), '#a898dc', .7, 100)], 0)
+BGS.update(dawn2=(bg_dawn2, 'dawn'), woods=(bg_woods, 'night'), harbor=(bg_harbor, 'day'), nyc=(bg_nyc, 'fire'), nycdark=(lambda c: bg_nyc(c, True), 'night'), asia=(bg_asia, 'fire'), shop=(bg_shop, 'day'))
+_sp = {}
+def sprite(name, w, h, fn):
+    if name not in _sp: s = cairo.ImageSurface(cairo.FORMAT_ARGB32, w, h); fn(cairo.Context(s)); s.flush(); _sp[name] = s
+    return _sp[name]
+def _ball(c):
+    c.translate(260, 260); glow(c, 0, 0, 258, '#ffe070', .75); shape(c, ell(0, 0, 150, 150), '#ffc84a', [(ell(-60, 70, 110, 90), '#a84a1c', .7, 36), (ell(50, -60, 60, 50), '#fffbe0', .8, 26)], 7)
+    for w_ in (50, 105): ell(0, 0, w_, 150)(c); c.set_source_rgb(*C('#8a4a1c')); c.set_line_width(5); c.stroke()
+    for y in (-85, 0, 85): x = math.sqrt(150 ** 2 - y * y); tline(c, [(-x, y), (0, y), (x, y)], 6, '#8a4a1c')
+    for a in range(-3, 4):
+        for b in range(-3, 4):
+            x, y = a * 40 + (20 if b % 2 else 0), b * 40
+            if x * x + y * y < 138 ** 2: glow(c, x, y, 26, '#ffffff', .8); fill(c, ell(x, y, 9, 9), '#fffdf0')
+def _boat(c):
+    c.translate(560, 190); shape(c, lambda k: (k.move_to(-520, -110), k.curve_to(-480, 40, -380, 130, -330, 140), k.line_to(330, 140), k.curve_to(400, 120, 480, 40, 520, -110), k.curve_to(300, -30, -300, -30, -520, -110), k.close_path()), '#8a5a48', [(ell(0, 130, 460, 60), '#2a1038', .85, 34), (ell(0, -40, 420, 18), '#f0b890', .7, 14)], 8)
+    for y in (10, 56): tline(c, [(-460 + y, y - 30), (0, y + 34), (460 - y, y - 30)], 7, '#4a2434')
+    for x, s_ in ((-300, 1), (280, -1)): shape(c, tube([(x + 60 * s_, -170), (x, -20), (x - 90 * s_, 170)], [18, 20, 26])[0], '#c89060', [(ell(x - 14, 0, 12, 170), '#5a2a3a', .7, 9)], 6)
+def _card(c):
+    c.translate(430, 330); shape(c, lambda k: k.rectangle(-400, -290, 800, 580), '#fff4dc', [(ell(-380, 200, 120, 200), '#c090a0', .6, 60)], 9); shape(c, lambda k: k.rectangle(-350, -245, 700, 390), '#a8c89a', [(ell(0, 140, 360, 60), '#3a6a68', .7, 40), (ell(0, -200, 300, 50), '#fff0b8', .7, 36)], 6)
+    for x, cc, f in ((-240, '#c8323c', '#c88a5c'), (-90, '#4a6ab0', '#e8a45c'), (90, '#8a5aa8', '#a89cc0'), (240, '#3a8a68', '#d8783c')):
+        shape(c, fur([(x - 62, 130), (x - 58, 10), (x, -26), (x + 58, 10), (x + 62, 130)]), cc, [(ell(x - 50, 90, 34, 70), '#1a0a3a', .5, 18)], 5); [shape(c, lock(x + s_ * 26, -90, x + s_ * 44, -146, 30, 0), f, [], 5) for s_ in (-1, 1)]; shape(c, ell(x, -60, 48, 46), f, [(ell(x - 24, -40, 30, 34), '#5a2040', .5, 14)], 5); shape(c, ell(x, -42, 25, 19), '#fff4e4', [], 0); [fill(c, ell(x + q, -68, 5, 7), INKC) for q in (-16, 16)]; fill(c, ell(x, -50, 7, 5), INKC)
+        shape(c, lambda k: (k.move_to(x + 46, -140), k.line_to(x + 88, -140), k.line_to(x + 68, -86), k.close_path()), '#c02848', [(ell(x + 60, -134, 14, 6), '#ffd0d0', .7, 4)], 4.5); tline(c, [(x + 67, -88), (x + 66, -60), (x + 60, -20)], 8, INKC)
+    x = 0; shape(c, fur([(-44, 150), (-40, 66), (0, 44), (40, 66), (44, 150)]), '#ff9ab0', [(ell(-34, 120, 26, 40), '#8a2050', .6, 14)], 5); [shape(c, ell(s_ * 34, -12, 20, 20), '#c8b4bc', [], 5) for s_ in (-1, 1)]; shape(c, ell(0, 18, 38, 36), '#d8c4cc', [(ell(-20, 32, 22, 24), '#7a4a80', .5, 10)], 5); [fill(c, ell(q, 12, 4.5, 6), INKC) for q in (-12, 12)]; fill(c, ell(0, 26, 6, 4.5), '#e8708a'); shape(c, lambda k: (k.move_to(24, 8), k.line_to(58, 4), k.line_to(44, 46), k.close_path()), '#c02848', [], 4.5)
+    ell(8, 66, 104, 112)(c); c.set_source_rgb(*C('#ff3040')); c.set_line_width(13); c.stroke(); DR.line(c, [(-250, 218), (250, 214)], lw=12, c='#a86a78')
+_part2 = PT.particles
+def particles(ctx, kind, t):
+    if kind.startswith('ball'):
+        y = 430 + (min(1, t / 3.0) * 250 if kind == 'balldrop' else math.sin(t * 1.2) * 14); tline(ctx, [(540, 60), (541, 700), (540, 1180)], 24, INKC); tline(ctx, [(540, 64), (541, 700), (540, 1176)], 11, '#a8b0d8'); ctx.set_source_surface(sprite('ball', 520, 520, _ball), 280, y - 260); ctx.paint()
+    elif kind == 'fireworks':
+        for q, (x, y, c) in enumerate(((220, 420, '#ff8f78'), (820, 330, '#ffd75e'), (520, 640, '#8fffb8'), (930, 660, '#8bd0ff'), (120, 720, '#e0a0ff'), (560, 260, '#ffb0d0'))):
+            f = (t * .5 + q * .19) % 1; R_ = 40 + 240 * (1 - (1 - f) ** 2); a = max(0, 1 - f ** 2); s = dot(c, 7)
+            for i in range(18):
+                an = i * math.pi / 9 + q
+                for k in (1, .82, .64): ctx.set_source_surface(s, x + math.cos(an) * R_ * k - 18, y + math.sin(an) * R_ * k + f * f * 60 - 18); ctx.paint_with_alpha(a * k)
+    elif kind == 'boats':
+        for x, y, k in ((640, 1000, .34), (240, 1090, .46), (800, 1210, .66), (330, 1420, 1.0)): ctx.save(); ctx.translate(x + math.sin(t * .6 + y) * 26, y + math.sin(t * 1.7 + x) * 9); ctx.scale(k, k); ctx.rotate(math.sin(t * 1.4 + x) * .03); ctx.set_source_surface(sprite('boat', 1120, 400, _boat), -560, -190); ctx.paint(); ctx.restore()
+    elif kind == 'boatfront': ctx.save(); ctx.translate(540, 1690 + math.sin(t * 1.6) * 12); ctx.scale(1.16, 1.16); ctx.rotate(math.sin(t * 1.3) * .02); ctx.set_source_surface(sprite('boat', 1120, 400, _boat), -560, -190); ctx.paint(); ctx.restore()
+    elif kind == 'floes':
+        for i in range(8): x = (i * 197 + t * (26 + i * 5)) % 1400 - 160; y = 1250 + (i * 83) % 560; k = .5 + (y - 1200) / 700; ctx.save(); ctx.translate(x, y); ctx.scale(k, k * .4); fill(ctx, ell(0, 10, 118, 80), '#6a8ad0'); fill(ctx, ell(0, 0, 118, 76), '#f4faff'); ctx.restore()
+    elif kind == 'smoke':
+        for i in range(12): u = (t * .22 + i / 12) % 1; s = dot('#8a86a8', 40); ctx.save(); ctx.translate(180 + (i % 3) * 330 + u * 80, 1100 - u * 760); ctx.scale(1 + u * 1.6, 1 + u * 1.6); ctx.set_source_surface(s, -84, -84); ctx.paint_with_alpha((1 - u) * .5); ctx.restore()
+    elif kind == 'bigcard': k = 1.12 * (1 + .015 * math.sin(t * 2)); ctx.save(); ctx.translate(540, 800); ctx.scale(k, k); ctx.rotate(math.sin(t * 1.2) * .015); ctx.set_source_surface(sprite('card', 860, 660, _card), -430, -330); ctx.paint(); ctx.restore()
+    else: _part2(ctx, kind, t)
+PT.particles = particles
+def h_tophat(ctx):
+    ctx.save(); ctx.translate(-16, -150); ctx.rotate(-.05); shape(ctx, lambda q: (q.move_to(-108, 0), q.line_to(-122, -270), q.curve_to(-50, -300, 60, -300, 118, -274), q.line_to(108, -16), q.close_path()), '#3a3a62', [(ell(-110, -120, 46, 180), '#100e2c', .9, 28), (ell(60, -160, 20, 120), '#9aa0dc', .7, 16)], 6.5); shape(ctx, lambda q: (q.move_to(-110, 0), q.line_to(-112, -64), q.curve_to(-40, -40, 60, -46, 111, -76), q.line_to(108, -16), q.close_path()), RED, [(ell(-90, -20, 50, 40), REDK, .8, 14)], 5)
+    shape(ctx, lambda q: (q.move_to(-196, 16), q.curve_to(-100, -20, 100, -36, 194, -14), q.curve_to(220, 0, 200, 24, 176, 24), q.curve_to(80, 8, -80, 28, -166, 54), q.curve_to(-206, 58, -222, 30, -196, 16), q.close_path()), '#3a3a62', [(ell(-130, 44, 100, 20), '#100e2c', .9, 12), (ell(100, -18, 80, 9), '#9aa0dc', .8, 9)], 6.5); ctx.restore()
+HATS['tophat'] = h_tophat
+SP.update({
+ 'tanuki': d(SP['raccoon'], fur='#b08a5c', dk='#5a2c50', hi='#f4dcac', light='#fbecd0', ldk='#c49aa4', hair='#7a5238', hdk='#36182e', hhi='#c89a68', mark='#4a3038', iris=('#3a1a08', '#b8741c', '#ffe08a')),
+ 'shiba':  d(SP['fox'], fur='#e8a050', dk='#94404e', hair='#c87834', hdk='#6e2c3c', hhi='#ffd08a', mark='#a85c34', iris=('#3a1a08', '#8a4a1c', '#ffc870'), sn=.72),
+ 'poodle': d(SP['retriever'], fur='#f0dcf0', dk='#9470b4', hi='#ffffff', light='#ffffff', ldk='#c0a8dc', hair='#e0bce4', hdk='#7c5a9c', hhi='#fff0ff', mark='#c8a4d4', nose='#5a3454', iris=('#3a1a5a', '#8a5ac8', '#f0d0ff')),
+ 'hare':   d(SP['rabbit'], fur='#b8865c', dk='#6a3850', hi='#f8dcb0', hair='#8a5638', hdk='#40202e', hhi='#d8a070', mark='#7a4a34', iris=('#1a3a1a', '#5a9a3a', '#e0ffa0')),
+ 'seal':   d(SP['otter'], fur='#8494b4', dk='#34386c', hi='#e0ecff', light='#f0f4ff', ldk='#a0a8d4', hair='#6a7aa0', hdk='#282c5c', hhi='#a8bce0', mark='#4c5884', nose='#1c1a34', iris=('#0a1a3a', '#2a5a9a', '#b8e8ff')),
+ 'walrus': d(SP['bear'], fur='#b07a68', dk='#5a2848', hi='#f0c8a8', light='#f0d4c0', ldk='#c090a0', hair='#6a3c3c', hdk='#341430', hhi='#b87a68', tusk=True, thin=True),
+})
