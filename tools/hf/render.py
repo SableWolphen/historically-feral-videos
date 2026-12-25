@@ -8,7 +8,7 @@ import numpy as np
 import cairo
 import soundfile as sf
 from PIL import Image, ImageFilter
-import paint, paint2, draw as D, rig as R, scene as S, maps as MP, animals as A, paint as PT, voice as V, music as M
+import paint, paint2, paint3, paint4, draw as D, rig as R, scene as S, maps as MP, animals as A, paint as PT, voice as V, music as M
 
 W, H, FPS = S.W, S.H, 30
 HOOK_T = 3.4   # seconds the opening headline stays up
@@ -234,7 +234,7 @@ def camera(ctx, mode, u, k=1.0, focus=None):
     ctx.translate(W / 2 + dx, H * .48); ctx.scale(z, z); ctx.translate(-W / 2, -H * .48)
 
 def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
-    meta, rows = parse_script(script_md); story = load_story(story_py); num = os.path.basename(story_py)[:2]
+    meta, rows = parse_script(script_md); story = load_story(story_py); num = re.match(r'\d*', os.path.basename(story_py)).group()
     assert len(story.ROWS) == len(rows), (len(story.ROWS), len(rows))
     P_ = getattr(story, 'STYLE', '') == 'painted'; cast = story.CAST if P_ else make_cast(story.CAST); os.makedirs(workdir, exist_ok=True); mood = getattr(story, 'MOOD', 'playful')
     hook = meta.get('hook'); qrow = rows[-1].get('question'); outro = None
@@ -251,7 +251,7 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
         hold = max(2.8, 62.5 - len(audio) / V.SR)
     audio = np.concatenate([audio, np.zeros(int(hold * V.SR), np.float32)]); total = len(audio) / V.SR
     shots = timeline(story, rows, spans, total, 2.5 if hook else 3.4); caps = chunk_words(words); nframes = int(total * FPS)
-    gmaps = {ri: MP.GeoMap(v) for ri, v in MP.MAPS.get(num, {}).items() if rows and story.ROWS[ri].get('bg', '').startswith('map')}
+    gmaps = {ri: MP.GeoMap(v) for ri, v in getattr(story, 'MAPS', None).items()} if getattr(story, 'MAPS', None) and rows else {ri: MP.GeoMap(v) for ri, v in MP.MAPS.get(num, {}).items() if rows and story.ROWS[ri].get('bg', '').startswith('map')}
     wav = os.path.join(workdir, 'mix.wav'); proc = None
     if not preview:
         cues = [(s['t0'], 'whoosh' if s['first'] else 'tick') for s in shots[1:]] + [(max(.05, spans[i][0] + .12), 'pop') for i, r in enumerate(rows) if r['tag'] or r['sfx'] or r['big'] or r['bubble']]

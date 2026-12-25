@@ -1,0 +1,155 @@
+### 66 exploding-whale | Oregon Blew Up a Dead Whale 🐋💥 | They blew up a dead whale | playful | 132
+caption: Half a ton of dynamite. One whale. What could go wrong? Would you have stood there and watched?
+tags: #historytok #weirdhistory #explodingwhale #oregon #furrytok
+src: Oregon Encyclopedia, "Florence Whale Explosion"
+cast: eng=badger.suit.brown.glasses rep=fox.suit.blue mom=retriever.sweater.pink kid=mouse.sweater.yellow
+map1: -121.5,44.2,11; Florence,-124.1,43.98,1; Portland,-122.68,45.52,0; Oregon,-120.6,43.6,2
+- beach | eng:smug:point | back=whale shots=pwc | S: BOOM | In 1970, engineers in Oregon had to get rid of a dead whale. So they used dynamite. A lot of dynamite.
+- map | . | . | T: NOVEMBER 1970 | A sperm whale, forty five feet long and about eight tons, had washed up near the town of Florence.
+- beach | eng:worried:shrug mom:gag:cover | back=whale shots=wxc | T: 8 TONS OF STINK | Nobody knew what to do with it. The state highway department was in charge of the beach, so it became their problem.
+- office | eng:determined:hold:scroll | shots=wcw | B: TREAT IT LIKE A BOULDER. | An engineer named George Thornton had an idea. Treat it like a giant boulder. Blow it into little pieces, and the seagulls would eat the rest.
+- beach | eng:determined:point rep:worried:hold:mic | back=whale shots=wcx | T: HALF A TON OF DYNAMITE | They packed in half a ton of dynamite. A crowd and some reporters watched from about a quarter mile away.
+- beach | rep:shock:cover | fx=boom,chunks shots=pcw | S: KABOOM | Then boom. A column of sand and whale shot about a hundred feet up. And then it all started coming back down.
+- road | mom:shock:cover kid:shock:cheer rep:shock:cover | fx=chunks shots=wcx | S: SPLAT | Chunks of blubber rained on everybody. One big piece crushed a car. Luckily, nobody was hurt.
+- beach | eng:tired:hold:shovel | back=whale shots=wcw | T: STILL THERE | And a lot of the whale was still there. They had to bury what was left.
+- gold | eng:worried:shrug | fx=motes shots=wcw lower=150 | Q: Would you have watched? | In 1979, forty one whales washed up nearby. This time, they skipped the dynamite.
+
+### 67 spy-cat | The CIA Tried to Make a Cat a Spy 🐈 | The CIA built a spy cat | playful | 140
+caption: Millions of dollars, one microphone, and a cat who did not care. Would your cat make a good spy?
+tags: #historytok #weirdhistory #cia #cattok #furrytok
+src: Wikipedia, "Acoustic Kitty"; CIA memo of March 1967, National Security Archive
+cast: cat=cat.suit.black boss=wolf.suit.navy.glasses vet=otter.robe.white man=bear.suit.brown man2=badger.suit.grey
+- night | cat:smug:down | fx=motes shots=wcw | S: MEOW | In the 1960s, the CIA had a plan to spy on the Soviets with a cat.
+- radar | boss:determined:point | shots=wcw | T: THE COLD WAR | It's the Cold War. Everybody's listening to everybody. And nobody ever suspects a cat.
+- lab | vet:determined:hold:blueprint cat:worried:down | shots=wxcw | T: ACOUSTIC KITTY | The project was called Acoustic Kitty. A vet put a tiny microphone in the cat's ear, a radio at the base of its skull, and a thin wire through its fur.
+- lab | cat:smug:shrug boss:angry:point | shots=wcx | B: NO. | There was one problem. It was still a cat. It walked off whenever it got hungry or bored.
+- city | man:grin:down man2:happy:down cat:neutral:down | shots=wxw | T: THE FIRST MISSION | The first mission was supposed to be simple. Listen to two men in a park, outside the Soviet embassy in Washington.
+- road | cat:shock:cheer | shots=wcw | S: HONK | A former CIA officer said the cat got out, and was hit by a taxi almost right away.
+- home | cat:happy:down vet:happy:shrug | shots=wcx | T: ANOTHER VERSION | But another CIA veteran says that never happened. He says the gear was taken out, and the cat lived a long, happy life.
+- office | boss:tired:hold:letter | shots=wcw | T: CANCELLED, 1967 | Either way, it was cancelled in 1967. It reportedly cost about twenty million dollars. A secret memo said that using cats just wasn't practical.
+- gold | cat:smug:down | fx=motes shots=wcw lower=150 | Q: Would your cat be a good spy? | The CIA learned what every cat owner knows. You don't tell a cat what to do.
+
+### 68 emperor-norton | America Once Had an Emperor 👑 | America had an emperor | playful | 140
+caption: He declared himself Emperor of the United States, and San Francisco just went with it. What would your first law be?
+tags: #historytok #weirdhistory #sanfrancisco #emperornorton #furrytok
+src: Wikipedia, "Emperor Norton" (Emperor Norton Trust research on the bridge, the dogs and the funeral)
+cast: nor=lion.mil.blue.tophat poor=lion.suit.brown ed=raccoon.suit.green.glasses cop=bear.mil.navy.officer lady=rabbit.suit.pink guard=boar.suit.black
+map1: -121.9,37.9,4.5; San Francisco,-122.42,37.77,1; Sacramento,-121.49,38.58,0; California,-120.9,37.2,2
+- street | nor:smug:point | fx=confetti shots=wcw | S: ALL HAIL | In 1859, a man in San Francisco declared himself Emperor of the United States. And the city went along with it.
+- map | . | . | T: SAN FRANCISCO | His name was Joshua Norton. He used to be a successful businessman.
+- harbor | poor:sad:down | shots=wcw | T: BROKE | Then he tried to buy up all the rice in the city. Prices crashed, and he lost everything.
+- office | nor:determined:hold:letter ed:laugh:down | shots=wxcw | B: PRINT THIS. | On September 17, 1859, he walked into a newspaper and handed over a letter saying he was now the emperor. They printed it as a joke. He was serious.
+- throne | nor:angry:point | fx=papers shots=wcw | T: CONGRESS: ABOLISHED | He got a blue uniform and gold shoulder pieces. He abolished Congress. Then he banned both political parties.
+- store | nor:happy:hold:cash lady:happy:down | shots=wxc | T: HIS OWN MONEY | He even printed his own money, and some restaurants actually took it.
+- street | guard:angry:point nor:shock:shrug cop:determined:down | shots=wcx | T: ARRESTED, 1867 | In 1867, a guard arrested him, to have him locked up as insane. People were furious. The police chief let him go, and after that, officers saluted him in the street.
+- harbor | nor:determined:point | shots=wcw | T: BUILD A BRIDGE | He also ordered a bridge between San Francisco and Oakland. Everybody ignored him. It opened in 1936.
+- gold | nor:happy:cheer | fx=motes shots=wcw lower=150 | Q: What would your first law be? | When he died in 1880, he was nearly broke. About ten thousand people came to say goodbye to their emperor.
+
+### 69 baboon-signalman | A Baboon Worked for the Railway 🚂 | A baboon worked for the railway | playful | 124
+caption: Nine years on the job, paid partly in beer, and reportedly zero mistakes. Would you ride his train?
+tags: #historytok #weirdhistory #baboon #trains #furrytok
+src: Wikipedia, "Jack (baboon)"; Nature letter by Nisbet, 1990; Albany Museum
+cast: jack=monkey.mil.blue.officer wide=shiba.mil.brown boss=walrus.suit.black.tophat lady=greyhound.suit.purple
+map1: 25,-31.5,17; Uitenhage,25.4,-33.77,1; Cape Town,18.42,-33.92,0; South Africa,23.5,-29.6,2
+- train | jack:happy:cheer | back=loco shots=wcw | S: CHOO CHOO | In the 1880s, a railway in South Africa had a baboon working the signals. An actual baboon. On the payroll.
+- map | . | . | T: SOUTH AFRICA, 1881 | His name was Jack, and he worked near Port Elizabeth.
+- train | wide:tired:down | shots=wcw | T: JAMES WIDE | His boss, James Wide, was a signalman who'd lost both legs below the knee in a railway accident. Work was hard. So in 1881, he bought a baboon.
+- sunny | jack:determined:point wide:happy:down | shots=wxcw | T: BEST FRIENDS | He taught Jack to push his wheelchair to work. Then Jack learned the levers. Different trains needed different signals, and Jack got them right.
+- train | lady:shock:cover jack:grin:cheer | shots=wxc | S: UM... | Then somebody noticed that a baboon was changing the signals, and reported it.
+- office | boss:angry:point jack:smug:down | shots=wcx | T: TIME FOR A TEST | The railway sent people to investigate. They checked if Jack could really do it. And he passed.
+- train | jack:happy:hold:mug wide:laugh:hold:mug | back=loco shots=wcx | T: 20 CENTS A DAY | So they hired him. Twenty cents a day, plus half a bottle of beer every week.
+- sunset | jack:neutral:down | shots=wcw | T: 9 YEARS | He worked for nine years, until he died in 1890. It's widely reported that he never made a single mistake.
+- gold | jack:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you ride his train? | So one of the most reliable railway workers ever may have been a baboon.
+
+### 70 mailed-kids | Parents Used to Mail Their Kids 📦 | Parents mailed their kids | playful | 136
+caption: 15 cents of postage, and the baby was insured for $50. Who would you mail?
+tags: #historytok #weirdhistory #funnyhistory #mail #furrytok
+src: Smithsonian Magazine, "A Brief History of Children Sent Through the Mail"; National Postal Museum
+cast: post=retriever.mil.blue.officer dad=bear.suit.brown mom=cat.suit.pink gran=rabbit.suit.purple.glasses may=hamster.sweater.red boss=walrus.suit.black.glasses clerk=shiba.mil.navy.officer
+- village | post:shock:hold:baby mom:happy:cheer | shots=wcx | S: SPECIAL DELIVERY | In 1913, some American parents figured out you could send your kids through the mail.
+- store | post:happy:hold:gift | fx=confetti shots=wcw | T: JANUARY 1, 1913 | That January, the post office started delivering big packages for the first time. And the rules about what you could send weren't very clear.
+- home | dad:grin:hold:baby mom:smug:shrug | shots=wxc | T: 15 CENTS | Just weeks later, an Ohio couple tested it. Their baby boy was eight months old, and just under the eleven pound limit.
+- village | post:worried:hold:baby gran:shock:cheer | shots=wxcw | T: INSURED FOR $50 | They paid fifteen cents in stamps, and insured him for fifty dollars. The mailman carried him to his grandma, a few miles away.
+- home | may:happy:cheer mom:happy:down | shots=wcx | T: MAY, AGE 4 | The most famous one was May Pierstorff, in 1914. Her parents wanted her to visit her grandparents, and stamps were cheaper than a train ticket.
+- train | . | back=loco shots=p | T: ABOUT 73 MILES | So she went about seventy three miles across Idaho.
+- train | clerk:happy:down may:laugh:cheer | back=loco shots=wcx | T: NOT IN A BAG | And no, nobody put her in a sack. A relative who worked on the mail train went with her the whole way.
+- office | boss:angry:point | fx=papers shots=wcw | B: STOP MAILING KIDS. | It was never common. But it happened enough that the post office had to tell people to stop mailing humans.
+- gold | may:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Who would you mail? | Parents trusted their mailman that much.
+
+### 71 lawn-chair-flight | He Flew to 16,000 Feet in a Lawn Chair 🎈 | He flew in a lawn chair | playful | 140
+caption: 42 balloons, a pellet gun and some sandwiches. Would you get in?
+tags: #historytok #weirdhistory #lawnchairlarry #losangeles #furrytok
+src: Wikipedia, "Lawnchair Larry flight"; Smithsonian National Air and Space Museum
+cast: lar=raccoon.sweater.green pilot=husky.mil.navy.officer cop=bear.mil.blue.officer jud=badger.suit.black.glasses gf=fox.sweater.pink
+- sky | . | back=chair shots=pp | S: WHOOSH | In 1982, a truck driver tied forty two balloons to a lawn chair, and flew to sixteen thousand feet.
+- night | lar:neutral:down | shots=wcw | T: LARRY WALTERS | Larry Walters had wanted to fly his whole life. So he made his own plan.
+- sunny | lar:determined:hold:sandwich gf:worried:shrug | shots=wxcw | T: SAN PEDRO, CALIFORNIA | He and his girlfriend bought big weather balloons, filled them with helium, and tied them to a chair in her backyard. He packed sandwiches, drinks, a radio, a parachute and a pellet gun.
+- sky | . | back=chair shots=pp | S: SNAP | The idea was a nice, slow float. Then a rope snapped early, and he shot straight up.
+- sky | lar:shock:cover | shots=wcw | T: 16,000 FEET | He ended up about three miles high. It was freezing, and there wasn't much air to breathe.
+- sky | pilot:shock:point | shots=wcw | B: IS THAT... A CHAIR? | Two airliners spotted him. Imagine being the pilot who had to report that.
+- sky | lar:determined:point | back=chair shots=wcw | S: POP | To get down, he shot some balloons with the pellet gun. Then he dropped the gun.
+- city | cop:angry:point lar:smug:shrug | shots=wcx | T: 20 MINUTE BLACKOUT | He came down in some power lines in Long Beach, and knocked out the electricity for twenty minutes. He was fine. And he was arrested.
+- gold | lar:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you get in? | He was fined fifteen hundred dollars. He said, a man can't just sit around. And his chair is in the Smithsonian.
+
+### 72 toilet-submarine | This Submarine Was Sunk by Its Toilet 🚽 | Sunk by its own toilet | adventure | 140
+caption: One wrong flush, 200 feet down. Whose fault do you think it was?
+tags: #historytok #weirdhistory #ww2history #submarine #furrytok
+src: Wikipedia, "German submarine U-1206"; Historic Environment Scotland wreck record
+cast: cap=wolf.mil.navy.officer sai=weasel.sweater.grey eng=badger.mil.brown brit=retriever.mil.blue.officer
+map1: -2,57,9; Peterhead,-1.78,57.5,1; Edinburgh,-3.19,55.95,0; Scotland,-4.4,56.9,2
+- sub | cap:shock:cheer | fx=flood shots=wcw | S: GLUG GLUG | In 1945, a German submarine was lost because somebody used the toilet wrong.
+- map | . | . | T: APRIL 14, 1945 | It was off the coast of Scotland, in the last weeks of the war in Europe.
+- sub | eng:smug:point sai:worried:down | shots=wcx | T: HIGH TECH TOILET | This sub had a fancy new toilet that could flush deep underwater. But it was so complicated that special crew members were trained to use it.
+- sub | sai:gag:cover eng:angry:shrug | shots=wcx | T: WRONG VALVE | Open the valves in the wrong order, and the ocean comes in through the toilet.
+- deep | . | back=subdeep shots=pp | T: 200 FEET DOWN | So they're two hundred feet down, and somebody gets it wrong. Seawater comes pouring in.
+- sub | cap:angry:point sai:shock:cover | fx=flood,smoke shots=wcxw | T: POISON GAS | The water reached the batteries under the toilet, and that made poisonous chlorine gas. They had to go up, right into enemy territory.
+- storm | brit:determined:point | back=subsea shots=wcw | S: BOOM | British patrols spotted them and attacked. So the captain ordered everybody off, and sank his own sub. Three men drowned. Forty six were captured.
+- court | cap:smug:shrug | shots=wcw | B: I WAS FIXING THE ENGINE. | So who flushed? The captain's report says it broke while he was in the engine room. And one survey suggests it may have hit an old wreck instead.
+- gold | cap:worried:shrug | fx=motes shots=wcw lower=150 | Q: Whose fault was it? | The war in Europe ended twenty four days later.
+
+### 73 pepsi-submarines | Pepsi Once Got Paid in Submarines 🥤 | Pepsi got 17 submarines | playful | 138
+caption: The Soviet Union had no money Pepsi could use. So they paid in warships. What would you do with a submarine?
+tags: #historytok #weirdhistory #pepsi #coldwar #furrytok
+src: History.com, "How Pepsi Ended Up With Soviet Submarines"; Foreign Policy, "The Doomed Voyage of Pepsi's Soviet Navy"
+cast: ceo=retriever.suit.blue.glasses sov=bear.suit.red vip=boar.suit.grey nix=badger.suit.navy sai=otter.mil.white.officer
+- sea | ceo:grin:shrug | back=subs shots=pwc | S: DEAL | In 1989, Pepsi got its hands on seventeen Soviet submarines.
+- curtain | nix:smug:point vip:happy:hold:soda | shots=wcxw | T: MOSCOW, 1959 | It starts thirty years earlier, at an American show in Moscow. The Soviet leader, Khrushchev, tried a cup of Pepsi. The photo went everywhere.
+- office | ceo:grin:hold:soda sov:worried:shrug | shots=wxc | T: NO USABLE MONEY | So the Soviets wanted Pepsi. But their money wasn't worth anything outside the country.
+- store | sov:happy:hold:glass ceo:happy:hold:soda | shots=wcx | T: 1972: SODA FOR VODKA | So in 1972, they traded. Pepsi sent syrup, and got Russian vodka to sell in America.
+- office | ceo:worried:down sov:smug:point | shots=wxcw | B: HOW ABOUT SHIPS? | By 1989, they needed a bigger trade. So the new deal included seventeen old submarines, plus a cruiser, a frigate and a destroyer.
+- sea | sai:worried:shrug | back=subs shots=wcp | T: $150,000 EACH | The subs were about a hundred and fifty thousand dollars each. They were rusty, and headed for the scrapyard.
+- study | ceo:smug:shrug | shots=wcw | T: MYTH: 6TH BIGGEST NAVY | You may have heard that Pepsi had the sixth biggest navy in the world. Not really. The ships went almost straight to a Norwegian company, to be scrapped.
+- office | ceo:laugh:point nix:shock:down | shots=wcx | T: BEST LINE EVER | But Pepsi's boss did make a great joke. He told a White House adviser, we're disarming the Soviet Union faster than you are.
+- gold | ceo:laugh:hold:soda | fx=motes shots=wcw lower=150 | Q: What would you do with a sub? | Not bad for a soda company.
+
+### 74 hanoi-rat-tails | They Paid People to Kill Rats. It Backfired. 🐀 | They paid for rat tails | playful | 138
+caption: The city paid one cent per tail. So people got creative. Genius or terrible?
+tags: #historytok #weirdhistory #funnyhistory #vietnam #furrytok
+src: Wikipedia, "Great Hanoi Rat Massacre"; Michael G. Vann, "Of Rats, Rice, and Race"
+cast: gov=poodle.suit.navy.glasses hun=shiba.sweater.brown rat=rat.sweater.grey rat2=mouse.sweater.red hun2=tanuki.sweater.green ins=greyhound.suit.white
+map1: 106,18,18; Hanoi,105.85,21.03,1; Vietnam,107.2,14.4,2
+- village | rat:smug:down rat2:grin:cheer | shots=wcx | S: SQUEAK | In 1902, a city paid people to kill rats. It ended up with rat farms.
+- map | . | . | T: HANOI, 1902 | It's Hanoi, Vietnam, which was ruled by France back then.
+- cavern | gov:gag:cover rat:happy:cheer | shots=wxc | T: 12 MILES OF SEWERS | The French had built a modern sewer system. Rats loved it. They moved in, and came up into the fancy houses.
+- office | gov:worried:point | shots=wcw | T: PLAGUE | And rats can carry the plague. So the city hired hunters to go down there. On one day in June, they reported killing over twenty thousand.
+- village | gov:happy:hold:coin hun:happy:cheer | shots=wxcw | T: 1 CENT PER TAIL | It wasn't enough. So they offered everybody one cent for every rat. You didn't have to bring in the whole rat. Just the tail.
+- night | ins:shock:point rat:smug:shrug | shots=wcx | B: WHERE'S HIS TAIL? | Tails came pouring in. Then people started seeing live rats running around with no tails.
+- night | hun:smug:hold:scissors rat2:worried:down | shots=wcxw | S: SNIP | Hunters were cutting off the tail and letting the rat go. Because a live rat makes more rats. And more rats means more money.
+- woods | ins:shock:cover hun2:grin:shrug rat:happy:cheer | shots=wcxw | T: RAT FARMS | Then inspectors found farms outside the city, where people were raising rats just for the tails.
+- gold | rat:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Genius or terrible? | So the city cancelled the whole thing. The rats stayed.
+
+### 75 vanishing-lake | They Drilled One Hole and the Lake Disappeared 🌀 | One hole drained a lake | adventure | 140
+caption: One drill, one salt mine, one very bad day. All 55 miners made it out. What would you do if the lake started spinning?
+tags: #historytok #weirdhistory #louisiana #disaster #furrytok
+src: Wikipedia, "Lake Peigneur"; 64 Parishes, "Lake Peigneur Drilling Accident"
+cast: dri=bear.sweater.orange min=badger.sweater.yellow min2=otter.sweater.blue fis=raccoon.sweater.green ins=greyhound.suit.navy.glasses
+map1: -91.8,30.4,5.5; Lake Peigneur,-91.98,29.98,1; New Orleans,-90.07,29.95,0; Louisiana,-92.3,31.3,2
+- sea | . | fx=vortex shots=pp | S: GLUG GLUG | In 1980, an oil crew drilled one hole in a lake, and the whole lake drained away.
+- map | . | . | T: NOVEMBER 20, 1980 | This is Lake Peigneur, in Louisiana. It was only about ten feet deep.
+- sea | dri:worried:point | shots=wcw | T: THE DRILL IS STUCK | A crew was drilling for oil when their drill got stuck. A couple of hours later, their whole platform started to lean.
+- cavern | min:shock:cover min2:worried:down | fx=flood shots=wxcw | T: THERE'S A MINE UNDER IT | Because right under the lake was a giant salt mine, with fifty five people working in it. And the drill had gone right through.
+- sea | . | fx=vortex shots=pp | T: A GIANT WHIRLPOOL | The water rushed in and dissolved the salt, so the hole got bigger and bigger. The lake turned into a whirlpool.
+- storm | dri:shock:cheer fis:shock:cover | fx=vortex shots=wx | T: 11 BARGES, GONE | It swallowed the platform, eleven barges, a tugboat, trees, and sixty five acres of land.
+- sea | fis:shock:point | shots=wcw | T: A 164 FOOT WATERFALL | It pulled so hard that a canal started flowing backwards, bringing in water from the Gulf. For a few days, Louisiana had a waterfall a hundred and sixty four feet tall.
+- sunset | min:happy:cheer min2:laugh:cheer | shots=wcx | T: ALL 55 GOT OUT | And here's the amazing part. All fifty five miners got out. So did the drilling crew, and a fisherman out on the lake.
+- gold | ins:worried:shrug | fx=motes shots=wcw lower=150 | Q: What would you do? | Investigators could never say for sure whose fault it was. Days later, nine of the barges popped back up. The lake is about two hundred feet deep now.

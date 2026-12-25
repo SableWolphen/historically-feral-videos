@@ -99,7 +99,7 @@ MAPS = {
 Z0 = .62     # the map starts zoomed out by this factor and flies in
 class GeoMap:
     def __init__(self, sp):
-        self.sp = sp; cx, cy, deg, self.labels, self.route = sp
+        cx, cy, deg, labs, self.route = sp; BIGL.update(q[0].upper() for q in labs if q[3] == 2); self.labels = [(*q[:3], q[3] == 1) for q in labs]; self.sp = (cx, cy, deg, self.labels, self.route)
         self.K = 1 / Z0
         self.pw, self.ph = int(W * self.K), int(H * self.K)
         if cx == 'polar':

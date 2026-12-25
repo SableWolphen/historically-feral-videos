@@ -1,0 +1,232 @@
+### 76 bat-bombs | America Built a Bat Bomb 🦇 | America built a bat bomb | playful | 140
+caption: A dentist sent the idea to the White House. And it burned down the wrong building. Genius or crazy?
+tags: #historytok #weirdhistory #ww2history #bats #furrytok
+src: Wikipedia, "Bat bomb"; Atlas Obscura; National Park Service, Carlsbad Caverns
+cast: den=weasel.suit.brown.glasses fdr=lion.suit.navy gen=bear.mil.olive.officer sol=retriever.mil.olive sci=otter.robe.white
+- cavern | den:laugh:point | fx=bats shots=wcw | S: SCREECH | In World War Two, America spent about two million dollars trying to build a bomb full of live bats.
+- cavern | den:shock:point | fx=bats shots=wcw | T: LYTLE ADAMS, DENTIST | It was a dentist's idea. Lytle Adams had been on a trip to Carlsbad Caverns, and he'd watched the bats there.
+- office | fdr:smug:hold:letter | shots=wcw | B: THIS MAN IS NOT A NUT. | After Pearl Harbor, he wrote to the White House. And President Roosevelt passed it on, with a note saying, this man is not a nut.
+- lab | sci:determined:hold:blueprint den:happy:point | back=bomb shots=pwxc | T: 1,040 BATS EACH | The plan was a metal case holding over a thousand sleeping bats, each one carrying a tiny fire bomb.
+- dawn2 | . | fx=bats shots=pp | T: DROPPED AT DAWN | It would drop at sunrise and open up in the air. The bats would fly off and hide in roofs all over the city. Then the timers would go off.
+- night | sol:shock:cheer gen:shock:cover | fx=bats shots=wcx | T: OOPS. MAY 1943 | Then in a test in New Mexico, some armed bats got out. They went and hid under a fuel tank.
+- night | gen:angry:down sol:worried:shrug | fx=boom shots=wcx | S: BOOM | And they burned down part of their own base.
+- lab | sci:happy:hold:scroll | shots=wcw | T: IT KIND OF WORKED | And here's the crazy part. Tests said it worked. One report even said a load of bats could start way more fires than normal bombs.
+- gold | den:worried:shrug | fx=motes shots=wcw lower=150 | Q: Genius or crazy? | But it was taking too long, so in 1944 the Navy cancelled it. The bats never went to war.
+
+### 77 maple-syrup-heist | Thieves Stole $18 Million of Maple Syrup 🍁 | They stole $18M of syrup | playful | 138
+caption: Nearly 3,000 tonnes of syrup, gone, one barrel at a time. What would you steal?
+tags: #historytok #weirdhistory #truecrime #canada #furrytok
+src: Wikipedia, "Great Canadian Maple Syrup Heist"
+cast: thi=raccoon.sweater.black thi2=fox.sweater.green ins=badger.suit.brown.glasses cop=husky.mil.navy.officer jud=walrus.suit.black
+map1: -72,46.8,9; Quebec City,-71.21,46.81,0; Montreal,-73.57,45.5,0; Saint-Louis-de-Blandford,-72,46.25,1
+- store | thi:smug:point | back=barrels shots=pwc | S: GLUG GLUG | Thieves in Canada once stole more than eighteen million dollars worth of maple syrup.
+- study | ins:happy:point | shots=wcw | T: LIQUID GOLD | Most of the world's maple syrup comes from Quebec. And the producers keep a giant backup supply, in case there's a bad year.
+- map | . | . | T: 2011 | Some of it was stored in a rented warehouse in a small town. No cameras. No alarms.
+- night | thi:determined:point thi2:grin:down | back=barrels shots=wcx | T: ONE BARREL AT A TIME | So the thieves started trucking barrels out to a quiet sugar shack. They drained out the syrup, filled the barrels up with water, and put them back.
+- store | thi2:laugh:cheer thi:smug:shrug | back=barrels shots=wxc | T: THEN THEY GOT LAZY | After a while, they stopped even bothering with the water. They just left the barrels empty.
+- store | ins:shock:cheer | back=barrels shots=wcw | S: CLANG | In July 2012, an inspector came to check. A full barrel weighs around six hundred pounds. These were empty.
+- office | cop:shock:hold:paper | shots=wcw | T: 9,571 BARRELS | Almost three thousand tonnes of syrup was missing. That's more than nine thousand barrels.
+- court | jud:angry:point thi:worried:down | shots=wcx | T: 8 YEARS | Police arrested seventeen men. The ringleader got eight years in prison, and a fine of over nine million dollars.
+- gold | thi:worried:shrug | fx=motes shots=wcw lower=150 | Q: What would you steal? | It was one of the biggest thefts in Canadian history. And it was pancake topping.
+
+### 78 bobbie-wonder-dog | This Lost Dog Walked 2,500 Miles Home 🐕 | He walked 2,500 miles home | adventure | 124
+caption: Rivers, mountains, and a whole winter. He still found his way home. Could your dog do it?
+tags: #historytok #dogsoftiktok #truestory #oregon #furrytok
+src: Wikipedia, "Bobbie the Wonder Dog"; Oregon Encyclopedia
+cast: bob=retriever.sweater.brown dad=bear.suit.green mom=rabbit.suit.pink wom=poodle.sweater.purple hum=badger.suit.navy.glasses
+map3: -104,42.5,48; Silverton,-122.78,45,1; Wolcott,-87.04,40.76,0; Rocky Mountains,-109,38.5,2; route -87.04,40.76 -93.6,41.6 -100,41.5 -104.9,39.8 -111,41.5 -116.2,43.6 -122.78,45
+- snowtown | bob:determined:down | fx=snow shots=wcw | S: WOOF | In 1923, a lost dog walked about twenty five hundred miles to get home.
+- road | bob:happy:cheer dad:happy:point | back=cars shots=wcx | T: BOBBIE | His name was Bobbie. His family drove him all the way from Oregon to Indiana, to visit relatives.
+- street | bob:shock:down | shots=wcw | T: GONE | Then, at a gas station, some other dogs chased him off, and he disappeared. His family looked for days. They put a notice in the paper. Nothing.
+- map | . | . | T: 2,551 MILES | They had to drive home without him. So Bobbie decided to follow them.
+- storm | bob:determined:down | fx=rain shots=wcw | T: SWIMMING RIVERS | He swam rivers. He crossed the mountains, in the middle of winter.
+- home | wom:happy:hold:mug bob:tired:down | shots=wxc | T: STRANGERS HELPED | People along the way fed him and gave him a place to sleep. In Portland, a woman nursed his hurt paws. But he always left again.
+- village | bob:tired:down mom:shock:cheer | shots=wcxw | T: FEBRUARY 15, 1924 | Then, six months after he got lost, he walked back into his hometown. Skinny, dirty, with his paws worn down.
+- office | hum:happy:hold:letter | shots=wcw | T: WAS IT REAL? | People wanted proof. So the Humane Society collected stories from the people who'd fed him, and worked out his route.
+- gold | bob:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Could your dog do it? | He got a jeweled collar, and starred in a movie as himself. When he died, the famous movie dog Rin Tin Tin laid a wreath on his grave.
+
+### 79 timothy-dexter | He Was So Bad at Business That He Got Rich 💰 | Bad ideas made him rich | playful | 138
+caption: He shipped coal to a coal town. It worked. Luckiest man ever, or secret genius?
+tags: #historytok #weirdhistory #funnyhistory #money #furrytok
+src: Wikipedia, "Timothy Dexter"; Museum of Old Newbury
+cast: dex=boar.suit.purple.tophat riv=greyhound.suit.black.tophat sai=otter.mil.navy wife=cat.suit.green guy=badger.suit.brown
+- harbor | dex:laugh:cheer | fx=confetti shots=wcw | S: CHA-CHING | This man had some of the worst business ideas in history. And they kept making him rich.
+- street | dex:smug:hold:cash riv:laugh:point | shots=wcx | T: MASSACHUSETTS, 1780s | Timothy Dexter spent his money on paper cash that was almost worthless after the American Revolution. Then the government agreed to buy it back, and he made a fortune.
+- harbor | sai:shock:down dex:smug:point | shots=wxc | T: BED WARMERS, TO THE TROPICS | The story goes that he shipped bed warmers to the Caribbean, where it's hot all year. They got sold as big ladles for making molasses.
+- beach | dex:grin:hold:gift | shots=wcw | T: THEN, MITTENS | Then he sent wool mittens to the same place. Traders bought them, to resell in Siberia.
+- harbor | riv:laugh:point dex:happy:shrug | shots=wcx | B: SELL COAL TO NEWCASTLE! | As a joke, somebody told him to ship coal to Newcastle, a city famous for its coal. He supposedly did it. And he supposedly arrived during a miners' strike.
+- beach | wife:smug:shrug | shots=wc | T: AND STRAY CATS | He even sold stray cats to islands with rat problems.
+- study | dex:smug:hold:quill | fx=papers shots=wcw | T: ZERO PUNCTUATION | He wrote a book with no punctuation at all. When people complained, he added a page of just punctuation marks, so readers could put them in wherever they wanted.
+- night | dex:shock:point guy:sad:down | shots=wcx | T: A FAKE FUNERAL | And he faked his own death, to see who'd show up. About three thousand people did.
+- gold | dex:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Lucky or genius? | Some of these stories may have grown over the years. But the book is real, and you can still read it.
+
+### 80 pigeon-missile | They Trained Pigeons to Steer Bombs 🐦 | Pigeons steered bombs | playful | 140
+caption: It worked in tests. The military just couldn't stop laughing. Would you trust the pigeons?
+tags: #historytok #weirdhistory #ww2history #science #furrytok
+src: Wikipedia, "Project Pigeon"; B. F. Skinner, "Pigeons in a Pelican" (1960); Smithsonian
+cast: ski=wolf.suit.brown.glasses gen=walrus.mil.olive.officer gen2=badger.mil.olive.officer lab=mouse.robe.white
+- lab | ski:grin:point | back=pigeons shots=pwc | S: COO | In World War Two, a famous scientist trained pigeons to steer bombs.
+- study | ski:determined:point | shots=wcw | T: B. F. SKINNER | B. F. Skinner studied how animals learn. And he noticed that pigeons see really well, and they learn fast.
+- lab | gen:laugh:down ski:determined:hold:blueprint | shots=wxc | T: $25,000 | So he asked the military to pay for it. They thought it was weird. They gave him twenty five thousand dollars anyway.
+- lab | . | back=bomb shots=pp | T: UP TO 3 PILOTS | The nose of the bomb had little screens, showing whatever was up ahead. Behind each one sat a pigeon, trained to peck at the target.
+- lab | lab:happy:cheer ski:happy:point | back=pigeons shots=pcx | S: PECK PECK PECK | If the bomb drifted off course, the pigeon pecked off to the side, and that steered it back. They were paid in snacks.
+- lab | ski:shock:cheer | back=pigeons shots=wcw | T: 10,000 PECKS | One bird pecked more than ten thousand times in forty five minutes.
+- office | gen:laugh:point gen2:laugh:cover ski:angry:down | shots=wcx | B: BIRDS? | It worked well in tests. But Skinner said, our problem was no one would take us seriously.
+- office | gen2:smug:shrug | fx=papers shots=wcw | T: CANCELLED, 1944 | The project was shut down in October 1944. The Navy tried it again in 1948, then dropped it for good in 1953.
+- gold | ski:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you trust the pigeons? | In 2024, eighty years later, it finally won a prize. An Ig Nobel, the award for science that makes you laugh.
+
+### 81 stork-derby | He Left His Fortune to Whoever Had the Most Babies 👶 | The baby race of Toronto | playful | 134
+caption: He died, and his will started a ten year baby race. Best prank ever, or the worst?
+tags: #historytok #weirdhistory #truestory #toronto #furrytok
+src: Wikipedia, "Great Stork Derby"; Snopes
+cast: mil=fox.suit.black.tophat law=badger.suit.navy.glasses mom=rabbit.suit.pink mom2=hamster.suit.green mom3=hare.suit.purple prie=goat.suit.black jud=walrus.suit.black.glasses en=boar.suit.brown en2=greyhound.suit.grey
+- street | mom:happy:hold:baby mom2:happy:hold:baby mom3:determined:hold:baby | fx=confetti shots=wcx | S: WAAAH | A rich man once left his fortune to whoever in Toronto could have the most babies.
+- office | mil:smug:shrug | shots=wcw | T: CHARLES VANCE MILLAR | Charles Millar was a wealthy lawyer who loved practical jokes. And he saved the best ones for his will.
+- study | law:shock:hold:scroll | shots=wcw | T: DIED IN 1926 | When he died in 1926, his lawyers opened it up. And it was one long prank.
+- beach | en:angry:point en2:angry:down | shots=wcx | T: PRANK 1 | He left a vacation house in Jamaica to three men who disliked each other. They had to share it.
+- store | prie:shock:hold:mug | shots=wcw | T: PRANK 2 | He left brewery stock to preachers who were against drinking.
+- street | mom:shock:cheer mom2:shock:cover mom3:grin:point | shots=wcxw | T: PRANK 3: THE BABY RACE | And the rest of his money would go to the Toronto mother who had the most babies in the ten years after he died.
+- home | mom3:tired:hold:baby mom:tired:hold:baby | shots=wcx | T: THE GREAT STORK DERBY | Then the Great Depression hit, and that money could change a family's life. Eleven families joined in. Newspapers followed it like a sport.
+- court | jud:determined:point mom:happy:cheer | shots=wcx | T: 9 BABIES EACH | People fought it in court, but the judges said it was legal. In the end, four mothers tied, with nine babies each.
+- gold | mom:laugh:hold:cash | fx=motes shots=wcw lower=150 | Q: Best prank or worst? | They each got a hundred and ten thousand dollars. That's over two million Canadian dollars today.
+
+### 82 lightning-man | He Got Struck by Lightning 7 Times ⚡ | Struck by lightning 7 times | adventure | 126
+caption: Seven strikes. And then a bear showed up. Would you stand next to him?
+tags: #historytok #weirdhistory #truestory #nationalpark #furrytok
+src: Wikipedia, "Roy Sullivan"; Guinness World Records
+cast: roy=husky.mil.green.officer bear=bear.sweater.brown wife=retriever.suit.pink
+map1: -79,38.3,7; Shenandoah,-78.45,38.53,1; Washington,-77.04,38.9,0; Virginia,-78.6,37.3,2
+- storm | roy:shock:cheer | fx=rain,lightning shots=wcw | S: ZAP | This man was struck by lightning seven times. And he lived through every one.
+- map | . | . | T: SHENANDOAH, VIRGINIA | Roy Sullivan was a park ranger in Shenandoah National Park.
+- storm | roy:shock:cover | fx=rain,lightning shots=wcw | T: 1942 | The first strike came in 1942. He was in a fire lookout tower that didn't have a lightning rod yet.
+- storm | roy:angry:down | fx=rain,lightning shots=wcw | T: 1969, 1970, 1972, 1973 | Then nothing for years. Then it hit him in his truck. In his own front yard. Inside a ranger station. And out on patrol.
+- night | roy:worried:hold:mug | fx=embers shots=wcw | S: SSSSS | His hair caught fire so many times that he started carrying a can of water.
+- home | roy:tired:shrug wife:worried:down | shots=wcx | T: EVEN HIS WIFE | His wife got struck once too, while they were outside hanging up laundry.
+- river | roy:shock:cheer | fx=lightning shots=wcw | T: NUMBER 7. JUNE 1977 | Number seven hit while he was fishing. His hair was on fire again.
+- woods | bear:smug:point roy:angry:fist | shots=wcx | S: GRRR | And right then, a bear came to steal his fish. So he hit it with a branch.
+- gold | roy:laugh:shrug | fx=motes shots=wcw lower=150 | Q: Would you stand next to him? | Nobody actually saw all seven. But the head of the park wrote them down, and Guinness says he still holds the record.
+
+### 83 raising-chicago | Chicago Lifted Its Buildings With People Inside 🏙️ | They lifted a whole city | adventure | 138
+caption: 6,000 jacks, 600 men, and the shops stayed open. Would you have stayed in the hotel?
+tags: #historytok #weirdhistory #chicago #engineering #furrytok
+src: Wikipedia, "Raising of Chicago"; Encyclopedia of Chicago
+cast: eng=badger.suit.brown.tophat wor=bear.sweater.orange wor2=raccoon.sweater.blue gue=greyhound.suit.purple.tophat lady=poodle.suit.pink doc=otter.suit.black.glasses
+map1: -87.7,41.9,4; Chicago,-87.63,41.88,1; Lake Michigan,-87.0,42.6,2; Illinois,-88.8,41.2,2
+- street | . | back=house shots=pp | S: CREAK | In the 1850s and sixties, Chicago lifted up its own buildings. With people still inside.
+- map | . | . | T: BUILT ON A SWAMP | The city was built on low, swampy ground, right by the lake.
+- street | doc:worried:cover lady:gag:cover | fx=flood shots=wcx | T: NOWHERE TO DRAIN | Dirty water just sat in the streets, and people got very sick. In 1854, cholera killed about six percent of the city.
+- office | eng:determined:hold:blueprint | shots=wcw | B: LIFT THE CITY. | They needed sewers. But the ground was too low to dig them. So the plan was to lay the sewers on top, bury them, and raise the city up to match.
+- street | wor:determined:fist wor2:determined:fist | back=house shots=pwcx | T: TURN! TURN! TURN! | Crews put thousands of big screws called jacks under a building. Then everybody turned them at the same time, a tiny bit at a time.
+- street | eng:happy:cheer | back=house shots=wcw | T: 1860: HALF A CITY BLOCK | In 1860, six hundred men with six thousand jacks lifted half a block, almost five feet, in five days. The shops stayed open the whole time.
+- store | gue:worried:shrug lady:smug:hold:mug | shots=wcx | T: THE TREMONT HOUSE | They even raised a six story hotel full of guests. One guest noticed that the front steps were getting steeper every day.
+- street | wor2:laugh:point | back=house shots=wcw | T: HOUSES ON THE MOVE | Smaller wooden buildings just got rolled away down the street. One visitor said he saw nine houses go by in a day.
+- gold | eng:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you have stayed inside? | They didn't fix the swamp. They just moved Chicago higher.
+
+### 84 whisky-war | Canada and Denmark Fought a War With Whisky 🥃 | A war fought with whisky | playful | 136
+caption: For almost 40 years, they fought by leaving each other bottles. Should all wars work like this?
+tags: #historytok #weirdhistory #canada #denmark #furrytok
+src: Wikipedia, "Whisky War"; Government of Canada statement, June 14, 2022
+cast: can=bear.mil.red.officer dan=husky.mil.navy.officer min=fox.suit.red min2=wolf.suit.navy
+map1: -58,77.5,60; Hans Island,-66.46,80.83,1; Greenland,-42,73,2; Canada,-90,72,2
+- snowtown | can:smug:hold:glass dan:grin:hold:glass | fx=snow shots=wcx | S: CHEERS | Canada and Denmark once fought over an island. And their main weapon was alcohol.
+- map | . | . | T: HANS ISLAND | It's a tiny, empty rock, right between Canada and Greenland. Nobody lives there.
+- office | min:determined:point min2:angry:point | shots=wcx | T: 1973 | In 1973, the two countries drew a border through the water, and it went right through this island. They couldn't agree who owned it, so they left it for later.
+- dawn2 | can:determined:hold:flag | fx=snow shots=wcw | T: 1984 | Then in 1984, Canadian soldiers landed. They put up a flag, and left a bottle of Canadian whisky.
+- dawn2 | dan:smug:hold:letter | fx=snow shots=wcw | B: WELCOME TO THE DANISH ISLAND. | Later that year, a Danish minister flew in with his own flag, a bottle of schnapps, and a note. Welcome to the Danish island.
+- snowtown | can:laugh:hold:glass dan:laugh:hold:flag | fx=snow shots=wcxw | T: FOR ALMOST 40 YEARS | And it went on like that for decades. Show up, swap the flag, leave a bottle for the other guys.
+- curtain | min:happy:down min2:happy:down | fx=confetti shots=wcx | T: JUNE 14, 2022 | Finally, in 2022, they made a deal. They split the island in two.
+- study | min2:grin:point | shots=wcw | T: A BRAND NEW BORDER | So now Canada and Denmark share a land border. It's less than a mile long.
+- gold | can:laugh:hold:glass | fx=motes shots=wcw lower=150 | Q: Should all wars be like this? | Nobody got hurt. And both sides got free drinks.
+
+### 85 operation-mincemeat | The Fake Officer Who Fooled Hitler 🕵️ | A fake officer fooled Hitler | adventure | 124
+caption: He never existed, and he helped win the war. His real name was Glyndwr Michael. Did you know about him?
+tags: #historytok #ww2history #spy #truestory #furrytok
+src: Wikipedia, "Operation Mincemeat"; Commonwealth War Graves Commission
+cast: spy=fox.mil.navy.officer spy2=otter.suit.brown.glasses cap=seal.mil.navy.officer spa=retriever.mil.green.officer ger=wolf.mil.grey.officer chu=badger.suit.black sol=bear.mil.olive
+map1: 8,40,40; Huelva,-6.95,37.26,1; Sicily,14.1,37.5,0; Greece,22.5,39.3,2; Sardinia,9,40.1,0
+- night | spy:determined:hold:letter | shots=wcw | T: TOP SECRET, 1943 | In 1943, British spies fooled Hitler with an officer who didn't exist.
+- map | . | . | T: THE PROBLEM | The Allies wanted to invade Sicily. But everybody could guess that. They needed the Germans looking somewhere else.
+- office | spy:determined:point spy2:worried:down | shots=wcx | T: A SAD, STRANGE PLAN | So they took the body of a homeless man who had died in London, and gave him a new identity. Major William Martin.
+- study | spy2:determined:hold:letter spy:neutral:down | shots=wcxw | T: A WHOLE FAKE LIFE | They filled his pockets with a life. Love letters, a photo of a fiancée named Pam, theater tickets, and an angry note from the bank.
+- office | spy:smug:hold:letter | shots=wcw | T: THE FAKE SECRET | They chained a briefcase to him, with a secret letter inside. It said the real target was Greece.
+- sea | cap:determined:down | back=subsea shots=wcw | T: APRIL 30, 1943 | A submarine left him off the coast of Spain, where a fisherman found him.
+- study | ger:shock:hold:letter spa:worried:down | shots=wcx | B: IT'S GREECE! | The Spanish secretly let the Germans see the letters. And Hitler believed it. He sent a whole tank division to Greece.
+- office | chu:happy:hold:letter | shots=wcw | T: IT WORKED | When the Allies landed in Sicily that July, the Germans were still waiting for them in the wrong place.
+- sunset | sol:sad:down | shots=wcw lower=100 | Q: Did you know his name? | For years his grave just said Major Martin. In 1997, they added his real name. Glyndwr Michael.
+
+### 86 dagen-h | A Whole Country Switched Sides of the Road Overnight 🚗 | A country switched sides | playful | 134
+caption: On September 3, 1967, at 5 AM, all of Sweden changed lanes. Could your country pull this off?
+tags: #historytok #weirdhistory #sweden #cars #furrytok
+src: Wikipedia, "Dagen H"
+cast: dri=husky.sweater.blue wif=shiba.sweater.yellow pol=bear.mil.navy.officer min=goat.suit.brown.glasses sin=fox.sweater.red
+- road | dri:shock:cheer wif:shock:cover | back=cars shots=pwc | S: HOOOONK | One morning in 1967, every driver in Sweden had to switch to the other side of the road. At the exact same time.
+- office | min:determined:point | shots=wcw | T: THE PROBLEM | Sweden drove on the left. All of its neighbors drove on the right. And most Swedish cars already had the steering wheel for driving on the right.
+- village | wif:angry:shrug dri:angry:point | shots=wcx | T: 83% SAID NO | In 1955 they held a vote on switching. Eighty three percent said no.
+- office | min:smug:shrug | shots=wcw | B: WE'RE DOING IT ANYWAY. | In 1963, the government decided to do it anyway. They called it Dagen H. H, for the Swedish word for right hand traffic.
+- stage | sin:laugh:hold:mic | fx=notes shots=wcw | T: YES, THERE WAS A SONG | They put the logo on milk cartons, and even on underwear. There was a contest for a song about it. The winner was called, keep to the right, Svensson.
+- night | pol:determined:point | shots=wcw | T: 350,000 SIGNS | Crews changed about three hundred and fifty thousand signs. New ones stayed covered until the big night.
+- road | pol:angry:point dri:worried:down | back=cars shots=wcxw | T: SEPT 3, 1967. 5 AM | At ten to five in the morning, everybody on the road stopped. They carefully moved over to the other side. And at five, they drove off.
+- street | dri:happy:cheer wif:happy:shrug | shots=wcx | T: NO DISASTER | And it went fine. The next Monday had about as many crashes as usual, and none of them were deadly. Everybody was being extra careful.
+- gold | wif:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Could your country do it? | After about two years, accidents were right back to normal.
+
+### 87 mammoth-cheese | The President Got a 1,235 Pound Cheese 🧀 | A 1,235 pound cheese | playful | 140
+caption: Every cow in town helped. Except the ones with the wrong politics. What would you do with it?
+tags: #historytok #weirdhistory #whitehouse #cheese #furrytok
+src: Wikipedia, "Cheshire Mammoth Cheese"; Monticello, Thomas Jefferson Encyclopedia
+cast: jef=retriever.suit.blue lel=goat.suit.black far=badger.sweater.green far2=rabbit.sweater.red gue=poodle.suit.purple
+map4: -74.5,41,9; Washington,-77.04,38.9,1; Cheshire,-73.16,42.56,0; New York,-74,40.71,0; route -73.16,42.56 -73.8,42.2 -74,40.71 -74.3,39.4 -75,38.4 -76.1,37 -76.3,38.3 -76.6,39.25 -77.04,38.9
+- throne | jef:shock:cheer | back=bigcheese shots=pwc | S: THUD | In 1802, President Thomas Jefferson got a cheese that weighed over twelve hundred pounds.
+- village | lel:determined:point far:happy:cheer | shots=wcx | T: CHESHIRE, MASSACHUSETTS | It came from a tiny farm town. A preacher named John Leland was a huge Jefferson fan, and wanted to send him something nobody would forget.
+- sunny | far2:happy:hold:bucket lel:angry:point | shots=wxc | T: NO FEDERALIST COWS | So he asked every farmer to bring milk. But there was one rule. No milk from cows owned by the other political party.
+- kitchen | far:shock:point | back=bigcheese shots=pwc | T: 4 FEET WIDE | It was too big for any cheese press, so they used a cider press. It came out four feet wide and over a foot thick.
+- map | . | . | T: 500 MILES, 3 WEEKS | Then they had to get it there. By sleigh, by boat, and by wagon.
+- throne | jef:laugh:down lel:happy:cheer | back=bigcheese shots=wcx | T: NEW YEAR'S DAY, 1802 | They gave it to him at the White House on New Year's Day. The farmers were proud that no enslaved people had worked on it, and they told him so.
+- office | jef:happy:hold:cash | shots=wcw | T: $200 | Jefferson didn't like keeping gifts for free. So he gave two hundred dollars to Leland's church.
+- kitchen | gue:gag:cover jef:grin:hold:cheese | back=bigcheese shots=wcx | T: OVER TWO YEARS | The cheese stayed at the White House for more than two years. They were still serving it to guests in 1803.
+- gold | jef:worried:hold:cheese | fx=motes shots=wcw lower=150 | Q: Would you have tried it? | When it was finally gone, the Navy made him a giant loaf of bread.
+
+### 88 ghost-army | America's Secret Balloon Army 🎈 | They fought with fake tanks | adventure | 130
+caption: 1,100 artists and sound guys pretended to be thousands of soldiers. Would you have fallen for it?
+tags: #historytok #ww2history #weirdhistory #truestory #furrytok
+src: Wikipedia, "Ghost Army"; National WWII Museum, "Ghost Army"
+cast: art=fox.mil.olive art2=raccoon.mil.olive off=bear.mil.olive.officer ger=wolf.mil.grey.officer rad=mouse.mil.olive.headset
+- sunny | art:grin:cheer art2:laugh:cheer | back=tanklift shots=pwc | S: BOING | In World War Two, America had a secret army, with inflatable tanks.
+- sunny | off:determined:point | back=tanks shots=pwc | T: THE GHOST ARMY | It was called the Ghost Army. Eleven hundred men, whose whole job was pretending to be a much bigger army.
+- lab | art:happy:hold:brush art2:happy:hold:blueprint | shots=wcxw | T: ARTISTS WANTED | A lot of them were artists and designers. One of them, Bill Blass, later became a famous fashion designer.
+- sunny | art2:smug:shrug | back=tank shots=pwc | T: FULL OF AIR | They set up blow up tanks, trucks, cannons and even airplanes, so the enemy would spot them from the sky.
+- night | rad:determined:point art:grin:cover | fx=notes shots=wcx | S: RUMBLE RUMBLE | At night they played recordings of tanks and trucks on giant speakers. You could hear them about fifteen miles away.
+- night | rad:smug:hold:phone | shots=wcw | T: FAKE RADIO CALLS | They sent fake radio messages too, copying the way real units talked.
+- radar | ger:shock:point | shots=wcw | B: THERE'S THOUSANDS OF THEM! | They tricked the enemy more than twenty times. Near the end of the war, they faked a huge crossing of the Rhine River, to pull German troops away from the real one.
+- office | off:determined:cover | fx=papers shots=wcw | T: SECRET UNTIL 1996 | And then they couldn't tell anybody. It stayed secret for more than fifty years.
+- gold | art:happy:cheer | fx=motes shots=wcw lower=150 | Q: Would you have fallen for it? | In 2022, they were finally awarded the Congressional Gold Medal.
+
+### 89 tomato-pills | Tomatoes Used to Be Sold as Medicine 🍅 | Tomatoes were medicine | playful | 138
+caption: First people thought they were poison. Then a doctor sold them as a cure. Do you like tomatoes?
+tags: #historytok #weirdhistory #foodhistory #ketchup #furrytok
+src: JSTOR Daily, "Tomatoes as Medicine"; Mental Floss; Andrew F. Smith, "Tomato Pills Will Cure All Your Ills" (1991)
+cast: ben=weasel.suit.black.tophat mil=fox.suit.green.tophat lady=rabbit.suit.pink man=bear.suit.brown doc=badger.suit.navy.glasses kid=hamster.sweater.red
+- store | mil:grin:hold:glass | fx=confetti shots=wcw | S: STEP RIGHT UP | In the 1830s, Americans bought tomatoes as medicine. In a pill.
+- home | lady:shock:cover man:gag:cover | shots=wcx | T: POISON? | Before that, a lot of Americans wouldn't touch them. Tomatoes are related to a poisonous plant, so people thought they were dangerous. Some just grew them to look at.
+- school | ben:smug:point | shots=wcw | T: DR. JOHN COOK BENNETT | Then came John Cook Bennett, a doctor who also sold medical degrees for ten dollars. In the 1830s, he gave a big speech about tomatoes.
+- store | ben:determined:point man:shock:down | shots=wcx | T: CURES EVERYTHING | He said they could treat diarrhea, indigestion, and more. He even gave out recipes, including one for tomato ketchup.
+- office | mil:smug:hold:cash ben:grin:down | shots=wxcw | T: THE TOMATO PILL | A salesman named Archibald Miles had a pill that nobody could really explain. Bennett told him to call it tomato extract. And it sold like crazy.
+- store | mil:laugh:hold:cash lady:happy:cheer | shots=wcx | T: COPYCATS | Soon everybody was selling them. Even the ads rhymed. Tomato pills will cure all your ills.
+- lab | doc:angry:hold:scroll | shots=wcw | B: THERE'S NO TOMATO IN HERE. | Then doctors looked closer. A lot of the pills had no tomato in them at all. Some were just laxatives.
+- kitchen | kid:happy:hold:sandwich lady:happy:down | shots=wcx | T: 1850 | By 1850 the craze was over. But something had changed. People weren't scared of tomatoes anymore. They just liked eating them.
+- gold | mil:worried:shrug | fx=motes shots=wcw lower=150 | Q: Do you like tomatoes? | So next time you eat pizza, thank a guy who sold fake medicine.
+
+### 90 pizza-funeral | He Held a Funeral for 30,000 Pizzas 🍕 | A funeral for 30,000 pizzas | playful | 126
+caption: The governor came. There were flowers. And the pizzas were fine. What would you say at a pizza funeral?
+tags: #historytok #weirdhistory #pizza #michigan #furrytok
+src: Wikipedia, "Great Michigan Pizza Funeral"; Atlas Obscura
+cast: mar=bear.suit.brown gov=greyhound.suit.navy ins=goat.suit.grey.glasses mou=mouse.sweater.yellow lady=retriever.suit.black
+map1: -84.5,44.4,9; Ossineke,-83.43,44.9,1; Detroit,-83.05,42.33,0; Michigan,-84.9,43.6,2
+- sunny | mar:sad:down lady:sad:cover | fx=pizzas shots=wcx | S: SPLAT | In 1973, a man in Michigan held a funeral for about thirty thousand frozen pizzas.
+- map | . | . | T: OSSINEKE, MICHIGAN | His name was Mario Fabbrini, and he had a frozen pizza factory in a tiny town.
+- lab | ins:shock:hold:paper mar:worried:down | shots=wcxw | T: BAD MUSHROOMS? | Then came a scary phone call. The mushrooms he bought might have botulism, a deadly poison. They'd tested some on mice, and the mice died.
+- store | mar:tired:down | back=pizzapile shots=pwc | T: PULL THEM ALL | So he had to recall his mushroom pizzas. Thousands and thousands of them. What do you do with that many bad pizzas?
+- kitchen | mar:determined:point | shots=wcw | B: A FUNERAL. | He threw them a funeral. A real one. He wanted people to see that he was doing the right thing.
+- sunny | . | fx=pizzas shots=pp | T: MARCH 5, 1973 | Hundreds of people came. Four dump trucks tipped the pizzas into a hole eighteen feet deep.
+- sunny | gov:determined:point mar:sad:hold:flower | shots=wcxw | T: YES, THE GOVERNOR | The governor of Michigan gave a speech about being brave. They laid flowers on the grave, red and white, like sauce and cheese.
+- lab | mou:smug:shrug ins:worried:shrug | shots=wcx | T: PLOT TWIST | And then the new test results came in. There was no botulism. The mice had died from something else.
+- gold | mar:worried:shrug | back=pizzapile fx=motes shots=wcw lower=150 | Q: What would you say at a pizza funeral? | The pizzas were fine the whole time. He sued, and won over two hundred thousand dollars.
