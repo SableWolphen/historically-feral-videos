@@ -1,12 +1,12 @@
 STYLE = 'painted'
 MOOD = 'playful'
 HOOK_SIZE = 138
-CAST = {'clerk': ('goat', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': True, 'scarf': 'suit', 'trim': '#d03a44'}),
+CAST = {'clerk': ('goat', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': True, 'scarf': 'doublet', 'trim': '#d03a44'}),
  'king': ('boar', {'coat': '#c8343c', 'coatdk': '#54103a', 'hat': 'crown', 'scarf': False, 'trim': '#f0c040'}),
- 'man': ('badger', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit', 'trim': '#e0a840'}),
- 'pain': ('fox', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'suit', 'trim': '#fff0d8'}),
+ 'man': ('badger', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'doublet', 'trim': '#e0a840'}),
+ 'pain': ('fox', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'doublet', 'trim': '#fff0d8'}),
  'pope': ('lion', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': 'robe', 'trim': '#3f78c0'}),
- 'wife': ('rabbit', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'suit', 'trim': '#fff0e8'})}
+ 'wife': ('rabbit', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'doublet', 'trim': '#fff0e8'})}
 ROWS = [
     {'bg': 'night', 'chars': ['man:shock:cheer'], 'shots': 'wcw'},
     {'bg': 'study', 'chars': ['clerk:determined:hold:scroll'], 'fx': ['papers'], 'shots': 'wcw'},

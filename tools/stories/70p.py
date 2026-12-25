@@ -5,7 +5,7 @@ CAST = {'boss': ('walrus', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': T
  'clerk': ('shiba', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'}),
  'dad': ('bear', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit', 'trim': '#e0a840'}),
  'gran': ('rabbit', {'coat': '#6a4aa8', 'coatdk': '#241450', 'glasses': True, 'scarf': 'suit', 'trim': '#f0b43c'}),
- 'may': ('hamster', {'coat': '#c8343c', 'coatdk': '#54103a', 'scarf': 'sweater', 'trim': '#f0c040'}),
+ 'may': ('hamster', {'coat': '#c8343c', 'coatdk': '#54103a', 'scarf': 'vest', 'trim': '#f0c040'}),
  'mom': ('cat', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'suit', 'trim': '#fff0e8'}),
  'post': ('retriever', {'coat': '#3f62b0', 'coatdk': '#141c58', 'hat': 'officer', 'scarf': False, 'trim': '#f0b43c'})}
 ROWS = [

@@ -42,7 +42,7 @@ def head(ctx, P, ex='open', hat=None, blink=False, glasses=False):
     if over: PT.ear = sv; ear(ctx, P, False)
     k = P['sn']; X = lambda x: 96 + (x - 96) * k
     if P.get('tusk'):
-        for x in (150, 206): shape(ctx, lock(X(x), 108, X(x) + 16, 44, 22, -.2), '#fff4dc', [(ell(X(x), 104, 16, 14), '#c890a0', .7, 6)], 4.5)
+        tusks(ctx, P, X)
     if hat in HATS: HATS[hat](ctx)
 PT.head = head
 _tail = PT.tail

@@ -263,7 +263,7 @@ def interior(ctx, wall='#c9a27a', floor='floor', mood='day', features=(), t=0.0)
 
 # ---------------------------------------------------------------- text
 def text(ctx, s, x, y, size, fill='#ffffff', font='Comic Relief', bold=True, stroke=10, stroke_c=INK, align='center', rot=0.0, shadow=True):
-    ctx.save()
+    ctx.save(); ctx.set_font_options(_fo)
     ctx.select_font_face(font, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD if bold else cairo.FONT_WEIGHT_NORMAL)
     ctx.set_font_size(size)
     ext = ctx.text_extents(s)
@@ -279,9 +279,12 @@ def text(ctx, s, x, y, size, fill='#ffffff', font='Comic Relief', bold=True, str
     ctx.restore()
     return ext.width
 
+_mctx = cairo.Context(cairo.ImageSurface(cairo.FORMAT_A8, 8, 8)); _fo = cairo.FontOptions(); _fo.set_hint_metrics(cairo.HINT_METRICS_OFF); _fo.set_hint_style(cairo.HINT_STYLE_NONE); _mctx.set_font_options(_fo); _tw = {}
 def text_width(ctx, s, size, font='Comic Relief', bold=True):
-    ctx.save(); ctx.select_font_face(font, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD if bold else cairo.FONT_WEIGHT_NORMAL)
-    ctx.set_font_size(size); w = ctx.text_extents(s).x_advance; ctx.restore(); return w
+    """Measured on its own canvas, so a label never re-wraps while it moves."""
+    k = (s, size, font, bold)
+    if k not in _tw: _mctx.select_font_face(font, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD if bold else cairo.FONT_WEIGHT_NORMAL); _mctx.set_font_size(size); _tw[k] = _mctx.text_extents(s).x_advance
+    return _tw[k]
 
 def wrap(ctx, s, size, maxw, font='Bangers'):
     words = s.split(); lines = []; cur = ''
@@ -325,7 +328,7 @@ def bubble(ctx, s, x, y, tx, ty, size=72, scale=1.0):
     lines = wrap(ctx, s, size, 640, 'Bangers'); wmax = max(text_width(ctx, l, size, 'Bangers') for l in lines); lh = size * 1.04; hh = lh * len(lines)
     rx, ry = wmax / 2 * 1.16 + 46, hh / 2 * 1.2 + 34; x = min(max(x, rx + 30), W - rx - 30)
     ctx.save(); ctx.translate(x, y); ctx.scale(scale, scale)
-    dx, dy = tx - x, ty - y; L = math.hypot(dx, dy) or 1; dx, dy = dx / L * min(L, ry + 130), dy / L * min(L, ry + 130)
+    dx, dy = tx - x, ty - y; L = math.hypot(dx, dy) or 1; tl = max(ry + 60, min(L * .74, ry + 330)); dx, dy = dx / L * tl, dy / L * tl
     for ph in (0, 1):
         for q in (0, 1):
             pth = ellipse_path(0, 0, rx, ry) if q else P(('M', dx * .25 - 40, ry * .55), ('Q', dx * .5 - 10, dy * .8, dx, dy), ('Q', dx * .6 + 30, dy * .6, dx * .25 + 44, ry * .55), ('Z',))

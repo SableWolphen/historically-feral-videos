@@ -1,13 +1,13 @@
 STYLE = 'painted'
 MOOD = 'dark'
 HOOK_SIZE = 134
-CAST = {'bak': ('bear', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': 'sweater', 'trim': '#3f78c0'}),
+CAST = {'bak': ('bear', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': 'vest', 'trim': '#3f78c0'}),
  'cop': ('husky', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'}),
  'doc': ('goat', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': True, 'scarf': 'suit', 'trim': '#d03a44'}),
  'his': ('badger', {'coat': '#3f8a64', 'coatdk': '#123040', 'glasses': True, 'scarf': 'suit', 'trim': '#fff0d8'}),
- 'man': ('raccoon', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'sweater', 'trim': '#e0a840'}),
+ 'man': ('raccoon', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'knit', 'trim': '#e0a840'}),
  'spy': ('weasel', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'suit', 'trim': '#d03a44'}),
- 'wom': ('cat', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'sweater', 'trim': '#fff0e8'})}
+ 'wom': ('cat', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'shirt', 'trim': '#fff0e8'})}
 MAPS = {1: (4.0, 45.2, 7.0, [('Pont-Saint-Esprit', 4.65, 44.26, 1), ('Paris', 2.35, 48.86, 0), ('France', 2.4, 46.6, 2)], None)}
 ROWS = [
     {'bg': 'village', 'chars': ['wom:shock:cover'], 'fx': ['loaves'], 'shots': 'cwc'},

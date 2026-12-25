@@ -1,8 +1,8 @@
 STYLE = 'painted'
 MOOD = 'adventure'
 HOOK_SIZE = 136
-CAST = {'blo': ('squirrel', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'sweater', 'trim': '#fff0e8'}),
- 'che': ('squirrel', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'sweater', 'trim': '#fff0e8'}),
+CAST = {'blo': ('squirrel', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'shirt', 'trim': '#fff0e8'}),
+ 'che': ('squirrel', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'vest', 'trim': '#fff0e8'}),
  'col': ('badger', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit', 'trim': '#e0a840'}),
  'lady': ('poodle', {'coat': '#6a4aa8', 'coatdk': '#241450', 'scarf': 'suit', 'trim': '#f0b43c'}),
  'man': ('bear', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'tophat', 'scarf': 'suit', 'trim': '#d03a44'})}

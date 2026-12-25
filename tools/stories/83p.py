@@ -5,8 +5,8 @@ CAST = {'doc': ('otter', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': Tru
  'eng': ('badger', {'coat': '#8a6a54', 'coatdk': '#36203c', 'hat': 'tophat', 'scarf': 'suit', 'trim': '#e0a840'}),
  'gue': ('greyhound', {'coat': '#6a4aa8', 'coatdk': '#241450', 'hat': 'tophat', 'scarf': 'suit', 'trim': '#f0b43c'}),
  'lady': ('poodle', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'suit', 'trim': '#fff0e8'}),
- 'wor': ('bear', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'scarf': 'sweater', 'trim': '#fff0d8'}),
- 'wor2': ('raccoon', {'coat': '#3f62b0', 'coatdk': '#141c58', 'scarf': 'sweater', 'trim': '#f0b43c'})}
+ 'wor': ('bear', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'scarf': 'shirt', 'trim': '#fff0d8'}),
+ 'wor2': ('raccoon', {'coat': '#3f62b0', 'coatdk': '#141c58', 'scarf': 'shirt', 'trim': '#f0b43c'})}
 MAPS = {1: (-87.7, 41.9, 4.0, [('Chicago', -87.63, 41.88, 1), ('Lake Michigan', -87.0, 42.6, 2), ('Illinois', -88.8, 41.2, 2)], None)}
 ROWS = [
     {'bg': 'street', 'back': ['house'], 'shots': 'pp'},

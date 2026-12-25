@@ -1,9 +1,9 @@
 STYLE = 'painted'
 MOOD = 'playful'
 HOOK_SIZE = 132
-CAST = {'dj': ('raccoon', {'coat': '#6a4aa8', 'coatdk': '#241450', 'hat': 'headset', 'scarf': 'sweater', 'trim': '#f0b43c'}),
- 'far': ('hare', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'scarf': 'sweater', 'trim': '#fff0d8'}),
- 'kid': ('hamster', {'coat': '#c8343c', 'coatdk': '#54103a', 'scarf': 'sweater', 'trim': '#f0c040'}),
+CAST = {'dj': ('raccoon', {'coat': '#6a4aa8', 'coatdk': '#241450', 'hat': 'headset', 'scarf': 'knit', 'trim': '#f0b43c'}),
+ 'far': ('hare', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'scarf': 'knit', 'trim': '#fff0d8'}),
+ 'kid': ('hamster', {'coat': '#c8343c', 'coatdk': '#54103a', 'scarf': 'knit', 'trim': '#f0c040'}),
  'may': ('walrus', {'coat': '#34487c', 'coatdk': '#10163c', 'scarf': 'suit', 'trim': '#d03a44'}),
  'nas': ('badger', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'glasses': True, 'scarf': 'suit', 'trim': '#3f78c0'}),
  'ran': ('bear', {'coat': '#3f8a64', 'coatdk': '#123040', 'hat': 'officer', 'scarf': False, 'trim': '#fff0d8'})}

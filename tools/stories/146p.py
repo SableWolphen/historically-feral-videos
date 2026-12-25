@@ -2,7 +2,7 @@ STYLE = 'painted'
 MOOD = 'playful'
 HOOK_SIZE = 112
 CAST = {'buz': ('fox', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': 'space', 'trim': '#3f78c0'}),
- 'doc': ('otter', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'glasses': True, 'scarf': 'robe', 'trim': '#3f78c0'}),
+ 'doc': ('otter', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'glasses': True, 'scarf': 'lab', 'trim': '#3f78c0'}),
  'mic': ('badger', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': 'space', 'trim': '#3f78c0'}),
  'nei': ('retriever', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': 'space', 'trim': '#3f78c0'}),
  'off': ('walrus', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'})}

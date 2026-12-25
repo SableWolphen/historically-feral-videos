@@ -1,13 +1,13 @@
 STYLE = 'painted'
 MOOD = 'playful'
 HOOK_SIZE = 112
-CAST = {'cae': ('boar', {'coat': '#c8343c', 'coatdk': '#54103a', 'hat': 'laurel', 'scarf': 'robe', 'trim': '#f0c040'}),
- 'cle': ('cat', {'coat': '#f0b04c', 'coatdk': '#843440', 'hat': 'crown', 'scarf': 'robe', 'trim': '#ffffff'}),
- 'kid': ('hamster', {'coat': '#c8343c', 'coatdk': '#54103a', 'scarf': 'sweater', 'trim': '#f0c040'}),
- 'mam': ('polar', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': 'sweater', 'trim': '#3f78c0'}),
- 'pha': ('lion', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'hat': 'crown', 'scarf': 'robe', 'trim': '#3f78c0'}),
+CAST = {'cae': ('boar', {'coat': '#c8343c', 'coatdk': '#54103a', 'hat': 'laurel', 'scarf': 'toga', 'trim': '#f0c040'}),
+ 'cle': ('cat', {'coat': '#f0b04c', 'coatdk': '#843440', 'hat': 'crown', 'scarf': 'tunic', 'trim': '#ffffff'}),
+ 'kid': ('hamster', {'coat': '#c8343c', 'coatdk': '#54103a', 'scarf': 'knit', 'trim': '#f0c040'}),
+ 'mam': ('polar', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': 'knit', 'trim': '#3f78c0'}),
+ 'pha': ('lion', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'hat': 'crown', 'scarf': 'tunic', 'trim': '#3f78c0'}),
  'tea': ('badger', {'coat': '#3f8a64', 'coatdk': '#123040', 'glasses': True, 'scarf': 'suit', 'trim': '#fff0d8'}),
- 'tou': ('raccoon', {'coat': '#3f62b0', 'coatdk': '#141c58', 'scarf': 'sweater', 'trim': '#f0b43c'})}
+ 'tou': ('raccoon', {'coat': '#3f62b0', 'coatdk': '#141c58', 'scarf': 'knit', 'trim': '#f0b43c'})}
 ROWS = [
     {'bg': 'egypt', 'chars': ['cle:smug:hold:smartphone'], 'shots': 'wcw'},
     {'bg': 'school', 'chars': ['tea:determined:point', 'kid:shock:down'], 'shots': 'wcx'},

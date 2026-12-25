@@ -5,7 +5,7 @@ CAST = {'eng': ('raccoon', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'glasses': T
  'eng2': ('mouse', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'headset', 'scarf': 'suit', 'trim': '#d03a44'}),
  'rep': ('fox', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'suit', 'trim': '#fff0d8'}),
  'saf': ('bear', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'}),
- 'tec': ('weasel', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'sweater', 'trim': '#e0a840'}),
+ 'tec': ('weasel', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'knit', 'trim': '#e0a840'}),
  'wri': ('goat', {'coat': '#8a6a54', 'coatdk': '#36203c', 'glasses': True, 'scarf': 'suit', 'trim': '#e0a840'})}
 ROWS = [
     {'bg': 'launch', 'back': ['launchup'], 'shots': 'pp'},

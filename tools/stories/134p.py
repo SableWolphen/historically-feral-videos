@@ -6,7 +6,7 @@ CAST = {'boss': ('bear', {'coat': '#6a7a5c', 'coatdk': '#20303c', 'hat': 'office
  'jul': ('greyhound', {'coat': '#3f62b0', 'coatdk': '#141c58', 'scarf': 'suit', 'trim': '#f0b43c'}),
  'pau': ('fox', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit', 'trim': '#e0a840'}),
  'sai': ('retriever', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': False, 'trim': '#3f78c0'}),
- 'sci': ('otter', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'glasses': True, 'scarf': 'robe', 'trim': '#3f78c0'})}
+ 'sci': ('otter', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'glasses': True, 'scarf': 'lab', 'trim': '#3f78c0'})}
 ROWS = [
     {'bg': 'deep', 'back': ['sharks'], 'shots': 'pp'},
     {'bg': 'office', 'chars': ['jul:determined:hold:paper', 'boss:shock:down'], 'shots': 'wcx'},

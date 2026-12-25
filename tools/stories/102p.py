@@ -1,11 +1,11 @@
 STYLE = 'painted'
 MOOD = 'playful'
 HOOK_SIZE = 134
-CAST = {'cam': ('raccoon', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'scarf': 'sweater', 'trim': '#fff0d8'}),
- 'far': ('rabbit', {'coat': '#c8343c', 'coatdk': '#54103a', 'scarf': 'sweater', 'trim': '#f0c040'}),
- 'far2': ('hamster', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'sweater', 'trim': '#fff0d8'}),
+CAST = {'cam': ('raccoon', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'scarf': 'vest', 'trim': '#fff0d8'}),
+ 'far': ('rabbit', {'coat': '#c8343c', 'coatdk': '#54103a', 'scarf': 'knit', 'trim': '#f0c040'}),
+ 'far2': ('hamster', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'shirt', 'trim': '#fff0d8'}),
  'lady': ('retriever', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'suit', 'trim': '#fff0e8'}),
- 'man': ('bear', {'coat': '#3f62b0', 'coatdk': '#141c58', 'scarf': 'sweater', 'trim': '#f0b43c'}),
+ 'man': ('bear', {'coat': '#3f62b0', 'coatdk': '#141c58', 'scarf': 'knit', 'trim': '#f0b43c'}),
  'nar': ('lion', {'coat': '#34487c', 'coatdk': '#10163c', 'scarf': 'suit', 'trim': '#d03a44'}),
  'ope': ('poodle', {'coat': '#6a4aa8', 'coatdk': '#241450', 'hat': 'headset', 'scarf': 'suit', 'trim': '#f0b43c'})}
 ROWS = [

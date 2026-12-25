@@ -4,8 +4,8 @@ HOOK_SIZE = 138
 CAST = {'cop': ('husky', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'}),
  'ins': ('badger', {'coat': '#8a6a54', 'coatdk': '#36203c', 'glasses': True, 'scarf': 'suit', 'trim': '#e0a840'}),
  'jud': ('walrus', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'suit', 'trim': '#d03a44'}),
- 'thi': ('raccoon', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'sweater', 'trim': '#d03a44'}),
- 'thi2': ('fox', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'sweater', 'trim': '#fff0d8'})}
+ 'thi': ('raccoon', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'knit', 'trim': '#d03a44'}),
+ 'thi2': ('fox', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'knit', 'trim': '#fff0d8'})}
 MAPS = {2: (-72.0, 46.8, 9.0, [('Quebec City', -71.21, 46.81, 0), ('Montreal', -73.57, 45.5, 0), ('Saint-Louis-de-Blandford', -72.0, 46.25, 1)], None)}
 ROWS = [
     {'bg': 'store', 'chars': ['thi:smug:point'], 'back': ['barrels'], 'shots': 'pwc'},

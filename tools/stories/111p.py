@@ -2,10 +2,10 @@ STYLE = 'painted'
 MOOD = 'playful'
 HOOK_SIZE = 134
 CAST = {'ann': ('rabbit', {'coat': '#6a4aa8', 'coatdk': '#241450', 'glasses': True, 'scarf': 'suit', 'trim': '#f0b43c'}),
- 'cat': ('cat', {'coat': '#7a86a8', 'coatdk': '#2f2a5e', 'scarf': 'sweater', 'trim': '#d03a44'}),
- 'fri': ('bear', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'sweater', 'trim': '#fff0d8'}),
+ 'cat': ('cat', {'coat': '#7a86a8', 'coatdk': '#2f2a5e', 'scarf': 'shirt', 'trim': '#d03a44'}),
+ 'fri': ('bear', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'vest', 'trim': '#fff0d8'}),
  'man': ('raccoon', {'coat': '#3c3a5c', 'coatdk': '#121030', 'hat': 'tophat', 'scarf': 'suit', 'trim': '#d03a44'}),
- 'res': ('otter', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'scarf': 'sweater', 'trim': '#fff0d8'})}
+ 'res': ('otter', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'scarf': 'shirt', 'trim': '#fff0d8'})}
 ROWS = [
     {'bg': 'niagara', 'back': ['barrelfall'], 'shots': 'pp'},
     {'bg': 'school', 'chars': ['ann:worried:down'], 'shots': 'wcw'},

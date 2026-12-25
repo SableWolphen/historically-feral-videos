@@ -4,7 +4,7 @@ HOOK_SIZE = 136
 CAST = {'abel': ('goat', {'coat': '#7a86a8', 'coatdk': '#2f2a5e', 'glasses': True, 'scarf': 'suit', 'trim': '#d03a44'}),
  'cop': ('bear', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'}),
  'fbi': ('greyhound', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': True, 'scarf': 'suit', 'trim': '#d03a44'}),
- 'jim': ('hamster', {'coat': '#c8343c', 'coatdk': '#54103a', 'scarf': 'sweater', 'trim': '#f0c040'}),
+ 'jim': ('hamster', {'coat': '#c8343c', 'coatdk': '#54103a', 'scarf': 'vest', 'trim': '#f0c040'}),
  'lady': ('poodle', {'coat': '#6a4aa8', 'coatdk': '#241450', 'scarf': 'suit', 'trim': '#f0b43c'}),
  'vic': ('boar', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit', 'trim': '#e0a840'})}
 ROWS = [

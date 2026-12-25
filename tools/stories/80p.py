@@ -3,7 +3,7 @@ MOOD = 'playful'
 HOOK_SIZE = 140
 CAST = {'gen': ('walrus', {'coat': '#6a7a5c', 'coatdk': '#20303c', 'hat': 'officer', 'scarf': False, 'trim': '#d0a040'}),
  'gen2': ('badger', {'coat': '#6a7a5c', 'coatdk': '#20303c', 'hat': 'officer', 'scarf': False, 'trim': '#d0a040'}),
- 'lab': ('mouse', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': 'robe', 'trim': '#3f78c0'}),
+ 'lab': ('mouse', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': 'lab', 'trim': '#3f78c0'}),
  'ski': ('wolf', {'coat': '#8a6a54', 'coatdk': '#36203c', 'glasses': True, 'scarf': 'suit', 'trim': '#e0a840'})}
 ROWS = [
     {'bg': 'lab', 'chars': ['ski:grin:point'], 'back': ['pigeons'], 'shots': 'pwc'},

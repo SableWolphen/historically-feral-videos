@@ -3,7 +3,7 @@ MOOD = 'playful'
 HOOK_SIZE = 150
 CAST = {'ger': ('wolf', {'coat': '#7a86a8', 'coatdk': '#2f2a5e', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'}),
  'gov': ('badger', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': True, 'scarf': 'suit', 'trim': '#d03a44'}),
- 'kid': ('rabbit', {'coat': '#f0b04c', 'coatdk': '#843440', 'scarf': 'sweater', 'trim': '#ffffff'}),
+ 'kid': ('rabbit', {'coat': '#f0b04c', 'coatdk': '#843440', 'scarf': 'vest', 'trim': '#ffffff'}),
  'mom': ('hare', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'suit', 'trim': '#fff0e8'}),
  'pil': ('cat', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'}),
  'rad': ('otter', {'coat': '#3f62b0', 'coatdk': '#141c58', 'hat': 'headset', 'scarf': False, 'trim': '#f0b43c'})}

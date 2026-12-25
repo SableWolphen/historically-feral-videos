@@ -5,7 +5,7 @@ CAST = {'con': ('walrus', {'coat': '#34487c', 'coatdk': '#10163c', 'glasses': Tr
  'dad': ('badger', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit', 'trim': '#e0a840'}),
  'els': ('fox', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'suit', 'trim': '#fff0d8'}),
  'exp': ('greyhound', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': True, 'scarf': 'suit', 'trim': '#d03a44'}),
- 'fra': ('mouse', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'sweater', 'trim': '#fff0e8'})}
+ 'fra': ('mouse', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'vest', 'trim': '#fff0e8'})}
 ROWS = [
     {'bg': 'sunny', 'chars': ['fra:happy:cheer', 'els:smug:point'], 'back': ['fairies'], 'shots': 'wcx'},
     {'bg': 'sunny', 'chars': ['dad:angry:shrug', 'fra:worried:down'], 'shots': 'wcx'},

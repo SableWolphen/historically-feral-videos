@@ -5,7 +5,7 @@ CAST = {'bai': ('fox', {'coat': '#3f8a64', 'coatdk': '#123040', 'hat': 'tophat',
  'doc': ('badger', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': True, 'scarf': 'suit', 'trim': '#d03a44'}),
  'ebe': ('retriever', {'coat': '#34487c', 'coatdk': '#10163c', 'scarf': 'suit', 'trim': '#d03a44'}),
  'law': ('goat', {'coat': '#8a6a54', 'coatdk': '#36203c', 'glasses': True, 'scarf': 'suit', 'trim': '#e0a840'}),
- 'sci': ('otter', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'glasses': True, 'scarf': 'robe', 'trim': '#3f78c0'})}
+ 'sci': ('otter', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'glasses': True, 'scarf': 'lab', 'trim': '#3f78c0'})}
 ROWS = [
     {'bg': 'home', 'chars': ['ebe:happy:hold:radbottle'], 'fx': ['glowdust'], 'shots': 'cwc'},
     {'bg': 'sunny', 'chars': ['ebe:smug:cheer'], 'shots': 'wcw'},

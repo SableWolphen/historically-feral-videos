@@ -2,8 +2,8 @@ STYLE = 'painted'
 MOOD = 'adventure'
 HOOK_SIZE = 136
 CAST = {'cap': ('bear', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'}),
- 'doc': ('otter', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'glasses': True, 'scarf': 'robe', 'trim': '#3f78c0'}),
- 'rat': ('rat', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'sweater', 'trim': '#d03a44'}),
+ 'doc': ('otter', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'glasses': True, 'scarf': 'lab', 'trim': '#3f78c0'}),
+ 'rat': ('rat', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'knit', 'trim': '#d03a44'}),
  'sai': ('retriever', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': False, 'trim': '#3f78c0'}),
  'sai2': ('raccoon', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': False, 'trim': '#3f78c0'}),
  'sim': ('cat', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'})}

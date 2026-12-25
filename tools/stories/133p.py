@@ -6,7 +6,7 @@ CAST = {'adm': ('walrus', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'offic
  'dir': ('raccoon', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'suit', 'trim': '#fff0d8'}),
  'hed': ('cat', {'coat': '#6a4aa8', 'coatdk': '#241450', 'scarf': 'suit', 'trim': '#f0b43c'}),
  'hus': ('boar', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'suit', 'trim': '#d03a44'}),
- 'sci': ('otter', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'glasses': True, 'scarf': 'robe', 'trim': '#3f78c0'})}
+ 'sci': ('otter', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'glasses': True, 'scarf': 'lab', 'trim': '#3f78c0'})}
 ROWS = [
     {'bg': 'stage', 'chars': ['hed:smug:cheer'], 'fx': ['confetti'], 'shots': 'wcw'},
     {'bg': 'night', 'chars': ['hed:determined:down', 'hus:angry:point'], 'shots': 'wcx'},

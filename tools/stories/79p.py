@@ -1,11 +1,11 @@
 STYLE = 'painted'
 MOOD = 'playful'
 HOOK_SIZE = 138
-CAST = {'dex': ('boar', {'coat': '#6a4aa8', 'coatdk': '#241450', 'hat': 'tophat', 'scarf': 'suit', 'trim': '#f0b43c'}),
- 'guy': ('badger', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit', 'trim': '#e0a840'}),
- 'riv': ('greyhound', {'coat': '#3c3a5c', 'coatdk': '#121030', 'hat': 'tophat', 'scarf': 'suit', 'trim': '#d03a44'}),
+CAST = {'dex': ('boar', {'coat': '#6a4aa8', 'coatdk': '#241450', 'hat': 'tophat', 'scarf': 'doublet', 'trim': '#f0b43c'}),
+ 'guy': ('badger', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'doublet', 'trim': '#e0a840'}),
+ 'riv': ('greyhound', {'coat': '#3c3a5c', 'coatdk': '#121030', 'hat': 'tophat', 'scarf': 'doublet', 'trim': '#d03a44'}),
  'sai': ('otter', {'coat': '#34487c', 'coatdk': '#10163c', 'scarf': False, 'trim': '#d03a44'}),
- 'wife': ('cat', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'suit', 'trim': '#fff0d8'})}
+ 'wife': ('cat', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'doublet', 'trim': '#fff0d8'})}
 ROWS = [
     {'bg': 'harbor', 'chars': ['dex:laugh:cheer'], 'fx': ['confetti'], 'shots': 'wcw'},
     {'bg': 'street', 'chars': ['dex:smug:hold:cash', 'riv:laugh:point'], 'shots': 'wcx'},

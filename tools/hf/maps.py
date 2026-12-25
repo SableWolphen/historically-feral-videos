@@ -97,6 +97,32 @@ MAPS = {
  '57': {1: (11.6, 55.4, 9, [('Rostock', 12.1, 54.09, 1), ('Denmark', 9.2, 56.1, 0), ('Germany', 10.2, 53.3, 0)], None)},
 }
 Z0 = .62     # the map starts zoomed out by this factor and flies in
+YEAR = 0
+_top = {}
+def topo(name, obj):
+    if name in _top: return _top[name]
+    d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', name))); (sx, sy), (tx, ty) = d['transform']['scale'], d['transform']['translate']; arcs = []
+    for a in d['arcs']:
+        x = y = 0; o = []
+        for dx, dy in a: x += dx; y += dy; o.append((x * sx + tx, y * sy + ty))
+        arcs.append(o)
+    use, polys = {}, []
+    for g in d['objects'][obj]['geometries']:
+        P_ = g.get('arcs') or []; P_ = P_ if g['type'] == 'MultiPolygon' else [P_]; seen = set(); rs = []
+        for poly in P_:
+            for r in poly: seen |= {i if i >= 0 else ~i for i in r}
+            if poly:
+                q = []
+                for i in poly[0]: seg = arcs[i] if i >= 0 else arcs[~i][::-1]; q += seg[1:] if q else seg
+                rs.append(q)
+        for i in seen: use[i] = use.get(i, 0) + 1
+        polys.append((g.get('properties', {}).get('name'), rs))
+    _top[name] = ([arcs[i] for i, n in use.items() if n > 1], polys); return _top[name]
+def inside(p, r):
+    x, y = p; k = False
+    for (a, b), (c_, d) in zip(r, r[1:] + r[:1]):
+        if (b > y) != (d > y) and x < (c_ - a) * (y - b) / (d - b) + a: k = not k
+    return k
 class GeoMap:
     def __init__(self, sp):
         cx, cy, deg, labs, self.route = sp; BIGL.update(q[0].upper() for q in labs if q[3] == 2); self.labels = [(*q[:3], q[3] == 1) for q in labs]; self.sp = (cx, cy, deg, self.labels, self.route)
@@ -110,6 +136,26 @@ class GeoMap:
             m0 = my(cy); self.xy = lambda lo, la: (W / 2 + (lo - cx) * k, H * .5 - (my(la) - m0) * k)
         self.polar = cx == 'polar'; self.deg = deg if deg else 60
         self.surf = self.draw()
+    def borders(self, c, land, x0, x1, y0, y1):
+        """Country and state lines, with the place the story is about picked out."""
+        pin = next(((q[1], q[2]) for q in self.labels if q[3]), None); c.save(); land(c); c.clip(); hit = None; sets = []
+        if self.deg <= 60: sets.append(('us-states.json', 'states', 3.2))
+        sets.append(('countries.json', 'countries', 4.6))
+        for name, obj, w in sets:
+            mesh, polys = topo(name, obj)
+            if pin and hit is None and self.deg <= 45: hit = next((q for n, rs in polys for q in [rs] if any(inside(pin, r) for r in rs)), None)
+        if hit:
+            for r in hit:
+                for i, q in enumerate(r): (c.line_to if i else c.move_to)(*self.xy(*q))
+                c.close_path()
+            c.set_source_rgba(*col('#f0a848'), .55); c.fill()
+        for name, obj, w in sets:
+            for a in topo(name, obj)[0]:
+                q = [self.xy(*z) for z in a]
+                if max(z[0] for z in q) < x0 or min(z[0] for z in q) > x1 or max(z[1] for z in q) < y0 or min(z[1] for z in q) > y1 or max(z[0] for z in q) - min(z[0] for z in q) > 4 * W: continue
+                for i, z in enumerate(q): (c.line_to if i else c.move_to)(*z)
+            c.set_source_rgba(*col('#8a5a3c'), .8); c.set_line_width(w); c.set_dash([16, 9]); c.stroke(); c.set_dash([])
+        c.restore()
     def draw(self):
         S = cairo.ImageSurface(cairo.FORMAT_ARGB32, self.pw, self.ph); c = cairo.Context(S)
         c.set_source_rgb(*col('#6fb6cc')); c.paint()
@@ -145,6 +191,7 @@ class GeoMap:
             x, y = rnd.uniform(x0, x1), rnd.uniform(y0, y1)
             line(c, [(x - 12, y), (x, y - 11), (x + 12, y)] if rnd.random() < .45 else [(x - 9, y), (x + 9, y)], lw=3, c=dark(ld, .14))
         c.restore()
+        if YEAR >= 1800 and not self.polar: self.borders(c, land, x0, x1, y0, y1)
         land(c); c.set_source_rgb(*INK); c.set_line_width(4.5); c.stroke()
         if not self.polar:
             for lk in LAKES:

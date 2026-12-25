@@ -3,7 +3,7 @@ MOOD = 'dark'
 HOOK_SIZE = 134
 CAST = {'cop': ('bear', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'}),
  'doc': ('goat', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': True, 'scarf': 'suit', 'trim': '#d03a44'}),
- 'far': ('raccoon', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'sweater', 'trim': '#fff0d8'}),
+ 'far': ('raccoon', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'shirt', 'trim': '#fff0d8'}),
  'lad': ('rabbit', {'coat': '#6a4aa8', 'coatdk': '#241450', 'scarf': 'suit', 'trim': '#f0b43c'}),
  'man': ('fox', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit', 'trim': '#e0a840'}),
  'min': ('boar', {'coat': '#34487c', 'coatdk': '#10163c', 'scarf': 'suit', 'trim': '#d03a44'}),

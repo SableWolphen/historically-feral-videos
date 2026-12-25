@@ -5,9 +5,9 @@ CAST = {'fre': ('greyhound', {'coat': '#3f62b0', 'coatdk': '#141c58', 'hat': 'tr
  'gua': ('bear', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'shako', 'scarf': False, 'trim': '#d03a44'}),
  'gua2': ('boar', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'shako', 'scarf': False, 'trim': '#d03a44'}),
  'his': ('badger', {'coat': '#3f8a64', 'coatdk': '#123040', 'glasses': True, 'scarf': 'suit', 'trim': '#fff0d8'}),
- 'pea': ('raccoon', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'sweater', 'trim': '#e0a840'}),
- 'pea2': ('rabbit', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'sweater', 'trim': '#fff0d8'}),
- 'tou': ('hamster', {'coat': '#f0b04c', 'coatdk': '#843440', 'scarf': 'sweater', 'trim': '#ffffff'})}
+ 'pea': ('raccoon', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'vest', 'trim': '#e0a840'}),
+ 'pea2': ('rabbit', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'vest', 'trim': '#fff0d8'}),
+ 'tou': ('hamster', {'coat': '#f0b04c', 'coatdk': '#843440', 'scarf': 'knit', 'trim': '#ffffff'})}
 ROWS = [
     {'bg': 'sunny', 'chars': ['fre:smug:point'], 'back': ['potatopile'], 'shots': 'pwc'},
     {'bg': 'throne', 'chars': ['fre:determined:point'], 'shots': 'wcw'},

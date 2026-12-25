@@ -2,10 +2,10 @@ STYLE = 'painted'
 MOOD = 'adventure'
 HOOK_SIZE = 136
 CAST = {'anc': ('retriever', {'coat': '#34487c', 'coatdk': '#10163c', 'scarf': 'suit', 'trim': '#d03a44'}),
- 'eng': ('raccoon', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'hat': 'headset', 'scarf': 'sweater', 'trim': '#fff0d8'}),
- 'fam': ('bear', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'sweater', 'trim': '#fff0d8'}),
+ 'eng': ('raccoon', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'hat': 'headset', 'scarf': 'knit', 'trim': '#fff0d8'}),
+ 'fam': ('bear', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'knit', 'trim': '#fff0d8'}),
  'fed': ('wolf', {'coat': '#7a86a8', 'coatdk': '#2f2a5e', 'glasses': True, 'scarf': 'suit', 'trim': '#d03a44'}),
- 'kid': ('mouse', {'coat': '#f0b04c', 'coatdk': '#843440', 'scarf': 'sweater', 'trim': '#ffffff'}),
+ 'kid': ('mouse', {'coat': '#f0b04c', 'coatdk': '#843440', 'scarf': 'knit', 'trim': '#ffffff'}),
  'mas': ('weasel', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': True, 'scarf': 'suit', 'trim': '#d03a44'})}
 ROWS = [
     {'bg': 'home', 'back': ['tv'], 'fx': ['static'], 'shots': 'pp'},

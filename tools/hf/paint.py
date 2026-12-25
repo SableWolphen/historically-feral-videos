@@ -137,10 +137,14 @@ def hats(ctx, kind, c=None):
         ctx.save(); ctx.translate(-10, -150); shape(ctx, lambda k: (k.move_to(-250, 40), k.curve_to(-210, -120, -100, -230, 10, -230), k.curve_to(120, -226, 220, -110, 250, 24), k.curve_to(170, -40, 80, -58, 0, -52), k.curve_to(-90, -50, -180, -20, -250, 40), k.close_path()), '#2c2e54', [(ell(-190, 0, 120, 90), '#0e0c28', .9, 34), (ell(90, -160, 70, 34), '#8088c8', .7, 24)], 6.5)
         tline(ctx, [(-232, 24), (-150, -120), (10, -206), (160, -120), (232, 8)], 14, '#f0b43c'); shape(ctx, ell(60, -120, 30, 30), RED, [(ell(48, -106, 20, 20), REDK, .7, 8)], 5); fill(ctx, ell(60, -120, 12, 12), '#fff6ea'); ctx.restore()
 
+def horn_rings(ctx, x, w):
+    p = lock(x, -150, x - 150 * w, -330, 58, -.24); ctx.save(); p(ctx); ctx.clip()
+    for q in range(5): u = .16 + q * .15; cx, cy = x - 150 * w * u, -150 - 180 * u; tline(ctx, [(cx - 50, cy + 22), (cx, cy + 10), (cx + 50, cy - 26)], 5, '#8a6048')
+    ctx.restore(); stroke(ctx, p, INKC, 6)
 def head(ctx, P, ex='open', hat=None, blink=False, glasses=False):
-    k = P['sn']; X = lambda x: 96 + (x - 96) * k if x > 96 else x; F = lambda pts: [(X(x), y) for x, y in pts]
+    ex, _, mo = ex.partition('+'); mo = mo or ex; k = P['sn']; X = lambda x: 96 + (x - 96) * k if x > 96 else x; F = lambda pts: [(X(x), y) for x, y in pts]
     if P.get('horns'):
-        for x, w in ((62, .8), (-56, 1)): shape(ctx, lock(x, -150, x - 150 * w, -330, 58, -.24), '#c8a878', [(lock(x - 10, -130, x - 150 * w, -326, 40, -.2), '#5a3050', .8, 16)], 6); [tline(ctx, [(x - q * 26 - 22, -190 - q * 34), (x - q * 26 - 2, -196 - q * 34), (x - q * 26 + 14, -190 - q * 34)], 5, '#7a5048') for q in range(4)]
+        for x, w in ((62, .8), (-56, 1)): shape(ctx, lock(x, -150, x - 150 * w, -330, 58, -.24), '#c8a878', [(lock(x - 10, -130, x - 150 * w, -326, 40, -.2), '#5a3050', .8, 16)], 6); horn_rings(ctx, x, w)
     if hat != 'bicorne' or P['ear'] == 'side': ear(ctx, P, True)
     ear(ctx, P, False)
     for a in ((-120, 60, -290, 96, 50, .10), (-130, 90, -270, 176, 52, .10), (-110, 110, -216, 236, 52, .10), (-80, 120, -140, 262, 50, .08), (-40, 120, -62, 266, 46, .06)): shape(ctx, lock(*a), P['light'], [(ell(a[0], a[1], 90, 90), P['ldk'], .85, 26), (lock(a[0], a[1] + 24, a[2], a[3] + 16, 24, .1), P['ldk'], .6, 10)], 5)
@@ -162,14 +166,14 @@ def head(ctx, P, ex='open', hat=None, blink=False, glasses=False):
         for a in ((40, 150, 10, 250, 44, .1), (76, 150, 60, 292, 50, .06), (110, 146, 112, 260, 44, -.06)): shape(ctx, lock(*a), P['light'], [(ell(a[0], a[1], 60, 40), P['ldk'], .9, 18)], 5)
     # mouth
     L = lambda pts, w: tline(ctx, F(pts), w, INKC)
-    if ex in ('open', 'laugh', 'shock', 'sick'):
-        D = {'open': 0, 'laugh': 22, 'shock': 30, 'sick': 10}[ex]
-        if ex == 'shock': m = lambda c: (c.move_to(X(100), 92), c.curve_to(X(130), 104, X(186), 104, X(214), 88), c.curve_to(X(214), 140 + D, X(170), 150 + D, X(142), 146 + D), c.curve_to(X(106), 142 + D, X(94), 116 + D * .5, X(100), 92), c.close_path())
+    if mo in ('open', 'laugh', 'shock', 'sick'):
+        D = {'open': 0, 'laugh': 22, 'shock': 30, 'sick': 10}[mo]
+        if mo == 'shock': m = lambda c: (c.move_to(X(100), 92), c.curve_to(X(130), 104, X(186), 104, X(214), 88), c.curve_to(X(214), 140 + D, X(170), 150 + D, X(142), 146 + D), c.curve_to(X(106), 142 + D, X(94), 116 + D * .5, X(100), 92), c.close_path())
         else: m = lambda c: (c.move_to(62, 78), c.curve_to(X(100), 104, X(170), 106, X(222), 82), c.curve_to(X(206), 122 + D, X(160), 146 + D, X(122), 142 + D), c.curve_to(90, 138 + D, 68, 112 + D * .5, 62, 78), c.close_path())
         fill(ctx, m, '#7a1a3a'); soft(ctx, ell(X(136), 142 + D, 48, 24 + D * .3), '#ff7a88', 1, 6, m); ctx.save(); m(ctx); ctx.clip(); fill(ctx, lambda c: (c.move_to(X(184), 94), c.line_to(X(202), 88), c.line_to(X(192), 112), c.close_path()), '#fffaf0'); ctx.restore(); stroke(ctx, m, INKC, 5.5)
-        if ex != 'shock': L([(50, 58), (58, 76), (84, 94)], 8)
+        if mo != 'shock': L([(50, 58), (58, 76), (84, 94)], 8)
         L([(84, 94), (150, 106), (222, 84), (250, 64)], 8)
-    elif ex in ('angry', 'sad', 'worried', 'tired'): L([(58, 122), (84, 98), (150, 98), (222, 84), (250, 64)], 9)
+    elif mo in ('angry', 'sad', 'worried', 'tired'): L([(58, 122), (84, 98), (150, 98), (222, 84), (250, 64)], 9)
     else: L([(44, 56), (62, 86), (110, 106), (170, 104), (224, 84), (250, 64)], 9)
     for x, y in ((150, 62), (174, 70), (166, 48), (194, 58)): fill(ctx, ell(X(x), y, 4, 4), mix_(P['ldk'], P['dk'], .5))
     ctx.save(); ctx.translate(X(262) - 262, 0); shape(ctx, lambda c: (c.move_to(212, -4), c.curve_to(232, -16, 270, -6, 276, 14), c.curve_to(280, 36, 262, 50, 248, 48), c.curve_to(228, 44, 208, 22, 212, -4), c.close_path()), P['nose'], [(ell(240, 2, 18, 7), '#ffe8f0', .9, 5), (ell(268, 30, 8, 14), '#ff8a50', .5, 6)], 5); ctx.restore()
@@ -184,6 +188,10 @@ def head(ctx, P, ex='open', hat=None, blink=False, glasses=False):
     if hat in ('shako', 'bicorne'): fr = ((-104, -140, -152, -20, 40, .16), (-70, -146, -110, -52, 38, .12), (66, -164, 116, -108, 28, -.22), (0, -166, 52, -104, 36, -.22), (-34, -160, -14, -96, 36, -.10))
     if not hat: fr = ((-110, -160, -190, -40, 54, .16), (-40, -190, -150, -250, 60, .2), (0, -196, -60, -290, 58, .16), (50, -184, 60, -286, 54, -.1)) + fr
     if not P.get('horns'):
+        if not hat:
+            for a in fr[:4]: hair(ctx, *a, P['hair'], P['hdk'], P['hhi'])
+            fr = fr[4:]
+        cap = fur([(-128, -128), (-96, -172), (-20, -196), (60, -180), (118, -140), (104, -96), (0, -128), (-90, -96)]); fill(ctx, cap, P['hair']); soft(ctx, ell(-60, -120, 110, 26), P['hdk'], .5, 16, cap)
         for a in fr: hair(ctx, *a, P['hair'], P['hdk'], P['hhi'])
     if ex not in ('open', 'laugh') or P.get('horns'): brow(ctx, P, ex)
 
@@ -279,16 +287,16 @@ def sprites(kind, kw, ex, pose, hold, light, flip):
     hd = lambda b: (lambda c: head(c, P, ex, kw.get('hat'), b, kw.get('glasses', False)))
     L = lambda f: layer(f, light, flip); r = dict(tail=L(lambda c: tail(c, P)), far=L(do_far), body=L(lambda c: coat(c, P, cc, cd, tr, kw.get('scarf', True))), near=L(do_near), head=L(hd(False)), blink=L(hd(True)))
     _cache[key] = r
-    while len(_cache) > 5: _cache.pop(next(iter(_cache)))
+    while len(_cache) > 8: _cache.pop(next(iter(_cache)))
     return r
 
 EXPR = {'happy': 'open', 'grin': 'open', 'laugh': 'laugh', 'shock': 'shock', 'angry': 'angry', 'smug': 'smug', 'smile': 'smug', 'tired': 'tired', 'sad': 'sad', 'worried': 'worried', 'determined': 'angry', 'gag': 'sick', 'neutral': 'smile'}
 def character(ctx, kind, kw, expr, pose, hold, t, light, flip, seed=0, blink=False):
     """Neck-base origin like rig.py, faces right; the caller flips."""
-    ex = EXPR.get(expr, 'open'); r = sprites(kind, kw, ex, pose if pose in ARMS else 'down', hold, light, flip); tt = t + seed * 1.37; br = math.sin(tt * 2.2) * 4; quick = pose in ('cheer', 'fist'); sw = math.sin(tt * (9 if quick else 1.6)); bounce = abs(math.sin(tt * 5)) * 10 if ex == 'laugh' or pose == 'cheer' else 0
+    ex = '+'.join(EXPR.get(q, 'open') for q in expr.split('+')); r = sprites(kind, kw, ex, pose if pose in ARMS else 'down', hold, light, flip); tt = t + seed * 1.37; br = math.sin(tt * 2.2) * 4; quick = pose in ('cheer', 'fist'); sw = math.sin(tt * (9 if quick else 1.6)); bounce = abs(math.sin(tt * 5)) * 10 if ex.startswith('laugh') or pose == 'cheer' else 0
     ctx.save(); ctx.scale(.92, .92); ctx.translate(0, -190 - bounce)
     def put(n, px=0, py=0, a=0, dy=0): ctx.save(); ctx.translate(px, py + dy); ctx.rotate(a); ctx.translate(-px, -py); ctx.scale(1 / CS, 1 / CS); ctx.translate(-OX, -OY); ctx.set_source_surface(r[n]); ctx.get_source().set_filter(cairo.FILTER_BILINEAR); ctx.paint(); ctx.restore()
-    put('tail', -120, 760, math.sin(tt * 1.8) * .055); put('far', 212, 320, sw * (.07 if quick else .02)); put('body'); put('blink' if blink and ex != 'laugh' else 'head', 0, 150, .015 + math.sin(tt * 1.5) * .025 + (math.sin(tt * 10) * .015 if ex == 'laugh' else 0), br); put('near', -196, 340, -sw * (.07 if pose == 'cheer' else .012), br * .7)
+    put('tail', -120, 760, math.sin(tt * 1.8) * .055); put('far', 212, 320, sw * (.07 if quick else .02)); put('body'); put('blink' if blink and not ex.startswith('laugh') else 'head', 0, 150, .015 + math.sin(tt * 1.5) * .025 + (math.sin(tt * 10) * .015 if ex.startswith('laugh') else 0), br); put('near', -196, 340, -sw * (.07 if pose == 'cheer' else .012), br * .7)
     ctx.restore()
 
 # ------------------------------------------------------------------ painted backgrounds

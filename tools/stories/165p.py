@@ -1,13 +1,13 @@
 STYLE = 'painted'
 MOOD = 'playful'
 HOOK_SIZE = 122
-CAST = {'jac': ('greyhound', {'coat': '#34487c', 'coatdk': '#10163c', 'scarf': 'suit', 'trim': '#d03a44'}),
- 'jud': ('goat', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': True, 'scarf': 'suit', 'trim': '#d03a44'}),
+CAST = {'jac': ('greyhound', {'coat': '#34487c', 'coatdk': '#10163c', 'scarf': 'doublet', 'trim': '#d03a44'}),
+ 'jud': ('goat', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': True, 'scarf': 'doublet', 'trim': '#d03a44'}),
  'mic': ('wolf', {'coat': '#3f62b0', 'coatdk': '#141c58', 'hat': 'shako', 'scarf': False, 'trim': '#f0b43c'}),
- 'min': ('otter', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'scarf': 'sweater', 'trim': '#fff0d8'}),
+ 'min': ('otter', {'coat': '#e07a3c', 'coatdk': '#6a2038', 'scarf': 'vest', 'trim': '#fff0d8'}),
  'ohi': ('badger', {'coat': '#c8343c', 'coatdk': '#54103a', 'hat': 'shako', 'scarf': False, 'trim': '#f0c040'}),
- 'she': ('bear', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer', 'scarf': False, 'trim': '#d03a44'}),
- 'two': ('fox', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit', 'trim': '#e0a840'})}
+ 'she': ('bear', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'shako', 'scarf': False, 'trim': '#d03a44'}),
+ 'two': ('fox', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'doublet', 'trim': '#e0a840'})}
 MAPS = {1: (-84.5, 43.2, 11.0, [('Toledo', -83.54, 41.65, 1), ('Ohio', -82.9, 40.4, 2), ('Michigan', -84.6, 43.4, 2), ('Upper Peninsula', -87.4, 46.35, 0)], None)}
 ROWS = [
     {'bg': 'sunny', 'chars': ['ohi:angry:fist', 'mic:angry:fist'], 'shots': 'wcx'},

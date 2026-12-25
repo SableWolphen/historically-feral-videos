@@ -8,7 +8,7 @@ import numpy as np
 import cairo
 import soundfile as sf
 from PIL import Image, ImageFilter
-import paint, paint2, paint3, paint4, paint5, paint6, paint7, paint8, paint9, paint10, paint11, cover, draw as D, rig as R, scene as S, maps as MP, animals as A, paint as PT, voice as V, music as M
+import paint, paint2, paint3, paint4, paint5, paint6, paint7, paint8, paint9, paint10, paint11, paint12, cover, draw as D, rig as R, scene as S, maps as MP, animals as A, paint as PT, voice as V, music as M
 
 W, H, FPS = S.W, S.H, 30
 HOOK_T = 3.4   # seconds the opening headline stays up
@@ -197,7 +197,19 @@ def draw_chars(ctx, cast, chars, shot, t, tshot, enter, low, painted=None):
     return heads
 
 # ------------------------------------------------------------------ captions
+def join_letters(words):
+    out = []   # F D A -> FDA
+    i = 0
+    while i < len(words):
+        j = i
+        while j < len(words) and re.fullmatch(r"[A-Z][.,!?]?", words[j][0]) and words[j][3] == words[i][3]:
+            j += 1
+            if words[j - 1][0][-1] in '.,!?': break
+        if j - i >= 3: out.append((''.join(w[0] for w in words[i:j]), words[i][1], words[j - 1][2], words[i][3])); i = j
+        else: out.append(words[i]); i += 1
+    return out
 def chunk_words(words):
+    words = join_letters(words)
     ch, cur = [], []
     for i, w in enumerate(words):
         cur.append(w); end = re.search(r'[.,!?;:]["\']?$', w[0]); L = sum(len(x[0]) for x in cur); nxt = len(words[i + 1][0]) if i + 1 < len(words) else 0
@@ -251,6 +263,7 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
         hold = max(2.8, 62.5 - len(audio) / V.SR)
     audio = np.concatenate([audio, np.zeros(int(hold * V.SR), np.float32)]); total = len(audio) / V.SR
     shots = timeline(story, rows, spans, total, 2.5 if hook else 3.4); caps = chunk_words(words); nframes = int(total * FPS)
+    _y = re.search(r'\d+', (cover.load(num) or {}).get('year', '')) if P_ else None; MP.YEAR = -1 if P_ and _y and 'BC' in cover.load(num)['year'] else int(_y.group()) if _y else 0
     gmaps = {ri: MP.GeoMap(v) for ri, v in getattr(story, 'MAPS', None).items()} if getattr(story, 'MAPS', None) and rows else {ri: MP.GeoMap(v) for ri, v in MP.MAPS.get(num, {}).items() if rows and story.ROWS[ri].get('bg', '').startswith('map')}
     wav = os.path.join(workdir, 'mix.wav'); proc = None
     if not preview:
@@ -302,15 +315,17 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
         ctx.save(); camera(ctx, sh['cam'], u, 1.0)
         if k == 'q': fx, fy = row.get('focus', (W / 2, H * .55)); ctx.translate(W / 2, H * .5); ctx.scale(1.5, 1.5); ctx.translate(-fx, -fy)
         if not close and not pt: draw_props(ctx, cast, row, tr, False)
-        if pt: [PT.particles(ctx, f_, tr) for f_ in row.get('back', ())]
-        if pt and sh['chars'] and k not in 'pq': heads = draw_chars(ctx, cast, sh['chars'], k, t, ts, sh['first'] and ri > 0, low, PT.BGS[bg][1])
+        if pt: [PT.particles(ctx, f_, tr) for f_ in row.get('back', ())]; [PT.particles(ctx, f_, tr) for f_ in row.get('fx', ()) if f_ in paint12.BEHIND]
+        talk = sh['chars']
+        if pt and rd['bubble'] and talk and .4 < tr < 2.6 and int(t * 7) % 2: talk = [dict(talk[0], expr=talk[0]['expr'] + '+' + ('smug' if PT.EXPR.get(talk[0]['expr'], 'open') in ('open', 'laugh', 'shock', 'sick') else 'happy'))] + talk[1:]
+        if pt and sh['chars'] and k not in 'pq': heads = draw_chars(ctx, cast, talk, k, t, ts, sh['first'] and ri > 0, low, PT.BGS[bg][1])
         elif sh['chars'] and k not in 'pq':
             ctx.push_group(); heads = draw_chars(ctx, cast, sh['chars'], k, t, ts, sh['first'] and ri > 0, low); g = ctx.pop_group()
             ctx.save(); ctx.translate(-22, 14); ctx.set_source_rgba(.08, .03, .16, .30); ctx.mask(g); ctx.restore()
             ctx.set_source(g); ctx.paint(); light_chars(ctx, g, mood_of(row, mood))
         else: heads = []
         if not close and not pt: draw_props(ctx, cast, row, tr, True)
-        if pt: [PT.particles(ctx, f_, tr) for f_ in row.get('fx', ())]
+        if pt: [PT.particles(ctx, f_, tr) for f_ in row.get('fx', ()) if f_ not in paint12.BEHIND]
         else: draw_fx(ctx, row, tr + (1.2 if hook and ri == 0 and 'flash' in row.get('fx', ()) else 0)); ctx.restore()
         if pt: PT.vignette(ctx)
         elif ri not in gmaps:
@@ -325,7 +340,7 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
             wob = math.sin(t * 24) * .012; S.sfx(ctx, rd['sfx'], W * (.5 + .12 * flip), 470 if rd['tag'] else 330, 200, rot=-.07 * flip + wob, scale=pop(tr - .05), color=S.SFXC[ri % 6])
         if rd['big'] and not (outro and t > outro[0]): S.bigtext(ctx, rd['big'], 470 if rd['tag'] else 330, scale=pop(tr - .2))
         if rd['bubble'] and heads and tr > .4:
-            who = row.get('bubble_char'); h = next((h for h in heads if h[4] == who), heads[0] if not who else None)
+            who = row.get('bubble_char') or (sh['chars'][0]['id'] if P_ and sh['chars'] else None); h = next((h for h in heads if h[4] == who), heads[0] if not who else None)
             if h: S.bubble(ctx, rd['bubble'], W * .5 + (h[0] - W / 2) * .35, 520 if rd['tag'] or rd['sfx'] else 380, h[0], h[1] + 40, scale=pop(tr - .4))
         if row.get('say') and tr > .5 and k in 'pqw':
             wd, bx, by, tx, ty_ = row['say']; q = 1 if k != 'q' else 0

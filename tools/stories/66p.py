@@ -2,8 +2,8 @@ STYLE = 'painted'
 MOOD = 'playful'
 HOOK_SIZE = 132
 CAST = {'eng': ('badger', {'coat': '#8a6a54', 'coatdk': '#36203c', 'glasses': True, 'scarf': 'suit', 'trim': '#e0a840'}),
- 'kid': ('mouse', {'coat': '#f0b04c', 'coatdk': '#843440', 'scarf': 'sweater', 'trim': '#ffffff'}),
- 'mom': ('retriever', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'sweater', 'trim': '#fff0e8'}),
+ 'kid': ('mouse', {'coat': '#f0b04c', 'coatdk': '#843440', 'scarf': 'knit', 'trim': '#ffffff'}),
+ 'mom': ('retriever', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'knit', 'trim': '#fff0e8'}),
  'rep': ('fox', {'coat': '#3f62b0', 'coatdk': '#141c58', 'scarf': 'suit', 'trim': '#f0b43c'})}
 MAPS = {1: (-121.5, 44.2, 11.0, [('Florence', -124.1, 43.98, 1), ('Portland', -122.68, 45.52, 0), ('Oregon', -120.6, 43.6, 2)], None)}
 ROWS = [

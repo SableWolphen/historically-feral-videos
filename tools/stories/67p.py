@@ -5,7 +5,7 @@ CAST = {'boss': ('wolf', {'coat': '#34487c', 'coatdk': '#10163c', 'glasses': Tru
  'cat': ('cat', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'suit', 'trim': '#d03a44'}),
  'man': ('bear', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit', 'trim': '#e0a840'}),
  'man2': ('badger', {'coat': '#7a86a8', 'coatdk': '#2f2a5e', 'scarf': 'suit', 'trim': '#d03a44'}),
- 'vet': ('otter', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': 'robe', 'trim': '#3f78c0'})}
+ 'vet': ('otter', {'coat': '#e8ecf8', 'coatdk': '#7a80b0', 'scarf': 'lab', 'trim': '#3f78c0'})}
 ROWS = [
     {'bg': 'night', 'chars': ['cat:smug:down'], 'fx': ['motes'], 'shots': 'wcw'},
     {'bg': 'radar', 'chars': ['boss:determined:point'], 'shots': 'wcw'},

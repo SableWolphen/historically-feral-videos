@@ -2,9 +2,9 @@ STYLE = 'painted'
 MOOD = 'playful'
 HOOK_SIZE = 128
 CAST = {'joe': ('fox', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit', 'trim': '#e0a840'}),
- 'kay': ('cat', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'sweater', 'trim': '#fff0e8'}),
- 'kid': ('hamster', {'coat': '#c8343c', 'coatdk': '#54103a', 'scarf': 'sweater', 'trim': '#f0c040'}),
- 'kid2': ('mouse', {'coat': '#f0b04c', 'coatdk': '#843440', 'scarf': 'sweater', 'trim': '#ffffff'}),
+ 'kay': ('cat', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'knit', 'trim': '#fff0e8'}),
+ 'kid': ('hamster', {'coat': '#c8343c', 'coatdk': '#54103a', 'scarf': 'shirt', 'trim': '#f0c040'}),
+ 'kid2': ('mouse', {'coat': '#f0b04c', 'coatdk': '#843440', 'scarf': 'vest', 'trim': '#ffffff'}),
  'lady': ('retriever', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'suit', 'trim': '#fff0d8'}),
  'noa': ('goat', {'coat': '#34487c', 'coatdk': '#10163c', 'glasses': True, 'scarf': 'suit', 'trim': '#d03a44'}),
  'sal': ('badger', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'suit', 'trim': '#d03a44'})}
