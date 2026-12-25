@@ -423,7 +423,7 @@ YouTube setting: not made for kids.
 
 ## Still to add to TikTok
 
-TikTok stops at 50 waiting posts. Add these once 16 or more have gone out (December 30). Central time. Hashtags must be picked from TikTok's list one at a time, or they save as plain text. Captions for the older videos are in `short/captions.md` and `new/captions.md`.
+TikTok stops at 50 waiting posts. Add these once 17 or more have gone out (December 30). Central time. Hashtags must be picked from TikTok's list one at a time, or they save as plain text. Captions for the older videos are in `short/captions.md` and `new/captions.md`.
 
 - Jan 8, 2027, 7 PM: video-05.mp4 (Penguin Major General)
 - Jan 9, 2027, 10 AM: comic 35
