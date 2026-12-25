@@ -123,7 +123,7 @@ _hh = PT.held
 def held(c, what):
     if what in ('candy', 'loaf', 'beak'): n = SPR[what]; c.save(); c.translate(0, -120); k = 270 / n[0]; c.scale(k, k); c.translate(-n[0] / 2, -n[1] / 2); n[2](c); c.restore()
     elif what in ('poison', 'radbottle', 'elixir'): n = SPR[what]; c.save(); c.translate(0, -70); c.scale(.52, .52); c.translate(-n[0] / 2, -n[1] / 2); n[2](c); c.restore()
-    elif what == 'glowbrush': tline(c, [(-6, 90), (6, -60), (20, -210)], 20, INKC); tline(c, [(-6, 90), (6, -60), (20, -210)], 11, '#c8844c'); glow(c, 24, -240, 120, '#7aff9a', .95); shape(c, lock(20, -200, 30, -280, 26, .1), '#b8ffc8', [], 4)
+    elif what == 'glowbrush': c.save(); c.translate(0, -30); c.scale(1.45, 1.45); tline(c, [(-6, 90), (6, -60), (20, -210)], 20, INKC); tline(c, [(-6, 90), (6, -60), (20, -210)], 11, '#c8844c'); glow(c, 24, -240, 120, '#7aff9a', .95); shape(c, lock(20, -200, 30, -280, 26, .1), '#b8ffc8', [], 4); c.restore()
     elif what == 'fork': tline(c, [(0, 110), (2, -40), (0, -170)], 22, INKC); tline(c, [(0, 110), (2, -40), (0, -170)], 12, '#c8d0e0'); [(tline(c, [(0, -170), (x, -210), (x, -320)], 19, INKC), tline(c, [(0, -170), (x, -210), (x, -320)], 9, '#e8ecf8')) for x in (-32, 32)]
     elif what == 'screwdriver': tline(c, [(0, -60), (2, -150), (0, -270)], 20, INKC); tline(c, [(0, -60), (2, -150), (0, -270)], 10, '#d8e0f0'); shape(c, fur([(-28, -70), (28, -70), (34, 60), (0, 80), (-34, 60)]), '#c83c44', [(ell(-20, 10, 14, 60), '#4a0a30', .7, 9)], 6)
     else: _hh(c, what)
