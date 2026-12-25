@@ -12,10 +12,10 @@ ROWS = [
     {'bg': 'street', 'back': ['house'], 'shots': 'pp'},
     {'bg': 'map'},
     {'bg': 'street', 'chars': ['doc:worried:cover', 'lady:gag:cover'], 'fx': ['flood'], 'shots': 'wcx'},
-    {'bg': 'office', 'chars': ['eng:determined:hold:blueprint'], 'shots': 'wcw'},
+    {'bg': 'oldoffice', 'chars': ['eng:determined:hold:blueprint'], 'shots': 'wcw'},
     {'bg': 'street', 'chars': ['wor:determined:fist', 'wor2:determined:fist'], 'back': ['house'], 'shots': 'pwcx'},
     {'bg': 'street', 'chars': ['eng:happy:cheer'], 'back': ['house'], 'shots': 'wcw'},
-    {'bg': 'store', 'chars': ['gue:worried:shrug', 'lady:smug:hold:mug'], 'shots': 'wcx'},
+    {'bg': 'store', 'chars': ['gue:worried:shrug', 'lady:smug:hold:coffee'], 'shots': 'wcx'},
     {'bg': 'street', 'chars': ['wor2:laugh:point'], 'back': ['house'], 'shots': 'wcw'},
     {'bg': 'gold', 'chars': ['eng:laugh:cheer'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

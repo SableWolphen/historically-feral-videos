@@ -16,7 +16,7 @@ ROWS = [
     {'bg': 'jungle', 'chars': ['mic:angry:point', 'ohi:shock:cheer'], 'shots': 'wcx'},
     {'bg': 'night', 'chars': ['jud:worried:cover'], 'shots': 'wcw'},
     {'bg': 'street', 'chars': ['she:shock:cover', 'two:angry:point'], 'shots': 'wcx'},
-    {'bg': 'office', 'chars': ['jac:determined:point', 'mic:angry:down'], 'shots': 'wcx'},
+    {'bg': 'oldoffice', 'chars': ['jac:determined:point', 'mic:angry:down'], 'shots': 'wcx'},
     {'bg': 'woods', 'chars': ['mic:shock:hold:gold', 'min:laugh:cheer'], 'shots': 'wcx'},
     {'bg': 'gold', 'chars': ['ohi:worried:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

@@ -14,7 +14,7 @@ ROWS = [
     {'bg': 'street', 'chars': ['pg:tired:down', 'doc:shock:cover'], 'shots': 'wcx'},
     {'bg': 'home', 'chars': ['doc:worried:down', 'pg:tired:down'], 'shots': 'wcx'},
     {'bg': 'school', 'chars': ['tea:determined:point'], 'shots': 'wcw'},
-    {'bg': 'road', 'chars': ['pg:happy:hold:mug', 'pas:happy:down'], 'shots': 'wcx'},
+    {'bg': 'sunny', 'chars': ['pg:happy:hold:coffee', 'pas:happy:down'], 'shots': 'wcx'},
     {'bg': 'lab', 'chars': ['sci:shock:point'], 'shots': 'wcw'},
     {'bg': 'gold', 'chars': ['pg:happy:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

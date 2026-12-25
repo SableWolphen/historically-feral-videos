@@ -11,7 +11,7 @@
 | Time | On screen | Narrator |
 |---|---|---|
 | 1 | Scene: sunny. SFX: **SPARKLE**. | "In 1917, two girls in England took photos of real fairies. And one of the smartest men in the world believed them." |
-| 2 | Scene: woods. Tag: **COTTINGLEY, ENGLAND**. | "Elsie was sixteen. Her cousin Frances was nine. They kept coming home wet from the creek, and said they were going to see the fairies." |
+| 2 | Scene: sunny. Tag: **COTTINGLEY, ENGLAND**. | "Elsie was sixteen. Her cousin Frances was nine. They kept coming home wet from the creek, and said they were going to see the fairies." |
 | 3 | Scene: sunny. Tag: **CLICK**. | "To prove it, they borrowed a camera. And they came back with a picture of Frances, with fairies dancing in front of her." |
 | 4 | Scene: home. Speech bubble: **"WHAT DID YOU TWO DO?"**. | "Elsie's dad thought it was a prank. But her mom showed the pictures around, and they started to spread." |
 | 5 | Scene: study. Tag: **ARTHUR CONAN DOYLE**. | "Then they got to Arthur Conan Doyle. The man who wrote Sherlock Holmes. And he thought they were real." |

@@ -38,7 +38,7 @@ map1: -121.9,37.9,4.5; San Francisco,-122.42,37.77,1; Sacramento,-121.49,38.58,0
 - street | nor:smug:point | fx=confetti shots=wcw | S: ALL HAIL | In 1859, a man in San Francisco declared himself Emperor of the United States. And the city went along with it.
 - map | . | . | T: SAN FRANCISCO | His name was Joshua Norton. He used to be a successful businessman.
 - harbor | poor:sad:down | shots=wcw | T: BROKE | Then he tried to buy up all the rice in the city. Prices crashed, and he lost everything.
-- office | nor:determined:hold:letter ed:laugh:down | shots=wxcw | B: PRINT THIS. | On September 17, 1859, he walked into a newspaper and handed over a letter saying he was now the emperor. They printed it as a joke. He was serious.
+- oldoffice | nor:determined:hold:letter ed:laugh:down | shots=wxcw | B: PRINT THIS. | On September 17, 1859, he walked into a newspaper and handed over a letter saying he was now the emperor. They printed it as a joke. He was serious.
 - throne | nor:angry:point | fx=papers shots=wcw | T: CONGRESS: ABOLISHED | He got a blue uniform and gold shoulder pieces. He abolished Congress. Then he banned both political parties.
 - store | nor:happy:hold:cash lady:happy:down | shots=wxc | T: HIS OWN MONEY | He even printed his own money, and some restaurants actually took it.
 - street | guard:angry:point nor:shock:shrug cop:determined:down | shots=wcx | T: ARRESTED, 1867 | In 1867, a guard arrested him, to have him locked up as insane. People were furious. The police chief let him go, and after that, officers saluted him in the street.
@@ -56,7 +56,7 @@ map1: 25,-31.5,17; Uitenhage,25.4,-33.77,1; Cape Town,18.42,-33.92,0; South Afri
 - train | wide:tired:down | shots=wcw | T: JAMES WIDE | His boss, James Wide, was a signalman who'd lost both legs below the knee in a railway accident. Work was hard. So in 1881, he bought a baboon.
 - sunny | jack:determined:point wide:happy:down | shots=wxcw | T: BEST FRIENDS | He taught Jack to push his wheelchair to work. Then Jack learned the levers. Different trains needed different signals, and Jack got them right.
 - train | lady:shock:cover jack:grin:cheer | shots=wxc | S: UM... | Then somebody noticed that a baboon was changing the signals, and reported it.
-- office | boss:angry:point jack:smug:down | shots=wcx | T: TIME FOR A TEST | The railway sent people to investigate. They checked if Jack could really do it. And he passed.
+- oldoffice | boss:angry:point jack:smug:down | shots=wcx | T: TIME FOR A TEST | The railway sent people to investigate. They checked if Jack could really do it. And he passed.
 - train | jack:happy:hold:mug wide:laugh:hold:mug | back=loco shots=wcx | T: 20 CENTS A DAY | So they hired him. Twenty cents a day, plus half a bottle of beer every week.
 - sunset | jack:neutral:down | shots=wcw | T: 9 YEARS | He worked for nine years, until he died in 1890. It's widely reported that he never made a single mistake.
 - gold | jack:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you ride his train? | So one of the most reliable railway workers ever may have been a baboon.
@@ -135,7 +135,7 @@ map1: 106,18,18; Hanoi,105.85,21.03,1; Vietnam,107.2,14.4,2
 - village | gov:happy:hold:coin hun:happy:cheer | shots=wxcw | T: 1 CENT PER TAIL | It wasn't enough. So they offered everybody one cent for every rat. You didn't have to bring in the whole rat. Just the tail.
 - night | ins:shock:point rat:smug:shrug | shots=wcx | B: WHERE'S HIS TAIL? | Tails came pouring in. Then people started seeing live rats running around with no tails.
 - night | hun:smug:hold:scissors rat2:worried:down | shots=wcxw | S: SNIP | Hunters were cutting off the tail and letting the rat go. Because a live rat makes more rats. And more rats means more money.
-- woods | ins:shock:cover hun2:grin:shrug rat:happy:cheer | shots=wcxw | T: RAT FARMS | Then inspectors found farms outside the city, where people were raising rats just for the tails.
+- jungle | ins:shock:cover hun2:grin:shrug rat:happy:cheer | shots=wcxw | T: RAT FARMS | Then inspectors found farms outside the city, where people were raising rats just for the tails.
 - gold | rat:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Genius or terrible? | So the city cancelled the whole thing. The rats stayed.
 
 ### 75 vanishing-lake | They Drilled One Hole and the Lake Disappeared 🌀 | One hole drained a lake | adventure | 140

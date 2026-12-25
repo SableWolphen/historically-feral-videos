@@ -12,9 +12,9 @@ ROWS = [
     {'bg': 'throne', 'chars': ['kem:determined:point', 'emp:shock:down'], 'shots': 'wcx'},
     {'bg': 'throne', 'chars': ['rob:neutral:down'], 'fx': ['turk'], 'shots': 'wcw'},
     {'bg': 'throne', 'back': ['gears'], 'shots': 'p'},
-    {'bg': 'throne', 'chars': ['ben:shock:down', 'rob:smug:down'], 'shots': 'wcx'},
+    {'bg': 'hall', 'chars': ['ben:shock:down', 'rob:smug:down'], 'shots': 'wcx'},
     {'bg': 'curtain', 'chars': ['nap:angry:fist'], 'shots': 'wcw'},
     {'bg': 'curtain', 'chars': ['kem:worried:cover'], 'shots': 'wcw'},
-    {'bg': 'cabin', 'chars': ['hid:grin:cover'], 'fx': ['motes'], 'shots': 'wcw'},
+    {'bg': 'logs', 'chars': ['hid:grin:cover'], 'fx': ['motes'], 'shots': 'wcw'},
     {'bg': 'gold', 'chars': ['hid:smug:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

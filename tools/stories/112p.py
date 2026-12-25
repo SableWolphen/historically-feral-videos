@@ -14,7 +14,7 @@ ROWS = [
     {'bg': 'street', 'chars': ['lady:shock:cover', 'man:shock:point'], 'shots': 'wcx'},
     {'bg': 'niagara', 'back': ['ropewalk'], 'shots': 'pp'},
     {'bg': 'kitchen', 'chars': ['che:happy:hold:sandwich'], 'shots': 'wcw'},
-    {'bg': 'office', 'chars': ['blo:smug:point', 'col:shock:cover'], 'shots': 'wcx'},
+    {'bg': 'oldoffice', 'chars': ['blo:smug:point', 'col:shock:cover'], 'shots': 'wcx'},
     {'bg': 'niagara', 'back': ['ropecarry'], 'shots': 'ppp'},
     {'bg': 'gold', 'chars': ['blo:laugh:cheer'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

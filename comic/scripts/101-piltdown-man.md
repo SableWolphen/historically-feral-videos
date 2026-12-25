@@ -10,7 +10,7 @@
 
 | Time | On screen | Narrator |
 |---|---|---|
-| 1 | Scene: museum. SFX: **DUN DUN DUN**. | "In 1912, a man in England dug up the missing link between apes and humans. It was completely fake." |
+| 1 | Scene: hall. SFX: **DUN DUN DUN**. | "In 1912, a man in England dug up the missing link between apes and humans. It was completely fake." |
 | 2 | Scene: sunny. Tag: **PILTDOWN, ENGLAND**. | "His name was Charles Dawson. He wasn't a professional. He just really wanted to be famous for finding something." |
 | 3 | Scene: study. Tag: **PART HUMAN, PART APE**. | "He showed an expert a skull with a human head, and a jaw like an ape's. Exactly what everybody was hoping to find." |
 | 4 | Scene: curtain. Tag: **THE FIRST ENGLISHMAN!**. | "British scientists were thrilled. The oldest human ever, and he was English." |

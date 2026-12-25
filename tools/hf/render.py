@@ -8,7 +8,7 @@ import numpy as np
 import cairo
 import soundfile as sf
 from PIL import Image, ImageFilter
-import paint, paint2, paint3, paint4, paint5, paint6, paint7, paint8, paint9, draw as D, rig as R, scene as S, maps as MP, animals as A, paint as PT, voice as V, music as M
+import paint, paint2, paint3, paint4, paint5, paint6, paint7, paint8, paint9, paint10, draw as D, rig as R, scene as S, maps as MP, animals as A, paint as PT, voice as V, music as M
 
 W, H, FPS = S.W, S.H, 30
 HOOK_T = 3.4   # seconds the opening headline stays up

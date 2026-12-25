@@ -10,7 +10,7 @@ CAST = {'ann': ('rabbit', {'coat': '#3f8a64', 'coatdk': '#123040', 'glasses': Tr
  'vik': ('bear', {'coat': '#8a6a54', 'coatdk': '#36203c', 'hat': 'viking', 'scarf': 'robe', 'trim': '#e0a840'})}
 MAPS = {2: (-58.0, 51.0, 24.0, [("L'Anse aux Meadows", -55.53, 51.6, 1), ('Newfoundland', -56.4, 48.6, 2), ('Canada', -64.5, 53.2, 2)], None)}
 ROWS = [
-    {'bg': 'sea', 'chars': ['vik:happy:point', 'lei:happy:cheer'], 'back': ['ship'], 'shots': 'wcx'},
+    {'bg': 'sea', 'chars': ['vik:happy:point', 'lei:happy:cheer'], 'back': ['longship'], 'shots': 'wcx'},
     {'bg': 'study', 'chars': ['ann:happy:hold:scroll'], 'shots': 'wcw'},
     {'bg': 'map'},
     {'bg': 'beach', 'chars': ['fis:happy:point', 'hel:shock:down'], 'shots': 'wcx'},

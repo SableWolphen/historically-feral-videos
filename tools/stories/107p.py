@@ -10,7 +10,7 @@ MAPS = {1: (97.0, 58.0, 60.0, [('Tunguska', 101.9, 60.89, 1), ('Moscow', 37.6, 5
 ROWS = [
     {'bg': 'sunset', 'back': ['meteor'], 'shots': 'pp'},
     {'bg': 'map'},
-    {'bg': 'cabin', 'chars': ['wit:shock:cover'], 'shots': 'wcw'},
+    {'bg': 'logs', 'chars': ['wit:shock:cover'], 'shots': 'wcw'},
     {'bg': 'night', 'chars': ['sco:shock:hold:newspaper'], 'shots': 'wcw'},
     {'bg': 'office', 'chars': ['kul:determined:hold:blueprint'], 'shots': 'wcw'},
     {'bg': 'sunset', 'chars': ['kul:shock:down', 'kul2:shock:cover'], 'back': ['fallentrees'], 'shots': 'pwcx'},

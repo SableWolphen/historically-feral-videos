@@ -11,8 +11,8 @@
 | Time | On screen | Narrator |
 |---|---|---|
 | 1 | Scene: harbor. SFX: **ALL ABOARD**. | "In 1889, a reporter set out to go around the world faster than anybody ever had. By herself." |
-| 2 | Scene: office. Tag: **NELLIE BLY**. | "Her name was Nellie Bly. There was a hit book called Around the World in Eighty Days. She told her newspaper she could beat it." |
-| 3 | Scene: office. Speech bubble: **"SEND A MAN."**. | "At first her boss said no. He said she'd need a man to protect her, and too many suitcases. She said, go ahead, and I'll beat him." |
+| 2 | Scene: oldoffice. Tag: **NELLIE BLY**. | "Her name was Nellie Bly. There was a hit book called Around the World in Eighty Days. She told her newspaper she could beat it." |
+| 3 | Scene: oldoffice. Speech bubble: **"SEND A MAN."**. | "At first her boss said no. He said she'd need a man to protect her, and too many suitcases. She said, go ahead, and I'll beat him." |
 | 4 | Scene: harbor. Tag: **ONE SMALL BAG**. | "So on November fourteenth she left New Jersey, with one dress, one coat, and one small bag." |
 | 5 | Scene: study. Tag: **SHE MET JULES VERNE**. | "In France, she stopped to meet the man who wrote the book." |
 | 6 | Scene: map. Tag: **SHIPS, TRAINS, AND A RICKSHAW**. | "Then Italy, Egypt, Sri Lanka, Singapore. She bought a monkey in Singapore." |

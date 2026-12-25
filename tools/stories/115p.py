@@ -16,7 +16,7 @@ ROWS = [
     {'bg': 'harbor', 'chars': ['sai:smug:point', 'car:determined:cheer'], 'shots': 'wcx'},
     {'bg': 'storm', 'chars': ['car:shock:cheer'], 'fx': ['rain'], 'back': ['ship'], 'shots': 'wcw'},
     {'bg': 'throne', 'chars': ['car:smug:hold:saber', 'lady:happy:cheer', 'doc:happy:down'], 'shots': 'wcxw'},
-    {'bg': 'office', 'chars': ['nea:shock:hold:newspaper'], 'shots': 'wcw'},
+    {'bg': 'oldoffice', 'chars': ['nea:shock:hold:newspaper'], 'shots': 'wcw'},
     {'bg': 'village', 'chars': ['mar:worried:shrug'], 'shots': 'wcw'},
     {'bg': 'gold', 'chars': ['mar:laugh:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

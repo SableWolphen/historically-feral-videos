@@ -13,7 +13,7 @@ ROWS = [
     {'bg': 'throne', 'chars': ['kin:determined:point', 'bui:worried:hold:blueprint'], 'shots': 'wcx'},
     {'bg': 'harbor', 'chars': ['bui:worried:shrug'], 'back': ['ship'], 'shots': 'pwc'},
     {'bg': 'harbor', 'chars': ['sai:shock:cheer', 'sai2:shock:cheer'], 'shots': 'wcx'},
-    {'bg': 'office', 'chars': ['adm:worried:cover'], 'shots': 'wcw'},
+    {'bg': 'oldoffice', 'chars': ['adm:worried:cover'], 'shots': 'wcw'},
     {'bg': 'harbor', 'chars': ['lady:happy:cheer', 'sai:happy:cheer'], 'back': ['ship'], 'fx': ['confetti'], 'shots': 'pwx'},
     {'bg': 'harbor', 'back': ['shipsink'], 'shots': 'p'},
     {'bg': 'court', 'chars': ['jud:angry:point', 'bui:worried:shrug', 'adm:worried:shrug'], 'shots': 'wcx'},

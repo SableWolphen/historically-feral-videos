@@ -12,7 +12,7 @@ ROWS = [
     {'bg': 'sea', 'chars': ['gio:smug:point'], 'back': ['platform'], 'shots': 'pwc'},
     {'bg': 'map'},
     {'bg': 'sea', 'chars': ['wai:happy:hold:wine', 'tou:laugh:hold:glass'], 'back': ['platform'], 'shots': 'wcx'},
-    {'bg': 'sea', 'chars': ['gio:laugh:hold:flag'], 'back': ['platform'], 'fx': ['confetti'], 'shots': 'wcw'},
+    {'bg': 'sea', 'chars': ['gio:laugh:hold:flagrose'], 'back': ['platform'], 'fx': ['confetti'], 'shots': 'wcw'},
     {'bg': 'office', 'chars': ['gov:angry:point'], 'fx': ['papers'], 'shots': 'wcw'},
     {'bg': 'sea', 'chars': ['pol:angry:point', 'gio:shock:shrug'], 'back': ['platform'], 'shots': 'wcx'},
     {'bg': 'sea', 'back': ['platformboom'], 'shots': 'pp'},

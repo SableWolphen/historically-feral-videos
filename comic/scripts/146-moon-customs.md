@@ -12,7 +12,7 @@
 |---|---|---|
 | 1 | Scene: moon. SFX: **ONE SMALL STEP...**. | "They were the first people on the moon. And when they got home, there was paperwork." |
 | 2 | Scene: office. Speech bubble: **"ANYTHING TO DECLARE?"**. | "It's a customs form. The same kind of thing you sign when you fly in from another country." |
-| 3 | Scene: office. Tag: **SIGNED BY ALL THREE**. | "It's signed by Neil Armstrong, Buzz Aldrin, and Michael Collins. July twenty fourth, 1969." |
+| 3 | Scene: office. Tag: **SIGNED BY ALL THREE**. | "It has three signatures on it. Neil Armstrong, Buzz Aldrin, and Michael Collins. July twenty fourth, 1969." |
 | 4 | Scene: moon. Tag: **FLIGHT ROUTE**. | "Where did your flight start? Cape Kennedy, Florida. Any stops? The moon." |
 | 5 | Scene: lab. Tag: **CARGO**. | "And what are you bringing with you? Moon rock and moon dust samples." |
 | 6 | Scene: map. Tag: **ARRIVING IN HONOLULU**. | "The form says they arrived in Hawaii. They had really splashed down in the middle of the Pacific Ocean." |

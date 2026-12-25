@@ -9,12 +9,12 @@ CAST = {'cha': ('poodle', {'coat': '#c8343c', 'coatdk': '#54103a', 'hat': 'crown
  'own': ('bear', {'coat': '#d0a878', 'coatdk': '#6a3c50', 'scarf': 'sweater', 'trim': '#8a4a3c'})}
 ROWS = [
     {'bg': 'throne', 'chars': ['cha:angry:point'], 'fx': ['papers'], 'shots': 'wcw'},
-    {'bg': 'store', 'chars': ['own:happy:hold:mug', 'cus:happy:hold:mug'], 'shots': 'wcx'},
-    {'bg': 'store', 'chars': ['cus:determined:point', 'cus2:laugh:hold:mug', 'cus3:shock:hold:newspaper'], 'fx': ['papers'], 'shots': 'wcxw'},
+    {'bg': 'logs', 'chars': ['own:happy:hold:coffee', 'cus:happy:hold:coffee'], 'shots': 'wcx'},
+    {'bg': 'logs', 'chars': ['cus:determined:point', 'cus2:laugh:hold:coffee', 'cus3:shock:hold:newspaper'], 'fx': ['papers'], 'shots': 'wcxw'},
     {'bg': 'throne', 'chars': ['cha:worried:cover'], 'shots': 'wcw'},
-    {'bg': 'office', 'chars': ['cha:determined:hold:quill'], 'shots': 'wcw'},
+    {'bg': 'oldoffice', 'chars': ['cha:determined:hold:quill'], 'shots': 'wcw'},
     {'bg': 'street', 'chars': ['cus:angry:fist', 'cus2:angry:fist', 'own:shock:cover'], 'shots': 'wcx'},
-    {'bg': 'throne', 'chars': ['min:worried:hold:mug', 'cha:angry:down'], 'shots': 'wcx'},
-    {'bg': 'store', 'chars': ['cus3:laugh:cheer', 'own:laugh:cheer'], 'fx': ['confetti'], 'shots': 'wcx'},
-    {'bg': 'gold', 'chars': ['cus:laugh:hold:mug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
+    {'bg': 'throne', 'chars': ['min:worried:hold:coffee', 'cha:angry:down'], 'shots': 'wcx'},
+    {'bg': 'logs', 'chars': ['cus3:laugh:cheer', 'own:laugh:cheer'], 'fx': ['confetti'], 'shots': 'wcx'},
+    {'bg': 'gold', 'chars': ['cus:laugh:hold:coffee'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

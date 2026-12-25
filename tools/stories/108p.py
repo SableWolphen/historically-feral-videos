@@ -13,7 +13,7 @@ ROWS = [
     {'bg': 'map'},
     {'bg': 'village', 'chars': ['bel:smug:shrug', 'dut:worried:shrug'], 'shots': 'wcx'},
     {'bg': 'throne', 'chars': ['lor:determined:hold:scroll', 'duk:smug:hold:scroll'], 'fx': ['papers'], 'shots': 'wcxw'},
-    {'bg': 'office', 'chars': ['off:tired:cover'], 'fx': ['papers'], 'shots': 'wcw'},
+    {'bg': 'oldoffice', 'chars': ['off:tired:cover'], 'fx': ['papers'], 'shots': 'wcw'},
     {'bg': 'street', 'chars': ['dut:happy:point'], 'shots': 'wcw'},
     {'bg': 'sunny', 'chars': ['lady:laugh:point'], 'back': ['halfhouse'], 'shots': 'pwc'},
     {'bg': 'village', 'chars': ['bel:laugh:hold:mug', 'dut:laugh:hold:mug'], 'fx': ['confetti'], 'shots': 'wcx'},

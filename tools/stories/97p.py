@@ -15,6 +15,6 @@ ROWS = [
     {'bg': 'court', 'chars': ['jud:worried:shrug', 'mic:smug:down'], 'shots': 'wcx'},
     {'bg': 'sea', 'chars': ['ach:smug:point'], 'back': ['fort'], 'shots': 'wcw'},
     {'bg': 'storm', 'chars': ['mic:determined:fist', 'ach:shock:cheer'], 'back': ['fort'], 'shots': 'wcx'},
-    {'bg': 'sea', 'chars': ['dip:worried:down', 'roy:smug:hold:flag'], 'back': ['fort'], 'shots': 'wcx'},
+    {'bg': 'sea', 'chars': ['dip:worried:down', 'roy:smug:hold:flagsea'], 'back': ['fort'], 'shots': 'wcx'},
     {'bg': 'gold', 'chars': ['mic:smug:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

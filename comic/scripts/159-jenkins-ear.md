@@ -16,6 +16,6 @@
 | 4 | Scene: sea. Speech bubble: **"TELL YOUR KING HE'S NEXT."**. | "The story goes that he told Jenkins, take that to your king, and tell him I'd do the same to him." |
 | 5 | Scene: harbor. Tag: **AND THEN... NOTHING**. | "He went home and complained. And nobody really cared." |
 | 6 | Scene: court. Tag: **7 YEARS LATER**. | "Then in 1738, some politicians wanted a war with Spain. And they remembered him. The famous story is that he stood up in Parliament, and showed them his ear, in a jar." |
-| 7 | Scene: study. Tag: **DID HE REALLY?**. | "There's no solid proof he brought the jar. But it worked. The war started in 1739." |
+| 7 | Scene: study. Tag: **DID HE REALLY?**. | "There's no evidence that he ever brought in a jar. But the story worked. The war started in 1739." |
 | 8 | Scene: storm. Tag: **NOBODY WON**. | "It dragged on for years, and thousands of people died, mostly from disease. When it was over, almost nothing had changed." |
 | 9 | Scene: gold. On screen: **Best war name ever?**. | "George Washington's brother fought in it. He named his house after his admiral, Vernon. That's Mount Vernon." |

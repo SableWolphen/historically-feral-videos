@@ -12,7 +12,7 @@ ROWS = [
     {'bg': 'train', 'chars': ['wide:tired:down'], 'shots': 'wcw'},
     {'bg': 'sunny', 'chars': ['jack:determined:point', 'wide:happy:down'], 'shots': 'wxcw'},
     {'bg': 'train', 'chars': ['lady:shock:cover', 'jack:grin:cheer'], 'shots': 'wxc'},
-    {'bg': 'office', 'chars': ['boss:angry:point', 'jack:smug:down'], 'shots': 'wcx'},
+    {'bg': 'oldoffice', 'chars': ['boss:angry:point', 'jack:smug:down'], 'shots': 'wcx'},
     {'bg': 'train', 'chars': ['jack:happy:hold:mug', 'wide:laugh:hold:mug'], 'back': ['loco'], 'shots': 'wcx'},
     {'bg': 'sunset', 'chars': ['jack:neutral:down'], 'shots': 'wcw'},
     {'bg': 'gold', 'chars': ['jack:laugh:cheer'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},

@@ -13,9 +13,9 @@ ROWS = [
     {'bg': 'map'},
     {'bg': 'alps', 'chars': ['cop:worried:down', 'hik:worried:down'], 'shots': 'wcx'},
     {'bg': 'lab', 'chars': ['sci:shock:point'], 'shots': 'wcw'},
-    {'bg': 'cabin', 'chars': ['otz:neutral:down'], 'fx': ['embers'], 'shots': 'wcw'},
+    {'bg': 'cavern', 'chars': ['otz:neutral:down'], 'fx': ['embers'], 'shots': 'wcw'},
     {'bg': 'alps', 'chars': ['cop:determined:point', 'off:determined:point'], 'shots': 'wcx'},
     {'bg': 'lab', 'chars': ['sci:shock:hold:scroll'], 'shots': 'wcw'},
-    {'bg': 'cabin', 'chars': ['otz:worried:down'], 'fx': ['embers'], 'shots': 'wcw'},
+    {'bg': 'cavern', 'chars': ['otz:worried:down'], 'fx': ['embers'], 'shots': 'wcw'},
     {'bg': 'gold', 'chars': ['sci:worried:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

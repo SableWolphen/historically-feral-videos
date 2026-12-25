@@ -7,7 +7,7 @@ cast: man=badger.suit.brown wife=rabbit.suit.pink pope=lion.robe.white king=boar
 - study | clerk:determined:hold:scroll | fx=papers shots=wcw | T: THE OLD CALENDAR WAS WRONG | They didn't sleep for eleven days. Those days just never happened. The old calendar, from Roman times, was a tiny bit too long.
 - temple | pope:worried:hold:scroll | shots=wcw | T: IT ADDED UP | Only a few minutes a year. But after centuries, the seasons were sliding out of place, and so was Easter.
 - throne | pope:determined:point | shots=wcw | T: 1582 | So in 1582, Pope Gregory made a better calendar. A lot of Catholic countries switched fast.
-- office | king:angry:shrug | shots=wcw | B: NOT FROM THE POPE. | Britain was Protestant, and didn't want a calendar from the pope. So they stuck with the wrong date for a hundred and seventy years.
+- oldoffice | king:angry:shrug | shots=wcw | B: NOT FROM THE POPE. | Britain was Protestant, and didn't want a calendar from the pope. So they stuck with the wrong date for a hundred and seventy years.
 - village | clerk:tired:hold:letter man:worried:down | shots=wcx | T: 11 DAYS OFF | By then they were eleven days behind their neighbors. Finally they gave in, and deleted eleven days. The American colonies did it too.
 - street | man:angry:fist wife:angry:fist | fx=papers shots=wcx | T: GIVE US OUR 11 DAYS! | You may have heard that people rioted, yelling, give us our eleven days.
 - study | pain:smug:hold:brush | shots=wcw | T: PROBABLY A MYTH | That's probably a myth. Nobody has found any record of a riot. It mostly comes from a painting that was making fun of an election.
@@ -35,10 +35,10 @@ src: Wikipedia, "Voynich manuscript"; Yale Beinecke Library
 cast: voy=fox.suit.brown.glasses mon=goat.robe.brown alc=weasel.robe.purple.glasses cod=badger.mil.olive.glasses cod2=cat.suit.navy sci=otter.robe.white
 - study | . | back=book fx=motes shots=pp | S: HUH? | There's a book from the fourteen hundreds that nobody has ever been able to read. Nobody.
 - study | voy:shock:hold:letter | back=book shots=pwc | T: 1912 | In 1912, a rare book dealer named Wilfrid Voynich bought it in Italy. He couldn't read a word.
-- cabin | mon:worried:shrug | back=book shots=pwc | T: AN UNKNOWN ALPHABET | It has about two hundred and forty pages, full of neat handwriting, in an alphabet that doesn't show up anywhere else.
+- logs | mon:worried:shrug | back=book shots=pwc | T: AN UNKNOWN ALPHABET | It has about two hundred and forty pages, full of neat handwriting, in an alphabet that doesn't show up anywhere else.
 - sunny | voy:worried:hold:flower | shots=wcw | T: PLANTS THAT DON'T EXIST | And it gets weirder. It's full of drawings of plants that nobody can identify. Plus star charts, and what might be recipes.
 - lab | alc:angry:hold:scroll | fx=papers shots=wcw | T: STUCK SINCE THE 1600s | An alchemist in Prague owned it in the sixteen hundreds. He was so stuck that he mailed samples to an expert in Rome.
-- radar | cod:tired:cover cod2:angry:hold:paper | shots=wcxw | T: TOP CODEBREAKERS | Later, some of the best codebreakers alive tried it, including people who cracked wartime codes. All of them gave up.
+- scope | cod:tired:cover cod2:angry:hold:paper | shots=wcxw | T: TOP CODEBREAKERS | Later, some of the best codebreakers alive tried it, including people who cracked wartime codes. All of them gave up.
 - lab | sci:determined:point | back=book shots=wcw | T: TESTED IN 2009 | In 2009, scientists tested the pages. The skin they're made from dates to between 1404 and 1438. So it really is that old.
 - office | cod2:smug:shrug voy:shock:down | shots=wcx | B: MAYBE IT'S NONSENSE? | So is it a code, a lost language, or a six hundred year old prank? Some researchers have shown that people can make up gibberish that looks a lot like it.
 - gold | voy:worried:hold:letter | fx=motes shots=wcw lower=150 | Q: Real language or prank? | It's at Yale now, and the whole thing is online. So you could be the one who cracks it.
@@ -49,10 +49,10 @@ tags: #historytok #ancientgreece #mystery #science #furrytok
 src: Wikipedia, "Antikythera mechanism"; National Archaeological Museum, Athens
 cast: div=otter.sweater.blue cap=bear.mil.navy.officer sta=goat.suit.brown.glasses sci=husky.robe.white.glasses gre=lion.robe.white
 map1: 23.2,37.2,9; Antikythera,23.3,35.86,1; Athens,23.73,37.98,0; Greece,21.9,39.3,2
-- deep | div:shock:point | back=shipdeep fx=motes shots=pwc | S: BLUB | In 1901, divers found a computer from ancient Greece. It was sitting in a shipwreck.
+- deep | div:shock:point | back=galleydeep fx=motes shots=pwc | S: BLUB | In 1901, divers found a computer from ancient Greece. It was sitting in a shipwreck.
 - map | . | . | T: ANTIKYTHERA, GREECE | The wreck was about a hundred and fifty feet down, off a little Greek island.
 - harbor | cap:happy:hold:gold div:happy:cheer | shots=wcx | T: STATUES, COINS... AND A LUMP | They brought up statues, jewelry, and a crusty green lump of metal. Nobody paid much attention to the lump.
-- museum | sta:shock:point | shots=wcw | B: IS THAT A GEAR? | Then, in 1902, somebody at the museum looked closer. There was a gear wheel stuck in it. That shouldn't be possible. It was about two thousand years old.
+- hall | sta:shock:point | shots=wcw | B: IS THAT A GEAR? | Then, in 1902, somebody at the museum looked closer. There was a gear wheel stuck in it. That shouldn't be possible. It was about two thousand years old.
 - lab | . | back=gears shots=pp | S: TICK TICK TICK | Later, scans showed what was inside. At least thirty bronze gears, all working together. You turned a handle, and the dials moved.
 - night | gre:happy:point | shots=wcw | T: IT KNEW THE SKY | It showed where the sun and moon would be. It predicted eclipses. And it tracked the years for the Olympic Games.
 - lab | sci:shock:cheer | back=gears shots=wcw | T: SIZE OF A SHOEBOX | And it all fit in a wooden box about the size of a shoebox.
@@ -70,7 +70,7 @@ map1: -83,40.6,6; Big Ear,-83.05,40.25,1; Cleveland,-81.69,41.5,0; Ohio,-83.2,39
 - control | . | fx=static shots=p | T: 72 SECONDS | That night, it heard something. A strong signal, lasting the whole seventy two seconds that the telescope could see that part of the sky.
 - home | ehm:tired:hold:paper | fx=papers shots=wcw | T: DAYS LATER | Nobody noticed right away. A few days later, a volunteer named Jerry Ehman was at home, going through pages and pages of printed numbers.
 - home | ehm:shock:hold:pen | shots=wcw | B: WOW! | Then he saw it. He grabbed a red pen, circled it, and wrote one word next to it. Wow.
-- radar | sci:determined:point sci2:worried:down | shots=wcx | T: WHY IT'S WEIRD | It was on the exact kind of radio frequency that scientists had said aliens might use to say hello.
+- scope | sci:determined:point sci2:worried:down | shots=wcx | T: WHY IT'S WEIRD | It was on the exact kind of radio frequency that scientists had said aliens might use to say hello.
 - night | sci:tired:cover sci2:sad:down | shots=wcx | T: SILENCE | So they checked again. And again. And again, for decades. It never came back.
 - lab | sci2:worried:hold:scroll | shots=wcw | T: THE BEST GUESS | Some people blamed space junk, or comets. In 2024, researchers suggested it was a cloud of cold hydrogen that suddenly lit up. That's not proven either.
 - orbit | ali:smug:shrug | fx=motes shots=wcw lower=150 | Q: Aliens or not? | So either it was something natural and very rare, or somebody called, and we missed it.
@@ -85,7 +85,7 @@ map1: 12.8,43.9,6; Rose Island,12.62,44.18,1; Rimini,12.57,44.06,0; Italy,12.3,4
 - sea | gio:smug:point | back=platform shots=pwc | T: GIORGIO ROSA, ENGINEER | Giorgio Rosa built a platform on steel legs, about seven miles off the coast. That was just outside of Italian waters.
 - map | . | . | T: ROSE ISLAND | It was only about as big as a basketball court.
 - sea | wai:happy:hold:wine tou:laugh:hold:glass | back=platform shots=wcx | T: OPEN FOR BUSINESS | But it had a restaurant, a bar, a souvenir shop, and a post office with its own stamps.
-- sea | gio:laugh:hold:flag | back=platform fx=confetti shots=wcw | T: MAY 1, 1968 | On May first, 1968, he declared independence, and made himself president. The official language was Esperanto.
+- sea | gio:laugh:hold:flagrose | back=platform fx=confetti shots=wcw | T: MAY 1, 1968 | On May first, 1968, he declared independence, and made himself president. The official language was Esperanto.
 - office | gov:angry:point | fx=papers shots=wcw | B: HE'S NOT PAYING TAXES! | Italy was not amused. They thought it was all a trick to make money off tourists without paying taxes.
 - sea | pol:angry:point gio:shock:shrug | back=platform shots=wcx | T: LESS THAN 2 MONTHS | Less than two months later, the police showed up and took over the whole country. It took about four of them.
 - sea | . | back=platformboom shots=pp | S: BOOM | Then the navy packed it with explosives. Boom. And it was still standing. A storm finally knocked it over, two weeks later.
@@ -104,7 +104,7 @@ map1: 1.2,51.9,4; Sealand,1.48,51.9,1; London,-.12,51.5,0; England,.3,52.4,2
 - court | jud:worried:shrug mic:smug:down | shots=wcx | B: IT'S NOT OUR WATER. | They took him to court. But the judge said the fort was outside British waters, so there was nothing they could do. Roy called that a win.
 - sea | ach:smug:point | back=fort shots=wcw | T: 1978: THE INVASION | Then, in 1978, a German businessman sent hired men to take over while Roy was away. They took Michael hostage.
 - storm | mic:determined:fist ach:shock:cheer | back=fort shots=wcx | T: HE TOOK IT BACK | Michael got free, took the fort back, and locked up the businessman for treason.
-- sea | dip:worried:down roy:smug:hold:flag | back=fort shots=wcx | T: GERMANY SENT SOMEBODY | A German diplomat actually had to come and ask for him back. Roy said that made Sealand official.
+- sea | dip:worried:down roy:smug:hold:flagsea | back=fort shots=wcx | T: GERMANY SENT SOMEBODY | A German diplomat actually had to come and ask for him back. Roy said that made Sealand official.
 - gold | mic:smug:shrug | fx=motes shots=wcw lower=150 | Q: Would you live there? | No country officially agrees. But the family still calls itself royal. And the population is usually about one.
 
 ### 98 carrot-myth | Carrots Don't Help You See in the Dark 🥕 | The carrot lie | playful | 150
@@ -113,11 +113,11 @@ tags: #historytok #ww2history #didyouknow #mythbusting #furrytok
 src: Smithsonian Magazine, "A WWII Propaganda Campaign Popularized the Myth That Carrots Help You See in the Dark"
 cast: pil=cat.mil.navy.officer kid=rabbit.sweater.yellow mom=hare.suit.pink gov=badger.suit.black.glasses rad=otter.mil.blue.headset ger=wolf.mil.grey.officer
 - night | pil:smug:point | fx=carrots shots=wcw | S: CRUNCH | You know how carrots help you see in the dark? That was World War Two propaganda.
-- night | . | back=plane fx=embers shots=p | T: LONDON, 1940 | It's 1940. German planes are bombing Britain at night, and the cities are blacked out.
-- night | pil:determined:point | back=plane shots=wcw | T: CAT'S EYES | And yet British pilots keep finding them. One pilot, John Cunningham, was so good at it that they called him Cat's Eyes.
+- night | . | back=bombers fx=embers shots=p | T: LONDON, 1940 | It's 1940. German planes are bombing Britain at night, and the cities are blacked out.
+- night | pil:determined:point | back=bombers shots=wcw | T: CAT'S EYES | And yet British pilots keep finding them. One pilot, John Cunningham, was so good at it that they called him Cat's Eyes.
 - curtain | gov:smug:hold:scroll | shots=wcw | B: IT'S THE CARROTS. | So how was he doing it? The government had an answer. He eats a lot of carrots.
-- radar | rad:grin:cover | shots=wcw | T: TOP SECRET: RADAR | The real answer was a secret. They had put radar inside their planes.
-- store | gov:happy:point mom:worried:hold:mug | fx=carrots shots=wcx | T: ONE SMALL PROBLEM | There was another reason to push carrots. A lot of food was rationed, but Britain could grow plenty of those.
+- scope | rad:grin:cover | shots=wcw | T: TOP SECRET: RADAR | The real answer was a secret. They had put radar inside their planes.
+- store | gov:happy:point mom:worried:hold:coffee | fx=carrots shots=wcx | T: ONE SMALL PROBLEM | There was another reason to push carrots. A lot of food was rationed, but Britain could grow plenty of those.
 - school | kid:happy:cheer | fx=carrots shots=wcw | T: DOCTOR CARROT | They even had a cartoon character named Doctor Carrot. Families ate them hoping to see better in the blackouts.
 - study | ger:angry:shrug | shots=wcw | T: DID IT FOOL GERMANY? | People say this tricked the Germans. There's no real proof of that. They probably already suspected radar.
 - gold | mom:laugh:shrug | fx=motes shots=wcw lower=150 | Q: Who told you this one? | Carrots do have vitamin A, and your eyes need that. But if you already get enough, more carrots won't help. It fooled everybody's parents, though.
@@ -143,8 +143,8 @@ tags: #historytok #weirdhistory #fairies #sherlockholmes #furrytok
 src: Wikipedia, "Cottingley Fairies"
 cast: els=fox.suit.green fra=mouse.sweater.pink dad=badger.suit.brown con=walrus.suit.navy.glasses exp=greyhound.suit.black.glasses
 - sunny | fra:happy:cheer els:smug:point | back=fairies shots=wcx | S: SPARKLE | In 1917, two girls in England took photos of real fairies. And one of the smartest men in the world believed them.
-- woods | dad:angry:shrug fra:worried:down | shots=wcx | T: COTTINGLEY, ENGLAND | Elsie was sixteen. Her cousin Frances was nine. They kept coming home wet from the creek, and said they were going to see the fairies.
-- sunny | els:smug:hold:phone fra:grin:cover | back=fairies shots=wcxw | T: CLICK | To prove it, they borrowed a camera. And they came back with a picture of Frances, with fairies dancing in front of her.
+- sunny | dad:angry:shrug fra:worried:down | shots=wcx | T: COTTINGLEY, ENGLAND | Elsie was sixteen. Her cousin Frances was nine. They kept coming home wet from the creek, and said they were going to see the fairies.
+- sunny | els:smug:hold:camera fra:grin:cover | back=fairies shots=wcxw | T: CLICK | To prove it, they borrowed a camera. And they came back with a picture of Frances, with fairies dancing in front of her.
 - home | dad:worried:shrug | shots=wcw | B: WHAT DID YOU TWO DO? | Elsie's dad thought it was a prank. But her mom showed the pictures around, and they started to spread.
 - study | con:shock:hold:letter | shots=wcw | T: ARTHUR CONAN DOYLE | Then they got to Arthur Conan Doyle. The man who wrote Sherlock Holmes. And he thought they were real.
 - curtain | con:happy:hold:newspaper | fx=papers shots=wcw | T: DECEMBER 1920 | He put them in a famous magazine, and then wrote a whole book about them. People argued about it for decades.
@@ -157,7 +157,7 @@ caption: Part human, part orangutan, 100% fake. Who's the best liar in history?
 tags: #historytok #science #hoax #weirdhistory #furrytok
 src: Wikipedia, "Piltdown Man"; Royal Society Open Science, 2016; Natural History Museum
 cast: daw=fox.suit.brown.tophat woo=badger.suit.black.glasses sci=walrus.suit.navy sci2=goat.suit.grey.glasses lab=otter.robe.white dna=cat.robe.white.glasses
-- museum | daw:smug:hold:bone | shots=wcw | S: DUN DUN DUN | In 1912, a man in England dug up the missing link between apes and humans. It was completely fake.
+- hall | daw:smug:hold:bone | shots=wcw | S: DUN DUN DUN | In 1912, a man in England dug up the missing link between apes and humans. It was completely fake.
 - sunny | daw:grin:hold:shovel | shots=wcw | T: PILTDOWN, ENGLAND | His name was Charles Dawson. He wasn't a professional. He just really wanted to be famous for finding something.
 - study | woo:shock:hold:bone daw:smug:down | shots=wcxw | T: PART HUMAN, PART APE | He showed an expert a skull with a human head, and a jaw like an ape's. Exactly what everybody was hoping to find.
 - curtain | woo:happy:point sci:happy:cheer | fx=confetti shots=wcx | T: THE FIRST ENGLISHMAN! | British scientists were thrilled. The oldest human ever, and he was English.
@@ -177,7 +177,7 @@ cast: far=rabbit.sweater.red far2=hamster.sweater.green nar=lion.suit.navy cam=r
 - sunny | far:happy:point | back=sptrees shots=wcw | T: A GREAT HARVEST | The report showed a family in Switzerland, picking spaghetti off the trees, and laying it out in the sun to dry.
 - curtain | nar:determined:hold:mic | shots=wcw | B: THE SPAGHETTI WEEVIL IS GONE. | The voice was Richard Dimbleby, a newsman everybody trusted. He explained that it was a good year, because the spaghetti weevil had almost disappeared.
 - kitchen | man:shock:shrug | shots=wcw | T: WHY IT WORKED | This sounds silly now. But back then, spaghetti wasn't something most British people ate much. A lot of them had no idea how it was made.
-- stage | cam:grin:point | shots=wcw | T: A CAMERAMAN'S IDEA | It was all the idea of a cameraman, Charles de Jaeger. They hung real spaghetti on the branches. The budget was a hundred pounds.
+- stage | cam:grin:point | shots=wcw | T: A CAMERAMAN'S IDEA | It was all the idea of a cameraman, Charles de Jaeger. They filmed part of it in Switzerland. The budget was a hundred pounds.
 - office | ope:shock:hold:phone | shots=wcw | S: RING RING RING | About eight million people watched. And the next day, hundreds called in. Some of them wanted to know how to grow their own.
 - office | ope:laugh:hold:phone | shots=wcw | T: THE BBC'S ANSWER | So the BBC told them. Place a sprig of spaghetti in a tin of tomato sauce, and hope for the best.
 - gold | far:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you have believed it? | It's still one of the best April Fools' jokes ever.
@@ -191,10 +191,10 @@ cast: rob=lynx.mil.purple kem=goat.suit.black.glasses emp=cat.suit.red.crown nap
 - throne | kem:determined:point emp:shock:down | shots=wcx | T: VIENNA, 1770 | It was built by Wolfgang von Kempelen, to impress the empress of Austria.
 - throne | rob:neutral:down | fx=turk shots=wcw | T: THE MECHANICAL TURK | It was a life sized figure sitting behind a big wooden box, with a chessboard on top. He'd open the doors, and show everybody that it was full of gears.
 - throne | . | back=gears shots=p | S: WHIRR CLICK | Then he'd wind it up. The arm would reach out, and it would play. And it almost always won.
-- throne | ben:shock:down rob:smug:down | shots=wcx | T: BEN FRANKLIN PLAYED IT | It went on tour. In Paris, it played against Benjamin Franklin.
+- hall | ben:shock:down rob:smug:down | shots=wcx | T: BEN FRANKLIN PLAYED IT | It went on tour. In Paris, it played against Benjamin Franklin.
 - curtain | nap:angry:fist | shots=wcw | T: NAPOLEON, 1809 | In 1809, it played Napoleon. The story goes that he kept making illegal moves on purpose, until it knocked all the pieces off the board.
 - curtain | kem:worried:cover | shots=wcw | T: SO HOW DID IT WORK? | People wrote whole books trying to figure it out. A ghost? Magnets? A real thinking machine?
-- cabin | hid:grin:cover | fx=motes shots=wcw | B: SHHH. IT'S ME. | It was a guy. A really good chess player was squeezed inside the box, with a candle. He slid around whenever the doors opened.
+- logs | hid:grin:cover | fx=motes shots=wcw | B: SHHH. IT'S ME. | It was a guy. A really good chess player was squeezed inside the box, with a candle. He slid around whenever the doors opened.
 - gold | hid:smug:shrug | fx=motes shots=wcw lower=150 | Q: Did you guess it? | It fooled people for more than eighty years, until it burned in a fire in 1854.
 
 ### 104 poon-lim | He Survived 133 Days Alone on a Raft 🌊 | 133 days alone at sea | adventure | 134
@@ -223,7 +223,7 @@ map1: 18,59.3,7; Stockholm,18.07,59.33,1; Sweden,15.6,60.2,2
 - throne | kin:determined:point bui:worried:hold:blueprint | shots=wcx | T: BIGGER! MORE GUNS! | The ship was called Vasa. The king wanted it huge, with two decks of heavy cannons, and covered in carvings.
 - harbor | bui:worried:shrug | back=ship shots=pwc | T: ONE LITTLE PROBLEM | But that made it way too heavy on top, and there wasn't enough weight at the bottom to balance it.
 - harbor | sai:shock:cheer sai2:shock:cheer | shots=wcx | S: WOBBLE | They even tested it. Thirty men ran back and forth across the deck. It rocked so badly that after three runs, the admiral made them stop.
-- office | adm:worried:cover | shots=wcw | B: NOBODY TELL THE KING. | But the king kept writing, asking why it wasn't out yet. So they sailed anyway.
+- oldoffice | adm:worried:cover | shots=wcw | B: NOBODY TELL THE KING. | But the king kept writing, asking why it wasn't out yet. So they sailed anyway.
 - harbor | lady:happy:cheer sai:happy:cheer | back=ship fx=confetti shots=pwx | T: AUGUST 10, 1628 | Crowds came out to watch. The ship fired a salute. Then a gust of wind pushed it over, and water poured in through the open gun holes.
 - harbor | . | back=shipsink shots=p | T: ABOUT 1,400 YARDS | It had gone less than a mile. About thirty people died.
 - court | jud:angry:point bui:worried:shrug adm:worried:shrug | shots=wcx | T: WHO DID THIS? | They held a trial. Everybody blamed everybody else. The man who designed it was already dead, so nobody got punished.

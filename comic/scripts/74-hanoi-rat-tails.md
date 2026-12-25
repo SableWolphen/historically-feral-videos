@@ -17,5 +17,5 @@
 | 5 | Scene: village. Tag: **1 CENT PER TAIL**. | "It wasn't enough. So they offered everybody one cent for every rat. You didn't have to bring in the whole rat. Just the tail." |
 | 6 | Scene: night. Speech bubble: **"WHERE'S HIS TAIL?"**. | "Tails came pouring in. Then people started seeing live rats running around with no tails." |
 | 7 | Scene: night. SFX: **SNIP**. | "Hunters were cutting off the tail and letting the rat go. Because a live rat makes more rats. And more rats means more money." |
-| 8 | Scene: woods. Tag: **RAT FARMS**. | "Then inspectors found farms outside the city, where people were raising rats just for the tails." |
+| 8 | Scene: jungle. Tag: **RAT FARMS**. | "Then inspectors found farms outside the city, where people were raising rats just for the tails." |
 | 9 | Scene: gold. On screen: **Genius or terrible?**. | "So the city cancelled the whole thing. The rats stayed." |

@@ -14,8 +14,8 @@ ROWS = [
     {'bg': 'study', 'chars': ['sha:determined:hold:quill'], 'shots': 'wcw'},
     {'bg': 'night', 'chars': ['rob:worried:hold:shovel'], 'shots': 'wcw'},
     {'bg': 'cavern', 'chars': ['rob:shock:hold:lamp', 'doc:smug:hold:cash'], 'shots': 'wcx'},
-    {'bg': 'cavern', 'chars': ['arc:determined:point', 'arc2:worried:down'], 'fx': ['static'], 'shots': 'wcx'},
-    {'bg': 'radar', 'chars': ['arc:shock:point'], 'shots': 'wcw'},
-    {'bg': 'cavern', 'chars': ['vic:angry:shrug', 'arc2:worried:shrug'], 'shots': 'wcx'},
+    {'bg': 'hall', 'chars': ['arc:determined:point', 'arc2:worried:down'], 'fx': ['static'], 'shots': 'wcx'},
+    {'bg': 'scope', 'chars': ['arc:shock:point'], 'shots': 'wcw'},
+    {'bg': 'hall', 'chars': ['vic:angry:shrug', 'arc2:worried:shrug'], 'shots': 'wcx'},
     {'bg': 'gold', 'chars': ['sha:smug:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

@@ -13,7 +13,7 @@
 | 1 | Scene: street. SFX: **ALL HAIL**. | "In 1859, a man in San Francisco declared himself Emperor of the United States. And the city went along with it." |
 | 2 | Scene: map. Tag: **SAN FRANCISCO**. | "His name was Joshua Norton. He used to be a successful businessman." |
 | 3 | Scene: harbor. Tag: **BROKE**. | "Then he tried to buy up all the rice in the city. Prices crashed, and he lost everything." |
-| 4 | Scene: office. Speech bubble: **"PRINT THIS."**. | "On September 17, 1859, he walked into a newspaper and handed over a letter saying he was now the emperor. They printed it as a joke. He was serious." |
+| 4 | Scene: oldoffice. Speech bubble: **"PRINT THIS."**. | "On September 17, 1859, he walked into a newspaper and handed over a letter saying he was now the emperor. They printed it as a joke. He was serious." |
 | 5 | Scene: throne. Tag: **CONGRESS: ABOLISHED**. | "He got a blue uniform and gold shoulder pieces. He abolished Congress. Then he banned both political parties." |
 | 6 | Scene: store. Tag: **HIS OWN MONEY**. | "He even printed his own money, and some restaurants actually took it." |
 | 7 | Scene: street. Tag: **ARRESTED, 1867**. | "In 1867, a guard arrested him, to have him locked up as insane. People were furious. The police chief let him go, and after that, officers saluted him in the street." |

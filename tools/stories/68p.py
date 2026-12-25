@@ -12,7 +12,7 @@ ROWS = [
     {'bg': 'street', 'chars': ['nor:smug:point'], 'fx': ['confetti'], 'shots': 'wcw'},
     {'bg': 'map'},
     {'bg': 'harbor', 'chars': ['poor:sad:down'], 'shots': 'wcw'},
-    {'bg': 'office', 'chars': ['nor:determined:hold:letter', 'ed:laugh:down'], 'shots': 'wxcw'},
+    {'bg': 'oldoffice', 'chars': ['nor:determined:hold:letter', 'ed:laugh:down'], 'shots': 'wxcw'},
     {'bg': 'throne', 'chars': ['nor:angry:point'], 'fx': ['papers'], 'shots': 'wcw'},
     {'bg': 'store', 'chars': ['nor:happy:hold:cash', 'lady:happy:down'], 'shots': 'wxc'},
     {'bg': 'street', 'chars': ['guard:angry:point', 'nor:shock:shrug', 'cop:determined:down'], 'shots': 'wcx'},

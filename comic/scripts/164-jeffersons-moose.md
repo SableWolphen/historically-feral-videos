@@ -12,8 +12,8 @@
 |---|---|---|
 | 1 | Scene: study. SFX: **THUD**. | "Thomas Jefferson got so mad at a scientist, that he had a dead moose sent across the ocean, to prove him wrong." |
 | 2 | Scene: curtain. Speech bubble: **"AMERICA'S ANIMALS? TINY."**. | "The scientist was the Count de Buffon, the most famous naturalist in France. He'd written that animals in America were smaller and weaker, because the whole continent was just bad for living things." |
-| 3 | Scene: office. Tag: **JEFFERSON WAS NOT HAPPY**. | "Jefferson took that very personally. He wrote pages of numbers about bears, and beavers. He had their weights and everything." |
-| 4 | Scene: office. Tag: **JANUARY 1786**. | "Then he moved to Paris, as America's minister. And he wrote to a friend in New Hampshire. Please send me a moose. A big one." |
+| 3 | Scene: oldoffice. Tag: **JEFFERSON WAS NOT HAPPY**. | "Jefferson took that very personally. He wrote pages of numbers about bears, and beavers. He had their weights and everything." |
+| 4 | Scene: oldoffice. Tag: **JANUARY 1786**. | "Then he moved to Paris, as America's minister. And he wrote to a friend in New Hampshire. Please send me a moose. A big one." |
 | 5 | Scene: snowtown. Tag: **POOR JOHN SULLIVAN**. | "His friend, General John Sullivan, had to actually go and do it. He said it was difficult." |
 | 6 | Scene: sea. Tag: **MORE THAN A YEAR LATER**. | "After more than a year, a box finally got to Paris, with skin, bones, and horns inside." |
 | 7 | Scene: study. Tag: **IT WAS GOING BALD**. | "But most of its hair had fallen out. And the horns weren't even from the same moose." |

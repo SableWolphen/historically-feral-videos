@@ -12,7 +12,7 @@
 |---|---|---|
 | 1 | Scene: temple. SFX: **FWOOSH**. | "They say Emperor Nero played the fiddle while Rome burned. He didn't. Fiddles hadn't been invented yet." |
 | 2 | Scene: temple. Tag: **JULY, 64 AD**. | "But the fire was real. It started one summer night, near the big chariot racing stadium, and it burned for nine days in all." |
-| 3 | Scene: map. Tag: **WHERE WAS NERO?**. | "So where was Nero? According to one of our best sources, he was at his beach house, about thirty five miles away." |
+| 3 | Scene: map. Tag: **WHERE WAS NERO?**. | "So where was Nero? According to one of our best sources, he was at his house by the sea, about thirty miles away." |
 | 4 | Scene: temple. Tag: **HE CAME BACK**. | "When he heard, he came back to Rome." |
 | 5 | Scene: sunny. Tag: **HE ACTUALLY HELPED**. | "He opened up his gardens for people who'd lost their homes. And he brought in food, and made it cheap." |
 | 6 | Scene: temple. Speech bubble: **"I HEARD HE WAS SINGING!"**. | "But a rumor went around that he'd been singing on a private stage while the city burned. He did love to perform. If he played anything, it was a lyre, like a small harp." |

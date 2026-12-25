@@ -13,7 +13,7 @@
 | 1 | Scene: deep. SFX: **BLUB**. | "In 1901, divers found a computer from ancient Greece. It was sitting in a shipwreck." |
 | 2 | Scene: map. Tag: **ANTIKYTHERA, GREECE**. | "The wreck was about a hundred and fifty feet down, off a little Greek island." |
 | 3 | Scene: harbor. Tag: **STATUES, COINS... AND A LUMP**. | "They brought up statues, jewelry, and a crusty green lump of metal. Nobody paid much attention to the lump." |
-| 4 | Scene: museum. Speech bubble: **"IS THAT A GEAR?"**. | "Then, in 1902, somebody at the museum looked closer. There was a gear wheel stuck in it. That shouldn't be possible. It was about two thousand years old." |
+| 4 | Scene: hall. Speech bubble: **"IS THAT A GEAR?"**. | "Then, in 1902, somebody at the museum looked closer. There was a gear wheel stuck in it. That shouldn't be possible. It was about two thousand years old." |
 | 5 | Scene: lab. SFX: **TICK TICK TICK**. | "Later, scans showed what was inside. At least thirty bronze gears, all working together. You turned a handle, and the dials moved." |
 | 6 | Scene: night. Tag: **IT KNEW THE SKY**. | "It showed where the sun and moon would be. It predicted eclipses. And it tracked the years for the Olympic Games." |
 | 7 | Scene: lab. Tag: **SIZE OF A SHOEBOX**. | "And it all fit in a wooden box about the size of a shoebox." |

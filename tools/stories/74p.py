@@ -16,6 +16,6 @@ ROWS = [
     {'bg': 'village', 'chars': ['gov:happy:hold:coin', 'hun:happy:cheer'], 'shots': 'wxcw'},
     {'bg': 'night', 'chars': ['ins:shock:point', 'rat:smug:shrug'], 'shots': 'wcx'},
     {'bg': 'night', 'chars': ['hun:smug:hold:scissors', 'rat2:worried:down'], 'shots': 'wcxw'},
-    {'bg': 'woods', 'chars': ['ins:shock:cover', 'hun2:grin:shrug', 'rat:happy:cheer'], 'shots': 'wcxw'},
+    {'bg': 'jungle', 'chars': ['ins:shock:cover', 'hun2:grin:shrug', 'rat:happy:cheer'], 'shots': 'wcxw'},
     {'bg': 'gold', 'chars': ['rat:laugh:cheer'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

@@ -11,7 +11,7 @@ MAPS = {1: (-12.0, 60.0, 34.0, [('Iceland', -18.8, 64.9, 1), ('Britain', -2.5, 5
 ROWS = [
     {'bg': 'storm', 'back': ['ram'], 'shots': 'pp'},
     {'bg': 'map'},
-    {'bg': 'harbor', 'chars': ['fis:happy:hold:bucket', 'ice:angry:point'], 'shots': 'wcx'},
+    {'bg': 'harbor', 'chars': ['fis:happy:hold:pail', 'ice:angry:point'], 'shots': 'wcx'},
     {'bg': 'office', 'chars': ['min:smug:shrug'], 'shots': 'wcw'},
     {'bg': 'storm', 'chars': ['ice2:smug:hold:scissors'], 'back': ['gunboats'], 'shots': 'wcw'},
     {'bg': 'storm', 'chars': ['bri:angry:fist', 'ice2:angry:fist'], 'back': ['ram'], 'shots': 'wcx'},

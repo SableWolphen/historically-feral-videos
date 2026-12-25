@@ -12,7 +12,7 @@ CAST = {'en': ('boar', {'coat': '#8a6a54', 'coatdk': '#36203c', 'scarf': 'suit',
  'prie': ('goat', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'suit', 'trim': '#d03a44'})}
 ROWS = [
     {'bg': 'street', 'chars': ['mom:happy:hold:baby', 'mom2:happy:hold:baby', 'mom3:determined:hold:baby'], 'fx': ['confetti'], 'shots': 'wcx'},
-    {'bg': 'office', 'chars': ['mil:smug:shrug'], 'shots': 'wcw'},
+    {'bg': 'oldoffice', 'chars': ['mil:smug:shrug'], 'shots': 'wcw'},
     {'bg': 'study', 'chars': ['law:shock:hold:scroll'], 'shots': 'wcw'},
     {'bg': 'beach', 'chars': ['en:angry:point', 'en2:angry:down'], 'shots': 'wcx'},
     {'bg': 'store', 'chars': ['prie:shock:hold:mug'], 'shots': 'wcw'},

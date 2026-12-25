@@ -17,5 +17,5 @@
 | 5 | Scene: throne. Tag: **SHE WAS GREEK**. | "And here's another one. Her family wasn't originally Egyptian. They were Greek. One of Alexander the Great's generals took over Egypt, and she came from him." |
 | 6 | Scene: throne. Tag: **ABOUT 300 YEARS**. | "Her family ruled for about three hundred years. And as far as we know, she was the first one who bothered to learn the Egyptian language." |
 | 7 | Scene: night. Tag: **SMUGGLED IN A SACK**. | "To meet Julius Caesar, she's said to have had herself snuck into the palace. Not in a rug, like the movies. In a bed sack." |
-| 8 | Scene: snowtown. Tag: **BONUS**. | "And while the pyramids were being built, there were still woolly mammoths alive, on an island near Siberia." |
+| 8 | Scene: alps. Tag: **BONUS**. | "And while the pyramids were being built, there were still woolly mammoths alive, on an island near Siberia." |
 | 9 | Scene: gold. On screen: **What fact broke your brain?**. | "Ancient history is a lot longer than you think." |

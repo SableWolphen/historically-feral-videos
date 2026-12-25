@@ -36,11 +36,11 @@ src: Wikipedia, "Bobbie the Wonder Dog"; Oregon Encyclopedia
 cast: bob=retriever.sweater.brown dad=bear.suit.green mom=rabbit.suit.pink wom=poodle.sweater.purple hum=badger.suit.navy.glasses
 map3: -104,42.5,48; Silverton,-122.78,45,1; Wolcott,-87.04,40.76,0; Rocky Mountains,-109,38.5,2; route -87.04,40.76 -93.6,41.6 -100,41.5 -104.9,39.8 -111,41.5 -116.2,43.6 -122.78,45
 - snowtown | bob:determined:down | fx=snow shots=wcw | S: WOOF | In 1923, a lost dog walked about twenty five hundred miles to get home.
-- road | bob:happy:cheer dad:happy:point | back=cars shots=wcx | T: BOBBIE | His name was Bobbie. His family drove him all the way from Oregon to Indiana, to visit relatives.
+- road | bob:happy:cheer dad:happy:point | back=oldcars shots=wcx | T: BOBBIE | His name was Bobbie. His family drove him all the way from Oregon to Indiana, to visit relatives.
 - street | bob:shock:down | shots=wcw | T: GONE | Then, at a gas station, some other dogs chased him off, and he disappeared. His family looked for days. They put a notice in the paper. Nothing.
 - map | . | . | T: 2,551 MILES | They had to drive home without him. So Bobbie decided to follow them.
 - storm | bob:determined:down | fx=rain shots=wcw | T: SWIMMING RIVERS | He swam rivers. He crossed the mountains, in the middle of winter.
-- home | wom:happy:hold:mug bob:tired:down | shots=wxc | T: STRANGERS HELPED | People along the way fed him and gave him a place to sleep. In Portland, a woman nursed his hurt paws. But he always left again.
+- home | wom:happy:hold:coffee bob:tired:down | shots=wxc | T: STRANGERS HELPED | People along the way fed him and gave him a place to sleep. In Portland, a woman nursed his hurt paws. But he always left again.
 - village | bob:tired:down mom:shock:cheer | shots=wcxw | T: FEBRUARY 15, 1924 | Then, six months after he got lost, he walked back into his hometown. Skinny, dirty, with his paws worn down.
 - office | hum:happy:hold:letter | shots=wcw | T: WAS IT REAL? | People wanted proof. So the Humane Society collected stories from the people who'd fed him, and worked out his route.
 - gold | bob:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Could your dog do it? | He got a jeweled collar, and starred in a movie as himself. When he died, the famous movie dog Rin Tin Tin laid a wreath on his grave.
@@ -81,7 +81,7 @@ tags: #historytok #weirdhistory #truestory #toronto #furrytok
 src: Wikipedia, "Great Stork Derby"; Snopes
 cast: mil=fox.suit.black.tophat law=badger.suit.navy.glasses mom=rabbit.suit.pink mom2=hamster.suit.green mom3=hare.suit.purple prie=goat.suit.black jud=walrus.suit.black.glasses en=boar.suit.brown en2=greyhound.suit.grey
 - street | mom:happy:hold:baby mom2:happy:hold:baby mom3:determined:hold:baby | fx=confetti shots=wcx | S: WAAAH | A rich man once left his fortune to whoever in Toronto could have the most babies.
-- office | mil:smug:shrug | shots=wcw | T: CHARLES VANCE MILLAR | Charles Millar was a wealthy lawyer who loved practical jokes. And he saved the best ones for his will.
+- oldoffice | mil:smug:shrug | shots=wcw | T: CHARLES VANCE MILLAR | Charles Millar was a wealthy lawyer who loved practical jokes. And he saved the best ones for his will.
 - study | law:shock:hold:scroll | shots=wcw | T: DIED IN 1926 | When he died in 1926, his lawyers opened it up. And it was one long prank.
 - beach | en:angry:point en2:angry:down | shots=wcx | T: PRANK 1 | He left a vacation house in Jamaica to three men who disliked each other. They had to share it.
 - store | prie:shock:hold:mug | shots=wcw | T: PRANK 2 | He left brewery stock to preachers who were against drinking.
@@ -115,10 +115,10 @@ map1: -87.7,41.9,4; Chicago,-87.63,41.88,1; Lake Michigan,-87.0,42.6,2; Illinois
 - street | . | back=house shots=pp | S: CREAK | In the 1850s and sixties, Chicago lifted up its own buildings. With people still inside.
 - map | . | . | T: BUILT ON A SWAMP | The city was built on low, swampy ground, right by the lake.
 - street | doc:worried:cover lady:gag:cover | fx=flood shots=wcx | T: NOWHERE TO DRAIN | Dirty water just sat in the streets, and people got very sick. In 1854, cholera killed about six percent of the city.
-- office | eng:determined:hold:blueprint | shots=wcw | B: LIFT THE CITY. | They needed sewers. But the ground was too low to dig them. So the plan was to lay the sewers on top, bury them, and raise the city up to match.
+- oldoffice | eng:determined:hold:blueprint | shots=wcw | B: LIFT THE CITY. | They needed sewers. But the ground was too low to dig them. So the plan was to lay the sewers on top, bury them, and raise the city up to match.
 - street | wor:determined:fist wor2:determined:fist | back=house shots=pwcx | T: TURN! TURN! TURN! | Crews put thousands of big screws called jacks under a building. Then everybody turned them at the same time, a tiny bit at a time.
 - street | eng:happy:cheer | back=house shots=wcw | T: 1860: HALF A CITY BLOCK | In 1860, six hundred men with six thousand jacks lifted half a block, almost five feet, in five days. The shops stayed open the whole time.
-- store | gue:worried:shrug lady:smug:hold:mug | shots=wcx | T: THE TREMONT HOUSE | They even raised a six story hotel full of guests. One guest noticed that the front steps were getting steeper every day.
+- store | gue:worried:shrug lady:smug:hold:coffee | shots=wcx | T: THE TREMONT HOUSE | They even raised a six story hotel full of guests. One guest noticed that the front steps were getting steeper every day.
 - street | wor2:laugh:point | back=house shots=wcw | T: HOUSES ON THE MOVE | Smaller wooden buildings just got rolled away down the street. One visitor said he saw nine houses go by in a day.
 - gold | eng:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you have stayed inside? | They didn't fix the swamp. They just moved Chicago higher.
 
@@ -128,12 +128,12 @@ tags: #historytok #weirdhistory #canada #denmark #furrytok
 src: Wikipedia, "Whisky War"; Government of Canada statement, June 14, 2022
 cast: can=bear.mil.red.officer dan=husky.mil.navy.officer min=fox.suit.red min2=wolf.suit.navy
 map1: -58,77.5,60; Hans Island,-66.46,80.83,1; Greenland,-42,73,2; Canada,-90,72,2
-- snowtown | can:smug:hold:glass dan:grin:hold:glass | fx=snow shots=wcx | S: CHEERS | Canada and Denmark once fought over an island. And their main weapon was alcohol.
+- alps | can:smug:hold:glass dan:grin:hold:glass | fx=snow shots=wcx | S: CHEERS | Canada and Denmark once fought over an island. And their main weapon was alcohol.
 - map | . | . | T: HANS ISLAND | It's a tiny, empty rock, right between Canada and Greenland. Nobody lives there.
 - office | min:determined:point min2:angry:point | shots=wcx | T: 1973 | In 1973, the two countries drew a border through the water, and it went right through this island. They couldn't agree who owned it, so they left it for later.
-- dawn2 | can:determined:hold:flag | fx=snow shots=wcw | T: 1984 | Then in 1984, Canadian soldiers landed. They put up a flag, and left a bottle of Canadian whisky.
-- dawn2 | dan:smug:hold:letter | fx=snow shots=wcw | B: WELCOME TO THE DANISH ISLAND. | Later that year, a Danish minister flew in with his own flag, a bottle of schnapps, and a note. Welcome to the Danish island.
-- snowtown | can:laugh:hold:glass dan:laugh:hold:flag | fx=snow shots=wcxw | T: FOR ALMOST 40 YEARS | And it went on like that for decades. Show up, swap the flag, leave a bottle for the other guys.
+- alps | can:determined:hold:flagca | fx=snow shots=wcw | T: 1984 | Then in 1984, Canadian soldiers landed. They put up a flag, and left a bottle of Canadian whisky.
+- alps | dan:smug:hold:letter | fx=snow shots=wcw | B: WELCOME TO THE DANISH ISLAND. | Later that year, a Danish minister flew in with his own flag, a bottle of schnapps, and a note. Welcome to the Danish island.
+- alps | can:laugh:hold:glass dan:laugh:hold:flagdk | fx=snow shots=wcxw | T: FOR ALMOST 40 YEARS | And it went on like that for decades. Show up, swap the flag, leave a bottle for the other guys.
 - curtain | min:happy:down min2:happy:down | fx=confetti shots=wcx | T: JUNE 14, 2022 | Finally, in 2022, they made a deal. They split the island in two.
 - study | min2:grin:point | shots=wcw | T: A BRAND NEW BORDER | So now Canada and Denmark share a land border. It's less than a mile long.
 - gold | can:laugh:hold:glass | fx=motes shots=wcw lower=150 | Q: Should all wars be like this? | Nobody got hurt. And both sides got free drinks.
@@ -175,13 +175,13 @@ tags: #historytok #weirdhistory #whitehouse #cheese #furrytok
 src: Wikipedia, "Cheshire Mammoth Cheese"; Monticello, Thomas Jefferson Encyclopedia
 cast: jef=retriever.suit.blue lel=goat.suit.black far=badger.sweater.green far2=rabbit.sweater.red gue=poodle.suit.purple
 map4: -74.5,41,9; Washington,-77.04,38.9,1; Cheshire,-73.16,42.56,0; New York,-74,40.71,0; route -73.16,42.56 -73.8,42.2 -74,40.71 -74.3,39.4 -75,38.4 -76.1,37 -76.3,38.3 -76.6,39.25 -77.04,38.9
-- throne | jef:shock:cheer | back=bigcheese shots=pwc | S: THUD | In 1802, President Thomas Jefferson got a cheese that weighed over twelve hundred pounds.
+- hall | jef:shock:cheer | back=bigcheese shots=pwc | S: THUD | In 1802, President Thomas Jefferson got a cheese that weighed over twelve hundred pounds.
 - village | lel:determined:point far:happy:cheer | shots=wcx | T: CHESHIRE, MASSACHUSETTS | It came from a tiny farm town. A preacher named John Leland was a huge Jefferson fan, and wanted to send him something nobody would forget.
-- sunny | far2:happy:hold:bucket lel:angry:point | shots=wxc | T: NO FEDERALIST COWS | So he asked every farmer to bring milk. But there was one rule. No milk from cows owned by the other political party.
+- sunny | far2:happy:hold:pail lel:angry:point | shots=wxc | T: NO FEDERALIST COWS | So he asked every farmer to bring milk. But there was one rule. No milk from cows owned by the other political party.
 - kitchen | far:shock:point | back=bigcheese shots=pwc | T: 4 FEET WIDE | It was too big for any cheese press, so they used a cider press. It came out four feet wide and over a foot thick.
 - map | . | . | T: 500 MILES, 3 WEEKS | Then they had to get it there. By sleigh, by boat, and by wagon.
-- throne | jef:laugh:down lel:happy:cheer | back=bigcheese shots=wcx | T: NEW YEAR'S DAY, 1802 | They gave it to him at the White House on New Year's Day. The farmers were proud that no enslaved people had worked on it, and they told him so.
-- office | jef:happy:hold:cash | shots=wcw | T: $200 | Jefferson didn't like keeping gifts for free. So he gave two hundred dollars to Leland's church.
+- hall | jef:laugh:down lel:happy:cheer | back=bigcheese shots=wcx | T: NEW YEAR'S DAY, 1802 | They gave it to him at the White House on New Year's Day. The farmers were proud that no enslaved people had worked on it, and they told him so.
+- oldoffice | jef:happy:hold:cash | shots=wcw | T: $200 | Jefferson didn't like keeping gifts for free. So he gave two hundred dollars to Leland's church.
 - kitchen | gue:gag:cover jef:grin:hold:cheese | back=bigcheese shots=wcx | T: OVER TWO YEARS | The cheese stayed at the White House for more than two years. They were still serving it to guests in 1803.
 - gold | jef:worried:hold:cheese | fx=motes shots=wcw lower=150 | Q: Would you have tried it? | When it was finally gone, the Navy made him a giant loaf of bread.
 
@@ -196,7 +196,7 @@ cast: art=fox.mil.olive art2=raccoon.mil.olive off=bear.mil.olive.officer ger=wo
 - sunny | art2:smug:shrug | back=tank shots=pwc | T: FULL OF AIR | They set up blow up tanks, trucks, cannons and even airplanes, so the enemy would spot them from the sky.
 - night | rad:determined:point art:grin:cover | fx=notes shots=wcx | S: RUMBLE RUMBLE | At night they played recordings of tanks and trucks on giant speakers. You could hear them about fifteen miles away.
 - night | rad:smug:hold:phone | shots=wcw | T: FAKE RADIO CALLS | They sent fake radio messages too, copying the way real units talked.
-- radar | ger:shock:point | shots=wcw | B: THERE'S THOUSANDS OF THEM! | They tricked the enemy more than twenty times. Near the end of the war, they faked a huge crossing of the Rhine River, to pull German troops away from the real one.
+- sunny | ger:shock:point | shots=wcw | B: THERE'S THOUSANDS OF THEM! | They tricked the enemy more than twenty times. Near the end of the war, they faked a huge crossing of the Rhine River, to pull German troops away from the real one.
 - office | off:determined:cover | fx=papers shots=wcw | T: SECRET UNTIL 1996 | And then they couldn't tell anybody. It stayed secret for more than fifty years.
 - gold | art:happy:cheer | fx=motes shots=wcw lower=150 | Q: Would you have fallen for it? | In 2022, they were finally awarded the Congressional Gold Medal.
 
@@ -209,7 +209,7 @@ cast: ben=weasel.suit.black.tophat mil=fox.suit.green.tophat lady=rabbit.suit.pi
 - home | lady:shock:cover man:gag:cover | shots=wcx | T: POISON? | Before that, a lot of Americans wouldn't touch them. Tomatoes are related to a poisonous plant, so people thought they were dangerous. Some just grew them to look at.
 - school | ben:smug:point | shots=wcw | T: DR. JOHN COOK BENNETT | Then came John Cook Bennett, a doctor who also sold medical degrees for ten dollars. In the 1830s, he gave a big speech about tomatoes.
 - store | ben:determined:point man:shock:down | shots=wcx | T: CURES EVERYTHING | He said they could treat diarrhea, indigestion, and more. He even gave out recipes, including one for tomato ketchup.
-- office | mil:smug:hold:cash ben:grin:down | shots=wxcw | T: THE TOMATO PILL | A salesman named Archibald Miles had a pill that nobody could really explain. Bennett told him to call it tomato extract. And it sold like crazy.
+- oldoffice | mil:smug:hold:cash ben:grin:down | shots=wxcw | T: THE TOMATO PILL | A salesman named Archibald Miles had a pill that nobody could really explain. Bennett told him to call it tomato extract. And it sold like crazy.
 - store | mil:laugh:hold:cash lady:happy:cheer | shots=wcx | T: COPYCATS | Soon everybody was selling them. Even the ads rhymed. Tomato pills will cure all your ills.
 - lab | doc:angry:hold:scroll | shots=wcw | B: THERE'S NO TOMATO IN HERE. | Then doctors looked closer. A lot of the pills had no tomato in them at all. Some were just laxatives.
 - kitchen | kid:happy:hold:sandwich lady:happy:down | shots=wcx | T: 1850 | By 1850 the craze was over. But something had changed. People weren't scared of tomatoes anymore. They just liked eating them.

@@ -8,10 +8,10 @@ CAST = {'cap': ('bear', {'coat': '#34487c', 'coatdk': '#10163c', 'hat': 'officer
  'sta': ('goat', {'coat': '#8a6a54', 'coatdk': '#36203c', 'glasses': True, 'scarf': 'suit', 'trim': '#e0a840'})}
 MAPS = {1: (23.2, 37.2, 9.0, [('Antikythera', 23.3, 35.86, 1), ('Athens', 23.73, 37.98, 0), ('Greece', 21.9, 39.3, 2)], None)}
 ROWS = [
-    {'bg': 'deep', 'chars': ['div:shock:point'], 'back': ['shipdeep'], 'fx': ['motes'], 'shots': 'pwc'},
+    {'bg': 'deep', 'chars': ['div:shock:point'], 'back': ['galleydeep'], 'fx': ['motes'], 'shots': 'pwc'},
     {'bg': 'map'},
     {'bg': 'harbor', 'chars': ['cap:happy:hold:gold', 'div:happy:cheer'], 'shots': 'wcx'},
-    {'bg': 'museum', 'chars': ['sta:shock:point'], 'shots': 'wcw'},
+    {'bg': 'hall', 'chars': ['sta:shock:point'], 'shots': 'wcw'},
     {'bg': 'lab', 'back': ['gears'], 'shots': 'pp'},
     {'bg': 'night', 'chars': ['gre:happy:point'], 'shots': 'wcw'},
     {'bg': 'lab', 'chars': ['sci:shock:cheer'], 'back': ['gears'], 'shots': 'wcw'},

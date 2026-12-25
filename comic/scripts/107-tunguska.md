@@ -12,7 +12,7 @@
 |---|---|---|
 | 1 | Scene: sunset. SFX: **KABOOM**. | "In 1908, something exploded in the sky over Siberia, and flattened a whole forest." |
 | 2 | Scene: map. Tag: **JUNE 30, 1908. 7:14 AM**. | "Luckily, it was in the middle of nowhere. Hardly anybody lived there." |
-| 3 | Scene: cabin. Tag: **40 MILES AWAY**. | "A man forty miles away said the sky split in two, and it was covered with fire. He felt so hot that he thought his shirt was burning. Then the blast threw him off his feet." |
+| 3 | Scene: logs. Tag: **40 MILES AWAY**. | "A man forty miles away said the sky split in two, and it was covered with fire. He felt so hot that he thought his shirt was burning. Then the blast threw him off his feet." |
 | 4 | Scene: night. Tag: **NIGHTS THAT GLOWED**. | "For days, the night sky glowed all over Europe and Asia. People said you could take pictures at midnight." |
 | 5 | Scene: office. Tag: **NOBODY WENT TO LOOK**. | "It took nineteen years for a scientist to finally reach it. In 1927, Leonid Kulik went looking for a giant crater." |
 | 6 | Scene: sunset. Tag: **830 SQUARE MILES**. | "There wasn't one. Instead he found trees lying flat, in every direction, for eight hundred and thirty square miles." |

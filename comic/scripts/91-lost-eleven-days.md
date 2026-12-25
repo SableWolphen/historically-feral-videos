@@ -14,7 +14,7 @@
 | 2 | Scene: study. Tag: **THE OLD CALENDAR WAS WRONG**. | "They didn't sleep for eleven days. Those days just never happened. The old calendar, from Roman times, was a tiny bit too long." |
 | 3 | Scene: temple. Tag: **IT ADDED UP**. | "Only a few minutes a year. But after centuries, the seasons were sliding out of place, and so was Easter." |
 | 4 | Scene: throne. Tag: **1582**. | "So in 1582, Pope Gregory made a better calendar. A lot of Catholic countries switched fast." |
-| 5 | Scene: office. Speech bubble: **"NOT FROM THE POPE."**. | "Britain was Protestant, and didn't want a calendar from the pope. So they stuck with the wrong date for a hundred and seventy years." |
+| 5 | Scene: oldoffice. Speech bubble: **"NOT FROM THE POPE."**. | "Britain was Protestant, and didn't want a calendar from the pope. So they stuck with the wrong date for a hundred and seventy years." |
 | 6 | Scene: village. Tag: **11 DAYS OFF**. | "By then they were eleven days behind their neighbors. Finally they gave in, and deleted eleven days. The American colonies did it too." |
 | 7 | Scene: street. Tag: **GIVE US OUR 11 DAYS!**. | "You may have heard that people rioted, yelling, give us our eleven days." |
 | 8 | Scene: study. Tag: **PROBABLY A MYTH**. | "That's probably a myth. Nobody has found any record of a riot. It mostly comes from a painting that was making fun of an election." |

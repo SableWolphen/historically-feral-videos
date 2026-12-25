@@ -13,7 +13,7 @@ ROWS = [
     {'bg': 'sunny', 'chars': ['art2:smug:shrug'], 'back': ['tank'], 'shots': 'pwc'},
     {'bg': 'night', 'chars': ['rad:determined:point', 'art:grin:cover'], 'fx': ['notes'], 'shots': 'wcx'},
     {'bg': 'night', 'chars': ['rad:smug:hold:phone'], 'shots': 'wcw'},
-    {'bg': 'radar', 'chars': ['ger:shock:point'], 'shots': 'wcw'},
+    {'bg': 'sunny', 'chars': ['ger:shock:point'], 'shots': 'wcw'},
     {'bg': 'office', 'chars': ['off:determined:cover'], 'fx': ['papers'], 'shots': 'wcw'},
     {'bg': 'gold', 'chars': ['art:happy:cheer'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

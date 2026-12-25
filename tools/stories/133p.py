@@ -13,8 +13,8 @@ ROWS = [
     {'bg': 'lab', 'chars': ['hed:happy:hold:blueprint'], 'shots': 'wcw'},
     {'bg': 'deep', 'back': ['torpedo'], 'shots': 'pp'},
     {'bg': 'home', 'chars': ['hed:determined:point', 'ant:happy:hold:quill'], 'fx': ['notes'], 'shots': 'wcx'},
-    {'bg': 'radar', 'chars': ['hed:happy:cheer'], 'shots': 'wcw'},
+    {'bg': 'scope', 'chars': ['hed:happy:cheer'], 'shots': 'wcw'},
     {'bg': 'office', 'chars': ['adm:laugh:shrug', 'hed:angry:down'], 'shots': 'wcx'},
-    {'bg': 'lab', 'chars': ['sci:happy:hold:phone'], 'shots': 'wcw'},
+    {'bg': 'lab', 'chars': ['sci:happy:hold:smartphone'], 'shots': 'wcw'},
     {'bg': 'gold', 'chars': ['hed:smug:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

@@ -13,8 +13,8 @@ ROWS = [
     {'bg': 'study', 'chars': ['bri:smug:hold:pen'], 'shots': 'wcw'},
     {'bg': 'desert', 'chars': ['bri:worried:hold:scroll'], 'shots': 'wcw'},
     {'bg': 'harbor', 'chars': ['egy:determined:point', 'sud:determined:point'], 'shots': 'wcx'},
-    {'bg': 'office', 'chars': ['egy:smug:hold:scroll'], 'shots': 'wcw'},
-    {'bg': 'office', 'chars': ['sud:smug:hold:scroll'], 'shots': 'wcw'},
+    {'bg': 'oldoffice', 'chars': ['egy:smug:hold:scroll'], 'shots': 'wcw'},
+    {'bg': 'oldoffice', 'chars': ['sud:smug:hold:scroll'], 'shots': 'wcw'},
     {'bg': 'desert', 'chars': ['egy:angry:point', 'sud:angry:point'], 'shots': 'wcx'},
     {'bg': 'gold', 'chars': ['kin:laugh:cheer'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

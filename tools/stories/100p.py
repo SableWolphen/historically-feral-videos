@@ -8,8 +8,8 @@ CAST = {'con': ('walrus', {'coat': '#34487c', 'coatdk': '#10163c', 'glasses': Tr
  'fra': ('mouse', {'coat': '#d8688c', 'coatdk': '#54184c', 'scarf': 'sweater', 'trim': '#fff0e8'})}
 ROWS = [
     {'bg': 'sunny', 'chars': ['fra:happy:cheer', 'els:smug:point'], 'back': ['fairies'], 'shots': 'wcx'},
-    {'bg': 'woods', 'chars': ['dad:angry:shrug', 'fra:worried:down'], 'shots': 'wcx'},
-    {'bg': 'sunny', 'chars': ['els:smug:hold:phone', 'fra:grin:cover'], 'back': ['fairies'], 'shots': 'wcxw'},
+    {'bg': 'sunny', 'chars': ['dad:angry:shrug', 'fra:worried:down'], 'shots': 'wcx'},
+    {'bg': 'sunny', 'chars': ['els:smug:hold:camera', 'fra:grin:cover'], 'back': ['fairies'], 'shots': 'wcxw'},
     {'bg': 'home', 'chars': ['dad:worried:shrug'], 'shots': 'wcw'},
     {'bg': 'study', 'chars': ['con:shock:hold:letter'], 'shots': 'wcw'},
     {'bg': 'curtain', 'chars': ['con:happy:hold:newspaper'], 'fx': ['papers'], 'shots': 'wcw'},

@@ -16,6 +16,6 @@
 | 4 | Scene: desert. Tag: **SAME TEXT, 3 WAYS**. | "It had the same message written three ways. Hieroglyphs. Another kind of Egyptian. And Greek. And people could still read Greek." |
 | 5 | Scene: harbor. Tag: **THEN BRITAIN TOOK IT**. | "Then the British beat the French, and took the stone home with them. It's been in the British Museum since 1802." |
 | 6 | Scene: study. Tag: **THE RACE**. | "It still took more than twenty years. An Englishman, Thomas Young, figured out a king's name. But the one who really cracked it was a Frenchman, Jean-François Champollion." |
-| 7 | Scene: study. Speech bubble: **"I'VE GOT IT!"**. | "In 1822, the story goes, he ran to his brother, yelled, I've got it, and passed out on the floor." |
+| 7 | Scene: study. Speech bubble: **"I'VE GOT IT!"**. | "In 1822, the story goes, he ran to his brother, yelled, I've got it, and collapsed." |
 | 8 | Scene: temple. Tag: **SO WHAT DOES IT SAY?**. | "And the message itself? It's a very boring announcement, about how great the young king was." |
 | 9 | Scene: gold. On screen: **Should it go back to Egypt?**. | "But it gave us back three thousand years of history." |

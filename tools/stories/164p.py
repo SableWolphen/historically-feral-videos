@@ -9,8 +9,8 @@ CAST = {'ass': ('mouse', {'coat': '#3f8a64', 'coatdk': '#123040', 'scarf': 'suit
 ROWS = [
     {'bg': 'study', 'chars': ['jef:smug:point'], 'back': ['moose'], 'shots': 'pwc'},
     {'bg': 'curtain', 'chars': ['buf:smug:shrug'], 'shots': 'wcw'},
-    {'bg': 'office', 'chars': ['jef:angry:fist'], 'fx': ['papers'], 'shots': 'wcw'},
-    {'bg': 'office', 'chars': ['jef:determined:hold:quill'], 'shots': 'wcw'},
+    {'bg': 'oldoffice', 'chars': ['jef:angry:fist'], 'fx': ['papers'], 'shots': 'wcw'},
+    {'bg': 'oldoffice', 'chars': ['jef:determined:hold:quill'], 'shots': 'wcw'},
     {'bg': 'snowtown', 'chars': ['sul:tired:hold:shovel', 'hel:tired:down'], 'fx': ['snow'], 'shots': 'wcx'},
     {'bg': 'sea', 'back': ['ship'], 'shots': 'p'},
     {'bg': 'study', 'chars': ['jef:worried:shrug', 'ass:gag:cover'], 'back': ['moose'], 'shots': 'wcx'},

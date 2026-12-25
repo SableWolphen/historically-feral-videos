@@ -13,8 +13,8 @@ ROWS = [
     {'bg': 'orbit', 'fx': ['embers'], 'shots': 'p'},
     {'bg': 'aurora', 'chars': ['min:happy:cheer', 'min2:worried:shrug'], 'shots': 'wcx'},
     {'bg': 'beach'},
-    {'bg': 'office', 'chars': ['ope:shock:cover', 'ope2:shock:cheer'], 'fx': ['sparks'], 'shots': 'wcxw'},
-    {'bg': 'office', 'chars': ['ope:smug:point', 'ope2:grin:cheer'], 'fx': ['sparks'], 'shots': 'wcx'},
-    {'bg': 'radar', 'chars': ['sci:worried:point'], 'shots': 'wcw'},
+    {'bg': 'oldoffice', 'chars': ['ope:shock:cover', 'ope2:shock:cheer'], 'fx': ['sparks'], 'shots': 'wcxw'},
+    {'bg': 'oldoffice', 'chars': ['ope:smug:point', 'ope2:grin:cheer'], 'fx': ['sparks'], 'shots': 'wcx'},
+    {'bg': 'scope', 'chars': ['sci:worried:point'], 'shots': 'wcw'},
     {'bg': 'gold', 'chars': ['sci:worried:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

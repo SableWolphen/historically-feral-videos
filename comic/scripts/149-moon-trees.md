@@ -16,6 +16,6 @@
 | 4 | Scene: sunny. Tag: **ABOUT 420 SEEDLINGS**. | "Almost all of them grew. They looked exactly like normal trees." |
 | 5 | Scene: city. Tag: **AMERICA'S 200TH BIRTHDAY**. | "So for the country's two hundredth birthday, they gave them away. One went to the White House. One went to the emperor of Japan. The rest went to parks and schools." |
 | 6 | Scene: office. Tag: **OOPS**. | "And nobody kept a good list." |
-| 7 | Scene: school. Tag: **1996: A THIRD GRADE CLASS**. | "Twenty years later, a third grade teacher in Indiana and her class found a tree with a little sign. Moon tree. So they emailed NASA." |
+| 7 | Scene: school. Tag: **1996: A THIRD GRADE CLASS**. | "Twenty years later, a third grade teacher and her class found a tree with a little sign. Moon tree. So they emailed NASA." |
 | 8 | Scene: office. Speech bubble: **"WE HAVE MOON TREES?!"**. | "The scientist who answered had never even heard of them. So he put up a website, asking people to help find the rest." |
 | 9 | Scene: gold. On screen: **Have you ever seen one?**. | "People are still finding them. And in 2022, NASA sent up new seeds, to make more." |

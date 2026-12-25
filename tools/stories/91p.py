@@ -12,7 +12,7 @@ ROWS = [
     {'bg': 'study', 'chars': ['clerk:determined:hold:scroll'], 'fx': ['papers'], 'shots': 'wcw'},
     {'bg': 'temple', 'chars': ['pope:worried:hold:scroll'], 'shots': 'wcw'},
     {'bg': 'throne', 'chars': ['pope:determined:point'], 'shots': 'wcw'},
-    {'bg': 'office', 'chars': ['king:angry:shrug'], 'shots': 'wcw'},
+    {'bg': 'oldoffice', 'chars': ['king:angry:shrug'], 'shots': 'wcw'},
     {'bg': 'village', 'chars': ['clerk:tired:hold:letter', 'man:worried:down'], 'shots': 'wcx'},
     {'bg': 'street', 'chars': ['man:angry:fist', 'wife:angry:fist'], 'fx': ['papers'], 'shots': 'wcx'},
     {'bg': 'study', 'chars': ['pain:smug:hold:brush'], 'shots': 'wcw'},

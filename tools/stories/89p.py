@@ -12,7 +12,7 @@ ROWS = [
     {'bg': 'home', 'chars': ['lady:shock:cover', 'man:gag:cover'], 'shots': 'wcx'},
     {'bg': 'school', 'chars': ['ben:smug:point'], 'shots': 'wcw'},
     {'bg': 'store', 'chars': ['ben:determined:point', 'man:shock:down'], 'shots': 'wcx'},
-    {'bg': 'office', 'chars': ['mil:smug:hold:cash', 'ben:grin:down'], 'shots': 'wxcw'},
+    {'bg': 'oldoffice', 'chars': ['mil:smug:hold:cash', 'ben:grin:down'], 'shots': 'wxcw'},
     {'bg': 'store', 'chars': ['mil:laugh:hold:cash', 'lady:happy:cheer'], 'shots': 'wcx'},
     {'bg': 'lab', 'chars': ['doc:angry:hold:scroll'], 'shots': 'wcw'},
     {'bg': 'kitchen', 'chars': ['kid:happy:hold:sandwich', 'lady:happy:down'], 'shots': 'wcx'},

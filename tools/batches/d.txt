@@ -8,9 +8,9 @@ cast: car=goat.suit.brown.glasses ope=fox.suit.green ope2=raccoon.suit.blue min=
 - orbit | . | fx=embers shots=p | T: 17.6 HOURS LATER | He'd just seen a solar flare. And about eighteen hours later, the blast reached us.
 - aurora | min:happy:cheer min2:worried:shrug | shots=wcx | B: GOOD MORNING! | The night sky lit up red and green. In the Rocky Mountains it got so bright that gold miners thought it was morning, and started making breakfast.
 - beach | . | . | T: SEEN NEAR THE EQUATOR | People saw the northern lights in Cuba, in Hawaii, and even in Colombia, close to the equator.
-- office | ope:shock:cover ope2:shock:cheer | fx=sparks shots=wcxw | T: THE TELEGRAPH WENT CRAZY | Telegraphs were the internet back then, and lines failed all over the world. Some operators got shocked by their own machines.
-- office | ope:smug:point ope2:grin:cheer | fx=sparks shots=wcx | T: UNPLUGGED, AND STILL WORKING | Then two operators, in Boston and Portland, tried something wild. They disconnected their batteries. And for about two hours, they sent messages using only the power from the storm.
-- radar | sci:worried:point | shots=wcw | T: JULY 2012: A NEAR MISS | It could happen again. In 2012, a storm that big crossed Earth's path. It missed us by about nine days.
+- oldoffice | ope:shock:cover ope2:shock:cheer | fx=sparks shots=wcxw | T: THE TELEGRAPH WENT CRAZY | Telegraphs were the internet back then, and lines failed all over the world. Some operators got shocked by their own machines.
+- oldoffice | ope:smug:point ope2:grin:cheer | fx=sparks shots=wcx | T: UNPLUGGED, AND STILL WORKING | Then two operators, in Boston and Portland, tried something wild. They disconnected their batteries. And for about two hours, they sent messages using only the power from the storm.
+- scope | sci:worried:point | shots=wcw | T: JULY 2012: A NEAR MISS | It could happen again. In 2012, a storm that big crossed Earth's path. It missed us by about nine days.
 - gold | sci:worried:shrug | fx=motes shots=wcw lower=150 | Q: What would you do offline? | Today it could knock out power and satellites, and do more than two trillion dollars of damage in the US alone.
 
 ### 107 tunguska | Something Exploded Over Siberia in 1908 ☄️ | It flattened a forest | adventure | 142
@@ -21,7 +21,7 @@ cast: wit=bear.sweater.brown kul=wolf.suit.olive.glasses kul2=badger.sweater.gre
 map1: 97,58,60; Tunguska,101.9,60.89,1; Moscow,37.6,55.75,0; Siberia,100,66.5,2
 - sunset | . | back=meteor shots=pp | S: KABOOM | In 1908, something exploded in the sky over Siberia, and flattened a whole forest.
 - map | . | . | T: JUNE 30, 1908. 7:14 AM | Luckily, it was in the middle of nowhere. Hardly anybody lived there.
-- cabin | wit:shock:cover | shots=wcw | T: 40 MILES AWAY | A man forty miles away said the sky split in two, and it was covered with fire. He felt so hot that he thought his shirt was burning. Then the blast threw him off his feet.
+- logs | wit:shock:cover | shots=wcw | T: 40 MILES AWAY | A man forty miles away said the sky split in two, and it was covered with fire. He felt so hot that he thought his shirt was burning. Then the blast threw him off his feet.
 - night | sco:shock:hold:newspaper | shots=wcw | T: NIGHTS THAT GLOWED | For days, the night sky glowed all over Europe and Asia. People said you could take pictures at midnight.
 - office | kul:determined:hold:blueprint | shots=wcw | T: NOBODY WENT TO LOOK | It took nineteen years for a scientist to finally reach it. In 1927, Leonid Kulik went looking for a giant crater.
 - sunset | kul:shock:down kul2:shock:cover | back=fallentrees shots=pwcx | T: 830 SQUARE MILES | There wasn't one. Instead he found trees lying flat, in every direction, for eight hundred and thirty square miles.
@@ -39,11 +39,11 @@ map1: 4.8,51.5,4.5; Baarle,4.93,51.44,1; Antwerp,4.4,51.22,0; Rotterdam,4.48,51.
 - map | . | . | T: BAARLE | It's called Baarle. It's in the Netherlands. Except for the parts that are in Belgium.
 - village | bel:smug:shrug dut:worried:shrug | shots=wcx | T: 22 BITS OF BELGIUM | There are twenty two little pieces of Belgium scattered around in it. And inside some of those, there are little pieces of the Netherlands.
 - throne | lor:determined:hold:scroll duk:smug:hold:scroll | fx=papers shots=wcxw | T: BLAME THE MIDDLE AGES | It goes back to the Middle Ages. A lord and a duke kept trading, selling, and splitting up land. And they were really picky about it.
-- office | off:tired:cover | fx=papers shots=wcw | T: 1843 | In 1843, the two countries tried to clean up their border. When they got to Baarle, they mostly just left it like it was.
+- oldoffice | off:tired:cover | fx=papers shots=wcw | T: 1843 | In 1843, the two countries tried to clean up their border. When they got to Baarle, they mostly just left it like it was.
 - street | dut:happy:point | shots=wcw | T: LOOK DOWN | So today the border is marked on the streets. And every house has a number with a flag, so you know where you are.
 - sunny | lady:laugh:point | back=halfhouse shots=pwc | T: 1 DOOR, 2 ADDRESSES | One house has the border going right through its front door. So it has two house numbers, one for each country.
 - village | bel:laugh:hold:mug dut:laugh:hold:mug | fx=confetti shots=wcx | T: PEOPLE LOVE IT | You'd think it would be a nightmare. But now it's what the town is famous for.
-- gold | lady:happy:shrug | fx=motes shots=wcw lower=150 | Q: Which side would you sleep on? | Two mayors, two police forces, and one very confusing town.
+- gold | lady:happy:shrug | fx=motes shots=wcw lower=150 | Q: Which side would you sleep on? | Two mayors, two countries, and one very confusing town.
 
 ### 109 bir-tawil | The Land No Country Wants 🏜️ | The land nobody wants | playful | 142
 caption: 795 square miles, totally unclaimed. Would you plant a flag?
@@ -56,8 +56,8 @@ map1: 34,22.5,14; Bir Tawil,33.74,21.87,1; Egypt,31,25.5,2; Sudan,31.5,18.6,2; R
 - study | bri:smug:hold:pen | shots=wcw | T: 1899: A STRAIGHT LINE | It all started with the British, who ran the area back then. In 1899, they drew the border as a straight line on a map.
 - desert | bri:worried:hold:scroll | shots=wcw | T: 1902: A WIGGLY LINE | Then they noticed that people actually lived there, and their grazing land crossed the line. So in 1902, they drew a second, wiggly line.
 - harbor | egy:determined:point sud:determined:point | shots=wcx | T: THE GOOD PART | Now, there's another piece of land next door, called Halaib. It's on the Red Sea, and it's ten times bigger. Both countries want that one.
-- office | egy:smug:hold:scroll | shots=wcw | T: EGYPT'S MAP | With the first line, Egypt gets Halaib. But then Bir Tawil belongs to Sudan.
-- office | sud:smug:hold:scroll | shots=wcw | T: SUDAN'S MAP | With the second line, Sudan gets Halaib. But then Bir Tawil belongs to Egypt.
+- oldoffice | egy:smug:hold:scroll | shots=wcw | T: EGYPT'S MAP | With the first line, Egypt gets Halaib. But then Bir Tawil belongs to Sudan.
+- oldoffice | sud:smug:hold:scroll | shots=wcw | T: SUDAN'S MAP | With the second line, Sudan gets Halaib. But then Bir Tawil belongs to Egypt.
 - desert | egy:angry:point sud:angry:point | shots=wcx | T: IT'S A TRAP | So if either one claims Bir Tawil, it's admitting that the other side's map is right. So they both say, not mine.
 - gold | kin:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you claim it? | People keep going there, or just going online, and naming themselves king. So far, no country has agreed.
 
@@ -67,9 +67,9 @@ tags: #historytok #womenshistory #travel #truestory #furrytok
 src: Wikipedia, "Around the World in Seventy-Two Days"; Library of Congress
 cast: nel=fox.suit.brown bos=boar.suit.black.glasses ver=badger.suit.navy riv=poodle.suit.purple off=walrus.mil.navy.officer mon=monkey.sweater.red
 map5: 0,20,300; New York,-74,40.7,1; London,0,51.5,0; Singapore,103.8,1.35,0; Hong Kong,114.2,22.3,0; San Francisco,-122.4,37.8,0
-- harbor | nel:determined:cheer | back=ship shots=wcw | S: ALL ABOARD | In 1889, a reporter set out to go around the world faster than anybody ever had. By herself.
-- office | nel:determined:point bos:laugh:shrug | shots=wcx | T: NELLIE BLY | Her name was Nellie Bly. There was a hit book called Around the World in Eighty Days. She told her newspaper she could beat it.
-- office | bos:angry:point nel:angry:down | shots=wcx | B: SEND A MAN. | At first her boss said no. He said she'd need a man to protect her, and too many suitcases. She said, go ahead, and I'll beat him.
+- harbor | nel:determined:cheer | back=steamer shots=wcw | S: ALL ABOARD | In 1889, a reporter set out to go around the world faster than anybody ever had. By herself.
+- oldoffice | nel:determined:point bos:laugh:shrug | shots=wcx | T: NELLIE BLY | Her name was Nellie Bly. There was a hit book called Around the World in Eighty Days. She told her newspaper she could beat it.
+- oldoffice | bos:angry:point nel:angry:down | shots=wcx | B: SEND A MAN. | At first her boss said no. He said she'd need a man to protect her, and too many suitcases. She said, go ahead, and I'll beat him.
 - harbor | nel:smug:hold:gift | shots=wcw | T: ONE SMALL BAG | So on November fourteenth she left New Jersey, with one dress, one coat, and one small bag.
 - study | ver:happy:cheer nel:happy:down | shots=wcx | T: SHE MET JULES VERNE | In France, she stopped to meet the man who wrote the book.
 - map | . | . | T: SHIPS, TRAINS, AND A RICKSHAW | Then Italy, Egypt, Sri Lanka, Singapore. She bought a monkey in Singapore.
@@ -98,29 +98,29 @@ tags: #historytok #circus #niagarafalls #truestory #furrytok
 src: Wikipedia, "Charles Blondin"; Smithsonian Magazine, "The Daredevil of Niagara Falls"
 cast: blo=squirrel.sweater.pink col=badger.suit.brown lady=poodle.suit.purple man=bear.suit.navy.tophat che=squirrel.sweater.pink
 map1: -78.5,43.3,6; Niagara Falls,-79.07,43.08,1; Toronto,-79.38,43.65,0; Buffalo,-78.88,42.89,0; New York,-76.4,42.9,2
-- niagara | . | back=ropewalk shots=pp | S: SIZZLE | In 1859, a man walked out on a rope near Niagara Falls, and stopped in the middle to cook an omelet.
+- niagara | . | back=ropewalk shots=pp | S: SIZZLE | This man walked out on a rope near Niagara Falls, and stopped in the middle to cook an omelet.
 - map | . | . | T: CHARLES BLONDIN | He was a French circus performer, who went by the name Charles Blondin.
-- niagara | blo:smug:point | back=rope shots=pwc | T: 160 FEET UP | He stretched a rope across the river gorge. It was eleven hundred feet long, three inches thick, and a hundred and sixty feet above the water. No net.
+- niagara | blo:smug:point | back=rope shots=pwc | T: OVER 150 FEET UP | He stretched a rope across the river gorge. It was more than a thousand feet long, only a few inches thick, and more than a hundred and fifty feet above the water. No net.
 - street | lady:shock:cover man:shock:point | shots=wcx | T: JUNE 30, 1859 | Huge crowds came. A lot of them were sure he was going to fall.
 - niagara | . | back=ropewalk shots=pp | T: HE GOT BORED | He made it. Then he did it again, and it wasn't hard enough. So he did it blindfolded. Then in a sack. Then on stilts. Then pushing a wheelbarrow.
 - kitchen | che:happy:hold:sandwich | shots=wcw | T: LUNCH TIME | One time he carried out a little stove, sat down in the middle, and made himself an omelet.
-- office | blo:smug:point col:shock:cover | shots=wcx | B: GET ON MY BACK. | And then he asked his manager, Harry Colcord, to climb on his back.
-- niagara | . | back=ropecarry shots=ppp | T: DON'T LOOK DOWN | He told him, be a part of me. If I sway, sway with me. Don't try to balance yourself. And he carried him all the way across.
+- oldoffice | blo:smug:point col:shock:cover | shots=wcx | B: GET ON MY BACK. | And then he asked his manager, Harry Colcord, to climb on his back.
+- niagara | . | back=ropecarry shots=ppp | T: DON'T LOOK DOWN | He told him, you're not Colcord anymore, you're Blondin. If I sway, sway with me. And he carried him all the way across.
 - gold | blo:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you get on his back? | He was still doing it at seventy one years old. And he died at home, at seventy two.
 
 ### 113 great-impostor | A Fake Doctor Did Real Surgery on a Warship 🩺 | The fake doctor who saved lives | adventure | 116
 caption: He was never a doctor. Or a monk. Or a professor. But he got the jobs. Hero or criminal?
 tags: #historytok #truestory #conman #koreanwar #furrytok
 src: Wikipedia, "Ferdinand Waldo Demara"; Legion Magazine
-cast: dem=tanuki.suit.brown mon=tanuki.robe.brown doc=tanuki.robe.white sol=retriever.mil.green cap=husky.mil.navy.officer mom=rabbit.suit.pink war=bear.mil.grey.officer
+cast: dem=tanuki.suit.brown mon=tanuki.robe.brown doc=tanuki.robe.white sol=retriever.mil.green cap=husky.mil.navy.officer cyr=badger.robe.white.glasses war=bear.mil.grey.officer
 - sub | doc:worried:hold:glass | shots=wcw | S: UH OH | In the Korean War, a Navy ship had a surgeon who saved lives. There was just one problem. He wasn't a doctor.
 - study | dem:smug:hold:letter | fx=papers shots=wcw | T: FERDINAND DEMARA | His name was Ferdinand Demara, and pretending was his whole life. He borrowed other people's names and papers, and just showed up for work.
-- cabin | mon:neutral:down | shots=wcw | T: MONK. PROFESSOR. DEPUTY. | He'd been a monk, a psychology professor, and a sheriff's deputy. All fake.
+- logs | mon:neutral:down | shots=wcw | T: MONK. PROFESSOR. DEPUTY. | He'd been a monk, a psychology professor, and a sheriff's deputy. All fake.
 - office | dem:smug:hold:letter cap:happy:down | shots=wcx | T: 1951 | In 1951, he joined the Canadian navy, using a real doctor's name. Joseph Cyr. They put him on a warship, and sent him to Korea.
 - sub | sol:tired:down doc:shock:down | shots=wxcw | B: DOCTOR, WE NEED YOU! | Then badly wounded men were brought on board. They needed surgery right away. And everybody looked at him.
-- study | doc:determined:hold:scroll | shots=wcw | T: HE READ A TEXTBOOK | The story goes that he ran to his cabin, speed read a medical textbook, came back, and operated. And his patients survived.
+- study | doc:determined:hold:scroll | shots=wcw | T: HE READ A TEXTBOOK | The story goes that he looked it up in a medical textbook, and then he operated. And it worked.
 - curtain | cap:happy:hold:newspaper | shots=wcw | T: TOO GOOD | The Navy was so proud that they put out the news. Which was a big mistake.
-- home | mom:shock:hold:newspaper cap:shock:down | shots=wcx | B: THAT'S NOT MY SON. | Because the real doctor's family saw it. The ship got a message that their hero was a fake. His captain couldn't believe it.
+- home | cyr:shock:hold:newspaper cap:shock:down | shots=wcx | B: THAT'S... ME? | Because the real Doctor Cyr read it, back home in Canada. Soon the ship got a message that their hero was a fake. The crew couldn't believe it.
 - gold | dem:smug:shrug | fx=motes shots=wcw lower=150 | Q: Hero or criminal? | They sent him home, and never charged him. Later he worked in a Texas prison under a fake name, until a prisoner recognized him from a magazine.
 
 ### 114 captain-kopenick | He Robbed a Town With Just a Costume 🎖️ | He robbed a town in a costume | playful | 122
@@ -135,7 +135,7 @@ map1: 11.8,52.3,9; Berlin,13.4,52.52,1; Hamburg,10,53.55,0; Germany,10.2,51.2,2
 - store | old:smug:hold:cash | shots=wcw | T: SHOPPING TRIP | So he bought pieces of an army captain's uniform, from different second hand shops. He put it on, and he went outside.
 - street | voi:determined:point sol:shock:down sol2:worried:down | shots=wcxw | B: YOU THERE. FOLLOW ME. | He stopped some soldiers on the street, and just told them to come with him. And they did. He ended up with about ten of them.
 - train | voi:smug:down sol:neutral:down | back=loco shots=wcx | T: THEY TOOK THE TRAIN | They all took the train to a town called Köpenick, and marched into the town hall.
-- office | voi:angry:point may:shock:cheer | shots=wcxw | T: YOU'RE UNDER ARREST | He had the soldiers block the doors. He arrested the mayor. Then he took four thousand marks from the town's money, and even gave them a receipt.
+- oldoffice | voi:angry:point may:shock:cheer | shots=wcxw | T: YOU'RE UNDER ARREST | He had the soldiers block the doors. He arrested the mayor. Then he took four thousand marks from the town's money, and even gave them a receipt.
 - street | old:smug:hold:cash cop:shock:point | shots=wcx | T: 10 DAYS OF FREEDOM | Then he told the soldiers to stay there, changed his clothes, and left. They caught him ten days later.
 - gold | old:laugh:cheer | fx=motes shots=wcw lower=150 | Q: Would you have followed him? | He got four years in prison. But everybody thought it was so funny that the emperor let him out early. And he went on tour, as the Captain.
 
@@ -150,10 +150,10 @@ map1: -2.8,51.5,4.5; Almondsbury,-2.57,51.55,1; London,-.12,51.5,0; England,-1.6
 - home | car:worried:point wor:worried:shrug | shots=wcx | T: ONE CLUE | A rich couple took her in. She called herself Caraboo. When she saw a picture of a pineapple, she got excited, and said a word for it in another language.
 - harbor | sai:smug:point car:determined:cheer | shots=wcx | B: I SPEAK HER LANGUAGE. | Then a Portuguese sailor came along and said he could translate. He said she was a princess, from an island called Javasu.
 - storm | car:shock:cheer | fx=rain back=ship shots=wcw | T: KIDNAPPED BY PIRATES | And that pirates had kidnapped her, and she'd jumped off their ship and swum to shore.
-- throne | car:smug:hold:saber lady:happy:cheer doc:happy:down | shots=wcxw | T: CELEBRITY | People loved her. She fenced, she danced, she climbed trees. An expert even said she was the real thing.
-- office | nea:shock:hold:newspaper | shots=wcw | B: THAT'S MARY! | Then her picture got in the newspaper. And a woman who ran a boarding house said, wait. I know her.
+- throne | car:smug:hold:saber lady:happy:cheer doc:happy:down | shots=wcxw | T: CELEBRITY | People loved her. She fenced, she swam, she used a bow and arrow. An expert even said she was the real thing.
+- oldoffice | nea:shock:hold:newspaper | shots=wcw | B: THAT'S MARY! | Then her picture got in the newspaper. And a woman who ran a boarding house said, wait. I know her.
 - village | mar:worried:shrug | shots=wcw | T: MARY WILLCOCKS | She was Mary Willcocks, a shoemaker's daughter from Devon. There was no island. She had invented the whole language.
-- gold | mar:laugh:shrug | fx=motes shots=wcw lower=150 | Q: Would you have believed her? | She wasn't really punished. They put her on a ship to America. Later she came back to England, and sold leeches to a hospital.
+- gold | mar:laugh:shrug | fx=motes shots=wcw lower=150 | Q: Would you have believed her? | That summer, she got on a ship to America. Later she came back to England, and sold leeches to a hospital.
 
 ### 116 tichborne | A Butcher Said He Was Her Long Lost Son ⚖️ | He said he was her dead son | adventure | 126
 caption: The body didn't match. The voice didn't match. She believed him anyway. Would you?
@@ -181,10 +181,10 @@ map1: 11.2,46.8,7; Found here,10.84,46.78,1; Innsbruck,11.4,47.27,0; Italy,11.6,
 - map | . | . | T: SEPTEMBER 19, 1991 | They were high up in the mountains, right by the border of Austria and Italy.
 - alps | cop:worried:down hik:worried:down | shots=wcx | T: A LOST CLIMBER? | At first everybody thought it was a modern climber who'd had an accident. Then they saw his axe. It was made of copper.
 - lab | sci:shock:point | shots=wcw | T: MEET ÖTZI | Scientists tested him. He died more than five thousand years ago. He was older than the pyramids of Egypt.
-- cabin | otz:neutral:down | fx=embers shots=wcw | T: 61 TATTOOS | So we know a lot about him. He was about forty five. He had sixty one tattoos, bad teeth, and sore knees. He was carrying a bow, arrows, and a pouch of tools.
+- cavern | otz:neutral:down | fx=embers shots=wcw | T: 61 TATTOOS | So we know a lot about him. He was about forty five. He had sixty one tattoos, bad teeth, and sore knees. He was carrying a bow, arrows, and a pouch of tools.
 - alps | cop:determined:point off:determined:point | shots=wcx | T: ITALY, BY 101 YARDS | Then Italy and Austria both wanted him. So they measured. He was inside of Italy, by about a hundred yards.
 - lab | sci:shock:hold:scroll | shots=wcw | B: THERE'S AN ARROW IN HIM. | And ten years later, a scan found what everybody had missed. There was an arrowhead in his shoulder. Somebody had shot him from behind.
-- cabin | otz:worried:down | fx=embers shots=wcw | T: HIS LAST MEAL | About two hours before that, he'd eaten a big meal. Wild goat, deer, and wheat. So he probably didn't know anybody was after him.
+- cavern | otz:worried:down | fx=embers shots=wcw | T: HIS LAST MEAL | About two hours before that, he'd eaten a big meal. Wild goat, deer, and wheat. So he probably didn't know anybody was after him.
 - gold | sci:worried:shrug | fx=motes shots=wcw lower=150 | Q: Who do you think did it? | It's the oldest cold case in the world. In every way.
 
 ### 118 terracotta-army | Farmers Digging a Well Found 8,000 Soldiers 🗿 | They dug a well. Found an army. | adventure | 118

@@ -11,7 +11,7 @@
 | Time | On screen | Narrator |
 |---|---|---|
 | 1 | Scene: street. SFX: **WAAAH**. | "A rich man once left his fortune to whoever in Toronto could have the most babies." |
-| 2 | Scene: office. Tag: **CHARLES VANCE MILLAR**. | "Charles Millar was a wealthy lawyer who loved practical jokes. And he saved the best ones for his will." |
+| 2 | Scene: oldoffice. Tag: **CHARLES VANCE MILLAR**. | "Charles Millar was a wealthy lawyer who loved practical jokes. And he saved the best ones for his will." |
 | 3 | Scene: study. Tag: **DIED IN 1926**. | "When he died in 1926, his lawyers opened it up. And it was one long prank." |
 | 4 | Scene: beach. Tag: **PRANK 1**. | "He left a vacation house in Jamaica to three men who disliked each other. They had to share it." |
 | 5 | Scene: store. Tag: **PRANK 2**. | "He left brewery stock to preachers who were against drinking." |

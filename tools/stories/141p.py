@@ -14,8 +14,8 @@ ROWS = [
     {'bg': 'sea', 'back': ['ship'], 'shots': 'p'},
     {'bg': 'throne', 'chars': ['kin:happy:hold:scroll', 'gar:happy:down'], 'back': ['pineapple'], 'shots': 'wcx'},
     {'bg': 'kitchen', 'chars': ['gar:tired:hold:shovel'], 'fx': ['embers'], 'shots': 'wcw'},
-    {'bg': 'store', 'chars': ['mer:grin:hold:cash'], 'back': ['pineapple'], 'shots': 'wcw'},
-    {'bg': 'store', 'chars': ['mer:smug:point', 'lady:happy:hold:coin'], 'shots': 'wcx'},
+    {'bg': 'logs', 'chars': ['mer:grin:hold:cash'], 'back': ['pineapple'], 'shots': 'wcw'},
+    {'bg': 'logs', 'chars': ['mer:smug:point', 'lady:happy:hold:coin'], 'shots': 'wcx'},
     {'bg': 'home', 'chars': ['gue:gag:cover', 'gue2:shock:point'], 'back': ['pineapple'], 'shots': 'wcx'},
     {'bg': 'gold', 'chars': ['lady:laugh:cheer'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

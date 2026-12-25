@@ -10,11 +10,11 @@ CAST = {'ben': ('goat', {'coat': '#3c3a5c', 'coatdk': '#121030', 'scarf': 'suit'
 ROWS = [
     {'bg': 'study', 'chars': ['ben:smug:down', 'tou:shock:point'], 'shots': 'wcx'},
     {'bg': 'study', 'chars': ['ben:happy:point'], 'shots': 'wcw'},
-    {'bg': 'office', 'chars': ['ben:determined:hold:scroll', 'doc:shock:down'], 'shots': 'wcx'},
+    {'bg': 'oldoffice', 'chars': ['ben:determined:hold:scroll', 'doc:shock:down'], 'shots': 'wcx'},
     {'bg': 'lab', 'chars': ['doc:worried:down'], 'shots': 'wcw'},
     {'bg': 'lab', 'chars': ['doc:gag:cover'], 'shots': 'wcw'},
     {'bg': 'school', 'chars': ['stu:grin:cover', 'stu2:laugh:cheer'], 'shots': 'wcx'},
-    {'bg': 'office', 'chars': ['pro:worried:shrug', 'ben:smug:down'], 'shots': 'wcx'},
+    {'bg': 'oldoffice', 'chars': ['pro:worried:shrug', 'ben:smug:down'], 'shots': 'wcx'},
     {'bg': 'city', 'chars': ['tou:happy:cheer'], 'shots': 'wcw'},
     {'bg': 'gold', 'chars': ['ben:laugh:cheer'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

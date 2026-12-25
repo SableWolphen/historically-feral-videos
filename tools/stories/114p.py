@@ -16,7 +16,7 @@ ROWS = [
     {'bg': 'store', 'chars': ['old:smug:hold:cash'], 'shots': 'wcw'},
     {'bg': 'street', 'chars': ['voi:determined:point', 'sol:shock:down', 'sol2:worried:down'], 'shots': 'wcxw'},
     {'bg': 'train', 'chars': ['voi:smug:down', 'sol:neutral:down'], 'back': ['loco'], 'shots': 'wcx'},
-    {'bg': 'office', 'chars': ['voi:angry:point', 'may:shock:cheer'], 'shots': 'wcxw'},
+    {'bg': 'oldoffice', 'chars': ['voi:angry:point', 'may:shock:cheer'], 'shots': 'wcxw'},
     {'bg': 'street', 'chars': ['old:smug:hold:cash', 'cop:shock:point'], 'shots': 'wcx'},
     {'bg': 'gold', 'chars': ['old:laugh:cheer'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

@@ -13,10 +13,10 @@ ROWS = [
     {'bg': 'street', 'chars': ['off:angry:point', 'eif:shock:cover'], 'back': ['eiffel'], 'shots': 'pwx'},
     {'bg': 'office', 'chars': ['eif:happy:hold:blueprint'], 'shots': 'wcw'},
     {'bg': 'street', 'chars': ['art:angry:fist', 'art2:angry:point'], 'back': ['eiffel'], 'shots': 'wcx'},
-    {'bg': 'store', 'chars': ['mau:angry:hold:mug', 'wai:worried:shrug'], 'shots': 'wcx'},
+    {'bg': 'store', 'chars': ['mau:angry:hold:coffee', 'wai:worried:shrug'], 'shots': 'wcx'},
     {'bg': 'night', 'chars': ['eif:worried:cover'], 'shots': 'wcw'},
-    {'bg': 'radar', 'chars': ['rad:happy:point', 'eif:laugh:cheer'], 'shots': 'wcx'},
-    {'bg': 'radar', 'chars': ['rad:smug:point', 'ger:angry:shrug'], 'fx': ['static'], 'shots': 'wcx'},
+    {'bg': 'scope', 'chars': ['rad:happy:point', 'eif:laugh:cheer'], 'shots': 'wcx'},
+    {'bg': 'scope', 'chars': ['rad:smug:point', 'ger:angry:shrug'], 'fx': ['static'], 'shots': 'wcx'},
     {'bg': 'street', 'chars': ['off:smug:hold:scissors'], 'back': ['eiffel'], 'shots': 'wcw'},
     {'bg': 'gold', 'chars': ['eif:laugh:cheer'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},
 ]

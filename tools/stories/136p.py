@@ -10,7 +10,7 @@ CAST = {'boss': ('badger', {'coat': '#34487c', 'coatdk': '#10163c', 'glasses': T
 ROWS = [
     {'bg': 'lab', 'chars': ['per:shock:cheer'], 'fx': ['popcorn'], 'shots': 'wcw'},
     {'bg': 'study', 'chars': ['per:determined:hold:scroll'], 'shots': 'wcw'},
-    {'bg': 'radar', 'chars': ['per:determined:point', 'sol:neutral:down'], 'shots': 'wcx'},
+    {'bg': 'scope', 'chars': ['per:determined:point', 'sol:neutral:down'], 'shots': 'wcx'},
     {'bg': 'lab', 'chars': ['per:shock:down'], 'shots': 'wcw'},
     {'bg': 'lab', 'chars': ['per:happy:point', 'cow:worried:down'], 'shots': 'wcx'},
     {'bg': 'kitchen', 'chars': ['per:laugh:cheer'], 'fx': ['popcorn'], 'shots': 'wcw'},

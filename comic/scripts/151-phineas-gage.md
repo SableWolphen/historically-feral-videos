@@ -16,6 +16,6 @@
 | 4 | Scene: street. Speech bubble: **"HERE'S BUSINESS FOR YOU."**. | "And within minutes, he was talking. He rode into town sitting up in a cart. When the doctor came, he was waiting for him outside the hotel." |
 | 5 | Scene: home. Tag: **NOBODY EXPECTED THIS**. | "He got a terrible infection, and he lost the sight in one eye. But he lived." |
 | 6 | Scene: school. Tag: **NO LONGER GAGE**. | "You may have heard that it turned him into a different person. His doctor wrote that he got rude and stubborn. His friends said he was no longer Gage." |
-| 7 | Scene: road. Tag: **THE PART THEY LEAVE OUT**. | "But that story got exaggerated. A few years later he moved to Chile, and drove stagecoaches with six horses. A doctor who knew him there said his mind was fine." |
+| 7 | Scene: sunny. Tag: **THE PART THEY LEAVE OUT**. | "But that story got exaggerated. A few years later he moved to Chile, and drove stagecoaches with six horses. A doctor who knew him there said his mind was fine." |
 | 8 | Scene: lab. Tag: **HE CHANGED SCIENCE**. | "He helped show scientists that different parts of the brain do different jobs." |
 | 9 | Scene: gold. On screen: **Did you learn about him?**. | "And he kept the iron bar with him for the rest of his life. He called it his constant companion." |

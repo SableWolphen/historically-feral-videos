@@ -10,10 +10,10 @@ CAST = {'alc': ('weasel', {'coat': '#6a4aa8', 'coatdk': '#241450', 'glasses': Tr
 ROWS = [
     {'bg': 'study', 'back': ['book'], 'fx': ['motes'], 'shots': 'pp'},
     {'bg': 'study', 'chars': ['voy:shock:hold:letter'], 'back': ['book'], 'shots': 'pwc'},
-    {'bg': 'cabin', 'chars': ['mon:worried:shrug'], 'back': ['book'], 'shots': 'pwc'},
+    {'bg': 'logs', 'chars': ['mon:worried:shrug'], 'back': ['book'], 'shots': 'pwc'},
     {'bg': 'sunny', 'chars': ['voy:worried:hold:flower'], 'shots': 'wcw'},
     {'bg': 'lab', 'chars': ['alc:angry:hold:scroll'], 'fx': ['papers'], 'shots': 'wcw'},
-    {'bg': 'radar', 'chars': ['cod:tired:cover', 'cod2:angry:hold:paper'], 'shots': 'wcxw'},
+    {'bg': 'scope', 'chars': ['cod:tired:cover', 'cod2:angry:hold:paper'], 'shots': 'wcxw'},
     {'bg': 'lab', 'chars': ['sci:determined:point'], 'back': ['book'], 'shots': 'wcw'},
     {'bg': 'office', 'chars': ['cod2:smug:shrug', 'voy:shock:down'], 'shots': 'wcx'},
     {'bg': 'gold', 'chars': ['voy:worried:hold:letter'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},

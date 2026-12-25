@@ -3,7 +3,7 @@
 - **Video file:** comic/painted/126-ancient-vending.mp4
 - **Title:** Ancient Greeks Had a Vending Machine 🪙
 - **Hook:** A 2,000 year old vending machine
-- **Caption:** It took coins, and it was built because people were stealing holy water. What would yours sell?
+- **Caption:** It took coins, and it sold holy water. What would yours sell?
 - **Hashtags:** #historytok #ancientgreece #invention #didyouknow #furrytok
 - **Tone:** playful
 - **Checked against:** Wikipedia, "Hero of Alexandria"; Smithsonian Magazine

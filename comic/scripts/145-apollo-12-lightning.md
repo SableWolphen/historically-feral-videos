@@ -17,5 +17,5 @@
 | 5 | Scene: control. Tag: **IN MISSION CONTROL**. | "Back in Houston, the numbers on the screens turned into garbage. They might have to call it off, and send the crew home." |
 | 6 | Scene: control. Speech bubble: **"TRY SCE TO AUX."**. | "Then an engineer named John Aaron spoke up. He was in his twenties. He said, try S C E to aux." |
 | 7 | Scene: control. Speech bubble: **"WHAT IS THAT?"**. | "Nobody knew what that meant. Not the flight director. Not the commander. But John had seen this exact garbage once before, in a test." |
-| 8 | Scene: orbit. SFX: **CLICK**. | "Alan Bean, on the ship, knew the switch. He flipped it. And the screens came back." |
+| 8 | Scene: orbit. SFX: **CLICK**. | "Luckily, the crew found the switch. Alan Bean flipped it. And the screens came back." |
 | 9 | Scene: moon. On screen: **Could you stay that calm?**. | "Five days later, they were walking on the moon. All because one guy remembered one little switch." |

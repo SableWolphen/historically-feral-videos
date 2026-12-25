@@ -16,6 +16,6 @@
 | 4 | Scene: sunny. Tag: **FULL OF AIR**. | "They set up blow up tanks, trucks, cannons and even airplanes, so the enemy would spot them from the sky." |
 | 5 | Scene: night. SFX: **RUMBLE RUMBLE**. | "At night they played recordings of tanks and trucks on giant speakers. You could hear them about fifteen miles away." |
 | 6 | Scene: night. Tag: **FAKE RADIO CALLS**. | "They sent fake radio messages too, copying the way real units talked." |
-| 7 | Scene: radar. Speech bubble: **"THERE'S THOUSANDS OF THEM!"**. | "They tricked the enemy more than twenty times. Near the end of the war, they faked a huge crossing of the Rhine River, to pull German troops away from the real one." |
+| 7 | Scene: sunny. Speech bubble: **"THERE'S THOUSANDS OF THEM!"**. | "They tricked the enemy more than twenty times. Near the end of the war, they faked a huge crossing of the Rhine River, to pull German troops away from the real one." |
 | 8 | Scene: office. Tag: **SECRET UNTIL 1996**. | "And then they couldn't tell anybody. It stayed secret for more than fifty years." |
 | 9 | Scene: gold. On screen: **Would you have fallen for it?**. | "In 2022, they were finally awarded the Congressional Gold Medal." |

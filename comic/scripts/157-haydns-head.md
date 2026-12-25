@@ -15,7 +15,7 @@
 | 3 | Scene: lab. Tag: **WHY?!**. | "They were into a fake science that said you could tell how smart somebody was from the bumps on their head. They wanted to find the music bump." |
 | 4 | Scene: lab. Speech bubble: **"I FOUND THE MUSIC BUMP!"**. | "They said they found it, and that it was very well developed." |
 | 5 | Scene: throne. Tag: **1820. UH OH.**. | "Eleven years later, a prince decided to move Haydn to a nicer grave. They opened it up. And there was a wig, but no head." |
-| 6 | Scene: home. Tag: **IT'S IN THE MATTRESS**. | "The police searched the thief's house. He'd hidden the skull in the mattress, and it's said that his wife lay down on top of it, and told them to go away." |
-| 7 | Scene: throne. Tag: **THE SWITCH**. | "The prince offered money for it. So they gave him a skull. Somebody else's skull." |
+| 6 | Scene: home. Tag: **IT'S IN THE MATTRESS**. | "The police searched the thief's house. He'd hidden the skull in the mattress, and his wife was lying on top of it. So they didn't look there." |
+| 7 | Scene: throne. Tag: **THE SWITCH**. | "The prince still wanted it back. So they finally gave him a skull. Somebody else's skull." |
 | 8 | Scene: temple. Tag: **1954**. | "The real one got passed around for generations. Finally, in 1954, they put Haydn back together." |
 | 9 | Scene: cavern. On screen: **Would you have noticed?**. | "But nobody ever took out the fake one. So today, there are two skulls in Haydn's grave." |

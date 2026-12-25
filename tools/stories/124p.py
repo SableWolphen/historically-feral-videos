@@ -12,7 +12,7 @@ MAPS = {1: (14.5, 38.5, 11.0, [('Syracuse', 15.29, 37.07, 1), ('Rome', 12.5, 41.
 ROWS = [
     {'bg': 'sea', 'back': ['claw'], 'shots': 'pp'},
     {'bg': 'map'},
-    {'bg': 'harbor', 'chars': ['mar:smug:point'], 'back': ['ship'], 'shots': 'wcw'},
+    {'bg': 'harbor', 'chars': ['mar:smug:point'], 'back': ['galley'], 'shots': 'wcw'},
     {'bg': 'study', 'chars': ['arc:determined:hold:blueprint'], 'shots': 'wcw'},
     {'bg': 'sea', 'chars': ['sai:shock:cheer', 'sai2:shock:cover'], 'back': ['claw'], 'shots': 'pwx'},
     {'bg': 'storm', 'chars': ['sai2:shock:cheer'], 'fx': ['chunks'], 'shots': 'wcw'},

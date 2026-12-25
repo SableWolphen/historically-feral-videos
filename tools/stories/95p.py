@@ -12,7 +12,7 @@ ROWS = [
     {'bg': 'control', 'fx': ['static'], 'shots': 'p'},
     {'bg': 'home', 'chars': ['ehm:tired:hold:paper'], 'fx': ['papers'], 'shots': 'wcw'},
     {'bg': 'home', 'chars': ['ehm:shock:hold:pen'], 'shots': 'wcw'},
-    {'bg': 'radar', 'chars': ['sci:determined:point', 'sci2:worried:down'], 'shots': 'wcx'},
+    {'bg': 'scope', 'chars': ['sci:determined:point', 'sci2:worried:down'], 'shots': 'wcx'},
     {'bg': 'night', 'chars': ['sci:tired:cover', 'sci2:sad:down'], 'shots': 'wcx'},
     {'bg': 'lab', 'chars': ['sci2:worried:hold:scroll'], 'shots': 'wcw'},
     {'bg': 'orbit', 'chars': ['ali:smug:shrug'], 'fx': ['motes'], 'shots': 'wcw', 'lower': 150},

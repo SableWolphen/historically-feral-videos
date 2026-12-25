@@ -9,9 +9,9 @@ CAST = {'bos': ('boar', {'coat': '#3c3a5c', 'coatdk': '#121030', 'glasses': True
  'ver': ('badger', {'coat': '#34487c', 'coatdk': '#10163c', 'scarf': 'suit', 'trim': '#d03a44'})}
 MAPS = {5: (0.0, 20.0, 300.0, [('New York', -74.0, 40.7, 1), ('London', 0.0, 51.5, 0), ('Singapore', 103.8, 1.35, 0), ('Hong Kong', 114.2, 22.3, 0), ('San Francisco', -122.4, 37.8, 0)], None)}
 ROWS = [
-    {'bg': 'harbor', 'chars': ['nel:determined:cheer'], 'back': ['ship'], 'shots': 'wcw'},
-    {'bg': 'office', 'chars': ['nel:determined:point', 'bos:laugh:shrug'], 'shots': 'wcx'},
-    {'bg': 'office', 'chars': ['bos:angry:point', 'nel:angry:down'], 'shots': 'wcx'},
+    {'bg': 'harbor', 'chars': ['nel:determined:cheer'], 'back': ['steamer'], 'shots': 'wcw'},
+    {'bg': 'oldoffice', 'chars': ['nel:determined:point', 'bos:laugh:shrug'], 'shots': 'wcx'},
+    {'bg': 'oldoffice', 'chars': ['bos:angry:point', 'nel:angry:down'], 'shots': 'wcx'},
     {'bg': 'harbor', 'chars': ['nel:smug:hold:gift'], 'shots': 'wcw'},
     {'bg': 'study', 'chars': ['ver:happy:cheer', 'nel:happy:down'], 'shots': 'wcx'},
     {'bg': 'map'},
