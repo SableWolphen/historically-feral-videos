@@ -2,6 +2,7 @@
 
 - **Video file:** comic/47-wojtek-the-bear.mp4
 - **Title:** The Army Enlisted an Actual Bear 🐻
+- **Hook:** This bear joined the army
 - **Caption:** He had a rank, a paybook and a favorite drink. Would you want him in your unit?
 - **Hashtags:** #historytok #ww2history #weirdhistory #poland #furrytok
 - **Tone:** warm and funny

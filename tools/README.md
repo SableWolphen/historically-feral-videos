@@ -34,6 +34,10 @@ python3 render.py ../../comic/scripts/06-great-stink.md ../stories/06.py ../../c
 
 Add `--preview` to save one still per shot instead of a video.
 
+## Stronger openings
+
+Add a `- **Hook:** short headline` line under the title in a script. The video then opens with that headline from the first frame, cuts more often, has no silence at the end, asks the closing question out loud and asks people to follow. Length stays at 61 seconds or more.
+
 ## Scene files
 
 Each file in `tools/stories/` has a `CAST` (who the characters are) and one `ROWS` entry per table row in the script: the background, the characters with their faces and poses, and any props. The narration, date tags, sound words, speech bubbles, big text and the closing question all come from the script itself.

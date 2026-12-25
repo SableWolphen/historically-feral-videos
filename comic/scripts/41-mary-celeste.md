@@ -2,6 +2,7 @@
 
 - **Video file:** comic/41-mary-celeste.mp4
 - **Title:** A Ship Was Found Sailing With Nobody on Board 👻
+- **Hook:** Nobody was on this ship
 - **Caption:** 1872. The food was still there. The people weren't. What do you think happened?
 - **Hashtags:** #historytok #mystery #history #ghostship #furrytok
 - **Tone:** mystery, gentle about the family

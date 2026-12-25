@@ -2,6 +2,7 @@
 
 - **Video file:** comic/40-bosco-dog-mayor.mp4
 - **Title:** A Dog Beat Two Humans to Become Mayor 🐕
+- **Hook:** This dog was elected mayor
 - **Caption:** California, 1981. He served for 13 years. Would you vote for him?
 - **Hashtags:** #historytok #funnyhistory #dogtok #california #furrytok
 - **Tone:** funny and sweet

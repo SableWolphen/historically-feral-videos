@@ -2,6 +2,7 @@
 
 - **Video file:** comic/15-mona-lisa-theft.mp4
 - **Title:** He Walked Out of the Louvre With the Mona Lisa 🖼️
+- **Hook:** He walked out with the Mona Lisa
 - **Caption:** 1911. One guy, one closet, one painting. Would you have noticed it was gone?
 - **Hashtags:** #historytok #weirdhistory #monalisa #arthistory #furrytok
 - **Tone:** funny heist

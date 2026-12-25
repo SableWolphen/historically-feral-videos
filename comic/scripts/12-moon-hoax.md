@@ -2,6 +2,7 @@
 
 - **Video file:** comic/12-moon-hoax.mp4
 - **Title:** A Newspaper Said There Were Bat-People on the Moon 🌙
+- **Hook:** They said bats lived on the Moon
 - **Caption:** 1835. People bought it. Literally. Would you have believed it?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #fakenews #furrytok
 - **Tone:** funny

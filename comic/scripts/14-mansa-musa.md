@@ -2,6 +2,7 @@
 
 - **Video file:** comic/14-mansa-musa.mp4
 - **Title:** This King Gave Away So Much Gold It Crashed a City 💰
+- **Hook:** He gave away so much gold it broke a city
 - **Caption:** He might be the richest person who ever lived. Then he went shopping. What would you buy?
 - **Hashtags:** #historytok #history #africanhistory #mali #furrytok
 - **Tone:** fun, admiring

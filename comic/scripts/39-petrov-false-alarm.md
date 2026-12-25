@@ -2,6 +2,7 @@
 
 - **Video file:** comic/39-petrov-false-alarm.mp4
 - **Title:** The Computer Said Missiles Were Coming. He Didn't Believe It.
+- **Hook:** The computer said missiles were coming
 - **Caption:** September 26, 1983. Most people have never heard his name. What would you have done?
 - **Hashtags:** #historytok #history #coldwar #truestory #furrytok
 - **Tone:** tense, serious and calm. No jokes.

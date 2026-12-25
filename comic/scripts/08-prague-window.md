@@ -2,6 +2,7 @@
 
 - **Video file:** comic/08-prague-window.mp4
 - **Title:** They Threw Three Officials Out a Castle Window 🪟
+- **Hook:** Thrown out a castle window
 - **Caption:** 1618. Seventy feet down. Everyone had a different explanation. Which one do you believe?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #prague #furrytok
 - **Tone:** funny, then a quiet serious ending

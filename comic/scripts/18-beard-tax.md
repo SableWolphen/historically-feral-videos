@@ -2,6 +2,7 @@
 
 - **Video file:** comic/18-beard-tax.mp4
 - **Title:** Russia Made Men Pay to Keep Their Beards 🧔
+- **Hook:** Russia taxed beards
 - **Caption:** He shaved them himself, at a party. Would you have paid?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #russia #furrytok
 - **Tone:** funny

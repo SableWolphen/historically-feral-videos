@@ -2,6 +2,7 @@
 
 - **Video file:** comic/10-cher-ami.mp4
 - **Title:** One Pigeon Saved 194 Soldiers 🕊️
+- **Hook:** One pigeon saved 194 soldiers
 - **Caption:** Their own side was shelling them. They had one bird left. Would you have made it?
 - **Hashtags:** #historytok #ww1 #history #truestory #furrytok
 - **Tone:** tense, then proud. No jokes about the injuries.

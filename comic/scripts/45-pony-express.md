@@ -2,6 +2,7 @@
 
 - **Video file:** comic/45-pony-express.mp4
 - **Title:** The Pony Express Only Lasted a Year and a Half 🐎
+- **Hook:** The Pony Express lasted 18 months
 - **Caption:** Everyone knows it. Almost nobody knows how short it was. Would you have signed up to ride?
 - **Hashtags:** #historytok #history #wildwest #americanhistory #furrytok
 - **Tone:** adventure, then a funny twist

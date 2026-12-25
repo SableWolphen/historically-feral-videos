@@ -2,6 +2,7 @@
 
 - **Video file:** comic/48-pig-war.mp4
 - **Title:** Two Countries Almost Went to War Over a Pig 🐷
+- **Hook:** Two countries almost fought over a pig
 - **Caption:** 1859. Warships, cannons and one garden full of potatoes. Whose side are you on?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #americanhistory #furrytok
 - **Tone:** funny

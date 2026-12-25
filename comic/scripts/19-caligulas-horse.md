@@ -2,6 +2,7 @@
 
 - **Video file:** comic/19-caligulas-horse.mp4
 - **Title:** This Horse Had a Marble House and Servants 🐎
+- **Hook:** This horse had servants
 - **Caption:** Ancient Rome. The emperor's favorite was a horse, and he got everything. What job would you give him?
 - **Hashtags:** #historytok #weirdhistory #ancientrome #funnyhistory #furrytok
 - **Tone:** funny

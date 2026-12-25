@@ -2,6 +2,7 @@
 
 - **Video file:** comic/11-endurance.mp4
 - **Title:** Their Ship Sank in Antarctica. Nobody Was Coming. 🧊
+- **Hook:** Their ship sank in Antarctica
 - **Caption:** Stuck on the ice for over a year, and nobody knew where they were. Would you have gotten in the little boat?
 - **Hashtags:** #historytok #history #antarctica #truestory #furrytok
 - **Tone:** adventure, warm, a little funny

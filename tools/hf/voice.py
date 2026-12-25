@@ -64,37 +64,37 @@ def sentences(text):
     parts = re.split(r'(?<=[.!?])\s+(?=[A-Z"\'])', text.strip())
     return [p for p in parts if p.strip()]
 
-def synth(text):
+def synth(text, speed=None):
     k = kokoro()
-    a, sr = k.create(spoken(text), voice=VOICE, speed=SPEED, lang='en-us')
+    a, sr = k.create(spoken(text), voice=VOICE, speed=speed or SPEED, lang='en-us')
     return trim(np.asarray(a, dtype=np.float32))
 
-def narrate(rows, cache_dir, serious=False):
+def narrate(rows, cache_dir, serious=False, speed=None, tight=1.0):
     """rows: list of narration strings. Returns (audio, row_spans, words) where
     row_spans = [(start, end)] seconds and words = [(word, start, end, row)]."""
-    os.makedirs(cache_dir, exist_ok=True)
-    out = [np.zeros(int(0.25 * SR), np.float32)]
-    t = 0.25; spans = []; words = []
+    os.makedirs(cache_dir, exist_ok=True); speed = speed or SPEED; lead = 0.25 if tight >= 1 else 0.06
+    out = [np.zeros(int(lead * SR), np.float32)]
+    t = lead; spans = []; words = []
     for ri, row in enumerate(rows):
         r0 = t
         for si, sent in enumerate(sentences(row)):
             # a "..." inside a sentence becomes a dramatic pause: speak the halves separately
             pieces = [p.strip() for p in re.split(r'\.\.\.|…', sent) if p.strip()]
             for pi, piece in enumerate(pieces):
-                key = re.sub(r'[^a-z0-9]+', '_', (VOICE + str(SPEED) + piece).lower())[:120] + '_' + __import__('hashlib').md5(spoken(piece).encode()).hexdigest()[:10]
+                key = re.sub(r'[^a-z0-9]+', '_', (VOICE + str(speed) + piece).lower())[:120] + '_' + __import__('hashlib').md5(spoken(piece).encode()).hexdigest()[:10]
                 fn = os.path.join(cache_dir, key + '.npy')
                 if os.path.exists(fn): a = np.load(fn)
                 else:
-                    a = synth(piece); np.save(fn, a)
+                    a = synth(piece, speed); np.save(fn, a)
                 d = len(a) / SR
                 ws = piece.split()
                 weights = [len(w) + 2 for w in ws]; tot = sum(weights); acc = 0
                 for w, wt in zip(ws, weights):
                     ws0 = t + d * acc / tot; acc += wt; words.append((w, ws0, t + d * acc / tot, ri))
                 out.append(a); t += d
-                gap = 0.55 if pi < len(pieces) - 1 else (0.42 if serious else 0.30)
+                gap = 0.55 if pi < len(pieces) - 1 else (0.42 if serious else 0.30) * tight
                 out.append(np.zeros(int(gap * SR), np.float32)); t += gap
         spans.append((r0, t))
-        g = 0.36 if serious else 0.24
+        g = (0.36 if serious else 0.24) * tight
         out.append(np.zeros(int(g * SR), np.float32)); t += g
     return np.concatenate(out), spans, words

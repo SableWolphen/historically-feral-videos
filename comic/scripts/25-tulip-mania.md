@@ -2,6 +2,7 @@
 
 - **Video file:** comic/25-tulip-mania.mp4
 - **Title:** A Single Flower Cost More Than a House 🌷
+- **Hook:** This flower cost more than a house
 - **Caption:** The Netherlands, 1637. And then one day, nobody showed up to buy. Would you have bought one?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #money #furrytok
 - **Tone:** funny

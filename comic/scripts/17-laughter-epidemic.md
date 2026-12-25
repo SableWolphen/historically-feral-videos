@@ -2,6 +2,7 @@
 
 - **Video file:** comic/17-laughter-epidemic.mp4
 - **Title:** A Laughing Outbreak Shut Down Schools 😂
+- **Hook:** They could not stop laughing
 - **Caption:** It started with three students in 1962. It lasted over a year. Have you ever been unable to stop laughing?
 - **Hashtags:** #historytok #weirdhistory #history #science #furrytok
 - **Tone:** curious and kind, never mocking the students

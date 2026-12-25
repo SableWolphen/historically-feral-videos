@@ -2,6 +2,7 @@
 
 - **Video file:** comic/49-fake-country.mp4
 - **Title:** He Made Up a Country and Sold It 🗺️
+- **Hook:** He sold a country that was not real
 - **Caption:** 1822. It had a guidebook, its own money and a capital city. It did not exist. Would you have checked first?
 - **Hashtags:** #historytok #history #truestory #scotland #furrytok
 - **Tone:** serious

@@ -2,6 +2,7 @@
 
 - **Video file:** comic/30-bone-wars.mp4
 - **Title:** Two Scientists Fought So Hard They Named 136 New Species 🦕
+- **Hook:** These scientists hated each other
 - **Caption:** They started as friends. It did not last. Who would you have worked for?
 - **Hashtags:** #historytok #dinosaurs #funnyhistory #science #furrytok
 - **Tone:** funny

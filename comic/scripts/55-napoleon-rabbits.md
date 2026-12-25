@@ -2,6 +2,7 @@
 
 - **Video file:** comic/55-napoleon-rabbits.mp4
 - **Title:** Napoleon Got Chased Off by Bunnies 🐰
+- **Hook:** Napoleon ran from bunnies
 - **Caption:** July 1807. The rabbits did not run away. How many bunnies could you take?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #napoleon #furrytok
 - **Tone:** funny

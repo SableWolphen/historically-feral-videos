@@ -2,6 +2,7 @@
 
 - **Video file:** comic/09-sergeant-stubby.mp4
 - **Title:** A Stray Dog Snuck Into the Army and Became a Sergeant 🐶
+- **Hook:** This stray dog became a sergeant
 - **Caption:** He started as a stray on a college campus. You can still visit him today. Would you trust him on guard duty?
 - **Hashtags:** #historytok #weirdhistory #ww1 #dogtok #furrytok
 - **Tone:** warm, a little funny

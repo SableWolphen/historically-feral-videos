@@ -2,6 +2,7 @@
 
 - **Video file:** comic/28-napoleon-height.mp4
 - **Title:** Napoleon Wasn't Actually Short 📏
+- **Hook:** Napoleon was not short
 - **Caption:** Everybody "knows" he was tiny. Here's where that came from. What else did history get wrong?
 - **Hashtags:** #historytok #napoleon #history #mythbusting #furrytok
 - **Tone:** funny

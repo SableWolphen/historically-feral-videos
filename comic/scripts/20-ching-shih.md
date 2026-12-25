@@ -2,6 +2,7 @@
 
 - **Video file:** comic/20-ching-shih.mp4
 - **Title:** The Most Powerful Pirate Ever Was a Woman 🏴‍☠️
+- **Hook:** The most powerful pirate was a woman
 - **Caption:** She fought three navies and then retired rich. What would your pirate rules be?
 - **Hashtags:** #historytok #history #pirates #womenshistory #furrytok
 - **Tone:** bold, admiring

@@ -2,6 +2,7 @@
 
 - **Video file:** comic/42-roanoke.mp4
 - **Title:** A Whole Colony Vanished and Left One Word Behind 🌲
+- **Hook:** A whole colony vanished
 - **Caption:** 1590. He came back after three years. Everyone was gone. Where do you think they went?
 - **Hashtags:** #historytok #mystery #history #roanoke #furrytok
 - **Tone:** mystery

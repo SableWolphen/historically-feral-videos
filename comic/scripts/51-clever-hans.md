@@ -2,6 +2,7 @@
 
 - **Video file:** comic/51-clever-hans.mp4
 - **Title:** This Horse Could Do Math. Sort Of. 🐴
+- **Hook:** This horse could do math
 - **Caption:** Thirteen experts looked for the trick and couldn't find one. Is Hans still clever?
 - **Hashtags:** #historytok #weirdhistory #science #horsetok #furrytok
 - **Tone:** funny

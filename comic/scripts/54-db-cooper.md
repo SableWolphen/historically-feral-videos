@@ -2,6 +2,7 @@
 
 - **Video file:** comic/54-db-cooper.mp4
 - **Title:** He Jumped Out of a Plane With $200,000 🪂
+- **Hook:** He jumped out of a plane with $200,000
 - **Caption:** November 1971. Nobody has ever proved who he was. Did he survive the jump?
 - **Hashtags:** #historytok #mystery #dbcooper #unsolved #furrytok
 - **Tone:** mystery

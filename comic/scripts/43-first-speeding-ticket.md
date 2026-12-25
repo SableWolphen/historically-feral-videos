@@ -2,6 +2,7 @@
 
 - **Video file:** comic/43-first-speeding-ticket.mp4
 - **Title:** The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗
+- **Hook:** Caught speeding at 8 mph
 - **Caption:** 1896. The speed limit was 2. What's your slowest-ever "need for speed" moment?
 - **Hashtags:** #historytok #funnyhistory #cars #weirdhistory #furrytok
 - **Tone:** funny

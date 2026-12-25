@@ -2,6 +2,7 @@
 
 - **Video file:** comic/57-tycho-brahe.mp4
 - **Title:** He Lost His Nose Fighting About Math 👃
+- **Hook:** He lost his nose over math
 - **Caption:** A sword fight, a private island and a moose at a party. Which part is the weirdest?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #astronomy #furrytok
 - **Tone:** funny

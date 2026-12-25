@@ -2,6 +2,7 @@
 
 - **Video file:** comic/31-great-fire-cheese.mp4
 - **Title:** London Was Burning. He Saved His Cheese. 🧀
+- **Hook:** London burned. He saved his cheese
 - **Caption:** 1666. He wrote it all down in his diary. What would you save first?
 - **Hashtags:** #historytok #weirdhistory #london #funnyhistory #furrytok
 - **Tone:** funny, with a respectful turn for the fire itself

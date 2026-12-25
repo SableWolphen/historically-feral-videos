@@ -2,6 +2,7 @@
 
 - **Video file:** comic/23-hachiko.mp4
 - **Title:** This Dog Waited at a Train Station for 10 Years 🐕
+- **Hook:** He waited 10 years for him
 - **Caption:** Same station, same time, every day. Who would you wait for?
 - **Hashtags:** #historytok #history #dogtok #japan #furrytok
 - **Tone:** gentle, warm, a little sad. Music soft.

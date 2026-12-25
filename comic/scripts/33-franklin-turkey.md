@@ -2,6 +2,7 @@
 
 - **Video file:** comic/33-franklin-turkey.mp4
 - **Title:** Ben Franklin Thought the Turkey Was Better Than the Eagle 🦃
+- **Hook:** Franklin liked the turkey better
 - **Caption:** Everyone says he wanted it as America's symbol. That's not quite what happened. Team turkey or team eagle?
 - **Hashtags:** #historytok #funnyhistory #benfranklin #americanhistory #furrytok
 - **Tone:** funny

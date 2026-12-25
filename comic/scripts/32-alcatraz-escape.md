@@ -2,6 +2,7 @@
 
 - **Video file:** comic/32-alcatraz-escape.mp4
 - **Title:** They Escaped Alcatraz With Fake Heads and Raincoats 🏝️
+- **Hook:** They escaped Alcatraz
 - **Caption:** 1962. They were never found. Did they make it?
 - **Hashtags:** #historytok #truecrime #alcatraz #mystery #furrytok
 - **Tone:** heist and mystery

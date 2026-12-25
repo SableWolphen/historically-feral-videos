@@ -2,6 +2,7 @@
 
 - **Video file:** comic/29-greenland-name.mp4
 - **Title:** Greenland Got Its Name to Trick People Into Moving There 🧊
+- **Hook:** Greenland was named to trick people
 - **Caption:** It's mostly ice. He knew. What would you name it?
 - **Hashtags:** #historytok #weirdhistory #vikings #funnyhistory #furrytok
 - **Tone:** funny

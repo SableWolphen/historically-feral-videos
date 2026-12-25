@@ -2,6 +2,7 @@
 
 - **Video file:** comic/26-hannibal-elephants.mp4
 - **Title:** He Marched War Elephants Over Snowy Mountains 🐘
+- **Hook:** Elephants over the Alps
 - **Caption:** 218 BC. Rome thought nobody could come that way. Would you have followed him?
 - **Hashtags:** #historytok #history #ancienthistory #ancientrome #furrytok
 - **Tone:** epic adventure

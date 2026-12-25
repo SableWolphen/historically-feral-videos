@@ -2,6 +2,7 @@
 
 - **Video file:** comic/56-molasses-flood.mp4
 - **Title:** A Wave of Molasses Hit Boston
+- **Hook:** A wave of molasses hit Boston
 - **Caption:** January 15, 1919. The warning signs had been there for years. Had you heard of this one?
 - **Hashtags:** #historytok #history #boston #truestory #furrytok
 - **Tone:** serious

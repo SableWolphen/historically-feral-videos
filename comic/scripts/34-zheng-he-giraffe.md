@@ -2,6 +2,7 @@
 
 - **Video file:** comic/34-zheng-he-giraffe.mp4
 - **Title:** A Giraffe Arrived in China and People Thought It Was Magic 🦒
+- **Hook:** China thought this giraffe was magic
 - **Caption:** 1414. The emperor's court had never seen anything like it. What would you have called it?
 - **Hashtags:** #historytok #history #china #weirdhistory #furrytok
 - **Tone:** wonder, a little funny

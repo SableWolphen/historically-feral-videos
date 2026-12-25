@@ -2,6 +2,7 @@
 
 - **Video file:** comic/22-london-beer-flood.mp4
 - **Title:** A Wave of Beer Flooded a London Street 🍺
+- **Hook:** A wave of beer flooded London
 - **Caption:** 1814. A brewery tank burst, and a jury decided nobody was to blame. Do you agree?
 - **Hashtags:** #historytok #weirdhistory #london #history #furrytok
 - **Tone:** strange but respectful. People died, so no jokes about drinking.

@@ -2,6 +2,7 @@
 
 - **Video file:** comic/37-jackson-parrot.mp4
 - **Title:** A Parrot Got Kicked Out of a President's Funeral 🦜
+- **Hook:** This parrot swore at a funeral
 - **Caption:** 1845. One witness told the story, 76 years later. Do you believe it?
 - **Hashtags:** #historytok #funnyhistory #weirdhistory #parrot #furrytok
 - **Tone:** funny, honest about the shaky source

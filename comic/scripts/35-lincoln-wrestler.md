@@ -2,6 +2,7 @@
 
 - **Video file:** comic/35-lincoln-wrestler.mp4
 - **Title:** Abraham Lincoln Was in the Wrestling Hall of Fame 🤼
+- **Hook:** Lincoln was a wrestling champion
 - **Caption:** About 300 matches. One loss. Who would you want in your corner?
 - **Hashtags:** #historytok #funnyhistory #abrahamlincoln #wrestling #furrytok
 - **Tone:** funny

@@ -2,6 +2,7 @@
 
 - **Video file:** comic/50-violet-jessop.mp4
 - **Title:** She Survived the Titanic. And Its Sister Ship. 🚢
+- **Hook:** She survived two sinking ships
 - **Caption:** Three ships. Three disasters. She kept going back to work. Would you ever get on a boat again?
 - **Hashtags:** #historytok #titanic #history #truestory #furrytok
 - **Tone:** serious

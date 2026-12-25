@@ -2,6 +2,7 @@
 
 - **Video file:** comic/38-frankenstein-summer.mp4
 - **Title:** A Volcano Is the Reason Frankenstein Exists 🌋
+- **Hook:** A volcano gave us Frankenstein
 - **Caption:** The year summer never came. Would you have entered the contest?
 - **Hashtags:** #historytok #history #frankenstein #books #furrytok
 - **Tone:** spooky fun

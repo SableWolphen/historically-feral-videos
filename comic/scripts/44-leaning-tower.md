@@ -2,6 +2,7 @@
 
 - **Video file:** comic/44-leaning-tower.mp4
 - **Title:** The Leaning Tower Started Leaning Before It Was Finished 🗼
+- **Hook:** It leaned before it was finished
 - **Caption:** It took 199 years to build. A war saved it. Would you climb it?
 - **Hashtags:** #historytok #history #italy #architecture #furrytok
 - **Tone:** funny

@@ -2,6 +2,7 @@
 
 - **Video file:** comic/27-diogenes-and-alexander.mp4
 - **Title:** He Lived in a Jar and Told a King to Move 🏺
+- **Hook:** He told a king to move
 - **Caption:** The most powerful man alive offered him anything. His answer was... rude. What would you have asked for?
 - **Hashtags:** #historytok #weirdhistory #ancientgreece #philosophy #furrytok
 - **Tone:** funny

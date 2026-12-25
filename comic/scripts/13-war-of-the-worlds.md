@@ -2,6 +2,7 @@
 
 - **Video file:** comic/13-war-of-the-worlds.mp4
 - **Title:** A Radio Show Caused Mass Panic. Or Did It? 👽
+- **Hook:** The panic that maybe never happened
 - **Caption:** 1938. Everyone knows this story. Almost everyone gets it wrong. Would you have run?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #radio #furrytok
 - **Tone:** funny, with a twist

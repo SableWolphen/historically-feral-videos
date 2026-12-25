@@ -11,6 +11,7 @@ from PIL import Image, ImageFilter
 import draw as D, rig as R, scene as S, maps as MP, animals as A, voice as V, music as M
 
 W, H, FPS = S.W, S.H, 30
+HOOK_T = 3.4   # seconds the opening headline stays up
 STOP = set("the a an and or but of to in on at for with from by as is are was were be been it its it's that this these those he she they them his her their you your we our i my so just then than there here into out up down over about all some what when who how not no yes do did does had has have".split())
 
 def parse_script(path):
@@ -210,13 +211,13 @@ def pop(t, d=.26):
     if t > d: return 1
     x = t / d; return (1 - (1 - x) ** 3) * (1 + .22 * math.sin(x * math.pi))
 
-def timeline(story, rows, spans, total):
+def timeline(story, rows, spans, total, beat=3.4):
     out = []
     for ri, (row, (a, b)) in enumerate(zip(story.ROWS, spans)):
         a = 0 if ri == 0 else a - .1; b2 = spans[ri + 1][0] - .1 if ri + 1 < len(spans) else total; d = b2 - a
-        ch = [parse_char(x) for x in row.get('chars', ())]; n = max(1, round(d / 3.4)); pat = row.get('shots')
-        if not pat: pat = 'p' * n if not ch else ('wcwc' * 3)[:n] if len(ch) == 1 else ('wcxwt' * 3)[:n] if len(ch) == 2 else ('wcwx' * 3)[:n]
-        while len(pat) > 1 and d / len(pat) < 1.7: pat = pat[:-1]
+        ch = [parse_char(x) for x in row.get('chars', ())]; n = max(1, round(d / beat)); pat = row.get('shots')
+        if not pat: pat = 'p' * n if not ch else ('wcwc' * 5)[:n] if len(ch) == 1 else ('wcxwt' * 4)[:n] if len(ch) == 2 else ('wcwx' * 5)[:n]
+        while len(pat) > 1 and d / len(pat) < (1.7 if beat > 3 else 1.5): pat = pat[:-1]
         if row.get('bg', '').startswith('map'): pat = pat if ch else 'p'
         for k, sh in enumerate(pat): out.append(dict(row=ri, kind=sh, t0=a + d * k / len(pat), t1=a + d * (k + 1) / len(pat), chars=ch, idx=k, first=k == 0))
     rnd = random.Random(7)
@@ -231,9 +232,20 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
     meta, rows = parse_script(script_md); story = load_story(story_py); num = os.path.basename(story_py)[:2]
     assert len(story.ROWS) == len(rows), (len(story.ROWS), len(rows))
     cast = make_cast(story.CAST); os.makedirs(workdir, exist_ok=True); mood = getattr(story, 'MOOD', 'playful')
-    audio, spans, words = V.narrate([r['narr'] for r in rows], os.path.join(workdir, 'tts'), serious=mood == 'serious')
-    hold = max(2.8, 62.5 - len(audio) / V.SR); audio = np.concatenate([audio, np.zeros(int(hold * V.SR), np.float32)]); total = len(audio) / V.SR
-    shots = timeline(story, rows, spans, total); caps = chunk_words(words); nframes = int(total * FPS)
+    hook = meta.get('hook'); qrow = rows[-1].get('question'); outro = None
+    if hook:   # hook cut: headline from frame 0, spoken question and follow line, no dead air, at least 61 seconds
+        base = [r['narr'] for r in rows]; ask = (qrow or '').strip(); fol = 'Follow for more true history.' if mood == 'serious' else 'Follow for more true, weird history.'
+        full = base[:-1] + [base[-1] + ' ' + (ask[:1].upper() + ask[1:] + ' ' if ask else '') + fol]
+        nar = lambda sp: V.narrate(full, os.path.join(workdir, 'tts'), serious=mood == 'serious', speed=sp, tight=.55)
+        audio, spans, words = nar(1.0); sp = round(max(.94, min(1.08, len(audio) / V.SR / 60.9)), 2)
+        if abs(sp - 1) >= .02: audio, spans, words = nar(sp)
+        last = [i for i, w in enumerate(words) if w[3] == len(rows) - 1]; nb = len(base[-1].split()); outro = (words[last[nb]][1], words[last[-len(fol.split())]][1])
+        hold = max(.8, 61.2 - len(audio) / V.SR)
+    else:
+        audio, spans, words = V.narrate([r['narr'] for r in rows], os.path.join(workdir, 'tts'), serious=mood == 'serious')
+        hold = max(2.8, 62.5 - len(audio) / V.SR)
+    audio = np.concatenate([audio, np.zeros(int(hold * V.SR), np.float32)]); total = len(audio) / V.SR
+    shots = timeline(story, rows, spans, total, 2.5 if hook else 3.4); caps = chunk_words(words); nframes = int(total * FPS)
     gmaps = {ri: MP.GeoMap(v) for ri, v in MP.MAPS.get(num, {}).items() if rows and story.ROWS[ri].get('bg', '').startswith('map')}
     wav = os.path.join(workdir, 'mix.wav'); proc = None
     if not preview:
@@ -279,23 +291,28 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
             ctx.set_source(g); ctx.paint(); light_chars(ctx, g, mood_of(row, mood))
         else: heads = []
         if not close: draw_props(ctx, cast, row, tr, True)
-        draw_fx(ctx, row, tr); ctx.restore()
+        draw_fx(ctx, row, tr + (1.2 if hook and ri == 0 and 'flash' in row.get('fx', ()) else 0)); ctx.restore()
         if ri not in gmaps:
             md = mood_of(row)
             if bg.startswith(('sky', 'burst')): motes(ctx, md, t)
             ctx.set_source_surface(overlay(md), 0, 0); ctx.paint()
         flip = 1 if ri % 2 else -1; ty = 250
-        if rd['tag']: S.tag(ctx, rd['tag'], W / 2, ty, scale=pop(tr - .15), rot=-.04 * flip, fill='#efe6d8' if mood == 'serious' else ('#ffcd3a', '#8fe0a0', '#ffcd3a', '#ff8f78')[ri % 4])
-        if rd['sfx'] and tr < 2.8:
+        hk = hook and t < HOOK_T
+        if hk: S.bigtext(ctx, hook, 330, size=176, scale=1 + .05 * math.exp(-t * 7) if t < HOOK_T - .15 else max(0, (HOOK_T - t) / .15))
+        if rd['tag'] and not hk: S.tag(ctx, rd['tag'], W / 2, ty, scale=pop(tr - .15), rot=-.04 * flip, fill='#efe6d8' if mood == 'serious' else ('#ffcd3a', '#8fe0a0', '#ffcd3a', '#ff8f78')[ri % 4])
+        if rd['sfx'] and tr < 2.8 and not hk:
             wob = math.sin(t * 24) * .012; S.sfx(ctx, rd['sfx'], W * (.5 + .12 * flip), 470 if rd['tag'] else 330, 200, rot=-.07 * flip + wob, scale=pop(tr - .05), color=S.SFXC[ri % 6])
-        if rd['big']: S.bigtext(ctx, rd['big'], 470 if rd['tag'] else 330, scale=pop(tr - .2))
+        if rd['big'] and not (outro and t > outro[0]): S.bigtext(ctx, rd['big'], 470 if rd['tag'] else 330, scale=pop(tr - .2))
         if rd['bubble'] and heads and tr > .4:
             who = row.get('bubble_char'); h = next((h for h in heads if h[4] == who), heads[0] if not who else None)
             if h: S.bubble(ctx, rd['bubble'], W * .5 + (h[0] - W / 2) * .35, 520 if rd['tag'] or rd['sfx'] else 380, h[0], h[1] + 40, scale=pop(tr - .4))
         if row.get('say') and tr > .5 and k in 'pqw':
             wd, bx, by, tx, ty_ = row['say']; q = 1 if k != 'q' else 0
             if q: S.bubble(ctx, wd if int(t * 3) % 2 else wd[::-1], bx, by, tx, ty_, size=96, scale=pop(tr - .5) * (1 + .04 * math.sin(t * 14)))
-        if ri == len(rows) - 1 and rd['question']:
+        if outro and t > outro[0]:
+            if rd['question']: S.tag(ctx, rd['question'], W / 2, 330, scale=pop(t - outro[0]), rot=.02, fill='#ffffff')
+            if t > outro[1]: S.tag(ctx, 'Follow for more', W / 2, 570, scale=pop(t - outro[1]) * (1 + .03 * math.sin(t * 9)), rot=-.03, fill='#ff8f78' if mood != 'serious' else '#efe6d8')
+        elif ri == len(rows) - 1 and rd['question'] and not outro:
             qt = t - (spans[-1][1] - .3)
             if qt > 0 and not rd['big']: S.tag(ctx, rd['question'], W / 2, 330, scale=pop(qt), rot=.02, fill='#ffffff')
             elif qt > 0: S.tag(ctx, rd['question'], W / 2, 560 if len(rd['big']) < 13 else 740, scale=pop(qt), rot=.02, fill='#ffffff')

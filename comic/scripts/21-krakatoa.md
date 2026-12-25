@@ -2,6 +2,7 @@
 
 - **Video file:** comic/21-krakatoa.mp4
 - **Title:** This Sound Was Heard 3,000 Miles Away 🌋
+- **Hook:** This sound was heard 3,000 miles away
 - **Caption:** August 27, 1883. The whole planet felt it. Where were you when you heard the loudest thing you've ever heard?
 - **Hashtags:** #historytok #history #volcano #science #furrytok
 - **Tone:** serious and awed, no jokes about the deaths

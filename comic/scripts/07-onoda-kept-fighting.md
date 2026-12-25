@@ -2,6 +2,7 @@
 
 - **Video file:** comic/07-onoda-kept-fighting.mp4
 - **Title:** His War Ended in 1945. He Kept Fighting Until 1974.
+- **Hook:** He fought World War 2 until 1974
 - **Caption:** Nobody he believed would tell him it was over. What would it take to convince you?
 - **Hashtags:** #historytok #history #ww2history #truestory #furrytok
 - **Tone:** serious, calm, no jokes

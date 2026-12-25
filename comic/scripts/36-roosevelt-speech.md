@@ -2,6 +2,7 @@
 
 - **Video file:** comic/36-roosevelt-speech.mp4
 - **Title:** He Got Shot, Then Gave a 90-Minute Speech 🎤
+- **Hook:** He got shot, then gave a speech
 - **Caption:** 1912. Something in his pocket saved him. What's the toughest thing you've ever pushed through?
 - **Hashtags:** #historytok #history #teddyroosevelt #americanhistory #furrytok
 - **Tone:** dramatic, a little funny. No blood shown.

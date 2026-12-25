@@ -2,6 +2,7 @@
 
 - **Video file:** comic/24-serum-run.mp4
 - **Title:** Sled Dogs Raced 674 Miles to Save a Town ❄️
+- **Hook:** Sled dogs raced to save a town
 - **Caption:** 1925. Everyone remembers one dog. The real hero got forgotten. Who's your favorite?
 - **Hashtags:** #historytok #history #alaska #dogtok #furrytok
 - **Tone:** adventure
