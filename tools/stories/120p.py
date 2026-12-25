@@ -9,7 +9,7 @@ CAST = {'car': ('greyhound', {'coat': '#7a86a8', 'coatdk': '#2f2a5e', 'hat': 'to
  'tut': ('lion', {'coat': '#f0b04c', 'coatdk': '#843440', 'hat': 'crown', 'scarf': 'robe', 'trim': '#ffffff'})}
 MAPS = {1: (31.0, 27.0, 11.0, [('Valley of the Kings', 32.6, 25.74, 1), ('Cairo', 31.24, 30.04, 0), ('Egypt', 28.6, 27.6, 2)], None)}
 ROWS = [
-    {'bg': 'tomb', 'chars': ['how:shock:hold:lamp'], 'fx': ['motes'], 'shots': 'wcw'},
+    {'bg': 'tomb', 'chars': ['how:shock:hold:lantern'], 'fx': ['motes'], 'shots': 'wcw'},
     {'bg': 'map'},
     {'bg': 'tomb', 'chars': ['how:shock:point', 'car:happy:cheer'], 'shots': 'wcxw'},
     {'bg': 'home', 'chars': ['car:tired:cover'], 'shots': 'wcw'},

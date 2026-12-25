@@ -68,7 +68,7 @@ map1: -1.2,52.0,5; Stratford-upon-Avon,-1.71,52.19,1; London,-.12,51.5,0; Englan
 - map | . | . | T: 1616 | He died in 1616, and he was buried inside the church in his hometown.
 - study | sha:determined:hold:quill | shots=wcw | T: THE WARNING | Most gravestones say your name. His says, bless the man who leaves these stones alone. And cursed be he that moves my bones.
 - night | rob:worried:hold:shovel | shots=wcw | T: WHY SO SCARY? | He had a good reason. Back then, old graves got dug up all the time, to make room for new ones.
-- cavern | rob:shock:hold:lamp doc:smug:hold:cash | shots=wcx | T: THE RUMOR | Then, in 1879, a magazine told a wild story. It said that a doctor had paid grave robbers to steal his skull, back in 1794. Everybody thought it was made up.
+- cavern | rob:shock:hold:lantern doc:smug:hold:cash | shots=wcx | T: THE RUMOR | Then, in 1879, a magazine told a wild story. It said that a doctor had paid grave robbers to steal his skull, back in 1794. Everybody thought it was made up.
 - hall | arc:determined:point arc2:worried:down | fx=static shots=wcx | T: 2016: THE SCAN | In 2016, archaeologists were allowed to scan the grave with radar. They didn't touch a thing.
 - scope | arc:shock:point | shots=wcw | B: SOMETHING'S WRONG HERE. | He was only about three feet down, with no sign of a coffin. And right where his head should be, the ground had been messed with.
 - hall | vic:angry:shrug arc2:worried:shrug | shots=wcx | T: SO IS IT GONE? | It looks like somebody dug there, and filled it back in. But radar can't really see bones. So nobody can say for sure.

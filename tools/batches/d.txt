@@ -212,7 +212,7 @@ map1: 2,46.3,14; Lascaux,1.17,45.05,1; Paris,2.35,48.86,0; France,3.4,47.2,2
 - cave | mar:shock:point | fx=motes shots=wcw | S: WHOA | In 1940, some teenagers climbed into a hole in the ground. They were the first people to see these paintings in thousands of years.
 - map | . | . | T: SEPTEMBER 12, 1940 | It was in the south of France, during World War Two.
 - sunny | mar:worried:point | shots=wcw | T: FOLLOW THE DOG | Marcel Ravidat was eighteen. His dog was sniffing around a hole, where a tree had fallen over. And it looked deep.
-- cavern | mar:determined:hold:lamp jac:worried:down sim:shock:down | shots=wcxw | T: ONE LAMP | So he went in with three friends, and a lamp. They slid down a long, dark tunnel. And then they held up the light.
+- cavern | mar:determined:hold:lantern jac:worried:down sim:shock:down | shots=wcxw | T: ONE LAMP | So he went in with three friends, and a lamp. They slid down a long, dark tunnel. And then they held up the light.
 - cave | jac:laugh:cheer sim:happy:cheer | shots=wcx | T: 600 PAINTINGS | The walls were covered in animals. Horses, deer, and giant bulls. More than six hundred paintings.
 - cave | anc:happy:hold:brush | fx=embers shots=wcw | T: 17,000 YEARS OLD | People had made them at least seventeen thousand years ago. That's more than three times as old as the pyramids.
 - cave | tou:happy:point tea:happy:cheer | shots=wcx | T: 1,200 VISITORS A DAY | After the war it opened to tourists, and around twelve hundred people came every day. And that almost destroyed it.
@@ -225,7 +225,7 @@ tags: #historytok #egypt #kingtut #mythbusting #furrytok
 src: Wikipedia, "Curse of the pharaohs"
 cast: how=badger.suit.brown.glasses car=greyhound.suit.grey.tophat rep=fox.suit.green con=walrus.suit.navy.glasses sci=otter.robe.white tut=lion.robe.yellow.crown
 map1: 31,27,11; Valley of the Kings,32.6,25.74,1; Cairo,31.24,30.04,0; Egypt,28.6,27.6,2
-- tomb | how:shock:hold:lamp | fx=motes shots=wcw | S: CREEEAK | They opened King Tut's tomb, and then people started dying. So is the curse real?
+- tomb | how:shock:hold:lantern | fx=motes shots=wcw | S: CREEEAK | They opened King Tut's tomb, and then people started dying. So is the curse real?
 - map | . | . | T: NOVEMBER 1922 | It was 1922. Howard Carter had been searching for years, and he finally found it.
 - tomb | how:shock:point car:happy:cheer | shots=wcxw | T: 3,000 YEARS OLD | A tomb full of gold, that almost nobody had touched in more than three thousand years. The man paying for it all was Lord Carnarvon.
 - home | car:tired:cover | shots=wcw | T: 4 MONTHS LATER, HE DIED | About four months later, Carnarvon was dead. He'd been bitten by a mosquito, and he cut the bite while shaving. It got infected.

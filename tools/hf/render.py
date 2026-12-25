@@ -8,7 +8,7 @@ import numpy as np
 import cairo
 import soundfile as sf
 from PIL import Image, ImageFilter
-import paint, paint2, paint3, paint4, paint5, paint6, paint7, paint8, paint9, paint10, draw as D, rig as R, scene as S, maps as MP, animals as A, paint as PT, voice as V, music as M
+import paint, paint2, paint3, paint4, paint5, paint6, paint7, paint8, paint9, paint10, cover, draw as D, rig as R, scene as S, maps as MP, animals as A, paint as PT, voice as V, music as M
 
 W, H, FPS = S.W, S.H, 30
 HOOK_T = 3.4   # seconds the opening headline stays up
@@ -260,6 +260,8 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
         M.mixdown(audio, mood, total, cues, spans, wav, seed=int(num) if num.isdigit() else 0)
         proc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', wav, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out_mp4 + '.part.mp4'], stdin=subprocess.PIPE)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cache = [None, None]; out = []; si = 0
+    cv = cover.load(num) if P_ and not preview or P_ and preview else None; tc = min(cover.T_COVER, shots[0]['t1'] if False else 99) if cv else 0
+    if os.environ.get('HF_HEAD') and cv: nframes = int(math.ceil(tc * FPS))   # only redraw the opening
     want = {int((s['t0'] + min(1.3, (s['t1'] - s['t0']) * .6)) * FPS) for s in shots}
     for fi in range(nframes):
         t = fi / FPS
@@ -267,6 +269,11 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
         if preview and fi not in want: continue
         sh = shots[si]; ri = sh['row']; row = story.ROWS[ri]; rd = rows[ri]; ts = t - sh['t0']; u = min(1, ts / max(.1, sh['t1'] - sh['t0'])); k = sh['kind']; rs = 0 if ri == 0 else spans[ri][0] - .1; tr = t - rs
         ctx = cairo.Context(surf); ctx.identity_matrix(); bg = row.get('bg', ''); close = k in 'cxt'
+        if cv and t < tc:
+            cover.draw(ctx, cv, story, t); ctx.set_source_rgba(1, 1, 1, max(0, (t - tc + .12) / .12) * .85); ctx.paint(); surf.flush()
+            if preview: p_ = os.path.join(workdir, f'pv_{fi:05d}.png'); surf.write_to_png(p_); out.append(p_)
+            else: proc.stdin.write(bytes(surf.get_data()))
+            continue
         low = row.get('lower', 130 if rd['bubble'] else 170 if rd['big'] and rd['question'] else 90 if rd['big'] else 0) if not close else (60 if rd['bubble'] or rd['big'] else 0)
         pt = P_ and ri not in gmaps
         if ri in gmaps: gmaps[ri].paint(ctx, tr, S.text, S.text_width)
@@ -311,7 +318,7 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
             if bg.startswith(('sky', 'burst')): motes(ctx, md, t)
             ctx.set_source_surface(overlay(md), 0, 0); ctx.paint()
         flip = 1 if ri % 2 else -1; ty = 250
-        hk = hook and t < HOOK_T
+        hk = hook and t < HOOK_T and not cv
         if hk: S.bigtext(ctx, hook, 330, size=getattr(story, 'HOOK_SIZE', 176), scale=1 + .05 * math.exp(-t * 7) if t < HOOK_T - .15 else max(0, (HOOK_T - t) / .15))
         if rd['tag'] and not hk: S.tag(ctx, rd['tag'], W / 2, ty, scale=pop(tr - .15), rot=-.04 * flip, fill='#efe6d8' if mood == 'serious' else ('#ffcd3a', '#8fe0a0', '#ffcd3a', '#ff8f78')[ri % 4])
         if rd['sfx'] and tr < 2.8 and not hk:

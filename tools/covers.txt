@@ -1,0 +1,100 @@
+66 | 1970 | THEY BLEW UP A DEAD | WHALE | orange | eng:shock | whale
+67 | 1960s | THE CIA'S SPY | CAT | blue | cat:smug | h:mic
+68 | 1859 | AMERICA HAD AN | EMPEROR | gold | nor:smug | h:cash*4
+69 | 1881 | THE RAILWAY HIRED A | BABOON | green | jack:happy | loco
+70 | 1913 | THEY MAILED THEIR | KIDS | red | post:shock | h:gift*4
+71 | 1982 | HE FLEW IN A | LAWN CHAIR | sky | lar:shock | chair
+72 | 1945 | SUNK BY ITS OWN | TOILET | teal | cap:shock | sub
+73 | 1989 | PEPSI GOT 17 | SUBMARINES | blue | ceo:grin | sub*4
+74 | 1902 | THEY PAID FOR RAT | TAILS | green | rat:smug | h:coin*4
+75 | 1980 | THE LAKE THAT | VANISHED | teal | dri:shock | wbarrel
+76 | 1943 | THE BOMB FULL OF | BATS | purple | den:shock | bat*6
+77 | 2012 | THEY STOLE $18M OF | SYRUP | gold | thi:smug | barrel*3
+78 | 1923 | HE WALKED 2,500 MILES | HOME | blue | bob:tired |
+79 | 1802 | TOO LUCKY TO GO | BROKE | gold | dex:laugh | h:cash*4
+80 | 1943 | THE BOMBS STEERED BY | PIGEONS | sky | ski:grin | pigeon*4
+81 | 1926 | HE LEFT $$$ FOR THE MOST | BABIES | pink | mom:shock | h:baby*4
+82 | 1942 | STRUCK 7 TIMES BY | LIGHTNING | blue | roy:shock |
+83 | 1860 | THEY LIFTED A WHOLE | CITY | orange | eng:smug | house
+84 | 1984 | THE WAR FOUGHT WITH | WHISKY | gold | can:smug | h:glass*4
+85 | 1943 | THE OFFICER WHO NEVER | EXISTED | teal | spy:determined | h:letter
+86 | 1967 | A COUNTRY SWITCHED | LANES | orange | dri:shock | car*3
+87 | 1802 | THE 1,235 POUND | CHEESE | gold | jef:shock | cheese
+88 | 1944 | THE ARMY MADE OF | BALLOONS | green | art:grin | tank
+89 | 1837 | THEY SOLD TOMATOES AS | MEDICINE | red | mil:grin | h:glass
+90 | 1973 | THE FUNERAL FOR 30,000 | PIZZAS | red | mar:sad | pizza*6
+91 | 1752 | THE 11 DAYS THAT | VANISHED | purple | man:shock |
+92 | 1987 | SOMEONE HIJACKED LIVE | TV | teal | mas:smug | tv
+93 | 1912 | THE BOOK NOBODY CAN | READ | gold | voy:shock | book
+94 | 1901 | THE 2,000 YEAR OLD | COMPUTER | teal | div:shock | gear*4
+95 | 1977 | THE SIGNAL FROM | SPACE | purple | ehm:shock |
+96 | 1968 | ITALY BLEW UP HIS | COUNTRY | orange | gio:shock | platform
+97 | 1967 | HE TOOK A FORT AND BECAME | PRINCE | red | roy:smug | fort
+98 | 1940 | THE LIE ABOUT | CARROTS | orange | pil:smug | carrot*5
+99 | 1953 | THE NICKEL WITH A | SECRET | green | jim:shock | h:coin
+100 | 1917 | THE GIRLS WHO FOOLED | EVERYONE | pink | els:smug | fairy*4
+101 | 1912 | THE SKULL WAS A | FAKE | green | daw:smug | skull
+102 | 1957 | SPAGHETTI GROWS ON | TREES | gold | far:happy | sptree
+103 | 1770 | THE CHESS ROBOT HID A | SECRET | purple | rob:smug | gear*4
+104 | 1942 | 133 DAYS LOST AT | SEA | blue | poon:tired | raft
+105 | 1628 | IT SANK ON DAY | ONE | teal | sai:shock | ship
+106 | 1859 | THE SKY SET TELEGRAPHS | SPARKING | green | ope:shock |
+107 | 1908 | SOMETHING FLATTENED THE | FOREST | orange | kul:shock | flat*4
+108 | 1843 | ONE HOUSE, TWO | COUNTRIES | orange | lady:shock | halfhouse
+109 | 1902 | THE LAND NOBODY | WANTS | gold | egy:angry |
+110 | 1889 | SHE RACED AROUND THE | WORLD | sky | nel:determined | steamer
+111 | 1901 | AT 63, OVER THE FALLS IN A | BARREL | blue | ann:shock | wbarrel
+112 | 1859 | HE WALKED ACROSS | NIAGARA | sky | blo:smug |
+113 | 1951 | THE SURGEON WAS A | FAKE | green | doc:worried | h:scissors
+114 | 1906 | HE ROBBED A TOWN IN A | COSTUME | red | voi:smug | h:cash*4
+115 | 1817 | THE PRINCESS WAS A | FAKE | purple | car:smug | ship
+116 | 1865 | HE CAME BACK FROM THE | DEAD? | red | but:smug | h:letter
+117 | 1991 | THE 5,000 YEAR OLD | MURDER | sky | otz:worried |
+118 | 1974 | THEY DUG UP AN | ARMY | orange | far:shock | soldier*4
+119 | 1940 | TEENS FOUND A SECRET | CAVE | gold | mar:shock | h:lantern
+120 | 1922 | THE MUMMY'S | CURSE | gold | how:shock | h:lantern
+121 | 1170 BC | THE WORLD'S FIRST | STRIKE | orange | wor:angry |
+122 | 1750 BC | THE WORLD'S WORST | REVIEW | gold | nan:angry | tablet
+123 | 193 AD | ROME SOLD TO THE HIGHEST | BIDDER | purple | jul:grin | h:gold*4
+124 | 213 BC | THE CLAW THAT ATE | SHIPS | teal | arc:determined | rgalley
+125 | 230 BC | HE MEASURED EARTH WITH A | SHADOW | gold | era:smug |
+126 | 1ST CENTURY | THE FIRST VENDING | MACHINE | orange | her:grin | urn
+127 | 64 AD | THE LIE ABOUT | NERO | orange | ner:smug |
+128 | 1876 | THE LIE ABOUT | VIKINGS | sky | vik:angry | longship
+129 | 1021 | VIKINGS BEAT | COLUMBUS | teal | lei:smug | longship
+130 | 958 AD | THE KING NAMED | BLUETOOTH | blue | har:smug | h:smartphone
+131 | 1886 | LADY LIBERTY USED TO BE | BROWN | orange | ny:shock | liberty
+132 | 1909 | THEY ALMOST TORE DOWN THE | TOWER | gold | eif:shock | eiffel
+133 | 1942 | THE MOVIE STAR'S SECRET | INVENTION | purple | hed:smug | torpedo
+134 | 1943 | HER RECIPE STOPPED | SHARKS | blue | jul:smug | shark*3
+135 | 1943 | SAVED BY A MOLDY | MELON | green | mar:shock | melon
+136 | 1947 | HIS CANDY BAR | MELTED | orange | per:shock | micro
+137 | 1943 | THE TOY MADE BY | ACCIDENT | sky | ric:shock | slinky
+138 | 1930s | PLAY-DOH CLEANED | WALLS | red | joe:shock | doh2*3
+139 | 1905 | THE KID WHO INVENTED THE | POPSICLE | pink | fra:shock | popsicle*4
+140 | 1600s | THE LIE ABOUT | LOBSTER | red | ser:gag | lobster
+141 | 1700s | YOU COULD RENT A | PINEAPPLE | gold | lady:smug | pineapple
+142 | 1949 | THE CAT WHO WON A | MEDAL | blue | sim:determined | h:gift
+143 | 1961 | THE CHIMP WHO WENT TO | SPACE | purple | ham:happy | rocket
+144 | 1963 | THE CAT WHO WENT TO | SPACE | purple | fel:neutral | rocket
+145 | 1969 | THE MOON ROCKET HIT BY | LIGHTNING | blue | con:shock | rocket
+146 | 1969 | CUSTOMS CHECK FROM THE | MOON | teal | nei:shock | h:paper
+147 | 1962 | ONE TYPO DESTROYED A | ROCKET | red | eng:shock | rocket
+148 | 1979 | A SPACE STATION FELL ON | AUSTRALIA | orange | far:shock |
+149 | 1971 | THE TREES THAT WENT TO THE | MOON | green | dav:shock | rocket
+150 | 1947 | THE FIRST COMPUTER | BUG | green | eng:shock | moth
+151 | 1848 | THE BAR WENT THROUGH HIS | HEAD | red | pg:worried |
+152 | 1842 | THE UGLIEST | MERMAID | teal | bar:grin | mermaid
+153 | 1675 | THE KING BANNED | COFFEE | orange | cha:angry | h:coffee*4
+154 | 1756 | THE LIE ABOUT THE | POTATO KING | gold | fre:smug | potato*5
+155 | 1616 | SHAKESPEARE'S | CURSE | purple | sha:determined | skull
+156 | 1784 | THE BIRD WHO KNEW | MOZART | sky | moz:shock | starling
+157 | 1809 | THEY STOLE HIS | HEAD | green | ros:smug | skull
+158 | 1832 | HE'S STILL SITTING | THERE | purple | ben:smug |
+159 | 1739 | THE WAR OVER AN | EAR | red | jen:angry | h:gift
+160 | 1976 | ICELAND WON THE | COD WAR | sky | ice:smug | gun1
+161 | 1799 | THE ROCK THAT CRACKED THE | CODE | gold | sol:shock | rstone
+162 | 69 BC | CLEOPATRA AND THE | IPHONE | gold | cle:smug | h:smartphone
+163 | 1922 | THE LIE ABOUT THE | GHOST HOUSE | purple | sar:smug | mansion
+164 | 1787 | HE MAILED A DEAD | MOOSE | orange | jef:smug | moose
+165 | 1835 | THE WAR OVER | TOLEDO | red | mic:angry |

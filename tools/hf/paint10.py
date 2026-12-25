@@ -90,3 +90,8 @@ def bg_oldoffice(ctx):   # writing desk in front of a plain wall, for stories be
     grad(ctx, (0, '#c8b088'), (.6, '#a07c60'), (1, '#4a3048')); [shape(ctx, rect(x, 180, 200, 620), '#b08a68', [(ell(x + 14, 500, 24, 300), '#4a2840', .55, 18)], 5) for x in (60, 310, 570, 820)]; shape(ctx, rect(330, 260, 420, 320), '#8a5a3c', [], 6); shape(ctx, rect(356, 286, 368, 268), '#a8c0a8', [(ell(540, 540, 180, 60), '#3a5a5c', .7, 26), (ell(480, 330, 120, 40), '#f4f0d0', .7, 20)], 4)
     shape(ctx, rect(-20, 1050, 1120, 220), '#8a5038', [(ell(540, 1270, 600, 60), '#34142c', .8, 36), (ell(540, 1058, 560, 12), '#ffc090', .7, 10)], 6); shape(ctx, rect(140, 900, 70, 150), '#5a78b8', [(ell(150, 980, 14, 70), '#141c4c', .7, 9)], 5); [shape(ctx, lock(176, 900, 176 + q, 760, 26, .1), '#fff8e8', [], 4) for q in (-50, 44)]; [shape(ctx, rect(790, 1000 - i * 34, 210, 34), k, [], 5) for i, k in enumerate(('#a83c44', '#3f6a88', '#c8983c'))]; grad_floor(ctx, '#6a4448', '#241430', 1270); glow(ctx, 540, 460, 620, '#ffe8b0', .4)
 BGS.update(study=(summer(_study[0]), _study[1]), school=(summer(_school[0]), _school[1]), oldoffice=(bg_oldoffice, 'fire'))
+_hh3 = PT.held
+def held(ctx, what):
+    if what != 'lantern': return _hh3(ctx, what)
+    glow(ctx, 0, -110, 190, '#ffc860', .7); tline(ctx, [(-56, -190), (0, -270), (56, -190)], 11, INKC); shape(ctx, poly((-54, -196), (0, -230), (54, -196)), '#5a5a78', [], 6); shape(ctx, rect(-50, -196, 100, 160), '#ffe8a0', [(ell(0, -90, 40, 50), '#ffa040', .7, 16)], 6); shape(ctx, lock(0, -50, 4, -150, 34, 0), '#ff9030', [(ell(0, -76, 9, 20), '#fff8d0', .95, 5)], 3); [tline(ctx, [(x, -196), (x + 1, -110), (x, -36)], 8, '#5a5a78') for x in (-50, 0, 50)]; shape(ctx, rect(-62, -38, 124, 30), '#5a5a78', [], 6)
+PT.held = held

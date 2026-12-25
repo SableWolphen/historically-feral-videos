@@ -13,7 +13,7 @@ ROWS = [
     {'bg': 'map'},
     {'bg': 'study', 'chars': ['sha:determined:hold:quill'], 'shots': 'wcw'},
     {'bg': 'night', 'chars': ['rob:worried:hold:shovel'], 'shots': 'wcw'},
-    {'bg': 'cavern', 'chars': ['rob:shock:hold:lamp', 'doc:smug:hold:cash'], 'shots': 'wcx'},
+    {'bg': 'cavern', 'chars': ['rob:shock:hold:lantern', 'doc:smug:hold:cash'], 'shots': 'wcx'},
     {'bg': 'hall', 'chars': ['arc:determined:point', 'arc2:worried:down'], 'fx': ['static'], 'shots': 'wcx'},
     {'bg': 'scope', 'chars': ['arc:shock:point'], 'shots': 'wcw'},
     {'bg': 'hall', 'chars': ['vic:angry:shrug', 'arc2:worried:shrug'], 'shots': 'wcx'},

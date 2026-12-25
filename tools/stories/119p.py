@@ -13,7 +13,7 @@ ROWS = [
     {'bg': 'cave', 'chars': ['mar:shock:point'], 'fx': ['motes'], 'shots': 'wcw'},
     {'bg': 'map'},
     {'bg': 'sunny', 'chars': ['mar:worried:point'], 'shots': 'wcw'},
-    {'bg': 'cavern', 'chars': ['mar:determined:hold:lamp', 'jac:worried:down', 'sim:shock:down'], 'shots': 'wcxw'},
+    {'bg': 'cavern', 'chars': ['mar:determined:hold:lantern', 'jac:worried:down', 'sim:shock:down'], 'shots': 'wcxw'},
     {'bg': 'cave', 'chars': ['jac:laugh:cheer', 'sim:happy:cheer'], 'shots': 'wcx'},
     {'bg': 'cave', 'chars': ['anc:happy:hold:brush'], 'fx': ['embers'], 'shots': 'wcw'},
     {'bg': 'cave', 'chars': ['tou:happy:point', 'tea:happy:cheer'], 'shots': 'wcx'},
