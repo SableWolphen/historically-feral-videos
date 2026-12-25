@@ -239,7 +239,7 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
     P_ = getattr(story, 'STYLE', '') == 'painted'; cast = story.CAST if P_ else make_cast(story.CAST); os.makedirs(workdir, exist_ok=True); mood = getattr(story, 'MOOD', 'playful')
     hook = meta.get('hook'); qrow = rows[-1].get('question'); outro = None
     if hook:   # hook cut: headline from frame 0, spoken question and follow line, no dead air, at least 61 seconds
-        base = [r['narr'] for r in rows]; ask = (qrow or '').strip(); fol = 'Follow for more true history.' if mood == 'serious' else 'Follow for more true, weird history.'
+        base = [r['narr'] for r in rows]; ask = (qrow or '').strip(); fol = 'Follow for more true history.' if mood == 'serious' else 'Like and follow for more true, weird history.'
         full = base[:-1] + [base[-1] + ' ' + (ask[:1].upper() + ask[1:] + ' ' if ask else '') + fol]
         nar = lambda sp: V.narrate(full, os.path.join(workdir, 'tts'), serious=mood == 'serious', speed=sp, tight=.55)
         audio, spans, words = nar(1.0); sp = round(max(.94, min(1.08, len(audio) / V.SR / 60.9)), 2)
@@ -325,7 +325,7 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
             if q: S.bubble(ctx, wd if int(t * 3) % 2 else wd[::-1], bx, by, tx, ty_, size=96, scale=pop(tr - .5) * (1 + .04 * math.sin(t * 14)))
         if outro and t > outro[0]:
             if rd['question']: S.tag(ctx, rd['question'], W / 2, 330, scale=pop(t - outro[0]), rot=.02, fill='#ffffff')
-            if t > outro[1]: S.tag(ctx, 'Follow for more', W / 2, 570, scale=pop(t - outro[1]) * (1 + .03 * math.sin(t * 9)), rot=-.03, fill='#ff8f78' if mood != 'serious' else '#efe6d8')
+            if t > outro[1]: S.tag(ctx, 'Follow for more', W / 2, 570, scale=pop(t - outro[1]), rot=-.03, fill='#efe6d8') if mood == 'serious' else S.like_follow(ctx, W / 2, 560, t - outro[1])
         elif ri == len(rows) - 1 and rd['question'] and not outro:
             qt = t - (spans[-1][1] - .3)
             if qt > 0 and not rd['big']: S.tag(ctx, rd['question'], W / 2, 330, scale=pop(qt), rot=.02, fill='#ffffff')

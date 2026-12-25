@@ -896,3 +896,20 @@ def spaceship(ctx, t=0.0):
             else: cel(ctx, poly_path([(x - 30, y - 24), (x + 30, y - 24), (x + 30, y + 24), (x - 30, y + 24)]), '#2a3040', lw=6); line(ctx, [(x, y), (x + 8, y - 34)], lw=12, c='#e8ecf2')
     for x in (30, 540, 1050):
         for y in range(60, 900, 120): flat(ctx, ellipse_path(x, y, 9, 9), '#2e3444', ink=False)
+
+
+def like_follow(ctx, x, y, t):
+    """End card: a beating heart that fills in, then a follow button that gets tapped."""
+    def pp(u): u = max(0, min(1, u / .28)); return (1 - (1 - u) ** 3) * (1 + .25 * math.sin(u * math.pi))
+    liked, done = t > .55, t > 1.35; k = pp(t) * (1 + (.22 * math.exp(-(t - .55) * 6) * math.cos((t - .55) * 14) if liked else 0) + .03 * math.sin(t * 9))
+    if k > 0:
+        ctx.save(); ctx.translate(x - 325, y); ctx.scale(k * 1.02, k * 1.02); h = P(('M', 0, 82), ('C', -150, -10, -96, -104, -34, -84), ('C', -12, -76, 0, -58, 0, -48), ('C', 0, -58, 12, -76, 34, -84), ('C', 96, -104, 150, -10, 0, 82), ('Z',))
+        h(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(34); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.stroke(); cel(ctx, h, '#ff3f5e' if liked else '#ffffff', light=(8, -10), lw=6)
+        if liked: flat(ctx, ellipse_path(-38, -48, 17, 11, -.6), '#ffc4cc', ink=False)
+        ctx.restore()
+        if liked and t < 1.6:
+            for i in range(8): a = i * math.pi / 4 + .3; r = 100 + 150 * (1 - math.exp(-(t - .55) * 4)); ctx.set_source_rgba(1, .45, .55, max(0, 1 - (t - .55))); ctx.arc(x - 325 + math.cos(a) * r, y + math.sin(a) * r, 11, 0, 7); ctx.fill()
+    k = pp(t - .3) * (1 - .12 * math.exp(-((t - 1.35) / .09) ** 2))
+    if k > 0:
+        ctx.save(); ctx.translate(x + 118, y); ctx.scale(k, k); q = lambda c: (c.new_sub_path(), c.arc(222, 0, 74, -math.pi / 2, math.pi / 2), c.arc(-222, 0, 74, math.pi / 2, 3 * math.pi / 2), c.close_path())
+        q(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(30); ctx.stroke(); cel(ctx, q, '#3cc47c' if done else '#ff3f5e', light=(4, -10), lw=6); text(ctx, 'FOLLOWED!' if done else '+ FOLLOW', 0, 36, 104, '#ffffff', font='Bangers', stroke=0, shadow=False); ctx.restore()
