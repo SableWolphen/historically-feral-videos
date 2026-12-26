@@ -375,7 +375,7 @@ def dash(sec):
         if full and k % 2 == 0: s.chord('brass', _C[k][0], a, 1.4, 100)
         if b % 8 == 7 or (b == 3): [s.hit(38, a + 12 + j, 48 + j * 12) for j in range(4)]
     return s.out(.8)
-def journey(sec):
+def journey(sec, order=None):
     """The channel song: the fast dance hook, then a big singalong chorus, a sneaky tiptoe part with the beat gone, a build,
     the hook with a new answer, and the chorus again one step higher. No section comes back the same way."""
     s = Song(136, sec, 51)
@@ -402,7 +402,7 @@ def journey(sec):
         for j in (4, 12): clap and s.synth(K.clap(), a + j, .17, 0, .2); s.synth(K.snap(), a + j, .1, .1, .25)
         if fill: [s.hit(38, a + 10 + j, 44 + j * 10) for j in range(6)]
     for b in range(bars(s)):
-        a = b * 16; q = (0, 1, 6, 7)[b] if b < 4 else b + 4; c = q if q < 40 else 24 + (q - 40) % 8; up = 2 if q >= 32 else 0   # short opening: two bars of riff, two with the tune
+        a = b * 16; O_ = order or [0, 1, 6, 7, *range(8, 40)]; q = O_[b] if b < len(O_) else 40 + b - len(O_); c = q if q < 40 else 24 + (q - 40) % 8; up = 2 if q >= 32 else 0   # short opening: two bars of riff, two with the tune
         if c < 8 or 24 <= c < 32:                                     # hook
             k = c % 4; two = c >= 24; lo = 0 if two else -12; tune = c in (4, 5, 6, 7) or c >= 28
             s.line('harp', F[k] if not two or c >= 28 else G[k], a, 96, up + lo); s.line('pizz', F[k] if not two else G[k], a, 84, up)
@@ -437,6 +437,8 @@ def journey(sec):
             else: s.synth(K.snap(), a + 12, .2, 0, .3); s.synth(K.snap(), a + 14, .2, 0, .3)
     x = s.out(.8); g = np.interp(np.arange(len(x)) / SR / (16 * s.st), (18, 19.9, 20, 1e4), (1, .9, .8, .8))   # the fuller second half stays under the voice
     return x * g[:, None]
+def journey_big(sec): return journey(sec, [*range(8, 40)])                                                  # straight in on the chorus
+def journey_sneak(sec): return journey(sec, [16, 17, 18, 23, *range(8, 16), *range(24, 32), *range(20, 24), *range(32, 40)])   # tiptoe first, then it drops
 def scamper(sec):
     """Very fast tiptoe chase: running strings, walking bass, brushes."""
     s = Song(160, sec, 52)
@@ -456,4 +458,4 @@ def scamper(sec):
         if b >= 2: [s.synth(K.shaker(), a + j, .09 if j % 4 == 2 else .05, .3, .03) for j in range(0, 16, 2)]
         if b % 8 == 7: [s.synth(K.snare(), a + 8 + j, .05 + .015 * j, -.05, .12) for j in range(8)]
     return s.out(.8)
-SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce, feral=feral, tiptoe=tiptoe, pocket=pocket, lurk=lurk, creep=creep, dash=dash, journey=journey, scamper=scamper); K.TRACKS.update(SONGS)
+SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce, feral=feral, tiptoe=tiptoe, pocket=pocket, lurk=lurk, creep=creep, dash=dash, journey=journey, journey_big=journey_big, journey_sneak=journey_sneak, scamper=scamper); K.TRACKS.update(SONGS)
