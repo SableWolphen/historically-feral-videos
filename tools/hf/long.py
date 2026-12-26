@@ -74,6 +74,7 @@ def encode(out, nfr, draw, voice, fx, extra=(), song=None):
     y = K.under(voice, V.SR, 'feralsong', fx, level=.2, bass=.13)
     if song:   # the theme only plays over the number card and the cartoon intro, then fades out so the story is just the voice
         z = K.under(voice, V.SR, 'feralsong', fx, level=0, bass=0); n = min(len(y), len(z)); y, z = y[:n], z[:n]; e = np.clip(1 - (np.arange(n) / K.SR - song) / 1.6, 0, 1)[:, None]; y = y * e + z * (1 - e)
+    y = y + K.filt(np.random.default_rng(3).standard_normal(len(y)), 900)[:, None] * .0035   # a touch of room tone, so pauses are never dead silent
     for t, kd in extra: x = OP.sound(kd); i = int(t * K.SR); q = min(len(x), len(y) - i); y[i:i + q] += x[:q, None] * .8
     wav = out + '.wav'; sf.write(wav, y / max(1, np.abs(y).max() / .97), K.SR); surf = surface()
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', '1920x1080', '-r', '30', '-i', '-', '-i', wav, '-t', f'{nfr / 30:.4f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-video_track_timescale', '15360', '-c:a', 'pcm_s16le', '-ar', '48000', '-ac', '2', '-f', 'mov', out + '.part'], stdin=subprocess.PIPE)
