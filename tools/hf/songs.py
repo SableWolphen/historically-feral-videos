@@ -542,6 +542,68 @@ def party(sec):
             if k == 1: s.synth(K.clap(), a + 14, .2, .1, .2)
             if fill: [s.synth(K.clap(), a + j, .24, 0, .2) for j in (12, 13, 14)]; [s.synth(_pbass(33 + up + o, .9 * st, 0, 5), a + j, .3) for j, o in ((12, 12), (13, 12), (14, 24))]
     return s.out(.6)
+# THE channel song, picked Dec 25 2026: do not change
+def feralsong(sec):
+    """The channel song: the fast dance hook, then a big singalong chorus, a sneaky tiptoe part with the beat gone, a build,
+    the hook with a new answer, and the chorus again one step higher. No section comes back the same way."""
+    s = Song(136, sec, 51)
+    s.part('drums', 'drums', .8, 0, .05).part('harp', 6, .85, -.1, .15, hp=170, lp=6000, duck=.22).part('mar', 12, .85, .2, .16).part('pizz', 45, .62, .3, .18).part('clar', 71, .46, -.15, .2, lp=4000).part('uke', 24, .38, .35, .1, hp=260, duck=.45).part('bass', 38, .75, 0, .02, lp=1500, duck=.55).part('upr', 32, .9, 0, .05).part('str', 48, .42, 0, .28, hp=220, lp=5000, duck=.6).part('box', 10, .5, -.1, .35, lp=5500).part('brass', 61, .42, .1, .2, hp=200, duck=.3).part('bsn', 70, .7, -.2, .18).part('piano', 0, .5, -.3, .14, hp=200, duck=.35).part('trom', 57, .4, .25, .2, hp=150)
+    rf = lambda *m: [(t, n, l) for (t, l), n in zip(((0, 1.3), (2, 1), (3, 2), (6, 1.3), (8, 1.4), (10, 1.4), (12, 2.4)), m)]
+    F = [rf(69, 69, 72, 69, 76, 72, 69), rf(67, 67, 71, 67, 74, 71, 67), rf(65, 65, 69, 65, 72, 69, 65), rf(64, 64, 68, 71, 69, 69, 69)[:5]]
+    H = [[(0, 76, 2), (2, 76, 1.6), (4, 79, 2), (6, 76, 2), (8, 74, 2), (10, 72, 2), (12, 74, 3)], [(0, 74, 2), (2, 74, 1.6), (4, 76, 2), (6, 74, 2), (8, 71, 2), (10, 69, 2), (12, 67, 3)], [(0, 72, 2), (2, 72, 1.6), (4, 76, 2), (6, 72, 2), (8, 77, 3), (12, 76, 3)], [(0, 76, 2), (2, 76, 1.6), (4, 74, 2), (6, 71, 2), (8, 69, 6)]]
+    # running answer for the second time round
+    G = [[(j, m, .9) for j, m in zip(range(0, 16, 1), p) if m] for p in ([69, 0, 72, 76, 0, 72, 69, 0, 81, 0, 79, 76, 0, 72, 74, 76], [67, 0, 71, 74, 0, 71, 67, 0, 79, 0, 77, 74, 0, 71, 72, 74], [65, 0, 69, 72, 0, 69, 65, 0, 77, 0, 76, 72, 0, 69, 71, 72], [68, 0, 71, 76, 0, 74, 71, 0, 69, 0, 72, 0, 76, 0, 0, 0])]
+    BR = [[(0, 69, 1), (3, 69, 1), (6, 72, 1.6)], [(0, 67, 1), (3, 67, 1), (6, 71, 1.6)], [(0, 65, 1), (3, 65, 1), (6, 69, 1.6)], [(0, 68, 1), (3, 68, 1), (6, 71, 1.4), (8, 69, 1.4), (12, 69, 1)]]
+    R = [(45, 45), (43, 43), (41, 41), (40, 45)]
+    # chorus: C  G  Am  F  C  G  F  E
+    CC = [(60, 64, 67), (59, 62, 67), (60, 64, 69), (60, 65, 69), (60, 64, 67), (59, 62, 67), (60, 65, 69), (59, 64, 68)]; CR = [48, 43, 45, 41, 48, 43, 41, 40]
+    CH = [[(0, 79, 2.6), (3, 76, 1), (4, 72, 1.8), (6, 76, 1.8), (8, 79, 3.6), (12, 72, 1.4), (14, 74, 1.6)], [(0, 74, 2.6), (3, 71, 1), (4, 67, 1.8), (6, 71, 1.8), (8, 74, 5)], [(0, 76, 2.6), (3, 72, 1), (4, 69, 1.8), (6, 72, 1.8), (8, 76, 3.6), (12, 74, 1.4), (14, 72, 1.6)], [(0, 69, 1.6), (2, 72, 1.6), (4, 77, 3), (8, 76, 1.6), (10, 74, 1.6), (12, 72, 2.6)],
+          [(0, 79, 2.6), (3, 76, 1), (4, 72, 1.8), (6, 76, 1.8), (8, 79, 1.8), (10, 81, 1.8), (12, 84, 3)], [(0, 83, 2.6), (3, 79, 1), (4, 74, 1.8), (6, 79, 1.8), (8, 83, 5)], [(0, 81, 1.6), (2, 77, 1.6), (4, 72, 1.6), (6, 77, 1.6), (8, 81, 1.6), (10, 79, 1.6), (12, 77, 2.6)], [(0, 76, 1.6), (2, 80, 1.6), (4, 83, 3)]]
+    # tiptoe: Dm Am E Am Dm F
+    TH = [[(0, 62, 1.2), (2, 65, 1.2), (4, 69, 1.4), (10, 68, 1), (11, 69, 1)], [(0, 57, 1.2), (2, 60, 1.2), (4, 64, 1.4), (10, 63, 1), (11, 64, 1)], [(0, 56, 1.2), (2, 59, 1.2), (4, 64, 1.4), (8, 62, 1.2), (10, 59, 1.2), (12, 56, 2)], [(0, 57, 1.4), (4, 60, 1.4), (6, 59, 1), (8, 57, 3)], [(0, 62, 1.2), (2, 65, 1.2), (4, 69, 1.4), (10, 70, 1), (11, 69, 1)], [(0, 65, 1.2), (2, 69, 1.2), (4, 72, 1.4), (8, 71, 1.2), (10, 69, 1.2), (12, 65, 2)]]
+    TA = [[(6, 81, 1), (8, 77, 2), (13, 81, 2)], [(6, 76, 1), (8, 72, 2), (13, 76, 2)], [(6, 76, 1), (14, 80, 1.4)], [(10, 76, 1), (12, 81, 3)], [(6, 81, 1), (8, 77, 2), (13, 82, 2)], [(6, 77, 1), (14, 81, 1.4)]]; TR = [38, 45, 40, 45, 38, 41]
+    def beat(a, k, lift, clap=True, fill=False):
+        for j in range(0, 16, 4):
+            if not (fill and j == 12): s.hit(36, a + j, 114)
+            s.synth(K.hat(1), a + j + 2, .055, .2, .03); s.synth(K.hat(), a + j + 3, .025, -.2, .03); s.synth(K.hat(), a + j, .025, .2, .03)
+            if lift: s.hit(70, a + j + 1, 46); s.hit(70, a + j + 3, 58)
+        for j in (4, 12): clap and s.synth(K.clap(), a + j, .17, 0, .2); s.synth(K.snap(), a + j, .1, .1, .25)
+        if fill: [s.hit(38, a + 10 + j, 44 + j * 10) for j in range(6)]
+    for b in range(bars(s)):
+        a = b * 16; q = (0, 1, 6, 7)[b] if b < 4 else b + 4; c = q if q < 40 else 24 + (q - 40) % 8; up = 2 if q >= 32 else 0   # short opening: two bars of riff, two with the tune
+        if c < 8 or 24 <= c < 32:                                     # hook
+            k = c % 4; two = c >= 24; tune = c in (4, 5, 6, 7) or c >= 28
+            s.line('harp', F[k] if not two or c >= 28 else G[k], a, 96, up); s.line('pizz', F[k] if not two else G[k], a, 84, 12 if not two else up)
+            if tune: s.line('mar', H[k], a, 98, up); s.line('clar', H[k], a, 84, up - 12, 0, .85)
+            if two: s.line('trom', BR[k], a, 104, up); s.line('brass', BR[k], a, 90, up - 12); two and tune and s.line('box', H[k], a, 80, up + 12)
+            for j in range(0, 16, 4): s.n('bass', a + j + 2, R[k][j // 8] + up, 1.6, 106); two and s.n('bass', a + j + 3, R[k][j // 8] + 12 + up, .8, 88); s.chord('uke', [m + 12 + up for m in _C[k][j // 8]], a + j + 2, 1., 80, .06)
+            if c >= 4: [s.chord('str', [m + up for m in _C[k][h]], a + h * 8, 7.8, 72) for h in (0, 1)]
+            beat(a, k, two, b >= 1, c in (3, 7, 27, 31))
+        elif c < 16 or c >= 32:                                       # chorus
+            k = c % 8; hi = c >= 32; ch = [m + up for m in CC[k]]; stop = k == 7
+            s.line('clar', CH[k], a, 96, up - 12, 0, .92); s.line('mar', CH[k], a, 98, up); s.line('piano', CH[k], a, 88, up - 12); hi and s.line('trom', CH[k], a, 98, up - 12, 0, .9)
+            if hi: s.line('box', CH[k], a, 84, up); s.line('pizz', F[[0, 1, 0, 2, 0, 1, 2, 3][k]], a, 70, up) if k in (2, 3, 7) else None
+            if not stop:
+                s.chord('str', ch, a, 15.6, 84); s.chord('brass', ch, a, 1.3, 98); s.chord('brass', ch, a + 6, 1.2, 84); hi and s.chord('brass', ch, a + 11, 1.2, 88)
+                for j in range(0, 16, 4): s.n('bass', a + j, CR[k] + up, 1.4, 104); s.n('bass', a + j + 2, CR[k] + up + (12 if CR[k] < 45 else 7), 1.4, 98); s.chord('uke', [m + 12 for m in ch], a + j + 2, 1., 88, .06); s.chord('piano', ch, a + j + 2, .9, 70)
+                beat(a, k, True, True, k == 3)
+            else:                                                     # everybody stops, then a wink
+                for j in (0, 2, 4): s.chord('brass', ch, a + j, 1.3 if j < 4 else 3, 108); s.hit(36, a + j, 112); s.synth(K.clap(), a + j, .2, 0, .25); s.n('bass', a + j, CR[k] + up, 1.3 if j < 4 else 3, 108)
+                for j, m in ((10, 64), (12, 62), (14, 59)): c < 16 and s.n('bsn', a + j, m, 1.2, 104)
+                c >= 32 and [s.hit(38, a + 8 + j, 50 + j * 8) for j in range(8)]
+        elif c < 22:                                                  # tiptoe, no dance beat
+            k = c - 16; s.line('bsn', TH[k], a, 104, -12 if TH[k][0][1] > 62 else 0); s.line('pizz', TH[k], a, 98); s.line('box', TA[k], a, 92); s.line('mar', TA[k], a, 80, -12)
+            s.n('upr', a, TR[k], 3, 104); s.n('upr', a + 8, TR[k] + 7 if TR[k] < 45 else 40, 3, 92)
+            for j in (4, 12): s.synth(K.snap(), a + j, .16, .1, .3)
+            for j in range(2, 16, 4): s.synth(K.hat(), a + j, .03, .2, .05)
+            if k >= 4: [s.hit(37, a + j, 50 + 6 * (k - 4)) for j in range(0, 16, 2)]
+        else:                                                         # build
+            k = c - 22; ch = (59, 64, 68); s.chord('str', ch, a, 15.6 if k == 0 else 11, 80 + 14 * k)
+            for j in range(0, 16 if k == 0 else 12, 4 if k == 0 else 2): s.n('harp', a + j, (64, 68, 71, 76, 80, 83)[(j // 2) % 6] if k else (64, 64, 68, 68)[j // 4], 1.2, 92); s.n('bass', a + j, 40, 1.2, 96); s.hit(36, a + j, 96)
+            for j in range(0, 16 if k == 0 else 12, 2 if k == 0 else 1): s.hit(38, a + j, 42 + (j + 16 * k) * 2)
+            if k == 0: s.synth(K.riser(26 * s.st), a + 2, .09)
+            else: s.synth(K.snap(), a + 12, .2, 0, .3); s.synth(K.snap(), a + 14, .2, 0, .3)
+    return s.out(.8)
 def scamper(sec):
     """Very fast tiptoe chase: running strings, walking bass, brushes."""
     s = Song(160, sec, 52)
@@ -561,4 +623,4 @@ def scamper(sec):
         if b >= 2: [s.synth(K.shaker(), a + j, .09 if j % 4 == 2 else .05, .3, .03) for j in range(0, 16, 2)]
         if b % 8 == 7: [s.synth(K.snare(), a + 8 + j, .05 + .015 * j, -.05, .12) for j in range(8)]
     return s.out(.8)
-SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce, feral=feral, tiptoe=tiptoe, pocket=pocket, lurk=lurk, creep=creep, dash=dash, journey=journey, party=party, earworm=earworm, journey_big=journey_big, journey_sneak=journey_sneak, scamper=scamper); K.TRACKS.update(SONGS)
+SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce, feral=feral, tiptoe=tiptoe, pocket=pocket, lurk=lurk, creep=creep, dash=dash, journey=journey, feralsong=feralsong, party=party, earworm=earworm, journey_big=journey_big, journey_sneak=journey_sneak, scamper=scamper); K.TRACKS.update(SONGS)
