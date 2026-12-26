@@ -1,0 +1,20 @@
+# How to add videos to TikTok's schedule
+
+The owner approved posting the videos in `tiktok-queue.md` at the listed times. Only those, only on @historicallyferal, only with TikTok's own scheduler.
+
+Rules
+- Never delete, edit, reschedule, repost or promote anything. Never reply to comments. Never spend money.
+- Never write "AI" in a post. Leave every other setting as it is.
+- TikTok holds at most 50 waiting posts and takes dates up to 30 days ahead. Stop when either limit is reached.
+- Two posts a day. Times are Central (the TikTok account uses GMT-6).
+
+Steps
+1. In the owner's Chrome, open your own tab at https://www.tiktok.com/tiktokstudio/content. Scroll the whole list and write down every waiting and live post (title, date, time). If a video in the queue is already there, mark its row "scheduled" and skip it.
+2. Free spots = 50 minus the waiting posts. If a queue date has passed or is taken, use the next free 11 AM (10 AM on weekends) or 7 PM slot after the last waiting post.
+3. For each free spot: open https://www.tiktok.com/tiktokstudio/upload, wait for the page, find the "Select video" file input and upload the file (all are under 10 MB). Do not click the upload button.
+4. Wait for the upload to finish. Clear the caption box, type the caption without its hashtags, then type each hashtag and pick it from the list so it turns into a real tag.
+5. Under "When to post" choose Schedule, set the date and time, and read both back before going on.
+6. Press Schedule and wait for the content list. Check that the post is there with the right date and time.
+7. After the last one, read the list again: no doubles, 50 or fewer waiting. Mark the rows, commit and push.
+
+If anything looks wrong (signed out, a CAPTCHA, a warning about the account, an unknown pop-up), stop and tell the owner in one line.
