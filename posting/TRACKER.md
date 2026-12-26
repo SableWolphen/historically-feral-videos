@@ -13,8 +13,8 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 |---|---|---|---|---|---|
 | Tiktok | 13 | 50 | 22 | 0 | 0 |
 | Youtube | 9 | 76 | 0 | 0 | 0 |
-| Instagram | 1 | 25 | 48 | 9 | 2 |
-| Facebook | 0 | 25 | 49 | 9 | 2 |
+| Instagram | 1 | 26 | 47 | 9 | 2 |
+| Facebook | 0 | 26 | 48 | 9 | 2 |
 
 | # | Video | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|---|
@@ -81,7 +81,7 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 190 | war of the bucket | set Jan 19 7PM | set Dec 30 | plan Jan 8 12PM | plan Jan 8 12PM |
 | 191 | 38 minute war | set Jan 19 11AM | set Dec 29 | plan Jan 7 7PM | plan Jan 7 7PM |
 | 192 | 1904 marathon | set Jan 18 7PM | set Jan 19 | set Dec 28 7PM | set Dec 28 7PM |
-| 193 | kentucky meat shower | set Jan 18 11AM | set Jan 25 | plan Jan 4 12PM | plan Jan 4 12PM |
+| 193 | kentucky meat shower | set Jan 18 11AM | set Jan 25 | set Jan 4 12PM | set Jan 4 12PM |
 | 194 | alcatraz heads | set Dec 27 7PM | set Dec 26 | set Jan 2 8PM | set Jan 2 8PM |
 | 195 | major general penguin | plan Jan 24 7PM | set Jan 25 | set Jan 7 8AM | set Jan 7 8AM |
 | 196 | rats in court | plan Jan 27 11AM | set Jan 27 | set Jan 11 7PM | set Jan 11 7PM |

@@ -9,16 +9,15 @@ Rules
 
 Facebook: new videos go to both. Leave both boxes ticked under "Post to". See facebook-queue.md.
 
-Steps
-1. In the owner's Chrome, open your own tab at https://business.facebook.com/latest/posts/scheduled_posts?asset_id=1615800221605647&business_id=2483854785484051 and write down what is already waiting. Mark rows that are already there and skip them.
-2. For each waiting row, open https://business.facebook.com/latest/reels_composer/?asset_id=1615800221605647&business_id=2483854785484051 and wait 8 seconds.
-3. The file box only exists after "Add video" is clicked, and clicking opens a window you can't use. First run in the page: replace HTMLInputElement.prototype.click so a file input gets aria-label "hf video file" and is put at the top of the body instead of opening, then click "Add video". Find "hf video file" and upload the file to it (files are under 10 MB; copy them to your outputs folder first).
-4. Remove that file input from the page. Click the caption box, type the caption, end with a space, click a blank spot to close the hashtag list.
-5. Wait for 100%. Press Next, wait, press Next again, press "Schedule".
-6. Turn on "Add a poll". Fill in the question and the two answers.
-7. Click the date box and pick the day in the calendar (typing a date does not stick). Click the hour, type two digits; click the minutes, type 00; click AM/PM, type A or P. Read everything back.
-8. Press the blue Schedule button. At the end, reload the list: no doubles, right dates and times. Mark rows "scheduled", commit and push.
+Steps (Facebook and Instagram together)
+1. Read TRACKER.md. Work only on videos that say "plan" under Instagram or Facebook, soonest date first. Their file, caption, poll, day and time are in ig-fb-posts.json ("repo" is where the video is; copy it to your outputs folder first).
+2. In the owner's Chrome, open your own tab at https://business.facebook.com/latest/posts/scheduled_posts?asset_id=1520959667770817&business_id=2483854785484051 and read what is already waiting (the table scrolls inside itself). If a video is already there or already published, mark it "set" and skip it.
+3. Open https://business.facebook.com/latest/reels_composer/?asset_id=1520959667770817&business_id=2483854785484051 and wait 8 seconds. Run tools/hf/reel_helper.js in the page with that video's entry, then follow the steps written at the top of that file. Upload one video per call.
+4. "Post to" must show both Historically Feral and historically_feral (46 is Facebook only).
+5. If an upload stays at 0%, that is Facebook's temporary limit. Stop for this run. Don't keep trying.
+6. "Day not allowed yet" means the date is too far ahead. Leave it for a later run.
+7. At the end, read the scheduled list again: no doubles, right days and times.
 
 If something looks wrong (signed out, a CAPTCHA, a warning, an unknown pop-up), stop and tell the owner in one line.
 
-Before posting, check TRACKER.md: only post a video if that app does not already say "live" or "set". After scheduling, change "plan" to "set" for that video in posting/tracker.json, run `python3 tools/hf/tracker.py`, commit and push.
+After scheduling, change "plan" to "set" for that video in tracker.json, run `python3 tools/hf/tracker.py`, commit and push.
