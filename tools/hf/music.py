@@ -78,6 +78,8 @@ def mixdown(voice, mood, total, cues, spans, wav, seed=0):
         if mood == 'serious' and k == 'pop': continue
         c = cue(k, rng) * g; i = int(max(0, t - (.1 if k == 'whoosh' else 0)) * SR); c = c[:max(0, n - i)]; fxs[i:i + len(c)] += c
     import os; np.savez_compressed(os.path.join(os.path.dirname(wav), 'parts.npz'), voice=voice, fx=fxs, mood=mood)
+    if os.environ.get('HF_THEME', 'dash') and os.path.exists('/usr/share/sounds/sf2/FluidR3_GM.sf2'):   # the channel's theme song, same on every video
+        import songs, tracks; sf.write(wav, tracks.under(voice, SR, os.environ.get('HF_THEME', 'dash'), fxs, level=.23, bass=.15), tracks.SR); return
     d = int(.011 * SR); L = voice * .95 + mus + fxs; R = voice * .95 + np.roll(mus, d) + np.roll(fxs, d // 3)
     y = np.stack([L, R], 1); y /= max(1, np.abs(y).max() / .97); sf.write(wav, y, SR)
 
