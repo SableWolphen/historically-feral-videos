@@ -76,3 +76,15 @@ Do not remake or post these again. If a story here also has a newer version, onl
 - `comic/painted/125-eratosthenes.mp4`
 - `comic/painted/126-ancient-vending.mp4`
 - `comic/painted/161-rosetta-stone.mp4`
+- `comic/painted/66-exploding-whale.mp4`: replaced by a finished comic version (209 to 220)
+- `comic/painted/67-spy-cat.mp4`: replaced by a finished comic version (209 to 220)
+- `comic/painted/69-baboon-signalman.mp4`: replaced by a finished comic version (209 to 220)
+- `comic/painted/70-mailed-kids.mp4`: replaced by a finished comic version (209 to 220)
+- `comic/painted/72-toilet-submarine.mp4`: replaced by a finished comic version (209 to 220)
+- `comic/painted/74-hanoi-rat-tails.mp4`: replaced by a finished comic version (209 to 220)
+- `comic/painted/114-captain-kopenick.mp4`: replaced by a finished comic version (209 to 220)
+- `comic/painted/123-roman-auction.mp4`: replaced by a finished comic version (209 to 220)
+- `comic/painted/173-glass-king.mp4`: replaced by a finished comic version (209 to 220)
+- `comic/painted/177-lighthouse-vanish.mp4`: replaced by a finished comic version (209 to 220)
+- `comic/painted/182-vampire-panic.mp4`: replaced by a finished comic version (209 to 220)
+- `comic/painted/184-sleeping-village.mp4`: replaced by a finished comic version (209 to 220)

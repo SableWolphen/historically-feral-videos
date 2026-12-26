@@ -6,6 +6,10 @@
 
 **Last, or never** (facts more than stories): 98 carrots, 127 Nero, 128 horned helmets, 140 lobster, 89 tomatoes, 131 brown Statue of Liberty, 154 potatoes, 163 Winchester house, 125 Earth and a stick, 126 vending machine, 161 Rosetta Stone.
 
+**Done Dec 26 (finished as 209 to 220, do not make again):** 66 whale, 67 spy cat, 69 baboon, 70 mailed kids, 72 toilet submarine, 74 rat tails, 114 fake captain, 123 Roman auction, 173 glass king, 177 lighthouse men, 182 vampire girl, 184 sleeping village. The painted drafts were removed.
+
+**Before each new batch:** look for history videos getting far more views than normal for their channel, and pick topics from those. For one story, make 2 or 3 openings and compare how long people stay.
+
 **Rules**
 - Re-sort after the Jan 3 numbers: if a kind of story gets 5 times the normal views, make 5 more like it.
 - If people leave in the first 3 seconds, change how the intros open before making this batch.

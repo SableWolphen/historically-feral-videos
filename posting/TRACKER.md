@@ -11,10 +11,10 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 
 | App | Live | Scheduled | Planned | Skip | Missing, no day yet |
 |---|---|---|---|---|---|
-| Tiktok | 13 | 50 | 22 | 0 | 0 |
-| Youtube | 9 | 76 | 0 | 0 | 0 |
-| Instagram | 1 | 26 | 50 | 8 | 0 |
-| Facebook | 0 | 26 | 51 | 8 | 0 |
+| Tiktok | 13 | 50 | 34 | 0 | 0 |
+| Youtube | 9 | 76 | 12 | 0 | 0 |
+| Instagram | 1 | 26 | 62 | 8 | 0 |
+| Facebook | 0 | 26 | 63 | 8 | 0 |
 
 | # | Video | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|---|
@@ -103,6 +103,18 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | old | astronauts and Santa | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
 | old | first Christmas card | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
 | old | Washington on Christmas | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
+| 218 | mailed kids | plan Feb 1 11AM | plan Feb 1 | plan Feb 1 | plan Feb 1 |
+| 216 | vampire girl | plan Feb 1 7PM | plan Feb 1 | plan Feb 1 | plan Feb 1 |
+| 209 | exploding whale | plan Feb 2 11AM | plan Feb 2 | plan Feb 2 | plan Feb 2 |
+| 220 | fake captain | plan Feb 2 7PM | plan Feb 2 | plan Feb 2 | plan Feb 2 |
+| 215 | lighthouse men | plan Feb 3 11AM | plan Feb 3 | plan Feb 3 | plan Feb 3 |
+| 211 | baboon railway | plan Feb 3 7PM | plan Feb 3 | plan Feb 3 | plan Feb 3 |
+| 219 | toilet submarine | plan Feb 4 11AM | plan Feb 4 | plan Feb 4 | plan Feb 4 |
+| 214 | glass king | plan Feb 4 7PM | plan Feb 4 | plan Feb 4 | plan Feb 4 |
+| 210 | spy cat | plan Feb 5 11AM | plan Feb 5 | plan Feb 5 | plan Feb 5 |
+| 213 | roman auction | plan Feb 5 7PM | plan Feb 5 | plan Feb 5 | plan Feb 5 |
+| 217 | sleeping village | plan Feb 6 10AM | plan Feb 6 | plan Feb 6 | plan Feb 6 |
+| 212 | rat tails | plan Feb 6 7PM | plan Feb 6 | plan Feb 6 | plan Feb 6 |
 
 ## Notes
 
