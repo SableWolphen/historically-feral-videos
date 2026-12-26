@@ -96,6 +96,6 @@ if __name__=='__main__':
         for i,t in enumerate((.6,2.6)):
             s=cairo.ImageSurface(cairo.FORMAT_ARGB32,W,H);frame(cairo.Context(s),t);s.write_to_png(P+f's{i}.png')
     else:
-        ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgra','-s',f'{W}x{H}','-r','30','-i','-','-ss','0','-t','4.2','-i','/mnt/user-data/outputs/upload/final/46-eiffel-tower-con.mp4','-map','0:v','-map','1:a','-c:v','libx264','-crf','17','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-af','afade=t=out:st=3.9:d=.3','-movflags','+faststart',sys.argv[1]],stdin=subprocess.PIPE)
+        ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgra','-s',f'{W}x{H}','-r','30','-i','-','-ss','0','-t','4.2','-i','/mnt/user-data/outputs/upload/final/46-eiffel-tower-con.mp4','-map','0:v','-map','1:a','-c:v','libx264','-crf','17','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-af','afade=t=out:st=3.9:d=0.3','-movflags','+faststart',sys.argv[1]],stdin=subprocess.PIPE)
         for i in range(126): s=cairo.ImageSurface(cairo.FORMAT_ARGB32,W,H);frame(cairo.Context(s),i/30);s.flush();ff.stdin.write(bytes(s.get_data()))
         ff.stdin.close();print(ff.wait())
