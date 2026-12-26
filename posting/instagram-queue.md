@@ -1,6 +1,6 @@
 # Instagram: what is scheduled (times are Central)
 
-One reel a day on @historically_feral, scheduled in Meta Business Suite. Every reel has a poll.
+Two reels a day (from Dec 26) on @historically_feral, scheduled in Meta Business Suite. Every reel has a poll.
 
 | Date | Time | Video | Poll question | Answer 1 | Answer 2 |
 |---|---|---|---|---|---|
@@ -20,24 +20,31 @@ One reel a day on @historically_feral, scheduled in Meta Business Suite. Every r
 | Fri Jan 8 | 9 PM | 16 Coronation Stone | Would you have helped carry it? | I'm in | I'll drive |
 | Sat Jan 9 | 8 PM | 49 fake country | Would you have checked first? | Of course | He got me |
 
-## Waiting (one a day, from Jan 10)
+## Second post of the day (added Dec 26, all scheduled)
 
-| Date | Time | File | Caption | Poll question | Answer 1 | Answer 2 | Status |
-|---|---|---|---|---|---|---|---|
-| Sun Jan 10 | 8 PM | ready/36-roosevelt-speech.mp4 | He Got Shot, Then Gave a 90-Minute Speech 🎤 Something in his pocket saved him. #history #historytok #furryart #teddyroosevelt #weirdhistory | Would you finish the speech? | Of course | Hospital first | waiting |
-| Mon Jan 11 | 7 PM | comic/196-rats-in-court.mp4 | These Rats Had a Really Good Lawyer 🐀 His excuse for them? Too many cats. #history #historytok #furryart #rats #weirdhistory | Would you hire him? | Yes | Never | waiting |
-| Tue Jan 12 | 7 PM | comic/197-straw-hat-riot.mp4 | New York Rioted for 8 Days Over Hats 🎩 And yes, that was really the judge's name. #history #historytok #furryart #newyork #weirdhistory | Would you have given up your hat? | Take it | Over my dead body | waiting |
-| Wed Jan 13 | 6 PM | comic/198-dancing-plague.mp4 | The Plague That Made People Dance for Days 💃 The doctors made it so much worse. #history #historytok #furryart #mystery #weirdhistory | What caused it? | Stress | Something in the food | waiting |
-| Thu Jan 14 | 8 AM | comic/199-balloonfest.mp4 | When Cleveland Released 1.5 Million Balloons 🎈 It was beautiful for about a minute. #history #historytok #furryart #cleveland #weirdhistory | Would you have stopped it? | Yes | I'd watch | waiting |
-| Fri Jan 15 | 9 PM | comic/205-pompeii-got-out.mp4 | The Part of Pompeii Nobody Tells You 🌋 Not everyone was lost. #history #historytok #furryart #pompeii #ancientrome | Would you have run or hidden? | Run | Hide | waiting |
-| Sat Jan 16 | 8 PM | ready/43-first-speeding-ticket.mp4 | The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗 #history #historytok #furryart #cars #funnyhistory | Ever got a speeding ticket? | Yes | Not yet | waiting |
-| Sun Jan 17 | 8 PM | ready/44-leaning-tower.mp4 | The Leaning Tower Started Leaning Before It Was Finished 🗼 It took 199 years to build. A war saved it. #history #historytok #furryart #italy #weirdhistory | Would you climb it? | Yes | Nope | waiting |
-| Mon Jan 18 | 7 PM | ready/45-pony-express.mp4 | The Pony Express Only Lasted a Year and a Half 🐎 Almost nobody knows how short it was. #history #historytok #furryart #wildwest #weirdhistory | Would you have signed up to ride? | Saddle up | No thanks | waiting |
-| Tue Jan 19 | 7 PM | comic/204-both-bombs.mp4 | He Survived Hiroshima. Then He Went Home to Nagasaki. His name was Tsutomu Yamaguchi. Remember him. #history #historytok #furryart #ww2history #truestory | Did you know his name? | Yes | I do now | waiting |
-| Wed Jan 20 | 6 PM | ready/167-poison-candy.mp4 | He Sold Poison Candy to a Whole Town 🍬 Two barrels. One label, on the bottom. #history #historytok #furryart #victorian #weirdhistory | Do you check your candy? | Always | I will now | waiting |
+| Date | Time | Video | Poll question | Answer 1 | Answer 2 |
+|---|---|---|---|---|---|
+| Sat Dec 26 | 8 PM | 197 straw-hat-riot | Would you have given up your hat? | Take it | Not my hat |
+| Sun Dec 27 | 12 PM | 198 dancing-plague | What caused it? | Stress | Something else |
+| Mon Dec 28 | 12 PM | 199 balloonfest | Would you have stopped it? | Yes | No |
+| Tue Dec 29 | 3 PM | 205 pompeii-got-out | Would you have run or hidden? | Run | Hide |
+| Wed Dec 30 | 12 PM | 43 first-speeding-ticket | Ever got a speeding ticket? | Yes | Not yet |
+| Thu Dec 31 | 7 PM | 45 pony-express | Would you have signed up to ride? | Saddle up | No thanks |
+| Fri Jan 1 | 12 PM | 44 leaning-tower | Would you climb it? | Yes | Nope |
+| Sat Jan 2 | 12 PM | 204 both-bombs | Did you know his name? | Yes | I do now |
+| Sun Jan 3 | 12 PM | 167 poison-candy | Do you check your candy? | Always | I will now |
+| Sun Jan 10 | 8 PM | 36 roosevelt-speech | Would you finish the speech? | Of course | Hospital first |
+| Mon Jan 11 | 7 PM | 196 rats-in-court | Would you hire him? | Yes | Never |
+
+## Still to schedule
+
+Two a day. Open spots: the noon spot Jan 4 to Jan 11, then both spots from Jan 12. Captions come from the scripts; each one needs a poll.
+
+10-cher-ami, 11-endurance, 12-moon-hoax, 13-war-of-the-worlds, 14-mansa-musa, 17-laughter-epidemic, 18-beard-tax, 19-caligulas-horse, 20-ching-shih, 21-krakatoa, 22-london-beer-flood, 23-hachiko, 24-serum-run, 25-tulip-mania, 26-hannibal-elephants, 27-diogenes-and-alexander, 28-napoleon-height, 29-greenland-name, 30-bone-wars, 31-great-fire-cheese, 33-franklin-turkey, 34-zheng-he-giraffe, 35-lincoln-wrestler, 37-jackson-parrot, 38-frankenstein-summer, 39-petrov-false-alarm, 40-bosco-dog-mayor, 41-mary-celeste, 42-roanoke, 47-wojtek-the-bear, 48-pig-war, 50-violet-jessop, 51-clever-hans, 52-berners-street-hoax, 53-green-children, 54-db-cooper, 56-molasses-flood, 57-tycho-brahe, 58-eggnog-riot, 59-christmas-ban, 65-times-square-ball, 166-radium-girls, 188-longest-year, 190-war-of-the-bucket, 191-38-minute-war, 193-kentucky-meat-shower, 200-headless-chicken
 
 ## Best times
 Mon 7 PM, Tue 7 PM, Wed 6 PM, Thu 8 AM, Fri 9 PM, Sat 8 PM, Sun 8 PM.
+Second post: 12 PM, except Tue 3 PM and Thu 7 PM.
 
 ## Rules
 - The caption is the title, one line and the question, then: #history #historytok #furryart, a topic tag, and #weirdhistory or #funnyhistory.
