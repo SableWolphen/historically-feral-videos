@@ -18,3 +18,5 @@ Steps
 7. After the last one, read the list again: no doubles, 50 or fewer waiting. Mark the rows, commit and push.
 
 If anything looks wrong (signed out, a CAPTCHA, a warning about the account, an unknown pop-up), stop and tell the owner in one line.
+
+Before posting, check TRACKER.md: only post a video if that app does not already say "live" or "set". After scheduling, change "plan" to "set" for that video in posting/tracker.json, run `python3 tools/hf/tracker.py`, commit and push.

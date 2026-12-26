@@ -38,9 +38,7 @@ Two reels a day (from Dec 26) on @historically_feral, scheduled in Meta Business
 
 ## Still to schedule
 
-Two a day. Open spots: the noon spot Jan 4 to Jan 11, then both spots from Jan 12. Captions come from the scripts; each one needs a poll.
-
-10-cher-ami, 11-endurance, 12-moon-hoax, 13-war-of-the-worlds, 14-mansa-musa, 17-laughter-epidemic, 18-beard-tax, 19-caligulas-horse, 20-ching-shih, 21-krakatoa, 22-london-beer-flood, 23-hachiko, 24-serum-run, 25-tulip-mania, 26-hannibal-elephants, 27-diogenes-and-alexander, 28-napoleon-height, 29-greenland-name, 30-bone-wars, 31-great-fire-cheese, 33-franklin-turkey, 34-zheng-he-giraffe, 35-lincoln-wrestler, 37-jackson-parrot, 38-frankenstein-summer, 39-petrov-false-alarm, 40-bosco-dog-mayor, 41-mary-celeste, 42-roanoke, 47-wojtek-the-bear, 48-pig-war, 50-violet-jessop, 51-clever-hans, 52-berners-street-hoax, 53-green-children, 54-db-cooper, 56-molasses-flood, 57-tycho-brahe, 58-eggnog-riot, 59-christmas-ban, 65-times-square-ball, 166-radium-girls, 188-longest-year, 190-war-of-the-bucket, 191-38-minute-war, 193-kentucky-meat-shower, 200-headless-chicken
+See TRACKER.md: every spot that says "plan" under Instagram.
 
 ## Best times
 Mon 7 PM, Tue 7 PM, Wed 6 PM, Thu 8 AM, Fri 9 PM, Sat 8 PM, Sun 8 PM.

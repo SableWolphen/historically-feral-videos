@@ -20,3 +20,5 @@ Steps
 8. Press the blue Schedule button. At the end, reload the list: no doubles, right dates and times. Mark rows "scheduled", commit and push.
 
 If something looks wrong (signed out, a CAPTCHA, a warning, an unknown pop-up), stop and tell the owner in one line.
+
+Before posting, check TRACKER.md: only post a video if that app does not already say "live" or "set". After scheduling, change "plan" to "set" for that video in posting/tracker.json, run `python3 tools/hf/tracker.py`, commit and push.
