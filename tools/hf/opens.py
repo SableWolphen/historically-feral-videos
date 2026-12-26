@@ -77,7 +77,7 @@ def frame(ctx, g, story, cast, painted, t, caps):
         if painted:
             ctx.save(); ctx.translate(x, y + 300 * s); ctx.rotate(rot); ctx.scale(v['f'] * s * (2 - sq), s * sq); ctx.translate(0, -300); PT.character(ctx, sp, kw, v['ex'], v['pose'], v['hold'], t, light, v['f'], seed, bool(bl)); ctx.restore()
         else:
-            kw = dict(kw); kw['hold'] = v['hold']; ctx.push_group(); ctx.save(); ctx.translate(x, y + 300 * s); ctx.rotate(rot); ctx.scale(v['f'] * s * (2 - sq), s * sq); ctx.translate(0, -300); R.character(ctx, sp, t=t, blink=bl, look=v['look'], seed=seed, expr=v['ex'], pose=v['pose'], **kw); ctx.restore(); gr = ctx.pop_group()
+            kw = dict(kw); kw['hold'] = v['hold']; kw['acc'] = v['acc'] if v.get('acc') is not None else kw.get('acc', ()); ctx.push_group(); ctx.save(); ctx.translate(x, y + 300 * s); ctx.rotate(rot); ctx.scale(v['f'] * s * (2 - sq), s * sq); ctx.translate(0, -300); R.character(ctx, sp, t=t, blink=bl, look=v['look'], seed=seed, expr=v['ex'], pose=v['pose'], **kw); ctx.restore(); gr = ctx.pop_group()
             ctx.save(); ctx.translate(-20, 14); ctx.set_source_rgba(.08, .03, .16, .3); ctx.mask(gr); ctx.restore(); ctx.set_source(gr); ctx.paint(); light_chars(ctx, gr, md)
     if painted: [PT.particles(ctx, f, t) for f in sc.fx]
     elif sc.fx: RR.draw_fx(ctx, dict(fx=sc.fx), t)
