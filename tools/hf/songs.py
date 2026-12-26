@@ -404,9 +404,9 @@ def journey(sec):
     for b in range(bars(s)):
         a = b * 16; q = (0, 1, 6, 7)[b] if b < 4 else b + 4; c = q if q < 40 else 24 + (q - 40) % 8; up = 2 if q >= 32 else 0   # short opening: two bars of riff, two with the tune
         if c < 8 or 24 <= c < 32:                                     # hook
-            k = c % 4; two = c >= 24; tune = c in (4, 5, 6, 7) or c >= 28
-            s.line('harp', F[k] if not two or c >= 28 else G[k], a, 96, up); s.line('pizz', F[k] if not two else G[k], a, 84, 12 if not two else up)
-            if tune: s.line('mar', H[k], a, 98, up); s.line('clar', H[k], a, 84, up - 12, 0, .85)
+            k = c % 4; two = c >= 24; lo = 0 if two else -12; tune = c in (4, 5, 6, 7) or c >= 28
+            s.line('harp', F[k] if not two or c >= 28 else G[k], a, 96, up + lo); s.line('pizz', F[k] if not two else G[k], a, 84, up)
+            if tune: s.line('mar', H[k], a, 98, up + lo); s.line('clar', H[k], a, 84, up - 12, 0, .85)
             if two: s.line('trom', BR[k], a, 104, up); s.line('brass', BR[k], a, 90, up - 12); two and tune and s.line('box', H[k], a, 80, up + 12)
             for j in range(0, 16, 4): s.n('bass', a + j + 2, R[k][j // 8] + up, 1.6, 106); two and s.n('bass', a + j + 3, R[k][j // 8] + 12 + up, .8, 88); s.chord('uke', [m + 12 + up for m in _C[k][j // 8]], a + j + 2, 1., 80, .06)
             if c >= 4: [s.chord('str', [m + up for m in _C[k][h]], a + h * 8, 7.8, 72) for h in (0, 1)]
