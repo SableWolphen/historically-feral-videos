@@ -97,19 +97,19 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 206 | dead pope trial | plan Jan 26 11AM | set Jan 27 | set Dec 29 7PM | set Dec 29 7PM |
 | 207 | beavers dropped from a plane | live Dec 23 (older version) | live Dec 23 (older version) | plan Dec 29 12PM | plan Dec 29 12PM |
 | 208 | pig on trial | live Dec 23 (older version) | live Dec 23 (older version) | plan Jan 2 3PM | plan Jan 2 3PM |
-| old | Christmas truce | live Dec 24 | live Dec 24 | skip (next December) | skip (next December) |
-| old | kid calls the military (Santa line) | live Dec 25 | live Dec 25 | skip (next December) | skip (next December) |
-| old | Japan and KFC | live Dec 25 | live Dec 25 | skip (next December) | skip (next December) |
-| old | astronauts and Santa | live Dec 25 | live Dec 25 | skip (next December) | skip (next December) |
-| old | first Christmas card | live Dec 25 | live Dec 25 | skip (next December) | skip (next December) |
-| old | Washington on Christmas | live Dec 25 | live Dec 25 | skip (next December) | skip (next December) |
+| old | Christmas truce | live Dec 24 | live Dec 24 | skip (leave alone) | skip (leave alone) |
+| old | kid calls the military (Santa line) | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
+| old | Japan and KFC | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
+| old | astronauts and Santa | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
+| old | first Christmas card | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
+| old | Washington on Christmas | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
 
 ## Notes
 
+- Owner's rule (Dec 26): leave the old videos alone. Never delete, edit, hide, repost or move the older versions that are already live, on any app. The 6 older Christmas videos stay on TikTok and YouTube only.
 - Beavers (207) and pigs in court (208): new versions with the song and intro were made on Dec 26 for Instagram and Facebook only. The older versions are already live on TikTok and YouTube, so the new ones are not posted there.
 - Headless chicken (200): the older version is live on TikTok, so the new one is not posted there.
 - 1904 marathon (192) and meat shower (193): older versions are live on YouTube with over 1,000 views each. The owner asked for new versions of both, so those are scheduled there too (Jan 19 and Jan 25).
-- The 6 older Christmas videos (truce, kid calls the military, KFC, astronauts, Christmas card, Washington) are live on TikTok and YouTube. They wait for next December on Instagram and Facebook.
 - YouTube also has older copies set to private. Leave them private. 7 old Instagram copies are in Drafts. Do not post them.
 - About 100 more videos (60s to 185 in comic/painted/) are drawn but not posted anywhere. They need the song and intro first. See next-batch.md.
 - Instagram and Facebook: post each planned video to both at once (both boxes ticked). Each one needs a caption and a poll. They only take dates about 4 weeks ahead. Do about 15 at a time, because Facebook pauses uploads after that.
