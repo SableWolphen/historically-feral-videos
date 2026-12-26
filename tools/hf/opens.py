@@ -60,7 +60,7 @@ def frame(ctx, g, story, cast, painted, t, caps):
         v, since = state(a.keys, q)
         if v['a'] <= .02: continue
         hop = abs(math.sin(q * a.hop * math.pi)) if a.hop else 0; y = v['y'] - hop * a.amp; rot = v['rot'] + (a.wob * math.sin(q * a.hop * math.pi) if a.hop else a.wob * math.sin(t * 9)); s = v['s']; sq = 1 + .13 * math.exp(-since * 9) * math.cos(since * 32) if since >= 0 else 1; sq *= .95 + .09 * hop if a.hop else 1
-        x = v['x'] * W
+        x = S.gx(v['x'])
         if isinstance(a, Pr):
             ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(v['f'] * (2 - sq), sq)
             if v['a'] < .98: ctx.push_group()
@@ -88,7 +88,7 @@ def frame(ctx, g, story, cast, painted, t, caps):
     else: ctx.set_source_surface(overlay(md), 0, 0); ctx.paint()
     for tx in sc.txt:
         s_, t1, x, y, size, col, rot = (list(tx) + [None] * 7)[:7]; t2 = tx[7] if len(tx) > 7 else 99
-        if t1 <= q < t2: S.sfx(ctx, s_, W * x, y, size or 220, rot=(rot if rot is not None else -.08) + math.sin(t * 26) * .012, scale=pop(q - t1, .2), color=col or '#ffcd3a')
+        if t1 <= q < t2: S.sfx(ctx, s_, S.gx(x), y + (200 if S.WIDE else 0), size or 220, rot=(rot if rot is not None else -.08) + math.sin(t * 26) * .012, scale=pop(q - t1, .2), color=col or '#ffcd3a')
     if sc.t0 and q < .06: ctx.set_source_rgba(1, 1, 1, .4 * (1 - q / .06)); ctx.paint()
     for txt, key, a, b in caps:
         if a <= t < b: S.caption(ctx, txt, key, pop=.9 + .1 * min(1, (t - a) / .09)); break

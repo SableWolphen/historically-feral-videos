@@ -2,7 +2,8 @@
 import json, math, os
 import cairo
 from rig import cel, flat, line, curve, P, jag, blob, shade, lite, dark, col, INK, ellipse_path
-W, H = 1080, 1920
+import os as _o
+W, H = (2400, 1920) if _o.environ.get("HF_WIDE") else (1080, 1920)
 _c = {}
 def rings(res, polar=False):
     if (res, polar) in _c: return _c[res, polar]
@@ -150,7 +151,7 @@ class GeoMap:
             R = 13.2
             self.xy = lambda lo, la: (W / 2 + (90 + la) * R * math.sin(math.radians(lo)), H * .53 - (90 + la) * R * math.cos(math.radians(lo)))
         else:
-            k = W / deg; my = lambda la: math.degrees(math.log(math.tan(math.pi / 4 + math.radians(max(-80, min(83.5, la))) / 2)))
+            k = (1300 if W > 1080 else W) / deg; my = lambda la: math.degrees(math.log(math.tan(math.pi / 4 + math.radians(max(-80, min(83.5, la))) / 2)))
             m0 = my(cy); self.xy = lambda lo, la: (W / 2 + (lo - cx) * k, H * .5 - (my(la) - m0) * k)
         self.polar = cx == 'polar'; self.deg = deg if deg else 60
         self.surf = self.draw()

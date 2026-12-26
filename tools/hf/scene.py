@@ -9,7 +9,10 @@ import rig as R
 def cel(ctx, path, base, shade=None, light=(14, -10), lw=None, ink=True):
     R._cel(ctx, path, col(base), shade=shade or R.shade(base), light=light, lw=lw or 5, ink=ink)
 
-W, H = 1080, 1920
+import os
+WIDE = bool(os.environ.get('HF_WIDE'))   # widescreen: same drawing height, wider world, seen through a 16:9 window (long.py)
+W, H = (2400, 1920) if WIDE else (1080, 1920)
+gx = lambda x: W / 2 + (x - .5) * 1080 * (1.3 if WIDE else 1)
 SKY = {'day': ('#8bc8e4', '#a9d9ea', '#c9e8f0'), 'sunset': ('#e4886c', '#f0a478', '#f7c896'), 'night': ('#25224a', '#2f2c5c', '#433c70'),
        'dusk': ('#5d4a7c', '#a0607c', '#e08a70'), 'storm': ('#474f62', '#5b6478', '#78818f'), 'snow': ('#a9c4d8', '#c4d8e6', '#e0ecf4'),
        'red': ('#7a2a34', '#a83c3c', '#d9604a'), 'gold': ('#f1b53a', '#f5c456', '#f9cd69')}
@@ -919,4 +922,4 @@ def like_follow(ctx, x, y, t):
     k = pp(t - .3) * (1 - .12 * math.exp(-((t - 1.35) / .09) ** 2))
     if k > 0:
         ctx.save(); ctx.translate(x + 118, y); ctx.scale(k, k); q = lambda c: (c.new_sub_path(), c.arc(222, 0, 74, -math.pi / 2, math.pi / 2), c.arc(-222, 0, 74, math.pi / 2, 3 * math.pi / 2), c.close_path())
-        q(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(30); ctx.stroke(); cel(ctx, q, '#3cc47c' if done else '#ff3f5e', light=(4, -10), lw=6); text(ctx, 'FOLLOWED!' if done else '+ FOLLOW', 0, 36, 104, '#ffffff', font='Bangers', stroke=0, shadow=False); ctx.restore()
+        q(ctx); ctx.set_source_rgb(*INK); ctx.set_line_width(30); ctx.stroke(); cel(ctx, q, '#3cc47c' if done else '#ff3f5e', light=(4, -10), lw=6); text(ctx, ('SUBSCRIBED!' if done else 'SUBSCRIBE') if WIDE else 'FOLLOWED!' if done else '+ FOLLOW', 0, 36 - 6 * WIDE, 86 if WIDE else 104, '#ffffff', font='Bangers', stroke=0, shadow=False); ctx.restore()
