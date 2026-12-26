@@ -1,0 +1,78 @@
+# Old video files removed on Dec 26, 2026
+
+The owner asked to clear out old versions and videos that will never be used. Only the files on GitHub were removed. Nothing was deleted from TikTok, YouTube, Instagram or Facebook. Scripts were kept.
+
+Do not remake or post these again. If a story here also has a newer version, only the newer one counts (see TRACKER.md).
+
+- `feral/pig-on-trial.mp4`
+- `new/01-christmas-truce.mp4`
+- `new/02-pig-on-trial.mp4`
+- `new/03-38-minute-war.mp4`
+- `new/04-war-of-the-bucket.mp4`
+- `new/05-rats-had-a-lawyer.mp4`
+- `short/video-02.mp4`: He Won Olympic Gold on Rat Poison 🏅
+- `short/video-03.mp4`: It Rained Meat in Kentucky. Two Guys Ate It. 🥩
+- `short/video-04.mp4`: The Army Went to War With Birds. The Birds Won.
+- `short/video-05.mp4`: This Penguin Is a Major General 🐧
+- `short/video-06.mp4`: The Plague That Made People Dance for Days 💃
+- `short/video-07.mp4`: They Put a Dead Pope on Trial ⚖️
+- `short/video-08.mp4`: Oregon Blew Up a Dead Whale 🐋
+- `short/video-09.mp4`: The CIA's $20 Million Spy Cat 🐈
+- `short/video-10.mp4`: He Sold the Eiffel Tower. Then Tried Again. 🗼
+- `short/video-11.mp4`: America Once Had an Emperor 👑
+- `short/video-12.mp4`: A Baboon Worked for the Railway. He Got Paid in Beer. 🍺
+- `short/video-13.mp4`: Parents Used to Mail Their Kids 📦
+- `short/video-14.mp4`: This Chicken Lived 18 Months Without a Head 🐔
+- `short/video-15.mp4`: Napoleon Got Attacked by Rabbits 🐇
+- `short/video-16.mp4`: America and Britain Almost Went to War Over a Pig 🐷
+- `short/video-17.mp4`: He Flew to 16,000 Feet in a Lawn Chair 🎈
+- `short/video-18.mp4`: This Submarine Was Sunk by Its Own Toilet 🚽
+- `short/video-19.mp4`: He Had a Metal Nose and a Drunk Moose
+- `short/video-20.mp4`: Pepsi Once Got Paid in Submarines 🥤
+- `short/video-21.mp4`: This Bear Was a Real Soldier in WW2 🐻
+- `short/video-22.mp4`: She Survived the Titanic. Then It Happened Again. 🚢
+- `short/video-23.mp4`: A Tidal Wave of Syrup Hit Boston
+- `short/video-24.mp4`: They Paid People to Kill Rats. It Backfired. 🐀
+- `short/video-25.mp4`: They Drilled One Hole and the Lake Disappeared 🌀
+- `short/video-26.mp4`: The WW2 Bat Plan That Backfired 🦇
+- `short/video-27.mp4`: Thieves Stole $18 Million of Maple Syrup 🥞
+- `short/video-28.mp4`: This Lost Dog Walked 2,500 Miles Home 🐕
+- `short/video-29.mp4`: He Was So Bad at Business That He Got Rich 💰
+- `short/video-30.mp4`: The Missile Steered by Pigeons 🐦
+- `short/video-31.mp4`: He Sold Land in a Country That Didn't Exist
+- `short/video-32.mp4`: Tomatoes Used to Be Medicine 🍅
+- `short/video-33.mp4`: He Left His Fortune to Whoever Had the Most Babies 👶
+- `short/video-34.mp4`: Struck by Lightning 7 Times ⚡
+- `short/video-35.mp4`: Chicago Picked Up Its Buildings With People Inside
+- `short/video-36.mp4`: Two Countries Fought a War With Whisky
+- `short/video-37.mp4`: He Held a Funeral for 30,000 Pizzas 🍕
+- `short/video-38.mp4`: The Dead Man Who Fooled Hitler
+- `short/video-39.mp4`: The Day a Whole Country Switched Sides of the Road
+- `short/video-40.mp4`: The 1,400-Pound White House Cheese 🧀
+- `short/video-41.mp4`: America's Secret Balloon Army 🎈
+- `short/video-42.mp4`: He Buried a Fake Giant to Win an Argument 🗿
+- `short/video-43.mp4`: 1.5 Million Balloons, One Terrible Idea
+- `comic/01-caesar-and-the-pirates.mp4`
+- `comic/02-berlin-wall-mistake.mp4`
+- `comic/03-straw-hat-riot.mp4`
+- `comic/04-survived-both-bombs.mp4`
+- `comic/05-pompeii-last-day.mp4`
+- `comic/32-alcatraz-escape.mp4`
+- `comic/207-beaver-drop.mp4`
+- `comic/208-pigs-in-court.mp4`
+- `comic/painted/60-jingle-bells-in-space.mp4`
+- `comic/painted/61-santa-hotline.mp4`
+- `comic/painted/62-first-christmas-card.mp4`
+- `comic/painted/63-washington-christmas.mp4`
+- `comic/painted/64-japan-christmas-chicken.mp4`
+- `comic/painted/98-carrot-myth.mp4`
+- `comic/painted/127-nero-fiddle.mp4`
+- `comic/painted/128-viking-horns.mp4`
+- `comic/painted/140-lobster-myth.mp4`
+- `comic/painted/89-tomato-pills.mp4`
+- `comic/painted/131-brown-liberty.mp4`
+- `comic/painted/154-potato-king.mp4`
+- `comic/painted/163-winchester-house.mp4`
+- `comic/painted/125-eratosthenes.mp4`
+- `comic/painted/126-ancient-vending.mp4`
+- `comic/painted/161-rosetta-stone.mp4`
