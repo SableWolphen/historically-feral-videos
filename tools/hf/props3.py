@@ -4,6 +4,7 @@ from rig import cel, flat, line, curve, P, jag, shade, dark, lite, ellipse_path
 from draw import poly_path
 E_ = ellipse_path
 from props4 import P4
+from props5 import P5; P4.update(P5)
 def _bs():
     import draw as D
     return D.spec('beaver')
