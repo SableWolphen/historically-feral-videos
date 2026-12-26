@@ -11,10 +11,10 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 
 | App | Live | Scheduled | Planned | Skip | Missing, no day yet |
 |---|---|---|---|---|---|
-| Tiktok | 13 | 50 | 34 | 0 | 0 |
-| Youtube | 9 | 76 | 12 | 0 | 0 |
-| Instagram | 1 | 26 | 62 | 8 | 0 |
-| Facebook | 0 | 26 | 63 | 8 | 0 |
+| Tiktok | 13 | 50 | 84 | 0 | 0 |
+| Youtube | 9 | 76 | 62 | 0 | 0 |
+| Instagram | 1 | 26 | 112 | 8 | 0 |
+| Facebook | 0 | 26 | 113 | 8 | 0 |
 
 | # | Video | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|---|
@@ -115,6 +115,56 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 213 | roman auction | plan Feb 5 7PM | plan Feb 5 | plan Feb 5 | plan Feb 5 |
 | 217 | sleeping village | plan Feb 6 10AM | plan Feb 6 | plan Feb 6 | plan Feb 6 |
 | 212 | rat tails | plan Feb 6 7PM | plan Feb 6 | plan Feb 6 | plan Feb 6 |
+| 221 | lawn chair | plan Feb 7 10AM | plan Feb 7 | plan Feb 7 | plan Feb 7 |
+| 224 | tv hijack | plan Feb 7 7PM | plan Feb 7 | plan Feb 7 | plan Feb 7 |
+| 232 | spy nickel | plan Feb 8 11AM | plan Feb 8 | plan Feb 8 | plan Feb 8 |
+| 256 | dyatlov pass | plan Feb 8 7PM | plan Feb 8 | plan Feb 8 | plan Feb 8 |
+| 223 | pizza funeral | plan Feb 9 11AM | plan Feb 9 | plan Feb 9 | plan Feb 9 |
+| 226 | fake doctor | plan Feb 9 7PM | plan Feb 9 | plan Feb 9 | plan Feb 9 |
+| 246 | space littering | plan Feb 10 11AM | plan Feb 10 | plan Feb 10 | plan Feb 10 |
+| 249 | haydns head | plan Feb 10 7PM | plan Feb 10 | plan Feb 10 | plan Feb 10 |
+| 222 | lightning man | plan Feb 11 11AM | plan Feb 11 | plan Feb 11 | plan Feb 11 |
+| 238 | lost son | plan Feb 11 7PM | plan Feb 11 | plan Feb 11 | plan Feb 11 |
+| 250 | war of the ear | plan Feb 12 11AM | plan Feb 12 | plan Feb 12 | plan Feb 12 |
+| 231 | man who never was | plan Feb 12 7PM | plan Feb 12 | plan Feb 12 | plan Feb 12 |
+| 225 | niagara barrel | plan Feb 13 10AM | plan Feb 13 | plan Feb 13 | plan Feb 13 |
+| 257 | killer lake | plan Feb 13 7PM | plan Feb 13 | plan Feb 13 | plan Feb 13 |
+| 248 | fake mermaid | plan Feb 14 10AM | plan Feb 14 | plan Feb 14 | plan Feb 14 |
+| 263 | bobbie wonder dog | plan Feb 14 7PM | plan Feb 14 | plan Feb 14 | plan Feb 14 |
+| 228 | emperor norton | plan Feb 15 11AM | plan Feb 15 | plan Feb 15 | plan Feb 15 |
+| 241 | iceman | plan Feb 15 7PM | plan Feb 15 | plan Feb 15 | plan Feb 15 |
+| 259 | pepsi navy | plan Feb 16 11AM | plan Feb 16 | plan Feb 16 | plan Feb 16 |
+| 233 | fake fairies | plan Feb 16 7PM | plan Feb 16 | plan Feb 16 | plan Feb 16 |
+| 254 | typhoid mary | plan Feb 17 11AM | plan Feb 17 | plan Feb 17 | plan Feb 17 |
+| 262 | syrup heist | plan Feb 17 7PM | plan Feb 17 | plan Feb 17 | plan Feb 17 |
+| 230 | chess machine | plan Feb 18 11AM | plan Feb 18 | plan Feb 18 | plan Feb 18 |
+| 234 | poon lim | plan Feb 18 7PM | plan Feb 18 | plan Feb 18 | plan Feb 18 |
+| 264 | worst businessman | plan Feb 19 11AM | plan Feb 19 | plan Feb 19 | plan Feb 19 |
+| 253 | radium drink | plan Feb 19 7PM | plan Feb 19 | plan Feb 19 | plan Feb 19 |
+| 236 | omelet tightrope | plan Feb 20 10AM | plan Feb 20 | plan Feb 20 | plan Feb 20 |
+| 239 | missing link | plan Feb 20 7PM | plan Feb 20 | plan Feb 20 | plan Feb 20 |
+| 267 | whisky war | plan Feb 21 10AM | plan Feb 21 | plan Feb 21 | plan Feb 21 |
+| 258 | body sellers | plan Feb 21 7PM | plan Feb 21 | plan Feb 21 | plan Feb 21 |
+| 245 | space cat | plan Feb 22 11AM | plan Feb 22 | plan Feb 22 | plan Feb 22 |
+| 227 | baby race | plan Feb 22 7PM | plan Feb 22 | plan Feb 22 | plan Feb 22 |
+| 260 | vanishing lake | plan Feb 23 11AM | plan Feb 23 | plan Feb 23 | plan Feb 23 |
+| 243 | worst reviews | plan Feb 23 7PM | plan Feb 23 | plan Feb 23 | plan Feb 23 |
+| 235 | nellie bly | plan Feb 24 11AM | plan Feb 24 | plan Feb 24 | plan Feb 24 |
+| 247 | iron bar | plan Feb 24 7PM | plan Feb 24 | plan Feb 24 | plan Feb 24 |
+| 265 | pigeon missile | plan Feb 25 11AM | plan Feb 25 | plan Feb 25 | plan Feb 25 |
+| 270 | sealand | plan Feb 25 7PM | plan Feb 25 | plan Feb 25 | plan Feb 25 |
+| 252 | angry moose | plan Feb 26 11AM | plan Feb 26 | plan Feb 26 | plan Feb 26 |
+| 242 | mummys curse | plan Feb 26 7PM | plan Feb 26 | plan Feb 26 | plan Feb 26 |
+| 237 | fake princess | plan Feb 27 10AM | plan Feb 27 | plan Feb 27 | plan Feb 27 |
+| 269 | rose island | plan Feb 27 7PM | plan Feb 27 | plan Feb 27 | plan Feb 27 |
+| 255 | blue people | plan Feb 28 10AM | plan Feb 28 | plan Feb 28 | plan Feb 28 |
+| 268 | wrong side | plan Feb 28 7PM | plan Feb 28 | plan Feb 28 | plan Feb 28 |
+| 251 | cod wars | plan Mar 1 11AM | plan Mar 1 | plan Mar 1 | plan Mar 1 |
+| 240 | vasa | plan Mar 1 7PM | plan Mar 1 | plan Mar 1 | plan Mar 1 |
+| 244 | seacat simon | plan Mar 2 11AM | plan Mar 2 | plan Mar 2 | plan Mar 2 |
+| 229 | ghost army | plan Mar 2 7PM | plan Mar 2 | plan Mar 2 | plan Mar 2 |
+| 266 | raising chicago | plan Mar 3 11AM | plan Mar 3 | plan Mar 3 | plan Mar 3 |
+| 261 | bat bomb | plan Mar 3 7PM | plan Mar 3 | plan Mar 3 | plan Mar 3 |
 
 ## Notes
 

@@ -10,7 +10,7 @@ ROWS = [
     {'bg': 'sky:night:street:euro:moon', 'chars': ['hay:worried:shrug'], 'bubble_char': 'hay', 'shots': 'wcw'},
     {'bg': 'sky:day:street:euro', 'chars': ['hay:gag:cover'], 'shots': 'wcw'},
     {'bg': 'burst:gold', 'chars': ['f2:shock:cheer', 'fbi:tired:shrug'], 'shots': 'wcxw'},
-    {'bg': 'room:a8987a:floor:window', 'chars': ['art:worried:hold:brush'], 'shots': 'wcw'},
+    {'bg': 'room:a8987a:floor:window', 'chars': ['art:worried:hold:palette'], 'shots': 'wcw'},
     {'bg': 'sky:day:sea', 'mood': 'night', 'chars': ['art:sad:down', 'fbi:determined:point'], 'shots': 'wcxw'},
 ]
 GAG = [('street||', 'CLINK!', 'Y', 'bell pop', ('nickel', 0.5, 500, 1.2, None, {'y': 1150, 'd': 0.7, 't': 0.1})), ('red||', 'A SPY CODE?!', 'W', 'boing boom', ('nickel', 0.5, 1080, 1.5, {'open': 1, 'at': 2.2}))]

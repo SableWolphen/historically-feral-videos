@@ -6,7 +6,7 @@ ROWS = [
     {'bg': 'sky:day:grass:trees', 'chars': ['roy:happy:wave'], 'shots': 'wcw'},
     {'bg': 'sky:storm:grass:hills', 'chars': ['roy:worried:chin'], 'props': [('bolt', 820, 900, 0.7)], 'fx': ['rain'], 'shots': 'wcw'},
     {'bg': 'sky:day:street:euro', 'chars': ['roy:shock:shrug'], 'props': [('car', 810, 1350, 0.75, '#4a7a5a')], 'shots': 'wcw'},
-    {'bg': 'sky:storm:grass:hills', 'chars': ['roy:tired:hold:bucket'], 'fx': ['rain'], 'bubble_char': 'roy', 'shots': 'wcw'},
+    {'bg': 'sky:storm:grass:hills', 'chars': ['roy:tired:hold:pail'], 'fx': ['rain'], 'bubble_char': 'roy', 'shots': 'wcw'},
     {'bg': 'sky:day:grass:trees', 'chars': ['wif:angry:point', 'roy:worried:shrug'], 'shots': 'wcxw'},
     {'bg': 'sky:storm:grass:trees', 'chars': ['roy:gag:cover'], 'props': [('bolt', 820, 900, 0.7)], 'fx': ['flash', 'rain'], 'shots': 'wcw'},
     {'bg': 'sky:storm:grass:trees', 'chars': ['bb:smug:point', 'roy:angry:fist'], 'bubble_char': 'bb', 'shots': 'wcxw'},

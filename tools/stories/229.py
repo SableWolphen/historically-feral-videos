@@ -4,7 +4,7 @@ MAPS = {}
 ROWS = [
     {'bg': 'sky:day:grass:hills', 'props': [('airtank', 540, 1280, 1.05)], 'shots': 'pp'},
     {'bg': 'sky:day:grass:hills', 'chars': ['gen:determined:point'], 'shots': 'wcw'},
-    {'bg': 'sky:day:grass:trees', 'chars': ['art:happy:hold:brush', 'a2:grin:hold:brush'], 'shots': 'wcxw'},
+    {'bg': 'sky:day:grass:trees', 'chars': ['art:happy:hold:palette', 'a2:grin:hold:palette'], 'shots': 'wcxw'},
     {'bg': 'sky:day:grass:hills', 'chars': ['a2:happy:cheer'], 'props': [('airtank', 800, 1330, 0.6)], 'shots': 'wcw'},
     {'bg': 'sky:day:grass:hills', 'chars': ['art:shout:cheer', 'a2:worried:chin'], 'bubble_char': 'art', 'shots': 'wcxw'},
     {'bg': 'sky:night:grass:trees:moon', 'mood': 'night', 'chars': ['ger:shock:cover'], 'shots': 'wcw'},

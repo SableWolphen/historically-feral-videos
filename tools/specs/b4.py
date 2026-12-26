@@ -40,7 +40,7 @@ video(n=253,old=168,slug='radium-drink',title='He Drank 1,400 Bottles of Radioac
  gag=[('field|eb@.33:laugh:cheer|','SO HEALTHY!','G','bell pop',('bottle',.76,1430,1.1,S(txt='RADIUM/WATER',glow=1,c='#8ac06a',size=62),S(z=3))),('N dark|e2@.5:sad:cover|','IT WAS POISON','R','boom down')])
 video(n=254,old=169,slug='typhoid-mary',title='The Cook Who Made Everyone Sick 🍳',hook='Everybody she cooked for got sick',cap='And she never felt a thing.',tags='#typhoidmary #darkhistory',mood='serious',top='The deadly cook',poll=('Was it fair to lock her up?','Yes','No'),
  cast=S(mar=('sheep',S(outfit='apron',oc='#e8ecf0',hat='chef',lashes=True)),so=('fox',S(outfit='suit',oc='#5a4a3a',hat='tophat',acc=('mustache',))),fam=('rabbit',S(outfit='dress',oc='#c87a8a',lashes=True)),ban=('raccoon',S(outfit='suit',oc='#4a5a4a')),cop=('bulldog',S(outfit='uniform',oc='#34487c',oc2='#e8c040',hat='police')),doc=('owl',S(outfit='coat',oc='#eef2f4',oc2='#c8d0d8',glasses=True))),
- rows=[('T:DINNER IS SERVED','Everywhere this cook worked, people got sick. And she never felt a thing.','room|mar:happy:hold:pail'),
+ rows=[('T:DINNER IS SERVED','Everywhere this cook worked, people got sick. And she never felt a thing.','room|mar:happy:hold:pot'),
  ('T:NEW YORK, 1906','Her name is Mary Mallon. She cooks for rich families. And at one summer house, six people come down with typhoid.','room|fam:gag:cover ban:sad:cover'),
  ('T:THE DETECTIVE','Typhoid could easily kill you back then. So the owner hires a guy named George Soper, to find out where it came from.','street|so:determined:chin'),
  ('B:IT IS THE COOK','He looks up all of her old jobs. House after house. Sick, sick, sick. And always, the same cook.','office|so:shock:hold:paper'),
@@ -48,7 +48,7 @@ video(n=254,old=169,slug='typhoid-mary',title='The Cook Who Made Everyone Sick �
  ('T:5 HOURS LATER','The police come. She runs. They search for hours, and finally find her hiding.','N street|cop:angry:point'),
  ('T:SHE HAD NO IDEA',"The tests come back. She carries the germs, and she has never been sick. She doesn't believe a word of it.",'blue|doc:worried:hold:paper mar:angry:down'),
  ('T:THE PROMISE',"They lock her up on an island, for almost three years. Then they let her go. If she promises to never cook again. And she promises.",'sea|mar:sad:down'),
- ('T:MRS. BROWN','Five years later, twenty five people get typhoid, at a hospital. The cook is a Mrs. Brown. And Mrs. Brown is Mary.','N room|mar:worried:hold:pail'),
+ ('T:MRS. BROWN','Five years later, twenty five people get typhoid, at a hospital. The cook is a Mrs. Brown. And Mrs. Brown is Mary.','N room|mar:worried:hold:pot'),
  ('Q:Was it fair to lock her up?','They sent her back to the island. And she stayed there for the rest of her life. Twenty three more years.','dusk|mar:sad:down')],
  gag=[('room|mar@.5:happy:cheer|','DINNER TIME!','Y','bell'),('green|fam@.27:gag:cover ban@.74:gag:cover|','UH OH...','W','splat down')])
 video(n=255,old=172,slug='blue-people',title='The Real Blue People of Kentucky 💙',hook='A real family with blue skin',cap='And the cure was blue, too.',tags='#kentucky #weirdhistory',mood='playful',top='The blue family',poll=('Did you know this was real?','Yes','No way'),

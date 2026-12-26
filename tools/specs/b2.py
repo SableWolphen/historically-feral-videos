@@ -22,7 +22,7 @@ video(n=232,old=99,slug='spy-nickel',title='A Paperboy Dropped a Nickel and Foun
  ('B:I WANT OUT',"Then, a Soviet spy decides to switch sides. Follow if you've already guessed whose nickel it was.",'nstreet|hay:worried:shrug'),
  ('S:OOPS!',"It was his. It was supposed to be delivered to him. And by accident, somebody just spent it.",'street|hay:gag:cover'),
  ('T:CODE CRACKED','He explains the code. And after all of that, the message basically says, welcome to America.','gold|f2:shock:cheer fbi:tired:shrug'),
- ('T:HIS BOSS','But he also gives up his boss, a spy pretending to be a painter in Brooklyn. His place is full of hollow gadgets.','room:a8987a:floor:window|art:worried:hold:brush'),
+ ('T:HIS BOSS','But he also gives up his boss, a spy pretending to be a painter in Brooklyn. His place is full of hollow gadgets.','room:a8987a:floor:window|art:worried:hold:palette'),
  ('Q:Would you have noticed?','In nineteen sixty two, he was traded for an American pilot, on a bridge in Berlin. All because of five cents.','N sea|art:sad:down fbi:determined:point')],
  gag=[('street||','CLINK!','Y','bell pop',('nickel',.5,500,1.2,None,S(y=1150,d=.7,t=.1))),('red||','A SPY CODE?!','W','boing boom',('nickel',.5,1080,1.5,dict(open=1,at=2.2)))])
 video(n=233,old=100,slug='fake-fairies',title='Two Girls Tricked the Creator of Sherlock Holmes 🧚',hook='Two girls fooled a genius',cap='They kept the secret for over 60 years.',tags='#fairies #hoax',mood='playful',top='The fake fairies',poll=('Would you have believed it?','Yes','Nice try'),

@@ -670,7 +670,17 @@ def draw_arm(ctx, s, side, pose, sleeve, chunk, hold=None):
     return hand
 
 def draw_held(ctx, what, x, y):
-    if what == 'scroll':
+    if what == 'pail':
+        line(ctx, [(x - 70, y - 96), (x - 40, y - 176), (x + 40, y - 176), (x + 70, y - 96)], lw=8); cel(ctx, poly_path([(x - 80, y - 100), (x + 80, y - 104), (x + 58, y + 40), (x - 56, y + 44)]), '#9aa8b8'); cel(ctx, ellipse_path(x, y - 102, 80, 20), '#5ab0e0', lw=6); line(ctx, [(x - 72, y - 40), (x + 72, y - 44)], lw=5)
+    elif what == 'pot':
+        for q in (-1, 1): line(ctx, [(x + q * 84, y - 70), (x + q * 116, y - 70)], lw=16)
+        cel(ctx, poly_path([(x - 90, y - 104), (x + 90, y - 104), (x + 80, y + 36), (x - 80, y + 36)]), '#6a7484'); cel(ctx, ellipse_path(x, y - 106, 92, 22), '#e0a050', lw=6)
+        for q in (-34, 6, 44): curve(ctx, (x + q, y - 130), (x + q + 16, y - 156), (x + q - 14, y - 176), (x + q + 6, y - 206), lw=6, c='#ffffff')
+    elif what == 'palette':
+        cel(ctx, ellipse_path(x, y - 60, 104, 72), '#d8a870'); flat(ctx, ellipse_path(x + 50, y - 34, 20, 15), '#5a4030', lw=4)
+        for i, c in enumerate(('#e84a4a', '#f0b83a', '#4a9ae0', '#5ac06a')): flat(ctx, ellipse_path(x - 62 + i * 38, y - 84 - (i in (1, 2)) * 18, 17, 14), c, lw=4)
+        line(ctx, [(x + 20, y - 40), (x + 92, y - 210)], lw=13); line(ctx, [(x + 20, y - 40), (x + 92, y - 210)], lw=6, c='#c89a5a'); cel(ctx, ellipse_path(x + 98, y - 224, 12, 24, .4), '#e84a4a', lw=5)
+    elif what == 'scroll':
         cel(ctx, poly_path([(x - 60, y - 140), (x + 40, y - 150), (x + 50, y + 40), (x - 50, y + 50)]), '#f4e6c0')
         for k in range(5): line(ctx, [(x - 35, y - 110 + k * 30), (x + 25, y - 115 + k * 30)], lw=3, c='#8a7a5a')
         cel(ctx, ellipse_path(x - 5, y - 150, 60, 14), '#e8d6a8'); cel(ctx, ellipse_path(x, y + 45, 60, 14), '#e8d6a8')

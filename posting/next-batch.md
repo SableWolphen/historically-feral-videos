@@ -8,6 +8,10 @@
 
 **Done Dec 26 (finished as 209 to 220, do not make again):** 66 whale, 67 spy cat, 69 baboon, 70 mailed kids, 72 toilet submarine, 74 rat tails, 114 fake captain, 123 Roman auction, 173 glass king, 177 lighthouse men, 182 vampire girl, 184 sleeping village. The painted drafts were removed.
 
+**Done Dec 26, part 2 (finished as 221 to 270, do not make again):** 68, 71, 73, 75 to 86, 88, 90, 92, 96, 97, 99, 100, 101, 103, 104, 105, 110, 111, 112, 113, 115, 116, 117, 120, 122, 142, 144, 148, 151, 152, 157, 159, 160, 164, 168, 169, 172, 178, 179, 180. New posts are planned through Mar 3, 2027. The next batch starts Mar 4.
+
+**How to make a new one:** write a story sheet in tools/specs, run `make.py`, then `render.py` and `opens.py`, then `addlists.py`.
+
 **Before each new batch:** look for history videos getting far more views than normal for their channel, and pick topics from those. For one story, make 2 or 3 openings and compare how long people stay.
 
 **Rules**
