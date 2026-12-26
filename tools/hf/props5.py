@@ -197,4 +197,28 @@ def moosehead(ctx, t, o):
 def bee(ctx, t, o):   # mosquito
     ctx.translate(math.sin(t * 7) * 30, math.cos(t * 9) * 22); [cel(ctx, E_(q * 60 - 10, -120, 34, 110, q * .5 + math.sin(t * 50) * .1), '#d8ecf4', lw=7) for q in (-1, 1)]; [line(ctx, [(-40 + i * 40, 10), (-80 + i * 50, 90), (-70 + i * 50, 170)], lw=8) for i in range(4)]
     cel(ctx, E_(-60, 10, 130, 40, -.2), '#6a5a5a', lw=9); cel(ctx, E_(80, -20, 50, 46), '#5a4a4a', lw=9); flat(ctx, E_(98, -30, 18, 20), '#e84a4a', lw=5); line(ctx, [(120, 0), (220, 60)], lw=9)
-P5 = dict(lawnchair=lawnchair, pizza=pizza, nickel=nickel, bolt=bolt, jacks=jacks, lifthouse=lifthouse, airtank=airtank, tvset=tvset, chessbox=chessbox, fairies=fairies, skull=skull, tablet=tablet, falls=falls, barrel2=barrel2, rope=rope, stove=stove, earjar=earjar, bottle=bottle, whirl=whirl, mermaid=mermaid, fort=fort, flagpole=flagpole, cod=cod, cuttent=cuttent, footprints=tracks_, coffin=coffin, ironbar=ironbar, station=satellite, gas=gascloud, moosebox=moosehead, mosquito=bee)
+def subm(ctx, t, o):
+    ctx.translate(0, math.sin(t * 1.8) * 12); cel(ctx, P(('M', -430, 0), ('C', -400, -120, -200, -130, 0, -130), ('L', 240, -130), ('C', 380, -124, 440, -60, 440, 0), ('C', 420, 80, 200, 100, 0, 100), ('C', -220, 100, -400, 80, -430, 0), ('Z',)), '#5a6470', light=(14, -18), lw=12)
+    cel(ctx, PP([(-90, -128), (-60, -290), (100, -290), (120, -128)]), '#6a7480', light=(12, 0), lw=10); line(ctx, [(20, -290), (20, -400), (70, -400)], lw=22); line(ctx, [(20, -290), (20, -400), (70, -400)], lw=11, c='#9aa4b0'); S.text(ctx, '★', 16, -176, 80, '#d8404a', 'DejaVu Sans', stroke=0, shadow=False)
+    for i in range(4): flat(ctx, E_(-250 + i * 160, -30, 30, 30), '#ffe8a0', lw=8)
+    for q in (-1, 1): cel(ctx, PP([(-430, 0), (-520, q * 90), (-470, q * 100), (-390, 0)]), '#8a5a3a', lw=8)
+    for x in (-300, -100, 90): line(ctx, [(x, 60), (x + 60, 70)], lw=7, c='#a8603a')
+def bats(ctx, t, o):
+    r = random.Random(6)
+    for i in range(o.get('n', 8)):
+        x = r.uniform(-430, 430) + math.sin(t * 1.7 + i * 2) * 70; y = r.uniform(-430, 330) + math.cos(t * 2.1 + i) * 60; s = r.uniform(.6, 1.15); f = math.sin(t * 16 + i * 1.3) * 46; ctx.save(); ctx.translate(x, y); ctx.scale(s, s); c = ('#5a4a6a', '#6a5060', '#4a4460')[i % 3]
+        for q in (-1, 1): cel(ctx, P(('M', q * 20, -10), ('C', q * 60, -70 - f, q * 130, -60 - f, q * 170, -10 - f), ('Q', q * 130, -6 - f * .4, q * 120, 30 - f * .3), ('Q', q * 84, 4, q * 66, 40), ('Q', q * 40, 16, q * 16, 34), ('Z',)), c, light=(4, -5), lw=7)
+        cel(ctx, E_(0, 6, 34, 44), c, lw=7)
+        for q in (-1, 1): cel(ctx, PP([(q * 6, -30), (q * 30, -66), (q * 32, -22)]), c, lw=6); flat(ctx, E_(q * 13, -8, 9, 10), '#ffffff', lw=4); flat(ctx, E_(q * 13, -7, 4, 5), '#17141d', ink=False)
+        for q in (-1, 1): flat(ctx, PP([(q * 10 - 4, 14), (q * 10 + 4, 14), (q * 10, 26)]), '#ffffff', lw=3)
+        ctx.restore()
+def pigeon(ctx, t, o):
+    k = abs(math.sin(t * 9)) if o.get('peck') else math.sin(t * 2) * .12; ctx.save()
+    for x in (-30, 40): line(ctx, [(x, 150), (x, 250)], lw=17); line(ctx, [(x, 150), (x, 250)], lw=9, c='#e8806a'); line(ctx, [(x - 34, 254), (x, 246), (x + 38, 254)], lw=12, c='#e8806a')
+    cel(ctx, PP([(-150, 40), (-300, 90), (-290, 130), (-130, 120)]), '#5a6478', lw=10); cel(ctx, P(('M', 60, -60), ('C', 150, 0, 140, 170, 0, 176), ('C', -140, 180, -200, 90, -170, 20), ('C', -140, -50, -20, -90, 60, -60), ('Z',)), '#9aa4b8', light=(16, -16), lw=11)
+    cel(ctx, P(('M', -20, 0), ('C', -120, -10, -190, 60, -230, 110), ('C', -140, 140, -20, 120, 10, 60), ('Z',)), '#7a8498', light=(6, -8), lw=9); [curve(ctx, (-60 - j * 40, 20 + j * 14), (-80 - j * 40, 50 + j * 14), (-90 - j * 40, 70 + j * 12), (-120 - j * 36, 84 + j * 12), lw=6) for j in range(3)]
+    ctx.translate(70 + k * 60, -80 + k * 60); ctx.rotate(k * .5); cel(ctx, P(('M', -70, 70), ('C', -90, -40, -70, -190, 20, -190), ('C', 110, -190, 120, -90, 80, -30), ('C', 60, 20, 70, 60, 40, 90), ('Z',)), '#6a9a8a', light=(8, -10), lw=10); cel(ctx, P(('M', -66, -90), ('C', -60, -200, 110, -200, 104, -100), ('C', 60, -60, -20, -60, -66, -90), ('Z',)), '#7a8498', light=(8, -8), lw=9)
+    cel(ctx, PP([(96, -126), (190, -96), (100, -78)]), '#e8b03a', lw=8); flat(ctx, E_(92, -128, 16, 13), '#f8f4ea', lw=6)
+    if o.get('goggles'): line(ctx, [(-62, -140), (96, -140)], lw=22); line(ctx, [(-62, -140), (96, -140)], lw=12, c='#8a5a3a'); cel(ctx, E_(38, -136, 46, 44), '#c8a04a', lw=9); flat(ctx, E_(38, -136, 32, 30), '#d8f0f8', lw=6)
+    flat(ctx, E_(40, -136, 22 if not o.get('goggles') else 18, 22 if not o.get('goggles') else 18), '#f0904a', lw=6); flat(ctx, E_(44, -136, 9, 9), '#17141d', ink=False); ctx.restore()
+P5 = dict(bats=bats, pigeon=pigeon, subm=subm, lawnchair=lawnchair, pizza=pizza, nickel=nickel, bolt=bolt, jacks=jacks, lifthouse=lifthouse, airtank=airtank, tvset=tvset, chessbox=chessbox, fairies=fairies, skull=skull, tablet=tablet, falls=falls, barrel2=barrel2, rope=rope, stove=stove, earjar=earjar, bottle=bottle, whirl=whirl, mermaid=mermaid, fort=fort, flagpole=flagpole, cod=cod, cuttent=cuttent, footprints=tracks_, coffin=coffin, ironbar=ironbar, station=satellite, gas=gascloud, moosebox=moosehead, mosquito=bee)

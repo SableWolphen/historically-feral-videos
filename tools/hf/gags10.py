@@ -23,7 +23,7 @@ for f in sorted(glob.glob(os.path.dirname(os.path.abspath(__file__)) + '/../stor
     m = runpy.run_path(f); T0 = m['T0']; scs = []; snd = []
     for i, g in enumerate(m['GAG']):
         q = [x.strip() for x in g[0].split('|')] + ['', '']; bg, mood = bg_(q[0]); t0 = i * T0; L = g[1]; w = len(L); size = 300 if w <= 6 else 240 if w <= 9 else 205 if w <= 12 else 175 if w <= 15 else 150
-        scs.append(Sc(t0, bg, *chars(q[1].split(), t0, len(m['GAG']) > 1, bool(g[4:])), *props(g[4:]), txt=[(L, -.3 if i == 0 else .15, .5, 335, size, CO[g[2]])], cam=(1.0, 1.08), shake=[.05, .8], fx=q[2].split(), mood=mood))
+        scs.append(Sc(t0, bg, *chars(q[1].split(), t0, len(m['GAG']) > 1, bool(g[4:])), *props(g[4:]), txt=[(L, -.3 if i == 0 else .15, .5, 335, size, CO[g[2]])], cam=(1.0, 1.08), shake=[.05, .8], fx=[f for f in q[2].split() if i or f != 'flash'], mood=mood))
         for j, k in enumerate(g[3].split()): snd.append((t0 + .05 + j * .55, k))
         if i: snd.append((t0, 'whoosh'))
     gag(num, *scs, line=m['LINE'], snd=snd)
