@@ -127,6 +127,14 @@ def second_row(num, script, story, v):
         if abs(sp - 1) >= .02: a, sp_, w = nar(sp)
     else: a, sp_, w = V.narrate(base, wd, serious=mood == 'serious'); sp = 1.0
     n = min(len(a), len(v), 30 * V.SR); c = float(np.corrcoef(np.abs(a[:n]), np.abs(v[:n]))[0, 1]); r = dict(start=float(sp_[1][0]), speed=sp, match=round(c, 3), last=float(w[[i for i, x in enumerate(w) if x[3] == 0][-1]][2]), words=[[x[0], float(x[1]), float(x[2]), int(x[3])] for x in w if x[3] == 0]); json.dump(r, open(f, 'w')); return r
+def topline(num, script, out):
+    """A short line that stays at the top after the opening, so people always know why they are watching."""
+    m = re.search(r'\*\*Top line:\*\* (.*)', open(script, encoding='utf-8').read())
+    if not m: return None
+    b = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(b); t = m.group(1).strip().upper(); z = 58; w = S.text_width(c, t, z, 'Bangers') + 64; x0 = (W - w) / 2; r = 20
+    for d, col in ((7, (.09, .07, .13, 1)), (0, (1, .97, .9, 1))):
+        c.new_sub_path(); [c.arc(px, py, r + d, a0, a0 + math.pi / 2) for px, py, a0 in ((x0 + w - r, 78 + r, -math.pi / 2), (x0 + w - r, 156 - r, 0), (x0 + r, 156 - r, math.pi / 2), (x0 + r, 78 + r, math.pi))]; c.close_path(); c.set_source_rgba(*col); c.fill()
+    S.text(c, t, W / 2, 137, z, '#1c1622', 'Bangers', stroke=0, shadow=False); b.flush(); b.write_to_png(out); return out
 def build(num, out, test=False):
     for m in sorted(glob.glob(os.path.dirname(os.path.abspath(__file__)) + '/gags*.py')): importlib.import_module(os.path.basename(m)[:-3])
     g = dict(GAGS[num]); script, sp, vid, parts, painted, base = find(num); story = load_story(sp); cast = story.CAST if painted else make_cast(story.CAST); d = np.load(parts); v = d['voice'].astype(np.float32); fx = d['fx'].astype(np.float32); SR = V.SR; mood = getattr(story, 'MOOD', 'playful')
@@ -144,7 +152,8 @@ def build(num, out, test=False):
     tmp = f'{P_}opn{num}'; y = K.under(v, SR, 'feralsong', fx, level=.23, bass=.15)
     for t, kd in g['snd']: x = sound(kd); i = int(t * K.SR); q = min(len(x), len(y) - i); y[i:i + q] += x[:q, None] * .9
     sf.write(tmp + '.wav', y / max(1, np.abs(y).max() / .97), K.SR); total = len(v) / SR; br = int(9.25e6 * 8 / total / 1000 - 135)
-    enc = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', '30', '-i', '-', '-ss', str(b0), '-i', vid, '-i', tmp + '.wav', '-filter_complex', '[0:v]format=yuv420p,setsar=1[a];[1:v]fps=30,format=yuv420p,setsar=1[b];[a][b]concat=n=2:v=1[v]', '-map', '[v]', '-map', '2:a', '-c:v', 'libx264', '-preset', 'medium']
+    top = topline(num, script, tmp + 'top.png')
+    enc = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', '30', '-i', '-', '-ss', str(b0), '-i', vid, '-i', tmp + '.wav', *(['-i', top] if top else []), '-filter_complex', '[0:v]format=yuv420p,setsar=1[a];[1:v]fps=30,format=yuv420p,setsar=1[b];[a][b]concat=n=2:v=1' + (f"[v0];[v0][3:v]overlay=0:0:enable='gte(t,{L})',format=yuv420p[v]" if top else '[v]'), '-map', '[v]', '-map', '2:a', '-c:v', 'libx264', '-preset', 'medium']
     tail = ['-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '128k', '-t', f'{total:.2f}', '-movflags', '+faststart', out + '.part.mp4']
     p = subprocess.Popen(enc + ['-b:v', f'{br}k', '-maxrate', '2600k', '-bufsize', '4200k'] + tail, stdin=subprocess.PIPE)
     for i in range(n): c = cairo.Context(surf); frame(c, g, story, cast, painted, i / FPS, caps); surf.flush(); p.stdin.write(bytes(surf.get_data()))

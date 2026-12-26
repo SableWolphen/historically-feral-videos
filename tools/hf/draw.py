@@ -113,6 +113,7 @@ def fluff_path(pts_spine, depth, n, out=1):
 
 # ---------------------------------------------------------------- species
 SPECIES = {
+    'baboon':  dict(ears='round', snout='long', fur='#9a8452', light='#e8b8a8', hair='#7a6438', nose='#4a2a34', cheek=True),
     'fox':     dict(ears='pointy', snout='long', fur='#e2702e', light='#fbe3c4', hair='#b8441c', nose='#1c1518', cheek=True),
     'wolf':    dict(ears='pointy', snout='long', fur='#8f98a8', light='#eef0f4', hair='#5d6577', cheek=True),
     'husky':   dict(ears='pointy', snout='long', fur='#6e7f9a', light='#f4f4f6', hair='#4a5670', cheek=True),

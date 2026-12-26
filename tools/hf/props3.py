@@ -3,6 +3,7 @@ import math, random
 from rig import cel, flat, line, curve, P, jag, shade, dark, lite, ellipse_path
 from draw import poly_path
 E_ = ellipse_path
+from props4 import P4
 def _bs():
     import draw as D
     return D.spec('beaver')
@@ -190,5 +191,6 @@ def extra(ctx, k, t, opt):
         for i in range(46):
             x = r_.uniform(-420, 260); h = 150 * (1 - abs(x + 80) / 420); y = 40 - r_.uniform(0, max(10, h)); a = r_.uniform(-.5, .5)
             line(ctx, [(x - 90 * math.cos(a), y - 90 * math.sin(a)), (x + 90 * math.cos(a), y + 90 * math.sin(a))], lw=30); line(ctx, [(x - 90 * math.cos(a), y - 90 * math.sin(a)), (x + 90 * math.cos(a), y + 90 * math.sin(a))], lw=19, c=('#a8703e', '#8a5a34', '#bd8650')[i % 3])
+    elif k in P4: P4[k](ctx, t, opt if isinstance(opt, dict) else {})
     else: return False
     return True
