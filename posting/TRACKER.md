@@ -13,8 +13,8 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 |---|---|---|---|---|---|
 | Tiktok | 13 | 50 | 22 | 0 | 0 |
 | Youtube | 9 | 76 | 0 | 0 | 0 |
-| Instagram | 1 | 26 | 52 | 6 | 0 |
-| Facebook | 0 | 26 | 53 | 6 | 0 |
+| Instagram | 1 | 26 | 50 | 8 | 0 |
+| Facebook | 0 | 26 | 51 | 8 | 0 |
 
 | # | Video | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|---|
@@ -95,8 +95,8 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 204 | both bombs | plan Jan 30 7PM | set Jan 30 | set Jan 2 12PM | set Jan 2 12PM |
 | 205 | pompeii got out | plan Jan 30 10AM | set Jan 30 | set Dec 29 3PM | set Dec 29 3PM |
 | 206 | dead pope trial | plan Jan 26 11AM | set Jan 27 | set Dec 29 7PM | set Dec 29 7PM |
-| 207 | beavers dropped from a plane | live Dec 23 (older version) | live Dec 23 (older version) | plan Dec 29 12PM | plan Dec 29 12PM |
-| 208 | pig on trial | live Dec 23 (older version) | live Dec 23 (older version) | plan Jan 2 3PM | plan Jan 2 3PM |
+| 207 | beavers dropped from a plane | live Dec 23 (older version) | live Dec 23 (older version) | skip (owner said no) | skip (owner said no) |
+| 208 | pig on trial | live Dec 23 (older version) | live Dec 23 (older version) | skip (owner said no) | skip (owner said no) |
 | old | Christmas truce | live Dec 24 | live Dec 24 | skip (leave alone) | skip (leave alone) |
 | old | kid calls the military (Santa line) | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
 | old | Japan and KFC | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
@@ -107,7 +107,7 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 ## Notes
 
 - Owner's rule (Dec 26): leave the old videos alone. Never delete, edit, hide, repost or move the older versions that are already live, on any app. The 6 older Christmas videos stay on TikTok and YouTube only.
-- Beavers (207) and pigs in court (208): new versions with the song and intro were made on Dec 26 for Instagram and Facebook only. The older versions are already live on TikTok and YouTube, so the new ones are not posted there.
+- Beavers (207) and pigs in court (208): the owner said on Dec 26 not to post the new versions anywhere. The old ones stay live on TikTok and YouTube.
 - Headless chicken (200): the older version is live on TikTok, so the new one is not posted there.
 - 1904 marathon (192) and meat shower (193): older versions are live on YouTube with over 1,000 views each. The owner asked for new versions of both, so those are scheduled there too (Jan 19 and Jan 25).
 - YouTube also has older copies set to private. Leave them private. 7 old Instagram copies are in Drafts. Do not post them.
