@@ -2,7 +2,7 @@
 
 Checked against the real lists in all four apps on Dec 26, 2026. Times are Central.
 
-**Rule: only post a video to an app if its spot says "missing". After posting or scheduling, change the spot in `tracker.json`, run `python3 tools/hf/tracker.py`, and push.**
+**Rule: only post a video to an app if its spot says "plan" or "missing". After posting or scheduling, change the spot in `tracker.json`, run `python3 tools/hf/tracker.py`, and push.**
 
 - `live` = already posted. Never post it again.
 - `set` = scheduled in the app for that day. Never post it again.
