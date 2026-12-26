@@ -1,0 +1,71 @@
+<!doctype html><meta charset=utf8><style>body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type=module>
+import * as T from 'three';
+const W=1080,H=1920,r=new T.WebGLRenderer({antialias:false,preserveDrawingBuffer:true});r.setSize(W,H);r.setPixelRatio(1);document.body.append(r.domElement);
+let sd=7;const R=()=>(sd=(sd*16807)%2147483647)/2147483647,rr=(a,b)=>a+(b-a)*R();
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(50,W/H,.5,3000);
+const sun=new T.Vector3(.16,.085,-1).normalize();
+// one light model for sky, haze and objects: Rayleigh (blue) + Mie (sun glow) scattering
+const SCAT=`uniform vec3 sun;
+vec3 sky(vec3 d){float y=max(d.y,0.);float od=1./(y*3.2+.13);vec3 br=vec3(5.8,13.5,33.1)*.0125;float sy=max(sun.y,0.)*1.6+.05;vec3 ext=exp(-br*(.9/(sy*2.+.32)));
+float mu=dot(d,sun);float ray=.75*(1.+mu*mu);float g=.80;float mie=(1.-g*g)/pow(1.+g*g-2.*g*mu,1.5)*.08;
+vec3 inR=br*ray*od*.62*ext;vec3 inM=vec3(1.)*mie*ext*(.42+od*.09);vec3 att=exp(-br*od*.10);
+vec3 c=(inR*1.5+inM*.62)*att*1.15;c+=vec3(.10,.10,.30)*smoothstep(0.,.9,y)+vec3(.36,.10,.24)*exp(-y*5.);return c;}
+vec3 tone(vec3 c){c=c*.90;return pow(clamp((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14),0.,1.),vec3(.86));}`;
+const U={sun:{value:sun},t:{value:0}};
+const skyM=new T.ShaderMaterial({side:T.BackSide,depthWrite:false,uniforms:U,vertexShader:`varying vec3 d;void main(){d=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+fragmentShader:SCAT+`varying vec3 d;uniform float t;
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5);}float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float fb(vec2 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*n(p);p=p*2.03+7.;a*=.5;}return s;}
+void main(){vec3 q=normalize(d);vec3 c=sky(q);float mu=dot(q,sun);c+=vec3(6.,4.2,2.6)*smoothstep(.9988,.9993,mu);
+if(q.y>.01){vec2 p=q.xz/(q.y+.12)*1.5+vec2(t*.05,0.);float f=fb(p),e=fb(p+sun.xz*.35);float m=smoothstep(.47,.72,f)*smoothstep(.02,.16,q.y);float lit=clamp((f-e)*3.+.45,0.,1.);c=mix(c,mix(vec3(.34,.20,.46),vec3(1.7,.85,.50)*(1.+2.*pow(max(mu,0.),8.)),lit),m*.8);}
+gl_FragColor=vec4(tone(c),1.);}`});
+const sky=new T.Mesh(new T.SphereGeometry(2000,48,32),skyM);sc.add(sky);
+const VS=`varying vec3 wp,nn,col;varying float win;varying vec3 lp;attribute vec3 tint;void main(){mat4 m=modelMatrix*instanceMatrix;vec4 w=m*vec4(position,1.);wp=w.xyz;nn=normalize(mat3(m)*normal);col=tint;lp=vec3(length(m[0].xyz),length(m[1].xyz),length(m[2].xyz))*position;gl_Position=projectionMatrix*viewMatrix*w;}`;
+const mat=(kind)=>new T.ShaderMaterial({uniforms:U,vertexShader:VS,fragmentShader:SCAT+`varying vec3 wp,nn,col,lp;uniform float t;float h(vec2 p){return fract(sin(dot(p,vec2(12.98,78.2)))*43758.5);}
+void main(){vec3 n=normalize(nn);vec3 v=wp-cameraPosition;float D=length(v);v/=D;float nl=dot(n,normalize(vec3(sun.x*3.,.55,sun.z)));float b=nl>.45?1.:nl>.05?.66:.38;
+vec3 c=col*(vec3(.40,.30,.62)+vec3(1.9,1.05,.62)*b*.75);float rim=pow(1.-abs(dot(n,-v)),3.)*max(dot(v,sun),0.);c+=vec3(1.8,.8,.35)*rim*.8;
+${kind==1?`if(abs(n.y)<.3){float u=abs(n.x)>.5?lp.z:lp.x;vec2 g=vec2(u/5.,lp.y/7.);vec2 f=fract(g),i=floor(g);float w=step(.28,f.x)*step(f.x,.72)*step(.22,f.y)*step(f.y,.78);float on=step(.52,h(i+floor(wp.xz/40.)));c=mix(c,mix(vec3(.16,.13,.30),vec3(2.4,1.45,.6),on),w);}`:''}
+${kind==2?`float k=step(.5,fract(wp.x/9.))*.06+step(.5,fract(wp.z/9.))*.06;c*=.9+k;c+=vec3(1.6,.7,.4)*pow(max(dot(reflect(v,vec3(0,1,0)),sun),0.),24.)*.8;`:''}
+float hz=exp(-max(wp.y,0.)/70.);float f=1.-exp(-D*(.00035+.00135*hz));vec3 fc=sky(normalize(vec3(v.x,max(v.y,.03),v.z)));c=mix(c,fc,clamp(f,0.,.80));gl_FragColor=vec4(tone(c),.0);}`});
+const box=new T.BoxGeometry(1,1,1);const dm=new T.Object3D();
+function inst(list,m,g=box){const G=g.clone(),M=new T.InstancedMesh(G,m,list.length),c=new Float32Array(list.length*3);list.forEach((o,i)=>{dm.position.copy(o.p);dm.scale.copy(o.s);if(o.q)dm.quaternion.copy(o.q);else dm.rotation.set(0,o.r||0,0);dm.updateMatrix();M.setMatrixAt(i,dm.matrix);const k=new T.Color(o.c);c.set([k.r,k.g,k.b],i*3)});G.setAttribute('tint',new T.InstancedBufferAttribute(c,3));M.frustumCulled=false;sc.add(M);return M}
+// ---- the tower is grown from one formula: leg curve + lattice, nothing is hand drawn
+const beams=[],V=(x,y,z)=>new T.Vector3(x,y,z);
+const beam=(a,b,w,c='#8a5a3c')=>{const d=b.clone().sub(a),l=d.length();beams.push({p:a.clone().add(b).multiplyScalar(.5),s:V(w,l,w),q:new T.Quaternion().setFromUnitVectors(V(0,1,0),d.normalize()),c})};
+const HT=300,out=y=>62*Math.exp(-y/88)+1.6,wid=y=>y<115?Math.max(24*(1-y/175),7):out(y)*2;
+const lev=[];for(let y=0,i=0;y<HT-4;i++){lev.push(y);y+=11-6*y/HT}lev.push(HT-4);
+for(const sx of[-1,1])for(const sz of[-1,1])for(let i=0;i<lev.length-1;i++){const y0=lev[i],y1=lev[i+1],one=y0>=115;if(one&&(sx<0||sz<0))continue;
+ const cs=y=>{const o=out(y),w=wid(y);return one?[[-o,-o],[o,-o],[o,o],[-o,o]].map(q=>V(q[0],y,q[1])):[[o,o],[o-w,o],[o-w,o-w],[o,o-w]].map(q=>V(sx*q[0],y,sz*q[1]))};
+ const A=cs(y0),B=cs(y1),w=one?1.0:1.7;for(let k=0;k<4;k++){const n=(k+1)%4;beam(A[k],B[k],w*1.35,'#a06a42');beam(A[k],B[n],w*.62);beam(A[n],B[k],w*.62);beam(A[k],A[n],w*.7,'#b87a4a')}}
+const plat=(y,s,h)=>{beams.push({p:V(0,y,0),s:V(s,h,s),c:'#b87a4a'});beams.push({p:V(0,y+h*.8,0),s:V(s*1.06,h*.35,s*1.06),c:'#d09258'});for(let i=0;i<26;i++)for(const a of[-1,1]){const x=-s/2+s*i/25;beams.push({p:V(x,y-h,a*s/2),s:V(.6,h*1.3,.6),c:'#8a5a3c'});beams.push({p:V(a*s/2,y-h,x),s:V(.6,h*1.3,.6),c:'#8a5a3c'})}};
+plat(57,82,5);plat(115,42,4);plat(276,11,4);beams.push({p:V(0,287,0),s:V(6,12,6),c:'#b87a4a'});beams.push({p:V(0,308,0),s:V(1.2,34,1.2),c:'#6a4436'});
+for(const a of[-1,1])for(let i=0;i<28;i++){const f=k=>{const q=Math.PI*k/28;return[Math.cos(q)*38,8+Math.sin(q)*42]};const[p,y]=f(i),[p2,y2]=f(i+1);beam(V(p,y,a*56),V(p2,y2,a*56),2.2,'#d09258');beam(V(a*56,y,p),V(a*56,y2,p2),2.2,'#d09258')}
+inst(beams,mat(0));
+// ---- procedural city
+const city=[],roofs=[],cols=['#e8c8a0','#d8a888','#c8a0a0','#e0b890','#b89098','#d0b8b0'];
+for(let i=0;i<1500;i++){const a=rr(0,6.283),d=170+Math.pow(R(),.7)*1050,x=Math.cos(a)*d,z=Math.sin(a)*d-60;if(Math.abs(x)<66&&z>-1200)continue;if(z>90&&Math.abs(x)<190)continue;const w=rr(22,44),h=rr(22,46)+(R()<.06?30:0),q=Math.round(rr(0,3))*.5236;const c=cols[i%6];city.push({p:V(x,h/2,z),s:V(w,h,w),r:q,c});roofs.push({p:V(x,h+5,z),s:V(w*.74,11,w*.74),r:q+.7854,c:'#5a5a86'});if(R()<.8)city.push({p:V(x+w*.25,h+11,z),s:V(3,9,3),r:q,c:'#b86a54'})}
+inst(city,mat(1));const cone=new T.CylinderGeometry(.62,1,1,4,1);inst(roofs,mat(0),cone);
+const trees=[];for(let i=0;i<260;i++){const s=i%2?1:-1,x=s*rr(72,150),z=rr(-420,150);const k=rr(9,15);trees.push({p:V(x,k*.9,z),s:V(k,k*1.15,k),c:['#5a8a4a','#6a9a4a','#4a7a50'][i%3]})}
+inst(trees,mat(0),new T.IcosahedronGeometry(1,1));
+inst([{p:V(0,-1,0),s:V(3000,2,3000),c:'#8a9a78'},{p:V(0,.2,60),s:V(66,1,1200),c:'#d8c0a0'}],mat(2));
+// ---- GPU particles: every speck is moved by the graphics code itself
+const N=14000,p=new Float32Array(N*3),s4=new Float32Array(N*4);for(let i=0;i<N;i++){p.set([rr(-190,190),rr(0,240),rr(-160,330)],i*3);s4.set([R(),R(),R(),R()],i*4)}
+const pg=new T.BufferGeometry();pg.setAttribute('position',new T.BufferAttribute(p,3));pg.setAttribute('s',new T.BufferAttribute(s4,4));
+const pts=new T.Points(pg,new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.CustomBlending,blendSrc:T.OneFactor,blendDst:T.OneFactor,uniforms:U,vertexShader:`attribute vec4 s;uniform float t;varying float a;varying vec3 k;void main(){vec3 q=position;q.y=mod(q.y+t*(5.+s.x*13.),240.);q.x+=sin(t*(.7+s.y)+s.z*40.+q.y*.05)*7.;q.z+=cos(t*(.6+s.x)+s.y*40.)*7.;vec4 m=viewMatrix*vec4(q,1.);gl_Position=projectionMatrix*m;float D=-m.z;gl_PointSize=clamp((s.w*s.w*s.w*3000.+420.)/D,2.5,90.);a=(.35+.65*sin(t*(3.+s.y*6.)+s.z*50.)*.5+.3)*smoothstep(4.,26.,D)*(1.-smoothstep(200.,520.,D));k=mix(vec3(1.,.72,.32),vec3(1.,.45,.62),step(.72,s.x));}`,
+fragmentShader:`varying float a;varying vec3 k;void main(){float d=length(gl_PointCoord-.5)*2.;float g=exp(-d*d*4.5)+.6*exp(-d*d*30.);gl_FragColor=vec4(k*g*a*1.15,0.);if(d>1.)discard;}`}));pts.frustumCulled=false;sc.add(pts);
+// ---- money, tumbling
+const mg=new T.InstancedBufferGeometry().copy(new T.PlaneGeometry(9,4.2,6,1));mg.instanceCount=190;const mp=new Float32Array(760);for(let i=0;i<190;i++)mp.set([rr(-95,95),rr(0,190),rr(-20,235),R()],i*4);mg.setAttribute('o',new T.InstancedBufferAttribute(mp,4));
+const mm=new T.Mesh(mg,new T.ShaderMaterial({side:T.DoubleSide,uniforms:U,vertexShader:`attribute vec4 o;uniform float t;varying vec2 u;varying float l;mat2 r(float a){return mat2(cos(a),-sin(a),sin(a),cos(a));}void main(){u=uv;vec3 q=position;q.z+=sin(q.x*.6+t*7.+o.w*30.)*.7;q.yz=r(t*(2.+o.w*3.)+o.w*40.)*q.yz;q.xz=r(t*(1.+o.w*2.)+o.w*70.)*q.xz;l=.75+.35*sin(t*(2.+o.w*3.)+o.w*40.);vec3 c=o.xyz;c.y=mod(o.y-t*(16.+o.w*12.),190.);c.x+=sin(t*1.3+o.w*20.)*8.;gl_Position=projectionMatrix*viewMatrix*vec4(q+c,1.);}`,
+fragmentShader:`varying vec2 u;varying float l;void main(){vec3 c=vec3(.52,.80,.50);float b=step(.06,u.x)*step(u.x,.94)*step(.12,u.y)*step(u.y,.88);c=mix(vec3(.16,.32,.20),c,b);float d=length((u-.5)*vec2(2.1,1.));c=mix(c,vec3(.90,.95,.76),step(d,.30));c=mix(c,vec3(.16,.32,.20),step(abs(d-.30),.03));gl_FragColor=vec4(c*l*vec3(1.1,.98,.86),0.);}`}));mm.frustumCulled=false;sc.add(mm);
+// ---- light shafts + bloom
+const rt=new T.WebGLRenderTarget(W,H,{samples:4}),qs=new T.Scene(),qc=new T.OrthographicCamera(-1,1,1,-1,0,1);
+const pm=new T.ShaderMaterial({uniforms:{m:{value:rt.texture},c:{value:new T.Vector2()},t:U.t},vertexShader:`varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}`,fragmentShader:`uniform sampler2D m;uniform vec2 c;uniform float t;varying vec2 u;void main(){vec3 b=texture2D(m,u).rgb;vec2 d=(c-u)/56.;vec2 p=u+d*fract(sin(dot(u,vec2(12.9,78.2)))*43758.5);float w=1.;vec3 s=vec3(0.);for(int i=0;i<56;i++){p+=d;vec4 q=texture2D(m,p);s+=smoothstep(.74,1.05,dot(q.rgb,vec3(.4,.4,.2)))*q.a*q.rgb*w;w*=.962;}
+vec3 g=vec3(0.);for(int i=0;i<20;i++){float a=float(i)*2.4;vec2 o=vec2(cos(a),sin(a)*.5625)*sqrt(float(i))*.0052;vec3 q=texture2D(m,u+o).rgb;g+=max(q-.80,0.);}b+=s/56.*vec3(1.5,.95,.62)*.62+g/20.*.8;vec2 v=u-.5;b*=1.-dot(v,v)*.55;gl_FragColor=vec4(b,1.);}`});
+qs.add(new T.Mesh(new T.PlaneGeometry(2,2),pm));
+const E=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+window.draw=t=>{U.t.value=t;const k=E(t/2.2),j=Math.max(0,t-1.6);const an=.34-.30*k-.03*j;const D=430-70*k-7*j;cam.position.set(Math.sin(an)*D+10,16+20*k+6*j,Math.cos(an)*D);cam.lookAt(-46+4*k,128+6*k,0);sky.position.copy(cam.position);cam.updateMatrixWorld();
+const s=sun.clone().multiplyScalar(1500).add(cam.position).project(cam);pm.uniforms.c.value.set(s.x*.5+.5,s.y*.5+.5);r.setRenderTarget(rt);r.render(sc,cam);r.setRenderTarget(null);r.render(qs,qc);r.getContext().finish();return beams.length+city.length+roofs.length+trees.length};
+window.ready=1;
+</script>
