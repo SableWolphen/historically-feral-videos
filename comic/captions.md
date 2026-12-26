@@ -1,3 +1,17 @@
+# Current schedule (updated Dec 26, 2026)
+
+Every scheduled video has the channel song ("New song only 2"), a cartoon intro and the weird part said first. The finished files are in `ready/` (and `comic/` for 189 to 194). Times are Central. Hashtags always start with #history #historytok #furrytok, then the topic and the story type.
+
+## TikTok, 2 a day
+Dec 26 10 AM Stubby, 7 PM Boston Christmas · Dec 27 10 AM Eggnog, 7 PM Alcatraz (194) · Dec 28 11 AM Window, 7 PM Mona Lisa · Dec 29 11 AM Beard tax, 7 PM Radium girls · Dec 30 11 AM Caligula's horse, 7 PM Hachiko · Dec 31 11 AM Grapes, 7 PM Times Square ball · Jan 1 11 AM Slapped king, 7 PM 445 days · Jan 2 10 AM Moon hoax, 7 PM Endurance · Jan 3 10 AM Green children, 7 PM Dog mayor · Jan 4 11 AM Nose, 7 PM Lincoln · Jan 5 11 AM Mansa Musa, 7 PM Parrot · Jan 6 11 AM Bunnies, 7 PM Roanoke · Jan 7 11 AM Onoda, 7 PM Roosevelt · Jan 8 11 AM Emu War (189), 7 PM Krakatoa · Jan 9 10 AM Pig war, 7 PM Pigeon · Jan 10 10 AM Diogenes, 7 PM D.B. Cooper · Jan 11 11 AM Bear, 7 PM Pirate · Jan 12 11 AM Stink, 7 PM Greenland · Jan 13 11 AM Clever Hans, 7 PM Titanic · Jan 14 11 AM Radio, 7 PM Sled dogs · Jan 15 11 AM Beer, 7 PM Hannibal · Jan 16 10 AM Laughing, 7 PM Petrov · Jan 17 10 AM Fake country, 7 PM Cheese · Jan 18 11 AM Meat shower (193), 7 PM 1904 marathon (192) · Jan 19 11 AM 38 minutes (191), 7 PM Bucket (190)
+
+Next to add from Jan 20 as TikTok frees up spots (it allows 50 waiting): Poison candy, Franklin, Bone wars, Napoleon's height, Giraffe, Tulips, Mary Celeste, Frankenstein, Molasses.
+
+## YouTube
+Dec 26 1:30 PM Pony Express, 5 PM Alcatraz (194), 8 PM Boston Christmas · Dec 27 1:30 PM Leaning Tower, 8 PM Eggnog · Dec 28 12 PM Speeding, 3 PM Emu War (189), 6 PM Stubby · Dec 29 12 PM Beard tax, 3 PM 38 minutes (191), 6 PM Radium girls · Dec 30 12 PM Hachiko, 3 PM Bucket (190), 6 PM Poison candy · Dec 31 12 PM Grapes, 6 PM Ball · Jan 1 12 PM Slapped king, 6 PM 445 days · Jan 2 11 AM Moon hoax, 5 PM Mansa Musa · Jan 3 11 AM Bunnies, 5 PM Pigeon · Jan 4 12 PM Window, 6 PM Mona Lisa · Jan 5 12 PM Cooper, 6 PM Stink · Jan 6 12 PM Onoda, 6 PM Caligula's horse · Jan 7 12 PM Pig war, 6 PM Stone · Jan 8 12 PM Radio, 6 PM Pirate · Jan 9 11 AM Bear, 5 PM Beer · Jan 10 11 AM Diogenes, 5 PM Sled dogs · Jan 11 12 PM Eiffel Tower, 6 PM Tulips · Jan 12 12 PM Endurance, 6 PM Greenland · Jan 13 12 PM Green children, 6 PM Krakatoa · Jan 14 12 PM Napoleon's height, 6 PM Laughing · Jan 15 12 PM Molasses, 6 PM Prank · Jan 16 11 AM Dog mayor, 5 PM Hannibal · Jan 17 11 AM Cheese, 5 PM Petrov · Jan 18 12 PM Titanic, 6 PM Franklin · Jan 19 12 PM 1904 marathon (192), 6 PM Bone wars · Jan 20 12 PM Clever Hans, 6 PM Giraffe · Jan 21 12 PM Lincoln, 6 PM Mary Celeste · Jan 22 12 PM Fake country, 6 PM Roosevelt · Jan 23 11 AM Parrot, 5 PM Frankenstein · Jan 24 11 AM Nose, 5 PM Roanoke · Jan 25 12 PM Meat shower (193)
+
+The dates written under each video below are from the earlier schedule.
+
 # New comic-art videos
 
 Scheduled on TikTok for January 16 to 18, 2027.
