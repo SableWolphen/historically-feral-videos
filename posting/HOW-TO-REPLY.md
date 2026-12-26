@@ -6,6 +6,7 @@ Where
 - TikTok: https://www.tiktok.com/tiktokstudio/comment
 - YouTube: https://studio.youtube.com/channel/UCG9SIFmDQ4aPWTw5SBaRF4A/comments/inbox (shows unanswered comments). The page must say Historically Feral. If it opens another channel, stop. Never touch the other one.
 - Instagram: https://www.instagram.com/historically_feral/ and the comments on each reel.
+- Facebook: the Historically Feral Page, only in Meta Business Suite, only as the Page. Never from a personal profile.
 
 What to answer (at most 15 replies on each app per run, one per person per video)
 - Questions about the story, jokes, answers to our question, kind words, "what?".
