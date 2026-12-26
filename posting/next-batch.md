@@ -10,3 +10,9 @@
 - Re-sort after the Jan 3 numbers: if a kind of story gets 5 times the normal views, make 5 more like it.
 - If people leave in the first 3 seconds, change how the intros open before making this batch.
 - New posts start Feb 1 on both apps. Never delete or repost what is already up.
+
+## Script rules for new videos (from the growth tips the owner sent, Dec 26, 2026)
+- A short line stays on screen the whole video, so people know why they are watching ("He sold the Eiffel Tower. Twice.").
+- Every line opens the next question. Answer one, open another, until the end.
+- Ask for the follow inside the story, in character, right before the big moment. Not only at the end.
+- Tense moment and big words from the first frame.

@@ -1,11 +1,13 @@
 # How to add reels to Instagram's schedule
 
-The owner approved scheduling the rows in `instagram-queue.md`, only on @historically_feral, only with Meta Business Suite.
+The owner approved scheduling the rows in `instagram-queue.md`, on @historically_feral and the Historically Feral Facebook Page, only with Meta Business Suite.
 
 Rules
 - Never delete, edit, repost, boost or promote anything. Never spend money. Never write "AI" in a post.
 - Don't connect or switch accounts. The page must show historically_feral. If it doesn't, stop and tell the owner.
 - Dates can be about 4 weeks ahead at most. 7 old copies are in Drafts. Leave them there.
+
+Facebook: new videos go to both. Leave both boxes ticked under "Post to". See facebook-queue.md.
 
 Steps
 1. In the owner's Chrome, open your own tab at https://business.facebook.com/latest/posts/scheduled_posts?asset_id=1615800221605647&business_id=2483854785484051 and write down what is already waiting. Mark rows that are already there and skip them.
