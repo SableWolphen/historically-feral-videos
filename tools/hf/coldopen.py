@@ -22,38 +22,38 @@ def hole(ctx, x, y, w, h):   # paler patch of wall and two nails where the pictu
     ctx.rectangle(x - w / 2, y - h / 2, w, h); ctx.set_source_rgba(1, .97, .86, .5); ctx.fill_preserve(); ctx.set_line_width(7); ctx.set_dash([26, 18]); ctx.set_source_rgba(.2, .1, .25, .75); ctx.stroke(); ctx.set_dash([])
 
 class Mona:
-    line = "This man stole the Mona Lisa. And he just walked out with it."; end = 3.6; cut = 3.8; c2 = 2.7
-    hits = [(0, 'pop'), (.86, 'yoink'), (1.24, 'whoosh'), (2.7, 'boom')] + [(1.42 + i * .345, 'step') for i in range(4)]
+    line = "This man stole the Mona Lisa. And he just walked out with it."; end = 3.6; cut = 3.8; c2 = 9.
+    hits = [(0, 'pop'), (1.3, 'yoink'), (1.76, 'whoosh')] + [(2.02 + i * .48, 'step') for i in range(4)]
     def __init__(s, story):
         s.cast = make_cast(story.CAST); s.wall = bgsurf(dict(bg='room:c9b8a0:floor:columns', mood='day')); s.street = bgsurf(dict(bg='sky:day:street:euro'), 2)
     def draw(s, ctx, t):
         T = lambda b, dx=0.: (ctx.set_source_surface(b, -W * .1 + dx, -H * .1), ctx.paint())
-        if t < 1.24:                                                  # the wall, the painting, and somebody who should not be there
-            ctx.save(); z = 1.0 + .10 * ease(t / .8); zoom(ctx, z, W / 2, 700)
-            if t > .86: shake(ctx, t, 22 * math.exp(-(t - .86) * 9))
+        if t < 1.76:                                                  # the wall, the painting, and somebody who should not be there
+            ctx.save(); z = 1.0 + .10 * ease(t / 1.2); zoom(ctx, z, W / 2, 700)
+            if t > 1.3: shake(ctx, t, 22 * math.exp(-(t - 1.3) * 9))
             T(s.wall); px, py = W * .56, 560
-            if t < .86:
-                ctx.save(); ctx.translate(px, py); ctx.rotate(.0 if t < .6 else math.sin(t * 60) * .035); S.prop(ctx, 'painting', 0, 0, 2.15); ctx.restore()
+            if t < 1.3:
+                ctx.save(); ctx.translate(px, py); ctx.rotate(.0 if t < 1.0 else math.sin(t * 60) * .035); S.prop(ctx, 'painting', 0, 0, 2.15); ctx.restore()
             else:
-                hole(ctx, px, py - 60, 380, 500); [puff(ctx, px + dx, py + 40, 60 + 330 * (t - .86), max(0, .8 - (t - .86) * 2.2)) for dx in (-170, 0, 170)]
+                hole(ctx, px, py - 60, 380, 500); [puff(ctx, px + dx, py + 40, 60 + 330 * (t - 1.3), max(0, .8 - (t - 1.3) * 2.2)) for dx in (-170, 0, 170)]
             up = ease((t + .10) / .26); y = 1980 - 560 * up; look = (0, 0); f = 1; ex = 'shock'
-            if .28 < t < .46: look = (-1, 0); f = -1
-            elif .46 <= t < .62: look = (1, 0); f = 1
-            elif t >= .62: ex = 'smug'; look = (.6, -.9)
-            if t > .86: y += 1500 * ((t - .86) / .22) ** 2; ex = 'laugh'
+            if .36 < t < .68: look = (-1, 0); f = -1
+            elif .68 <= t < 1.0: look = (1, 0); f = 1
+            elif t >= 1.0: ex = 'smug'; look = (.6, -.9)
+            if t > 1.3: y += 1500 * ((t - 1.3) / .22) ** 2; ex = 'laugh'
             sq = 1 + .16 * math.exp(-t * 9) * math.cos(t * 34)
-            char(ctx, s.cast, 'peru', W * .40, y, 1.12, f, t, ex, 'cheer' if .62 < t < .86 else 'down', 'painting' if t > .86 else None, look=look, sq=sq, mood='day'); ctx.restore()
-            if t > .86: S.sfx(ctx, 'YOINK!', W * .5, 420, 250, rot=-.09 + math.sin(t * 40) * .015, scale=pop(t - .86, .16), color='#ffcd3a')
+            char(ctx, s.cast, 'peru', W * .40, y, 1.12, f, t, ex, 'cheer' if 1.0 < t < 1.3 else 'down', 'painting' if t > 1.3 else None, look=look, sq=sq, mood='day'); ctx.restore()
+            if t > 1.3: S.sfx(ctx, 'YOINK!', W * .5, 420, 250, rot=-.09 + math.sin(t * 40) * .015, scale=pop(t - 1.3, .16), color='#ffcd3a')
         elif t < s.c2:                                                # strolls right out past the guard
-            q = t - 1.24; ctx.save(); zoom(ctx, 1.12); off = -(q * 1500) % (W * 2.4)
+            q = t - 1.76; ctx.save(); zoom(ctx, 1.12); off = -(q * 900) % (W * 2.4)
             for k in (-1, 0, 1, 2):
                 ctx.save(); x0 = off + (k - 1) * W * 1.2
                 if k % 2: ctx.translate(x0 + W * 1.2, -H * .1); ctx.scale(-1, 1)
                 else: ctx.translate(x0, -H * .1)
                 ctx.set_source_surface(s.wall, 0, 0); ctx.paint(); ctx.restore()
-            streaks(ctx, t, 7, .28); g = lambda ph: abs(math.sin((q * 2.9 + ph) * math.pi))
-            gx = W * 1.25 - 1010 * q; char(ctx, s.cast, 'guard', gx, 1290, .92, -1, t, 'sleep', 'down', rot=-.05 + .03 * math.sin(t * 5), mood='day')
-            x = W * (.18 + .24 * ease(q / .5)); char(ctx, s.cast, 'peru', x, 1420 - 95 * g(0), 1.06, 1, t, 'smug' if q > .45 else 'worried', 'hold', 'painting', rot=.05 + .09 * math.sin(q * 18.2), look=(1, 0), sq=.94 + .11 * g(0), mood='day')
+            g = lambda ph: abs(math.sin((q * 2.08 + ph) * math.pi))
+            gx = W * 1.22 - 720 * q; char(ctx, s.cast, 'guard', gx, 1290, .92, -1, t, 'sleep', 'down', rot=-.05 + .03 * math.sin(t * 5), mood='day')
+            x = W * (.18 + .24 * ease(q / .8)); char(ctx, s.cast, 'peru', x, 1420 - 95 * g(0), 1.06, 1, t, 'smug' if q > .95 else 'worried', 'hold', 'painting', rot=.05 + .09 * math.sin(q * 13.1), look=(1, 0), sq=.94 + .11 * g(0), mood='day')
             for m in range(3): z_ = (t * 1.1 + m * .33) % 1; S.text(ctx, 'Z', gx + 60 + 130 * z_, 730 - 300 * z_, 70 + 70 * z_, rot=.2)
             ctx.restore()
         else:                                                         # back at the museum
@@ -61,7 +61,7 @@ class Mona:
             char(ctx, s.cast, 'guard', W * .36, 1330 + 420 * (1 - ease(q / .2)), 1.12, 1, t, 'shock', 'cover' if q > .3 else 'down', look=(1, -.8), sq=1 + .2 * math.exp(-q * 8) * math.cos(q * 32), mood='day'); ctx.restore()
             S.sfx(ctx, 'GONE!', W * .64, 480, 200, rot=.06 + math.sin(t * 30) * .012, scale=pop(q - .1, .2), color='#ffcd3a')
         ctx.set_source_surface(overlay('day'), 0, 0); ctx.paint()
-        for i, x in enumerate((.86, 1.24, s.c2)):
+        for i, x in enumerate((1.3, 1.76, s.c2)):
             if 0 <= t - x < .07: ctx.set_source_rgba(1, 1, 1, .55 * (1 - (t - x) / .07)); ctx.paint()
         for txt, key, a, b in s.caps:
             if a <= t < b: S.caption(ctx, txt, key, pop=.9 + .1 * min(1, (t - a) / .09))
