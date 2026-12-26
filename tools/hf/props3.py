@@ -3,6 +3,9 @@ import math, random
 from rig import cel, flat, line, curve, P, jag, shade, dark, lite, ellipse_path
 from draw import poly_path
 E_ = ellipse_path
+def _bs():
+    import draw as D
+    return D.spec('beaver')
 def penguin(ctx, t, o):
     g = o.get('gait', 0); a = math.sin(t * g) * .09 if g else math.sin(t * 1.8) * .015; ctx.rotate(a); sal = o.get('salute')
     for x in (-62, 62):
@@ -163,5 +166,29 @@ def extra(ctx, k, t, opt):
         cel(ctx, P(('M', -560, 300), ('C', -340, 160, -200, -60, -110, -230), ('L', -50, -200), ('L', 0, -236), ('L', 60, -204), ('L', 110, -230), ('C', 200, -60, 340, 160, 560, 300), ('Z',)), '#7a6a5e', light=(20, -14), lw=10)
         flat(ctx, P(('M', -108, -228), ('L', -50, -200), ('L', 0, -236), ('L', 60, -204), ('L', 108, -228), ('C', 60, -170, -60, -170, -108, -228), ('Z',)), '#f08a3a', lw=6)
         for i in range(12): q = (t * .7 + r.random()) % 1; a = -math.pi * (.2 + .6 * r.random()); flat(ctx, E_(math.cos(a) * 520 * q, -230 + math.sin(a) * 520 * q + 500 * q * q, 13, 13), '#f8b83a', lw=5)
+    elif k == 'beaverbox':          # a wooden box on a parachute, beaver peeking out. opt: chute, open, ex, hat
+        import rig as R
+        o = opt if isinstance(opt, dict) else {}
+        ctx.rotate(math.sin(t * 1.6) * (.10 if o.get('chute', 1) else 0))
+        if o.get('chute', 1):
+            for x_ in (-250, -90, 90, 250): line(ctx, [(x_, -420), (x_ * .5, 0)], lw=6)
+            cel(ctx, P(('M', -300, -410), ('C', -300, -760, 300, -760, 300, -410), ('Q', 226, -460, 150, -410), ('Q', 76, -460, 0, -410), ('Q', -76, -460, -150, -410), ('Q', -226, -460, -300, -410), ('Z',)), o.get('c', '#f2e6cc'), light=(20, -26), lw=9)
+            for x_ in (-150, 0, 150): curve(ctx, (x_, -412), (x_ * .9, -550), (x_ * .5, -650), (0, -672), lw=6, c='#a89a88')
+        ctx.save(); ctx.rectangle(-500, -900, 1000, 905); ctx.clip(); ctx.translate(0, 120 - 26 * abs(math.sin(t * 3))); ctx.scale(.62, .62); R.character(ctx, _bs(), outfit_='none', t=t, expr=o.get('ex', 'shock'), pose=o.get('pose', 'down'), hatk=o.get('hat')); ctx.restore()
+        cel(ctx, poly_path([(-190, 0), (190, 0), (174, 190), (-174, 190)]), '#b07a44', light=(12, -10), lw=10)
+        for y in (62, 126): line(ctx, [(-184, y), (184, y)], lw=6, c='#6a4426')
+        for x in (-110, 0, 110): flat(ctx, E_(x, 95, 15, 15), '#4a2e1c', lw=5)
+    elif k == 'pigs':               # real pigs. opt: n small ones, sow, gait, hat
+        import animals as AN
+        o = opt if isinstance(opt, dict) else {}; g = o.get('gait', 0)
+        if o.get('sow', 1): ctx.save(); ctx.translate(0, -300); AN.quadruped(ctx, 'pig', '#e8a0a0', t, g); ctx.restore()
+        for i in range(o.get('n', 0)):
+            ctx.save(); ctx.translate((i - (o['n'] - 1) / 2) * o.get('gap', 150), o.get('dy', 90) + (i % 2) * 60); ctx.scale(.36, .36); ctx.translate(0, -300 - abs(math.sin(t * 5 + i * 1.7)) * o.get('jump', 30)); AN.quadruped(ctx, 'pig', ('#f2b4b0', '#eaa49c', '#f6c0b8')[i % 3], t + i * .6, g); ctx.restore()
+    elif k == 'dam':                # beaver dam and pond
+        cel(ctx, E_(120, 60, 620, 110), '#7ab8d8', light=(10, -14), lw=8)
+        r_ = random.Random(4)
+        for i in range(46):
+            x = r_.uniform(-420, 260); h = 150 * (1 - abs(x + 80) / 420); y = 40 - r_.uniform(0, max(10, h)); a = r_.uniform(-.5, .5)
+            line(ctx, [(x - 90 * math.cos(a), y - 90 * math.sin(a)), (x + 90 * math.cos(a), y + 90 * math.sin(a))], lw=30); line(ctx, [(x - 90 * math.cos(a), y - 90 * math.sin(a)), (x + 90 * math.cos(a), y + 90 * math.sin(a))], lw=19, c=('#a8703e', '#8a5a34', '#bd8650')[i % 3])
     else: return False
     return True

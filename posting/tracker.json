@@ -319,7 +319,7 @@
    "tiktok": "live Dec 24",
    "youtube": "set Jan 11",
    "instagram": "live Dec 26",
-   "facebook": "plan Dec 31 12PM"
+   "facebook": "plan Dec 30 3PM"
   },
   {
    "n": "47",
@@ -414,24 +414,24 @@
    "title": "eggnog riot",
    "tiktok": "set Dec 27 10AM",
    "youtube": "set Dec 27",
-   "instagram": "skip (next December)",
-   "facebook": "skip (next December)"
+   "instagram": "plan Dec 28 3PM",
+   "facebook": "plan Dec 28 3PM"
   },
   {
    "n": "59",
    "title": "christmas ban",
    "tiktok": "set Dec 26 7PM",
    "youtube": "set Dec 26",
-   "instagram": "skip (next December)",
-   "facebook": "skip (next December)"
+   "instagram": "plan Dec 27 3PM",
+   "facebook": "plan Dec 27 3PM"
   },
   {
    "n": "65",
    "title": "times square ball",
    "tiktok": "set Dec 31 7PM",
    "youtube": "set Dec 31",
-   "instagram": "skip (next December)",
-   "facebook": "skip (next December)"
+   "instagram": "plan Dec 31 12PM",
+   "facebook": "plan Dec 31 12PM"
   },
   {
    "n": "166",
@@ -618,20 +618,20 @@
    "facebook": "set Dec 29 7PM"
   },
   {
-   "n": "old",
+   "n": "207",
    "title": "beavers dropped from a plane",
-   "tiktok": "live Dec 23",
-   "youtube": "live Dec 23",
-   "instagram": null,
-   "facebook": null
+   "tiktok": "live Dec 23 (older version)",
+   "youtube": "live Dec 23 (older version)",
+   "instagram": "plan Dec 29 12PM",
+   "facebook": "plan Dec 29 12PM"
   },
   {
-   "n": "old",
+   "n": "208",
    "title": "pig on trial",
-   "tiktok": "live Dec 23",
-   "youtube": "live Dec 23",
-   "instagram": null,
-   "facebook": null
+   "tiktok": "live Dec 23 (older version)",
+   "youtube": "live Dec 23 (older version)",
+   "instagram": "plan Jan 2 3PM",
+   "facebook": "plan Jan 2 3PM"
   },
   {
    "n": "old",
@@ -683,12 +683,13 @@
   }
  ],
  "notes": [
-  "Beavers (17K views) and pig on trial (8.2K views) did best on TikTok, partly from ads. Before they go on Instagram and Facebook they need a version with the new song and intro. That is why they have no day yet.",
+  "Beavers (207) and pigs in court (208): new versions with the song and intro were made on Dec 26 for Instagram and Facebook only. The older versions are already live on TikTok and YouTube, so the new ones are not posted there.",
   "Headless chicken (200): the older version is live on TikTok, so the new one is not posted there.",
   "1904 marathon (192) and meat shower (193): older versions are live on YouTube with over 1,000 views each. The owner asked for new versions of both, so those are scheduled there too (Jan 19 and Jan 25).",
-  "Eggnog, Christmas ban, Times Square ball and the Christmas videos wait for next December on Instagram and Facebook.",
+  "The 6 older Christmas videos (truce, kid calls the military, KFC, astronauts, Christmas card, Washington) are live on TikTok and YouTube. They wait for next December on Instagram and Facebook.",
   "YouTube also has older copies set to private. Leave them private. 7 old Instagram copies are in Drafts. Do not post them.",
   "About 100 more videos (60s to 185 in comic/painted/) are drawn but not posted anywhere. They need the song and intro first. See next-batch.md.",
-  "Instagram and Facebook: post each planned video to both at once (both boxes ticked). Each one needs a caption and a poll. They only take dates about 4 weeks ahead. Do about 15 at a time, because Facebook pauses uploads after that."
+  "Instagram and Facebook: post each planned video to both at once (both boxes ticked). Each one needs a caption and a poll. They only take dates about 4 weeks ahead. Do about 15 at a time, because Facebook pauses uploads after that.",
+  "Owner's rule (Dec 26): all four apps get the same videos. The days can differ, because each app has its own best times."
  ]
 }

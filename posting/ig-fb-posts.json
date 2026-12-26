@@ -534,9 +534,64 @@
 "q": "Would you have fallen for it?",
 "a": "Sold!",
 "b": "Nice try",
+"day": "30 December 2026",
+"short": "Dec 30, 2026|3|0|PM",
+"keys": "0300P",
+"repo": "ready/46-eiffel-tower-con.mp4"
+},
+"59": {
+"file": "59-christmas-ban.mp4",
+"repo": "ready/59-christmas-ban.mp4",
+"cap": "Christmas Was Illegal in Boston 🎄 For 22 years, celebrating got you a fine. Would you have risked it? #history #historytok #furryart #christmas #weirdhistory",
+"q": "Would you have risked the fine?",
+"a": "Worth it",
+"b": "Not for fruitcake",
+"day": "27 December 2026",
+"short": "Dec 27, 2026|3|0|PM",
+"keys": "0300P"
+},
+"58": {
+"file": "58-eggnog-riot.mp4",
+"repo": "ready/58-eggnog-riot.mp4",
+"cap": "Army Cadets Rioted Over Eggnog 🥛 West Point, 1826. Do you like eggnog? #history #historytok #furryart #christmas #funnyhistory",
+"q": "Do you like eggnog?",
+"a": "Love it",
+"b": "No thanks",
+"day": "28 December 2026",
+"short": "Dec 28, 2026|3|0|PM",
+"keys": "0300P"
+},
+"65": {
+"file": "65-times-square-ball.mp4",
+"repo": "ready/65-times-square-ball.mp4",
+"cap": "Why We Drop a Giant Ball on New Year's Eve 🎆 It started because the fireworks got banned. Are you staying up for it? #history #historytok #furryart #newyearseve #newyork",
+"q": "Staying up until midnight?",
+"a": "Every year",
+"b": "Asleep by 10",
 "day": "31 December 2026",
 "short": "Dec 31, 2026|12|0|PM",
-"keys": "1200P",
-"repo": "ready/46-eiffel-tower-con.mp4"
+"keys": "1200P"
+},
+"207": {
+"file": "207-beaver-drop.mp4",
+"repo": "comic/207-beaver-drop.mp4",
+"cap": "Idaho Threw 76 Beavers Out of a Plane 🦫 They tested it on one very patient beaver first. Would you have jumped? #history #historytok #furryart #idaho #funnyhistory",
+"q": "Would you have jumped?",
+"a": "Push me",
+"b": "Nope",
+"day": "29 December 2026",
+"short": "Dec 29, 2026|12|0|PM",
+"keys": "1200P"
+},
+"208": {
+"file": "208-pigs-in-court.mp4",
+"repo": "comic/208-pigs-in-court.mp4",
+"cap": "This Pig Got Arrested. So Did Her Babies. 🐷 A real judge. Real lawyers. Would you let the piglets go? #history #historytok #furryart #medieval #weirdhistory",
+"q": "Would you let the piglets go?",
+"a": "Free them",
+"b": "Guilty",
+"day": "2 January 2027",
+"short": "Jan 2, 2027|3|0|PM",
+"keys": "0300P"
 }
 }

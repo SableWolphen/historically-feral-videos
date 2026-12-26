@@ -13,8 +13,8 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 |---|---|---|---|---|---|
 | Tiktok | 13 | 50 | 22 | 0 | 0 |
 | Youtube | 9 | 76 | 0 | 0 | 0 |
-| Instagram | 1 | 26 | 47 | 9 | 2 |
-| Facebook | 0 | 26 | 48 | 9 | 2 |
+| Instagram | 1 | 26 | 52 | 6 | 0 |
+| Facebook | 0 | 26 | 53 | 6 | 0 |
 
 | # | Video | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|---|
@@ -57,7 +57,7 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 43 | first speeding ticket | plan Jan 26 7PM | set Dec 28 | set Dec 30 12PM | set Dec 30 12PM |
 | 44 | leaning tower | plan Jan 28 11AM | set Dec 27 | set Jan 1 12PM | set Jan 1 12PM |
 | 45 | pony express | plan Jan 25 11AM | live Dec 26 | set Dec 31 7PM | set Dec 31 7PM |
-| 46 | eiffel tower con | live Dec 24 | set Jan 11 | live Dec 26 | plan Dec 31 12PM |
+| 46 | eiffel tower con | live Dec 24 | set Jan 11 | live Dec 26 | plan Dec 30 3PM |
 | 47 | wojtek the bear | set Jan 11 11AM | set Jan 9 | plan Jan 13 12PM | plan Jan 13 12PM |
 | 48 | pig war | set Jan 9 10AM | set Jan 7 | plan Jan 24 12PM | plan Jan 24 12PM |
 | 49 | fake country | set Jan 17 10AM | set Jan 22 | set Jan 9 8PM | set Jan 9 8PM |
@@ -69,9 +69,9 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 55 | napoleon rabbits | set Jan 6 11AM | set Jan 3 | set Dec 30 6PM | set Dec 30 6PM |
 | 56 | molasses flood | plan Jan 24 10AM | set Jan 15 | plan Jan 19 3PM | plan Jan 19 3PM |
 | 57 | tycho brahe | set Jan 4 11AM | set Jan 24 | plan Jan 12 3PM | plan Jan 12 3PM |
-| 58 | eggnog riot | set Dec 27 10AM | set Dec 27 | skip (next December) | skip (next December) |
-| 59 | christmas ban | set Dec 26 7PM | set Dec 26 | skip (next December) | skip (next December) |
-| 65 | times square ball | set Dec 31 7PM | set Dec 31 | skip (next December) | skip (next December) |
+| 58 | eggnog riot | set Dec 27 10AM | set Dec 27 | plan Dec 28 3PM | plan Dec 28 3PM |
+| 59 | christmas ban | set Dec 26 7PM | set Dec 26 | plan Dec 27 3PM | plan Dec 27 3PM |
+| 65 | times square ball | set Dec 31 7PM | set Dec 31 | plan Dec 31 12PM | plan Dec 31 12PM |
 | 166 | radium girls | set Dec 29 7PM | set Dec 29 | plan Jan 17 12PM | plan Jan 17 12PM |
 | 167 | poison candy | set Jan 20 11AM | set Dec 30 | set Jan 3 12PM | set Jan 3 12PM |
 | 186 | twelve grapes | set Dec 31 11AM | set Dec 31 | set Dec 31 8AM | set Dec 31 8AM |
@@ -95,8 +95,8 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 204 | both bombs | plan Jan 30 7PM | set Jan 30 | set Jan 2 12PM | set Jan 2 12PM |
 | 205 | pompeii got out | plan Jan 30 10AM | set Jan 30 | set Dec 29 3PM | set Dec 29 3PM |
 | 206 | dead pope trial | plan Jan 26 11AM | set Jan 27 | set Dec 29 7PM | set Dec 29 7PM |
-| old | beavers dropped from a plane | live Dec 23 | live Dec 23 | missing | missing |
-| old | pig on trial | live Dec 23 | live Dec 23 | missing | missing |
+| 207 | beavers dropped from a plane | live Dec 23 (older version) | live Dec 23 (older version) | plan Dec 29 12PM | plan Dec 29 12PM |
+| 208 | pig on trial | live Dec 23 (older version) | live Dec 23 (older version) | plan Jan 2 3PM | plan Jan 2 3PM |
 | old | Christmas truce | live Dec 24 | live Dec 24 | skip (next December) | skip (next December) |
 | old | kid calls the military (Santa line) | live Dec 25 | live Dec 25 | skip (next December) | skip (next December) |
 | old | Japan and KFC | live Dec 25 | live Dec 25 | skip (next December) | skip (next December) |
@@ -106,10 +106,11 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 
 ## Notes
 
-- Beavers (17K views) and pig on trial (8.2K views) did best on TikTok, partly from ads. Before they go on Instagram and Facebook they need a version with the new song and intro. That is why they have no day yet.
+- Beavers (207) and pigs in court (208): new versions with the song and intro were made on Dec 26 for Instagram and Facebook only. The older versions are already live on TikTok and YouTube, so the new ones are not posted there.
 - Headless chicken (200): the older version is live on TikTok, so the new one is not posted there.
 - 1904 marathon (192) and meat shower (193): older versions are live on YouTube with over 1,000 views each. The owner asked for new versions of both, so those are scheduled there too (Jan 19 and Jan 25).
-- Eggnog, Christmas ban, Times Square ball and the Christmas videos wait for next December on Instagram and Facebook.
+- The 6 older Christmas videos (truce, kid calls the military, KFC, astronauts, Christmas card, Washington) are live on TikTok and YouTube. They wait for next December on Instagram and Facebook.
 - YouTube also has older copies set to private. Leave them private. 7 old Instagram copies are in Drafts. Do not post them.
 - About 100 more videos (60s to 185 in comic/painted/) are drawn but not posted anywhere. They need the song and intro first. See next-batch.md.
 - Instagram and Facebook: post each planned video to both at once (both boxes ticked). Each one needs a caption and a poll. They only take dates about 4 weeks ahead. Do about 15 at a time, because Facebook pauses uploads after that.
+- Owner's rule (Dec 26): all four apps get the same videos. The days can differ, because each app has its own best times.
