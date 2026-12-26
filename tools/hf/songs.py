@@ -439,6 +439,47 @@ def journey(sec, order=None):
     return x * g[:, None]
 def journey_big(sec): return journey(sec, [*range(8, 40)])                                                  # straight in on the chorus
 def journey_sneak(sec): return journey(sec, [16, 17, 18, 23, *range(8, 16), *range(24, 32), *range(20, 24), *range(32, 40)])   # tiptoe first, then it drops
+def earworm(sec):
+    """One short tune anybody can hum, with clap gaps to join in on. The tune stays, everything around it changes every four bars."""
+    s = Song(130, sec, 77)
+    s.part('drums', 'drums', .8, 0, .05).part('mar', 12, .95, .1, .15).part('pizz', 45, .7, -.25, .18).part('clar', 71, .5, -.1, .2, lp=4000).part('piano', 0, .5, -.3, .12, hp=180, duck=.35).part('uke', 24, .42, .35, .1, hp=260, duck=.4).part('bass', 38, .72, 0, .02, lp=1500, duck=.5).part('upr', 32, .95, 0, .05).part('trom', 57, .42, .2, .2, hp=150).part('brass', 61, .4, .1, .2, hp=200, duck=.3).part('str', 48, .4, 0, .28, hp=220, lp=5000, duck=.55).part('box', 10, .5, -.1, .35, lp=5000).part('bsn', 70, .75, -.15, .16)
+    H = [[(0, 67, 1.6), (2, 67, .9), (3, 69, 1.7), (5, 67, 2.4), (8, 64, 1.7), (10, 60, 3)], [(0, 62, 1.6), (2, 62, .9), (3, 64, 1.7), (5, 62, 2.4), (8, 60, 3)], [(0, 67, 1.6), (2, 67, .9), (3, 69, 1.7), (5, 67, 2.4), (8, 72, 1.7), (10, 69, 3)], [(0, 67, 1.6), (2, 64, .9), (3, 62, 1.7), (5, 64, 2.4), (8, 60, 3)]]
+    HC = [[(60, 64, 67)] * 2, [(59, 62, 67), (60, 64, 67)], [(60, 65, 69)] * 2, [(59, 62, 67), (60, 64, 67)]]; HR = [(36, 36), (43, 36), (41, 41), (43, 36)]
+    V = [[(0, 72, 1.4), (3, 72, 1.4), (6, 71, 1.6), (8, 69, 4)], [(0, 69, 1.4), (3, 69, 1.4), (6, 67, 1.6), (8, 65, 4)], [(0, 67, 1.4), (3, 67, 1.4), (6, 65, 1.6), (8, 64, 4)], [(0, 62, 1.6), (2, 64, 1.6), (4, 65, 1.6), (6, 67, 1.6), (8, 71, 3)]]
+    VC = [(57, 60, 64), (57, 60, 65), (60, 64, 67), (59, 62, 67)]; VR = [45, 41, 36, 43]
+    claps = {1: (12, 14), 3: (12, 13, 14)}
+    # what plays when: h = the tune, v = the other tune; then how it is dressed
+    plan = ['h0', 'h1', 'v1', 'h2', 'hq', 'v2', 'h3', 'v3', 'h4', 'h1']
+    for b in range(bars(s)):
+        p = plan[(b // 4) % len(plan)]; a = b * 16; k = b % 4; up = 2 if b >= 24 else 0; kind, d = p[0], p[1]; quiet = d == 'q'; n = 0 if quiet else int(d)
+        if kind == 'h':
+            L = H[k]
+            if quiet: s.line('bsn', L, a, 104, up - 12); s.line('pizz', L, a, 96, up)
+            else:
+                s.line('mar', L, a, 104, up); s.line('pizz', L, a, 92, up); n >= 1 and s.line('clar', L, a, 88, up, 0, .9); n >= 2 and s.line('trom', L, a, 104, up - 12, 0, .85); n >= 3 and s.line('box', L, a, 84, up + 12); n >= 4 and s.line('piano', L, a, 92, up + 12)
+            for j in claps.get(k, ()): s.synth(K.clap(), a + j, .26 if not quiet else .0, 0, .22); s.synth(K.snap(), a + j, .22 if quiet else .1, .15, .3)
+            for h in (0, 1):
+                ch = [m + up for m in HC[k][h]]; r = HR[k][h] + up
+                if quiet: s.n('upr', a + h * 8, r + 12 if r < 40 else r, 3, 104); s.n('upr', a + h * 8 + 4, r + 7, 2, 84); continue
+                if k in claps and h: s.n('bass', a + 8, r, 2.4, 108); s.chord('uke', [m + 12 for m in ch], a + 8, 1.6, 84, .06); n >= 2 and s.chord('brass', ch, a + 8, 1.6, 100); continue   # everybody stops for the claps
+                for j in (0, 4): s.n('bass', a + h * 8 + j, r, 1.5, 106); s.n('bass', a + h * 8 + j + 2, r + (7 if j else 12), 1.3, 94); s.chord('uke', [m + 12 for m in ch], a + h * 8 + j + 2, 1., 84, .06)
+                n >= 2 and s.chord('str', ch, a + h * 8, 7.6, 74); n >= 3 and s.chord('brass', ch, a + h * 8 + 3, 1.2, 92)
+        else:
+            ch = [m + up for m in VC[k]]; r = VR[k] + up
+            s.line('clar', V[k], a, 100, up); s.line('piano', V[k], a, 92, up - 12); s.line('mar', V[k], a, 84, up - 12); n >= 2 and s.line('trom', V[k], a, 100, up - 12); n >= 3 and s.line('box', V[k], a, 84, up + 12)
+            if k < 3: s.line('pizz', [(12, V[k][3][1], .9), (13, V[k][3][1] + 3 - (k == 1), .9), (14, V[k][3][1], 1.4)], a, 92, up)
+            s.chord('str', ch, a, 15.6 if k < 3 else 11, 80)
+            for j in range(0, 16 if k < 3 else 10, 4): s.n('bass', a + j, r, 1.5, 106); s.n('bass', a + j + 2, r + 12, 1.2, 90); s.chord('uke', [m + 12 for m in ch], a + j + 2, 1., 84, .06)
+        if not quiet:                                                 # beat
+            stop = (kind == 'h' and k in claps) or (kind == 'v' and k == 3)
+            for j in range(0, 12 if stop else 16, 4):
+                s.hit(36, a + j, 114); s.synth(K.hat(1), a + j + 2, .05, .2, .03); s.synth(K.hat(), a + j + 3, .022, -.2, .03); (n >= 2 or kind == 'v') and (s.hit(70, a + j + 1, 44), s.hit(70, a + j + 3, 56))
+            for j in (4,) if stop else (4, 12): s.synth(K.clap(), a + j, .15, 0, .2); s.synth(K.snap(), a + j, .08, .1, .25)
+            if kind == 'v' and k == 3: [s.hit(38, a + 11 + j, 56 + j * 10) for j in range(4)]
+        else:
+            for j in (4,) if k in claps else (4, 12): s.synth(K.snap(), a + j, .14, .1, .3)
+            for j in range(2, 16, 4): s.synth(K.hat(), a + j, .028, .2, .05)
+    return s.out(.8)
 def scamper(sec):
     """Very fast tiptoe chase: running strings, walking bass, brushes."""
     s = Song(160, sec, 52)
@@ -458,4 +499,4 @@ def scamper(sec):
         if b >= 2: [s.synth(K.shaker(), a + j, .09 if j % 4 == 2 else .05, .3, .03) for j in range(0, 16, 2)]
         if b % 8 == 7: [s.synth(K.snare(), a + 8 + j, .05 + .015 * j, -.05, .12) for j in range(8)]
     return s.out(.8)
-SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce, feral=feral, tiptoe=tiptoe, pocket=pocket, lurk=lurk, creep=creep, dash=dash, journey=journey, journey_big=journey_big, journey_sneak=journey_sneak, scamper=scamper); K.TRACKS.update(SONGS)
+SONGS = dict(swing=swing, sunny=sunny, royal=royal, waltz=waltz, chase=chase, theme=theme, stomp=stomp, hum=hum, bounce=bounce, feral=feral, tiptoe=tiptoe, pocket=pocket, lurk=lurk, creep=creep, dash=dash, journey=journey, earworm=earworm, journey_big=journey_big, journey_sneak=journey_sneak, scamper=scamper); K.TRACKS.update(SONGS)
