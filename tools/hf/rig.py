@@ -677,6 +677,12 @@ def hat(ctx, s, kind, c, back=False):
         if back: X(P(('M', -60, 230), ('C', -210, 150, -200, -60, -70, -96), ('C', 40, -120, 120, -70, 128, 20), ('L', 60, 230), ('Z',)), dark(c, .15))
         ctx.restore(); return
     if back: ctx.restore(); return
+    if kind == 'bandage':
+        cel(ctx, P(('M', -112, 30), ('C', -114, -46, -60, -76, 0, -76), ('C', 62, -76, 104, -46, 100, 10), ('Q', 0, 44, -112, 30), ('Z',)), '#f7f2e6', light=(8, -8), lw=8)
+        for a, b, c_, d in (((-106, 0), (-40, 10), (40, -10), (92, -30)), ((-96, -30), (-30, -20), (40, -40), (70, -56))): curve(ctx, a, b, c_, d, lw=5, c='#c8bca8')
+        ctx.restore(); return
+    if kind in ('boater', 'popecap'):
+        import props3; getattr(props3, kind)(ctx); ctx.restore(); return
     if kind == 'tophat':
         X(P(('M', -74, 6), ('C', -70, -60, -84, -130, -88, -166), ('Q', 0, -186, 88, -166), ('C', 82, -120, 72, -60, 76, 6), ('Z',)))
         flat(ctx, P(('M', -76, -34), ('Q', 0, -14, 74, -34), ('L', 77, 4), ('Q', 0, 24, -77, 4), ('Z',)), '#a8323c', lw=4.5)

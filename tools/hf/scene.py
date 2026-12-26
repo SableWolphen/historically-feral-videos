@@ -354,6 +354,8 @@ def prop(ctx, kind, x, y, s=1.0, t=0.0, mood='day', opt=None):
     k = kind
     import props2
     if props2.extra(ctx, k, t, opt): ctx.restore(); return
+    import props3
+    if props3.extra(ctx, k, t, opt): ctx.restore(); return
     if k == 'ship' and opt == '#c8323a':      # viking longship
         ctx.rotate(math.sin(t * 1.3) * .025)
         cel(ctx, P(('M', -10, -40), ('L', -10, -470), ('L', 12, -470), ('L', 12, -40), ('Z',)), '#7a5038'); sail = P(('M', -230, -440), ('L', 230, -440), ('C', 262, -330, 262, -210, 236, -110), ('Q', 0, -60, -236, -110), ('C', -200, -210, -200, -330, -230, -440), ('Z',))

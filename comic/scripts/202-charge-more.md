@@ -1,0 +1,22 @@
+# 202 · The Kidnapping
+
+- **Video file:** comic/202-charge-more.mp4
+- **Title:** He Told His Kidnappers to Charge MORE 💀
+- **Hook:** He told his kidnappers to charge more
+- **Caption:** They thought he was joking. Would you have let him go?
+- **Hashtags:** #history #historytok #furrytok #pirates #weirdhistory
+- **Tone:** adventure
+- **Checked against:** Plutarch, Life of Caesar 1.4 to 2; Suetonius, Julius 4; Livius.org
+
+| Time | On screen | Narrator |
+|---|---|---|
+| 1 | A calm young man and a pirate. Tag: **CHARGE MORE** | "Pirates kidnapped this man. And he told them they weren't asking for enough." |
+| 2 | Map of the Aegean. Tag: **ABOUT 75 BC** | "It's more than two thousand years ago. Pirates grab a young Roman off a ship, near the coast of what's now Turkey." |
+| 3 | The Roman insulted. Speech bubble: **ONLY TWENTY?** | "They want twenty talents of silver. He laughs at them. Do you know who I am? Ask for fifty." |
+| 4 | A ship leaving. Tag: **38 DAYS** | "So his friends go off to get the money. And he waits with the pirates, for thirty-eight days." |
+| 5 | He shushes them. Speech bubble: **SHHH!** | "He does not act like a prisoner. When he wants a nap, he tells them to be quiet." |
+| 6 | He reads poems. Tag: **BAD AUDIENCE** | "He plays their games. He writes poems, and makes them listen. If they don't like it, he calls them barbarians." |
+| 7 | Pirates laughing. SFX: **HA HA HA!** | "And he keeps telling them, when I get out, I'm going to come back, and kill all of you. The pirates think he's hilarious." |
+| 8 | Ships at sunset. Tag: **PAID IN FULL** | "The money comes. They let him go. And right away, he gets some ships together, and turns around." |
+| 9 | A shocked pirate. SFX: **UH OH** | "He catches most of them. He takes back the money. And he has them put to death. Just like he said." |
+| 10 | Laurel crown. On screen: **Would you have let him go?** | "His name was Julius Caesar. At least, that's how the ancient writers tell it." |
