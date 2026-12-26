@@ -402,7 +402,7 @@ def journey(sec):
         for j in (4, 12): clap and s.synth(K.clap(), a + j, .17, 0, .2); s.synth(K.snap(), a + j, .1, .1, .25)
         if fill: [s.hit(38, a + 10 + j, 44 + j * 10) for j in range(6)]
     for b in range(bars(s)):
-        a = b * 16; c = b if b < 40 else 24 + (b - 40) % 8; up = 2 if b >= 32 else 0
+        a = b * 16; q = (0, 1, 6, 7)[b] if b < 4 else b + 4; c = q if q < 40 else 24 + (q - 40) % 8; up = 2 if q >= 32 else 0   # short opening: two bars of riff, two with the tune
         if c < 8 or 24 <= c < 32:                                     # hook
             k = c % 4; two = c >= 24; tune = c in (4, 5, 6, 7) or c >= 28
             s.line('harp', F[k] if not two or c >= 28 else G[k], a, 96, up); s.line('pizz', F[k] if not two else G[k], a, 84, 12 if not two else up)
