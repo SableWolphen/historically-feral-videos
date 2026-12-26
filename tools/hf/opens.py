@@ -116,7 +116,7 @@ def second_row(num, script, story, v):
     """When the second part of the story starts in the finished video (checked against its real voice track)."""
     f = f'{P_}op_{num}.json'
     if os.path.exists(f): return json.load(open(f))
-    if not os.path.exists(f'{ROOT}tools/stories/{num}p.py'):   # the older comics were narrated with the older pacing
+    if not os.path.exists(f'{ROOT}tools/stories/{num}p.py') and int(num) < 189:   # the older comics were narrated with the older pacing
         wt = P_ + 'wt57/tools/hf'; code = "import sys,json,glob;sys.path.insert(0,'.');import render as R,voice as V;n,m,o,w=sys.argv[1:];_,rows=R.parse_script(glob.glob('../../comic/scripts/'+n+'-*.md')[0]);a,sp,ws=V.narrate([r['narr'] for r in rows],w,serious=m=='serious');import numpy as np;np.save(o+'.npy',np.asarray(a,np.float32));json.dump([float(sp[1][0]),[[x[0],float(x[1]),float(x[2]),int(x[3])] for x in ws if x[3]==0]],open(o,'w'))"
         subprocess.run([sys.executable, '-c', code, num, getattr(story, 'MOOD', 'playful'), f + '.t', f'{P_}om/{num}/tts'], cwd=wt, check=True); st, w = json.load(open(f + '.t')); a = np.load(f + '.t.npy'); n = min(len(a), len(v), 30 * V.SR)
         r = dict(start=st, speed=.94, match=round(float(np.corrcoef(np.abs(a[:n]), np.abs(v[:n]))[0, 1]), 3), last=w[-1][2], words=w); json.dump(r, open(f, 'w')); os.remove(f + '.t'); os.remove(f + '.t.npy'); return r
