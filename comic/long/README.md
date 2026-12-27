@@ -11,3 +11,5 @@ Each video has four files with the same name: `.mp4` (the video), `.jpg` (the co
 | 3 | Henry Ford's Doomed City in the Amazon | 15:30 | Made, waiting for go |
 | 4 | The Shipwreck Where Surviving Was Worse | 15:25 | Made, waiting for go |
 | 5 | The Race to the South Pole Only One Team Survived | 15:19 | Made, waiting for go |
+| 6 | The Fake Doctor Who Got Rich Off Goats | 14:58 | Made, waiting for go |
+| 7 | The Real Count of Monte Cristo | 15:06 | Made, waiting for go |
