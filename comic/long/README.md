@@ -1,5 +1,7 @@
 # Long YouTube videos
 
+**When they post:** one a week, Sundays at 10 AM Central. See `posting/LONG-SCHEDULE.md`.
+
 **First, every time: do [CHECK-TRENDS-FIRST.md](../../posting/CHECK-TRENDS-FIRST.md), then pick the hashtags.**
 
 Made and **waiting for the go**. Nothing in this folder has been posted anywhere.
