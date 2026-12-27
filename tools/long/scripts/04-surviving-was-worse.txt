@@ -1,0 +1,234 @@
+TITLE: The Shipwreck Where Surviving Was Worse
+THUMB: THE SHIPWRECK WAS THE | GOOD PART | her worried | jeron smug | sky:storm:sea / / wreck .55 1180 .9
+LOOK: engraving
+ACCENT: #ff8a6a
+DARK: #1c1428
+LITE: #a894b8
+MUSIC: haunted ticking haunted sneaky haunted
+DESC: In 1629, a treasure ship hit a reef off Australia. More than 200 people made it to a tiny island. That should have been the end of the danger. Then a man with a plan swam ashore.
+TAGS: #history #batavia #shipwreck #truestory #australia
+SOURCE: World History Encyclopedia, "Wreck of the Batavia" https://www.worldhistory.org/article/2391/wreck-of-the-batavia/
+SOURCE: Western Australian Museum https://museum.wa.gov.au/maritime-archaeology-web/content/batavia
+SOURCE: Archaeology Magazine, "Murder Islands" https://archaeology.org/issues/november-december-2022/letters-from/australia-batavia-shipwreck/
+SOURCE: Wikipedia, "Batavia (1628 ship)" https://en.wikipedia.org/wiki/Batavia_(1628_ship)
+CAST: pels greyhound outfit=coat oc=#8a2f3a hat=puritan hc=#3a3038
+CAST: skip boar outfit=coat oc=#4a5a6a hat=captain hc=#2a2a38 acc=beard
+CAST: jeron weasel outfit=coat oc=#2a3a34 hat=puritan hc=#2a2a30 acc=mustache
+CAST: jeron2 weasel outfit=coat oc=#c8323a hat=puritan hc=#c8323a acc=mustache
+CAST: lucretia deer outfit=dress oc=#7a5a9a lashes=yes hat=bonnet hc=#f0e8dc
+CAST: hayes retriever outfit=jacket oc=#7a6a4a hat=fieldhat hc=#6a5a3a
+CAST: soldier bulldog outfit=jacket oc=#6a6a5a hat=fieldhat hc=#5a5a4a
+CAST: soldier2 akita outfit=jacket oc=#5a6a7a hat=helmet hc=#8a8a98
+CAST: thug hyena outfit=jacket oc=#5a3a3a hat=bandana hc=#8a2f3a
+CAST: thug2 rat outfit=jacket oc=#4a4a3a hat=bandana hc=#3a3a4a
+CAST: preacher sheep outfit=coat oc=#2a2a30 hat=puritan hc=#1c1c24
+CAST: sailor otter outfit=tunic oc=#7a8a9a hat=bandana hc=#4a6a8a
+CAST: woman rabbit outfit=dress oc=#8a6a4a lashes=yes hat=bonnet hc=#e8dcc8
+CAST: gov lion outfit=coat oc=#3a3a5a hat=puritan hc=#2a2a38
+CAST: diver seal outfit=jacket oc=#22364a
+SAY: Batavia=Buh-tay-vee-uh
+SAY: Pelsaert=Pel-sart
+SAY: Jacobsz=Yah-kobs
+SAY: Cornelisz=Cor-nay-liss
+SAY: Jeronimus=Yeh-roh-nee-muss
+SAY: Wiebbe=Vee-buh
+SAY: Lucretia=Loo-kree-shuh
+SAY: Zwaantie=Zvahn-tee
+SAY: Gijsbert=Ghize-bert
+SAY: Coen=Koon
+SAY: Abrolhos=Uh-brole-yoss
+
+[full sky:storm:sea +rain | | wreck .5 1250 1.3 | June 4, 1629]
+H: It's four in the morning. It's pitch dark. And there's a brand new ship, full of silver, moving fast. And the lookout sees something white up ahead. He says, that looks like waves breaking on rocks.
+M(worried): And the captain?
+H: The captain says no, that's just the moon.
+M(shock): Oh no.
+H(beat): It wasn't the moon.
+[pic sky:day:sand:sea | sailor tired ; woman worried ; preacher sad | | About 280 people made it]
+H: So they hit a reef, off the coast of Australia, a hundred and forty years before Captain Cook ever saw it. They're thousands of miles from anyone. About forty people drown. And the rest of them, nearly three hundred, get off.
+M(happy): Okay. So that's a miracle.
+H(sad hush): That's what they thought.
+[big THE LUCKY ONES | that's what they thought they were]
+H: By the time a rescue ship came back, more than a hundred of those people had been murdered. It wasn't the sea that got them. It wasn't thirst. It was one man. And he used to be a pharmacist.
+[two]
+M: I have so many questions.
+H: This is the story of the Batavia. And it's a dark one, so heads up. But there's also a guy in it named Wiebbe Hayes. And I need you to hold on for him, because he is one of my favorite people in history.
+
+== Part one | The ship full of silver
+[pic sky:day:sea | pels neutral ; gov neutral | ship .5 1200 .9 #f0e6d4 | Texel, Holland, 1628]
+H: In 1628, the biggest company in the world was Dutch. It was called the VOC, the Dutch East India Company. They had their own ships, and their own soldiers. And they'd sail to Asia with silver, and come home with spices.
+[map 55,5,130 | Holland,4.8,53 ; Cape Town,18.4,-34 ; Batavia (the city),106.8,-6.2 ; The wreck*,113.8,-28.5 | 4.8,53>-10,45>-20,20>-25,-5>-15,-30>18,-35>45,-39>80,-37>105,-33>113.8,-28.5 | The way to the spice islands]
+H: And the Batavia was their newest ship. It was her first trip ever. She was going to a city that was also called Batavia, which is Jakarta today.
+[list On board the Batavia | About 340 people | 100 soldiers | 12 chests of silver | A stone gateway, in pieces | Two treasures from the painter Rubens]
+H: There were about three hundred and forty people on board. Sailors, and soldiers, and also families. There were women, and kids. And there were twelve chests of silver coins.
+M: Twelve chests. That's just asking for trouble.
+H: So let me introduce you to three men. Because this whole story is about these three.
+[pic room:5a4634:floor:window | pels neutral ; skip angry ; jeron smug | | Three men on one ship]
+H: First, Francisco Pelsaert. He's the commander. But he's not a sailor. He's a businessman. The company put a businessman in charge of the ship, over the captain.
+M: I bet the captain loved that.
+H: The captain hated it. That's number two, Adriaen Jacobsz. He's a really good sailor, and a really bad drunk. And at their stop in South Africa, Pelsaert yelled at him for it, in front of everyone.
+M: And who's the third one?
+[pic room:4a4a3a:floor:shelf | jeron neutral | bottle .5 1330 .7 | Jeronimus Cornelisz]
+H: Number three is Jeronimus Cornelisz. He's thirty years old. He'd owned a pharmacy. And then his baby died, and there was a scandal about it, and he lost the shop. He lost everything. And right around then, a friend of a friend, a painter, got arrested for his ideas about God.
+M: What kind of ideas?
+H: The kind where, if God made everything, then nothing you do can really be wrong. And Jeronimus seems to have believed that. So he signed up with the VOC, and got out of town.
+M(worried): So he's broke, he's in trouble, and he doesn't believe in "bad."
+H: And he was charming. Everyone said so. He was a really, really good talker.
+M: That's the scariest thing you've said so far.
+H: It should be. Because out of everyone on that ship, he looked like the safe one. He wasn't a drunk, like the captain. He was polite, and he was educated. If you had to pick somebody to trust with your kids, you'd have picked him.
+
+== Part two | The plan
+[pic room:3a3a4a:floor | skip angry ; jeron smug point | bottle .5 1330 .6 | Whispering]
+H: So you've got a captain who hates his boss. And you've got a broke man who's great at talking people into things. And they've got nothing to do for months except sit next to a pile of silver.
+M(smug): I see where this is going.
+H: They were going to take the ship. That's what came out at the trial, anyway. Get rid of Pelsaert, keep the silver, turn pirate. They started picking out who was with them.
+[full sky:night:sea | | ship .5 1420 1.5 #c8d0d8 | Alone on the ocean]
+H: And after South Africa, the other ships in the fleet just... drifted out of sight. The captain was the one steering. So now the Batavia was all by herself.
+[pic room:4a3a4a:floor:window | lucretia worried ; pels tired | | Lucretia Jans]
+H: And then there's Lucretia Jans. She's twenty-seven, and she's on her way to meet her husband. The captain had been bothering her, and she'd told him no. And one night, a group of men in masks grabbed her on the deck, and smeared her with tar and filth.
+M(angry): What?
+H(angry): It was cruel, and people think it was also a trick. They wanted Pelsaert to punish the entire crew for it. Because then everybody would be angry enough to join the mutiny.
+M: And did he?
+H: No. He was really sick, and he was careful. She'd recognized one man's voice. But Pelsaert said he'd deal with it when they got to the city. So the plotters were just waiting for their moment.
+H(beat): And then they hit the reef.
+
+== Part three | He left
+[pic sky:dawn:sand:sea | pels worried ; skip worried ; sailor tired | wreck .75 1180 .5 | Houtman Abrolhos]
+H: So the sun comes up. And they can see where they are. It's a bunch of little flat islands made of broken coral. There are no trees. There's no fresh water. The highest point is about as tall as you are.
+[map 113.75,-28.5,.9 | Beacon Island*,113.79,-28.475 ; High islands,113.69,-28.46 ; Seals Island,113.77,-28.49 | | Tiny islands off Australia]
+H: They got about a hundred and eighty people onto one of them in the first day. It's called Beacon Island now. You could walk across it in a few minutes.
+M: And what about water?
+H: They had a few barrels. And it was gone in days. People were drinking seawater, and worse. Around twenty of them died that first week.
+[pic sky:day:sea | pels worried ; skip determined | lifeboat .5 1280 1.2 | Forty-eight people in a boat]
+H: So Pelsaert and the captain take the good boat, to look for water. And they take almost all of the officers, and the best sailors. And they don't find any. And then they keep going.
+M(shock): They LEFT?
+H: They sailed for the city of Batavia. Almost two thousand miles, in an open boat, with forty-eight people in it. It took thirty-three days. And they all lived. As a piece of sailing, it's incredible.
+M(angry): And the people on the island?
+H: They left a note. Under a barrel of bread.
+[quote Traitors' Island | what the survivors named the place where the boat had been]
+M(angry beat): Wow.
+[two]
+H: To be fair to him, it was probably the only way to get help. But he didn't tell them face to face. And think about what he left behind. There were over two hundred people, no officers, no plan. And about seventy men were still out on the wreck, getting drunk.
+M: Out on the WRECK?
+H: That's where the silver was. That's where the wine was. And Jeronimus was out there too. He wouldn't leave.
+
+== Part four | The nice man takes over
+[pic sky:storm:sea +rain | jeron worried | wreck .75 1180 .7 ; raft .3 1290 .6 | Nine days later]
+H: After nine days, the ship broke apart. A lot of those men drowned. But Jeronimus held on to a piece of the bow, and he floated in to the island. And everybody was so happy to see him.
+M: Why?
+H: Because he was an officer! He was the highest rank left. Finally, here's somebody who knows what to do. And they gave him dry clothes, and food, and put him in charge.
+[pic sky:day:sand:sea | jeron happy ; preacher happy ; woman happy | tent .5 1290 .8 | "He'll take care of us"]
+H: And at first, he was great. He got the tents up. He collected all of the food in one place, to share it out fairly. And he collected all the boats. And all of the weapons.
+M(worried): Oh. Oh no.
+H: To keep them safe.
+[list What Jeronimus controlled | The food | The water | The boats | The weapons]
+M(beat): That took him, what, a week?
+H: About that. And here's how he was thinking. When a rescue ship came, he was going to steal it. He'd be a pirate after all. But he had two problems. There was too little food. And there were too many people who'd say no.
+H(hush): So he needed there to be fewer people.
+[pic sky:day:sand:sea | hayes determined ; soldier neutral ; jeron smug wave | raft .82 1290 .6 | "Go look for water"]
+H: He starts out quiet. He splits everyone up. He sends a big group out to one island, and tells them there's water. And there isn't. And he sends about twenty soldiers off to the big islands in the distance, because they're the only ones who might fight him. He takes their weapons first. He says, light a fire if you find water, and we'll come get you.
+M: And he's not going to come get them.
+H: He'd already looked. He was sure there wasn't any water. He'd sent them there to die.
+H(smug beat): And the leader of those soldiers was a regular guy, with no rank at all. And his name was Wiebbe Hayes.
+
+== Part five | Batavia's Graveyard
+[pic sky:night:sand:sea | thug angry ; thug2 smug | tent .5 1290 .8 ; lantern .85 1320 .6 | June, 1629]
+H: So then it starts. And I'm not going to describe it all. But I want you to understand how it worked, because that's the scary part.
+H: At first, they did it in secret. Someone would get sent out fishing on a raft, and not come back. Someone would get accused of stealing wine. And people wanted to believe it. Because Jeronimus was so reasonable.
+[pic sky:night:sand:sea | jeron2 smug point ; thug worried ; thug2 worried | | "Prove you're loyal"]
+H: And he never killed anyone with his own hands. He tried one time, with poison, and it didn't work. So he had other people do it. He'd pick out some scared young guy, and give him a knife. And once you'd done it, you were his.
+M(sad): So he made them all guilty.
+H: And after a few weeks, it wasn't secret anymore. They'd stopped pretending there was a reason.
+M(sad): How do you even sleep, in a place like that?
+H: You didn't, I think. There was nowhere to go. You could see the entire island from anywhere on it. So everyone just got very, very quiet, and tried to be useful.
+[pic sky:dusk:sand:sea | jeron2 smug | chest .5 1330 .8 | The Captain-General]
+H: And meanwhile, he's opened up the chests. He's walking around on this pile of coral in Pelsaert's best red clothes, with gold trim. He made everybody sign an oath to him. And he gave himself a new title. Captain-General.
+M: Of a beach.
+H(angry): Of a beach.
+[pic sky:dusk:sand:sea | preacher sad ; lucretia sad | tent .5 1290 .9 | The ones who lived]
+H(sad): There was a minister on the island, named Gijsbert. One night they invited him to dinner. And while he was eating, they killed his wife, and six of his kids. And he had to go on living there, and he wasn't allowed to cry about it.
+M(sad beat): I don't know what to say.
+H: And they kept Lucretia, and some other women, as prisoners. She held out for twelve days, until they told her what would happen to her if she didn't stop.
+[big 100+ | people killed in two months]
+H: It was more than a hundred people. It might have been a hundred and twenty-five. The survivors called the island Batavia's Graveyard.
+[two]
+M: Please tell me it's time for the soldier guy.
+H(happy): It's time for the soldier guy.
+
+== Part six | Wiebbe Hayes
+[pic sky:day:grass:sea | hayes happy ; soldier happy ; soldier2 happy | bunny .5 1330 .9 | The high islands]
+H: So Wiebbe Hayes and his soldiers have been dumped on an island to die. And they walk around for almost three weeks. And they find water. There are these wells, under big slabs of rock. It's fresh. And there are fish everywhere, and birds' eggs, and these weird little hopping cat things.
+M: Hopping cat things?
+H: Wallabies! They'd never seen one before. No one from Europe had ever really written about one. They called them cats. And they ate very well.
+M(laugh): So he sent them away to die, and they're having a barbecue.
+[pic sky:day:grass:sea | hayes worried ; soldier worried | smoke .5 1200 1.0 | Three signal fires]
+H: So they do what they were told. They light the signal fires. They found water! Come get us! And nobody comes.
+H: And then, one night, people start crawling up out of the ocean. They'd swum for it. They were hanging on to pieces of wood. And they told Wiebbe Hayes what was happening over there.
+M: What did he do?
+[pic sky:day:grass:sea | hayes determined point ; soldier determined ; soldier2 determined | fort .5 1220 .5 | The first building]
+H(determined): He got ready. He's got no guns. So they made pikes, out of planks and big long nails from the wreck. They made clubs. They piled up coral rock into walls. And they posted guards by the water.
+H: And some people from the other islands had made it over to him by now. So there were around forty-five of them. And they didn't have to follow him. He was just a regular soldier. They voted with their feet.
+H: And those walls are still there. You can go and see them. They're the oldest European buildings in all of Australia. Some regular soldier built them out of rocks, a hundred and fifty years before the First Fleet, so he could protect his friends.
+M(happy): Okay, now I get why he's your favorite.
+[pic sky:day:mud:sea | thug angry fist ; thug2 worried ; hayes determined ; soldier angry | | They came to kill him]
+H: So Jeronimus finally realizes that those men are alive. And that if a rescue ship comes, they'll get to it first. So he attacks. And his men have to walk across the mudflats, up to their knees, with Hayes's guys up above, throwing rocks at them.
+M: And?
+H(smug): And they ran away. So they tried again. And they ran away again.
+[pic sky:day:sand:sea | jeron2 smug ; hayes neutral | chest .5 1330 .7 | Early September, 1629]
+H: So Jeronimus goes, fine. I'll do it myself. I'll talk to them. Because he'd never met anybody he couldn't talk into something.
+H: And he goes over there with a few of his men. He brings them cloth, and wine. He's offering peace. And behind his back, he's offering Hayes's soldiers money to switch sides.
+M: Did any of them take it?
+H: Not one. They grabbed him, and they tied him up.
+M(cheer happy): YES!
+[pic sky:day:grass | jeron angry ; hayes smug | bunny .3 1330 .6 | His new job]
+H(laugh): And do you know what they did with him? They put the Captain-General in a hole in the ground, and they made him pluck birds for their dinner. That was his job now.
+M(laugh): Oh, that's beautiful.
+
+== Part seven | The race
+[full sky:day:sea | | ship .5 1420 1.4 #f0e6d4 | September 17, 1629]
+H: So now it's September 17th. What's left of the gang has a new leader, and he's got two working guns. And they attack one more time. And it's going badly. Four of Hayes's men are shot. And right in the middle of it...
+H(shock): There's a sail.
+M(shock): No.
+H: It's Pelsaert. He's back! He'd made it to the city, and the governor gave him a ship called the Sardam, and sent him right back out. And it took him sixty-three days just to find the place again.
+[pic room:5a4634:floor:columns | gov angry point ; pels sad | | The governor, July 1629]
+H: And you should know how that went, back in the city. The governor was a hard man named Coen. And Pelsaert had to walk in there, and explain that he'd lost the newest ship in the company. And the silver. And the people.
+M: In that order?
+H(smug): Well, the orders he got back were to go and save the people, and the silver. And they gave him some divers from India, too. I'll let you guess what the divers were for.
+M: So the captain just got away with it?
+H: No, the captain got arrested the minute that Pelsaert told his side.
+[pic sky:day:sea | hayes determined point ; soldier determined | boat .3 1290 .7 ; boat .75 1270 .6 ; ship .5 1180 .5 #f0e6d4 | The race to the ship]
+H: And everyone on those islands does the math at the same time. Pelsaert doesn't know anything. He thinks he's rescuing people. So whoever gets to that ship first gets to tell the story. And if the killers get there first, they're going to take it.
+M(shock): So they RACED?
+H: In rowboats. Wiebbe Hayes and three men ran across the island, jumped in a boat, and rowed as hard as they could. And the killers were rowing too, from the other side.
+[quote Welcome, but go back aboard immediately, for there is a party of villains on the islands near the wreck. | Wiebbe Hayes, from Pelsaert's own journal]
+H: And Hayes got there first. And Pelsaert has just stepped ashore, with bread and wine for everybody. And Hayes is begging him to turn around, and get back on his ship. Right now. And a few minutes later, the other boat pulls up. And it's full of men, in stolen red clothes with gold trim, and they've got swords.
+M: And the cannons are pointed at them.
+H(smug): And the cannons are pointed right at them. And that was the end of it.
+
+== Part eight | What was left
+[pic sky:storm:sand:sea | pels sad ; jeron angry | | The trial]
+H: They had the trial right there on the islands. And Jeronimus kept changing his story. He'd confess, and then he'd take it back. He blamed everybody else. On October 2nd, they hanged him, and six others. And his own men asked for him to go first. They wanted to make sure that he didn't talk his way out of it.
+M(beat): That tells you everything about him.
+[pic sky:day:sand | thug2 worried ; sailor worried | rock .8 1320 1.0 | Left behind]
+H: And two of the younger ones didn't get hanged. They got left on the mainland, with some toys and beads to trade. So the first Europeans that we know of who ever lived in Australia were two murderers. And nobody ever saw them again.
+M: Nobody knows what happened to them?
+H: Nobody knows.
+[list After the wreck | Lucretia: made it to the city, a widow | Captain Jacobsz: died in prison | Pelsaert: dead in a year | Wiebbe Hayes: promoted]
+H: Out of about three hundred and forty people, only around a hundred and twenty ever made it to the city. Lucretia was one of them. And when she got there, she found out that her husband was already dead.
+M(sad): Oh, come on.
+H: The captain was thrown in a dungeon. Pelsaert was blamed for it all, and he got sick and died the next year. And Wiebbe Hayes got promoted. He got better pay, and a nicer title. And then he just disappears from the records. We don't even know when he died.
+[pic sky:day:sea | diver happy ; diver shock | coins .5 1330 1.0 | Found again, 1963]
+H: And the story kind of faded out, for over three hundred years. And then in 1963, a lobster fisherman helped find the wreck. There were cannons, and thousands of silver coins. And there was that stone gateway, still in pieces, that was supposed to go on the castle.
+H(sad): And they found the graves. They're still finding them. In 2017, they uncovered five people, buried together, side by side, really carefully. Somebody had taken the time.
+[pic room:5a6a7a:floor | diver neutral ; diver determined | bones .5 1330 1.1 | It all checks out]
+H: And that's an important part, by the way. For a long time, all anyone had was Pelsaert's own diary. And he had every reason to make himself look good. But the bones say the same thing he did.
+M: So it really happened like that.
+H: It happened like that. And the stone gateway got put back together. It's in a museum, in Fremantle, in Western Australia, next to a big piece of the ship. It's this beautiful, fancy arch. It took it three hundred and fifty years to get put up anywhere.
+[two]
+M: I keep thinking about how there were two islands. It's the same ship. It's the same people. They had the same problem.
+H: Right. One island had a leader with a title, who took all the food and told everyone he was protecting them. And the other island had a guy with no title at all, who found water, and lit a fire so that everyone could share it.
+M(happy): So be a Wiebbe.
+H(happy): Always be a Wiebbe.
+H: So tell me something. You just washed up on that beach. Do you trust the nice man with the plan? When would you have figured it out?
+M: Tell us in the comments. And if you like a story like this one, subscribe. We've got a whole pile of them.
+H(wave happy): We'll see you in the next one.

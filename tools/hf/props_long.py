@@ -1,0 +1,102 @@
+"""Extra things to draw for the long history videos. Origin: x,y is the middle of the bottom. s is size."""
+import math, random, cairo, scene as S, rig as R
+from rig import P, cel, flat, curve, line, ellipse_path, poly_path, jag, OUT, INK
+L_ = {}
+def pr(f): L_[f.__name__] = f; return f
+box = lambda c, x, y, w, h, k, lw=OUT: cel(c, poly_path([(x, y), (x + w, y), (x + w, y + h), (x, y + h)]), k, light=(10, -8), lw=lw)
+@pr
+def fort(c, t, o):
+    box(c, -420, -210, 840, 230, '#b89a84'); [box(c, -420 + i * 105, -262, 62, 56, '#c4a892', 7) for i in range(8)]
+    for r in (0, 1): [flat(c, P(('M', -372 + i * 124, -40 - r * 84), ('L', -372 + i * 124, -76 - r * 84), ('C', -372 + i * 124, -104 - r * 84, -324 + i * 124, -104 - r * 84, -324 + i * 124, -76 - r * 84), ('L', -324 + i * 124, -40 - r * 84), ('Z',)), '#3a2c34', lw=6) for i in range(6)]
+    line(c, [(0, -260), (0, -470)], lw=12); cel(c, P(('M', 4, -466), ('Q', 70, -490 + 8 * math.sin(t * 3), 150, -456), ('L', 146, -372), ('Q', 70, -400, 4, -376), ('Z',)), '#c8584a', light=(6, -6), lw=7)
+@pr
+def whiteflag(c, t, o): line(c, [(-120, 0), (-120, -560)], lw=16); cel(c, P(('M', -112, -556), ('C', -20, -600, 90, -500, 240, -560), ('L', 232, -300), ('C', 90, -250, -20, -350, -112, -300), ('Z',)), '#ffffff', light=(-10, -10), lw=OUT); [curve(c, (x, -540), (x + 16, -470), (x - 10, -400), (x + 8, -320), lw=5, c='#b8b0c0') for x in (-30, 70, 160)]
+@pr
+def tent(c, t, o): cel(c, P(('M', -260, 0), ('L', 0, -330), ('L', 260, 0), ('Z',)), o or '#d8c49a', light=(16, -8), lw=OUT); flat(c, P(('M', -60, 0), ('L', 0, -250), ('L', 60, 0), ('Z',)), '#4a3a34', lw=7); line(c, [(0, -330), (0, -372)], lw=9)
+@pr
+def grave(c, t, o): cel(c, P(('M', -90, 0), ('L', -90, -170), ('C', -90, -280, 90, -280, 90, -170), ('L', 90, 0), ('Z',)), '#b8b4b8', light=(10, -8), lw=OUT); line(c, [(0, -210), (0, -110)], lw=9); line(c, [(-32, -178), (32, -178)], lw=9); cel(c, P(('M', -140, 10), ('Q', 0, -44, 140, 10), ('Z',)), '#8a7a5a', lw=7)
+@pr
+def sack(c, t, o): cel(c, P(('M', -130, 0), ('C', -190, -120, -130, -230, -60, -250), ('L', -90, -300), ('L', 90, -300), ('L', 60, -250), ('C', 140, -220, 190, -110, 130, 0), ('Z',)), '#c8a672', light=(14, -8), lw=OUT); line(c, [(-64, -252), (64, -252)], lw=12, c='#7a4a2e'); S.text(c, (o or '').upper(), 0, -100, 62, '#4a2e1c', font='Bangers', stroke=0, shadow=False)
+@pr
+def potatoes(c, t, o):
+    r = random.Random(4)
+    for j, n in enumerate((6, 5, 3, 1)): [cel(c, ellipse_path((i - (n - 1) / 2) * 96 + r.uniform(-8, 8), -36 - j * 58, 56, 42, r.uniform(-.4, .4)), ('#c49a62', '#b88a52', '#d0a870')[(i + j) % 3], light=(6, -6), lw=7) for i in range(n)]
+@pr
+def saltpile(c, t, o): cel(c, P(('M', -300, 0), ('C', -170, -60, -90, -250, 0, -260), ('C', 90, -250, 170, -60, 300, 0), ('Z',)), '#f6f2f6', light=(16, -10), lw=OUT); [flat(c, ellipse_path(x, y, 5, 5), '#b0a8b8', ink=False) for x, y in ((-120, -40), (-40, -120), (60, -70), (130, -40), (10, -190), (-200, -20), (180, -16))]
+@pr
+def cup(c, t, o):
+    c.set_line_width(44); c.set_source_rgb(*R.col(INK)); c.new_sub_path(); c.arc(140, -110, 56, -1.4, 1.5); c.stroke(); c.set_line_width(24); c.set_source_rgb(*R.col('#f2ead8')); c.new_sub_path(); c.arc(140, -110, 56, -1.4, 1.5); c.stroke()
+    cel(c, P(('M', -140, -210), ('L', 140, -210), ('C', 140, -70, 90, 0, 0, 0), ('C', -90, 0, -140, -70, -140, -210), ('Z',)), '#f2ead8', light=(14, -8), lw=OUT); flat(c, ellipse_path(0, -210, 140, 34), '#4a2a1c', lw=7)
+    for x in (-50, 0, 50): curve(c, (x, -260), (x + 24 * math.sin(t * 2 + x), -310), (x - 24 * math.sin(t * 2 + x), -360), (x, -410), lw=9, c='#e8e0e8')
+@pr
+def factory(c, t, o):
+    box(c, -380, -230, 760, 230, '#a8705a'); [cel(c, P(('M', -380 + i * 190, -228), ('L', -380 + i * 190, -330), ('L', -190 + i * 190, -228), ('Z',)), '#8a5a4a', lw=8) for i in range(4)]; [box(c, x, -560, 74, 300, '#8a5a4a') for x in (180, 290)]
+    [flat(c, poly_path([(-340 + i * 92, -150), (-284 + i * 92, -150), (-284 + i * 92, -70), (-340 + i * 92, -70)]), '#f0d890', lw=6) for i in range(8)]
+    for x in (217, 327): [flat(c, ellipse_path(x + 30 * i + 10 * math.sin(t + i), -590 - i * 54, 40 + i * 14, 32 + i * 10), '#8a8490', lw=6) for i in range(3)]
+@pr
+def wagon(c, t, o):
+    cel(c, P(('M', -260, -160), ('C', -290, -420, 290, -420, 260, -160), ('Z',)), '#f0e6d0', light=(14, -10), lw=OUT); [curve(c, (x, -164), (x - 6, -260), (x - 4, -320), (x, -352), lw=6, c='#a89880') for x in (-130, 0, 130)]; cel(c, P(('M', -290, -170), ('L', 290, -170), ('L', 250, -80), ('L', -250, -80), ('Z',)), '#8a5a3a', lw=OUT)
+    for x, r in ((-180, 88), (180, 88)): c.new_sub_path(); c.arc(x, -r + 8, r, 0, 7); c.set_source_rgb(*R.col(INK)); c.set_line_width(28); c.stroke(); c.new_sub_path(); c.arc(x, -r + 8, r, 0, 7); c.set_source_rgb(*R.col('#a87848')); c.set_line_width(13); c.stroke(); [line(c, [(x, -r + 8), (x + math.cos(a * .785 + .2) * r, -r + 8 + math.sin(a * .785 + .2) * r)], lw=8) for a in range(8)]
+@pr
+def cabin(c, t, o):
+    box(c, -230, -220, 460, 220, '#9a6a44'); [line(c, [(-226, -44 - i * 44), (226, -44 - i * 44)], lw=5, c='#5a3a24') for i in range(4)]; cel(c, P(('M', -280, -210), ('L', 0, -390), ('L', 280, -210), ('Z',)), o or '#6a4a34', lw=OUT); flat(c, poly_path([(-46, 0), (-46, -140), (46, -140), (46, 0)]), '#4a2e1c', lw=7); flat(c, poly_path([(100, -160), (170, -160), (170, -96), (100, -96)]), '#f0d890', lw=6)
+@pr
+def church(c, t, o): box(c, -200, -260, 330, 260, '#d8ccb8'); box(c, 60, -440, 150, 440, '#cbbea8'); cel(c, P(('M', 40, -436), ('L', 135, -640), ('L', 230, -436), ('Z',)), '#6a5a68', lw=OUT); line(c, [(135, -640), (135, -720)], lw=10); line(c, [(108, -690), (162, -690)], lw=10); cel(c, P(('M', -230, -256), ('L', -80, -360), ('L', 70, -256), ('Z',)), '#6a5a68', lw=8); [flat(c, P(('M', x, -80), ('L', x, -150), ('C', x, -190, x + 50, -190, x + 50, -150), ('L', x + 50, -80), ('Z',)), '#8ac0d8', lw=6) for x in (-160, -70)]
+@pr
+def cannon(c, t, o): cel(c, P(('M', -190, -190), ('L', 250, -240), ('L', 262, -150), ('L', -180, -86), ('C', -230, -100, -230, -180, -190, -190), ('Z',)), '#5a5a68', light=(6, -12), lw=OUT); c.new_sub_path(); c.arc(-40, -84, 84, 0, 7); c.set_source_rgb(*R.col(INK)); c.set_line_width(30); c.stroke(); c.new_sub_path(); c.arc(-40, -84, 84, 0, 7); c.set_source_rgb(*R.col('#a87848')); c.set_line_width(14); c.stroke(); [line(c, [(-40, -84), (-40 + math.cos(a) * 84, -84 + math.sin(a) * 84)], lw=8) for a in [i * .785 for i in range(8)]]
+@pr
+def crowngold(c, t, o): cel(c, P(('M', -170, 0), ('L', -200, -190), ('L', -100, -90), ('L', 0, -240), ('L', 100, -90), ('L', 200, -190), ('L', 170, 0), ('Z',)), '#f0b638', light=(10, -10), lw=OUT); [cel(c, ellipse_path(x, y, 22, 22), k, lw=6) for x, y, k in ((-200, -200, '#f6d060'), (0, -252, '#f6d060'), (200, -200, '#f6d060'), (-90, -36, '#c8323a'), (0, -40, '#3a78c8'), (90, -36, '#c8323a'))]
+@pr
+def newspaper(c, t, o): c.save(); c.rotate(-.05); cel(c, poly_path([(-230, -330), (230, -330), (230, 0), (-230, 0)]), '#f2ead6', light=(8, -8), lw=OUT); S.text(c, (o or 'EXTRA').replace('_', ' ').upper(), 0, -236, min(92, 760 / max(4, len(o or 'EXTRA'))), '#2a1a18', font='Bangers', stroke=0, shadow=False); line(c, [(-200, -206), (200, -206)], lw=6); [line(c, [(x, -170 + i * 30), (x + 180, -170 + i * 30)], lw=6, c='#a89c88') for x in (-200, 20) for i in range(5)]; c.restore()
+@pr
+def bottle(c, t, o): cel(c, P(('M', -62, 0), ('L', -62, -210), ('C', -62, -270, -26, -270, -26, -330), ('L', -26, -400), ('L', 26, -400), ('L', 26, -330), ('C', 26, -270, 62, -270, 62, -210), ('L', 62, 0), ('Z',)), '#5a8a5a', light=(10, -4), lw=OUT); flat(c, poly_path([(-58, -190), (58, -190), (58, -70), (-58, -70)]), '#f2ead6', lw=6); S.text(c, (o or 'XXX').upper(), 0, -108, 56, '#8a1f1f', font='Bangers', stroke=0, shadow=False)
+@pr
+def pyramid(c, t, o): cel(c, P(('M', -420, 0), ('L', 0, -520), ('L', 420, 0), ('Z',)), '#e0bc7a', light=(60, 0), lw=OUT); [line(c, [(-420 + i * 74, -92 * i), (420 - i * 74, -92 * i)], lw=5, c='#a8824a') for i in range(1, 5)]
+@pr
+def temple(c, t, o):
+    for j, (w, y) in enumerate(((900, 0), (660, -170), (420, -340))): box(c, -w / 2, y - 150, w, 150, ('#d8b27a', '#e0bc86', '#e8c894')[j]); [flat(c, poly_path([(x, y), (x + 34, y), (x + 34, y - 116), (x, y - 116)]), '#7a5a44', lw=5) for x in range(int(-w / 2) + 30, int(w / 2) - 40, 72)]
+    cel(c, P(('M', -60, 10), ('L', -34, -340), ('L', 34, -340), ('L', 60, 10), ('Z',)), '#f0d8a8', lw=8)
+@pr
+def bulb(c, t, o):
+    g = cairo.RadialGradient(0, -260, 20, 0, -260, 330); g.add_color_stop_rgba(0, 1, .92, .5, .7); g.add_color_stop_rgba(1, 1, .9, .5, 0); c.set_source(g); c.arc(0, -260, 330, 0, 7); c.fill(); cel(c, P(('M', -54, -96), ('C', -60, -170, -140, -190, -140, -290), ('C', -140, -470, 140, -470, 140, -290), ('C', 140, -190, 60, -170, 54, -96), ('Z',)), '#ffe9a0', light=(12, -10), lw=OUT); box(c, -52, -96, 104, 84, '#8a8490'); [line(c, [(-52, -72 + i * 26), (52, -72 + i * 26)], lw=5) for i in range(3)]; curve(c, (-40, -100), (-60, -330), (60, -330), (40, -100), lw=8, c='#c86a1c')
+@pr
+def powerpole(c, t, o): line(c, [(0, 10), (0, -760)], lw=40); line(c, [(0, 10), (0, -760)], lw=24, c='#8a5a3a'); [(line(c, [(-190, y), (190, y)], lw=30), line(c, [(-190, y), (190, y)], lw=16, c='#8a5a3a'), [curve(c, (x, y - 14), (x + 300, y + 70), (x + 600, y + 70), (x + 1100, y - 40), lw=6) for x in (-170, 0, 170)]) for y in (-700, -580)]
+@pr
+def wreck(c, t, o):
+    c.save(); c.rotate(.24); S.prop(c, 'ship', 0, -60, 1.0, 0, opt=o or '#d8ccb8'); c.restore(); cel(c, P(('M', -420, 40), *jag([(-420, 40), (-330, -30), (-240, 0), (-120, -56), (0, -6), (130, -50), (250, 0), (330, -36), (420, 40)], 8), ('Z',)), '#7a7480', lw=8)
+@pr
+def iceship(c, t, o): c.save(); c.rotate(-.10); S.prop(c, 'ship', 0, -40, 1.0, 0, opt='#e8e4ee'); c.restore(); cel(c, P(('M', -520, 60), *jag([(-520, 60), (-440, -50), (-350, -8), (-250, -90), (-160, -20), (-40, -70), (80, -12), (180, -96), (270, -10), (380, -66), (520, 60)], 8), ('Z',)), '#dcecf4', light=(8, -10), lw=OUT)
+@pr
+def hut(c, t, o): cel(c, P(('M', -230, 0), ('L', -230, -130), ('L', 0, -290), ('L', 230, -130), ('L', 230, 0), ('Z',)), '#8a6a4a', lw=OUT); cel(c, P(('M', -270, -110), ('L', 0, -310), ('L', 270, -110), ('L', 230, -90), ('L', 0, -262), ('L', -230, -90), ('Z',)), '#e8f0f4', light=(6, -8), lw=8); flat(c, poly_path([(-40, 0), (-40, -120), (40, -120), (40, 0)]), '#3a2a24', lw=7)
+@pr
+def polarflag(c, t, o): line(c, [(0, 0), (0, -520)], lw=14); k = dict(norway=('#c83a44', '#2a3f7a'), britain=('#2a3f7a', '#c83a44')).get(o, ('#c83a44', '#ffffff')); cel(c, P(('M', 6, -514), ('Q', 140, -550 + 10 * math.sin(t * 3), 290, -510), ('L', 286, -320), ('Q', 140, -360, 6, -326), ('Z',)), k[0], light=(6, -6), lw=8); line(c, [(8, -420), (286, -416)], lw=44, c='#ffffff'); line(c, [(100, -520), (100, -338)], lw=44, c='#ffffff'); line(c, [(8, -420), (286, -416)], lw=20, c=k[1]); line(c, [(100, -520), (100, -338)], lw=20, c=k[1])
+@pr
+def dustwall(c, t, o):
+    for j, k in enumerate(('#6a5040', '#7e6048', '#947254')): [flat(c, ellipse_path(-1100 + i * 250 + j * 80 + 14 * math.sin(t + i), -330 + j * 150 + 40 * math.sin(i * 2.1 + j), 230, 200), k, lw=6) for i in range(10)]
+@pr
+def still(c, t, o): cel(c, P(('M', -210, 0), ('L', -210, -170), ('C', -210, -300, 10, -300, 10, -170), ('L', 10, 0), ('Z',)), '#c87a44', light=(14, -8), lw=OUT); curve(c, (-100, -270), (-90, -430), (120, -420), (170, -220), lw=34); curve(c, (-100, -270), (-90, -430), (120, -420), (170, -220), lw=18, c='#d8905a'); S.prop(c, 'barrel', 200, 0, .7, t)
+@pr
+def bones(c, t, o): [S.prop(c, 'bone', x, y, z, t) for x, y, z in ((-90, 0, 1.0), (60, -20, .9), (0, -60, .8))]
+@pr
+def letter(c, t, o): c.save(); c.rotate(-.06); cel(c, poly_path([(-190, -280), (190, -280), (190, 0), (-190, 0)]), '#f4e8c8', light=(8, -8), lw=OUT); [curve(c, (-150, -230 + i * 36), (-60, -240 + i * 36), (40, -220 + i * 36), (150 - (i % 3) * 50, -230 + i * 36), lw=6, c='#6a5244') for i in range(6)]; cel(c, ellipse_path(120, -30, 28, 28), '#c8323a', lw=6); c.restore()
+@pr
+def cans(c, t, o): [(box(c, x - 58, y - 130, 116, 130, '#b8b4b8'), flat(c, ellipse_path(x, y - 130, 58, 16), '#d8d4d8', lw=6), flat(c, poly_path([(x - 56, y - 96), (x + 56, y - 96), (x + 56, y - 34), (x - 56, y - 34)]), '#c8584a', lw=5)) for x, y in ((-130, 0), (0, 0), (130, 0), (-65, -132), (65, -132))]
+@pr
+def goat(c, t, o):
+    k = o or '#e8e0d4'; [box(c, x, -130, 34, 130, k, 7) for x in (-150, -90, 70, 120)]; cel(c, P(('M', -190, -190), ('C', -200, -330, 120, -330, 150, -250), ('C', 190, -140, 130, -110, 60, -110), ('L', -130, -110), ('C', -190, -110, -200, -150, -190, -190), ('Z',)), k, light=(14, -10), lw=OUT); cel(c, P(('M', 110, -250), ('L', 170, -400), ('C', 200, -440, 260, -420, 330, -350), ('C', 350, -320, 310, -296, 260, -300), ('L', 200, -200), ('Z',)), k, light=(8, -10), lw=OUT)
+    for d in (0, 26): curve(c, (196 + d, -412), (180 + d, -500), (120 + d, -520), (90 + d, -490), lw=22); curve(c, (196 + d, -412), (180 + d, -500), (120 + d, -520), (90 + d, -490), lw=10, c='#a89070')
+    flat(c, ellipse_path(252, -372, 12, 12), '#1c1518', ink=False); cel(c, P(('M', 286, -300), ('L', 300, -230), ('L', 262, -298), ('Z',)), '#c8bca8', lw=6); cel(c, P(('M', 176, -392), ('L', 100, -400), ('L', 160, -352), ('Z',)), k, lw=6)
+@pr
+def blast(c, t, o):
+    for r, k in ((420, '#c8442f'), (310, '#f0902c'), (190, '#ffd75e'), (90, '#fff6d0')): pts = [(math.cos(i * math.pi / 14) * r * (1 if i % 2 else .74), -300 + math.sin(i * math.pi / 14) * r * (1 if i % 2 else .74)) for i in range(28)]; flat(c, poly_path(pts), k, lw=8 if r == 420 else 0)
+@pr
+def walls(c, t, o):
+    for x in range(-1000, 1100, 420): box(c, x, -430, 150, 430, '#b89a7a'); [box(c, x - 8 + i * 58, -486, 44, 60, '#c4a888', 6) for i in range(3)]; box(c, x + 150, -300, 270, 300, '#c4a888'); [box(c, x + 160 + i * 66, -346, 42, 50, '#ccb294', 6) for i in range(4)]
+_old = S.prop
+def prop(ctx, kind, x, y, s=1.0, t=0.0, mood='day', opt=None):
+    if kind in L_: ctx.save(); ctx.translate(x, y); ctx.scale(s, s); L_[kind](ctx, t, opt); ctx.restore()
+    else: _old(ctx, kind, x, y, s, t, mood, opt)
+S.prop = prop
+@pr
+def lantern(c, t, o):
+    g = cairo.RadialGradient(0, -120, 10, 0, -120, 300); g.add_color_stop_rgba(0, 1, .85, .4, .8); g.add_color_stop_rgba(1, 1, .8, .4, 0); c.set_source(g); c.arc(0, -120, 300, 0, 7); c.fill(); curve(c, (-60, -210), (-60, -310), (60, -310), (60, -210), lw=9); box(c, -62, -200, 124, 170, '#ffe28a'); box(c, -80, -34, 160, 34, '#6a5a5a'); box(c, -74, -226, 148, 32, '#6a5a5a'); [line(c, [(x, -196), (x, -34)], lw=7) for x in (-24, 24)]

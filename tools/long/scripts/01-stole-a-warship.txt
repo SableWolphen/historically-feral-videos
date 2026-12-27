@@ -1,0 +1,281 @@
+TITLE: He Stole a Warship to Free His Family
+THUMB: HE STOLE A | WARSHIP | him shock | smalls determined | sky:dusk:sea / / ship .62 1150 1.2 steam
+LOOK: photo
+ACCENT: #ffce3a
+DARK: #131a30
+LITE: #8fa6cc
+DESC: In 1862, an enslaved man named Robert Smalls put on a captain's hat, took a Confederate ship, and sailed his whole family past five forts to freedom. And that was only the beginning of his story.
+TAGS: #history #robertsmalls #civilwar #truestory #blackhistory
+SOURCE: Wikipedia, "Robert Smalls" https://en.wikipedia.org/wiki/Robert_Smalls
+SOURCE: National Park Service, Reconstruction Era National Historical Park https://www.nps.gov/reer/
+CAST: smalls bear outfit=coat oc=#33415f hat=fieldhat hc=#d9bd7a
+CAST: rob bear outfit=tunic oc=#8a6a4a
+CAST: hannah bear outfit=dress oc=#8a4a5a lashes=yes hat=bonnet hc=#f0e6d2
+CAST: lydia bear fur=#8a6a50 outfit=apron oc=#5a6a7a lashes=yes hat=bandana hc=#b8503f
+CAST: kid bear fur=#a07a58 outfit=tunic oc=#6a8a6a
+CAST: relyea boar outfit=uniform oc=#6a6f7a hat=fieldhat hc=#d9bd7a acc=mustache
+CAST: officer bulldog outfit=uniform oc=#7a7f8a hat=cap hc=#6a6f7a
+CAST: guard hyena outfit=uniform oc=#7a7f8a hat=cap hc=#6a6f7a
+CAST: crew otter outfit=tunic oc=#5a5a6a hat=cap hc=#3a3a44
+CAST: crew2 badger outfit=tunic oc=#6a5a4a
+CAST: union wolf outfit=uniform oc=#2c4474 hat=cap hc=#22365c
+CAST: dupont walrus outfit=uniform oc=#22365c hat=captain hc=#22365c
+CAST: stanton owl outfit=suit oc=#2a2a34
+CAST: mckee goat outfit=coat oc=#6a5a4a
+CAST: congress bear outfit=suit oc=#26263a acc=mustache
+CAST: jane goat outfit=dress oc=#5a4a6a lashes=yes hat=bonnet hc=#e8e0d0
+SAY: Relyea=Rell-yay
+SAY: Planter=Planter
+SAY: Du Pont=Doo Pont
+
+[pic sky:night:sea | smalls determined | ship .78 1230 .8 steam | May 13, 1862]
+H: It's three in the morning, on May 13th, 1862. A warship is pulling away from the dock in Charleston, South Carolina.
+H: The man on deck is wearing the captain's hat. He's standing the way the captain stands. And he's about to steer right past some of the most dangerous guns in the whole country.
+M: Okay. So he's the captain.
+H(smug beat): He is not the captain.
+[big ENSLAVED | not the captain]
+H: His name is Robert Smalls. He's twenty-three years old. He's enslaved. And he is stealing this ship.
+M(shock): Wait, the whole ship?
+H: The whole ship. With the guns on it. And hidden down below are his wife, his kids, and the families of the crew.
+[pic sky:night:sea | hannah worried ; kid worried ; crew worried | | Hiding below deck]
+H: If one soldier, at one fort, looks a little too closely, every single person on board could die.
+M(worried): And he just... goes for it?
+H: He goes for it. And honestly, stealing a warship might not even be the most surprising thing he does. By the end of this story, he's going to walk back into the town where he was born, and buy the house that he was enslaved in.
+M(shock beat): I'm sorry. He buys the HOUSE?
+[two]
+H(happy): We'll get there. But first, you need to know how a man like that gets made.
+
+== Part one | The boy from Prince Street
+[map -80.6,32.6,7 | Beaufort*,-80.67,32.43 ; Charleston,-79.93,32.78 ; Savannah,-81.1,32.08 | | April 5, 1839]
+H: Robert Smalls was born on April 5th, 1839, in Beaufort, South Carolina. It's a pretty little town on the water, a bit south of Charleston.
+[pic sky:day:grass:trees | lydia sad ; rob neutral | house .82 1230 .9 | Behind 511 Prince Street]
+H: He was born in a small cabin, behind a big house at 511 Prince Street. The house belonged to a man named Henry McKee. And so, by law, did Robert. And so did his mother, Lydia.
+M: Remember that address.
+H(smug): Remember that address.
+[pic room:8a7a5a:floor:window,curtain | mckee neutral ; rob happy | | The McKee house]
+H: Now, Robert got treated better than a lot of the other enslaved kids. He worked inside the house. He got to play with the white children. And you'd think his mom would be happy about that.
+M: She wasn't?
+H: She was scared of it. She was worried he'd grow up without understanding how bad it really was. So she made sure he saw. The stories say she had him watch what happened to other enslaved people. The whippings. The auctions.
+M(sad beat): That's a horrible thing to have to teach your kid.
+H(sad): It is. But she knew what was coming, and he didn't.
+[pic sky:day:street:modern | rob neutral ; lydia worried | | Age 12]
+H: Then, when he was twelve, she asked McKee to send him to Charleston to work. It was a real city, with a real harbor. Robert would get a job there, and the money would go back to McKee.
+[big $1 | what he got to keep each week]
+H: Robert was allowed to keep one dollar a week.
+M(angry): Out of the money that HE earned.
+H: Out of the money he earned.
+[list Jobs in Charleston | Hotel worker | Lamplighter | Dock worker | Rigger and sailmaker | Wheelman]
+H: So he worked everywhere. First in a hotel. Then he lit the street lamps at night. Then he worked on the docks. He learned how to rig a ship and make a sail. And finally, he learned how to steer one.
+H: He got really, really good at it. He knew every sandbar, every current, and every channel in that harbor.
+M: What do you call that? A pilot?
+H: That's what he was. But the people in charge wouldn't call him that. They wouldn't give a Black man that title. So they called him a wheelman.
+M(smug): So he did the captain's job, with a worse name, and somebody else got paid.
+H: You're starting to see why he left.
+
+== Part two | The price of a family
+[pic room:7a5a5a:floor:window,curtain | rob happy ; hannah happy | | Christmas Eve, 1856]
+H: At the hotel, he met a woman named Hannah Jones. She was a maid there, and she was enslaved too. They got married on Christmas Eve, 1856. He was seventeen.
+H: Hannah already had two daughters. Then, in 1858, they had a baby girl named Elizabeth. And a few years later, a little boy, Robert Junior.
+M(happy): So now he's got a family.
+H: And this is where it gets scary. Because in that world, being married didn't protect you. Hannah's owner could sell her any day he wanted. He could sell the kids. And Robert couldn't do a thing about it.
+[big $800 | to buy his own family]
+H: So he went to Hannah's owner and asked, how much? How much would it cost to buy my wife and my daughter? And the answer was eight hundred dollars.
+M: And how much did he have?
+H(sad beat): A hundred.
+[two]
+M: At a dollar a week...
+H: It would have taken more than thirteen years. And that's if nobody raised the price. And if nobody got sold first.
+M(sad): So he can't buy them out.
+H(determined): No. He's going to have to find another way.
+
+== Part three | The Planter
+[map -79.9,32.72,.62 | Charleston*,-79.93,32.78 ; Fort Sumter,-79.875,32.752 | | April 1861]
+H: In April of 1861, the Civil War starts. And it starts right there. The first shots are fired at Fort Sumter, in Charleston Harbor. In Robert's harbor.
+M: The one he knows better than anybody.
+H: The Confederates take the fort. And right away, the Union Navy shows up and parks a line of ships outside, to block the harbor. You could see them from the city. Little dots on the water.
+[pic sky:day:sea | rob determined point | ship .72 1160 .4 steam ; ship .88 1150 .34 steam | A few miles away]
+H: And think about what those dots meant to Robert. A few miles of water. On one side, his kids could be sold tomorrow. On the other side, freedom.
+[pic sky:day:sea | relyea smug ; rob neutral | ship .5 1200 1.0 steam | The Planter]
+H: That fall, he got put to work on a Confederate ship called the Planter. It was a fast, shallow steamboat, built for carrying cotton. The army used it to move guns, and soldiers, and messages, and to lay mines in the water.
+M: Mines. So he knows where the mines are.
+H(smug): He helped put them there.
+H: There were three white officers on the ship. The captain was a man named Relyea. Everyone else on the crew was enslaved.
+[pic sky:day:sea | relyea neutral ; crew laugh ; smalls smug | | "You look just like the captain!"]
+H: And then one day, somebody made a joke. When the captain was off the ship, one of the crew put the captain's big straw hat on Robert's head. And everybody laughed. Because from far away? He looked just like him.
+M: Oh no.
+M(shock): Oh YES.
+H(smug): Robert told them to stop joking about it. And then he went home, and he started to plan.
+[two]
+M: That's the moment, isn't it? It's a joke to everybody else on the boat. And he's standing there in that hat going, hold on.
+H: Hold on, that could work.
+
+== Part four | The plan
+[list The plan | 1. Wait for the officers to leave | 2. Put on the hat | 3. Pick up the families | 4. Pass five forts | 5. Don't get shot by either side]
+H: So here's the plan. The officers were supposed to sleep on the ship. That was a rule. But sometimes they didn't feel like it, and they went home to their own beds.
+H: So the crew would wait for a night like that. They'd take the ship, pick up their families, and sail out past all the forts like it was a normal morning. And then they'd hand the ship to the Union Navy.
+M: And how many forts?
+H: Five.
+M(worried beat): Five.
+H: And the last big one is Fort Sumter. If it opens fire, that's the end.
+[pic room:4a4050:floor:window | hannah worried ; smalls worried | | "What if we get caught?"]
+H: So he told Hannah. And he was honest with her. He said that if they got caught, he'd be killed. And she and the kids would be punished, and probably split up and sold.
+[quote It is a risk, dear, but you and I, and our little ones must be free. I will go, for where you die, I will die. | Hannah Smalls]
+H: And this is what she said back to him. "It is a risk, dear, but you and I, and our little ones must be free. I will go, for where you die, I will die."
+M(sad beat): Wow.
+H(sad): Yeah.
+[two]
+M: You know, people always tell this as the story of one brave guy. But she's putting her kids on that boat.
+H: She's just as brave as he is. Maybe braver. He gets to steer. She has to sit in the dark, and listen.
+[pic sky:dusk:sea | crew determined ; crew2 worried ; smalls determined | | They told everyone but one man]
+H: He told the crew, too. Almost all of them. There was one man they didn't trust, so they left him out. And the others agreed on something awful. If it went wrong, they weren't going back. They would sink the ship with everyone on it.
+
+== Part five | Three in the morning
+[pic sky:dusk:sea | officer neutral ; smalls neutral | ship .5 1200 .9 steam ; chest .82 1330 .7 | May 12, 1862]
+H: On May 12th, the Planter spends the day moving weapons. By that evening, there are four big guns on board that were supposed to go to a Confederate fort. Plus two hundred pounds of ammunition.
+M: So it's not even just a ship anymore. It's a ship full of presents.
+[pic sky:night:street:modern | relyea happy wave ; officer happy | | The officers go home]
+H: And that night, the three officers go ashore. They're going home to sleep.
+H: Robert asks the captain one more thing. Could the families come and visit the crew on the ship for a little while? The captain says that's fine, as long as they're gone by curfew.
+M(shock): He asked PERMISSION?
+H(smug): He asked permission. So the families come aboard, and that's when a lot of them find out what's happening tonight. Some of the women were terrified. There was crying. And Robert and the crew had to calm everybody down.
+[pic sky:night:sea | hannah worried ; lydia worried ; kid worried | | Another ship, another dock]
+H: Then the crew pretends to walk the families home. But they hide them on a different steamboat, at another dock, and tell them to wait.
+[pic sky:night:sea | smalls determined | ship .75 1240 .8 steam | 3:00 a.m.]
+H: At around three in the morning, Robert puts on the captain's jacket. And the hat. They light the boilers, and raise the Confederate flag. And they back the ship away from the dock.
+M: And nobody stops them?
+H: There was a guard right there. He saw the ship leave. And he figured it was just the captain, getting an early start.
+[map -79.9,32.735,.42 | Charleston*,-79.93,32.782 ; Fort Johnson,-79.898,32.752 ; Fort Sumter,-79.875,32.752 | -79.925,32.778>-79.93,32.80>-79.91,32.765>-79.885,32.757>-79.862,32.745>-79.83,32.72 | Past the forts]
+H: They stop to get the families. Now everyone's aboard. And they head for the open water.
+H: At every fort, a ship had to give a secret signal, with its steam whistle. And Robert knew all of them. Because he'd been standing at that wheel every day, listening.
+M: They were giving the secret code in front of him.
+H: Every single day. They never even thought about it. In their heads, he was part of the boat.
+[two]
+M(smug): That's the thing that gets them, right? They just never pictured him doing it.
+H(smug): They never pictured it. And that was the best disguise he had. It was better than the hat.
+[pic sky:night:sea | smalls determined | ship .8 1250 .7 steam | He doesn't rush]
+H: Fort one. He pulls the whistle. They let him through. Fort two. Whistle. Fine. And the whole time, he can't go fast. If he looks like he's in a hurry, he's dead.
+[pic sky:dusk:sea:mountains | guard angry ; officer angry | fort .5 1200 .75 | Fort Sumter, 4:30 a.m.]
+H(hush): And at about four thirty in the morning, with the sky starting to get light, they come up on Fort Sumter.
+H: Some of the crew want him to swing out wide, and stay far away from it. He says no. The captain never does that. So they go right by. Close enough to be seen.
+[full sky:dusk:sea | smalls determined | ship .8 1250 .9 steam | He copies the way the captain stands]
+H: He pulls the hat down low. He leans on the window, with his arms folded, the way Relyea always did. And he gives the signal.
+H(hush beat): And there's nothing. No answer. They just wait.
+M(worried): No. No no no.
+H(beat): And then the fort signals back. All is well.
+M(happy): Oh, thank goodness.
+[pic sky:sunset:sea | crew laugh cheer ; hannah happy cheer ; smalls happy cheer | | Out of range]
+H: And the ship keeps going. Past the last gun. And only when it's too far away to hit does somebody in the fort realize that the Planter should be turning. And it isn't turning.
+
+== Part six | Please don't shoot
+[pic sky:day:sea | union angry ; dupont determined | ship .5 1200 .8 steam | The USS Onward]
+H: So they're free. Except there's one more problem. They're in a Confederate warship. And they're sailing straight at the Union Navy.
+M(shock): Oh no, I forgot about that part.
+H: A Union ship called the Onward sees them coming through the fog. The sailors turn the guns around. They're about to fire.
+[pic sky:day:sea | hannah determined cheer ; smalls worried | whiteflag .5 1290 1.05 | One white bed sheet]
+H: But Hannah had thought of this. She'd brought a white bed sheet from the hotel. They pull down the Confederate flag, and they pull up the sheet. And at the last second, somebody on the Onward sees it.
+M: So she saves the entire thing.
+H: With a bed sheet.
+[quote Good morning, sir! I've brought you some of the old United States guns, sir! | Robert Smalls]
+H(happy): The Union captain climbs aboard, and he can't figure out what he's looking at. And one of the men on the deck takes off his hat, and says, "Good morning, sir! I've brought you some of the old United States guns, sir!"
+M(laugh): He practiced that. There's no way he didn't practice that.
+H(laugh): I'd have practiced it for a month.
+[list What was on the Planter | Four big guns | 200 pounds of ammunition | The captain's code book | A map of the mines | Whole families]
+H: And look at what he gave them. Guns. Ammunition. The captain's secret code book. And a map that showed where the mines were. Plus everything he had in his own head, about where the soldiers were, and where they weren't.
+H: One thing he told them was that a place called Coles Island had been left empty. A week later, the Union walked in and took it, without a fight.
+[pic room:4a5a7a:floor:window | dupont happy ; smalls neutral | | Commodore Du Pont]
+H: The man in charge of the fleet, Commodore Du Pont, wrote home about him. He called him superior to anyone who'd come into the lines so far.
+M: What did he get for it?
+[big $1,500 | his reward]
+H: Congress gave the crew part of what the ship was worth. Robert's share was fifteen hundred dollars. It was a lot of money back then.
+M(happy): He was trying to save eight hundred.
+H(beat): And he'd just gotten his family for free.
+
+== Part seven | He goes back
+[two]
+M: Okay. So if that's me, I'm done. I'm moving to Boston. You will never see me near a boat again.
+H(smug): Yeah, he didn't do that.
+[pic room:5a4a3a:floor:shelf | stanton neutral ; smalls determined point | | Washington, August 1862]
+H: That August, he goes to Washington, with a minister named Mansfield French. And they ask for something huge. They want the army to let Black men fight.
+H: At this point, the Union is mostly saying no to that. But the Secretary of War, Edwin Stanton, signs an order. Up to five thousand Black men can join, in South Carolina.
+[big 5,000 | new soldiers]
+M: Three months ago he was enslaved. And now he's in Washington, helping to change the army.
+H: And then he goes back to the war. He becomes a pilot for the Navy. In April of 1863, he's steering an ironclad ship called the Keokuk, when the Union attacks Charleston.
+[pic sky:storm:sea +dark | smalls determined | ship .6 1240 .9 steam ; smoke .55 700 1.6 ; fire .8 1230 .8 | The Keokuk]
+H: And it's a disaster. The Keokuk gets hit ninety-six times.
+M(shock): Ninety-six?
+H: Ninety-six. It sinks the next morning. Robert gets out alive.
+[pic sky:day:sea | relyea shock ; smalls determined point | ship .5 1210 .8 steam ; smoke .8 760 1.2 | December 1, 1863]
+H: Then, that December, he's back on the Planter. The Union's using it now. They come under heavy fire, and the ship's captain panics. He wants to surrender. He goes and hides in the coal bunker.
+M(angry): He WHAT?
+H: And Robert knows what surrender means. The white officers would go to a prison camp. But he and the Black crew might just be killed. So he takes the wheel, and he drives the ship out of there himself.
+[pic sky:day:sea | smalls happy | ship .75 1240 .9 steam | Captain Smalls]
+H(happy): And after that, he was made captain of the Planter.
+M(happy beat): So he finally gets the hat for real.
+H: The records on his official rank are kind of messy, and people argued about it for years. But he ran that ship. Everybody called him Captain Smalls.
+[pic sky:day:street:modern | smalls angry ; officer neutral point | train .7 1260 .8 | Philadelphia, 1864]
+H: Then there's this. In 1864, he takes the Planter up to Philadelphia, to get repaired. And one day he gets on a streetcar, and sits down. And they tell him to give up his seat to a white passenger, and go stand outside on the platform.
+M(angry): A war hero.
+H: A war hero, in the North. So he got off and walked. And people were furious about it. It got brought up again and again, and in 1867, Pennsylvania passed a law that opened the streetcars to everyone.
+
+== Part eight | 511 Prince Street
+[pic sky:day:grass:trees | smalls happy ; hannah happy | house .8 1240 1.1 | 511 Prince Street]
+H: So the war ends. And Robert goes home to Beaufort. And remember that address?
+M: 511 Prince Street.
+H: The McKees hadn't paid their taxes during the war. So the government took the house, and sold it. And do you want to guess who bought it?
+M(shock): He bought the HOUSE.
+H(happy): He bought the house. The big one. The one he was born behind.
+[two]
+M: I need a minute.
+H: And his mom moved in with him. Lydia. The woman who lived in the little cabin in the back got to live in the front.
+[pic room:8a7a5a:floor:window,curtain | jane sad ; smalls neutral | | The knock at the door]
+H: And then there's one more story about that house. Jane McKee was the wife of the man who used to own him. She was old now, and she was sick. And the story goes that one day she came to the house, confused. She thought she still lived there.
+M: What did he do?
+H(sad beat): He let her in. She got to stay there, for the rest of her life.
+M(sad): I don't think I could have done that.
+H: I don't know if I could either. I don't think he owed her that. But it tells you who he was.
+[pic room:7a6a4a:floor:shelf | smalls neutral hold scroll ; kid happy | | Learning to read]
+H: There was one thing he'd never been allowed to do. In South Carolina, it was against the law to teach an enslaved person to write. So now he's a grown man, and a captain, and he hires a tutor. He studies for nine months. And then he buys a building, so Black kids in Beaufort could have a school.
+
+== Part nine | Mister Smalls goes to Washington
+[pic room:6a5a4a:floor:columns | congress determined point ; stanton neutral ; mckee angry | | 1868]
+H: And then he goes into politics. In 1868, he helps write a new constitution for South Carolina. And the thing he pushes for is free public school. For every child. And they have to go.
+M: Because he never got to.
+H: Because he never got to.
+[list Robert Smalls, after the war | State representative | State senator | Major general, state militia | United States congressman]
+H: He gets elected to the state house. Then the state senate. And in 1874, he gets elected to the United States Congress. Twelve years after he stole that ship.
+M(happy): Congressman Smalls.
+[pic room:6a5a4a:floor:columns | mckee angry ; officer angry ; congress determined | | They wanted him gone]
+H: But it was dangerous. After the war, there was a period called Reconstruction, when Black men in the South could vote, and hold office. And a lot of white Southerners wanted to end it. With laws, and with violence.
+H: In 1877, they charged him with taking a bribe. He was convicted. And then he was pardoned, as part of a deal, where the state dropped his case and the federal government dropped cases against some Democrats accused of cheating in an election.
+M: So was he guilty?
+H: He always said no. And a lot of historians think the case was about getting rid of him. But that's what the record says, so I want to be straight with you about it.
+H: He ran again, and he won again. He served in Congress, on and off, until 1887.
+[pic room:5a4a4a:floor:columns | congress determined ; mckee smug | | The 1895 convention]
+H: Then, in 1895, South Carolina calls another convention. And this time, the whole point is to take the vote away from Black people. There are a hundred and sixty delegates. Only six of them are Black. And one of them is Robert Smalls.
+[quote My race needs no special defense, for the past history of them in this country proves them to be the equal of any people anywhere. All they need is an equal chance in the battle of life. | Robert Smalls, 1895]
+H: He's fifty-six years old. He knows he's going to lose. And he stands up anyway, and he says this. "My race needs no special defense, for the past history of them in this country proves them to be the equal of any people anywhere. All they need is an equal chance in the battle of life."
+M(beat): And did it work?
+H(sad): No. They passed it anyway. It took seventy years to fix it.
+
+== Part ten | The last time he stood up
+[pic sky:night:street:modern | congress angry point ; officer worried | lantern .5 1300 1.0 | Beaufort, 1913]
+H: And there's one more. It's 1913. He's in his seventies. He's got diabetes, and he's not doing well. And a mob is coming to lynch two Black men who are in the Beaufort jail.
+H: So Robert Smalls puts out a warning. If anybody kills those men, he says, this town is going to burn.
+M(shock): In his SEVENTIES?
+H: He spread the word that Black people were all over town, ready to start fires. And the mayor and the sheriff believed him. They put out guards, and they stopped the mob.
+[pic sky:sunset:grass:trees | | house .5 1240 1.3 | February 23, 1915]
+H: He died on February 23rd, 1915. He was seventy-five. And he died at home. In the house at 511 Prince Street.
+M(sad beat): The same house.
+H: The same house.
+[two]
+M: Why have I never heard of this guy? This is a movie. This is like, three movies.
+H: I think about that a lot. For a long time, the people who wrote the history books down there didn't want him in them. He didn't fit the story they were telling.
+[pic sky:day:sea | union happy ; smalls happy | ship .5 1230 1.2 steam | USS Robert Smalls]
+H: But he's coming back. In 2023, the Navy took a warship that had been named after a Confederate victory. And they gave it a new name. The USS Robert Smalls.
+M(happy): So he took ANOTHER ship from them.
+H(laugh beat): He took another ship from them.
+[two]
+H: So here's what sticks with me. Nobody gave him a chance. There wasn't a good moment to do it, and he didn't have a safe way out. All he had was a hat, and a harbor he knew by heart, and people he loved too much to leave behind.
+M: And they were standing right next to him the entire time, and never saw it coming.
+H: So tell us. If you were on that boat, passing that last fort, what would you have been thinking? Put it in the comments.
+M(happy wave): And if you like finding out about people you should've heard about years ago, subscribe. We've got a lot more of them.

@@ -1,0 +1,229 @@
+TITLE: The Real Count of Monte Cristo
+THUMB: THE REAL COUNT OF | MONTE CRISTO | her smug | dumas determined | sky:night:sea / / fort .6 1220 .9
+LOOK: engraving
+ACCENT: #ffc14a
+DARK: #2a1420
+LITE: #c08a9a
+MUSIC: sneaky ticking haunted sneaky haunted
+DESC: He was sold by his own father. He became one of the most powerful generals in France. Then he argued with Napoleon, and vanished into a dungeon. His son turned it into one of the most famous books ever written.
+TAGS: #history #dumas #montecristo #napoleon #blackhistory
+SOURCE: Wikipedia, "Thomas-Alexandre Dumas" https://en.wikipedia.org/wiki/Thomas-Alexandre_Dumas
+SOURCE: Harvard Magazine, "Vita: Alexandre Dumas" by Tom Reiss https://www.harvardmagazine.com/2012/11/vita-alexandre-dumas
+SOURCE: NPR, excerpt from "The Black Count" https://www.npr.org/2012/09/11/160967962/excerpt-the-black-count
+CAST: dumas panther outfit=military oc=#2a3f7a hat=bicorne hc=#1c1c2c
+CAST: young panther outfit=tunic oc=#c8a672
+CAST: noble panther outfit=coat oc=#8a2f5a hat=tricorn hc=#3a2a3a
+CAST: private panther outfit=uniform oc=#3a6a4a hat=helmet hc=#c8a040
+CAST: old panther outfit=coat oc=#4a4a5a
+CAST: father poodle outfit=coat oc=#5a4a7a hat=wig hc=#f0ece4
+CAST: marie cat outfit=dress oc=#5a8a7a lashes=yes hat=bonnet hc=#f0e8dc
+CAST: inn bulldog outfit=apron oc=#f0ece4
+CAST: nap terrier outfit=military oc=#3a4a3a hat=bicorne hc=#1c1c24
+CAST: austrian boar outfit=military oc=#e8e4dc hat=shako hc=#2a2a34
+CAST: austrian2 badger outfit=military oc=#e8e4dc hat=shako hc=#2a2a34
+CAST: soldier hare outfit=military oc=#2a3f7a hat=bicorne hc=#1c1c2c
+CAST: soldier2 otter outfit=military oc=#2a3f7a hat=shako hc=#1c1c2c
+CAST: jailer hyena outfit=coat oc=#4a3a34 hat=tricorn hc=#2a2420
+CAST: doctor crane outfit=coat oc=#2a2a34 hat=tricorn hc=#1c1c24
+CAST: writer lion outfit=suit oc=#5a3a4a
+CAST: reiss dog outfit=jacket oc=#5a6a7a glasses=yes
+SAY: Dumas=Doo-mah
+SAY: Thomas-Alexandre=Toe-mah Ah-lex-ahn-druh
+SAY: Alexandre=Ah-lex-ahn-druh
+SAY: Cristo=Kriss-toe
+SAY: Saint-Domingue=Sann Doh-mang
+SAY: Cessette=Seh-set
+SAY: Labouret=Lah-boo-ray
+SAY: Cotterets=Koh-tuh-ray
+SAY: Villers=Vee-lair
+SAY: Dantes=Dan-tess
+SAY: Taranto=Tah-rahn-toe
+SAY: Cenis=Seh-nee
+SAY: Reiss=Rice
+SAY: D'Artagnan=Dar-tan-yan
+
+[pic room:3a3040:floor | dumas angry ; jailer smug | bars .5 1290 1.0 ; lantern .8 1320 .6 | Italy, 1799]
+H: There's a man in a dungeon, in the south of Italy. He's been in there for months. Nobody's told him what he did wrong. Nobody's told his family where he is. And every time that he eats, he gets sicker. And he's starting to think it's the food.
+M(worried): Somebody's poisoning him?
+H: And he's six feet tall, he's one of the strongest men in Europe. He used to have fifty thousand soldiers. The Austrians were so scared of him that they called him the Black Devil. And now he's trying to remember every single meal, so that someday he can write it all down.
+[pic room:5a4634:floor:shelf | writer happy ; old sad | paper .5 760 1.6 | Forty years later]
+H: And about forty years later, his son's going to write a book, about a man who's locked up in a dungeon for something he didn't do. And it's going to be one of the most famous books in the world.
+M(shock): The Count of Monte Cristo!
+[big TRUE STORY | mostly]
+H: The Count of Monte Cristo. It's by Alexandre Dumas. He wrote The Three Musketeers, too. And everybody knows the son. But almost nobody knows that the best story in that family was his dad's.
+[two]
+M: So what did he do, to get thrown in a dungeon?
+H(smug): He got on a very bad boat. But before that, he told Napoleon exactly what he thought of him.
+
+== Part one | Sold
+[map -40,32,70 | Saint-Domingue*,-74.1,18.6 ; Normandy,0.2,49.5 | -74.1,18.6>-60,28>-35,40>-10,47>0.2,49.5 | From the sugar islands to France]
+H: So it's 1762. We're in a place called Saint-Domingue. It's Haiti today. And back then, it's the richest colony in the world, because of sugar. And it's one of the worst places on Earth, because of who's got to grow it.
+[pic sky:day:jungle | father neutral ; young happy | hut .5 1230 .6 | 1762]
+H: And there's a French nobleman hiding out there. He's got a title, he's got a fake name, and he's run away from his family's money problems. And he has a son with a woman named Marie-Cessette Dumas. She's enslaved. And so by law, so is her little boy.
+M(sad): His own son.
+H: His own son. And he's named Thomas-Alexandre.
+[pic sky:day:sea:hills | father worried ; young sad | ship .5 1200 .7 #f0e6d4 ; coins .82 1330 .7 | Port-au-Prince, 1776]
+H: So when the boy's about fourteen, the dad decides to go home to France, and be a marquis again. But he's broke. He can't afford the ticket.
+M(worried): No. Don't say it.
+H(sad): So he sold him. He sold his kid, to pay for the boat.
+M(angry beat): What is WRONG with him?
+H: He sold him with a deal that he could buy him back later. And he really did. He got to France, and he got his hands on the family money, and he sent for him. And the boy gets off a ship in France, all alone. And on the list, his name is written down as "slave Alexandre."
+[pic sky:day:street:euro | noble smug ; father happy | | Paris]
+H: And here's the wild part. The minute that he steps into France, everything flips over. There's this old idea there that nobody could be a slave on French soil. So now he's free. And he's a nobleman's son. So he's got velvet coats, and he's got a sword teacher.
+M: So he goes from being sold on a dock, to... fencing lessons?
+H: In about a year. He's sixteen, and he lives near a palace. He learns to ride, and he learns to dance. And he turned out to be ridiculously good with a sword.
+[pic room:6a3a4a:floor:curtain | noble worried ; soldier smug point ; marie worried | | At the theater, 1784]
+H: But he never got to forget it. One night he was at the theater, with a lady. And an officer comes up, and pretends to think he's her servant. And he and his friends hold him down, and they try to make him kneel, and beg.
+M(angry): In front of everyone?
+H: In front of the whole theater. The police got called, and it all got written down. And nobody was punished for it.
+[two]
+M: So he's got all of the money, and he's still not one of them.
+H: He's got a foot in each world. And I think that he decided, right around then, that he was going to go and find a third one.
+
+== Part two | Private Dumas
+[pic room:6a5a4a:floor:window | father angry point ; noble angry | | 1786]
+H: So in 1786, his dad marries the housekeeper, and cuts off his allowance. And they have a huge fight. And he says, fine. I'll join the army.
+H: And his father says, great, you'll be an officer, because you're the son of a marquis. And he says, no. I'm going in as a private. At the very bottom.
+M: Why?
+H: His father said that he wouldn't have their family name dragged around at the bottom of the army. So he says, then I won't use it.
+[big DUMAS | his mother's name]
+H: And he signs up with his mother's name. Dumas. Alex Dumas. And he never used the other one again.
+M(happy beat): Oh, I love that. The name everyone in the world knows now... it's hers.
+H(happy): It's hers. A woman that no one ever even drew a picture of. And her name's on every library shelf on Earth.
+[pic room:7a6a5a:floor | private determined ; soldier shock ; soldier2 shock | | The strongest man in the army]
+H: So the other soldiers find out pretty fast that he isn't normal. He was over six feet tall, and that was huge back then. And there are stories about him. He could stick his fingers in the ends of four muskets, and hold them all straight out.
+M: No he couldn't.
+H: And they said that he'd sit on a horse, and grab a beam in the ceiling, and pull himself up. With the horse.
+M(laugh): He lifted the HORSE? With his LEGS?
+H(laugh): That's the story! His son told that one, so, you know, maybe take a little bit off the top. But everyone agreed he was incredibly strong. And he once fought three duels in the same day. He won all of them.
+M: Wait. Three duels in one day. Isn't that how The Three Musketeers starts?
+H(smug): That's exactly how The Three Musketeers starts. D'Artagnan's been in Paris for about five minutes, and he's got three duels lined up before lunch. His son was putting him in books right from the beginning.
+[pic sky:day:street:euro | private happy ; marie happy ; inn neutral | | Villers-Cotterets, 1789]
+H: And then in the summer of 1789, the Revolution starts. And there's panic everywhere. And his unit gets sent to this quiet little town, to protect it. And he stays at an inn. And the innkeeper's got a daughter named Marie-Louise.
+M(happy): Ooh.
+H: She wrote to a friend about him. She was completely gone. They got engaged. And her dad said yes, but he had one rule. He said, you've got to make sergeant first.
+M(laugh): Like, prove that you're serious.
+H(smug): So he left to go make sergeant.
+
+== Part three | Private to general
+[pic sky:day:grass | dumas determined ; soldier happy ; soldier2 happy | cannon .5 1320 .8 | The Revolution]
+H: Now, the Revolution had thrown out all the old rules. You didn't have to be a nobleman to be an officer. You just had to be good. And for a few years, in France, it also didn't matter what color you were. They'd written it into law. That had never happened before, anywhere in Europe.
+H: And he was very, very good.
+[list Alex Dumas, moving up | 1786: private | 1792: corporal | 1792: lieutenant colonel | 1793: general | 1793: commander of an army]
+H: He captured a dozen enemy soldiers on his own. He was a corporal then. And there were free Black men who'd started their own legion, and they made him an officer. And then he's a general. And then he's in charge of an entire army. He goes from private to general in about seven years.
+M(shock): Seven years?
+H: He was thirty-one years old. And he came home, and he married the innkeeper's daughter.
+M(laugh): "Hey, so, I did a little better than sergeant."
+[map 7,45.2,9 | Mont Cenis*,6.9,45.26 ; Turin,7.68,45.07 ; Lyon,4.83,45.76 | 4.83,45.76>5.9,45.5>6.9,45.26 | The Alps, 1794]
+H: So they gave him the Army of the Alps. It was fifty-three thousand men. And they told him to go and take the mountains. And the enemy's dug in at the top, in forts. And it's early spring, but up there it's all still ice and deep snow.
+M: So what did he do?
+[pic sky:night:snow:mountains +snow | dumas determined point ; soldier worried ; soldier2 worried | | Mont Cenis, at night]
+H: He asked the people who lived there. He hired local hunters, who chased mountain goats on those cliffs. And he had them teach his men. He ordered iron spikes for their boots. He got them all white coats, so they'd blend in.
+M(happy): He ASKED! I'm so happy when they ask.
+H: And they went straight up an ice cliff, in the dark. And there's a fence at the top, and they can't get over it. So he starts picking up his soldiers, by the seat of their pants, and throwing them over.
+M(laugh): He's just TOSSING guys!
+H(laugh): One at a time! And they took it. They took seventeen hundred prisoners, and about forty big guns. And hardly anybody was hurt.
+
+== Part four | Mister Humanity
+[pic sky:dusk:street:euro | dumas angry ; soldier angry ; marie worried | fire .8 1300 .6 | The Terror]
+H: And meanwhile, back in Paris, the Revolution's gone bad. They're cutting off heads all day long. And generals are getting it too. If you lost a battle, you were a traitor. And if you won too much, you were a threat.
+H: And one day, he rides into a village. And there's a guillotine set up. And they're about to execute four men, because they'd tried to hide the church bell, so it wouldn't get melted down.
+M: They were going to kill them over a bell?
+[pic sky:day:snow | dumas angry point ; inn shock | fire .5 1310 1.0 ; tree .85 1230 .7 | "It'll make good firewood"]
+H: So he let the men go. And it was freezing cold out, so he had the guillotine chopped up for firewood.
+M(cheer happy): YES. Put that in a movie.
+H: And he did that kind of thing a lot. They sent him to another part of France, where the army was burning down villages. And he looked around, and he wrote back that the problem was the army. He said that he wasn't going to run it like that.
+M: To the guys with the guillotine. He wrote that to THEM.
+H: So a bunch of the people in charge started to call him "Mister Humanity." And they meant it as an insult.
+M: That's the best insult I've ever heard.
+H(sad): He got a letter, calling him to Paris to explain himself. And everyone knew what that meant. So he took his time getting there. And right before it was his turn, the government fell. He'd missed the guillotine by about a week or two.
+[pic sky:day:snow:mountains | dumas determined fist ; austrian shock ; austrian2 worried | | The bridge at Clausen, 1797]
+H: So he goes on to Italy. And there's this one fight, on a little bridge. His own men had fallen behind. And he's all by himself, on that bridge, with a sword. And there's a whole squadron of Austrian cavalry coming at him. And he just holds it.
+M: By himself?
+H: By himself! He was cut three times. His coat had seven bullet holes in it. And the Austrians went home, and they told stories about it. That's when they started calling him the Black Devil.
+[quote The Horatius Cocles of the Tyrol | what the French called him, after a Roman hero who held a bridge alone]
+H: And there's somebody else in Italy right then, who's hearing all of these stories. He's twenty-seven, and he's going places. And he doesn't like sharing.
+M(worried): Napoleon.
+H(beat): Napoleon.
+
+== Part five | Never argue with Napoleon
+[pic sky:day:sand | nap smug ; dumas neutral | pyramid .5 1200 .6 | Egypt, 1798]
+H: So in 1798, Napoleon takes this enormous fleet, and he invades Egypt. And he puts Dumas in charge of the cavalry.
+H: And so they land. And the people there see this short, tired guy, in the middle of a crowd. And they see this giant man on a horse, with a sword. And the doctor who was with them wrote down that they all thought Dumas was the boss.
+M(laugh): Oh, Napoleon must've LOVED that.
+[pic sky:day:sand | dumas angry ; soldier tired ; soldier2 tired | sun .8 300 .7 ; tent .5 1290 .7 | No water]
+H: And it was a disaster. They hadn't packed enough water. Men were dying in the desert. And Dumas has some of the other generals over one night, to share some watermelons. And they all start complaining. Why are we here? What does this have to do with freedom? Is this for France, or is it for him?
+M: And somebody told on them.
+[pic sky:night:sand | nap angry point ; dumas angry | tent .5 1290 .9 ; lantern .8 1320 .7 | "I can have you shot"]
+H: Somebody told on them. And Napoleon was furious. And he says to someone, that he'd have him shot, six feet tall or not.
+M(worried): And did he take it back? Did he say sorry?
+H: He said that he'd fight for France, anywhere. But not for one man. And he asked to go home.
+[quote I can easily replace him with a brigadier. | Napoleon, on General Dumas]
+H: And Napoleon said, fine. I can easily replace him.
+H(hush): And he never forgot it.
+
+== Part six | The dungeon
+[full sky:storm:sea +rain | | wreck .5 1320 1.2 | The Belle Maltaise, March 1799]
+H: So Dumas finds a ship to take him home. It's called the Belle Maltaise. And it's junk. It leaks. They run into storm after storm. And they're throwing everything overboard to stay up. They throw away the cannons. They throw away the coffee. He had some horses with him, and those went, too.
+[map 16,41.5,13 | Taranto*,17.24,40.47 ; Naples,14.25,40.85 ; Rome,12.5,41.9 | 24,35>21,37>18.5,39.5>17.24,40.47 | The wrong harbor]
+H: And they've got to land somewhere, or they'll drown. And so they get to Taranto, at the bottom of Italy. And he figures it's fine. They're friends of ours. There'd been a revolution there, too.
+M: Uh oh.
+H: And it had just been crushed. By an army of peasants, and priests, and gangsters, that all worked for the King. And France was the enemy now. He walked right in, and asked for help.
+[pic room:3a3040:floor | jailer smug ; dumas shock | bars .5 1290 1.0 | "Prisoner of war"]
+H: They took his money, and they took his sword. And they locked him in a fortress by the sea. And nobody ever charged him with anything. He was just in there.
+M: For how long?
+[big 2 YEARS | in a stone room]
+H: For two years.
+[pic room:3a3040:floor | doctor neutral ; dumas worried | bottle .5 1330 .7 | The prison doctor]
+H: And then he started to get sick. It was right after lunch one day. He got these terrible stomach pains. And so they sent a doctor. And he'd feel a bit better, and then the doctor would come, and give him medicine. And he'd get worse.
+M(angry): It was the doctor!
+H: He thought so. He went blind in one eye, and deaf in one ear. Half of his face stopped moving. And his friends outside were tying things to the end of a string, for him to pull up through the window. They got him chocolate. And they got him a medical book. And he turned to the page about poison. And they'd put a mark on it.
+M(shock beat): Oh, that's chilling.
+H: Now, we can't prove it. He might've just been very ill, in a horrible place, with a horrible doctor. But he wrote down all of it afterwards. And that report's still around. And you can see his son's whole book in it.
+[pic room:6a5a4a:floor:window | marie angry point ; soldier worried | letter .5 1330 .9 | Marie-Louise doesn't stop]
+H: And at home, his wife's writing to everyone. Every minister, every general, every office. She's asking, where is he? What are you doing about it? And they're all very sorry. And nobody does a thing.
+M: And who's in charge of France by now?
+H(sad): Napoleon.
+M(sad beat): Oh.
+
+== Part seven | Home
+[pic sky:day:street:euro | old tired ; marie happy | | June 1801]
+H: They finally let him out in the spring of 1801. He's limping, and he's half blind. He'd gone in as the strongest man in France. He was thirty-nine. And he writes to his wife from the road, and he says to have some hope for him.
+H: And he gets home. And France isn't the one that he left.
+[list What Napoleon took back | Freedom in the colonies | Black officers in the army | The right to live near Paris | The Dumas family's pension]
+H: Napoleon had brought back slavery in the colonies. He'd thrown Black soldiers out of the army. He said they couldn't live in Paris, or even near it. So the man who'd been a commander-in-chief had to get special permission just to stay in his own house.
+M(angry): After everything he did for them.
+H: And he was supposed to get paid for those two years in prison. It was real money. And he wrote to Napoleon, over and over. He was polite. He was a father now, and he needed it. And he never got an answer.
+[pic room:6a5a4a:floor:fireplace | old happy ; marie happy | | July 24, 1802]
+H(happy): But they had a baby. A little boy, in 1802. And he was huge. Marie-Louise was scared about it. And he wrote to a friend, and he bragged that the baby was so strong that, when he peed, it went over his own head.
+M(laugh): He WROTE that? In a LETTER?
+H(laugh): In a letter! To a general! He was so proud.
+[pic sky:day:grass | old tired ; marie sad | tree .85 1230 .8 | February 1806]
+H(sad): And the boy adored him. But he was sick, and it was his stomach, and it was cancer. And in February of 1806, he died. He was forty-three. And his son was three and a half.
+H(sad hush): And that night, they'd sent the boy to stay at his cousin's house. And they told him that God had taken his father. And he got up, and he got a gun off the wall, and he started up the stairs. And his mom asks where he's going. And he says, I'm going to heaven. I'm going to fight God, for taking Daddy.
+M(sad beat): I'm not okay.
+H(sad): Me neither. He told that story his entire life.
+
+== Part eight | The son's revenge
+[pic room:5a4634:floor:shelf | writer determined ; writer happy | paper .5 760 1.6 | Alexandre Dumas, writer]
+H: So they were really poor. The widow never got a cent. And the boy grew up, and he moved to Paris, and he started writing plays. And then he wrote a story, in the newspapers, a piece at a time. And there's a young sailor in it, named Edmond Dantes. And he's got a girl, and he's about to be a captain. And some jealous men have him locked up, in a dungeon by the sea. And he doesn't know why.
+M: Because he brought a letter from Napoleon.
+H(smug): Because of Napoleon. And in the book, he gets out.
+[pic sky:night:sea | writer smug ; dumas smug | chest .5 1330 1.0 | The Count comes back]
+H(determined): And he's rich. And he's brilliant. And he comes back, and he finds all of the men who did it to him. And one at a time, he takes everything from them.
+M(happy beat): He gave his dad the ending.
+H(happy): He gave his dad the ending he should've had. And the name's from that same place, too. There was a little spot on the coast of Saint-Domingue, where his father's uncle used to ship his sugar. It was called Monte Cristo.
+[pic sky:day:street:euro | writer happy ; soldier neutral | statue .5 1260 1.0 | Paris, 1913]
+H: And they did finally put up a statue of the general, in Paris, in 1913. And then the Nazis came. And in the winter of 1941, they pulled it down, and they melted it.
+M(angry): Of course they did.
+H: And for a really long time, there wasn't another one. And he was mostly forgotten.
+[pic room:7a6a5a:floor:shelf | reiss determined ; reiss happy | chest .5 1330 1.0 | The safe in the museum]
+H: And then a writer named Tom Reiss went looking for him. He went to that little town, with the inn. And there was a museum, and it had a safe. And the lady who knew the combination had just died.
+M(laugh): No way.
+H: So he talked to the deputy mayor. And he bought him some wine. And they got a locksmith to blow the safe open. And it was full of the general's letters.
+[two]
+M(shock): They blew up a SAFE?
+H(smug): For a library book. And that turned into his book, The Black Count, and it won the Pulitzer Prize.
+M: So the family story's got one last treasure in it.
+H: And that's how we know all of this. So here's what I want to know. Who else has the best story in the family, and nobody ever talks about it? Is it your grandpa? Is it your great aunt? Tell us about them, in the comments.
+M(wave happy): And subscribe, for more history they left out. See you next time!

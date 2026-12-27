@@ -1,0 +1,240 @@
+TITLE: The Fake Doctor Who Got Rich Off Goats
+THUMB: THE FAKE | GOAT DOCTOR | him shock | brink smug | sky:day:grass / / goat .62 1330 1.0
+LOOK: photo
+ACCENT: #ffd23a
+DARK: #2a1a1c
+LITE: #c8a08a
+MUSIC: sneaky ticking sneaky haunted sneaky
+DESC: John Brinkley bought a medical degree for $100, told America that goat parts could make them young again, and became one of the richest men in the country. He built a radio station so loud you could hear it in Canada. Then one editor went after him.
+TAGS: #history #conman #goatglanddoctor #radio #truestory
+SOURCE: Wikipedia, "John R. Brinkley" https://en.wikipedia.org/wiki/John_R._Brinkley
+SOURCE: Kansas Historical Society https://www.kansashistory.gov/kansapedia/john-r-brinkley/11988
+SOURCE: HistoryNet, "The Goat-Gland Miracle Man" https://www.historynet.com/john-r-brinkley-the-goat-gland-miracle-man.htm
+CAST: brink fox outfit=suit oc=#e8dcc0 acc=beard glasses=yes hat=boater hc=#f0e6d0
+CAST: brinky fox outfit=suit oc=#4a4a5a hat=cap hc=#3a3a44
+CAST: farmer basset outfit=tunic oc=#5a7a9a hat=fieldhat hc=#c8a860
+CAST: farmer2 boar outfit=tunic oc=#8a5a4a hat=fieldhat hc=#a88850
+CAST: wife rabbit outfit=dress oc=#c86a7a lashes=yes hat=bonnet hc=#e8dcd0
+CAST: minnie cat outfit=dress oc=#7a4a9a lashes=yes
+CAST: fish owl outfit=suit oc=#2a3a5a glasses=yes
+CAST: judge walrus outfit=robe oc=#1c1c24 hat=wig hc=#f0ece4
+CAST: lawyer greyhound outfit=suit oc=#5a5a6a
+CAST: crook weasel outfit=suit oc=#6a4a3a acc=mustache hat=tophat hc=#2a2a30
+CAST: gov badger outfit=suit oc=#3a4a3a
+CAST: singer deer outfit=dress oc=#c89a4a lashes=yes hat=bandana hc=#c8323a
+CAST: officer bulldog outfit=uniform oc=#22365c hat=police hc=#22365c
+SAY: KFKB=K F K B
+SAY: XER=X E R
+SAY: XERA=X E R A
+SAY: Del=Dell
+SAY: Milford=Mill-ferd
+SAY: Acuna=Uh-koon-yuh
+
+[pic sky:day:grass | brink smug ; farmer happy | goat .5 1330 .9 | Milford, Kansas, 1917]
+H: So a farmer walks into a doctor's office in Kansas. And he says, doc, I'm tired. I've got no pep. I'm a flat tire. And the doctor looks out of the window, and there's a goat.
+M(worried): Why is there a goat?
+H(smug): And he says, well, you wouldn't have a problem if you had a pair of goat glands in you.
+M(shock): No. No no no.
+H: And the farmer says, so put them in.
+[big $750 | for a piece of a goat]
+H: And that joke turned into one of the biggest medical scams in the history of America. This guy did it to thousands of people. He charged them more than the price of a new car. And he wasn't even a real doctor.
+M: How rich did he get?
+[pic sky:day:street:modern | brink smug ; minnie happy | car .3 1330 .8 ; car .72 1330 .8 | A dozen Cadillacs]
+H: He had a mansion, and a yacht, and a dozen Cadillacs. He had his own radio station, and it was the loudest one on Earth. He almost became the governor of Kansas. Twice.
+M: And did it work? The goat thing?
+H(laugh): Did the GOAT thing WORK?
+M: I'm just asking!
+[two]
+H: No. It did not work. But the way that he got away with it is honestly kind of brilliant. And the way he got caught is even better. Because in the end, nobody took him down but himself.
+
+== Part one | A hundred-dollar doctor
+[pic sky:day:mountains | brinky happy ; farmer neutral | cabin .5 1230 .8 | Beta, North Carolina]
+H: John Romulus Brinkley was born in 1885, way up in the mountains of North Carolina. His parents both died when he was a kid. He grew up really poor, with his aunt. And he wanted to be a doctor. He wanted it so much.
+M: Okay, I'm kind of rooting for him.
+H: Give it a minute.
+[pic sky:day:grass | brinky happy point ; crook smug | bottle .5 1330 .9 tonic ; wagon .82 1230 .6 | The medicine show]
+H: When he was about twenty, he joined a traveling medicine show. So there's a wagon, and some singing, and then somebody comes out and sells you a bottle of colored water that cures everything. And that was his first real school.
+H: And then he tried an actual medical school, in Chicago. It wasn't a great one. And he ran out of money, and he left without finishing.
+[pic room:6a5a4a:floor:shelf | crook smug ; brinky happy | cash .5 1330 .8 ; paper .82 1180 1.0 | A diploma for $100]
+H: So he found a place in Kansas City that would sell him a diploma. It cost a hundred dollars.
+M: A hundred dollars! And that's legal?
+H: It was a "diploma mill." And a bunch of states just accepted it. So there he is. Doctor Brinkley.
+[list Doctor Brinkley's early work | Shots of colored water: $25 | Bad checks | Left town owing 30 shops | Married two people at once]
+H: And before that, he'd run a shop in South Carolina, giving men shots to make them feel young again. They were twenty-five dollars each. It was colored water. And then he and his partner snuck out of town, owing money to about thirty stores.
+M: And "married two people at once"?
+H: He hadn't really finished getting divorced from the first one.
+M(smug): Okay. I'm not rooting for him anymore.
+
+== Part two | The goats of Milford
+[pic sky:day:street:modern | brink happy ; minnie happy ; farmer neutral | house .5 1190 .7 | A town of 200 people]
+H: So in 1917, he and his wife Minnie land in this tiny town. It's called Milford, Kansas. There were about two hundred people, and no paved roads. They'd put an ad in the paper, for a doctor.
+H: And here's the part that makes this tricky. He was good at it. The next year, the big flu came through, the one that killed millions of people. And he drove all over that county, day and night, and took care of everybody. And people never forgot it.
+M: So they really trusted him.
+H: They loved him. And that's what makes the next part work.
+[pic room:c8c8b8:floor | brink smug ; farmer worried | goat .5 1330 .8 | The first patient]
+H: So the farmer comes in, and there's the joke about the goat. And Brinkley does it. He takes a little piece of a goat, from, uh, the part that makes it a boy goat...
+M(worried): Oh. OH. Those glands.
+H(laugh): Those glands. And he sews it into the farmer. Same place.
+M(shock): I have to go lie down.
+[pic room:c8c8b8:floor | farmer happy cheer ; wife happy ; brink smug | goat .5 1330 .6 | "I feel great!"]
+H: And a couple of weeks later, the farmer comes back. And he feels amazing.
+M: How?!
+H: Because he believed it. That's called the placebo effect. If you're sure you've been fixed, you walk around like you're fixed. For a little while. The goat part just dissolved. Your body gets rid of it. If you're lucky.
+M: And if you're not lucky?
+H(sad beat): We'll get there.
+[pic sky:day:grass | brink smug point ; farmer2 happy ; farmer happy | goat .35 1340 .7 ; goat .68 1340 .7 | Pick your goat]
+H: And a year or so later, the farmer and his wife had a baby. And they named him Billy.
+M(laugh): They did NOT name him Billy!
+H(laugh): Billy! After the goat! And Brinkley put that baby's picture in all of his ads. And people started showing up at that little train station from all over the country.
+H: And they'd go around the back of the hospital, and there was a pen full of goats. And you could pick out your own.
+M: Like a lobster!
+[list What Brinkley said goats could cure | Feeling old | High blood pressure | Trouble having kids | Tummy trouble | 27 things in all]
+H: Like a lobster. And he'd say that it cured twenty-seven different things. He did about fifty operations a month. At seven hundred and fifty dollars each. You could buy two brand new cars for that.
+M: Fifty a month... that's almost forty thousand dollars a month. In the TWENTIES.
+H(smug): And he sponsored the kids' baseball team. They were called the Brinkley Goats.
+
+[pic sky:day:street:modern | brink happy point ; farmer2 happy ; wife happy | train .5 1200 .6 | What the money bought]
+H: And here's the thing. The town loved it. Because he spent it there. He paved the streets, and he put in electric lights. He built a new post office, because he was getting so much mail. The bank had money in it, and the hotel was full.
+M: So if you live in Milford, are you going to be the one to say something?
+H: Would you? He's the only doctor. He's the biggest boss in town. And he stayed up all night with your grandma when she had the flu.
+M(worried): I'd probably just... not look at it too hard.
+H: That's what everyone did. And that's how these things always work, by the way. It's almost never that nobody knew.
+
+== Part three | The doctor is on the air
+[pic room:6a5a4a:floor:window | brink happy | radio .5 1330 1.1 | KFKB, 1923]
+H: So in 1922 he goes out to Los Angeles, because a newspaper owner wants to try it. And while he's there, he sees something brand new. It's a radio station.
+H: And this lightbulb just goes off in his head. Because it was against the rules for doctors to advertise. But who's going to stop you, if you own the radio?
+M(worried): Oh, that's really smart. I hate it.
+[pic room:6a5a4a:floor:window | singer happy ; farmer happy ; brink smug | radio .5 1330 .8 | Kansas First, Kansas Best]
+H: So in 1923, he built one of the first stations in Kansas. KFKB. Kansas First, Kansas Best. And he put on country music, and preachers, and weather, and farm news. It was good! At one point, people voted it the most popular station in the United States.
+H: And two or three times a day, the music would stop. And this nice, warm voice would come on.
+[quote A man is as old as his glands. | the kind of thing Dr. Brinkley liked to say]
+H: And he'd tell you not to be ashamed. He'd talk to you like he was sitting in your kitchen. And remember, it's the 1920s. Nobody ever talked about this kind of thing out loud. So for a lot of lonely, embarrassed people, he was the first one who ever did.
+M: That's the sad part. They needed somebody to talk to, and they got him.
+[pic room:7a6a5a:floor:shelf | wife worried ; brink happy | letter .5 1330 .9 | The Medical Question Box]
+H: And then he started a show called the Medical Question Box. You'd write him a letter, and say what was wrong with you. And he'd read it out loud on the air. And he'd say something like, this lady in Nebraska needs number sixty-one.
+M: Number sixty-one what?
+[pic room:8a6a5a:floor:shelf | farmer2 happy ; wife neutral | bottle .35 1330 .8 no.61 ; bottle .5 1330 .8 no.50 ; bottle .65 1330 .8 no.17 | Take three and call me never]
+H: Medicine. He had numbers for all of it. He'd made a deal with about five hundred drug stores. So you'd go in, and ask for a number sixty-one, and it'd cost you a lot more than it should. And it was mostly colored water.
+M(angry): Again with the colored water!
+H: He never even saw these people. He was doing it off of one letter. And he was making as much as fourteen thousand dollars a week, just from that.
+[two]
+M: And nobody noticed?
+H: Somebody noticed.
+
+== Part four | The man with the magazine
+[pic room:4a4a5a:floor:shelf | fish determined point | newspaper .5 1330 .9 QUACK! | Morris Fishbein]
+H: So, meet Morris Fishbein. He's in Chicago, and he runs the magazine for the American Medical Association. And his favorite thing in the entire world is catching fake doctors.
+M(happy): I like him already.
+H: He was loud, and he was funny, and he was kind of full of himself. And real doctors all over the country had been writing him letters. Because Brinkley's patients kept showing up in their hospitals.
+[big 42 | death certificates he'd signed]
+H(sad hush): There were infections. There were people who couldn't walk anymore. He'd operate when he was drunk. By 1930, he'd signed the death certificates for forty-two people. And a lot of them hadn't even been sick when they walked in.
+M(sad beat): And those are only the ones who died right there.
+H: Those are only the ones who died in the building. Nobody knows how many went home first.
+[pic room:4a4a5a:floor:shelf | fish angry fist ; brink angry | newspaper .5 1330 .8 QUACK! | A long, loud fight]
+H: So Fishbein starts writing about him. And Brinkley gets on the radio, and he says, these big city doctors are only jealous. He says they don't care about regular people like you and me. He called the A.M.A. the "Amateur Meatcutters Association."
+M: Okay, that one's a little bit funny.
+H: He was funny! That was the trouble.
+[pic room:6a5a4a:floor:columns | judge angry ; brink worried ; gov determined | paper .5 760 1.4 | 1930]
+H: And in 1930, it finally all came down. The government took away his radio license. And the Kansas medical board went to watch him do an operation. And then they took away his medical license. In one summer, he'd lost everything.
+M: So that's the end.
+H(smug): That's the middle.
+
+== Part five | Governor Goat
+[pic sky:day:street:modern | brink happy wave ; farmer happy cheer ; wife happy | plane .5 760 .7 ; ballot .82 1330 .7 | September 1930]
+H: Three days after he lost his license, he announced that he was running for governor.
+M(shock): Of KANSAS?
+H: Because the governor gets to pick who's on the medical board.
+M(laugh): Oh my gosh. He was going to give himself his job back.
+H: He'd missed the deadline to get his name on the ballot. The election was only a few weeks away. So people would have to write him in, by hand. And no one had ever come close to winning that way.
+H: But he had an airplane. And he had a country band. And he flew all over the state, and landed in people's fields. He'd say, let's pasture the goats on the statehouse lawn!
+[list Brinkley's promises | Free schoolbooks | Lower taxes | A lake in every county | Free doctors for the poor]
+H: He promised free schoolbooks. He promised a lake in every county. And it's the Great Depression, and it hadn't rained. And people were desperate, and here's this guy with a warm voice, telling them it's all going to be fine.
+M: And how close did he get?
+[pic room:7a6a5a:floor:window | gov worried ; officer neutral | ballot .5 1330 1.0 ; paper .8 1180 1.0 | "J. R. Brinkley" only]
+H: So right before the vote, the attorney general comes out with a brand new rule. The only write-ins that'll count are the ones that say "J. R. Brinkley." Exactly like that. So if you wrote "Doc Brinkley," it was thrown out. If you wrote "John Brinkley," it was thrown out.
+M(angry): That's cheating!
+H: That IS cheating! That's the crazy part. They cheated to stop a cheater. He got more than a hundred and eighty thousand votes. And as many as fifty thousand more got tossed in the trash. And the man who won admitted later on that Brinkley had probably beaten him.
+M(shock beat): So the goat doctor WON?
+H(smug): The goat doctor probably won.
+[two]
+M: I don't know who to be mad at.
+H: Welcome to history.
+
+== Part six | The loudest voice on Earth
+[map -101,31,24 | Del Rio*,-100.9,29.36 ; Milford,-96.9,39.17 ; Mexico City,-99.1,19.4 | -96.9,39.17>-98,35>-100.9,29.36 | One river away]
+H: So Kansas won't have him. And he looks at a map. And he goes to a little town in Texas called Del Rio, right on the border. And there's a river. And on the other side of that river, it's Mexico.
+H: And in Mexico, the American radio rules don't count.
+M(worried): Oh no.
+[full sky:night:sand | | tower .35 1250 1.1 ; tower .68 1250 1.1 | XER, Villa Acuna, Mexico]
+H: And he built two giant towers. And he turned it up. American stations could use up to fifty thousand watts. And he kept on going until he got to a million.
+[big 1,000,000 | watts]
+M: Why would you even need that?
+H: Because he wanted to reach everybody. All of them. And he pretty much could.
+H: You could hear it in Canada. People said you could hear it on a ship out in the ocean. It covered up other stations hundreds of miles away.
+M: That's insane.
+H: And the stories from that town are the best. People said that the lights in your house would glow when it was on. Even if they were switched off. They said you could hear it on a barbed wire fence. Or in your bedsprings. Or in your teeth.
+M(laugh): You're trying to go to sleep, and your BED is talking to you about goats!
+[pic room:6a5a4a:floor:window | singer happy ; farmer happy | radio .5 1330 1.0 ; notes .5 1100 .8 | The Carter Family, 1938]
+H(laugh): And I've got to be fair about one thing. He needed something to play in between the ads. So he hired country singers. The Carter Family was on there. And kids all over America were lying in bed at night, listening to it. One of them was a little boy in Arkansas, named Johnny Cash.
+M(shock): So the goat guy is part of why we have country music?
+H: He's a part of it! He's a small, awful part of it.
+[pic room:4a4a5a:floor:columns | gov angry ; judge angry point | phone .5 1330 .9 | Washington tries to stop him]
+H: And at first, he couldn't even go over there. Mexico had banned him from crossing the border. So he sat in Texas, and he did the entire show over the telephone. So then Congress actually passed a law, saying you couldn't do that. People call it the Brinkley Act.
+M: They made a law about ONE guy?
+H: And he read it. And it said no telephone lines. So he recorded all of his shows onto records, and he had somebody drive them over the bridge in a car.
+M(laugh): Ugh! He's so good at being bad!
+[pic sky:day:street:modern | brink smug ; minnie smug | house .5 1190 1.0 ; car .8 1330 .8 | The mansion in Del Rio]
+H: So now he's really rich. He's got a mansion with a big fountain, and his name in lights. He had a pool with a ten foot diving tower. He had yachts, and there was a dozen Cadillacs. In the middle of the Depression. And people drove past just to look at it.
+M: And he's still doing the goats?
+H: He'd mostly moved on. Now he had a brand new operation. He'd charge up to a thousand dollars, and then he'd send you home with six little bottles, for a hundred dollars more. They tested what was in it later on.
+M: Please don't say colored water.
+H(smug): It was colored water.
+
+== Part seven | The dumbest thing he ever did
+[pic room:4a4a5a:floor:shelf | fish smug ; brink angry fist | newspaper .5 1330 .9 CHARLATAN | 1938]
+H: So it's 1938. Brinkley's got everything. He's untouchable. And Morris Fishbein is still out there. He's been waiting for ten years. And he writes a big, long article, and he calls him a charlatan. That's a fancy word for a fake.
+M: And Brinkley just ignores it, because he's rich.
+H(smug): Brinkley sues him. For two hundred and fifty thousand dollars.
+M(shock): No! Don't do that!
+H(laugh): I know!
+[pic room:6a5a4a:floor:columns | judge neutral ; brink worried ; lawyer smug point | | Del Rio, March 1939]
+H: Because think about it. If you sue somebody for calling you a fake doctor, what do you have to do?
+M: You have to prove that you're a real one.
+H: In front of a jury. Under oath. With your diploma.
+M(laugh beat): Oh, it's so good.
+[pic room:6a5a4a:floor:columns | lawyer smug ; brink shock | goat .5 1330 .7 | On the witness stand]
+H: And Brinkley gets up on the stand. And the other lawyer's just really polite. And he keeps asking questions. So how does it work, exactly? What happens to the goat part? And you've told people before that it stays alive in there. Does it?
+H: And Brinkley, in front of everybody, had to say no. He had to say that some of what he'd been telling people wasn't true.
+M: He said it himself.
+[two]
+H: And think about who's sitting there. It's his town. These are people who like him. He gave them jobs, and he put up the Christmas lights. If he was ever going to win one, it was going to be right there.
+H: And then real doctors came up, one after another, and said that it couldn't ever have worked. It'd be like sewing a pork chop onto your arm, and waiting for it to grow.
+[quote A charlatan and a quack in the ordinary, well-understood meaning of those words. | the verdict]
+H: So the jury came back. And they said that he "should be considered a charlatan and a quack, in the ordinary, well-understood meaning of those words."
+M(happy cheer): So now it's official!
+H(happy): It's legally official.
+[pic sky:day:street:modern | farmer angry point ; wife angry ; brink shock | paper .5 760 1.6 | Three million dollars of lawsuits]
+H: And that opened up the gates. Because now anybody who'd ever been hurt could walk into a court and say, look, it's been proven. There were more than three million dollars in lawsuits. And then the tax people came. And the post office came, for mail fraud. And in 1941, he went bankrupt. And the same year, Mexico switched off the station.
+[pic room:5a5a5a:floor:window | brink sad ; minnie sad | | San Antonio, 1942]
+H(sad): And he had three heart attacks, and he lost a leg. And he died in May of 1942, before the last trial. He was fifty-six, and he was broke.
+M: I don't really feel bad. Is that okay?
+H: I feel bad for the kid in the mountains who wanted to be a doctor. I don't feel bad for the guy that he turned into.
+
+== Part eight | He's still on the air
+[two]
+M: What gets me is that people knew. The magazine said it. The government said it. And they still went.
+H: Because Fishbein was right, but he was a stranger. And Brinkley was a friend. He'd been in their kitchen every single night. And he told them they weren't alone, and that it wasn't their fault, and there was an easy way to fix it.
+M: And all it costs is seven hundred and fifty dollars.
+[list The Brinkley recipe | Pick something people are ashamed of | Say you understand | Say the experts are lying | Sell a cure | Own the microphone]
+H: And that recipe never went away. Find something that people are embarrassed about. Tell them the experts are hiding the truth. Be really nice. And then sell them a bottle.
+M(worried): Yeah. I think I've scrolled past that guy today.
+H(smug): We all have. He just doesn't have the goat anymore.
+[pic sky:sunset:grass | farmer neutral ; farmer2 neutral | goat .5 1330 1.0 | The goats never got a dime]
+H: The town of Milford's not even there now. Not the old one. They built a dam in the sixties, and it's all at the bottom of a lake.
+M: He did promise a lake in every county.
+H(laugh beat): Oh my gosh. He did.
+[two]
+H: So let me ask you. If you lived in 1925, and you were all alone on a farm, and that voice came on your radio every night, would you have believed him?
+M: Tell us the truth in the comments. We won't judge. Unless you named your kid Billy.
+H(wave laugh): And subscribe for more history that sounds made up, but isn't. We'll see you next time.

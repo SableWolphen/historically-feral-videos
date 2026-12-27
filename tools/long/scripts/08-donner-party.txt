@@ -1,0 +1,217 @@
+TITLE: What Really Happened to the Donner Party
+THUMB: THEY TOOK A | SHORTCUT | her worried | reed worried | sky:snow:snow:mountains +snow / / wagon .58 1300 1.0
+LOOK: photo
+ACCENT: #ffdf8a
+DARK: #1c2230
+LITE: #a8b4c4
+MUSIC: sneaky ticking haunted ticking haunted
+DESC: Everybody knows one thing about the Donner Party. But the real story is about a bad guidebook, a shortcut nobody had tested, and a group of women who walked out of the mountains when almost all the men could not.
+TAGS: #history #donnerparty #oregontrail #survival #truestory
+SOURCE: Wikipedia, "Donner Party" https://en.wikipedia.org/wiki/Donner_Party
+SOURCE: C. F. McGlashan, History of the Donner Party https://gutenberg.org/files/6077/6077-h/6077-h.htm
+SOURCE: National Park Service, Christmas 1846 at Donner Lake https://www.nps.gov/articles/000/christmas-on-the-emigrant-trails-christmas-1846-at-donner-lake-california.htm
+SOURCE: Virginia Reed's letter, May 16, 1847
+CAST: reed wolf outfit=coat oc=#4a5a7a hat=fieldhat hc=#5a4a3a acc=beard
+CAST: margaret cat outfit=dress oc=#5a7a8a lashes=yes hat=bonnet hc=#f0e8dc
+CAST: virginia rabbit outfit=dress oc=#c87a5a lashes=yes hc=#c8584a
+CAST: patty mouse outfit=dress oc=#8a6aaa lashes=yes hat=bonnet hc=#e8d8c8
+CAST: donner badger outfit=coat oc=#7a5a3a hat=fieldhat hc=#6a5a4a
+CAST: tamsen deer outfit=dress oc=#3a5a4a lashes=yes hat=bonnet hc=#e8e0d4
+CAST: hastings fox outfit=suit oc=#8a3a4a hat=tophat hc=#2a2a34 acc=mustache
+CAST: bridger bear outfit=buckskin oc=#a87848 hat=furhat hc=#6a4a34 acc=beard
+CAST: stanton hamster outfit=coat oc=#5a6a4a hat=fieldhat hc=#7a6a4a
+CAST: luis coyote outfit=tunic oc=#b88a5a hat=bandana hc=#8a2f3a
+CAST: salvador jackal outfit=tunic oc=#a8705a hat=bandana hc=#3a5a7a
+CAST: snyder boar outfit=tunic oc=#6a4a3a hat=fieldhat hc=#4a3a34
+CAST: mary lynx outfit=coat oc=#7a5a6a lashes=yes hat=hood hc=#6a4a5a
+CAST: sarah otter outfit=coat oc=#5a6a7a lashes=yes hat=hood hc=#4a5a6a
+CAST: eddy greyhound outfit=coat oc=#6a6a5a hat=furhat hc=#5a4a3a
+CAST: breen bulldog outfit=coat oc=#4a5a4a hat=cap hc=#3a3a34
+CAST: rescuer retriever outfit=parka oc=#8a5a3a hat=furhat hc=#6a4a34
+CAST: miwok dog outfit=tunic oc=#a87848 hat=bandana hc=#c8584a
+CAST: kese weasel outfit=coat oc=#4a3a3a acc=beard
+CAST: sci raccoon outfit=jacket oc=#5a7a8a glasses=yes
+SAY: Tamsen=Tam-zin
+SAY: Keseberg=Kez-burg
+SAY: Truckee=Truck-ee
+SAY: Miwok=Mee-wuck
+SAY: Luis=Loo-eese
+SAY: Wasatch=Waw-satch
+SAY: Breen=Breen
+
+[full sky:storm:snow:mountains +snow | | cabin .5 1280 .9 | California, February 1847]
+H: It's February, 1847. Seven men are walking across a frozen lake, high up in the mountains of California. The snow's so deep that they can't see any houses. It's just white. So they stop, and they shout hello.
+H(hush): And a woman comes up out of a hole in the snow. And she looks at them. And she says, are you men from California? Or do you come from heaven?
+M(shock beat): Oh, wow.
+[pic sky:snow:snow:mountains | sarah tired ; rescuer shock | | "Are you from heaven?"]
+H: She'd been under there since October. There were eighty-one people trapped up there. And you know what they're famous for.
+M: Yeah. Everybody knows that one thing about the Donner Party.
+H: Everybody knows one thing. And it's true. It happened. But it's the smallest part of the story. And if that's the only thing that you know, then you've missed who the heroes were.
+[big 87 PEOPLE | and about half were kids]
+H: Because this wasn't a bunch of tough cowboys. It was families. There were eighty-seven people. And about half of them were under eighteen. There were babies.
+M(sad): I didn't know that.
+H: And they were only up there because of a book. It was a travel guide. And the man who wrote it had never tried the road he was selling.
+[two]
+M(angry): You're kidding.
+H: So today, this is a story about bad advice.
+
+== Part one | Everybody's going to California
+[pic sky:day:street:modern | reed smug ; margaret worried ; donner happy | wagon .5 1290 .7 | Springfield, Illinois, April 1846]
+H: So in the spring of 1846, there's a man in Illinois named James Reed. He's got a furniture business, and he's done well. And his wife Margaret gets these terrible headaches. And he keeps reading about this place called California. It's sunny there. There's free land. Nobody ever gets sick.
+H: And he's got neighbors, George and Jacob Donner. They're farmers, and they're in their sixties. And George's wife, Tamsen, is a teacher. She's packing books, and paint, and school supplies. She's going to open up a school for girls out there.
+M(happy): I like her.
+H: You're going to like her a lot.
+[pic sky:day:grass | virginia happy ; patty happy ; reed smug | wagon .5 1290 1.0 | The Pioneer Palace Car]
+H: And Reed doesn't do anything small. He builds this gigantic wagon. It's got two floors. It's got a stove inside, and padded seats, and beds. His daughter Virginia's thirteen, and she called it the Pioneer Palace Car.
+M(smug): So he brought an RV.
+H(laugh): In 1846! And it took four pairs of oxen just to move it. And I want you to remember how heavy it was.
+[map -105,40,42 | Independence,-94.4,39.1 ; Fort Laramie,-104.5,42.2 ; Fort Bridger,-110.4,41.3 ; Sutter's Fort*,-121.5,38.6 | -94.4,39.1>-99,40.7>-104.5,42.2>-108.5,42.4>-110.4,41.3>-112.5,42.7>-115.8,41>-119.5,39.6>-121.5,38.6 | The normal way, 2,000 miles]
+H: So here's how it works. It's two thousand miles from Missouri to California. And you've got to leave in the spring, when there's grass for the animals to eat. And you've got to be over the last mountains before it snows. So you've got about five months. And if you're late, you're dead.
+M: And were they late?
+H: They were one of the last wagon trains to leave.
+
+== Part two | The guidebook
+[pic room:7a5a4a:floor:shelf | hastings smug point | paper .5 760 1.6 | Lansford Hastings]
+H: So now we've got to talk about Lansford Hastings. He's a lawyer. He's twenty-seven. And he wants to be a big deal in California. Maybe even the president of it, if it turns into its own country. But for that, he needs people to show up.
+M: So he needs a crowd.
+H: He needs a crowd. So he writes a guidebook. And in there, there's one sentence. It says that there's a faster way. You just turn left, before everyone else does, and you go around the bottom of the Great Salt Lake.
+[big ONE SENTENCE | that's all he wrote about it]
+H: And he said that it'd save three or four hundred miles. And he'd never done it. When he wrote that, he had not even seen it.
+M(shock): He made it UP?
+H: He looked at a map, and it looked shorter.
+[pic sky:day:grass | reed smug ; bridger worried ; donner worried | wagon .5 1290 .7 | "There is a nigher route"]
+H: And they got warned. At Fort Laramie, Reed runs into an old friend from the army, who had just come from there. He'd come over that exact way, on a horse, with Hastings. And he said, don't you do it. You'll barely get through on foot. Take the regular road, and don't ever leave it.
+[quote There is a nigher route, and it is of no use to take so much of a roundabout course. | James Reed]
+H: And Reed said, "There is a nigher route, and it is of no use to take so much of a roundabout course." He'd already made up his mind.
+M(tired): Ugh. The guy with the biggest car always knows a shortcut.
+H(laugh): Every time.
+[pic sky:day:sand | bridger smug ; reed happy | cabin .5 1230 .8 | Fort Bridger, July 1846]
+H: And so they get to Fort Bridger. And it's a trading post. It was owned by Jim Bridger, a famous mountain man. And he says, oh, it's a great shortcut! It's smooth! There's lots of grass, and there's lots of water!
+M: Was he lying?
+H: Well, if people took the normal road, they'd skip his store. And another traveler had left letters there for Reed, telling him not to go that way. And nobody ever gave him the letters.
+M(angry): He HID them?
+H: Reed always thought so. We can't prove it. But on July 31st, twenty or so wagons turned left. And Tamsen Donner was the only one who seemed upset. A man who was there wrote that she was "gloomy, sad, and dispirited." Because they were trusting somebody that they knew nothing about.
+M(sad): She knew.
+
+== Part three | The shortcut
+[pic sky:day:pine:mountains | reed tired ; donner tired ; snyder angry | wagon .5 1290 .7 ; tree .85 1230 .8 | The Wasatch Mountains]
+H: So Hastings had promised he'd be there to guide them himself. And he'd already left with somebody else. He stuck a note on a bush. And it said to wait there, and he'd come back and show them a better way. And they waited for eight days. And he never came.
+M(angry): He left a note on a BUSH.
+H: So they've got to make their own road. Through a forest, over a mountain range, with axes. They're cutting down trees, and they're rolling away rocks. And some days, they went about a mile and a half. And it took them more than two weeks to go thirty-six miles.
+[full sky:day:sand | reed tired ; virginia tired | wagon .5 1290 .9 ; sun .85 300 .8 | The Great Salt Lake Desert]
+H: And after that, there's the desert. Hastings said that it was forty miles across, and it'd take you two days. And it was eighty. And it took them almost six.
+M(worried): With no water?
+H: With no water at all. And under the top, the ground's wet salt. So the wheels sink in, like oatmeal. And the big heavy wagon goes the deepest. And the oxen went crazy from thirst, and they ran off into the dark. Reed lost almost all of his in one night. And he had to bury the Palace Car out there, and leave it.
+[pic sky:night:sand | reed worried ; patty worried ; virginia worried | | Walking out]
+H: The Reeds walked out at night, and he was carrying his youngest boy. And they stopped to rest, and it was so cold that they put the dogs all around the kids, to keep them warm.
+[list What the shortcut cost | About a month | 32 oxen | Four wagons | Most of the food | 125 miles LONGER]
+M: Wait. Longer?
+H: It was a hundred and twenty-five miles longer.
+M(angry beat): I want to fight Lansford Hastings.
+H: Someone almost did. After it was all over, one of the survivors went looking for him with a gun. And he talked his way out of it.
+
+== Part four | Coming apart
+[pic sky:day:sand:mountains | snyder angry fist ; reed shock | wagon .5 1290 .7 | October 5, 1846]
+H: So they get back to the main road. And it's the end of September. Everyone else is already gone. They're hungry, and they're scared, and they hate each other. And they'd already sent two men ahead, on horses, to go to California and get help.
+H: And on October 5th, on a sandy hill, two wagons get tangled up. And a driver named John Snyder starts beating the animals with his whip. And Reed tells him to stop. And Snyder hits Reed in the head with the handle. And he hits him again. And Reed's wife steps in between, and he hits her too.
+M(shock): What?
+H(sad): And Reed had a knife. And he killed him.
+[pic sky:dusk:sand:mountains | reed sad ; margaret sad ; virginia determined | | Sent away]
+H: And some of them wanted to hang him. They propped up a wagon tongue to do it. But in the end, they threw him out. No food, and no gun. He had to leave his wife, and four kids. And that night, Virginia snuck out in the dark, thirteen years old. And she brought him his gun, and some crackers.
+M(sad): She's so brave.
+H: And here's the thing. It might have saved them all. Because now there's a man on the other side of those mountains, who knows that his family's still up there. And he's not going to stop.
+[pic sky:day:grass:mountains | stanton happy wave ; luis neutral ; salvador neutral | sack .5 1330 .8 flour | Charles Stanton comes back]
+H: And somebody else, I want you to know. Charles Stanton. He was one of those two men that they'd sent ahead. He's a tiny guy. He's five foot five. He's single. He made it. He was in California. He was safe. There was nobody in that wagon train who was related to him.
+M: And he went back?
+H(happy): He went BACK. With seven mules, loaded with food. And he'd got two guides with him. They were Miwok men, and they worked at the fort. And their names were Luis and Salvador.
+[big ONE DAY | that's how close it was]
+H: And with that food, they made a run for the last mountain pass. And they got to the lake, just underneath it. And they were so tired. And they thought, let's sleep, and we'll go over in the morning.
+H(sad hush): And that night, it started to snow.
+
+== Part five | The lake
+[full sky:storm:snow:mountains +snow | | cabin .3 1290 .7 ; cabin .7 1290 .7 | Truckee Lake, November 1846]
+H: It snowed for eight days straight. And they tried again, and again, to get over. And it was over their heads.
+H: So they went back to the lake, and they built some cabins. And the Donners were six miles behind, with a broken wagon. So they only had tents, and branches, and some quilts. And everybody thought that the snow would melt in a week or so.
+[big 20 FEET | of snow]
+H: It was one of the worst winters that anyone's ever recorded up there. In some places, there was more than twenty feet of snow. We know, because they cut down trees for firewood, standing on top of it. And in the spring, the stumps were way up in the air.
+M(shock): Oh my gosh.
+[pic room:4a3a34:floor | patty sad ; margaret tired ; virginia sad | fire .5 1320 .5 | What they ate]
+H: And first they ate the oxen. And then they ate the horses. And they caught mice. And then they took the leather off the roof, the hides that they'd used to build it. And they boiled it for hours, until it turned into this gray glue.
+M: And they ate that.
+H: They ate that for months. And the kids would hold a little piece over the fire, and toast it. The Reeds' own rug, in front of the fireplace, was an old hide. And they cut off a bit of it every day.
+[pic room:4a3a34:floor | margaret happy ; patty happy ; virginia happy | fire .5 1320 .5 | Christmas, 1846]
+H(sad): But Margaret Reed had hidden something. Way back in the fall, she'd saved a handful of dried apples, and some beans, and a tiny piece of bacon. And she'd buried it outside in the snow, and she never told anyone. And on Christmas Day, she dug it up, and she made soup.
+[quote Children, eat slowly. There is plenty for all. | Margaret Reed]
+H(sad beat): And she said, "Children, eat slowly. There is plenty for all."
+M(sad beat): I'm fine. I've got something in my eye.
+
+== Part six | The snowshoes
+[pic sky:snow:snow:mountains | mary determined ; eddy determined ; stanton neutral | | December 16, 1846]
+H: So in the middle of December, they decided that somebody's got to walk out. They made snowshoes, out of ox yokes and rawhide. And seventeen people set out. Two of them turned back right away. So it's ten men, and five women. And they've got six days of food. Each day, you get a piece of dried beef about as big as two of your fingers.
+H: And Stanton's leading them. And he goes snowblind. That's when the light off the snow burns your eyes. And every night, he got to the camp a little later. And on the sixth morning, he was sitting there, smoking his pipe. And they asked if he was coming.
+[quote Yes, I am coming soon. | Charles Stanton]
+M(sad): He wasn't, was he?
+H(sad beat): No. He knew. He just didn't want them to wait.
+M(sad): He could've just stayed in California.
+[pic sky:storm:snow +snow | mary sad ; eddy sad ; sarah sad | | Christmas night]
+H(sad): And after that, they got lost. And there was a blizzard. And they sat in a circle with blankets over the top, and the snow covered them up. For days. And people started to die. And they hadn't eaten for almost a week.
+H(sad hush): And that's when it happened. It's the thing that everybody knows. The ones who were left ate the ones who were gone. They cried. They wouldn't look at each other. And they had one rule, that nobody would ever have to eat their own family.
+M(sad): I don't think that I can judge them.
+H: I don't think anyone gets to.
+[pic sky:snow:snow:mountains | luis sad ; salvador sad | tree .85 1230 .8 | Luis and Salvador]
+H(sad): But there's one part that I will judge. Luis and Salvador wouldn't do it. They'd come up there to help. They didn't know these people. And a man named William Foster started talking about killing them for food. And somebody warned them, and they ran. And about a week later, the others found them in the snow, too weak to stand up. And Foster shot them.
+M(angry): They were the RESCUERS.
+H: They were the rescuers. And they're the only people in the entire story who were murdered to be eaten. And a lot of books just leave that out.
+[pic sky:day:grass:mountains | miwok worried ; sarah tired ; mary tired | hut .5 1230 .6 | January 1847]
+H: And then the snow stopped, and there was grass. And they stumbled into a Native village. And the people there were so shocked, that they started to cry. And they gave them acorn bread. It was all they had. And they held them up by the arms, and they walked them from village to village. For miles.
+M: After what'd just happened to Luis and Salvador.
+H(sad): After what'd just happened.
+[big 33 DAYS | on foot]
+H: It took them thirty-three days. Eight of the ten men had died. And do you know how many of the women died?
+M: How many?
+H(determined): None. All five of them made it. Mary Ann Graves. Sarah Fosdick. Sarah Foster. Harriet Pike. And Amanda McCutchen.
+M(shock): ALL of them?
+
+== Part seven | Rescue
+[pic sky:snow:snow:mountains | rescuer determined ; reed determined ; eddy tired | sack .5 1330 .6 | Four rescue trips]
+H: So now California knows. And there's a war going on out there, against Mexico, and most of the men are off in it. But they put together a group. And seven of them made it over the top, with food on their backs. And that's the lady who came up out of the snow.
+H: And they could only take the ones that could walk. And they had to pick. Margaret Reed's taking her kids out. And two of them, Patty and little Tommy, are too weak. And they've got to go back to the cabins. Patty was eight.
+[quote Well, mother, if you never see me again, do the best you can. | Patty Reed, age 8]
+H(sad): And she looks up at her mom, and she says, "Well, mother, if you never see me again, do the best you can."
+M(sad beat): She's EIGHT.
+[pic sky:snow:snow | reed happy ; margaret happy ; virginia happy | | On the trail]
+H: And so the first group's coming down. And there's a second group, on their way up. And who's in front of it?
+M(happy): It's the dad.
+H(happy): It's the dad! It's James Reed! He made it. He'd been trying to get back to them for four months. And he'd baked all night, so he'd have bread for the kids. And they meet right there, on the snow. And Margaret hears his voice, and she falls down. And then he kept on going, right up to the lake, and he walked out with Patty and Tommy.
+M: So they all lived? The whole family?
+H: Every single Reed lived. And they never ate anybody. It's one of only two families who all made it.
+[pic room:4a3a34:floor | tamsen sad ; donner tired | fire .5 1320 .5 | Tamsen stays]
+H(sad): But I told you to remember Tamsen Donner. George had cut his hand, fixing that wagon. And it got infected, and he was dying. And the rescuers came. And she was healthy. She could've left. And they told her that there wouldn't be another chance.
+H: And she sent her three little girls out with them. And she went back to sit with her husband.
+M(sad beat): And she knew.
+H: She knew. And the last rescue got there in April. And there was only one person still alive. His name was Keseberg. And they never found her.
+
+== Part eight | Who lived, and why
+[list Who made it | 48 lived | 39 died | Two thirds of the women lived | Two thirds of the men died]
+H: So out of eighty-seven, forty-eight people lived. And researchers have been all over those numbers for years. Because about two-thirds of the women made it. And about two-thirds of the men didn't.
+M: Why?
+H: Some of it's just the body. Women are usually smaller, and they've got a little more fat, so they need less food, and they hold the heat in better. And the men had been doing the heaviest work, for months.
+H: But the other thing was family. The young men, who'd come all on their own, almost all died. The people who had somebody to look after lasted longer.
+[pic sky:day:grass | sci neutral ; sci happy | bones .5 1330 1.0 | The dig at Alder Creek, 2003]
+H: And in 2003, scientists dug up the Donners' camp. They found a fireplace, and some broken dishes, and thousands of tiny bits of bone. And they were from cows, and horses, and deer. And a dog. They didn't find any human ones.
+M: So it didn't happen there?
+H: It means that they couldn't prove it. Bone that hasn't been cooked just rots away in that kind of dirt. But the newspapers back then made up all sorts of monsters. And mostly, they were a bunch of tired parents, boiling a rug.
+[pic room:6a5a4a:floor:window | patty happy ; reed happy | | The doll]
+H(happy): And there's one more thing. When Patty Reed got down to safety, she sat by the fire. And she pulled something out of her dress. It was a little wooden doll, about as long as your finger. She'd hidden it the entire time. They'd told everybody to throw out everything that they didn't need.
+M(happy beat): She needed it.
+H(happy): She needed it. You can still go and see it. It's at Sutter's Fort, in Sacramento.
+[two]
+M: So what do you even say, after something like that?
+H: Virginia did it best. She wrote a letter home to her cousin, that spring. She was fourteen by then, and she couldn't spell at all. And she told her everything. And then she said, don't let this discourage anyone. And here's her advice.
+[quote Never take no cutoffs, and hurry along as fast as you can. | Virginia Reed, May 1847]
+M(laugh): That's so good.
+H(smug): "Never take no cutoffs, and hurry along as fast as you can." They should print that on the map.
+[two]
+H: So, would you have turned left? Be honest. Everybody thinks that they'd have been Tamsen. Tell us in the comments.
+M(wave): And hit subscribe. We've got a lot more of these, and there's no shortcut.
+H(laugh): Boo. See you next time.

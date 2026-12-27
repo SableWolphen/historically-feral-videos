@@ -1,0 +1,229 @@
+TITLE: The Race to the South Pole Only One Team Survived
+THUMB: TWO TEAMS. ONE | CAME BACK | him worried | scott sad | sky:storm:snow +snow / / polarflag .6 1300 1.0 norway
+LOOK: engraving
+ACCENT: #9fdcff
+DARK: #14243a
+LITE: #9ab8d0
+MUSIC: sneaky ticking haunted ticking haunted
+DESC: In 1911, two teams set out for the last empty spot on the map. They left within two weeks of each other. One team gained weight on the way home. The other never made it back. Here's what made the difference.
+TAGS: #history #antarctica #southpole #amundsen #scott
+SOURCE: Wikipedia, "Terra Nova Expedition" https://en.wikipedia.org/wiki/Terra_Nova_Expedition
+SOURCE: Wikipedia, "Amundsen's South Pole expedition" https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition
+SOURCE: Wikipedia, "Comparison of the Amundsen and Scott expeditions" https://en.wikipedia.org/wiki/Comparison_of_the_Amundsen_and_Scott_expeditions
+SOURCE: Scott's Last Expedition (his diary), Project Gutenberg https://www.gutenberg.org/ebooks/11579
+CAST: scott retriever outfit=parka oc=#5a6a8a hat=furhat hc=#4a4a5a
+CAST: scottu retriever outfit=uniform oc=#22365c hat=captain hc=#22365c
+CAST: amund wolf outfit=parka oc=#8a5a3a hat=furhat hc=#6a4a34
+CAST: amunds wolf outfit=suit oc=#3a3a44
+CAST: oates greyhound outfit=parka oc=#6a7a5a hat=cap hc=#4a4a3a
+CAST: wilson crane outfit=parka oc=#6a6a7a hat=furhat hc=#5a5a6a
+CAST: bowers bulldog outfit=parka oc=#7a5a5a hat=cap hc=#5a3a3a
+CAST: evans bear outfit=parka oc=#5a5a7a hat=furhat hc=#4a4a5a
+CAST: cherry rabbit outfit=parka oc=#7a7a5a hat=cap hc=#5a5a4a glasses=yes
+CAST: nor husky outfit=parka oc=#9a6a44 hat=furhat hc=#7a5a3a
+CAST: nor2 lynx outfit=parka oc=#8a6a4a hat=furhat hc=#6a4a34
+CAST: johan badger outfit=parka oc=#7a5a4a hat=furhat hc=#5a4a34
+CAST: teacher fox fur=#e8e8f0 light=#ffffff hair=#c8ccd8 outfit=parka oc=#a87848 hat=furhat hc=#7a5a3a
+CAST: atk terrier outfit=parka oc=#5a6a6a hat=furhat hc=#4a5a5a
+CAST: king lion outfit=uniform oc=#3a3a5a
+SAY: Amundsen=Ah-mund-sen
+SAY: Fram=Frahm
+SAY: Framheim=Frahm-hime
+SAY: Hjalmar=Yahl-mar
+SAY: Johansen=Yo-hahn-sen
+SAY: Cherry-Garrard=Cherry Jerrard
+SAY: Haakon=Haw-kun
+SAY: Madeira=Muh-deer-uh
+
+[full sky:storm:snow +snow | | tent .5 1290 1.0 | November 12, 1912]
+H: It's November of 1912. A search party is walking across the ice in Antarctica, and one of them sees a little dark shape. It's the top of a tent. It's almost buried in snow.
+H(sad): And inside of it, there are three men in their sleeping bags. They've been dead for almost eight months. And they were eleven miles away from enough food to save their lives.
+M(sad): Eleven miles.
+[big 11 MILES | from food, fuel and home]
+H: Eleven miles. And in the tent, they find a diary. And a letter to the King of Norway. And thirty pounds of rocks.
+M: Rocks? They were starving, and they were carrying rocks?
+H: They were. And I'm going to tell you why.
+[pic sky:day:snow | nor happy ; amund happy ; nor2 happy | sled .5 1300 .9 | The other team]
+H: Because at the same time, on the same ice, there was another team. They went to the same place, and they came home early. And they'd gained weight.
+M(shock): They gained WEIGHT?
+H(smug): They had more food than they could finish.
+[two]
+H: So this is a story about two men, and two plans. And at every single step, they make the opposite choice. And you're going to want to yell at the screen.
+
+== Part one | The last empty place
+[map 70,-62,120 | South Pole*,0,-89 ; Cape Town,18.4,-34 ; New Zealand,172,-43 | | The bottom of the world]
+H: By 1910, people had been almost everywhere. And the last big prize was the South Pole. It's the coldest place on Earth. It's nine hundred miles from the coast, over ice. And nobody had ever stood there.
+[pic room:4a4a5a:floor:window | scottu determined | ship .8 1200 .6 #f0e6d4 | Robert Falcon Scott]
+H: So, meet Captain Robert Falcon Scott, of the Royal Navy. He's British, and he's handsome, and he's already famous. He'd been to Antarctica before. And he announces to the whole world that he's going back, to reach the Pole, and get the honor for the British Empire.
+M: So he's the favorite.
+H: He's everybody's favorite. Eight thousand people applied to go with him.
+[pic room:5a4a3a:floor:window | amunds neutral | sled .5 1330 .7 | Roald Amundsen]
+H: And then there's Roald Amundsen. He's Norwegian. And he's already done something pretty amazing. He was the first person to ever sail through the Northwest Passage.
+M: Wait, the one that killed all of those guys in our other video?
+H: That one! He did it in a tiny fishing boat, with six other men. And he got stuck in the ice for two winters, just like they did. And you know what he did with that time?
+[pic sky:snow:snow | teacher happy point ; amund happy | sled .5 1300 .8 | Two years of school]
+H: He made friends with the Inuit people who lived there. And he asked them to teach him everything. How do you dress? How do you drive dogs? What do you eat? He took notes. For two years.
+M(happy): He ASKED. Finally! Somebody asked!
+H(laugh): I know. Remember that, because it's the whole story.
+[pic room:5a4a3a:floor:shelf | amunds worried ; king neutral | newspaper .5 1330 .9 NORTH_POLE! | 1909]
+H: But here's the thing. Amundsen wasn't going to the South Pole. He'd raised all of his money to go to the NORTH Pole. And then, in 1909, two different Americans came back and said that they'd already been there.
+M: Oh, that's awkward.
+H: So he's got a ship, and a crew, and a big pile of debt, and there's nothing left to discover. So he makes a decision. And he doesn't tell anyone.
+
+== Part two | The telegram
+[full sky:night:sea | | ship .5 1420 1.5 #c8d0d8 | The Fram, 1910]
+H: So his ship, the Fram, leaves Norway in the summer of 1910. The King thinks he's going north. The people who paid for it think he's going north. His own crew thinks they're going north.
+M: Did anybody notice they'd turned left?
+H(laugh): Some of them were wondering. They had a hundred dogs on deck, and a whole wooden house. And they got to the island of Madeira, off Africa. And he calls everyone up on deck, and pulls out a map. And it's Antarctica.
+[pic sky:day:sea | amund determined point ; nor shock ; nor2 shock | | "Who wants to come?"]
+H: And he says, we're going to the South Pole. We're racing the English. And then he asks them, one at a time, if they'd like to come. And every man says yes.
+M: Okay. That's a pretty great scene.
+[quote Beg leave to inform you Fram proceeding Antarctic. Amundsen | telegram to Captain Scott]
+H: And Scott finds out from a telegram. It was waiting for him in Australia. It basically just says, I'm going to Antarctica. Signed, Amundsen. That was it.
+M(shock): That's the entire message?
+H: That's the entire message. And now it's a race.
+[map 178,-72,60 | Scott's base*,166.5,-77.6 ; Amundsen's base*,-164,-78.5 ; New Zealand,172,-43 | | January 1911]
+H: They both land in January of 1911. They're about four hundred miles apart, on the edge of the same giant shelf of ice. And Amundsen's spot is already sixty miles closer to the Pole.
+
+== Part three | Two plans
+[split sky:day:snow|nor happy|sled .5 1300 .8 // sky:day:snow|scott worried|car .5 1300 .8 // Amundsen: dogs | Scott: everything]
+H: So how do you get there? Amundsen's plan is simple. Dogs. He's got around a hundred of them, and some of the best dog drivers and skiers in the world. One of his guys was a ski champion.
+H: Scott's plan has got motor sleds. And ponies. And dogs too. And men pulling the sleds by hand.
+M: Ponies. In Antarctica.
+H: Ponies. And think about what a pony is like. It's heavy, so it sinks in the snow. It sweats, and the sweat freezes on it. And it eats hay. How much hay grows in Antarctica?
+M(laugh): So they had to carry the food for the ponies.
+H: Who were there to carry the food.
+[pic sky:day:ice | scott shock ; bowers shock | wave .5 1360 .8 | The first motor sled]
+H: And the motor sleds cost way more than all of the animals put together. When they were unloading the first one, it went right through the ice, and sank to the bottom.
+M(shock): Before they even started?
+H: Before they'd even started.
+[list What they wore | Amundsen: loose reindeer fur | Scott: wool, and a windbreaker]
+H: And then, clothes. Amundsen's team wore loose fur suits, the way that the Inuit showed him. The air moves around, so you don't get sweaty. Scott's men wore layers of wool. And when you pull a sled in wool, you sweat. And then it freezes.
+[pic sky:day:snow | amund determined ; nor happy ; johan neutral | polarflag .5 1300 .6 norway ; barrel .8 1320 .7 | The depots]
+H: But I think this is the most important one. Before the winter, both teams go out, and they bury food along the way, for the trip home. They're called depots.
+H: Amundsen puts out three of them, with about seven and a half thousand pounds of supplies. And then he thinks, what if we come back in a snowstorm, and we miss it? So he puts out a line of flags on both sides, for miles. Each one's numbered. So if you find any flag at all, you know which way to go.
+M(smug): He planned for being wrong.
+[pic sky:storm:snow +snow | scott determined ; oates angry | polarflag .5 1300 .7 britain | One Ton Depot]
+H: He planned for being wrong. And Scott puts out his biggest one, called One Ton Depot. It's supposed to go at eighty degrees south. But the ponies are dying. And there's an army man named Oates, who's in charge of them. And he says, keep going. Use the ponies for food if you have to, but get it to eighty degrees.
+H: And Scott says no. He can't stand it. He's had enough of the cruelty to the animals. So they drop it where they are. It's about thirty miles short.
+[quote Sir, I'm afraid you'll come to regret not taking my advice. | what Oates is said to have told Scott]
+M(worried beat): Thirty miles short.
+H(hush): Remember where they found the tent?
+M(sad): Eleven miles away.
+H(sad): If he'd listened to Oates, they'd have walked right into it.
+
+[pic sky:night:snow +snow | cherry worried ; wilson neutral ; bowers happy | tent .5 1290 .8 | July 1911: the penguin eggs]
+H: And then it's winter. The sun goes down in April, and it doesn't come back for months. And you know what Amundsen's men do? They stay in, and they work on their gear. They shave down the sleds until they weigh a third of what they used to.
+M: And Scott's men?
+H: Three of Scott's men go for a walk.
+M: In the DARK?
+H: To get penguin eggs. For science. It took them five weeks. It got down to seventy-seven below zero. Their tent blew away. One of them was shivering so hard that he broke his own teeth. And two of those three guys were then picked to go to the Pole.
+M(shock): They didn't even get a rest?
+H: They got about three months. And they did bring home three eggs, by the way. And years later, one of them took the eggs to the museum in London. And the man at the desk acted like he was dropping off a sandwich.
+M(laugh): No!
+H: The one who carried the eggs was named Cherry-Garrard. He wrote a book about it, called The Worst Journey in the World. And you'll meet him again.
+
+== Part four | Go
+[pic sky:night:snow | amund worried ; johan angry ; nor2 tired | sled .5 1300 .8 | September 8, 1911]
+H: Now, I don't want you to think that Amundsen was perfect. He was so scared of losing that he left too soon. It was September, and it was nearly seventy below. The dogs' paws were freezing. And they had to turn around.
+H: And on the way back, Amundsen just took off. He left his slowest men behind, in the dark. And one of the older guys, Hjalmar Johansen, stayed back and saved a man's life. And the next morning, in front of everyone, he told Amundsen that that was no way to lead.
+M: Good for him. And what did Amundsen do?
+H: He kicked him off the Pole team. And he never forgave him.
+M(sad): Oh. So he's not the nice one.
+H: There isn't a nice one. That's what makes this good.
+[pic sky:day:snow | amund determined ; nor happy ; nor2 happy | sled .5 1300 1.0 | October 19, 1911]
+H: So on October 19th, he tries again. It's five men, four sleds, and fifty-two dogs. And they go flying. They do about fifteen or twenty miles, and then they stop. Even if it's nice out. They rest.
+[pic sky:day:snow | scott determined ; oates worried ; bowers tired | sled .5 1300 .9 | November 1, 1911]
+H: Scott leaves on November 1st. The motor sleds are already out front. And they break down after fifty miles. The guy who knew how to fix them? Scott had left him at home, in a fight about rank.
+M(angry): Oh, come ON.
+H: The ponies did their best. And one at a time, they wore out, and they had to be shot. And by the time they got to the mountains, the men were pulling the sleds themselves.
+[pic sky:day:snow:mountains | amund sad ; nor sad ; nor2 sad | tent .5 1290 .7 | The Butchers' Shop]
+H(sad): And here's the ugly part of Amundsen's plan. He always knew that he wouldn't need all of those dogs at the top. So up on the plateau, they killed more than half of them. For meat, for the other dogs, and for the men. They'd raised those dogs. They called that camp the Butchers' Shop. And nobody wanted to talk that night.
+M(sad): That's awful.
+H: It is. And it's a big part of why they lived. I don't think you have to feel okay about that.
+
+== Part five | The black flag
+[full sky:day:snow | amund happy cheer ; nor happy cheer ; nor2 laugh cheer | polarflag .5 1300 1.1 norway | December 14, 1911]
+H: At three in the afternoon, on December 14th, 1911, all of the drivers yell "stop" at the same time. They're there. It's just flat, and white, and empty. And five men all put their hands on the flag together, and they push it in.
+M(happy): They all did it?
+H: Amundsen said that everyone had risked their lives, so everyone should plant it.
+[quote Never has a man achieved a goal so diametrically opposed to his wishes. | Roald Amundsen]
+H(laugh): And then he gets thinking about it. And he writes that nobody has ever ended up somewhere so completely opposite from where he'd wanted to go. Because he'd dreamed about the North Pole since he was a kid.
+M(laugh): That's so funny. He's literally as far away as you can get.
+[pic sky:day:snow | amund smug ; nor happy | tent .5 1290 .9 ; letter .82 1320 .7 | A tent and a letter]
+H: They stay for three days, to make sure they've got the right spot. And they leave a little tent, with some extra gear in it. And a letter for the King of Norway, with a note for Scott. Would you please deliver this for me?
+M: That is so rude.
+H: It might have been rude. But it was also insurance. If they'd died on the way home, that letter was the proof.
+[pic sky:day:snow | scott worried ; bowers worried ; wilson tired | | Five weeks behind]
+H: And Scott's out there, and he doesn't know. On January 3rd, he picks his final team. And everything had been packed for four men. The tent, the food, the fuel. And at the last minute, he picks five.
+M(shock): Why?
+H: Nobody really knows. And one of them, Bowers, had already left his skis behind. So he had to walk.
+[pic sky:day:snow | bowers shock point ; scott shock ; evans sad | polarflag .5 1300 .7 norway | January 16, 1912]
+H(hush): And on January 16th, Bowers sees something. It's a little black dot. And they all say, oh, it's a shadow. It's just the snow. And they get closer. And it's a flag. And there are tracks around it. Dog tracks. Lots and lots of dogs.
+M(sad beat): Oh, that hurts.
+[quote Great God! This is an awful place. | Captain Scott, at the South Pole]
+H: They got to the Pole the next day. It was thirty-four days after the Norwegians. They found the tent. They took a photograph of themselves. And I want you to go look at that photo sometime. You've never seen five people look so tired.
+H: And Scott wrote, "Great God, this is an awful place." And he took the letter with him.
+
+== Part six | Eight hundred miles
+[pic sky:storm:snow +snow | scott tired ; evans sad ; wilson tired | sled .5 1300 .9 | The walk home]
+H: So now they've got to walk back. It's more than eight hundred miles, pulling a sled. And they're starving, and they don't even know why. We know now. They were eating about half of what they were burning.
+M: Half?
+H: Hauling a sled like that burns as much as running a marathon or two, every single day. Nobody understood that back then. They followed the plan exactly, and the plan was starving them.
+[pic sky:day:snow:mountains | wilson happy ; scott neutral | rock .5 1320 1.1 | Thirty pounds of rocks]
+H: And in the middle of all this, they stop, and they pick up rocks.
+M: Okay. Tell me about the rocks.
+H: They were fossils. They had leaves in them. They were from an ancient plant called Glossopteris, that also grew in Africa, and India, and Australia. And they turned out to be some of the best proof that Antarctica used to be stuck to all of those places. That it used to be covered in trees.
+M(shock): So they were actually important.
+H: They were really important. And I think, honestly, it was a good afternoon. They were scientists. For a few hours, they weren't the guys who lost.
+[pic sky:storm:snow +snow | evans sad ; oates sad ; scott sad | | February 17, 1912]
+H(sad): Edgar Evans went first. He was the biggest one, and he got the same amount of food as everybody else. He'd cut his hand, and he'd hit his head. And he got confused, and he fell behind. And he died that night.
+[pic sky:storm:snow +snow | bowers shock ; wilson worried | barrel .5 1320 .9 | The missing fuel]
+H: And then they get to the depots. And the fuel's gone. It's leaked right out of the cans. In cold like that, the seals shrink up. And with no fuel, you can't cook. And you can't melt snow. So you can't even drink.
+M: Did that happen to Amundsen?
+H: He'd seen it happen, up in the Arctic. So he had all of his cans soldered shut. They found one of them fifty years later. It was still full.
+M(tired): Of course it was.
+
+== Part seven | "I may be some time"
+[pic sky:storm:snow +snow | oates tired ; scott sad ; wilson sad | tent .5 1290 .8 | March 1912]
+H: It's March now. And it's getting colder, and it's thirty or forty below. Oates has frostbite in his feet so badly that it takes him hours to get his boots on. He knows he's slowing everybody down. And they won't leave him.
+H(sad hush): And one morning, in the middle of a blizzard, he stands up in the tent. And he says, "I am just going outside, and may be some time." And he walked out, and they never saw him again.
+M(sad beat): He was trying to save them.
+H(sad): He was. And it was too late. And I really wish that he'd known they weren't angry with him. Scott wrote about how brave he was, and nobody blamed him for any of it.
+[pic sky:storm:snow +snow | cherry worried ; atk worried | polarflag .5 1300 .7 britain ; sled .8 1300 .7 | One Ton Depot, March 10]
+H: And at the same time, there's a guy waiting. It's Cherry-Garrard, from the penguin eggs. He's twenty-six, and he can barely see without his glasses. And he'd been sent out to One Ton Depot, with the dogs. And he waited there for about a week. And there was a blizzard, and he was low on dog food. And nobody had told him to go looking. So on March 10th, he turned around.
+M: And where was Scott?
+H: He was about sixty miles away.
+M(sad beat): Did Cherry know?
+H: He found out later. And he thought about it every day, for the rest of his life. It wasn't his fault. The orders for the dogs had been mixed up, and changed, and forgotten, and nobody ever told him. But he never stopped going over it.
+[full sky:storm:snow +snow | | tent .5 1290 1.1 | Eleven miles]
+H: The last three made their last camp on about March 20th. And there was a storm. They had food for two days. And they had enough time to write letters. Scott wrote to his wife. He wrote to his friends' mothers, to tell them how good their sons had been.
+[quote Had we lived, I should have had a tale to tell. | Captain Scott's last message]
+H(sad): And his last page is dated March 29th. It ends, "For God's sake, look after our people."
+
+== Part eight | The two endings
+[pic room:5a4a3a:floor:window | amunds sad ; king happy | newspaper .5 1330 .9 AMUNDSEN | March 1912]
+H: Amundsen had gotten back to his base on January 25th. All five men were fine. They had eleven dogs left. The whole thing took ninety-nine days, and that's about what he'd said it would take. And on March 7th, he sailed into Tasmania, and he told the world.
+M: And everybody cheered.
+H: Not really! The British were annoyed. They said it was sneaky, and that using dogs wasn't very sporting. And then a year later, the news came out about Scott. And everything flipped. Scott was a hero. There were statues everywhere. And the man who'd actually won was kind of... the guy who'd ruined it.
+[pic room:5a4a3a:floor:shelf | amunds tired | medal .5 1330 .8 | The winner]
+H: And Amundsen said that he'd gladly give up any fame, or money, if he could have brought Scott back.
+M: Do you think he meant it?
+H: I do. And you should know how he died. In 1928, another explorer crashed in the Arctic. It was a man that Amundsen couldn't stand. They'd been fighting for years. And he got on a plane to go and look for him, anyway. And his plane never came back.
+M(shock beat): He died looking for a guy he didn't like.
+H(sad): He did.
+[two]
+M: So was Scott a bad leader? Or was he unlucky?
+H: People have been fighting about that for a hundred years. The weather that March really was colder than normal. That's been checked. And some of those orders should have been followed, and they weren't. But if your plan only works when nothing goes wrong, it isn't really a plan.
+[quote Victory awaits him who has everything in order. Luck, people call it. | Roald Amundsen]
+H: And Amundsen had a line about that. He said that victory waits for the one who has everything in order, and people call it luck. And defeat is for the one who didn't prepare in time. And people call it bad luck.
+M: That's kind of cold.
+H(smug): Well. It was Antarctica.
+M(laugh): Boo.
+[full sky:sunset:snow | | polarflag .3 1300 .8 norway ; polarflag .65 1300 .8 britain | The South Pole today]
+H: There's a science station at the South Pole now. People live there all year. It's got a greenhouse, and a gym. And do you know what it's called? The Amundsen-Scott South Pole Station.
+M(happy): They named it after both of them.
+H(happy): They named it after both of them.
+[two]
+H: So I want to know. Which team would you have joined? And would you have eaten the dogs? Be honest. Tell us in the comments.
+M(wave): And if you want more stories like this, subscribe. We'll see you next time. Bring a coat.

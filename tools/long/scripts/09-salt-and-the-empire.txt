@@ -1,0 +1,212 @@
+TITLE: How a Handful of Salt Shook the British Empire
+THUMB: HE BEAT AN EMPIRE WITH | SALT | him happy | gandhi smug | sky:dawn:sand:sea / / saltpile .6 1330 .8
+LOOK: photo
+ACCENT: #ffb84a
+DARK: #2a1c14
+LITE: #d0a87a
+MUSIC: sneaky ticking sneaky haunted sneaky
+DESC: In 1930, it was a crime for people in India to pick up salt off their own beach. So a 60-year-old man in sandals went for a 240-mile walk to break the law. By the time he got there, the whole world was watching.
+TAGS: #history #gandhi #saltmarch #india #truestory
+SOURCE: Wikipedia, "Salt March" https://en.wikipedia.org/wiki/Salt_March
+SOURCE: History.com, "When Gandhi's Salt March Rattled British Colonial Rule" https://www.history.com/articles/gandhi-salt-march-india-british-colonial-rule
+SOURCE: Webb Miller, "I Found No Peace" (1936)
+CAST: gandhi tortoise outfit=toga oc=#f6f0e4 glasses=yes
+CAST: irwin greyhound outfit=suit oc=#4a5a6a acc=mustache
+CAST: brit bulldog outfit=uniform oc=#c8a86a hat=helmet hc=#e8dcc0 acc=mustache
+CAST: brit2 terrier outfit=uniform oc=#c8a86a hat=helmet hc=#e8dcc0
+CAST: farmer elephant outfit=tunic oc=#f0e8d8 hat=turban hc=#f6f0e4
+CAST: marcher tiger outfit=tunic oc=#f6f0e4 hat=turban hc=#ffffff
+CAST: marcher2 deer outfit=tunic oc=#f0e8dc hat=cap hc=#ffffff
+CAST: marcher3 dog outfit=tunic oc=#f6f0e4 hat=cap hc=#ffffff
+CAST: woman cat outfit=dress oc=#c85a7a lashes=yes hat=hood hc=#e88a4a
+CAST: woman2 rabbit outfit=dress oc=#4a8a7a lashes=yes hat=hood hc=#5aa88a
+CAST: naidu lynx outfit=dress oc=#7a3a8a lashes=yes hat=hood hc=#9a5aaa
+CAST: nehru fox outfit=jacket oc=#e8dcc8 hat=cap hc=#ffffff
+CAST: miller husky outfit=suit oc=#c8b890 hat=fieldhat hc=#d8c8a0
+CAST: ansel boar outfit=suit oc=#5a3a4a hat=boater hc=#e8dcc0
+CAST: king1 lion outfit=suit oc=#2a2a3a
+SAY: Gandhi=Gahn-dee
+SAY: Dandi=Dahn-dee
+SAY: Sabarmati=Sah-bar-mah-tee
+SAY: Satyagraha=Suh-tyah-gruh-huh
+SAY: Dharasana=Dah-rah-suh-nah
+SAY: Sarojini=Suh-roh-jih-nee
+SAY: Naidu=Nigh-doo
+SAY: Nehru=Nay-roo
+SAY: Irwin=Er-win
+SAY: Mahatma=Muh-haht-muh
+SAY: lathis=lah-tees
+SAY: Ahmedabad=Ah-muh-duh-bahd
+SAY: Kasturba=Kuh-stoor-bah
+
+[full sky:dawn:sand:sea | gandhi smug ; marcher happy ; woman happy | saltpile .82 1360 .4 | Dandi, India, April 6, 1930]
+H: It's early in the morning, on a beach in India. There are thousands of people here. They've come from all over. And everybody's staring at one little old man, in a homemade cloth and sandals. He's sixty years old. He weighs about as much as a big dog.
+H: And he walks down to the water. And he bends over. And he picks up a little lump of mud and salt.
+H(smug beat): And that was a crime.
+M: Picking up... salt.
+H: Off of the ground. On his own beach. In his own country.
+[big ILLEGAL | to pick up salt]
+M(shock): Why would that be illegal?!
+H: Because the British Empire owned all of it. If you lived in India, you had to buy your salt from the government, and pay a tax on it. And if you made it yourself, out of the ocean, you'd go to jail.
+[pic room:5a5a6a:floor:shelf | irwin smug ; brit laugh | newspaper .5 1330 .9 SALT? | "Is that it?"]
+H: And when he'd said that he was going to do it, they laughed at him. The most powerful man in India wrote home, and he said he wasn't losing any sleep over it.
+M(smug): I've got a feeling he's about to lose some sleep.
+H(smug): Within a month and a half, there were sixty thousand people in jail. The whole world was watching. And the biggest empire in history had no idea what to do about it.
+[two]
+H: So today, this is how you fight a giant. And you don't use a sword. You use the stuff that's on your french fries.
+
+== Part one | Why salt?
+[map 79,20,38 | Delhi,77.2,28.6 ; Calcutta,88.4,22.6 ; Dandi*,72.8,20.9 ; Madras,80.3,13.1 | | British India]
+H: So let's back up. It's 1930. And Britain's been running India for a really long time. First it was a company, the East India Company. And then the government took it over. There's about three hundred million people in India. And there's only about a hundred and sixty thousand British people there.
+M(shock): That's it? How do you even do that?
+H: You make a lot of rules. And you make a lot of people work for you. And everybody sort of goes along with it. Hold on to that. Because that's the whole secret.
+[pic sky:day:sand:sea | farmer tired ; woman worried | saltpile .5 1340 .7 | Salt is not optional]
+H: Now, salt. You've got to have it. Your muscles don't work without it, and your heart doesn't either. And if you're working in a field all day, in the heat, you're sweating it out. So a poor farmer needs even more of it than a rich guy in an office.
+H: And India's got salt all over. There's a coastline that's thousands of miles long. In some places, the tide goes out, and it's just sitting there, on the ground. For free.
+[pic sky:day:sand:sea | brit angry point ; farmer sad | saltpile .5 1340 .7 | The Salt Act of 1882]
+H: And the government said that only they could make it. They put guards out there. And they'd actually go down to the beach, and they'd mix dirt into the free salt, so nobody could eat it.
+M(angry): They RUINED it?
+H: They ruined it on purpose. So you'd have to go and buy the taxed one.
+M: That's so petty.
+H: And the tax wasn't a huge number. But if you hardly had any money, you felt it, every single time you ate. It didn't matter if you were a Hindu, or a Muslim, or a farmer, or a queen. Everybody ate salt.
+[pic sky:day:grass | brit neutral ; farmer worried | wire .5 1330 .9 ; tree .85 1230 .8 | The Great Hedge]
+H: And here's one of the weirdest things in the entire British Empire. Back in the 1800s, they'd wanted to stop people from sneaking cheap salt from one part of India to another. So they built a wall across the country. And they made it out of plants.
+M: A hedge?
+H: A hedge! It was thorn bushes. It was about ten or twelve feet tall. And it went on for more than a thousand miles. And they had thousands and thousands of men guarding it.
+M(laugh): They put a FENCE around the salt!
+H(laugh): A pokey one! And they gave it up in 1879. But they kept the tax.
+
+== Part two | The man in the homemade clothes
+[pic room:7a6a4a:floor:window | gandhi neutral | paper .5 760 1.5 | Mohandas Gandhi]
+H: And so then there's Gandhi. And you've seen pictures of him. But I think people forget that he was a lawyer. He'd gone to school in London. He'd had a top hat, and he took violin lessons.
+M(laugh): Gandhi had a top hat?
+H: He sure did! And then he moved to South Africa, and he got thrown off of a train, for sitting in first class. And he spent the whole night in a freezing cold station, thinking. And he came out of it as somebody else.
+[pic sky:day:grass | gandhi determined ; farmer neutral ; marcher neutral | | Satyagraha]
+H: And he had this idea, that he called satyagraha. It means something like "holding on to the truth." And it's not the same as just sitting there and being nice. It means that you break the bad law. You do it right out in the open. And you let them arrest you, and you don't hit back.
+M: And how does that win?
+[two]
+H: Okay. So remember, there are only a hundred and sixty thousand of them. The whole thing only runs because everyone goes along with it. So what if they just... stop? And what if you've got to beat them up for it, in front of a camera? Over salt? Who looks like the bad guy?
+M(smug): Oh. Oh, that's clever.
+[pic room:7a6a4a:floor:shelf | nehru worried ; gandhi happy ; naidu smug | | "You want to protest... SALT?"]
+H: So in 1930, the Indian National Congress says that they want full independence. And they need somebody to start the fight. And everyone's waiting to hear what Gandhi's big plan is. And he says, salt.
+M: And how'd that go over?
+H: His own friends thought that he'd lost it. They wanted something big. One of them said that you couldn't knock over a king-emperor by boiling some water. And they had better things to be mad about.
+[quote Next to air and water, salt is perhaps the greatest necessity of life. | Gandhi]
+H: But he said that next to air and water, salt might be the one thing that everybody needs the most. A villager who can't read isn't going to march for a constitution. But he knows what salt is. His grandma knows what salt is. It's something that you can hold in your hand.
+M: And anybody can break that law. You just need a beach.
+H(happy): You just need a beach.
+
+== Part three | Dear Friend
+[pic room:7a6a4a:floor:window | gandhi smug | letter .5 1330 1.0 | March 2, 1930]
+H: And before he did it, he wrote a letter, and told them all about it.
+M(laugh): He TOLD them?
+H: He told them everything! He wrote to the Viceroy, Lord Irwin. That's the man who ran India for the King. And he started it off with "Dear Friend."
+H: And he said, I'm about to break your law. I don't want to hurt a single Englishman. But this is wrong. And then he does a little math. He says, you make more than five thousand times what the average Indian does. Please think about that.
+M(shock): Oh, he went there.
+[pic room:5a5a6a:floor:shelf | irwin smug ; brit laugh | letter .5 1330 .7 | "The Viceroy regrets..."]
+H: And Irwin had his secretary write back. It was four lines long. It basically said that he was sorry to hear that Mr. Gandhi was planning on breaking the law.
+[quote On bended knee I asked for bread, and I have received stone instead. | Gandhi]
+H: And Gandhi said, "On bended knee I asked for bread, and I have received stone instead."
+M: He's really good at this.
+H(smug): He is so good at this. He should've been running a channel.
+[pic sky:day:grass | gandhi determined ; marcher determined ; marcher2 determined | | Choosing the walkers]
+H: So he picks out the people who are going with him. It's seventy-eight men. He knows every one of them. They live with him, and they've trained for it. And he picks them on purpose. There's Hindus, and there's Muslims, and there's a Christian. There's men from the very bottom of the caste system. And the youngest was a teenager. And the oldest one was Gandhi.
+M: And no women?
+H: No women. And they were furious about it. He said that the British would never hit a woman, so it'd look like he was hiding behind them. And hold on to that one, too. Because that rule didn't last.
+
+== Part four | The walk
+[map 72.8,22,4.5 | Sabarmati,72.58,23.06 ; Dandi*,72.8,20.89 ; Surat,72.83,21.17 | 72.58,23.06>72.7,22.75>72.95,22.45>72.99,21.95>73,21.7>72.95,21.4>72.83,21.17>72.9,20.98>72.8,20.89 | 240 miles in 24 days]
+H: On March 12th, at six thirty in the morning, he walks out of the gate. He's got a bamboo stick. And he's going to the sea. It's two hundred and forty miles.
+M: And he's sixty.
+H: He's sixty. And he'd told everybody that he wasn't coming home until India was free. He said that he'd rather die like a dog on the road. And thousands of people had stayed up all night outside the gate, just to watch him leave. They all figured he'd be in jail by lunch.
+H: And he walked so fast that the younger guys couldn't keep up. Some of them had to get rides in the carts. He'd do about ten miles in a day. And then he'd spin thread for an hour, and give speeches, and write letters. One day a week, he wouldn't talk at all.
+[pic sky:day:grass | gandhi happy ; woman happy ; farmer happy wave | flower .5 1330 .7 | Every village on the way]
+H: And here's why he walked. He could've taken a train. It would've been over in a day. But if you walk, then it's twenty-four days. And that's twenty-four days of newspapers.
+M(smug): It's a series.
+H(laugh): It's a SERIES! And everybody wants to know what's going to happen in the next episode. Are they going to arrest him? Is he going to make it?
+H: And in every village, people would come out, and they'd sprinkle water on the dirt road, so it wouldn't be dusty. And they'd put down leaves and flowers. And he'd give a speech. And by the time he left, some of the village officials had quit their jobs. In the end, it was hundreds of them.
+[pic sky:day:grass | marcher happy ; marcher2 happy ; marcher3 happy | | Two miles long]
+H: And people just started following him. It started with seventy-eight, and after a while, the line was two miles long. And they're all in white. And somebody said it looked like a white river.
+[pic room:5a5a6a:floor:shelf | irwin worried ; brit angry ; brit2 worried | newspaper .5 1330 .9 GANDHI | Nobody knows what to do]
+H: And the government's stuck. If they arrest him, he's a hero. And if they leave him alone, he's a hero, and they look weak.
+M: It's a trap.
+H: It's a perfect trap! And he'd mailed them the instructions.
+
+== Part five | A pinch of salt
+[pic sky:dawn:sand:sea | brit smug ; gandhi neutral | saltpile .5 1360 .4 | April 6, 1930]
+H: So he gets to the sea on April 5th. And there's a crowd there, of maybe fifty thousand people. And the police had been out on that beach already. And they'd mushed all of the salt down into the mud, so he couldn't find any.
+M(angry): Again?!
+H: But they'd missed a spot. And on the morning of April 6th, he says his prayers. He goes in the water. And then he bends down, and he picks up a little lump of it.
+[quote With this, I am shaking the foundations of the British Empire. | Gandhi]
+H: And he says, "With this, I am shaking the foundations of the British Empire." And right behind him, the poet Sarojini Naidu yells out, "Hail, law breaker!"
+M(happy cheer): That's the coolest thing that anybody's ever said.
+[pic sky:day:sand:sea | woman happy ; woman2 happy ; farmer happy | saltpile .5 1340 .7 ; fire .82 1330 .5 | Everybody's doing it]
+[pic room:7a6a4a:floor:window | ansel shock ; miller happy | radio .5 1330 .8 ; newspaper .82 1330 .7 SALT! | Meanwhile, everywhere else]
+H: And the reporters are going wild. There were newsreel cameras there. So people were sitting in movie theaters in New York, watching a grandpa pick up some mud. And they were cheering.
+M: So he's a movie star now.
+H: Time magazine made him the Man of the Year. And do you know what they'd said about him when he started walking? They'd made fun of his skinny legs. They didn't think he'd make it.
+M(smug): How's that going for them?
+[pic sky:day:sand:sea | brit neutral ; woman happy ; farmer happy | saltpile .5 1340 .6 | And then, nothing]
+H: But on the beach that day, nothing happens. They don't arrest him. And that's when it blows up. Because if he can do it, then anyone can.
+H: People ran down to the water with pots and pans. There were women up to their knees in the ocean. They were boiling it on their roofs. They were selling it in the street, in little paper packets. It was dirty, and it was terrible. And that wasn't the point. That first pinch he'd picked up got sold for sixteen hundred rupees. That was a fortune.
+M: For a pinch of muddy salt!
+[pic sky:day:street:asia | woman determined fist ; woman2 determined ; naidu determined | | The women don't wait]
+H: And remember how he'd told the women to stay home? They did not stay home. There were thousands of them. Grandmothers, who'd hardly ever left the house, were out there, breaking the law. It was the first time that women had ever joined in like that.
+M: So he was wrong.
+H: He was wrong, and he said so. And by the end, he had a woman running it.
+[big 60,000+ | arrested]
+H: And the jails filled up. They arrested more than sixty thousand people. They didn't have anywhere to put them. And in the middle of the night, on May 5th, about thirty policemen came for Gandhi. He was asleep, on a cot, under a mango tree. And he asked if he could brush his teeth first.
+M(laugh): Did they let him?
+H: They let him.
+
+== Part six | Dharasana
+[pic sky:day:sand | naidu determined ; marcher worried ; marcher3 worried | wire .5 1330 1.0 | May 21, 1930]
+H: Now, this part's hard. But it's the part that changed everything. Before they'd arrested him, Gandhi had said what was coming next. They were going to walk into a big government salt works, called Dharasana. They'd just walk right in, and take it.
+H: And so he's in jail. And the next leader gets arrested, too. So it's up to Sarojini Naidu. She's a poet. She's fifty-one years old. And there are twenty-five hundred volunteers in front of her. And she says a prayer. And she says, you're going to be beaten. And you can't fight back. You can't even put up your hand to block it.
+[pic sky:day:sand | brit angry ; brit2 angry ; marcher determined | wire .5 1330 1.0 | They walked up in rows]
+H(sad hush): And they walked up to the fence, in rows. In complete silence. And there were about four hundred policemen there, with these long clubs, with steel on the tips. And they hit them. And they went down. And then the next row stepped up. And the next one.
+M(sad): And nobody ran?
+H: Nobody ran. And nobody put up their arms.
+[pic sky:day:sand | miller shock ; woman sad | paper .5 760 1.4 | Webb Miller, reporter]
+H: And there was exactly one foreign reporter there. He was an American, named Webb Miller. And he'd been in wars. And he said that he had to turn away. He counted three hundred and twenty people hurt, in one little shed that they were using for a hospital.
+[quote Not one of the marchers even raised an arm to fend off the blows. | Webb Miller, United Press]
+H: And he went to send his story, and the British stopped it. And he said that he'd fly out of the country and send it from there, and tell everyone that they'd tried to hide it. So they let it through.
+M(determined): Good.
+H: And it ran in more than thirteen hundred newspapers, all over the world. It got read out loud, in the United States Senate.
+[two]
+M: So all of that stuff about how the British were there to help, and bring civilization...
+H: It was gone. After that, you couldn't say it with a straight face. That's what he'd been going for the whole time. He never thought that he could push them out. He just wanted everyone to look.
+
+== Part seven | Tea with the Viceroy
+[pic room:6a4a4a:floor:columns | irwin neutral ; gandhi smug | cup .5 1330 .7 | February 1931]
+H: So nine months later, they let him out of jail. And he goes to see the Viceroy. In his big, fancy palace. In his sandals. And Winston Churchill, back in London, was so angry about it. He called him a "half-naked" fakir, walking up the steps, to talk like he was an equal to the King's man.
+M: Well. He was.
+H(smug): He was. And they had tea. And there's a story that Gandhi pulled out a tiny little paper packet from under his shawl. And he put a bit of it in his cup. And it was his illegal salt. And he said that it was to remind them of the Boston Tea Party.
+M(laugh beat): He did NOT.
+H(laugh): He did! And Irwin laughed, too!
+[list The deal, March 1931 | Prisoners go free | People on the coast can make salt | Gandhi comes to London to talk | The salt tax stays, for now]
+H: So they made a deal. Most of the prisoners got out. And people who lived near the sea could make their own salt. And Gandhi would go to London, and have talks.
+M: And that was it? They won?
+H: No. And I want to be honest about that. They didn't get independence. Lots of people were mad at him, and they said that he'd settled. The talks in London didn't go anywhere. And the tax stayed on the books until 1947.
+M(sad): So it didn't work?
+[pic sky:day:street:asia | farmer happy ; woman happy ; marcher happy | | August 15, 1947]
+H: It took seventeen more years. There was a lot more jail, and there was a world war. And when it finally came, the country was split in two, and that was its own horrible story. But everybody who was there said the same thing. Nehru, who became the first prime minister, he said that something changed that spring. People stopped being afraid.
+H: Because you can only run three hundred million people with a hundred and sixty thousand if they believe that you can.
+
+== Part eight | The longest walk
+[pic sky:day:street:modern | king1 determined ; marcher3 determined | | Alabama, 25 years later]
+H(happy): And one more thing. In the 1950s, there was a young preacher in America, who was reading about all of this. And he said that he was especially moved by the Salt March. And his name was Martin Luther King, Junior.
+M(happy beat): Oh. So it kept walking.
+H(happy): It kept on walking.
+[two]
+M: What I keep thinking about is how small it was. He could've picked anything. He could've gone to the palace.
+H: And they'd have been ready for it. They had an army for that. They didn't have one single plan for a grandpa, picking up a rock.
+M: And it had to be something silly. So that anyone who stopped him would look silly.
+H: And then when they weren't silly, when they were cruel, everybody could see it.
+[full sky:sunset:sand:sea | gandhi happy | saltpile .75 1360 .5 | ]
+H: So the next time that you're shaking some salt on your fries, just think about it for a second. That used to be a crime. And somebody walked two hundred and forty miles, to do it in front of everyone.
+[two]
+H: So here's my question. What's something tiny, that everyone puts up with, that you'd march for? Tell us in the comments.
+M: Mine's the bag of chips that's half air.
+H(laugh): I'd walk for that.
+M(wave happy): Subscribe, and come walk with us. See you next time!

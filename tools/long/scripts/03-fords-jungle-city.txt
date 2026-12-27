@@ -1,0 +1,253 @@
+TITLE: Henry Ford's Doomed City in the Amazon
+THUMB: HE BUILT A TOWN IN THE | JUNGLE | him shock | ford angry point | sky:day:jungle / / factory .55 1200 .95
+LOOK: photo
+ACCENT: #b9e36a
+DARK: #14261c
+LITE: #9cbf9a
+MUSIC: sneaky haunted sneaky ticking haunted
+DESC: Henry Ford bought a piece of the Amazon bigger than Delaware and tried to build a perfect American town in it. There were square dances, time clocks and a rule against drinking. Then came the oatmeal riot.
+TAGS: #history #henryford #fordlandia #amazon #truestory
+SOURCE: Wikipedia, "Fordlândia" https://en.wikipedia.org/wiki/Fordl%C3%A2ndia
+SOURCE: Damn Interesting, "The Ruins of Fordlandia" https://www.damninteresting.com/the-ruins-of-fordlandia/
+SOURCE: The American Scholar, "Jungle Bungle" https://theamericanscholar.org/jungle-bungle/
+SOURCE: NPR https://www.npr.org/2009/08/04/111297852/fordlandia-an-automakers-failed-jungle-utopia
+SOURCE: 99% Invisible, "Fordlandia" https://99percentinvisible.org/episode/fordlandia/
+SOURCE: London Review of Books, "Duas Cervejas" https://lrb.co.uk/the-paper/v31/n19/james-c.-scott/duas-cervejas
+CAST: ford crane outfit=suit oc=#3a3a44
+CAST: manager poodle outfit=suit oc=#d8ccb0 hat=boater hc=#e8dcc0
+CAST: manager2 bulldog outfit=suit oc=#c8b890 hat=boater hc=#d8c8a0 acc=mustache
+CAST: worker otter outfit=tunic oc=#c8a672 hat=fieldhat hc=#d8b04a
+CAST: worker2 cheetah outfit=tunic oc=#a8705a hat=fieldhat hc=#c8a040
+CAST: worker3 raccoon outfit=tunic oc=#7a8a5a hat=bandana hc=#c8584a
+CAST: lady deer outfit=dress oc=#c88a94 lashes=yes hc=#c8584a
+CAST: seller fox outfit=suit oc=#5a4a6a acc=mustache
+CAST: wickham weasel outfit=coat oc=#6a5a4a hat=tophat hc=#4a3a34
+CAST: weir owl outfit=suit oc=#5a6a4a glasses=yes
+CAST: soldier dog outfit=uniform oc=#7a7a4a hat=cap hc=#6a6a3a
+CAST: grandson husky outfit=suit oc=#2c3444
+CAST: cook boar outfit=apron oc=#f0ece4
+SAY: Fordlandia=Ford-lan-dee-uh
+SAY: Tapajos=Tah-pah-zhoss
+SAY: Belterra=Bel-teh-rah
+SAY: Villares=Vee-lah-rez
+
+[full sky:day:jungle:river | | factory .5 1200 1.0 | Brazil, 1930]
+H: You're on a boat, deep in the Amazon rainforest. You've been going up this river for days. There's nothing but trees. And then you come around a bend, and there's a water tower.
+M: A water tower.
+H: With an American town under it. White houses in rows. Sidewalks. Fire hydrants from Michigan. There's a golf course. There's a hall where they make you square dance.
+M(shock): In the JUNGLE?
+H(smug): In the jungle.
+[big FORDLANDIA | that's really the name]
+H: This is Fordlandia. It was built by the richest man in the world, who wanted two things. He wanted rubber for his cars. And he wanted to prove he could make a perfect town, anywhere on Earth.
+M: And did he?
+H: They rioted over the oatmeal.
+[two]
+M(laugh): Hold on, go back.
+H: I will. We'll get to the oatmeal. But you need to know how it got that bad. Because every single thing that went wrong, somebody could have told him about first. And he never asked.
+
+== Part one | The man who owned everything
+[pic room:6a6a5a:floor:window | ford smug | car .5 1330 .9 | Henry Ford]
+H: So. Henry Ford. By the 1920s, he's selling cars faster than anyone ever has. And he had one big rule for how to do business. He didn't like buying things from other people.
+M: Like, at the store?
+H: Like, at all. Ford wanted to own every step. So he bought the iron mines. He bought the coal mines. He bought forests for the wood, and ships, and a railroad to move it all around.
+[list What Ford owned | Iron mines | Coal mines | Forests | Ships | A railroad | Rubber: NO]
+H: But there was one thing that every car needs, and he couldn't make it, and he couldn't dig it up.
+M: Tires.
+[pic sky:day:jungle | worker neutral ; worker2 neutral | tree .5 1230 1.1 | Rubber trees]
+H: Rubber. Tires, hoses, seals. And back then, rubber came from one place. It came out of a tree.
+[map 20,5,110 | Amazon*,-55,-3 ; Malaya,102,4 ; London,-0.1,51.5 | -55,-3>-40,5>-25,30>-8,48>-0.1,51.5>-8,40>-18,20>-15,0>10,-33>35,-33>70,-5>102,4 | How the rubber moved]
+H: Now, rubber trees come from the Amazon. For a long time, Brazil was the only place that had them, and it got incredibly rich. And then, in 1876, an Englishman named Henry Wickham showed up.
+[pic sky:day:jungle:river | wickham smug ; worker neutral | sack .5 1330 .9 seeds | 1876]
+H: He loaded up tens of thousands of rubber tree seeds. And he told the officials it was just some delicate plants for the Queen's garden.
+M(shock): He stole the trees?
+H: He took the seeds. And the British planted them on the other side of the world, in places like Malaya. And they grew like crazy over there. So by the 1920s, almost all the rubber on Earth came from Asia, and Europeans controlled the price.
+[pic room:6a6a5a:floor:window | ford angry fist | | "I'll grow my own"]
+H: And Ford hated that. He was not going to let somebody else set the price on his tires. So he decided to grow his own.
+H: And there was a second reason, and I think it's the bigger one. Ford was in his sixties by now. He'd grown up on a farm. And his own cars had pretty much ended the world he grew up in. The small towns, the barns, the dances on a Saturday night.
+M: So he missed it.
+[quote With one foot in agriculture and the other in industry, America is safe. | Henry Ford]
+H: He missed it a lot. He'd already tried building little model towns in Michigan. And he had some really ugly ideas in there too, about who was ruining the country. He even owned a newspaper that spread hate about Jewish people, until he got sued and had to apologize. So this wasn't just a sweet old man who liked fiddles. He thought he knew how everybody ought to live. And the jungle looked like a clean sheet of paper.
+[two]
+M: There were already people there, though.
+H(smug): There sure were.
+M: Okay, but going to where the trees are from. Honestly? That part makes sense.
+H: It does make sense! That's the trap. Hold on to one question for me, okay? If Brazil is where the trees come from, why weren't there any big rubber farms in Brazil?
+M: I don't know. Why?
+H(smug): Nobody at Ford asked that either.
+
+== Part two | The deal of the century
+[pic room:7a5a4a:floor:shelf | seller smug ; manager happy | cash .5 1330 1.0 | A man named Villares]
+H: So Ford's people go looking for land. And they meet a Brazilian businessman named Villares. And he's really, really helpful. He says he knows the perfect spot.
+M(worried): Oh no.
+H: He takes them up a river called the Tapajos. He shows them this beautiful piece of land. And they write back to Michigan and say, this is it.
+M: Who owned it?
+H: Villares owned it.
+M(laugh): Of COURSE he did!
+[big 2.5 MILLION | acres of rainforest]
+H: And they got about two and a half million acres. That's bigger than Delaware. And here's the thing. Brazil's government would have just given him land. They were thrilled to have him. He paid anyway.
+[map -58,-4,34 | Fordlandia*,-55.5,-3.83 ; Belem,-48.5,-1.45 ; Manaus,-60,-3.1 | -48.5,-1.45>-51.5,-1.6>-54.7,-2.4>-55.2,-3.2>-55.5,-3.83 | The Tapajos River]
+H: And nobody checked the soil. It was hilly, and it was rocky, and it was sandy. When it rained, the good dirt just washed off down the slope. And part of the year, the river got so low that big ships couldn't even get there.
+M: So how did they find that out?
+H: They sent the ships.
+[pic sky:day:jungle:river | manager worried ; manager2 angry | ship .5 1230 .9 steam | 1928]
+H: In 1928, Ford loaded a whole town onto ships. I mean it. There was a power plant. A sawmill. A train engine. Doorknobs. There were buildings in pieces, ready to bolt together.
+H: And it went up the Amazon, and got stuck, because the water was too low. So they had to wait, and move it all onto smaller boats, a little bit at a time.
+M(smug): Did any of these people own a calendar?
+[pic sky:day:jungle:river | manager2 happy ; worker laugh | bottle .5 1330 .9 perfume | The perfume story, 1929]
+H: And the people they sent did not all behave. There's this one story. In 1929, a Ford employee gets sent up the river to buy rubber seeds. And instead, he goes on a trip with a boat full of booze. And he's going from place to place, pouring perfume on the cows and the pigs.
+M(shock): On the PIGS?
+[quote Mr. Ford has lots of money; you might as well smell good too. | a Ford employee, to a pig]
+H(laugh): He told them, "Mr. Ford has lots of money. You might as well smell good too."
+M(laugh): I love him. He's the only one having a good time.
+[two]
+H: And did you notice who I haven't mentioned? In all of those engineers, and managers, and carpenters?
+M: Who?
+H: Anybody who knew about plants.
+M(shock): They didn't bring a TREE person?
+H: Ford didn't trust experts. He really didn't. He was proud of it. He thought experts were just people who told you why things couldn't be done. So he sent men who were good at making cars.
+
+== Part three | Small town, USA
+[pic sky:day:jungle | manager happy point ; worker worried | house .75 1190 .7 ; house .3 1190 .7 | The American Village]
+H: So they burn down the trees, and they start building. And they build Michigan. The managers got white houses with porches, on a street with real sidewalks.
+H: And the workers got houses too, with metal roofs. In the rainforest.
+M: Is that bad?
+H: Think about a car parked in the sun.
+M(worried): Oh. So it's an oven.
+H: It's an oven. People there had been building houses out of palm leaves forever, because the air moves through them. And these got so hot at night that nobody could sleep.
+[list The rules of Fordlandia | No alcohol | No smoking | Wear your badge | Work 9 to 5 | Eat what we serve | Come to the dance]
+H: And then there were the rules. No alcohol. Not even in your own house. And they checked. They went door to door.
+M: Was drinking illegal in Brazil?
+H: No! It was illegal in America, that was Prohibition. It was totally legal in Brazil. Ford just didn't like it.
+[pic room:8a7a5a:floor:window | manager happy cheer ; lady worried ; worker tired | | Square dance night]
+H: And he did like square dancing. That's how he met his wife. So he built a dance hall. And there were these workers who'd been clearing jungle in the heat all day, learning to do-si-do.
+M(laugh): I'm sorry. I'm so sorry. It's just the picture of it.
+H(laugh): They also got poetry readings. In English.
+[pic sky:night:jungle:river | worker happy ; worker2 happy ; lady happy | boat .5 1280 .9 ; bottle .82 1330 .8 | The Island of Innocence]
+H: So, obviously, people found a way around it. There was a little island up the river, outside of Ford's land. And it filled up with bars and nightclubs. And they called it the Island of Innocence.
+M(happy): That's the best name I've ever heard.
+H: And they snuck the liquor back into town by boat. They hid it inside of watermelons.
+M(smug): Okay, those are my people.
+
+== Part four | The clock
+[pic sky:day:jungle | manager angry point ; worker tired | clock .5 1330 .9 | The time clock]
+H: But this part is less funny. Because the biggest problem was the clock.
+H: If you live there, you know how to work in that heat. You get up before the sun. You work early. You stop in the middle of the day, when it's dangerous. And then you go back out when it cools off.
+M: That's just smart.
+H: That's just how you stay alive. And Ford's managers looked at it and saw lazy people. So they put a whistle up on the water tower. You could hear it seven miles away. And they put in punch clocks. And everybody worked straight through the hottest part of the day. In the open, with no shade, because they'd cut down all the trees.
+[big 365-DAY MACHINES | what they wanted workers to be]
+M: Three hundred and sixty-five DAY machines?
+H: That's really how one of them put it. He was annoyed that people kept going home, to plant their own food and see their families. It was hard, he said, to make machines out of them.
+M(sad): He said that part out loud.
+[pic sky:day:jungle | worker tired ; worker3 sad | smoke .85 1240 .8 | Clearing the land]
+H: And they were clearing jungle. So there were ants, and hornets, and scorpions, and pit vipers. There was malaria. There were pools of still water everywhere from the building, and that's where mosquitoes lay their eggs.
+[big 37 CENTS | a day]
+M: So why did people stay?
+H: Money, mostly. The pay was about double what you'd get anywhere else around there. It was thirty-seven cents a day. And there was a good hospital, and it was free.
+H(sad): And I want to be fair here. That was real. For a lot of families, it was the first time they'd ever seen a doctor. It wasn't a prison. It was a place that did some good things for you, and never once asked you what you wanted.
+[two]
+M: That's kind of worse, somehow. It's like when someone gives you a present that's really for them.
+H: That's exactly what it was.
+
+== Part five | The oatmeal riot
+[pic room:9a8a6a:floor:window | cook neutral ; worker angry ; worker2 angry | | The company cafeteria]
+H: Okay. The oatmeal.
+M(happy): Finally!
+H: Ford had very strong opinions about food. He was into health food. So he decided what everyone down there would eat, too.
+[list Ford's menu for the jungle | Oatmeal | Canned peaches | Brown rice | Whole wheat bread]
+H: Oatmeal and canned peaches for breakfast. Brown rice and whole wheat bread for dinner. And it came out of your pay. If you skipped the meal, they charged you anyway.
+M: They're in the Amazon. There's fruit growing on the TREES.
+H: And there's fish in the river. And they're eating peaches out of a can from America.
+[pic room:9a8a6a:floor:window | worker angry ; manager smug ; worker3 angry | | December 22, 1930]
+H: So it's December 22nd, 1930. It's three days before Christmas. And up until now, the skilled workers have been sitting at tables, with waiters. But the managers want to save money. So they switch it to a cafeteria line.
+M: Like a school lunch.
+H: Like a school lunch. Stand in line with a tray, in a hot room with a metal roof, for food you didn't pick, that you already paid for.
+H: And one man walks up to the manager. And he says something like, we're not dogs. We're not going to eat like this.
+M(determined): Good for him.
+[full room:9a8a6a:floor:window | worker angry fist ; worker2 angry cheer ; worker3 angry fist | | The Breaking of the Pans]
+H(angry): And the manager laughed.
+M(shock beat): Oh, you idiot.
+H: The whole room goes. They start with the pans. They bang them, and then they throw them. In Brazil, they still call it that. Quebra-Panelas. The breaking of the pans.
+[pic sky:night:jungle | worker angry fist ; worker2 angry cheer | clock .5 1330 .8 ; fire .8 1260 .9 ; smoke .8 1100 .9 | They went for the clocks]
+H: And then they went outside. They smashed the trucks. They cut the telegraph wires. They wrecked the office, and burned the records. And you know what they went after, one by one, all over town?
+M(smug): The time clocks.
+H(smug): Every single time clock.
+[pic sky:night:jungle:river | manager shock ; manager2 worried ; cook worried | boat .5 1280 1.2 | The managers run for it]
+H: The managers and the cook took off. Some of them got onto a boat, and floated out in the middle of the river. And some just ran into the jungle, and hid there for days.
+M: Was anybody hurt?
+H: Nobody was killed. And that's amazing, when you think about it. A few days later the army showed up, and it was over. And they did change the food.
+[two]
+M: How'd it look back home?
+H: The newspapers in America called it a "native uprising." Nobody mentioned the trays.
+M: So they got what they wanted.
+H: They got better food. But the company fired nearly everyone, and started again. And do you know what's wild? In the middle of all of this, they still weren't getting any rubber.
+
+== Part six | The answer to the question
+[pic sky:day:jungle | weir worried ; manager neutral | tree .3 1230 .8 ; tree .5 1230 .8 ; tree .7 1230 .8 | Finally, a tree person]
+H: So remember my question. If rubber trees come from Brazil, why aren't there any rubber farms in Brazil?
+M: I've been thinking about it this whole time.
+H: Okay. So if you walk through the wild jungle, and you find a rubber tree, the next one might be a long way off. They grow really far apart. There's maybe seven of them on an acre.
+[split sky:day:jungle|weir neutral|tree .3 1230 .7 // sky:day:field|manager happy|tree .2 1230 .5 ; tree .4 1230 .5 ; tree .6 1230 .5 ; tree .8 1230 .5 // Wild: 7 to an acre | Ford: 200 to an acre]
+H: And Ford's people planted two hundred to an acre. In nice, straight rows, like a factory.
+M: And that's bad.
+H: In Brazil it is. Because everything that eats rubber trees lives in Brazil. There's a fungus called leaf blight. There are caterpillars, and ants, and mites. In the wild, they can't get from one tree to the next, because it's too far. But if you plant them so close that their leaves touch...
+M(shock): You made a buffet.
+H(laugh): He made a buffet! He built a two-hundred-tree-per-acre buffet. The trees would grow up just tall enough for the branches to meet over the rows. And then the blight would go through and take off all the leaves.
+[map 20,5,110 | Brazil: blight*,-55,-4 ; Asia: no blight,102,4 | | Why it worked over there]
+H: And that's why it worked in Asia. When Wickham took the seeds, he left all the bugs behind. Over there, you could plant them as close as you wanted. The only place in the world where you couldn't have a big rubber farm was the place where rubber was from.
+M(beat): That is so good. And so painful.
+[pic room:6a6a5a:floor:shelf | weir sad ; ford neutral | paper .5 760 1.5 | "The land is unsuitable"]
+H: In 1933, about five years in, they finally hired a real plant expert. He looked at the land, and told them it would never work. Not there.
+M: So they quit?
+H: You'd think so. But look at what they'd just done. After the riot, they rebuilt the whole town, and made it nicer. There were hundreds of houses now. They had shops, and swimming pools, and a movie theater. By then there were a lot of people living a real life there. So nobody wanted to be the one to go back to Michigan, and tell Henry Ford.
+M(worried): I would not want to have that meeting.
+
+== Part seven | Try, try again
+[map -55,-3.2,9 | Belterra*,-54.94,-2.63 ; Fordlandia,-55.5,-3.83 ; Santarem,-54.7,-2.44 | -55.5,-3.83>-55.2,-3.2>-55,-2.7 | Moving day, 1934]
+H: They built another one. In 1934, they traded some of the land for a flatter piece down the river. And they named that one Belterra. And honestly, it was a nicer town. They'd learned a few things.
+H: They grafted the trees, too. That's when you take a piece of one plant and join it onto another one. They'd use strong roots, and a trunk that made lots of rubber, and leaves that could fight off the blight.
+M: That's actually clever.
+H: It's really clever! It's also really slow, when you've got to do it by hand, on millions of trees.
+[pic sky:day:jungle | weir tired ; worker tired | tree .5 1230 .9 ; flower .2 1330 .8 | Then the caterpillars came]
+H: And then the caterpillars showed up. So they paid people to pick them off of the leaves, one at a time.
+M(laugh): By hand?
+H: By hand.
+[pic sky:day:jungle | worker determined cheer ; worker3 happy cheer ; lady happy | paper .5 760 1.4 | The union, 1939]
+H: And I love this part. In 1939, the workers down there formed a union. And you've got to understand, Henry Ford hated unions. Back in Detroit, his guards had beaten up people for handing out flyers about one.
+M: So did he shut it down?
+H: He couldn't. It was Brazil. So the workers in his jungle town got a union years before the workers in his own factory did.
+M(laugh): Oh, he must have been SO mad.
+H(smug): I hope they had oatmeal to celebrate.
+[list Rubber, one year | Goal: 38,000 tons | Best year ever: 750 tons]
+H: The goal was thirty-eight thousand tons of rubber a year. The best year they ever had, in 1942, they made seven hundred and fifty.
+M: That's like... two percent.
+H: That's two percent. After fourteen years.
+[pic room:6a6a5a:floor:window | ford tired ; grandson determined | newspaper .5 1330 .9 SOLD | 1945]
+H: Then in the war, scientists figured out how to make rubber in a factory, out of oil. And in 1945, Henry Ford's grandson took over the company. And he took one look at this thing, and got rid of it.
+[big $20 MILLION | gone]
+H: They'd lost more than twenty million dollars. That's hundreds of millions today. And he sold the entire place back to Brazil for about two hundred and fifty thousand.
+M(worried): And the people who lived there? Did they know?
+[pic sky:day:jungle:river | worker sad ; lady sad | ship .5 1230 .8 steam | November 1945]
+H(sad): No. The Americans got on a boat and left. That's how a lot of the workers found out. They just watched them go.
+M(sad beat): After seventeen years.
+
+== Part eight | The water tower
+[full sky:sunset:jungle | | factory .5 1200 1.0 | Fordlandia today]
+H: And you can still go there. It's about a day and a half on a boat. The factory buildings are still standing, with a lot of the glass gone. There were machines still in there with "Detroit" stamped on them.
+[pic sky:day:jungle | worker happy wave ; lady happy | house .5 1190 .9 | It's a real town]
+H: But people call it a ghost town, and that's not true. A couple thousand people live there. Families moved into the old houses. They grow food, and raise cows. And that big water tower is still up.
+M: And I bet nobody makes them square dance.
+H(laugh): Not once.
+[big NEVER | how many times Ford visited]
+H: But here's my favorite part. Ford lived until 1947. He owned that place for seventeen years. He picked the rules, and the food, and the dances. And he never went. Not one time.
+M(shock): He never even SAW it?
+H: There were always reasons. He was busy, or it was the wrong season. So he'd read the reports. He'd send back orders. And I don't think he ever found out what it really felt like, to stand in that metal room in the heat, with a tray of oatmeal.
+[pic sky:day:jungle:river | worker3 neutral ; worker happy | house .5 1190 .7 ; tree .85 1230 .8 | The other way to do it]
+H: And there were people getting rubber out of that forest the whole time. They'd been doing it for generations. They'd walk a path through the wild trees, one to the next, and cut a little line in the bark, and hang a cup. It was slow, and it was hard, and a lot of the bosses who ran it were awful. But the trees lived.
+[two]
+M: You know what gets me? Every answer was already there. The people who lived there knew about the houses, and the heat, and the river, and the trees.
+H: Every one of them. He had thousands of experts working for him. He was paying them thirty-seven cents a day, and telling them to be quiet.
+M(beat): Oof.
+H: So I want to know. Could you have lasted a week in Fordlandia? Or are you on the first boat to the Island of Innocence?
+M(smug): I'm already on the boat. I've got a watermelon.
+H(laugh): Tell us in the comments. And if you like this kind of story, subscribe, because we've got a lot more.
+M(happy wave): See you next time!
