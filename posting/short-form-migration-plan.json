@@ -22,9 +22,17 @@
         "instagram": "set Jan 1 5:10AM",
         "facebook": "set Jan 1 7:15AM"
       },
-      "status": "requires_live_reconciliation",
+      "status": "partially_verified",
       "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_actual_timestamps": {
+        "facebook": "2026-12-28T11:00:00-06:00",
+        "instagram": "2026-12-28T15:30:00-06:00"
+      },
+      "original_observed_timestamps": {
+        "facebook": "2027-01-01T07:15:00-06:00",
+        "instagram": "2027-01-01T05:10:00-06:00"
+      },
+      "verification_note": "Both platform-specific unique matching Reels rescheduled in place; success toast plus refreshed scheduled table verified exact date/time. Original observed timestamps matched Central legacy ledger. Stable Meta IDs still to reconcile."
     },
     {
       "story_id": "58",
@@ -69,11 +77,16 @@
         "youtube": "U_liDQdIp_4"
       },
       "verified_actual_timestamps": {
-        "youtube": "2026-12-30T18:00:00-06:00"
+        "youtube": "2026-12-30T18:00:00-06:00",
+        "facebook": "2026-12-30T07:00:00-06:00",
+        "instagram": "2026-12-30T11:00:00-06:00"
       },
       "original_observed_timestamps": {
-        "youtube": "2026-12-31T19:00:00-06:00"
-      }
+        "youtube": "2026-12-31T19:00:00-06:00",
+        "facebook": "2026-12-31T08:15:00-06:00",
+        "instagram": "2026-12-31T08:10:00-06:00"
+      },
+      "verification_note": "Both platform-specific unique matching Reels rescheduled in place; success toast plus refreshed scheduled table verified exact date/time. Original observed timestamps matched Central legacy ledger. Stable Meta IDs still to reconcile."
     },
     {
       "story_id": "65",
@@ -3149,7 +3162,8 @@
       "studio_message": "Scheduled posts cannot be edited.",
       "example_post_id": "7723825355554884878",
       "original_time": "2027-01-20T19:00:00-06:00",
-      "action": "Preserve existing scheduled TikTok posts; do not delete/re-upload. Apply new times to future unoccupied slots only."
+      "action": "Preserve existing scheduled TikTok posts; do not delete/re-upload. Apply new times to future unoccupied slots only.",
+      "user_decision": "Keep all already scheduled TikTok posts; apply new schedule to new future uploads only. Confirmed by user Dec 27, 2026."
     },
     "meta": {
       "date": "2026-12-27",
