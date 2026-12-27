@@ -216,3 +216,4 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 - YouTube times: 11 AM and 8 PM Central, Fridays 11 AM and 6 PM, Saturdays 11 AM and 5 PM. Never more than 2 a day and never less than 5 hours apart.
 - 277 to 286 are the 10 TEST Shorts (viewer in the story, faster pictures, no question or like-and-follow at the end). Do not post them until the owner says go. After posting, compare "viewed vs swiped away" and "average percentage viewed" with the older Shorts.
 - Long videos (the "long" list) go on YouTube only, one every Sunday at 10 AM Central. A "set" or "live" one is already uploaded: never upload it again.
+- YouTube Shorts moved from 11 AM to 3 PM so they do not follow a long video too closely: One Pigeon (Jan 3) and Sled Dogs (Jan 10). The owner stopped it there, so other Sundays are still 11 AM.
