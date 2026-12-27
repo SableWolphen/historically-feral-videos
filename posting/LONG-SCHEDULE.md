@@ -2,7 +2,7 @@
 
 **Every Sunday at 10 AM Central** (picked by the owner Dec 27, 2026; best slot of the week in the Buffer and vidIQ studies).
 
-The owner asked for one extra release on Sunday, Dec 27, 2026 at 4 PM, so the rest moved up a week where they could.
+The owner asked for one extra release on Sunday, Dec 27, 2026 at noon, so the rest moved up a week where they could.
 
 Before each one goes up: check trending searches (see `CHECK-TRENDS-FIRST.md`), set "not made for kids", keep #history. No Short within 4 hours of it. Claude uploads them (the owner asked for this on Dec 27, 2026) through the owner's Chrome.
 
@@ -10,7 +10,7 @@ Before each one goes up: check trending searches (see `CHECK-TRENDS-FIRST.md`), 
 
 | Date | # | Title | Why then | Status |
 |---|---|---|---|---|
-| Sun Dec 27, 2026 (4 PM) | 02 | 129 Men Sailed Into the Arctic. None Came Back. |  | **scheduled on YouTube** https://youtu.be/w-ye6CEx3Tw |
+| Sun Dec 27, 2026 (12 PM) | 02 | 129 Men Sailed Into the Arctic. None Came Back. |  | **live** https://youtu.be/w-ye6CEx3Tw |
 | Sun Jan 3, 2027 | 20 | When the Government Poisoned Alcohol on Purpose | New Year: about drinking and Prohibition | **scheduled on YouTube** https://youtu.be/5KIKKpnSbb4 |
 | Sun Jan 10, 2027 | 04 | The Shipwreck Where Surviving Was the Worst Part |  | **scheduled on YouTube** https://youtu.be/eQb4UGRZg14 |
 | Sun Jan 17, 2027 | 16 | Edison's Dirty War Over Electricity |  | plan |

@@ -182,7 +182,7 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 
 | # | Video | YouTube | File finished? | Link |
 |---|---|---|---|---|
-| 02 | 129 Men Sailed Into the Arctic. None Came Back. | set Dec 27 4PM | yes | https://youtu.be/w-ye6CEx3Tw |
+| 02 | 129 Men Sailed Into the Arctic. None Came Back. | live Dec 27 12PM | yes | https://youtu.be/w-ye6CEx3Tw |
 | 20 | When the Government Poisoned Alcohol on Purpose | set Jan 3 10AM | yes | https://youtu.be/5KIKKpnSbb4 |
 | 04 | The Shipwreck Where Surviving Was the Worst Part | set Jan 10 10AM | yes | https://youtu.be/eQb4UGRZg14 |
 | 16 | Edison's Dirty War Over Electricity | plan Jan 17 10AM | not yet |  |
@@ -213,7 +213,6 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 - Owner's rule (Dec 26): all four apps get the same videos. The days can differ, because each app has its own best times.
 - Never delete, edit, hide or repost anything that is already live, on any app.
 - Dec 26, later: the owner said to add the 8 that were not going to Instagram and Facebook. The 6 Christmas stories use new comic versions (271 to 276) and beavers and pigs use 207 and 208. Those 8 files are for Instagram and Facebook only. TikTok and YouTube already have older versions, so never post them there.
-- YouTube times: 11 AM and 8 PM Central, Fridays 11 AM and 6 PM, Saturdays 11 AM and 5 PM. Never more than 2 a day and never less than 5 hours apart.
 - 277 to 286 are the 10 TEST Shorts (viewer in the story, faster pictures, no question or like-and-follow at the end). Do not post them until the owner says go. After posting, compare "viewed vs swiped away" and "average percentage viewed" with the older Shorts.
 - Long videos (the "long" list) go on YouTube only, one every Sunday at 10 AM Central. A "set" or "live" one is already uploaded: never upload it again.
-- YouTube Shorts moved from 11 AM to 3 PM so they do not follow a long video too closely: One Pigeon (Jan 3) and Sled Dogs (Jan 10). The owner stopped it there, so other Sundays are still 11 AM.
+- Each app has its own posting times: see POSTING-TIMES.md. Never more than 2 Shorts a day per app.
