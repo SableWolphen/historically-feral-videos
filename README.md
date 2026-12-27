@@ -7,15 +7,15 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 | App | ✅ Posted | 📅 Scheduled | ⏳ Planned | ➖ Not going |
 |---|---|---|---|---|
 | **TikTok** | 14 | 50 | 83 | 0 |
-| **YouTube** | 11 | 88 | 48 | 0 |
-| **Instagram** | 1 | 26 | 120 | 0 |
-| **Facebook** | 0 | 26 | 121 | 0 |
+| **YouTube** | 11 | 97 | 39 | 0 |
+| **Instagram** | 2 | 25 | 120 | 0 |
+| **Facebook** | 1 | 25 | 121 | 0 |
 
 ## Coming up in the next 7 days
 
 | Day | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|
-| **Sat Dec 26** | ✅ A Stray Dog Snuck Into the Army and Became a Sergeant 🐶<br>✅ Christmas Was Illegal in Boston 🚫🎄 | ✅ The Pony Express Only Lasted a Year and a Half 🐎<br>✅ Christmas Was Illegal in Boston 🚫🎄<br>✅ They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | ✅ He Sold the Eiffel Tower. It Wasn't His. 🗼<br>📅 New York Rioted for 8 Days Over Hats 🎩 | 📅 New York Rioted for 8 Days Over Hats 🎩 |
+| **Sat Dec 26** | ✅ A Stray Dog Snuck Into the Army and Became a Sergeant 🐶<br>✅ Christmas Was Illegal in Boston 🚫🎄 | ✅ The Pony Express Only Lasted a Year and a Half 🐎<br>✅ Christmas Was Illegal in Boston 🚫🎄<br>✅ They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | ✅ He Sold the Eiffel Tower. It Wasn't His. 🗼<br>✅ New York Rioted for 8 Days Over Hats 🎩 | ✅ New York Rioted for 8 Days Over Hats 🎩 |
 | **Sun Dec 27** | 📅 Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 Army Cadets Rioted Over Eggnog on Christmas 🥛 | ⏳ Christmas Was Illegal in Boston 🚫🎄<br>📅 The Plague That Made People Dance for Days 💃<br>📅 He Told His Kidnappers to Charge MORE 💀 | ⏳ Christmas Was Illegal in Boston 🚫🎄<br>📅 The Plague That Made People Dance for Days 💃<br>📅 He Told His Kidnappers to Charge MORE 💀 |
 | **Mon Dec 28** | 📅 They Threw Three Officials Out a Castle Window 🪟<br>📅 He Walked Out of the Louvre With the Mona Lisa 🖼️ | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>📅 The Army Went to War With Birds. The Birds Won. 🪶 | ⏳ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 He Won Olympic Gold on Rat Poison 🏅<br>📅 When Cleveland Released 1.5 Million Balloons 🎈 | ⏳ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 He Won Olympic Gold on Rat Poison 🏅<br>📅 When Cleveland Released 1.5 Million Balloons 🎈 |
 | **Tue Dec 29** | 📅 Russia Made Men Pay to Keep Their Beards 🧔<br>📅 The Girls Who Glowed in the Dark ☢️ | 📅 Russia Made Men Pay to Keep Their Beards 🧔<br>📅 This War Lasted 38 Minutes ⏱️ | 📅 The Part of Pompeii Nobody Tells You 🌋<br>📅 They Put a Dead Pope on Trial 💀<br>⏳ Why Japan Eats KFC on Christmas 🍗🎄 | 📅 The Part of Pompeii Nobody Tells You 🌋<br>📅 They Put a Dead Pope on Trial 💀<br>⏳ Why Japan Eats KFC on Christmas 🍗🎄 |
@@ -43,7 +43,7 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 | 45 | The Pony Express Only Lasted a Year and a Half 🐎 | ⏳ Jan 25 | ✅ Dec 26 | 📅 Dec 31 | 📅 Dec 31 |
 | 59 | Christmas Was Illegal in Boston 🚫🎄 | ✅ Dec 26 | ✅ Dec 26 | ⏳ Dec 27 | ⏳ Dec 27 |
 | 194 | They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | 📅 Dec 27 | ✅ Dec 26 | 📅 Jan 2 | 📅 Jan 2 |
-| 197 | New York Rioted for 8 Days Over Hats 🎩 | ⏳ Jan 27 | 📅 Jan 28 | 📅 Dec 26 | 📅 Dec 26 |
+| 197 | New York Rioted for 8 Days Over Hats 🎩 | ⏳ Jan 27 | 📅 Jan 28 | ✅ Dec 26 | ✅ Dec 26 |
 | 44 | The Leaning Tower Started Leaning Before It Was Finished 🗼 | ⏳ Jan 28 | 📅 Dec 27 | 📅 Jan 1 | 📅 Jan 1 |
 | 58 | Army Cadets Rioted Over Eggnog on Christmas 🥛 | 📅 Dec 27 | 📅 Dec 27 | ⏳ Dec 28 | ⏳ Dec 28 |
 | 198 | The Plague That Made People Dance for Days 💃 | ⏳ Jan 31 | 📅 Jan 31 | 📅 Dec 27 | 📅 Dec 27 |
@@ -126,15 +126,15 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 | 212 | They Paid People to Kill Rats. It Backfired. 🐀 | ⏳ Feb 6 | 📅 Feb 7 | ⏳ Feb 6 | ⏳ Feb 6 |
 | 221 | He Flew to 16,000 Feet in a Lawn Chair 🎈 | ⏳ Feb 7 | 📅 Feb 8 | ⏳ Feb 7 | ⏳ Feb 7 |
 | 224 | Someone Hijacked Live TV and Was Never Caught 📺 | ⏳ Feb 7 | 📅 Feb 8 | ⏳ Feb 7 | ⏳ Feb 7 |
-| 232 | A Paperboy Dropped a Nickel and Found a Spy 🪙 | ⏳ Feb 8 | ⏳ Feb 9 | ⏳ Feb 8 | ⏳ Feb 8 |
-| 256 | Why Did 9 Hikers Cut Their Way Out? 🏔️ | ⏳ Feb 8 | ⏳ Feb 9 | ⏳ Feb 8 | ⏳ Feb 8 |
-| 223 | He Held a Funeral for 30,000 Pizzas 🍕 | ⏳ Feb 9 | ⏳ Feb 10 | ⏳ Feb 9 | ⏳ Feb 9 |
-| 226 | A Fake Doctor Did Real Surgery on a Warship 🩺 | ⏳ Feb 9 | ⏳ Feb 10 | ⏳ Feb 9 | ⏳ Feb 9 |
-| 246 | Australia Gave NASA a Ticket for Littering 🎫 | ⏳ Feb 10 | ⏳ Feb 11 | ⏳ Feb 10 | ⏳ Feb 10 |
-| 249 | They Stole a Famous Composer's Head 🎼 | ⏳ Feb 10 | ⏳ Feb 11 | ⏳ Feb 10 | ⏳ Feb 10 |
-| 222 | Lightning Hit Him 7 Times ⚡ | ⏳ Feb 11 | ⏳ Feb 12 | ⏳ Feb 11 | ⏳ Feb 11 |
-| 238 | A Butcher Said He Was Her Long Lost Son ⚖️ | ⏳ Feb 11 | ⏳ Feb 12 | ⏳ Feb 11 | ⏳ Feb 11 |
-| 250 | They Fought a War Over a Guy's Ear 👂 | ⏳ Feb 12 | ⏳ Feb 13 | ⏳ Feb 12 | ⏳ Feb 12 |
+| 232 | A Paperboy Dropped a Nickel and Found a Spy 🪙 | ⏳ Feb 8 | 📅 Feb 9 | ⏳ Feb 8 | ⏳ Feb 8 |
+| 256 | Why Did 9 Hikers Cut Their Way Out? 🏔️ | ⏳ Feb 8 | 📅 Feb 9 | ⏳ Feb 8 | ⏳ Feb 8 |
+| 223 | He Held a Funeral for 30,000 Pizzas 🍕 | ⏳ Feb 9 | 📅 Feb 10 | ⏳ Feb 9 | ⏳ Feb 9 |
+| 226 | A Fake Doctor Did Real Surgery on a Warship 🩺 | ⏳ Feb 9 | 📅 Feb 10 | ⏳ Feb 9 | ⏳ Feb 9 |
+| 246 | Australia Gave NASA a Ticket for Littering 🎫 | ⏳ Feb 10 | 📅 Feb 11 | ⏳ Feb 10 | ⏳ Feb 10 |
+| 249 | They Stole a Famous Composer's Head 🎼 | ⏳ Feb 10 | 📅 Feb 11 | ⏳ Feb 10 | ⏳ Feb 10 |
+| 222 | Lightning Hit Him 7 Times ⚡ | ⏳ Feb 11 | 📅 Feb 12 | ⏳ Feb 11 | ⏳ Feb 11 |
+| 238 | A Butcher Said He Was Her Long Lost Son ⚖️ | ⏳ Feb 11 | 📅 Feb 12 | ⏳ Feb 11 | ⏳ Feb 11 |
+| 250 | They Fought a War Over a Guy's Ear 👂 | ⏳ Feb 12 | 📅 Feb 13 | ⏳ Feb 12 | ⏳ Feb 12 |
 | 231 | The Fake Officer Who Fooled Hitler 🕵️ | ⏳ Feb 12 | ⏳ Feb 13 | ⏳ Feb 12 | ⏳ Feb 12 |
 | 225 | She Went Over Niagara Falls in a Barrel. At 63. 🛢️ | ⏳ Feb 13 | ⏳ Feb 14 | ⏳ Feb 13 | ⏳ Feb 13 |
 | 257 | The Lake That Killed 1,700 People in One Night 🌫️ | ⏳ Feb 13 | ⏳ Feb 14 | ⏳ Feb 13 | ⏳ Feb 13 |

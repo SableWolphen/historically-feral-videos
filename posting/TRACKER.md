@@ -12,9 +12,9 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | App | Live | Scheduled | Planned | Skip | Missing, no day yet |
 |---|---|---|---|---|---|
 | Tiktok | 14 | 50 | 83 | 0 | 0 |
-| Youtube | 11 | 88 | 48 | 0 | 0 |
-| Instagram | 1 | 26 | 120 | 0 | 0 |
-| Facebook | 0 | 26 | 121 | 0 | 0 |
+| Youtube | 11 | 97 | 39 | 0 | 0 |
+| Instagram | 2 | 25 | 120 | 0 | 0 |
+| Facebook | 1 | 25 | 121 | 0 | 0 |
 
 | # | Video | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|---|
@@ -85,7 +85,7 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 194 | alcatraz heads | set Dec 27 7PM | live Dec 26 | set Jan 2 8PM | set Jan 2 8PM |
 | 195 | major general penguin | plan Jan 24 7PM | set Jan 25 | set Jan 7 8AM | set Jan 7 8AM |
 | 196 | rats in court | plan Jan 27 11AM | set Jan 27 | set Jan 11 7PM | set Jan 11 7PM |
-| 197 | straw hat riot | plan Jan 27 7PM | set Jan 28 | set Dec 26 8PM | set Dec 26 8PM |
+| 197 | straw hat riot | plan Jan 27 7PM | set Jan 28 | live Dec 26 | live Dec 26 |
 | 198 | dancing plague | plan Jan 31 10AM | set Jan 31 | set Dec 27 12PM | set Dec 27 12PM |
 | 199 | balloonfest | plan Jan 29 11AM | set Jan 29 | set Dec 28 12PM | set Dec 28 12PM |
 | 200 | headless chicken | live Dec 23 (older version) | set Jan 26 | plan Jan 5 3PM | plan Jan 5 3PM |
@@ -117,15 +117,15 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 212 | rat tails | plan Feb 6 7PM | set Feb 7 | plan Feb 6 | plan Feb 6 |
 | 221 | lawn chair | plan Feb 7 10AM | set Feb 8 | plan Feb 7 | plan Feb 7 |
 | 224 | tv hijack | plan Feb 7 7PM | set Feb 8 | plan Feb 7 | plan Feb 7 |
-| 232 | spy nickel | plan Feb 8 11AM | plan Feb 9 | plan Feb 8 | plan Feb 8 |
-| 256 | dyatlov pass | plan Feb 8 7PM | plan Feb 9 | plan Feb 8 | plan Feb 8 |
-| 223 | pizza funeral | plan Feb 9 11AM | plan Feb 10 | plan Feb 9 | plan Feb 9 |
-| 226 | fake doctor | plan Feb 9 7PM | plan Feb 10 | plan Feb 9 | plan Feb 9 |
-| 246 | space littering | plan Feb 10 11AM | plan Feb 11 | plan Feb 10 | plan Feb 10 |
-| 249 | haydns head | plan Feb 10 7PM | plan Feb 11 | plan Feb 10 | plan Feb 10 |
-| 222 | lightning man | plan Feb 11 11AM | plan Feb 12 | plan Feb 11 | plan Feb 11 |
-| 238 | lost son | plan Feb 11 7PM | plan Feb 12 | plan Feb 11 | plan Feb 11 |
-| 250 | war of the ear | plan Feb 12 11AM | plan Feb 13 | plan Feb 12 | plan Feb 12 |
+| 232 | spy nickel | plan Feb 8 11AM | set Feb 9 | plan Feb 8 | plan Feb 8 |
+| 256 | dyatlov pass | plan Feb 8 7PM | set Feb 9 | plan Feb 8 | plan Feb 8 |
+| 223 | pizza funeral | plan Feb 9 11AM | set Feb 10 | plan Feb 9 | plan Feb 9 |
+| 226 | fake doctor | plan Feb 9 7PM | set Feb 10 | plan Feb 9 | plan Feb 9 |
+| 246 | space littering | plan Feb 10 11AM | set Feb 11 | plan Feb 10 | plan Feb 10 |
+| 249 | haydns head | plan Feb 10 7PM | set Feb 11 | plan Feb 10 | plan Feb 10 |
+| 222 | lightning man | plan Feb 11 11AM | set Feb 12 | plan Feb 11 | plan Feb 11 |
+| 238 | lost son | plan Feb 11 7PM | set Feb 12 | plan Feb 11 | plan Feb 11 |
+| 250 | war of the ear | plan Feb 12 11AM | set Feb 13 | plan Feb 12 | plan Feb 12 |
 | 231 | man who never was | plan Feb 12 7PM | plan Feb 13 | plan Feb 12 | plan Feb 12 |
 | 225 | niagara barrel | plan Feb 13 10AM | plan Feb 14 | plan Feb 13 | plan Feb 13 |
 | 257 | killer lake | plan Feb 13 7PM | plan Feb 14 | plan Feb 13 | plan Feb 13 |
