@@ -177,7 +177,7 @@ M: Doesn't that kill you?
 H: Not the way he did it. It was so fast that it mostly just ran along the outside of him. He'd worked it all out. Please don't try it.
 M(happy): So THAT'S how you answer the dogs.
 H(happy): That's how you answer the dogs! He's going, look! It's fine! I'm FINE!
-[pic sky:day:sea:hills | west happy ; tesla happy | wave .5 1360 1.0 ; powerpole .85 1330 .6 | Niagara Falls, 1895]
+[pic sky:day:sea:hills | west happy ; tesla happy | bigwave .5 1360 1.0 ; powerpole .85 1330 .6 | Niagara Falls, 1895]
 H: And right after that, they needed somebody to put a power plant on Niagara Falls. And they gave it to Westinghouse. And when he was a kid, Tesla had seen a picture of the falls. And he'd told his uncle that one day he'd go to America, and he'd put a big wheel under there.
 M(happy): And he DID it!
 H(happy): He did it. And in 1896, they threw the switch. And there were street cars running in Buffalo, more than twenty miles away. Off of a waterfall.

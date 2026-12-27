@@ -1,0 +1,176 @@
+And there's a ship on fire :: sky:day:sea:hills | kid:shock:point | ship .68 1290 .9 steam ; fire .68 1200 .8 | T:DECEMBER 6, 1917
+The flames are green :: burst:gold | kid:happy:cheer kid2:happy:point | fireworks .5 900 1.2 | S:POP! POP! POP!
+There's a tower of black smoke :: sky:day:sea:hills | | ship .5 1290 .9 steam ; bigcloud .5 1000 1 | S:FWOOOSH!
+And everybody in town's stopping :: town | mom:happy:point mikmaq:neutral:chin sailor2:happy:point | | B:OOH, LOOK!
+The kids are on their way :: town | kid:laugh:point kid2:laugh:cheer | smoke .8 1150 .9 | S:WOW!
+And the moms bring their babies :: home | mom:happy:hold:baby | smoke .8 1050 .6 | B:SO PRETTY!
+Because what none of them know :: burst:red | sailor:shock:cover | ship .72 1330 1 steam | S:IT'S A GIANT BOMB
+And only a handful of people :: town | cap:shock:point mackey:shock:cover | | T:THEY KNOW | run
+And nobody can understand :: town | cap:shout:cheer mom:neutral:shrug kid:neutral:shrug | | B:COUREZ! COUREZ!
+It'd be the biggest explosion :: burst:red | | blast .5 1450 1.5 | S:BIGGEST BLAST EVER | shake
+And there's a man named Vince :: office | vince:neutral:down | phone .75 1330 .8 | T:VINCE COLEMAN
+And he's up, and he's got :: office | vince:worried:hold:paper | door .8 1330 1 | B:TIME TO GO! | run
+And then he stops. :: office | vince:shock:cover | door .8 1330 1 | S:WAIT...
+He remembered that there's a train :: ntown | | train .5 1330 1 | S:CHOO CHOO!
+Minute by minute. :: burst:blue | | bigclock .5 1270 1.2 | S:TICK TOCK
+And the Germans have submarines :: sea | | sub .3 1420 .9 ; ship .75 1250 .7 steam | S:TORPEDO!
+So ships can't cross on their own :: sea | sailor:worried:chin | ship .75 1250 .7 steam | B:ALL ALONE?
+They've got to meet up :: sea | | ship .22 1260 .55 steam ; ship .5 1290 .7 steam ; ship .8 1260 .55 steam | T:STRENGTH IN NUMBERS
+There's a big round basin :: sky:day:sea:hills | sailor:happy:point | ship .55 1250 .4 steam ; ship .72 1250 .4 steam ; ship .88 1250 .4 steam | S:ROOM FOR 100!
+It's a skinny little channel :: sky:day:sea:hills | sailor2:worried:hold:paper | | T:THE NARROWS
+And right on the hill, above :: town | mom:happy:wave kid:happy:wave | | T:RICHMOND
+Wooden houses, and a school :: town | | school .3 1330 .8 ; church .7 1330 .8 | S:DING DONG!
+And right across the water :: sky:day:sea:hills | mikmaq2:smile:down mikmaq:smile:wave | | T:TURTLE GROVE
+They had a school. :: sky:day:grass:hills | mikmaq:happy:point kid2:happy:cheer | school .8 1330 .8 | S:RING RING!
+And the government had just been :: sky:day:grass:hills | judge:neutral:hold:paper mikmaq:sad:down | | B:YOU HAVE TO MOVE
+They were packing up. :: sky:day:grass:hills | mikmaq2:sad:down mikmaq:sad:down | sack .5 1370 1 ; chest .8 1330 .9 |
+She's old, and she's slow. :: sea | cap:tired:shrug | ship .7 1290 .9 steam | S:CREEEAK...
+And the workers who are loading :: deck | sailor:worried:hold:pail sailor2:worried:down | barrel .8 1330 1 | S:TIPTOE... TIPTOE...
+That's an explosive that's :: burst:red | sailor:shock:point | barrel .75 1430 1.5 | S:STRONGER THAN TNT!
+And then at the last minute :: ndeck | sailor2:shock:hold:pail | barrel .3 1330 .9 ; barrel .65 1330 .9 ; barrel .82 1330 .9 | T:EVEN MORE BARRELS
+And that's like super gasoline. :: burst:red | cap:shock:cover | barrel .72 1430 1.4 ; fire .85 1430 .7 | S:SUPER GASOLINE!
+And there's steel, too :: sea | | ship .5 1300 1.2 steam | T:A GIANT HAND GRENADE
+So that everyone knows. :: sea | sailor:shout:point | ship .7 1290 .9 steam | B:DANGER! STAY BACK!
+And the captain, Aime :: deck | cap:worried:chin | | B:NO FLAG TODAY
+If a German submarine sees :: sea | | sub .3 1420 .9 ; ship .75 1250 .7 steam | S:FOUND YOU!
+So they get to Halifax on :: ndeck | cap:tired:down mackey:neutral:hold:lamp | | T:DECEMBER 5
+And there's a net across :: sky:night:sea:hills | | subnet .5 1330 1.2 | S:NO SUBMARINES!
+And it's just closed for the night :: sky:night:sea:hills | sailor2:neutral:wave cap:shock:shrug | | B:COME BACK TOMORROW
+She's called the Imo. :: sky:dusk:sea:hills | imo:angry:down | ship .7 1290 .9 steam | T:THE IMO
+And she's empty. :: deck | imo:determined:point hayesp:neutral:chin | | B:TO NEW YORK!
+And her coal came late. :: deck | hayesp:tired:shrug imo:angry:fist | rock .8 1330 .7 | S:FINALLY...
+And her captain's really annoyed. :: burst:red | imo:angry:fist | bigclock .75 1330 1.1 6.10 | S:GRRRR!
+And ships are supposed to drive :: sky:day:sea:hills | | ship .25 1300 .6 steam ; ship .75 1230 .5 steam | T:STAY ON THE RIGHT
+And the Imo's late, and :: sky:day:sea:hills | imo:determined:point | ship .7 1290 .9 steam | S:VROOOM! | run
+And she passes one ship :: sky:day:sea:hills | sailor:shock:cheer | ship .7 1290 .9 steam | B:WRONG SIDE!
+And then there's a tugboat. :: sky:day:sea:hills | hayesp:worried:point | boat .7 1300 .8 | S:TOOT TOOT!
+So now she's coming down :: burst:red | imo:angry:down hayesp:shock:cover | | T:WRONG SIDE OF THE ROAD
+She's on the correct side. :: sky:day:sea:hills | mackey:smile:down | ship .7 1290 .9 steam | T:RIGHT SIDE
+And her pilot's Francis Mackey :: deck | mackey:smug:point cap:neutral:down | | T:24 YEARS, 0 ACCIDENTS
+And he sees this ship :: deck | mackey:shock:point | | B:UH... HELLO?
+One time. :: sky:day:sea:hills | mackey:determined:cheer | | S:TOOOOOT!
+The other ship blows two. :: sky:day:sea:hills | imo:angry:cheer | | S:TOOT! TOOT!
+So he blows one again. :: burst:blue | mackey:angry:fist | | S:TOOOOOT!
+And they blow two again. :: burst:red | imo:shout:fist | | S:TOOT! TOOT!
+And people on the shore :: town | mom:neutral:chin kid:neutral:point | | B:WHAT'S GOING ON?
+And at the last second, Mackey :: deck | mackey:shout:point cap:shock:cover | | B:HARD LEFT! | run
+They would've just slid right :: sky:day:sea:hills | | ship .25 1300 .8 steam ; ship .78 1300 .8 steam | S:PHEW!
+But the Imo threw her engines :: deck | imo:shout:point hayesp:shock:down | | B:REVERSE! REVERSE!
+And it went straight into the side :: burst:red | mackey:shock:cover cap:shock:cover | | S:CRRRUNCH! | shake
+And it wasn't even that hard. :: deck | cap:worried:chin | | B:JUST A BUMP?
+But it knocked over some :: deck | sailor:shock:point | barrel .55 1330 .8 ; barrel .8 1330 .8 | S:GLUG GLUG GLUG
+And then the Imo pulled back :: sky:day:sea:hills | | ship .2 1300 .8 steam ; ship .8 1300 .8 steam | S:SCREEEECH!
+And there were sparks. :: burst:gold | sailor:shock:cover | fire .75 1430 .8 | S:SPARK!
+And there's no way to put it out :: deck | cap:shock:cheer | fire .6 1330 1 ; fire .82 1330 .8 | B:EVERYBODY OFF!
+And forty-one men get into :: sky:day:sea:hills | sailor:shock:down | lifeboat .3 1400 .9 ; lifeboat .75 1400 .9 | S:41 MEN, 2 BOATS
+And they've never rowed so hard :: sky:day:sea:hills | sailor:determined:hold:shovel cap:shock:point | | S:ROW! ROW! ROW! | run
+And they get to the other side :: sky:day:grass:hills | cap:shock:down sailor:shock:down | tree .8 1330 1.2 | S:RUN!!! | run
+And one of them grabs a baby :: sky:day:grass:hills | sailor:determined:hold:baby mikmaq2:shock:cheer | | B:HEY!!! | run
+Because he knows that she'll :: sky:day:grass:hills | mikmaq2:shout:point sailor:worried:hold:baby | | B:GIVE HIM BACK! | run
+And it saved both of them. :: burst:gold | mikmaq2:sad:hold:baby sailor:tired:down | | S:SAFE
+And the empty ship's just floating :: sky:day:sea:hills | | ship .5 1290 1 steam ; fire .5 1190 1 | S:CRACKLE...
+And it drifts across the harbor :: sky:day:sea:hills | | ship .7 1290 .9 steam ; fire .7 1190 .8 ; house .2 1330 .8 | S:BUMP
+There are people in all the windows :: town | mom:happy:point kid2:happy:cheer | smoke .8 1150 .9 | B:IT'S LIKE A SHOW!
+They've got this beautiful new :: town | fire:smug:point | car .7 1330 1.2 | S:VROOOM!
+And they call her the Patricia. :: burst:red | fire:happy:cheer | car .7 1430 1.3 | T:PATRICIA
+And there's a tugboat out there :: sky:day:sea:hills | sailor2:determined:hold:pail | boat .6 1300 .9 ; fire .85 1280 .8 | S:SPLASH! SPLASH!
+And a boat from the Navy's :: sky:day:sea:hills | sailor:determined:point | ship .72 1290 .9 steam ; fire .72 1190 .8 | B:PULL HER AWAY!
+He's a train dispatcher. :: office | vince:happy:hold:phone | | S:TAP TAP TAP
+He's got a wife named Frances :: home | mom:happy:down vince:happy:down kid:happy:wave | | T:HIS FAMILY
+And his office is only about :: sky:day:sea:hills | vince:neutral:point | ship .75 1290 .7 steam ; fire .75 1210 .6 | T:750 FEET AWAY
+And a sailor comes running in :: office | sailor:shout:cheer vince:shock:cover | door .85 1330 1 | B:GET OUT! IT'S A BOMB! | run
+And Vince and his boss start :: town | vince:shock:down bur:shock:down | | S:RUN! | run
+And then he remembers the train :: town | vince:shock:cover | train .75 1200 .5 | T:THE TRAIN!
+It's got about three hundred :: room:7a4a3a:floor:window | mom:sleep:down kid2:smile:wave boston:neutral:hold:newspaper | | T:300 PEOPLE
+And the track runs right along :: sky:day:sea:hills | | train .3 1330 .8 ; ship .8 1230 .6 steam ; fire .8 1160 .6 | S:CHUGGA CHUGGA
+And he went back inside. :: office | vince:determined:down | door .82 1330 1 |
+And he sat down at his telegraph :: office | vince:determined:point | phone .7 1330 1 | S:TAP. TAP. TAP.
+At nine oh four, and thirty-five :: burst:red | | bigclock .5 1270 1.2 9.04 | S:9:04 | flash
+The middle of it got almost :: burst:gold | | sun .5 1000 1.6 | S:HOT AS THE SUN | shake
+It was gone. :: sky:storm:sea:hills | | smoke .5 1250 1.5 |
+It turned into bits of hot metal :: storm | sailor2:shock:cover | rock .3 1000 .5 ; rock .6 900 .4 ; rock .8 1050 .6 | S:CLANG! CLANG! | shake
+They found part of her anchor :: field | soldier:shock:point | crater .7 1370 1 | S:2 MILES AWAY!
+The barrel off one of the guns :: snow | mackey:shock:chin | cannon .7 1330 1 | S:3 MILES AWAY!
+It broke windows in towns :: town | boston:shock:cover | brokenwindow .72 1330 1.2 | S:CRASH!
+All of the water had been :: sky:storm:mud | | ship .75 1290 .7 steam ; rock .3 1370 .8 | T:THE BOTTOM OF THE HARBOR
+And then it came back. :: sky:storm:sea | | bigwave .5 1360 1.8 | S:WHOOOOSH! | shake
+It picked up the Imo :: sky:storm:sea | | bigwave .4 1360 1.4 ; ship .72 1050 .8 steam | S:UP SHE GOES! | shake
+And it went right over Turtle :: sky:storm:sea:hills | | bigwave .5 1400 1.5 |
+About sixteen hundred people died :: sky:dusk:snow | | flower .5 1370 1.2 | T:DECEMBER 6, 1917
+And every building for more :: sky:storm:mud | soldier:sad:down | smoke .3 1250 .9 ; smoke .75 1250 .9 |
+There was a sailor named Charles :: sky:storm:mud | sailor:neutral:wave | | T:CHARLES MAYERS
+And the blast picked him up :: sky:day:clouds | sailor:shock:cheer | cloudsea .5 1400 1 | S:WHEEEEE!? | shake
+And he came down on top :: sky:storm:grass:hills | sailor:shock:shrug | | B:...I'M ALIVE?
+And all that he had on was :: burst:blue | sailor2:shock:cover | | S:JUST BOOTS!
+And there was the driver :: sky:storm:mud | fire:tired:down | | T:BILLY WELLS
+He'd still got a piece :: sky:storm:mud | fire:shock:shrug | car .75 1370 .8 | T:STILL HOLDING THE WHEEL
+They found him a few days later. :: office | bur:sad:down | flower .6 1330 1 ; phone .8 1330 .8 |
+Because people had just started :: sky:storm:mud | mom:determined:hold:shovel soldier:determined:hold:shovel | | S:DIG!
+And there's an army base right :: sky:storm:mud | | fort .5 1330 1 ; smoke .7 1100 .9 | T:MORE EXPLOSIVES?!
+And somebody yells that it's :: sky:storm:mud | soldier:shout:cheer | | B:IT'S GOING TO BLOW! | run
+Get up to the hill! :: sky:storm:grass:hills | mom:shock:down kid:shock:down soldier:shout:point | | S:GO! GO! GO! | run
+They just kept on digging :: sky:storm:mud | mikmaq:determined:down mom:determined:down | rock .5 1370 .8 | B:I'M NOT LEAVING
+And it turned out that it was :: sky:storm:mud | soldier:sad:shrug | smoke .7 1250 .8 | S:JUST STEAM
+Somebody had put water on the :: sky:storm:mud | soldier:tired:hold:pail | | S:SPLASH
+And everything was on fire. :: nfield | | house .3 1330 1 ; fire .35 1250 .9 ; house .7 1330 1 ; fire .7 1230 1 | S:FWOOOSH!
+The light goes faster than :: burst:gold | kid2:neutral:chin | | S:FLASH! | flash
+And then they leaned in closer. :: home | mom:neutral:point kid:neutral:chin | | S:...
+And then the glass came in. :: burst:red | | brokenwindow .5 1330 1.6 | S:CRASH! | shake
+There were about nine thousand :: hospital | doc:shock:cover nurse:worried:down | | T:9,000 HURT
+There weren't enough eye doctors :: hospital | nurse:worried:chin | | B:WE NEED MORE DOCTORS
+And he operated for almost :: hospital | doc:tired:chin | clock .75 1000 1 | T:2 DAYS, NO SLEEP
+It's one of the reasons that Canada :: hospital | nurse:smile:down kid2:smile:down | | T:HELPING BLIND PEOPLE
+School started late in the winter. :: sky:day:street:modern | kid:happy:down | school .72 1330 1 | T:NOT OPEN YET
+Or they were at home, up on :: home | kid2:happy:chin | |
+There was one family, the Jacksons :: snow | mom:sad:down | grave .6 1330 1 ; flower .8 1370 1 | T:THE JACKSONS
+They'd all lived on the same :: sky:dusk:street:modern | | house .3 1330 .9 ; house .7 1330 .9 |
+Because it was a cold morning :: home | mom:shock:cover | fire .72 1330 1 | S:STOVES EVERYWHERE!
+And there were twenty-five thousand :: nsnow | mom:sad:hold:baby kid:sad:cover | | B:WHERE DO WE SLEEP?
+And the next day, there's a blizzard :: nsnow | soldier:shock:cover | | S:WHOOOOSH! | snow shake
+People were living in tents :: nsnow | kid:worried:cover mom:worried:down | tent .75 1330 1 | S:BRRR! | snow
+The day after, there's a soldier :: sky:storm:snow | soldier:tired:down | rubble .74 1370 1 | | snow
+And he hears something. :: sky:storm:snow | soldier:shock:chin | rubble .74 1370 1 | S:WAAH! | snow
+And under the stove :: sky:storm:snow | soldier:determined:hold:shovel | rubble .74 1370 1 | S:DIG DIG DIG! | snow
+And there's a baby in there. :: burst:gold | soldier:shock:hold:baby | | S:A BABY!!! 
+She's twenty-three months old! :: burst:gold | soldier:laugh:hold:baby | | T:ANNIE!
+And the ashes were still warm. :: burst:gold | | fire .5 1430 .9 | S:TOASTY!
+She lived to be ninety-five. :: home | annie:laugh:wave | cake .72 1330 1.2 | T:ASHPAN ANNIE
+Historians argue about whether :: study | doc:neutral:chin bur:neutral:shrug | | B:MAYBE IT WAS JUST LATE?
+But it wasn't only one station :: sky:day:snow | bur:shock:hold:phone | powerpole .75 1330 1 | S:TAP TAP TAP!
+And then there was silence. :: office | bur:worried:cover | phone .72 1330 1 | S:...
+So they were already coming. :: sky:day:snow | | train .5 1330 1.1 | S:CHOO CHOO! | run
+There were six trains full :: sky:day:snow | doc:determined:point nurse:determined:down fire:determined:down | | S:WE'RE COMING! | run
+And the Governor sent a telegram :: hall | boston:determined:hold:paper | | B:WHAT DO YOU NEED?
+The wires were all down. :: storm | | powerpole .3 1330 1 ; powerpole .75 1330 1 | S:...
+And there was still no answer :: hall | boston:worried:hold:phone | | B:HELLO? HELLO?!
+He got a train together :: ntown | boston:shout:point | train .7 1330 .9 | B:GO! NOW! | run
+It was full of doctors, and nurses :: room:7a4a3a:floor:window | doc:determined:down nurse:determined:down | chest .85 1330 .9 |
+And it got stuck in the snow. :: nsnow | boston:shock:cover | train .7 1370 1 | S:STUCK! | snow
+And they got out, and they dug. :: nsnow | doc:determined:hold:shovel nurse:determined:hold:shovel boston:determined:hold:shovel | | S:DIG! DIG! DIG! | snow
+And one of the men in charge :: nsnow | judge:tired:down boston:sad:wave | | B:YOU CAME... | snow
+There were plumbers, and there :: sky:day:snow | sailor2:determined:hold:shovel boston:happy:wave | house .8 1330 .8 | S:READY TO HELP!
+And there were ladies who'd just :: home | mom:determined:hold:gift | pants .7 1330 1 ; coat .85 1330 1 | B:TAKE IT ALL!
+They stayed for months. :: sky:day:snow | boston:happy:hold:shovel | house .72 1330 1 | T:FOR MONTHS
+They built apartments. :: home | nurse:happy:point | painting .75 1000 1.2 | B:THERE. PERFECT!
+The first thing people said :: town | bur:angry:point | | B:IT WAS THE GERMANS!
+And it wasn't them. :: town | bur:gag:shrug | | B:OOPS...
+But the captain of the Mont-Blanc :: court | cap:worried:down mackey:worried:down | | B:US?!
+Mackey went to jail for a while. :: jail | mackey:sad:down | |
+And he'd been on the right side :: burst:blue | mackey:angry:shrug | | B:I WAS ON MY SIDE!
+And in the end, they said :: court | judge:neutral:point | gavel .75 1330 1.2 | T:50 / 50
+The coal was late. :: deck | imo:tired:shrug | rock .75 1330 .8 | T:FAULT NO. 1
+The gate closed early. :: sky:night:sea:hills | sailor2:neutral:shrug | subnet .75 1330 .7 | T:FAULT NO. 2
+Nobody told the harbor what :: office | hayesp:shock:shrug | | T:FAULT NO. 3
+Two captains were too proud :: burst:red | imo:angry:fist cap:angry:fist | | T:FAULT NO. 4
+There's a whole neighborhood :: town | mom:happy:point | house .75 1330 1 | T:THE HYDROSTONE
+And nothing in it burns. :: burst:blue | fire:smug:point | house .72 1430 1.2 | S:FIREPROOF!
+Because a year later, in December :: snow | kid:happy:down mom:smile:down | house .8 1330 .8 | T:DECEMBER 1918
+And they put a big Christmas tree :: sea | | ship .5 1290 1.1 steam ; xmastree .5 1130 .6 | S:HONK!
+To say thank you. :: snow | boston:shock:cheer | xmastree .72 1330 1 | B:FOR US?!
+And they've done it every single :: burst:gold | kid:laugh:cheer | xmastree .72 1430 1.1 | S:EVERY YEAR!
+They go out into the woods :: snow | mackey:determined:chin mikmaq:happy:point | pine .75 1330 1.4 | B:THAT ONE!
+And they drive it all the way :: snow | sailor2:happy:wave | wagon .7 1330 1 ; xmastree .7 1230 .7 | S:VROOOM!
+And if you're in Boston :: nsnow | boston:smile:down kid2:happy:point | xmastree .75 1330 1.3 |
+He'd have had maybe ten minutes. :: office | vince:sad:down | clock .75 1000 1 |
+And nobody would've ever known :: ntown | vince:sad:chin | train .75 1330 .7 |
+And every December 6th, just :: sky:day:snow:hills | mom:sad:down kid:sad:down soldier:sad:down | bells .75 1200 1 |

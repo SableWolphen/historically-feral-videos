@@ -253,3 +253,30 @@ def bazaar(c, t, o):   # a street of flat-roofed houses, arches and domes; opt n
         cel(c, P(('M', x + w / 2 - 44, 0), ('L', x + w / 2 - 44, -110), ('C', x + w / 2 - 44, -160, x + w / 2 - 10, -176, x + w / 2, -194), ('C', x + w / 2 + 10, -176, x + w / 2 + 44, -160, x + w / 2 + 44, -110), ('L', x + w / 2 + 44, 0), ('Z',)), '#6a3e2e', lw=8)
         for q in (.22, .78): cel(c, P(('M', x + w * q - 20, -h + 110), ('L', x + w * q - 20, -h + 60), ('Q', x + w * q, -h + 22, x + w * q + 20, -h + 60), ('L', x + w * q + 20, -h + 110), ('Z',)), W_, lw=6)
         x += w + 4; i += 1
+@pr
+def bigwave(c, t, o):   # a huge curling wave of water
+    cel(c, P(('M', -560, 20), ('C', -420, -260, -240, -560, 60, -590), ('C', 260, -600, 380, -470, 330, -380), ('C', 250, -450, 130, -400, 130, -270), ('C', 140, -130, 300, -30, 520, 20), ('Z',)), '#3f8fc0', light=(18, -14), lw=OUT)
+    for k in range(4): curve(c, (-400 + k * 90, -40), (-300 + k * 80, -200), (-180 + k * 60, -340), (-20 + k * 40, -430 + k * 22), lw=9, c='#8fd0ec')
+    cel(c, P(('M', -60, -560), ('C', 40, -660, 300, -660, 380, -520), ('C', 420, -440, 380, -350, 320, -350), ('C', 330, -420, 270, -470, 210, -450), ('C', 160, -520, 60, -520, 0, -510), ('C', -50, -500, -90, -530, -60, -560), ('Z',)), '#f4fbff', light=(8, -8), lw=OUT)
+    for i in range(7): cel(c, ellipse_path(360 + 40 * math.sin(i * 2.1 + t * 3) + i * 14, -560 + i * 62 + 12 * math.cos(t * 5 + i), 15 - i, 15 - i), '#f4fbff', lw=6)
+@pr
+def subnet(c, t, o):   # steel net with floats across a harbour
+    for x in range(-560, 561, 80): line(c, [(x, -60), (x, 320)], lw=9, c='#5a5a68')
+    for y in range(20, 321, 75): line(c, [(-560, y), (560, y)], lw=9, c='#5a5a68')
+    line(c, [(-600, -60), (600, -60)], lw=14)
+    for x in range(-520, 521, 130): cel(c, ellipse_path(x, -70 + 5 * math.sin(t * 2 + x), 40, 34), '#c8584a', light=(8, -8), lw=OUT)
+@pr
+def rubble(c, t, o):   # broken boards and bricks
+    r = random.Random(4)
+    for i in range(16):
+        x = r.uniform(-280, 200); y = -r.uniform(0, 190) * (1 - abs(x) / 340); c.save(); c.translate(x, y); c.rotate(r.uniform(-.7, .7)); w = r.choice((90, 190, 240)); box(c, -w / 2, -34, w, 40 if w > 100 else 54, r.choice(('#8a5a3a', '#a8704a', '#b8564a', '#9a9098')), 8); c.restore()
+@pr
+def bigclock(c, t, o):   # opt HH.MM
+    h, m = (o or '9.04').split('.'); h = int(h); m = int(m); cel(c, ellipse_path(0, -260, 260, 260), '#d8a848', light=(14, -12), lw=OUT); cel(c, ellipse_path(0, -260, 214, 214), '#fffaf0', lw=OUT)
+    for i in range(12): a = i * math.pi / 6; line(c, [(math.sin(a) * 180, -260 - math.cos(a) * 180), (math.sin(a) * 200, -260 - math.cos(a) * 200)], lw=12 if i % 3 == 0 else 7)
+    for a, l, w in (((h % 12 + m / 60) * math.pi / 6, 110, 20), (m * math.pi / 30, 160, 13)): line(c, [(0, -260), (math.sin(a) * l, -260 - math.cos(a) * l)], lw=w)
+    cel(c, ellipse_path(0, -260, 16, 16), '#c8584a', lw=6)
+@pr
+def coconuts(c, t, o):
+    for x, y in ((-130, -62), (0, -62), (130, -62), (-66, -165), (66, -165), (0, -262)):
+        cel(c, ellipse_path(x, y, 70, 64), '#7a4a2c', light=(12, -10), lw=OUT); [flat(c, ellipse_path(x + a, y + b, 9, 9), '#2c1810', lw=0) for a, b in ((-14, -14), (14, -14), (0, 10))]

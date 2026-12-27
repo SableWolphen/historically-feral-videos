@@ -1,0 +1,165 @@
+And there's a line of people :: town | worker:happy:down lady:happy:down cop:happy:down | | T:BOSTON, 1920
+It goes around the corner :: hall | lady:happy:hold:cash worker:happy:hold:cash miller:happy:hold:cash | | S:SO MANY PEOPLE!
+There's nuns in it. :: hall | nurse:happy:hold:cash cop:grin:hold:cash | | B:ME TOO!
+And at the front, there's :: burst:gold | ponzi:smug:wave | cash .75 1430 1.4 | S:TA-DA!
+You give me a hundred dollars. :: office | ponzi:grin:point worker:worried:hold:cash | | B:GIVE ME $100
+And in ninety days, I'll :: burst:gold | ponzi:laugh:cheer | cash .75 1430 1.5 | S:$100 INTO $150!
+They ran out of room for it. :: office | ponzi:shock:shrug | cash .3 1370 1 ; cash .72 1370 1 ; cash .88 1370 1 | S:TOO MUCH MONEY!
+It was in the trash cans. :: office | rose:gag:point | cans .72 1330 1 ; cash .8 1330 .9 | B:IN THE TRASH?!
+They were stacking it up :: office | ponzi:tired:up | door .75 1330 1 ; cash .75 1370 1.3 | S:SHOVE!
+And his name was Charles Ponzi. :: burst:red | ponzi:smug:shrug | | T:CHARLES PONZI
+And most people know the name. :: study | rose:neutral:chin | newspaper .75 1330 1.1 PONZI! | B:I'VE HEARD OF HIM
+It starts with a stamp. :: burst:blue | ponzi:grin:hold:letter | | S:A STAMP?!
+And the best part is that he :: study | miller:smug:wave | | B:ME FIRST!
+His family used to have money. :: home | poor:happy:down mama:happy:down | | T:ITALY, 1882
+And his friends there were all rich :: palace | poor:smug:hold:wine banker:laugh:hold:wine | | B:PUT IT ON MY TAB!
+He ran out of money, and :: town | poor:gag:shrug | wallet .75 1330 1.2 | S:EMPTY!
+And his family says, okay. :: home | mama:determined:point poor:shock:down | | B:GO TO AMERICA!
+And he lost almost all of it :: deck | poor:shock:cover boss:grin:hold:cash | | S:GAMBLING!
+And he said later, "I landed :: sky:day:sea:hills | poor:tired:shrug | statue .78 1290 1 | T:$2.50
+He washes dishes. :: home | poor:tired:hold:pail | pail .75 1330 1 | S:SCRUB SCRUB
+He sleeps on the floor of :: room:7a4a3a:floor:window | poor:sleep:down | | S:ZZZZZ | night
+And then they fire him :: room:7a4a3a:floor:window | boss:shout:point poor:shock:cheer | | B:YOU'RE FIRED! | run
+And he gets a job in a bank. :: hall | poor:happy:hold:quill | cash .75 1370 1 | T:A BANK JOB!
+Because the other banks are :: hall | banker:neutral:shrug | coins .75 1330 .7 | T:2%
+And Zarossi's paying six. :: burst:gold | boss:laugh:cheer | cash .75 1430 1.5 | S:6%!!!
+And Ponzi gets a look at :: hall | poor:shock:hold:newspaper | | B:WAIT A MINUTE...
+So he's paying the old customers :: burst:red | boss:smug:hold:cash | cash .75 1430 1 | T:NEW MONEY PAYS OLD PEOPLE
+That's the first time that he :: burst:blue | poor:grin:chin | bulb .75 1330 1.5 | S:DING!
+Zarossi packed up a suitcase :: sky:day:sand:mountains | boss:grin:hold:cash | chest .75 1370 1.2 | S:ADIOS! | run
+And he goes to visit one :: office | poor:worried:chin | | T:BROKE AGAIN
+And there's a checkbook. :: office | poor:smug:chin | paper .72 1330 1.1 | S:OOOH...
+So he writes himself a check. :: office | poor:grin:hold:quill | | B:TO: ME
+And the police notice right :: town | poor:smug:down cop:angry:point | coat .8 1330 1 | B:NICE SUIT, PAL
+And he gets three years :: jail | jail:sad:down | | S:CLANG!
+So he writes her a letter. :: jail | jail:grin:hold:quill | | B:DEAR MAMA...
+He's a special assistant to :: home | mama:happy:hold:letter | | B:HE WORKS AT A PRISON!
+That's two more years. :: jail | jail:gag:shrug | | S:CLANG! AGAIN!
+After prison, he's got a job :: sky:day:grass:hills | poor:tired:hold:shovel | tent .8 1330 .9 | T:ALABAMA
+And there's been an accident :: hospital | nurse:sad:down | hospitalbed .72 1330 1 |
+And the doctors say that she :: hospital | poor:worried:chin | hospitalbed .75 1330 1 | B:WHO WILL HELP HER?
+And he said, take it from me. :: burst:gold | poor:determined:up | | B:TAKE MINE
+And he was in the hospital :: hospital | poor:tired:down | hospitalbed .75 1330 1 | T:3 MONTHS
+And it cost him the job. :: sky:day:grass:hills | poor:sad:down boss:neutral:wave | | B:JOB'S GONE. SORRY.
+And he gets on a streetcar :: town | rose:smile:down ponzi:shock:cover | flower .5 1330 1 | S:BA-DUM!
+She's tiny, and she's smart :: burst:red | ponzi:happy:hold:flower | | S:IN LOVE!
+And she told her everything. :: home | mama:worried:hold:quill | letter .72 1330 1 | B:DEAR ROSE, ABOUT MY SON...
+And Rose married him anyway. :: church | rose:happy:hold:flower ponzi:laugh:cheer | bells .8 900 1 | S:DING DONG!
+He's got a little office, with :: office | ponzi:worried:shrug | wallet .75 1330 1 | S:FLOP! FLOP! FLOP!
+And then one day he opens up :: office | ponzi:neutral:hold:letter | | S:RIIIP
+And there's a little piece :: burst:blue | ponzi:shock:chin | paper .72 1330 1.3 | B:WHAT'S THIS?
+So let's say that you live :: sky:day:street:euro | lady:happy:hold:letter | | T:SPAIN
+But I'm in Boston, and you :: town | worker:sad:shrug | letter .72 1330 1 | B:NO STAMP...
+So you'd buy one of these. :: town | lady:happy:hold:paper | | T:A REPLY COUPON
+And they'll give me a stamp :: town | worker:happy:cheer | letter .72 1330 1.2 | S:SENT!
+It was a deal between the :: hall | banker:neutral:hold:quill editor:neutral:hold:paper | | T:1906
+And then there was a gigantic :: storm | | cannon .3 1370 1 ; blast .75 1300 .6 | S:BOOM! | shake
+But the coupon still costs :: burst:blue | ponzi:neutral:chin | paper .72 1330 1.2 | T:SAME OLD PRICE
+So if you take one American :: sky:day:street:euro | ponzi:grin:hold:cash | paper .75 1330 1.2 | S:66 COUPONS!
+And in Boston, that same :: town | ponzi:gag:shrug | paper .75 1330 .7 | T:ONLY 20 STAMPS
+And he wasn't even wrong :: burst:gold | ponzi:laugh:cheer | bulb .75 1330 1.6 | S:DING!
+And it couldn't ever work. :: burst:red | editor:neutral:point ponzi:shock:down | | S:NOPE!
+To make a million dollars :: sea | ponzi:gag:up | ship .72 1290 1 steam ; paper .72 1130 .8 | T:SHIPS FULL OF COUPONS
+And there were only about :: burst:blue | ponzi:shock:cover | paper .72 1330 1 | T:27,000 IN THE WHOLE WORLD
+When they checked, at the end :: office | pride:neutral:point | coins .75 1330 .8 | S:$61!
+But he's got a really good story. :: office | ponzi:grin:point | | B:LET ME TELL YOU A SECRET
+Because the real one, the one :: burst:blue | cop:neutral:shrug | | T:NOT INVENTED YET
+And he goes to a few of :: saloon | ponzi:smug:point worker:happy:hold:mug boss:neutral:hold:mug | | B:FIFTY PERCENT!
+And eighteen people sign up. :: office | worker:happy:hold:cash lady:happy:hold:cash | | T:18 PEOPLE
+In February, he pays them. :: office | ponzi:happy:hold:cash worker:shock:cheer | | S:PAID!
+So he takes money from Bob :: office | ponzi:grin:hold:cash | | S:YOINK!
+And Al tells everyone at work. :: factory | worker:laugh:cheer copcust:shock:down lady:shock:down | | B:IT WORKS!!!
+And ten more people come :: office | lady:happy:hold:cash copcust:happy:hold:cash miller:happy:hold:cash | | S:ME! ME! ME! | run
+You can hold it in your hand! :: burst:gold | worker:laugh:hold:cash | | S:IT'S REAL!
+And they said, keep it! :: office | worker:laugh:point ponzi:shock:hold:cash | | B:KEEP IT! DO IT AGAIN!
+They were bakers, and they :: town | lady:happy:down worker:happy:down mama:happy:down | | T:REGULAR PEOPLE
+A lot of them couldn't even :: hall | banker:angry:point worker:sad:down | | B:NO LOANS FOR YOU
+And he remembers your name. :: office | ponzi:happy:wave mama:happy:down | | B:MARIA! HOW'S THE BABY?
+He hired people to go out :: town | boss:grin:point lady:worried:chin | | B:PSST! WANT 50%?
+In February, he took :: office | ponzi:happy:hold:cash | cash .72 1370 .6 | S:$5,000
+In March, it was thirty :: office | ponzi:laugh:hold:cash | cash .72 1370 1 | S:$30,000
+In May it was more than :: office | ponzi:laugh:cheer | cash .3 1370 1 ; cash .72 1370 1.3 | S:$420,000
+And by July, it was a million :: burst:gold | ponzi:laugh:cheer | cash .25 1430 1.5 ; cash .75 1430 1.7 | S:$1,000,000 A WEEK!
+And people sold their houses. :: town | mama:happy:hold:cash | house .75 1330 1.1 | T:SOLD!
+And do you want to know who :: office | copcust:grin:wave cop:grin:wave | | B:HI, MR. PONZI!
+About three out of every four :: burst:blue | cop:happy:hold:cash copcust:happy:hold:cash | bigstar .5 1000 .8 | S:3 OUT OF 4 COPS
+It's got twelve rooms. :: field | ponzi:smug:point rose:happy:down | house .75 1330 1.4 | T:12 ROOMS!
+And it's got air conditioning :: palace | ponzi:grin:down | | S:AHHH... COOL!
+And he said that he was going :: burst:gold | ponzi:laugh:cheer | cash .75 1430 1.6 | S:CANNONBALL!
+He got a car, and it was :: field | ponzi:smug:wave | car .72 1330 1.4 | S:HONK HONK!
+And he brought his mother :: deck | mama:happy:cheer ponzi:happy:down | | B:MY BOY! SO RICH!
+So now she finally got to see :: palace | mama:happy:cheer ponzi:smile:down | |
+There was one that wouldn't :: hall | banker:smug:shrug ponzi:sad:down | | B:NO LOAN. BYE!
+So he put so much money :: hall | ponzi:smug:hold:cash banker:shock:cover | cash .8 1370 1 | S:THUD!
+And he told them that he :: burst:gold | ponzi:grin:point banker:shock:down | | B:I OWN THIS PLACE NOW
+And that's how he got forty :: town | worker:laugh:cheer lady:laugh:cheer cop:laugh:cheer | | S:40,000 FANS!
+And at the end of July :: office | editor:neutral:hold:newspaper | | T:THE BOSTON POST
+And the next morning, there :: town | worker:grin:hold:cash lady:grin:hold:cash mama:grin:hold:cash | | S:LET US IN! | run
+And the man who ran the paper :: office | editor:worried:chin | | B:HMM... SMELLS FISHY
+So he calls up Clarence Barron. :: office | barron:neutral:hold:phone editor:worried:hold:phone | | T:CLARENCE BARRON
+And Barron does the math. :: study | barron:determined:hold:quill | | S:SCRIBBLE!
+For this to be real, there'd :: burst:red | barron:shock:hold:paper | | S:160 MILLION?!
+And he says, and also, if :: office | barron:smug:point | | B:THEN WHY'S HIS MONEY IN A BANK?
+So people start to panic. :: town | worker:shock:cover lady:shock:cover | | S:PANIC! | run
+And they want their money back. :: town | worker:shout:fist lady:shout:fist mama:shout:fist | | B:GIVE IT BACK!
+And this is where everyone :: town | ponzi:shock:down | | S:RUN? | run
+He walked right out into :: town | ponzi:grin:wave worker:angry:down | | B:GOOD MORNING!
+And he had coffee and doughnuts :: town | ponzi:happy:hold:mug lady:shock:hold:mug | | S:FREE DOUGHNUTS!
+And he said, sure! :: town | ponzi:laugh:hold:cash worker:shock:hold:cash | | S:PAID! PAID! PAID!
+And they looked at the money. :: town | worker:neutral:hold:cash lady:neutral:chin | | S:HMMM...
+And a lot of them got out :: town | worker:happy:wave lady:happy:wave | | B:NEVER MIND!
+Somebody yelled that he was :: burst:gold | ponzi:smug:shrug worker:laugh:cheer | | B:YOU DISCOVERED MONEY!
+The papers went and found :: town | editor:shock:point miller:neutral:hold:paper | sack .8 1330 1 FLOUR | T:A GROCERY STORE IN NEW YORK
+And back in 1899, everybody :: burst:gold | miller:grin:hold:cash | | S:520%!!!
+The same exact thing! :: burst:red | miller:smug:shrug | | S:BROOKLYN, 1899
+And he went to prison for it. :: jail | miller:tired:down | | S:CLANG!
+And he said that he might be :: town | miller:smug:shrug editor:neutral:hold:quill | | B:MAYBE I'M DENSE, BUT...
+So we could've been calling :: burst:blue | miller:gag:cheer | | S:A MILLER SCHEME!
+His name's William McMasters. :: office | mcm:happy:wave ponzi:happy:down | | T:WILLIAM McMASTERS
+So McMasters is sitting there :: office | mcm:neutral:hold:paper | | S:FLIP... FLIP...
+And he starts to feel sick. :: burst:green | mcm:gag:cover | | S:URK!
+And he said that Ponzi couldn't :: office | ponzi:grin:shrug | | B:2 + 2 = 50!
+And he went to the Post. :: office | mcm:determined:point editor:shock:hold:quill | | B:I'VE GOT A STORY
+It says that Ponzi's millions :: town | worker:shock:hold:newspaper lady:shock:cover | | S:EXTRA! EXTRA!
+And his name, and I swear :: office | pride:smug:hold:paper | | T:EDWIN PRIDE. REALLY.
+And there's nothing to go :: office | pride:shock:shrug | paper .72 1330 1.1 | S:JUST NAMES!
+So the Post sends a reporter :: hall | editor:determined:point cop:neutral:chin | | B:KNOW THIS GUY?
+And they say, oh, sure. :: hall | cop:grin:point editor:shock:cover | | B:OH YEAH. HIM.
+And they pull out his mug :: burst:red | jail:gag:down | | S:CLICK! MUG SHOT | flash
+They just had to draw :: burst:gold | editor:grin:hold:quill | | S:ADD A MUSTACHE!
+He owed about seven million :: office | ponzi:tired:shrug pride:neutral:point | | S:OWES $7,000,000
+And he had about four. :: burst:blue | ponzi:gag:shrug | wallet .75 1330 1.4 | S:HAS $4,000,000
+And the whole thing, from :: jail | ponzi:sad:down cop:neutral:down | | T:8 MONTHS
+Six banks went under. :: hall | banker:shock:cover | | S:CLOSED! x6
+And people lost their houses. :: town | mama:sad:down worker:sad:down | house .85 1330 .9 |
+And it took eight years :: office | pride:tired:hold:quill | | T:8 YEARS LATER...
+They got back less than :: town | lady:sad:down | coins .72 1330 .5 | T:30 CENTS ON THE DOLLAR
+When he was on trial, there :: court | worker:happy:wave ponzi:happy:wave | | B:WE LOVE YOU, CHARLIE!
+They thought that the government :: town | worker:angry:fist lady:angry:fist | | B:LEAVE HIM ALONE!
+You need more new people every :: burst:blue | ponzi:worried:up | | S:MORE! MORE! MORE!
+And then you need everybody in :: burst:blue | ponzi:shock:cheer | earth .75 1000 .8 | S:ALL OF AMERICA!
+And then you run out of planet. :: burst:night | ponzi:gag:shrug | earth .75 1000 1 | S:UH OH!
+So he does three and a half years. :: jail | jail:tired:down | |
+And while he's waiting, he :: beach | ponzi:grin:down | | T:FLORIDA!
+And it's underwater! :: sky:day:jungle:river | ponzi:grin:point worker:shock:down | | S:IT'S A SWAMP!
+And he promises everybody :: burst:gold | ponzi:laugh:cheer | cash .75 1430 1.5 | S:200%!!!
+And he shaves his head. :: town | poor:worried:down cop:angry:point | | S:RUN! | run
+And he gets on a ship :: deck | poor:smug:wave | | T:JUST A SAILOR
+And then he tells one :: deck | poor:grin:point worker:shock:cover | | B:GUESS WHO I AM!
+And then they send him back :: deck | old:sad:down | | T:BACK TO ITALY
+And Rose stays in Boston. :: town | rose:sad:wave | | 
+She had a job, and she'd :: town | rose:determined:hold:cash mama:happy:down | | B:HERE. IT'S YOURS.
+And they wrote each other :: home | rose:smile:hold:letter | flower .75 1330 1 | T:DEAR ROSE...
+And his cousin got him a job :: sky:day:grass:hills | old:happy:wave | plane .72 1100 .9 | S:VROOOM!
+And then the war came, and :: stormfield | old:tired:shrug | plane .72 1330 .8 | S:SHUT DOWN
+And he was half blind, and :: hospital | old:tired:down | hospitalbed .75 1330 1 | T:BRAZIL
+He had seventy-five dollars. :: burst:blue | old:tired:shrug | coins .75 1330 .8 | T:$75
+And he told him, "I had given :: hospital | old:grin:point editor:neutral:hold:quill | | B:BEST SHOW EVER!
+And he said that it was easily :: burst:gold | ponzi:laugh:cheer | | S:TA-DA!
+One, it's guaranteed. :: burst:red | ponzi:grin:point | | S:1. "GUARANTEED!"
+Two, when you ask how it works :: burst:blue | ponzi:smug:chin | | S:2. "IT'S A SECRET"
+And three, everybody who tells :: burst:gold | worker:laugh:cheer lady:laugh:cheer | | S:3. "SO HAPPY!"
+In 2008, a man named Bernie :: burst:red | banker:smug:hold:cash | | S:$65 BILLION!
+It was the same trick. :: burst:red | banker:grin:point ponzi:grin:point | | B:NICE SUIT
+If your best friend showed up :: town | worker:laugh:hold:cash lady:shock:chin | | B:WANT IN?
+And subscribe! :: burst:gold | ponzi:grin:point | cash .75 1430 1.4 | S:50% GUARANTEED!

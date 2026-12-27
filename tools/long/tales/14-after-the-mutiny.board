@@ -1,0 +1,186 @@
+And there's an American ship :: sea | folger:neutral:point | ship .7 1290 .9 #f0e6d4 | T:PACIFIC OCEAN, 1808
+And they come up on a tiny :: sky:day:sea | folger:shock:chin | island .72 1290 1.1 | S:AN ISLAND?!
+It's just a rock. :: sky:day:sea | | island .5 1290 1.4 | S:...IN THE MIDDLE OF NOWHERE
+And there's smoke coming up :: sky:day:sea | folger:shock:point | island .72 1290 1.1 ; smoke .74 1050 .6 | S:SMOKE?!
+And there's three teenage boys :: sky:day:sea:hills | kid:happy:wave kid2:happy:wave | lifeboat .5 1430 1 | S:PADDLE! PADDLE!
+And they call out hello. :: sky:day:sea:hills | kid:laugh:wave | | B:GOOD MORNING, SIR!
+The captain says, who are you? :: deck | folger:shock:point kid:happy:down | | B:WHO ARE YOU?!
+And they say, we're English. :: deck | kid:happy:shrug folger:shock:down | | B:WE'RE ENGLISH!
+And they point at the rock. :: deck | kid:happy:point folger:shock:cover | island .8 1250 .6 | B:BORN THERE!
+And they say... :: burst:gold | kid:grin:wave | | S:"ALEC!"
+And the captain climbs up to :: jungle | folger:shock:chin | | S:HUFF... PUFF...
+It's the mutineers from the :: burst:red | christian:smug:down adams:grin:down quintal:angry:down | | T:THE MUTINEERS!
+They'd vanished off the face :: burst:night | folger:shock:cover | | S:GONE 18 YEARS!
+There've been about five movies :: study | bligh:smug:point christian:smug:point |  | B:IT'S ABOUT ME!
+They stop at the part where :: sky:gold:sea | | ship .5 1290 1 #f0e6d4 | T:THE END?
+There were fifteen men who got :: burst:red | adams:sad:down | | S:15 MEN... THEN 1
+In 1787, there's a captain :: deck | bligh:angry:point | | T:CAPTAIN WILLIAM BLIGH
+And the Navy gives him :: sea | bligh:neutral:down | ship .72 1290 .8 #f0e6d4 | T:HMS BOUNTY
+And his job is to sail to :: beach | bligh:determined:hold:paper | tree .75 1330 1 | S:1,000 BABY TREES!
+And he's supposed to bring them :: deck | bligh:neutral:point tman2:sad:down | tree .8 1330 .6 | T:CHEAP FOOD FOR ENSLAVED PEOPLE
+So they get to Tahiti, and :: beach | bligh:gag:shrug | | B:WRONG SEASON?!
+And there's food everywhere :: beach | christian:happy:down adams:laugh:cheer | coconuts .5 1370 1 | S:SNACKS!
+A lot of them have girlfriends. :: beach | mai:smile:down christian:happy:hold:flower | | S:AWW!
+They get tattoos. :: beach | adams:gag:down quintal:grin:down | | S:OW! OW! OW!
+Fletcher Christian's the second :: beach | christian:smug:wave | | T:FLETCHER CHRISTIAN
+And Bligh starts yelling again. :: deck | bligh:shout:point christian:angry:down | | S:BLAH! BLAH! BLAH!
+Over some coconuts. :: burst:red | bligh:shout:fist | coconuts .75 1430 1.3 | S:MY COCONUTS!
+He'd counted them! :: deck | bligh:angry:hold:quill | coconuts .75 1370 1 | B:...41, 42, 43...
+And three weeks out, right :: cabin | christian:angry:point bligh:shock:cheer | | B:WAKE UP! | night
+And they put Bligh in a rowboat. :: sky:gold:sea | bligh:angry:fist | lifeboat .5 1430 1.1 | S:SPLASH!
+With eighteen men. :: sky:gold:sea | bligh:shock:down heywood:shock:down folger:shock:down | lifeboat .5 1430 1.3 | S:SQUISH!
+And they just leave him there. :: sky:gold:sea | christian:sad:down | lifeboat .8 1290 .5 | B:...
+And Bligh said to him, Christian :: deck | bligh:sad:down christian:sad:cover | | B:YOU PLAYED WITH MY KIDS!
+And he says, "I am in hell. :: burst:red | christian:sad:cover | | S:WHAT HAVE I DONE?
+And everybody figures that they're :: storm | heywood:shock:cover bligh:determined:point | lifeboat .5 1430 1.1 | S:CRASH! | rain
+And he makes it. :: beach | bligh:tired:cheer | lifeboat .78 1370 .8 | S:3,600 MILES!
+An ounce of bread a day :: sea | bligh:tired:hold:mug heywood:tired:down | | T:ONE TINY SNACK A DAY
+He weighed it out on a little :: sea | bligh:determined:chin | coconuts .72 1330 .8 | S:EXACTLY ONE OUNCE!
+For forty-seven days. :: sea | bligh:tired:down | lifeboat .5 1430 1.1 | S:47 DAYS
+We're going with the other boat. :: sky:gold:sea | christian:worried:down | ship .72 1290 .9 #f0e6d4 | T:THE OTHER BOAT
+And he gets all the way home :: hall | bligh:shout:point folger:shock:down | | B:THEY STOLE MY SHIP!
+And the Navy sends out a warship :: sea | | ship .5 1290 1.2 #c8d0d8 | T:HMS PANDORA
+And they build a cage on :: deck | heywood:worried:down | bars .75 1330 1 | S:CLANG! CLANG!
+And he's got twenty-four men. :: deck | christian:worried:chin mccoy:neutral:down quintal:neutral:down | | T:25 MEN, NO PLAN
+Because the punishment for mutiny :: burst:red | christian:shock:cover | gavel .75 1330 1.3 | S:DEATH!
+And the British Navy never :: sea | | ship .25 1270 .7 #c8d0d8 ; ship .55 1290 .8 #c8d0d8 ; ship .85 1270 .7 #c8d0d8 | S:NEVER STOPS LOOKING
+They tried an island called Tubuai :: beach | christian:neutral:wave tman2:angry:down | | T:TUBUAI
+They got into a fight with :: beach | tman2:angry:fist quintal:angry:fist | | S:GO AWAY!
+And then they had to leave. :: sky:storm:sea | christian:sad:down | ship .75 1290 .8 #c8d0d8 | 
+And sixteen of them say, we're :: beach | heywood:happy:shrug christian:worried:down | | B:WE'RE STAYING!
+And Christian knows that's :: beach | christian:worried:point | | B:THEY'LL LOOK HERE FIRST
+The Pandora showed up, about :: sky:day:sea:hills | heywood:shock:cover | ship .72 1290 1 #c8d0d8 | S:UH OH!
+And they caught fourteen of them. :: beach | folger:angry:point heywood:shock:cheer | | B:GOTCHA!
+And they locked them up in that :: deck | heywood:sad:down | bars .5 1400 1.3 | S:CLANG!
+And then the ship hit a reef :: storm | | ship .5 1330 1 #c8d0d8 ; rock .3 1400 1 | S:CRUNCH! | rain shake
+And three of the others got :: court | bligh:neutral:down heywood:sad:down | gavel .8 1330 1 | T:GUILTY
+And he invites a bunch :: ndeck | christian:grin:wave mai:happy:down teio:happy:down | | S:PARTY!
+And that night, while everyone's :: ndeck | christian:determined:hold:razor | | S:SNIP!
+One woman jumped off, and she :: sky:night:sea:hills | teio:determined:cheer | | S:SPLASH!
+And there were some older :: sky:day:sea:hills | christian:neutral:point mai:sad:down | island .8 1270 .6 |
+There's nine mutineers. :: deck | christian:neutral:down young:neutral:down quintal:neutral:down | | T:9 MUTINEERS
+And there's six Polynesian men. :: deck | tman:neutral:down tman2:neutral:down | | T:6 POLYNESIAN MEN
+And there's twelve women, and :: deck | jenny:sad:down mai:sad:hold:baby teio:sad:down | | T:12 WOMEN, 1 BABY
+A few of them had wanted to come. :: burst:red | jenny:angry:point | | B:I DIDN'T!
+And he finds this one page. :: cabin | christian:shock:hold:paper | | S:FLIP... FLIP... OOH!
+It had water, and it had trees :: jungle | christian:happy:cheer | | S:EMPTY ISLAND!
+It's called Pitcairn. :: sky:day:sea | | island .5 1290 1.4 | T:PITCAIRN
+And there's nothing there. :: sea | christian:shock:shrug young:gag:shrug | | S:NOTHING?!
+The book was off by about :: burst:blue | christian:angry:hold:paper | | S:200 MILES OFF!
+And they went back and forth :: sea | quintal:tired:down young:tired:down | ship .8 1290 .7 #c8d0d8 | B:ARE WE THERE YET?
+And in January of 1790 :: sky:day:sea | christian:laugh:cheer | island .75 1290 1 | S:THERE IT IS!!!
+BECAUSE the map was wrong. :: burst:gold | christian:smug:point | | S:NOBODY CAN FIND IT!
+It's a real island, and :: sky:day:sea | christian:smug:hold:paper | island .75 1290 1 | T:THE PERFECT HIDEOUT
+The pigs, and the goats, and :: sky:day:sea:hills | young:happy:down | goat .72 1370 .9 ; hchicken .87 1370 1 | S:OINK! BAA! CLUCK!
+The sails, and the nails :: deck | adams:tired:fist mccoy:tired:down | sack .75 1330 1 | S:PULL!
+And they get it all up this :: sky:day:grass:mountains | adams:gag:up quintal:gag:up | sack .8 1330 1 | T:THE HILL OF DIFFICULTY
+And then they're all arguing :: beach | christian:shout:point young:shout:point | | S:YES! NO! YES! NO!
+And one of the guys, Matthew :: nfield | quintal:grin:hold:lamp | | T:MATTHEW QUINTAL
+He goes down there, and :: sky:night:sea:hills | quintal:laugh:cheer | ship .7 1290 .9 #e8a05a ; fire .7 1200 .9 | S:FWOOOSH!
+And she said that they all :: sky:night:sea:hills | mai:sad:cover jenny:sad:down teio:sad:cover | |
+They could never go home. :: sky:night:sea:hills | jenny:sad:down | fire .75 1290 1 | S:NO WAY HOME
+The English guys called her Jenny. :: jungle | jenny:smile:wave | | T:JENNY
+And she's the reason that we :: burst:gold | jenny:determined:point | | B:I'LL TELL YOU THE TRUTH
+And her version is very different :: jungle | jenny:angry:shrug adams:grin:shrug | | B:THAT'S NOT WHAT HAPPENED
+And there's fifteen men. :: jungle | christian:neutral:hold:quill mccoy:grin:chin | | S:SNIP SNIP!
+Nine. :: burst:red | mccoy:grin:shrug | | S:9 PIECES!
+The Polynesian men didn't get :: jungle | tman:angry:shrug tman2:angry:shrug | | B:WHERE'S MINE?
+And they'd helped to sail :: deck | tman:determined:up tman2:happy:down | | B:WE'RE FRIENDS, RIGHT?
+And now they were being told :: jungle | quintal:angry:point tman:angry:down | rock .8 1370 .7 | B:GET TO WORK!
+And the six other men had :: jungle | tman2:sad:shrug tman:angry:down | | T:NOT FAIR
+And nobody'd asked any of :: burst:red | jenny:angry:fist mai:angry:down teio:angry:down | | B:HELLO?!
+They grew yams. :: jungle | christian:happy:hold:shovel mai:happy:hold:pail | potatoes .5 1370 .9 | S:YAMS!
+They had babies. :: jungle | mai:happy:hold:baby christian:happy:down | | S:WAAAH!
+Christian named his first son :: burst:gold | christian:laugh:hold:baby | | T:THURSDAY OCTOBER CHRISTIAN
+And they got the day wrong :: burst:blue | kid:gag:shrug | | S:IT WAS FRIDAY!
+And then one of the English :: jungle | mccoy:sad:down | flower .72 1330 1 |
+And he said, I want another one. :: jungle | mccoy:angry:point tman:shock:down | | B:MINE!
+His name was Tararo. :: burst:red | tman:angry:fist | | T:TARARO
+And so some of the men started :: jungle | tman:angry:point tman2:angry:chin | | S:PSST... | night
+They did it with a song. :: jungle | mai:worried:down teio:worried:down | notes .5 900 1 | S:LA LA LA...
+They were working, and they sang :: jungle | jenny:worried:down mccoy:shock:cover | axe .8 1330 1 |
+And so two of the Polynesian :: sky:storm:jungle | tman2:sad:down | grave .75 1330 .9 |
+The women have gone up the :: sky:day:grass:mountains | mai:neutral:hold:pail teio:neutral:hold:pail | | S:EGG HUNT
+And you can hear gunshots all :: jungle | adams:neutral:shrug | pigs .75 1370 1 | S:BANG!
+And the four men who were left :: sky:storm:jungle | tman:determined:down tman2:determined:down | |
+And they went from one garden :: sky:storm:jungle | | sack .3 1370 .8 ; hut .72 1330 .9 | S:...
+One guy heard a shot, and :: jungle | mccoy:happy:chin | | B:OH GOOD! PORK TONIGHT!
+And he was shot from behind. :: sky:storm:jungle | | flower .5 1370 1.2 |
+His wife was at home. :: home | mai:sad:hold:baby | |
+Five of the English men died :: sky:storm:jungle | | grave .2 1330 .7 ; grave .35 1330 .7 ; grave .5 1330 .7 ; grave .65 1330 .7 ; grave .8 1330 .7 |
+Some of them turned on each other. :: sky:storm:jungle | tman:angry:fist tman2:angry:fist | |
+And by the end of that, there's :: jungle | young:tired:down adams:tired:down quintal:tired:down mccoy:tired:down | | T:4 MEN LEFT
+You were stolen. :: burst:red | jenny:sad:down | |
+And now you're stuck with :: jungle | jenny:angry:chin quintal:grin:wave mccoy:grin:wave | | B:UGH. THEM.
+So she tears down her own :: jungle | jenny:determined:fist | rubble .75 1370 1 | S:CRASH! BANG!
+Out of the boards from her house! :: beach | jenny:determined:fist mai:determined:fist | raft .75 1370 .9 | S:HAMMER! HAMMER!
+And in August, they got it :: sky:day:sea:hills | jenny:happy:cheer teio:happy:cheer | raft .5 1430 1 | S:GO! GO! GO!
+And it flipped over. :: burst:blue | jenny:gag:cheer mai:gag:cheer | | S:SPLOOSH! | shake
+It wasn't good enough. :: beach | jenny:sad:down | rubble .75 1370 .8 |
+And one of the men wrote about :: cabin | young:tired:hold:quill | | B:MAYBE NOW THEY'LL SETTLE DOWN
+They did not settle down. :: burst:red | jenny:angry:fist mai:angry:fist teio:angry:fist | | S:NOPE!!!
+In November, the men found :: jungle | young:shock:cover adams:shock:cover jenny:smug:down | | B:YOU WERE GONNA WHAT?! | night
+And they all said sorry :: jungle | adams:worried:shrug jenny:smug:shrug | | B:SORRY! SORRY!
+And then a few weeks later :: jungle | jenny:determined:up | fort .72 1330 .9 | S:GIRLS ONLY!
+And anytime a guy bothered one :: burst:red | jenny:shout:point mai:shout:point teio:shout:point | | S:GET LOST! | run
+There's a line in his journal :: cabin | young:tired:hold:quill | | B:DEAR DIARY... HELP
+He says that every time a man :: jungle | jenny:angry:down kid:neutral:down kid2:neutral:down | | S:BYE! | run
+And then he'd have to go :: jungle | young:worried:hold:flower jenny:smug:chin | | B:PLEASE COME BACK?
+And there's four men. :: jungle | young:neutral:down adams:neutral:down quintal:angry:down mccoy:grin:down | |
+That's the one who burned :: burst:red | quintal:angry:fist | fire .75 1430 .8 | T:QUINTAL
+And there's William McCoy. :: burst:green | mccoy:grin:wave | | T:McCOY
+And back home in Scotland :: saloon | mccoy:happy:hold:mug | | T:WHISKEY EXPERT
+So he's got a copper kettle :: jungle | mccoy:grin:chin | still .75 1330 1.1 | S:BUBBLE... BUBBLE...
+He makes a bottle of really :: burst:green | mccoy:gag:hold:mug | bottle .75 1430 1.4 | S:SO STRONG!
+And he didn't stop. :: jungle | mccoy:tired:hold:mug | bottle .6 1370 .7 ; bottle .75 1370 .8 ; bottle .87 1370 .7 | S:MONTHS! | night
+And it ended with him going :: sky:night:sea:hills | | moon .8 480 1 |
+And the women got rid of the :: beach | teio:angry:point jenny:angry:up | still .8 1330 1 | S:CLANG! GOODBYE!
+And Quintal got meaner, and :: burst:red | quintal:shout:fist | | S:GRRRR!
+She fell off of a cliff ::  sky:day:grass:mountains | adams:shock:shrug young:shock:down | | S:ANOTHER CLIFF?!
+And he said that he wanted :: jungle | quintal:angry:point mai:worried:down | |
+And that if he didn't get :: jungle | mai:angry:down kid:worried:down kid2:worried:down | | S:HE SAID WHAT?!
+And he was the strongest :: burst:red | quintal:angry:cheer | |
+So Ned Young and Alexander :: cabin | young:determined:wave adams:worried:down | | B:COME ON OVER... | night
+And they had an axe. :: cabin | | axe .5 1330 1.4 | | night dark
+And then a year later, Ned :: jungle | young:tired:cover | | T:ASTHMA
+And he's the only one of all :: sky:day:grass:hills | adams:sad:down | grave .75 1330 1 | T:NOTHING WEIRD THIS TIME
+And there's one man left. :: jungle | adams:shock:down | | T:JUST ONE
+And there's nine or ten women. :: jungle | jenny:neutral:down mai:neutral:down teio:neutral:down | | T:10 WOMEN
+And there's twenty-three kids. :: jungle | kid:happy:wave kid2:happy:wave | | S:23 KIDS!
+And there was an angel in it :: burst:gold | adams:shock:cover | | S:AAAAH!
+And there was still a Bible :: cabin | adams:worried:hold:letter | | T:THE BOUNTY'S BIBLE
+So he got it out. :: jungle | adams:determined:hold:letter | | B:P... PAGE... ONE...
+How to read, and how to pray. :: cabin | oldadams:happy:point kid:happy:down kid2:happy:down | | S:A! B! C!
+And they built this tidy little :: sky:day:grass:hills | kid2:happy:down | hut .25 1330 .8 ; hut .8 1330 .8 ; hchicken .6 1370 .8 | S:CLUCK CLUCK!
+And by the time that ship :: sky:day:sea:hills | kid:happy:wave kid2:happy:wave folger:shock:down | | B:LOVELY TO MEET YOU!
+When the boys had dinner on :: cabin | kid:sleep:down kid2:sleep:down folger:shock:cover | | S:AMEN
+And those tough old sailors :: deck | folger:shock:down diver:shock:down | | S:...
+And that's who Alec was. :: burst:gold | oldadams:grin:wave | | T:ALEC!
+His real name was John Adams. :: burst:blue | oldadams:smug:shrug | | S:JOHN ADAMS!
+And he told the story to the :: sky:day:grass:hills | oldadams:neutral:point folger:neutral:hold:quill | | B:WELL, YOU SEE...
+In one, Christian went crazy :: burst:red | oldadams:worried:shrug | | S:STORY #1
+In another one, he got sick. :: burst:blue | oldadams:worried:chin | | S:STORY #2
+And in 1817, a ship came by. :: sky:day:sea:hills | jenny:shock:point | ship .75 1290 .8 #f0e6d4 | S:A SHIP!!!
+And she was the first one :: beach | jenny:determined:up | | S:MOVE! MOVE! MOVE! | run
+And she went home. :: sea | jenny:happy:down |  | T:28 YEARS LATER
+She made it back to Tahiti! :: beach | jenny:laugh:cheer | flower .72 1330 1 | S:HOME!!!
+And two different people sat :: beach | jenny:determined:point folger:shock:hold:quill | | B:HERE'S WHAT REALLY HAPPENED
+It got printed in the newspaper :: town | folger:shock:hold:newspaper | newspaper .78 1330 1.2 JENNY! | S:EXTRA! EXTRA!
+And hers is the one that most :: study | jenny:smug:down | | T:MOST TRUSTED
+For ten years, they printed :: jungle | folger:neutral:hold:quill oldadams:grin:point | |
+Nobody asked any of the women :: jungle | jenny:angry:wave mai:angry:wave teio:angry:wave | | B:WE'RE RIGHT HERE!
+And so in 1814, two British :: sky:day:sea:hills | oldadams:shock:cover | ship .6 1270 .7 #c8d0d8 ; ship .83 1290 .8 #c8d0d8 | S:UH OH!
+And they're supposed to arrest :: sky:day:grass:hills | folger:angry:point oldadams:sad:down | | B:YOU'RE UNDER ARREST
+And he says, okay. :: sky:day:grass:hills | oldadams:sad:shrug | | B:OKAY. I'LL COME.
+And all of the women, and all :: sky:day:grass:hills | mai:sad:cover kid:sad:cover kid2:sad:cover | | S:WAAAAH!
+And they said, you know what? :: sky:day:grass:hills | folger:smile:shrug oldadams:shock:down | | B:WE NEVER SAW YOU
+He died in 1829. :: sky:dusk:grass:hills | | grave .5 1330 1.2 ; flower .62 1370 .8 | T:1829
+And people still live there. :: sky:day:grass:hills | diver:happy:wave kid:happy:wave | house .8 1330 .9 | T:ABOUT 40 PEOPLE
+And a lot of them have the last :: burst:blue | diver:laugh:shrug | | B:I'M A CHRISTIAN TOO
+You can see where the Bounty :: sky:day:sea:hills | diver:happy:point | wreck .75 1330 .9 | 
+And every January, they build :: sky:night:sea:hills | diver:laugh:cheer kid2:laugh:cheer | ship .75 1290 .5 #e8a05a ; fire .75 1240 .5 | S:WOOHOO!
+They got rid of Bligh, because :: deck | bligh:angry:point christian:angry:down | | B:DIRT!
+They could've made any rules :: jungle | christian:happy:chin | bulb .75 1330 1.2 | S:ANY RULES!
+And the first thing that they :: jungle | quintal:angry:point tman:sad:down | | B:DIRT!
+If they'd cut it into fifteen :: jungle | tman:happy:down young:happy:down adams:happy:down | | S:15 PIECES
+You've got a ship, and an island :: sky:day:sea | kid:happy:chin | island .75 1290 1 | T:YOUR FIRST RULE?

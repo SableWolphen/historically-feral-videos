@@ -93,7 +93,7 @@ M: Ponies. In Antarctica.
 H: Ponies. And think about what a pony is like. It's heavy, so it sinks in the snow. It sweats, and the sweat freezes on it. And it eats hay. How much hay grows in Antarctica?
 M(laugh): So they had to carry the food for the ponies.
 H: Who were there to carry the food.
-[pic sky:day:ice | scott shock ; bowers shock | wave .5 1360 .8 | The first motor sled]
+[pic sky:day:ice | scott shock ; bowers shock | ice .5 1330 1.0 | The first motor sled]
 H: And the motor sleds cost way more than all of the animals put together. When they were unloading the first one, it went right through the ice, and sank to the bottom.
 M(shock): Before they even started?
 H: Before they'd even started.

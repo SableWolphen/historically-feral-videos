@@ -130,7 +130,7 @@ H(hush): At nine oh four, and thirty-five seconds, the Mont-Blanc stopped existi
 H(beat): The middle of it got almost as hot as the outside of the sun. And the ship wasn't sunk. It was gone. It turned into bits of hot metal, and they came down all over the city, like rain.
 [list What flew | The anchor, half a ton: over 2 miles | A cannon barrel: over 3 miles | Windows broken: 50 miles away | Heard: more than 200 miles away]
 H: They found part of her anchor more than two miles away. It weighed half a ton. The barrel off one of the guns landed more than three miles off, in the other direction. It broke windows in towns that were fifty miles away.
-[pic sky:storm:sea:hills | sailor shock ; sailor2 shock | wave .5 1360 1.6 ; ship .82 1190 .6 steam | And then the water]
+[pic sky:storm:sea:hills | sailor shock ; sailor2 shock | bigwave .5 1360 1.6 ; ship .82 1190 .6 steam | And then the water]
 H: And for a second, you could see the floor of the harbor. All of the water had been pushed out of the way. And then it came back. The wave was as high as a six story building. It picked up the Imo, and it threw her onto the beach. And it went right over Turtle Grove. And there was nothing left of it.
 M(sad): All of it?
 H(sad): Nobody ever rebuilt it.
