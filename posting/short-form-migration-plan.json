@@ -1,0 +1,3096 @@
+{
+  "generated": "2026-12-27",
+  "timezone": "America/Chicago",
+  "intended_cadence": "One unique short-form story per weekday; stagger four platforms; five weekly; no weekend Shorts/Reels.",
+  "status": "provisional; not evidence of a live schedule",
+  "instructions": "Source: repository tracker.json last checked Dec 27. Before editing, reconcile each story with current platform IDs and original scheduled timestamp, including upcoming posts not present here; keep published posts untouched; preserve IDs/polls/captions. Retain these proposed stable assignments where feasible. A legacy set/plan is not verification. Do not schedule a duplicate or move a published post. If platform horizon is too short, leave the original scheduled post intact and record blocker. Append missing live future stories after checking they are unique and revise only unassigned targets if necessary. Update verified values only after actual Studio confirmation.",
+  "items": [
+    {
+      "story_id": "44",
+      "story": "leaning tower",
+      "target_date": "2026-12-28",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Dec 27",
+        "tiktok": "plan Jan 28 11AM",
+        "instagram": "set Jan 1 5:10AM",
+        "facebook": "set Jan 1 7:15AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "58",
+      "story": "eggnog riot",
+      "target_date": "2026-12-29",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Dec 27",
+        "tiktok": "live Dec 27",
+        "instagram": "plan Dec 28 3PM",
+        "facebook": "plan Dec 28 3PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "186",
+      "story": "twelve grapes",
+      "target_date": "2026-12-30",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Dec 31",
+        "tiktok": "set Dec 31 11AM",
+        "instagram": "set Dec 31 8:10AM",
+        "facebook": "set Dec 31 8:15AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "65",
+      "story": "times square ball",
+      "target_date": "2026-12-31",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Dec 31",
+        "tiktok": "set Dec 31 7PM",
+        "instagram": "plan Dec 31 12PM",
+        "facebook": "plan Dec 31 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "188",
+      "story": "longest year",
+      "target_date": "2027-01-01",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 1",
+        "tiktok": "set Jan 1 7PM",
+        "instagram": "plan Jan 26 3PM",
+        "facebook": "plan Jan 26 3PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "194",
+      "story": "alcatraz heads",
+      "target_date": "2027-01-04",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "live Dec 26",
+        "tiktok": "set Dec 27 7PM",
+        "instagram": "set Jan 2 9:10PM",
+        "facebook": "set Jan 2 9:15PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "198",
+      "story": "dancing plague",
+      "target_date": "2027-01-05",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 31",
+        "tiktok": "plan Jan 31 10AM",
+        "instagram": "set Dec 27 12PM",
+        "facebook": "set Dec 27 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "202",
+      "story": "charge more",
+      "target_date": "2027-01-06",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 28",
+        "tiktok": "plan Jan 28 7PM",
+        "instagram": "set Dec 27 8PM",
+        "facebook": "set Dec 27 8PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "08",
+      "story": "prague window",
+      "target_date": "2027-01-07",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 4",
+        "tiktok": "set Dec 28 11AM",
+        "instagram": "plan Jan 16 8PM",
+        "facebook": "plan Jan 16 8PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "15",
+      "story": "mona lisa theft",
+      "target_date": "2027-01-08",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 4",
+        "tiktok": "set Dec 28 7PM",
+        "instagram": "set Jan 5 7PM",
+        "facebook": "set Jan 5 7PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "43",
+      "story": "first speeding ticket",
+      "target_date": "2027-01-11",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Dec 28",
+        "tiktok": "plan Jan 26 7PM",
+        "instagram": "set Dec 30 11:10AM",
+        "facebook": "set Dec 30 7:15AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "189",
+      "story": "emu war",
+      "target_date": "2027-01-12",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Dec 28",
+        "tiktok": "set Jan 8 11AM",
+        "instagram": "set Jan 3 9:10PM",
+        "facebook": "set Jan 3 9:15AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "192",
+      "story": "1904 marathon",
+      "target_date": "2027-01-13",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 19",
+        "tiktok": "set Jan 18 7PM",
+        "instagram": "set Dec 28 7:10PM",
+        "facebook": "set Dec 28 9:15PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "199",
+      "story": "balloonfest",
+      "target_date": "2027-01-14",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 29",
+        "tiktok": "plan Jan 29 11AM",
+        "instagram": "set Dec 28 5:10PM",
+        "facebook": "set Dec 28 6:15PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "18",
+      "story": "beard tax",
+      "target_date": "2027-01-15",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Dec 29",
+        "tiktok": "set Dec 29 11AM",
+        "instagram": "plan Jan 20 12PM",
+        "facebook": "plan Jan 20 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "166",
+      "story": "radium girls",
+      "target_date": "2027-01-18",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 1",
+        "tiktok": "set Dec 29 7PM",
+        "instagram": "plan Jan 17 12PM",
+        "facebook": "plan Jan 17 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "191",
+      "story": "38 minute war",
+      "target_date": "2027-01-19",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Dec 29",
+        "tiktok": "set Jan 19 11AM",
+        "instagram": "plan Jan 7 7PM",
+        "facebook": "plan Jan 7 7PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "205",
+      "story": "pompeii got out",
+      "target_date": "2027-01-20",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 30",
+        "tiktok": "plan Jan 30 10AM",
+        "instagram": "set Dec 29 2:10PM",
+        "facebook": "set Dec 29 7:15AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "206",
+      "story": "dead pope trial",
+      "target_date": "2027-01-21",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 27",
+        "tiktok": "plan Jan 26 11AM",
+        "instagram": "set Dec 29 6:10PM",
+        "facebook": "set Dec 29 6:15PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "19",
+      "story": "caligulas horse",
+      "target_date": "2027-01-22",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 6",
+        "tiktok": "set Dec 30 11AM",
+        "instagram": "plan Jan 31 8PM",
+        "facebook": "plan Jan 31 8PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "23",
+      "story": "hachiko",
+      "target_date": "2027-01-25",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Dec 30",
+        "tiktok": "set Dec 30 7PM",
+        "instagram": "plan Jan 18 7PM",
+        "facebook": "plan Jan 18 7PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "46",
+      "story": "eiffel tower con",
+      "target_date": "2027-01-26",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 11",
+        "tiktok": "live Dec 24",
+        "instagram": "live Dec 26",
+        "facebook": "plan Dec 30 3PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "55",
+      "story": "napoleon rabbits",
+      "target_date": "2027-01-27",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 3",
+        "tiktok": "set Jan 6 11AM",
+        "instagram": "set Dec 30 5:10PM",
+        "facebook": "set Dec 30 5:15PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "190",
+      "story": "war of the bucket",
+      "target_date": "2027-01-28",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Dec 30",
+        "tiktok": "set Jan 19 7PM",
+        "instagram": "plan Jan 8 12PM",
+        "facebook": "plan Jan 8 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "45",
+      "story": "pony express",
+      "target_date": "2027-01-29",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "live Dec 26",
+        "tiktok": "plan Jan 25 11AM",
+        "instagram": "set Dec 31 5:10PM",
+        "facebook": "set Dec 31 5:15PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "187",
+      "story": "slapped king",
+      "target_date": "2027-02-01",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 1",
+        "tiktok": "set Jan 1 11AM",
+        "instagram": "set Jan 1 9:10PM",
+        "facebook": "set Jan 1 5:15PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "11",
+      "story": "endurance",
+      "target_date": "2027-02-02",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 12",
+        "tiktok": "set Jan 2 7PM",
+        "instagram": "plan Jan 28 7PM",
+        "facebook": "plan Jan 28 7PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "12",
+      "story": "moon hoax",
+      "target_date": "2027-02-03",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 2",
+        "tiktok": "set Jan 2 10AM",
+        "instagram": "plan Jan 12 7PM",
+        "facebook": "plan Jan 12 7PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "14",
+      "story": "mansa musa",
+      "target_date": "2027-02-04",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 2",
+        "tiktok": "set Jan 5 11AM",
+        "instagram": "plan Jan 14 7PM",
+        "facebook": "plan Jan 14 7PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "204",
+      "story": "both bombs",
+      "target_date": "2027-02-05",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 30",
+        "tiktok": "plan Jan 30 7PM",
+        "instagram": "set Jan 2 7:10PM",
+        "facebook": "set Jan 2 5:15AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "10",
+      "story": "cher ami",
+      "target_date": "2027-02-08",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 3",
+        "tiktok": "set Jan 9 7PM",
+        "instagram": "plan Jan 25 12PM",
+        "facebook": "plan Jan 25 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "40",
+      "story": "bosco dog mayor",
+      "target_date": "2027-02-09",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 16",
+        "tiktok": "set Jan 3 7PM",
+        "instagram": "plan Jan 22 12PM",
+        "facebook": "plan Jan 22 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "53",
+      "story": "green children",
+      "target_date": "2027-02-10",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 13",
+        "tiktok": "set Jan 3 10AM",
+        "instagram": "plan Jan 14 8AM",
+        "facebook": "plan Jan 14 8AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "167",
+      "story": "poison candy",
+      "target_date": "2027-02-11",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 1",
+        "tiktok": "set Jan 20 11AM",
+        "instagram": "set Jan 3 7:10PM",
+        "facebook": "set Jan 3 7:15AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "35",
+      "story": "lincoln wrestler",
+      "target_date": "2027-02-12",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 21",
+        "tiktok": "set Jan 4 7PM",
+        "instagram": "plan Jan 18 12PM",
+        "facebook": "plan Jan 18 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "57",
+      "story": "tycho brahe",
+      "target_date": "2027-02-15",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 24",
+        "tiktok": "set Jan 4 11AM",
+        "instagram": "plan Jan 12 3PM",
+        "facebook": "plan Jan 12 3PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "193",
+      "story": "kentucky meat shower",
+      "target_date": "2027-02-16",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 25",
+        "tiktok": "set Jan 18 11AM",
+        "instagram": "set Jan 4 12PM",
+        "facebook": "set Jan 4 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "201",
+      "story": "cardiff giant",
+      "target_date": "2027-02-17",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 29",
+        "tiktok": "plan Jan 29 7PM",
+        "instagram": "set Jan 4 7PM",
+        "facebook": "set Jan 4 7PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "06",
+      "story": "great stink",
+      "target_date": "2027-02-18",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 5",
+        "tiktok": "set Jan 12 11AM",
+        "instagram": "plan Jan 22 9PM",
+        "facebook": "plan Jan 22 9PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "37",
+      "story": "jackson parrot",
+      "target_date": "2027-02-19",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 23",
+        "tiktok": "set Jan 5 7PM",
+        "instagram": "plan Jan 23 12PM",
+        "facebook": "plan Jan 23 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "54",
+      "story": "db cooper",
+      "target_date": "2027-02-22",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 5",
+        "tiktok": "set Jan 10 7PM",
+        "instagram": "plan Jan 6 12PM",
+        "facebook": "plan Jan 6 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "200",
+      "story": "headless chicken",
+      "target_date": "2027-02-23",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 26",
+        "tiktok": "live Dec 23 (older version)",
+        "instagram": "plan Jan 5 3PM",
+        "facebook": "plan Jan 5 3PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "07",
+      "story": "onoda kept fighting",
+      "target_date": "2027-02-24",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 6",
+        "tiktok": "set Jan 7 11AM",
+        "instagram": "plan Jan 9 12PM",
+        "facebook": "plan Jan 9 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "42",
+      "story": "roanoke",
+      "target_date": "2027-02-25",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 24",
+        "tiktok": "set Jan 6 7PM",
+        "instagram": "plan Jan 11 12PM",
+        "facebook": "plan Jan 11 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "203",
+      "story": "berlin wall note",
+      "target_date": "2027-02-26",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 26",
+        "tiktok": "plan Jan 25 7PM",
+        "instagram": "set Jan 6 6PM",
+        "facebook": "set Jan 6 6PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "16",
+      "story": "stone of scone",
+      "target_date": "2027-03-01",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 7",
+        "tiktok": "live Dec 25",
+        "instagram": "set Jan 8 9PM",
+        "facebook": "set Jan 8 9PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "36",
+      "story": "roosevelt speech",
+      "target_date": "2027-03-02",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 22",
+        "tiktok": "set Jan 7 7PM",
+        "instagram": "set Jan 10 8PM",
+        "facebook": "set Jan 10 8PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "48",
+      "story": "pig war",
+      "target_date": "2027-03-03",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 7",
+        "tiktok": "set Jan 9 10AM",
+        "instagram": "plan Jan 24 12PM",
+        "facebook": "plan Jan 24 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "195",
+      "story": "major general penguin",
+      "target_date": "2027-03-04",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 25",
+        "tiktok": "plan Jan 24 7PM",
+        "instagram": "set Jan 7 8AM",
+        "facebook": "set Jan 7 8AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "13",
+      "story": "war of the worlds",
+      "target_date": "2027-03-05",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 8",
+        "tiktok": "set Jan 14 11AM",
+        "instagram": "plan Jan 20 6PM",
+        "facebook": "plan Jan 20 6PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "20",
+      "story": "ching shih",
+      "target_date": "2027-03-08",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 8",
+        "tiktok": "set Jan 11 7PM",
+        "instagram": "plan Jan 16 12PM",
+        "facebook": "plan Jan 16 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "21",
+      "story": "krakatoa",
+      "target_date": "2027-03-09",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 13",
+        "tiktok": "set Jan 8 7PM",
+        "instagram": "plan Jan 13 6PM",
+        "facebook": "plan Jan 13 6PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "22",
+      "story": "london beer flood",
+      "target_date": "2027-03-10",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 9",
+        "tiktok": "set Jan 15 11AM",
+        "instagram": "plan Jan 27 6PM",
+        "facebook": "plan Jan 27 6PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "47",
+      "story": "wojtek the bear",
+      "target_date": "2027-03-11",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 9",
+        "tiktok": "set Jan 11 11AM",
+        "instagram": "plan Jan 13 12PM",
+        "facebook": "plan Jan 13 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "49",
+      "story": "fake country",
+      "target_date": "2027-03-12",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 22",
+        "tiktok": "set Jan 17 10AM",
+        "instagram": "set Jan 9 8PM",
+        "facebook": "set Jan 9 8PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "09",
+      "story": "sergeant stubby",
+      "target_date": "2027-03-15",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 31",
+        "tiktok": "live Dec 26",
+        "instagram": "plan Jan 10 12PM",
+        "facebook": "plan Jan 10 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "24",
+      "story": "serum run",
+      "target_date": "2027-03-16",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 10",
+        "tiktok": "set Jan 14 7PM",
+        "instagram": "plan Jan 30 8PM",
+        "facebook": "plan Jan 30 8PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "27",
+      "story": "diogenes and alexander",
+      "target_date": "2027-03-17",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 10",
+        "tiktok": "set Jan 10 10AM",
+        "instagram": "plan Jan 19 7PM",
+        "facebook": "plan Jan 19 7PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "25",
+      "story": "tulip mania",
+      "target_date": "2027-03-18",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 11",
+        "tiktok": "plan Jan 22 7PM",
+        "instagram": "plan Jan 29 9PM",
+        "facebook": "plan Jan 29 9PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "196",
+      "story": "rats in court",
+      "target_date": "2027-03-19",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 27",
+        "tiktok": "plan Jan 27 11AM",
+        "instagram": "set Jan 11 7PM",
+        "facebook": "set Jan 11 7PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "29",
+      "story": "greenland name",
+      "target_date": "2027-03-22",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 12",
+        "tiktok": "set Jan 12 7PM",
+        "instagram": "plan Jan 29 12PM",
+        "facebook": "plan Jan 29 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "50",
+      "story": "violet jessop",
+      "target_date": "2027-03-23",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 18",
+        "tiktok": "set Jan 13 7PM",
+        "instagram": "plan Jan 21 8AM",
+        "facebook": "plan Jan 21 8AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "51",
+      "story": "clever hans",
+      "target_date": "2027-03-24",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 20",
+        "tiktok": "set Jan 13 11AM",
+        "instagram": "plan Jan 28 8AM",
+        "facebook": "plan Jan 28 8AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "17",
+      "story": "laughter epidemic",
+      "target_date": "2027-03-25",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 14",
+        "tiktok": "set Jan 16 10AM",
+        "instagram": "plan Jan 26 7PM",
+        "facebook": "plan Jan 26 7PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "28",
+      "story": "napoleon height",
+      "target_date": "2027-03-26",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 14",
+        "tiktok": "plan Jan 21 7PM",
+        "instagram": "plan Jan 23 8PM",
+        "facebook": "plan Jan 23 8PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "26",
+      "story": "hannibal elephants",
+      "target_date": "2027-03-29",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 16",
+        "tiktok": "set Jan 15 7PM",
+        "instagram": "plan Jan 21 7PM",
+        "facebook": "plan Jan 21 7PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "41",
+      "story": "mary celeste",
+      "target_date": "2027-03-30",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 21",
+        "tiktok": "plan Jan 23 10AM",
+        "instagram": "plan Jan 15 12PM",
+        "facebook": "plan Jan 15 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "52",
+      "story": "berners street hoax",
+      "target_date": "2027-03-31",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 15",
+        "tiktok": "live Dec 24",
+        "instagram": "plan Jan 15 9PM",
+        "facebook": "plan Jan 15 9PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "56",
+      "story": "molasses flood",
+      "target_date": "2027-04-01",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 15",
+        "tiktok": "plan Jan 24 10AM",
+        "instagram": "plan Jan 19 3PM",
+        "facebook": "plan Jan 19 3PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "39",
+      "story": "petrov false alarm",
+      "target_date": "2027-04-02",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 17",
+        "tiktok": "set Jan 16 7PM",
+        "instagram": "plan Jan 17 8PM",
+        "facebook": "plan Jan 17 8PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "31",
+      "story": "great fire cheese",
+      "target_date": "2027-04-05",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 17",
+        "tiktok": "set Jan 17 7PM",
+        "instagram": "plan Jan 30 12PM",
+        "facebook": "plan Jan 30 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "33",
+      "story": "franklin turkey",
+      "target_date": "2027-04-06",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 18",
+        "tiktok": "set Jan 20 7PM",
+        "instagram": "plan Jan 31 12PM",
+        "facebook": "plan Jan 31 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "30",
+      "story": "bone wars",
+      "target_date": "2027-04-07",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 19",
+        "tiktok": "plan Jan 21 11AM",
+        "instagram": "plan Jan 25 7PM",
+        "facebook": "plan Jan 25 7PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "34",
+      "story": "zheng he giraffe",
+      "target_date": "2027-04-08",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 20",
+        "tiktok": "plan Jan 22 11AM",
+        "instagram": "plan Jan 24 8PM",
+        "facebook": "plan Jan 24 8PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "38",
+      "story": "frankenstein summer",
+      "target_date": "2027-04-09",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 23",
+        "tiktok": "plan Jan 23 7PM",
+        "instagram": "plan Jan 27 12PM",
+        "facebook": "plan Jan 27 12PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "197",
+      "story": "straw hat riot",
+      "target_date": "2027-04-12",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Jan 28",
+        "tiktok": "plan Jan 27 7PM",
+        "instagram": "live Dec 26",
+        "facebook": "live Dec 26"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "216",
+      "story": "vampire girl",
+      "target_date": "2027-04-13",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 2",
+        "tiktok": "plan Feb 1 7PM",
+        "instagram": "plan Feb 1",
+        "facebook": "plan Feb 1"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "218",
+      "story": "mailed kids",
+      "target_date": "2027-04-14",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 2",
+        "tiktok": "plan Feb 1 11AM",
+        "instagram": "plan Feb 1",
+        "facebook": "plan Feb 1"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "209",
+      "story": "exploding whale",
+      "target_date": "2027-04-15",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 3",
+        "tiktok": "plan Feb 2 11AM",
+        "instagram": "plan Feb 2",
+        "facebook": "plan Feb 2"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "220",
+      "story": "fake captain",
+      "target_date": "2027-04-16",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 3",
+        "tiktok": "plan Feb 2 7PM",
+        "instagram": "plan Feb 2",
+        "facebook": "plan Feb 2"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "211",
+      "story": "baboon railway",
+      "target_date": "2027-04-19",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 4",
+        "tiktok": "plan Feb 3 7PM",
+        "instagram": "plan Feb 3",
+        "facebook": "plan Feb 3"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "215",
+      "story": "lighthouse men",
+      "target_date": "2027-04-20",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 4",
+        "tiktok": "plan Feb 3 11AM",
+        "instagram": "plan Feb 3",
+        "facebook": "plan Feb 3"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "214",
+      "story": "glass king",
+      "target_date": "2027-04-21",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 5",
+        "tiktok": "plan Feb 4 7PM",
+        "instagram": "plan Feb 4",
+        "facebook": "plan Feb 4"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "219",
+      "story": "toilet submarine",
+      "target_date": "2027-04-22",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 5",
+        "tiktok": "plan Feb 4 11AM",
+        "instagram": "plan Feb 4",
+        "facebook": "plan Feb 4"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "210",
+      "story": "spy cat",
+      "target_date": "2027-04-23",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 6",
+        "tiktok": "plan Feb 5 11AM",
+        "instagram": "plan Feb 5",
+        "facebook": "plan Feb 5"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "213",
+      "story": "roman auction",
+      "target_date": "2027-04-26",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 6",
+        "tiktok": "plan Feb 5 7PM",
+        "instagram": "plan Feb 5",
+        "facebook": "plan Feb 5"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "212",
+      "story": "rat tails",
+      "target_date": "2027-04-27",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 7",
+        "tiktok": "plan Feb 6 7PM",
+        "instagram": "plan Feb 6",
+        "facebook": "plan Feb 6"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "217",
+      "story": "sleeping village",
+      "target_date": "2027-04-28",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 7",
+        "tiktok": "plan Feb 6 10AM",
+        "instagram": "plan Feb 6",
+        "facebook": "plan Feb 6"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "221",
+      "story": "lawn chair",
+      "target_date": "2027-04-29",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 8",
+        "tiktok": "plan Feb 7 10AM",
+        "instagram": "plan Feb 7",
+        "facebook": "plan Feb 7"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "224",
+      "story": "tv hijack",
+      "target_date": "2027-04-30",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 8",
+        "tiktok": "plan Feb 7 7PM",
+        "instagram": "plan Feb 7",
+        "facebook": "plan Feb 7"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "232",
+      "story": "spy nickel",
+      "target_date": "2027-05-03",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 9",
+        "tiktok": "plan Feb 8 11AM",
+        "instagram": "plan Feb 8",
+        "facebook": "plan Feb 8"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "256",
+      "story": "dyatlov pass",
+      "target_date": "2027-05-04",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 9",
+        "tiktok": "plan Feb 8 7PM",
+        "instagram": "plan Feb 8",
+        "facebook": "plan Feb 8"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "223",
+      "story": "pizza funeral",
+      "target_date": "2027-05-05",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 10",
+        "tiktok": "plan Feb 9 11AM",
+        "instagram": "plan Feb 9",
+        "facebook": "plan Feb 9"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "226",
+      "story": "fake doctor",
+      "target_date": "2027-05-06",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 10",
+        "tiktok": "plan Feb 9 7PM",
+        "instagram": "plan Feb 9",
+        "facebook": "plan Feb 9"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "246",
+      "story": "space littering",
+      "target_date": "2027-05-07",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 11",
+        "tiktok": "plan Feb 10 11AM",
+        "instagram": "plan Feb 10",
+        "facebook": "plan Feb 10"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "249",
+      "story": "haydns head",
+      "target_date": "2027-05-10",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 11",
+        "tiktok": "plan Feb 10 7PM",
+        "instagram": "plan Feb 10",
+        "facebook": "plan Feb 10"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "222",
+      "story": "lightning man",
+      "target_date": "2027-05-11",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 12",
+        "tiktok": "plan Feb 11 11AM",
+        "instagram": "plan Feb 11",
+        "facebook": "plan Feb 11"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "238",
+      "story": "lost son",
+      "target_date": "2027-05-12",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 12",
+        "tiktok": "plan Feb 11 7PM",
+        "instagram": "plan Feb 11",
+        "facebook": "plan Feb 11"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "231",
+      "story": "man who never was",
+      "target_date": "2027-05-13",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 13",
+        "tiktok": "plan Feb 12 7PM",
+        "instagram": "plan Feb 12",
+        "facebook": "plan Feb 12"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "250",
+      "story": "war of the ear",
+      "target_date": "2027-05-14",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 13",
+        "tiktok": "plan Feb 12 11AM",
+        "instagram": "plan Feb 12",
+        "facebook": "plan Feb 12"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "225",
+      "story": "niagara barrel",
+      "target_date": "2027-05-17",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 14",
+        "tiktok": "plan Feb 13 10AM",
+        "instagram": "plan Feb 13",
+        "facebook": "plan Feb 13"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "257",
+      "story": "killer lake",
+      "target_date": "2027-05-18",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 14",
+        "tiktok": "plan Feb 13 7PM",
+        "instagram": "plan Feb 13",
+        "facebook": "plan Feb 13"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "248",
+      "story": "fake mermaid",
+      "target_date": "2027-05-19",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "set Feb 15",
+        "tiktok": "plan Feb 14 10AM",
+        "instagram": "plan Feb 14",
+        "facebook": "plan Feb 14"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "59",
+      "story": "christmas ban",
+      "target_date": "2027-05-20",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "live Dec 26",
+        "tiktok": "live Dec 26",
+        "instagram": "plan Dec 27 3PM",
+        "facebook": "plan Dec 27 3PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "276",
+      "story": "Japan and KFC",
+      "target_date": "2027-05-21",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "live Dec 25",
+        "tiktok": "live Dec 25",
+        "instagram": "plan Dec 29 10AM",
+        "facebook": "plan Dec 29 10AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "271",
+      "story": "Christmas truce",
+      "target_date": "2027-05-24",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "live Dec 24",
+        "tiktok": "live Dec 24",
+        "instagram": "plan Dec 30 8AM",
+        "facebook": "plan Dec 30 8AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "272",
+      "story": "astronauts and Santa",
+      "target_date": "2027-05-25",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "live Dec 25",
+        "tiktok": "live Dec 25",
+        "instagram": "plan Jan 1 5PM",
+        "facebook": "plan Jan 1 5PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "274",
+      "story": "first Christmas card",
+      "target_date": "2027-05-26",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "live Dec 25",
+        "tiktok": "live Dec 25",
+        "instagram": "plan Jan 2 4PM",
+        "facebook": "plan Jan 2 4PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "275",
+      "story": "Washington on Christmas",
+      "target_date": "2027-05-27",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "live Dec 25",
+        "tiktok": "live Dec 25",
+        "instagram": "plan Jan 3 4PM",
+        "facebook": "plan Jan 3 4PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "273",
+      "story": "kid calls the military (Santa line)",
+      "target_date": "2027-05-28",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "live Dec 25",
+        "tiktok": "live Dec 25",
+        "instagram": "plan Jan 4 9AM",
+        "facebook": "plan Jan 4 9AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "207",
+      "story": "beavers dropped from a plane",
+      "target_date": "2027-05-31",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "live Dec 23 (older version)",
+        "tiktok": "live Dec 23 (older version)",
+        "instagram": "plan Jan 6 9AM",
+        "facebook": "plan Jan 6 9AM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "208",
+      "story": "pig on trial",
+      "target_date": "2027-06-01",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "live Dec 23 (older version)",
+        "tiktok": "live Dec 23 (older version)",
+        "instagram": "plan Jan 10 4PM",
+        "facebook": "plan Jan 10 4PM"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "263",
+      "story": "bobbie wonder dog",
+      "target_date": "2027-06-02",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 15",
+        "tiktok": "plan Feb 14 7PM",
+        "instagram": "plan Feb 14",
+        "facebook": "plan Feb 14"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "228",
+      "story": "emperor norton",
+      "target_date": "2027-06-03",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 16",
+        "tiktok": "plan Feb 15 11AM",
+        "instagram": "plan Feb 15",
+        "facebook": "plan Feb 15"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "241",
+      "story": "iceman",
+      "target_date": "2027-06-04",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 16",
+        "tiktok": "plan Feb 15 7PM",
+        "instagram": "plan Feb 15",
+        "facebook": "plan Feb 15"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "233",
+      "story": "fake fairies",
+      "target_date": "2027-06-07",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 17",
+        "tiktok": "plan Feb 16 7PM",
+        "instagram": "plan Feb 16",
+        "facebook": "plan Feb 16"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "259",
+      "story": "pepsi navy",
+      "target_date": "2027-06-08",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 17",
+        "tiktok": "plan Feb 16 11AM",
+        "instagram": "plan Feb 16",
+        "facebook": "plan Feb 16"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "254",
+      "story": "typhoid mary",
+      "target_date": "2027-06-09",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 18",
+        "tiktok": "plan Feb 17 11AM",
+        "instagram": "plan Feb 17",
+        "facebook": "plan Feb 17"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "262",
+      "story": "syrup heist",
+      "target_date": "2027-06-10",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 18",
+        "tiktok": "plan Feb 17 7PM",
+        "instagram": "plan Feb 17",
+        "facebook": "plan Feb 17"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "230",
+      "story": "chess machine",
+      "target_date": "2027-06-11",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 19",
+        "tiktok": "plan Feb 18 11AM",
+        "instagram": "plan Feb 18",
+        "facebook": "plan Feb 18"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "234",
+      "story": "poon lim",
+      "target_date": "2027-06-14",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 19",
+        "tiktok": "plan Feb 18 7PM",
+        "instagram": "plan Feb 18",
+        "facebook": "plan Feb 18"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "253",
+      "story": "radium drink",
+      "target_date": "2027-06-15",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 20",
+        "tiktok": "plan Feb 19 7PM",
+        "instagram": "plan Feb 19",
+        "facebook": "plan Feb 19"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "264",
+      "story": "worst businessman",
+      "target_date": "2027-06-16",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 20",
+        "tiktok": "plan Feb 19 11AM",
+        "instagram": "plan Feb 19",
+        "facebook": "plan Feb 19"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "236",
+      "story": "omelet tightrope",
+      "target_date": "2027-06-17",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 21",
+        "tiktok": "plan Feb 20 10AM",
+        "instagram": "plan Feb 20",
+        "facebook": "plan Feb 20"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "239",
+      "story": "missing link",
+      "target_date": "2027-06-18",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 21",
+        "tiktok": "plan Feb 20 7PM",
+        "instagram": "plan Feb 20",
+        "facebook": "plan Feb 20"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "258",
+      "story": "body sellers",
+      "target_date": "2027-06-21",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 22",
+        "tiktok": "plan Feb 21 7PM",
+        "instagram": "plan Feb 21",
+        "facebook": "plan Feb 21"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "267",
+      "story": "whisky war",
+      "target_date": "2027-06-22",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 22",
+        "tiktok": "plan Feb 21 10AM",
+        "instagram": "plan Feb 21",
+        "facebook": "plan Feb 21"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "227",
+      "story": "baby race",
+      "target_date": "2027-06-23",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 23",
+        "tiktok": "plan Feb 22 7PM",
+        "instagram": "plan Feb 22",
+        "facebook": "plan Feb 22"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "245",
+      "story": "space cat",
+      "target_date": "2027-06-24",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 23",
+        "tiktok": "plan Feb 22 11AM",
+        "instagram": "plan Feb 22",
+        "facebook": "plan Feb 22"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "243",
+      "story": "worst reviews",
+      "target_date": "2027-06-25",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 24",
+        "tiktok": "plan Feb 23 7PM",
+        "instagram": "plan Feb 23",
+        "facebook": "plan Feb 23"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "260",
+      "story": "vanishing lake",
+      "target_date": "2027-06-28",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 24",
+        "tiktok": "plan Feb 23 11AM",
+        "instagram": "plan Feb 23",
+        "facebook": "plan Feb 23"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "235",
+      "story": "nellie bly",
+      "target_date": "2027-06-29",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 25",
+        "tiktok": "plan Feb 24 11AM",
+        "instagram": "plan Feb 24",
+        "facebook": "plan Feb 24"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "247",
+      "story": "iron bar",
+      "target_date": "2027-06-30",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 25",
+        "tiktok": "plan Feb 24 7PM",
+        "instagram": "plan Feb 24",
+        "facebook": "plan Feb 24"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "265",
+      "story": "pigeon missile",
+      "target_date": "2027-07-01",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 26",
+        "tiktok": "plan Feb 25 11AM",
+        "instagram": "plan Feb 25",
+        "facebook": "plan Feb 25"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "270",
+      "story": "sealand",
+      "target_date": "2027-07-02",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 26",
+        "tiktok": "plan Feb 25 7PM",
+        "instagram": "plan Feb 25",
+        "facebook": "plan Feb 25"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "242",
+      "story": "mummys curse",
+      "target_date": "2027-07-05",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 27",
+        "tiktok": "plan Feb 26 7PM",
+        "instagram": "plan Feb 26",
+        "facebook": "plan Feb 26"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "252",
+      "story": "angry moose",
+      "target_date": "2027-07-06",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 27",
+        "tiktok": "plan Feb 26 11AM",
+        "instagram": "plan Feb 26",
+        "facebook": "plan Feb 26"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "237",
+      "story": "fake princess",
+      "target_date": "2027-07-07",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 28",
+        "tiktok": "plan Feb 27 10AM",
+        "instagram": "plan Feb 27",
+        "facebook": "plan Feb 27"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "269",
+      "story": "rose island",
+      "target_date": "2027-07-08",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Feb 28",
+        "tiktok": "plan Feb 27 7PM",
+        "instagram": "plan Feb 27",
+        "facebook": "plan Feb 27"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "255",
+      "story": "blue people",
+      "target_date": "2027-07-09",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Mar 1",
+        "tiktok": "plan Feb 28 10AM",
+        "instagram": "plan Feb 28",
+        "facebook": "plan Feb 28"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "268",
+      "story": "wrong side",
+      "target_date": "2027-07-12",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Mar 1",
+        "tiktok": "plan Feb 28 7PM",
+        "instagram": "plan Feb 28",
+        "facebook": "plan Feb 28"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "240",
+      "story": "vasa",
+      "target_date": "2027-07-13",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Mar 2",
+        "tiktok": "plan Mar 1 7PM",
+        "instagram": "plan Mar 1",
+        "facebook": "plan Mar 1"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "251",
+      "story": "cod wars",
+      "target_date": "2027-07-14",
+      "weekday": "Wed",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "2:30 PM",
+        "instagram": "11:00 AM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Mar 2",
+        "tiktok": "plan Mar 1 11AM",
+        "instagram": "plan Mar 1",
+        "facebook": "plan Mar 1"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "229",
+      "story": "ghost army",
+      "target_date": "2027-07-15",
+      "weekday": "Thu",
+      "target_central": {
+        "youtube": "5:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "8:00 AM",
+        "facebook": "8:30 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Mar 3",
+        "tiktok": "plan Mar 2 7PM",
+        "instagram": "plan Mar 2",
+        "facebook": "plan Mar 2"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "244",
+      "story": "seacat simon",
+      "target_date": "2027-07-16",
+      "weekday": "Fri",
+      "target_central": {
+        "youtube": "3:00 PM",
+        "tiktok": "5:00 PM",
+        "instagram": "5:30 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Mar 3",
+        "tiktok": "plan Mar 2 11AM",
+        "instagram": "plan Mar 2",
+        "facebook": "plan Mar 2"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "261",
+      "story": "bat bomb",
+      "target_date": "2027-07-19",
+      "weekday": "Mon",
+      "target_central": {
+        "youtube": "6:00 PM",
+        "tiktok": "12:00 PM",
+        "instagram": "3:30 PM",
+        "facebook": "11:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Mar 4",
+        "tiktok": "plan Mar 3 7PM",
+        "instagram": "plan Mar 3",
+        "facebook": "plan Mar 3"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    },
+    {
+      "story_id": "266",
+      "story": "raising chicago",
+      "target_date": "2027-07-20",
+      "weekday": "Tue",
+      "target_central": {
+        "youtube": "5:30 PM",
+        "tiktok": "11:30 AM",
+        "instagram": "5:00 PM",
+        "facebook": "7:00 AM"
+      },
+      "legacy_tracker": {
+        "youtube": "plan Mar 4",
+        "tiktok": "plan Mar 3 11AM",
+        "instagram": "plan Mar 3",
+        "facebook": "plan Mar 3"
+      },
+      "status": "requires_live_reconciliation",
+      "verified_platform_ids": {},
+      "verified_actual_timestamps": {}
+    }
+  ]
+}
