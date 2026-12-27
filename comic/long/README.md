@@ -8,3 +8,6 @@ Each video has four files with the same name: `.mp4` (the video), `.jpg` (the co
 |---|---|---|---|
 | 1 | He Stole a Warship to Free His Family | 17:13 | Made, waiting for go |
 | 2 | The Arctic Expedition That Vanished | 16:05 | Made, waiting for go |
+| 3 | Henry Ford's Doomed City in the Amazon | 15:30 | Made, waiting for go |
+| 4 | The Shipwreck Where Surviving Was Worse | 15:25 | Made, waiting for go |
+| 5 | The Race to the South Pole Only One Team Survived | 15:19 | Made, waiting for go |
