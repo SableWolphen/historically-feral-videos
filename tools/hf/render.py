@@ -223,6 +223,10 @@ def chunk_words(words):
         out.append(([w[0] for w in c], max(sc)[1] if max(sc)[0] >= 3 else -1, c[0][1], c[-1][2]))
     return [(a, k, s, min(out[i + 1][2] if i + 1 < len(out) else e + .6, e + .7)) for i, (a, k, s, e) in enumerate(out)]
 
+def closing(meta, qrow, mood):
+    """What the voice says after the story. A script with '- **Ending:** story' says nothing more: the video stops when the story does."""
+    if meta.get('ending') == 'story': return ''
+    ask = (qrow or '').strip(); return (ask[:1].upper() + ask[1:] + ' ' if ask else '') + ('Follow for more true history.' if mood == 'serious' else 'Like and follow for more true, weird history.')
 def pop(t, d=.26):
     if t < 0: return 0
     if t > d: return 1
@@ -234,7 +238,7 @@ def timeline(story, rows, spans, total, beat=3.4):
         a = 0 if ri == 0 else a - .1; b2 = spans[ri + 1][0] - .1 if ri + 1 < len(spans) else total; d = b2 - a
         ch = [parse_char(x) for x in row.get('chars', ())]; n = max(1, round(d / beat)); pat = row.get('shots')
         if not pat: pat = 'p' * n if not ch else ('wcwc' * 5)[:n] if len(ch) == 1 else ('wcxwt' * 4)[:n] if len(ch) == 2 else ('wcwx' * 5)[:n]
-        while len(pat) > 1 and d / len(pat) < (1.7 if beat > 3 else 1.5): pat = pat[:-1]
+        while len(pat) > 1 and d / len(pat) < (1.7 if beat > 3 else 1.5 if beat > 2 else 1.25): pat = pat[:-1]
         if row.get('bg', '').startswith('map'): pat = pat if ch else 'p'
         for k, sh in enumerate(pat): out.append(dict(row=ri, kind=sh, t0=a + d * k / len(pat), t1=a + d * (k + 1) / len(pat), chars=ch, idx=k, first=k == 0))
     rnd = random.Random(7)
@@ -247,22 +251,23 @@ def camera(ctx, mode, u, k=1.0, focus=None):
 
 def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
     meta, rows = parse_script(script_md); story = load_story(story_py); num = re.match(r'\d*', os.path.basename(story_py)).group()
+    if num.isdigit() and int(num) >= 277: import props_long
     assert len(story.ROWS) == len(rows), (len(story.ROWS), len(rows))
     P_ = getattr(story, 'STYLE', '') == 'painted'; cast = story.CAST if P_ else make_cast(story.CAST); os.makedirs(workdir, exist_ok=True); mood = getattr(story, 'MOOD', 'playful')
     hook = meta.get('hook'); qrow = rows[-1].get('question'); outro = None
     if hook:   # hook cut: headline from frame 0, spoken question and follow line, no dead air, at least 61 seconds
-        base = [r['narr'] for r in rows]; ask = (qrow or '').strip(); fol = 'Follow for more true history.' if mood == 'serious' else 'Like and follow for more true, weird history.'
-        full = base[:-1] + [base[-1] + ' ' + (ask[:1].upper() + ask[1:] + ' ' if ask else '') + fol]
+        base = [r['narr'] for r in rows]; end = closing(meta, qrow, mood); fol = 'Follow for more true history.' if mood == 'serious' else 'Like and follow for more true, weird history.'
+        full = base[:-1] + [(base[-1] + ' ' + end).strip()]
         nar = lambda sp: V.narrate(full, os.path.join(workdir, 'tts'), serious=mood == 'serious', speed=sp, tight=.55)
         audio, spans, words = nar(1.0); sp = round(max(.94, min(1.08, len(audio) / V.SR / 60.9)), 2)
         if abs(sp - 1) >= .02: audio, spans, words = nar(sp)
-        last = [i for i, w in enumerate(words) if w[3] == len(rows) - 1]; nb = len(base[-1].split()); outro = (words[last[nb]][1], words[last[-len(fol.split())]][1])
+        last = [i for i, w in enumerate(words) if w[3] == len(rows) - 1]; nb = len(base[-1].split()); outro = (words[last[nb]][1], words[last[-len(fol.split())]][1]) if end else None
         hold = max(.8, 61.2 - len(audio) / V.SR)
     else:
         audio, spans, words = V.narrate([r['narr'] for r in rows], os.path.join(workdir, 'tts'), serious=mood == 'serious')
         hold = max(2.8, 62.5 - len(audio) / V.SR)
     audio = np.concatenate([audio, np.zeros(int(hold * V.SR), np.float32)]); total = len(audio) / V.SR
-    shots = timeline(story, rows, spans, total, 2.5 if hook else 3.4); caps = chunk_words(words); nframes = int(total * FPS)
+    quick = meta.get('ending') == 'story'; shots = timeline(story, rows, spans, total, 2.0 if quick else 2.5 if hook else 3.4); caps = chunk_words(words); nframes = int(total * FPS)
     _y = re.search(r'\d+', (cover.load(num) or {}).get('year', '')) if P_ else None; MP.YEAR = -1 if P_ and _y and 'BC' in cover.load(num)['year'] else int(_y.group()) if _y else 0
     gmaps = {ri: MP.GeoMap(v) for ri, v in getattr(story, 'MAPS', None).items()} if getattr(story, 'MAPS', None) and rows else {ri: MP.GeoMap(v) for ri, v in MP.MAPS.get(num, {}).items() if rows and story.ROWS[ri].get('bg', '').startswith('map')}
     wav = os.path.join(workdir, 'mix.wav'); proc = None
@@ -348,7 +353,7 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
         if outro and t > outro[0]:
             if rd['question']: S.tag(ctx, rd['question'], W / 2, 330, scale=pop(t - outro[0]), rot=.02, fill='#ffffff')
             if t > outro[1]: S.tag(ctx, 'Follow for more', W / 2, 570, scale=pop(t - outro[1]), rot=-.03, fill='#efe6d8') if mood == 'serious' else S.like_follow(ctx, W / 2, 560, t - outro[1])
-        elif ri == len(rows) - 1 and rd['question'] and not outro:
+        elif ri == len(rows) - 1 and rd['question'] and not outro and not quick:
             qt = t - (spans[-1][1] - .3)
             if qt > 0 and not rd['big']: S.tag(ctx, rd['question'], W / 2, 330, scale=pop(qt), rot=.02, fill='#ffffff')
             elif qt > 0: S.tag(ctx, rd['question'], W / 2, 560 if len(rd['big']) < 13 else 740, scale=pop(qt), rot=.02, fill='#ffffff')

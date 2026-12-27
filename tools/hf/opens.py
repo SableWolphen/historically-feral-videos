@@ -122,7 +122,7 @@ def second_row(num, script, story, v):
         r = dict(start=st, speed=.94, match=round(float(np.corrcoef(np.abs(a[:n]), np.abs(v[:n]))[0, 1]), 3), last=w[-1][2], words=w); json.dump(r, open(f, 'w')); os.remove(f + '.t'); os.remove(f + '.t.npy'); return r
     meta, rows = RR.parse_script(script); mood = getattr(story, 'MOOD', 'playful'); base = [r['narr'] for r in rows]; wd = f'{P_}optts/{num}'; os.makedirs(wd, exist_ok=True); best = None
     if meta.get('hook'):
-        ask = (rows[-1].get('question') or '').strip(); fol = 'Follow for more true history.' if mood == 'serious' else 'Like and follow for more true, weird history.'; full = base[:-1] + [base[-1] + ' ' + (ask[:1].upper() + ask[1:] + ' ' if ask else '') + fol]
+        full = base[:-1] + [(base[-1] + ' ' + RR.closing(meta, rows[-1].get('question'), mood)).strip()]
         nar = lambda sp: V.narrate(full, wd, serious=mood == 'serious', speed=sp, tight=.55); a, sp_, w = nar(1.0); sp = round(max(.94, min(1.08, len(a) / V.SR / 60.9)), 2)
         if abs(sp - 1) >= .02: a, sp_, w = nar(sp)
     else: a, sp_, w = V.narrate(base, wd, serious=mood == 'serious'); sp = 1.0
@@ -137,6 +137,7 @@ def topline(num, script, out):
     S.text(c, t, W / 2, 137, z, '#1c1622', 'Bangers', stroke=0, shadow=False); b.flush(); b.write_to_png(out); return out
 def build(num, out, test=False):
     for m in sorted(glob.glob(os.path.dirname(os.path.abspath(__file__)) + '/gags*.py')): importlib.import_module(os.path.basename(m)[:-3])
+    if int(num) >= 277: import props_long
     g = dict(GAGS[num]); script, sp, vid, parts, painted, base = find(num); story = load_story(sp); cast = story.CAST if painted else make_cast(story.CAST); d = np.load(parts); v = d['voice'].astype(np.float32); fx = d['fx'].astype(np.float32); SR = V.SR; mood = getattr(story, 'MOOD', 'playful')
     r = second_row(num, script, story, v); assert r['match'] > .9, r; b0 = round((r['start'] - .1) * FPS) / FPS
     if g['line']:

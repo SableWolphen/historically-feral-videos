@@ -113,3 +113,43 @@ def dustwall(c, t, o):   # a rolling black wall of dirt with a solid base
     r = random.Random(7); flat(c, poly_path([(-1350, 60), (-1350, -420), (1350, -420), (1350, 60)]), '#3a2a22', ink=False)
     for j, k in enumerate(('#2e211b', '#3a2a22', '#463329', '#523d31')):
         for i in range(22): x = -1350 + i * 128 + r.uniform(-40, 40); y = -470 + j * 145 + r.uniform(-60, 50); q = r.uniform(80, 165); flat(c, ellipse_path(x + 10 * math.sin(t + i), y, q, q * .86), k, lw=0 if j % 2 else 5, ink=not j % 2); curve(c, (x - q * .5, y - q * .2), (x - q * .2, y - q * .6), (x + q * .3, y - q * .55), (x + q * .45, y - q * .1), lw=4, c='#6a5040')
+# ---- drawings for the test Shorts (277 to 286)
+@pr
+def meteor(c, t, o):
+    for r, k in ((1.0, '#e8542f'), (.72, '#f59a34'), (.44, '#ffe07a')): flat(c, P(('M', -70 * r, -90), ('C', 40, -260 * r - 40, 230 * r, -470 * r - 60 + 14 * math.sin(t * 20), 420 * r, -640 * r), ('C', 330 * r, -420 * r, 240 * r, -170 * r, 90 * r, -20), ('Z',)), k, lw=8 if r == 1 else 0, ink=r == 1)
+    cel(c, poly_path([(-120, -60), (-90, -150), (-10, -186), (80, -150), (112, -60), (70, 20), (-20, 44), (-100, 10)]), '#5a5058', light=(12, -10), lw=OUT); [flat(c, ellipse_path(x, y, a, a * .8), '#3e363e', lw=5) for x, y, a in ((-40, -90, 26), (40, -40, 20), (30, -120, 14), (-50, -10, 16))]
+@pr
+def pants(c, t, o):   # hanging on a line; o='fire' when they go up
+    line(c, [(-420, -560), (420, -560)], lw=9)
+    if o == 'fire': L_['blast'](c, t, None)
+    cel(c, P(('M', -130, -556), ('L', 130, -556), ('L', 168, -60), ('L', 40, -50), ('L', 4, -380), ('L', -36, -50), ('L', -168, -60), ('Z',)), '#6a5a3a' if o == 'fire' else '#5a7a9a', light=(12, -8), lw=OUT); line(c, [(-134, -510), (134, -510)], lw=8); [flat(c, poly_path([(x - 12, -600), (x + 12, -600), (x + 12, -536), (x - 12, -536)]), '#e0b878', lw=6) for x in (-90, 90)]
+    if o == 'fire': [flat(c, P(('M', x - 40, -60), ('Q', x - 60, -190, x, -270 + 20 * math.sin(t * 11 + x)), ('Q', x + 60, -170, x + 40, -60), ('Z',)), k, lw=6) for x, k in ((-100, '#f59a34'), (100, '#e8542f'), (0, '#ffd75e'))]
+@pr
+def xraybox(c, t, o): box(c, -210, -640, 420, 640, '#a86a3e', OUT); box(c, -240, -690, 480, 64, '#8a5230'); flat(c, ellipse_path(0, -660, 92, 26), '#8af0a0', lw=8); box(c, -150, -170, 300, 150, '#3a2a24'); [flat(c, ellipse_path(x, -40, 54, 26), '#c87a5a', lw=6) for x in (-66, 66)]; S.text(c, 'X-RAY', 0, -430, 104, '#ffe07a', font='Bangers', stroke=8, shadow=False); S.text(c, 'SHOE FITTER', 0, -340, 58, '#ffffff', font='Bangers', stroke=6, shadow=False)
+@pr
+def footbones(c, t, o):   # what you see in the little window
+    flat(c, ellipse_path(0, -380, 430, 380), '#123a24', lw=16)
+    for d in (-1, 1):
+        c.save(); c.translate(d * 170, -360); c.scale(d, 1)
+        flat(c, P(('M', -96, -190), ('C', -110, 60, -100, 230, 0, 250), ('C', 90, 230, 96, 60, 90, -120), ('C', 80, -250, -80, -270, -96, -190), ('Z',)), '#2a7a48', lw=7)
+        for i, x in enumerate((-66, -28, 8, 42, 72)): q = 14 * math.sin(t * 7 + i); h = (0, 8, 22, 44, 70)[i]; [line(c, [(x * .9, y0 + h + (q if y0 < -120 else 0)), (x, y1 + h + (q if y0 < -120 else 0))], lw=20 - i, c='#b8ffc8') for y0, y1 in ((-216, -184), (-168, -128), (-112, -10))]
+        flat(c, ellipse_path(0, 60, 58, 44), '#b8ffc8', lw=0, ink=False); flat(c, ellipse_path(0, 170, 48, 60), '#b8ffc8', lw=0, ink=False); c.restore()
+@pr
+def lift(c, t, o):   # an elevator car on its cables; o='snap' when they go
+    for x in (-60, -20, 20, 60): curve(c, (x, -620), (x + (40 * math.sin(t * 9 + x) if o == 'snap' else 0), -760), (x + (90 if x > 0 else -90 if o == 'snap' else 0) * (o == 'snap'), -900), (x, -1500 if o != 'snap' else -980), lw=9)
+    box(c, -230, -620, 460, 620, '#c8a058', OUT); box(c, -190, -560, 380, 540, '#e8d8a8'); line(c, [(0, -560), (0, -20)], lw=9); [flat(c, poly_path([(x, -500), (x + 90, -500), (x + 90, -330), (x, -330)]), '#8ac0d8', lw=7) for x in (-140, 50)]
+    if o == 'snap': [line(c, [(x, 60), (x, 260 + 60 * math.sin(t * 13 + x))], lw=10, c='#ffffff') for x in (-190, -90, 10, 110, 200)]
+@pr
+def gauge(c, t, o):
+    c.new_sub_path(); cel(c, ellipse_path(0, -330, 330, 330), '#2a2a34', light=(0, 0), lw=16); c.new_sub_path(); c.arc(0, -330, 260, math.pi * 1.15, math.pi * 1.85); c.set_source_rgb(1, 1, 1); c.set_line_width(14); c.stroke(); S.text(c, 'E', -210, -330, 120, '#ff5a4a', font='Bangers', stroke=0, shadow=False); S.text(c, 'F', 210, -330, 120, '#8af0a0', font='Bangers', stroke=0, shadow=False); a = math.pi * 1.17 + .03 * math.sin(t * 14); line(c, [(0, -300), (240 * math.cos(a), -300 + 240 * math.sin(a))], lw=20, c='#ff5a4a'); flat(c, ellipse_path(0, -300, 34, 34), '#ffffff', lw=8); S.text(c, 'FUEL', 0, -140, 110, '#ffffff', font='Bangers', stroke=0, shadow=False)
+@pr
+def bolts(c, t, o):
+    for x, w, k, l in ((-190, 62, '#a8b0bc', 'RIGHT'), (190, 48, '#c88a5a', 'WRONG')): cel(c, poly_path([(x - w * 1.7, -560), (x + w * 1.7, -560), (x + w * 1.7, -460), (x - w * 1.7, -460)]), k, light=(8, -6), lw=OUT); cel(c, poly_path([(x - w, -460), (x + w, -460), (x + w, -120), (x, -70), (x - w, -120)]), k, light=(8, -6), lw=OUT); [line(c, [(x - w, -430 + i * 46), (x + w, -410 + i * 46)], lw=7) for i in range(7)]; S.text(c, l, x, 30, 96, '#ffffff', font='Bangers', stroke=8, shadow=False)
+@pr
+def cell(c, t, o): cel(c, P(('M', -330, 0), ('L', -330, -220), ('C', -330, -430, 330, -430, 330, -220), ('L', 330, 0), ('Z',)), '#9a9088', light=(16, -10), lw=OUT); [line(c, [(x, y), (x + 90, y)], lw=5, c='#6a625c') for x, y in ((-250, -120), (120, -200), (-200, -260), (170, -90), (-60, -330))]; flat(c, P(('M', -90, 0), ('L', -90, -170), ('C', -90, -250, 90, -250, 90, -170), ('L', 90, 0), ('Z',)), '#241c20', lw=9); [line(c, [(x, 0), (x, -214)], lw=13, c='#5a5a68') for x in (-50, 0, 50)]
+@pr
+def twotrains(c, t, o): c.save(); c.translate(-330, 0); c.scale(.62, .62); S.prop(c, 'train', 0, 0, 1, t); c.restore(); c.save(); c.translate(330, 0); c.scale(-.62, .62); S.prop(c, 'train', 0, 0, 1, t); c.restore(); (L_['blast'](c, t, None) if o == 'boom' else None)
+@pr
+def bigcloud(c, t, o):
+    r = random.Random(3); k = ('#3a3038', '#4a3c44', '#5c4a50') if o != 'snow' else ('#b8c8dc', '#d0dcea', '#eaf2fa')
+    for j in range(3): [flat(c, ellipse_path(-620 + i * 175 + r.uniform(-30, 30) + 12 * math.sin(t * 1.5 + i), -820 + j * 250 + r.uniform(-60, 60), r.uniform(150, 230), r.uniform(130, 200)), k[j], lw=6) for i in range(8)]
