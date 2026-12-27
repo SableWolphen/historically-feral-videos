@@ -7,7 +7,7 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 | App | ✅ Posted | 📅 Scheduled | ⏳ Planned | ➖ Not going |
 |---|---|---|---|---|
 | **TikTok** | 14 | 50 | 83 | 0 |
-| **YouTube** | 11 | 97 | 39 | 0 |
+| **YouTube** | 11 | 100 | 36 | 0 |
 | **Instagram** | 2 | 25 | 120 | 0 |
 | **Facebook** | 1 | 25 | 121 | 0 |
 
@@ -135,9 +135,9 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 | 222 | Lightning Hit Him 7 Times ⚡ | ⏳ Feb 11 | 📅 Feb 12 | ⏳ Feb 11 | ⏳ Feb 11 |
 | 238 | A Butcher Said He Was Her Long Lost Son ⚖️ | ⏳ Feb 11 | 📅 Feb 12 | ⏳ Feb 11 | ⏳ Feb 11 |
 | 250 | They Fought a War Over a Guy's Ear 👂 | ⏳ Feb 12 | 📅 Feb 13 | ⏳ Feb 12 | ⏳ Feb 12 |
-| 231 | The Fake Officer Who Fooled Hitler 🕵️ | ⏳ Feb 12 | ⏳ Feb 13 | ⏳ Feb 12 | ⏳ Feb 12 |
-| 225 | She Went Over Niagara Falls in a Barrel. At 63. 🛢️ | ⏳ Feb 13 | ⏳ Feb 14 | ⏳ Feb 13 | ⏳ Feb 13 |
-| 257 | The Lake That Killed 1,700 People in One Night 🌫️ | ⏳ Feb 13 | ⏳ Feb 14 | ⏳ Feb 13 | ⏳ Feb 13 |
+| 231 | The Fake Officer Who Fooled Hitler 🕵️ | ⏳ Feb 12 | 📅 Feb 13 | ⏳ Feb 12 | ⏳ Feb 12 |
+| 225 | She Went Over Niagara Falls in a Barrel. At 63. 🛢️ | ⏳ Feb 13 | 📅 Feb 14 | ⏳ Feb 13 | ⏳ Feb 13 |
+| 257 | The Lake That Killed 1,700 People in One Night 🌫️ | ⏳ Feb 13 | 📅 Feb 14 | ⏳ Feb 13 | ⏳ Feb 13 |
 | 248 | He Sold Tickets to See a Fake Mermaid 🧜 | ⏳ Feb 14 | ⏳ Feb 15 | ⏳ Feb 14 | ⏳ Feb 14 |
 | 263 | This Lost Dog Walked 2,500 Miles Home 🐕 | ⏳ Feb 14 | ⏳ Feb 15 | ⏳ Feb 14 | ⏳ Feb 14 |
 | 228 | America Once Had an Emperor 👑 | ⏳ Feb 15 | ⏳ Feb 16 | ⏳ Feb 15 | ⏳ Feb 15 |

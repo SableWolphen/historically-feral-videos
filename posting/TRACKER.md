@@ -12,7 +12,7 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | App | Live | Scheduled | Planned | Skip | Missing, no day yet |
 |---|---|---|---|---|---|
 | Tiktok | 14 | 50 | 83 | 0 | 0 |
-| Youtube | 11 | 97 | 39 | 0 | 0 |
+| Youtube | 11 | 100 | 36 | 0 | 0 |
 | Instagram | 2 | 25 | 120 | 0 | 0 |
 | Facebook | 1 | 25 | 121 | 0 | 0 |
 
@@ -126,9 +126,9 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 222 | lightning man | plan Feb 11 11AM | set Feb 12 | plan Feb 11 | plan Feb 11 |
 | 238 | lost son | plan Feb 11 7PM | set Feb 12 | plan Feb 11 | plan Feb 11 |
 | 250 | war of the ear | plan Feb 12 11AM | set Feb 13 | plan Feb 12 | plan Feb 12 |
-| 231 | man who never was | plan Feb 12 7PM | plan Feb 13 | plan Feb 12 | plan Feb 12 |
-| 225 | niagara barrel | plan Feb 13 10AM | plan Feb 14 | plan Feb 13 | plan Feb 13 |
-| 257 | killer lake | plan Feb 13 7PM | plan Feb 14 | plan Feb 13 | plan Feb 13 |
+| 231 | man who never was | plan Feb 12 7PM | set Feb 13 | plan Feb 12 | plan Feb 12 |
+| 225 | niagara barrel | plan Feb 13 10AM | set Feb 14 | plan Feb 13 | plan Feb 13 |
+| 257 | killer lake | plan Feb 13 7PM | set Feb 14 | plan Feb 13 | plan Feb 13 |
 | 248 | fake mermaid | plan Feb 14 10AM | plan Feb 15 | plan Feb 14 | plan Feb 14 |
 | 263 | bobbie wonder dog | plan Feb 14 7PM | plan Feb 15 | plan Feb 14 | plan Feb 14 |
 | 228 | emperor norton | plan Feb 15 11AM | plan Feb 16 | plan Feb 15 | plan Feb 15 |
