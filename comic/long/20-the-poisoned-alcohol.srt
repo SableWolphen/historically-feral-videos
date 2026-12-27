@@ -1,1315 +1,1511 @@
 1
-00:00:00,250 --> 00:00:03,695
-It's Christmas Eve, 1926, in New York City. And the doors
+00:00:00,250 --> 00:00:03,437
+It's Christmas Eve, 1926, in New York City.
 
 2
-00:00:03,695 --> 00:00:07,383
-bang open, at Bellevue Hospital. And there's a man there, and
+00:00:03,667 --> 00:00:06,360
+And the doors bang open, at Bellevue Hospital.
 
 3
-00:00:07,383 --> 00:00:10,768
-he's out of breath, and he's terrified. And he says that
+00:00:06,591 --> 00:00:08,966
+And there's a man there, and he's out of breath, and
 
 4
-00:00:10,768 --> 00:00:14,456
-Santa Claus is chasing him down Fifth Avenue. With a baseball
+00:00:08,966 --> 00:00:09,651
+he's terrified.
 
 5
-00:00:14,456 --> 00:00:14,698
-bat.
+00:00:09,881 --> 00:00:13,033
+And he says that Santa Claus is chasing him down Fifth
 
 6
-00:00:14,938 --> 00:00:15,486
-What?!
+00:00:13,033 --> 00:00:14,668
+Avenue. With a baseball bat.
 
 7
-00:00:15,726 --> 00:00:18,750
-And the nurses think that it's kind of funny. It's the
+00:00:14,998 --> 00:00:15,546
+What?!
 
 8
-00:00:18,750 --> 00:00:21,885
-holidays. He's had too much to drink. They sit him down.
+00:00:15,876 --> 00:00:18,922
+And the nurses think that it's kind of funny. It's the
 
 9
-00:00:21,885 --> 00:00:25,021
-And before they can even find out what's wrong with him,
+00:00:18,922 --> 00:00:22,080
+holidays. He's had too much to drink. They sit him down.
 
 10
-00:00:25,021 --> 00:00:25,468
-he dies.
+00:00:22,310 --> 00:00:25,196
+And before they can even find out what's wrong with him,
 
 11
-00:00:25,708 --> 00:00:26,200
-Oh.
+00:00:25,196 --> 00:00:25,609
+he dies.
 
 12
-00:00:26,750 --> 00:00:29,992
-And then somebody else comes in. And he's seeing things, too.
+00:00:25,939 --> 00:00:26,430
+Oh.
 
 13
-00:00:29,992 --> 00:00:33,181
-And then there's one who's gone blind. And then another one.
+00:00:26,760 --> 00:00:28,410
+And then somebody else comes in.
 
 14
-00:00:33,181 --> 00:00:35,732
-And by the end of the night, there are more than
+00:00:28,860 --> 00:00:30,171
+And he's seeing things, too.
 
 15
-00:00:35,732 --> 00:00:39,187
-sixty of them. And in two days, there's twenty-three people dead.
+00:00:30,621 --> 00:00:33,660
+And then there's one who's gone blind. And then another one.
 
 16
-00:00:39,427 --> 00:00:42,076
-So it was bad alcohol. Like, somebody made it wrong.
+00:00:34,110 --> 00:00:36,341
+And by the end of the night, there are more than
 
 17
-00:00:42,316 --> 00:00:45,520
-That's what they thought, too. So they tested it. And there
+00:00:36,341 --> 00:00:36,992
+sixty of them.
 
 18
-00:00:45,520 --> 00:00:48,234
-was a poison in it. And somebody'd put it there on
+00:00:37,442 --> 00:00:40,037
+And in two days, there's twenty-three people dead.
 
 19
-00:00:48,234 --> 00:00:48,669
-purpose.
+00:00:40,587 --> 00:00:43,236
+So it was bad alcohol. Like, somebody made it wrong.
 
 20
-00:00:48,909 --> 00:00:49,379
-WHO?
+00:00:43,566 --> 00:00:44,864
+That's what they thought, too.
 
 21
-00:00:49,619 --> 00:00:51,161
-The United States government.
+00:00:45,094 --> 00:00:46,156
+So they tested it.
 
 22
-00:00:51,711 --> 00:00:54,053
-No. That's one of those internet things.
+00:00:46,386 --> 00:00:49,021
+And there was a poison in it. And somebody'd put it
 
 23
-00:00:54,293 --> 00:00:57,339
-It IS one of those internet things! And the internet gets
+00:00:49,021 --> 00:00:49,899
+there on purpose.
 
 24
-00:00:57,339 --> 00:01:00,224
-about half of it wrong. But the other half's true. And
+00:00:50,229 --> 00:00:50,699
+WHO?
 
 25
-00:01:00,224 --> 00:01:03,057
-today I'm going to give you the whole thing. The true
+00:00:51,029 --> 00:00:52,571
+The United States government.
 
 26
-00:01:03,057 --> 00:01:05,835
-part, and the made up part. And you're going to meet
+00:00:52,901 --> 00:00:55,243
+No. That's one of those internet things.
 
 27
-00:01:05,835 --> 00:01:07,492
-a doctor who fought them on it.
+00:00:55,573 --> 00:00:58,619
+It IS one of those internet things! And the internet gets
 
 28
-00:01:07,732 --> 00:01:09,513
-Okay. I'm sitting down.
+00:00:58,619 --> 00:01:01,504
+about half of it wrong. But the other half's true. And
 
 29
-00:01:12,353 --> 00:01:15,628
-So let's back up a bit. In the 1800s, America drank
+00:01:01,504 --> 00:01:04,337
+today I'm going to give you the whole thing. The true
 
 30
-00:01:15,628 --> 00:01:18,838
-a LOT. I mean, about three times as much as people
+00:01:04,337 --> 00:01:07,115
+part, and the made up part. And you're going to meet
 
 31
-00:01:18,838 --> 00:01:22,242
-do now. And it was wrecking families. A man would get
+00:01:07,115 --> 00:01:08,772
+a doctor who fought them on it.
 
 32
-00:01:22,242 --> 00:01:25,389
-paid on a Friday, and it'd be gone by Sunday. And
+00:01:09,102 --> 00:01:10,883
+Okay. I'm sitting down.
 
 33
-00:01:25,389 --> 00:01:29,627
-his wife couldn't vote. She couldn't own much. She couldn't leave.
+00:01:14,313 --> 00:01:17,981
+So let's back up a bit. In the 1800s, America drank
 
 34
-00:01:29,867 --> 00:01:31,653
-So they had a real reason to be mad.
+00:01:17,981 --> 00:01:21,577
+a LOT. I mean, about three times as much as people
 
 35
-00:01:31,893 --> 00:01:34,980
-They had a really good reason. And it started with women,
+00:01:21,577 --> 00:01:22,080
+do now.
 
 36
-00:01:34,980 --> 00:01:38,013
-praying in front of bars. And then there was this group,
+00:01:22,310 --> 00:01:23,764
+And it was wrecking families.
 
 37
-00:01:38,013 --> 00:01:41,425
-called the Anti-Saloon League. And they were very, very good at
+00:01:23,994 --> 00:01:26,602
+A man would get paid on a Friday, and it'd be
 
 38
-00:01:41,425 --> 00:01:44,675
-politics. And they had a lawyer, named Wayne Wheeler. And he
+00:01:26,602 --> 00:01:27,471
+gone by Sunday.
 
 39
-00:01:44,675 --> 00:01:48,141
-looked like a nice little accountant. And he could make senators
+00:01:27,701 --> 00:01:31,222
+And his wife couldn't vote. She couldn't own much. She couldn't
 
 40
-00:01:48,141 --> 00:01:48,357
-cry.
+00:01:31,222 --> 00:01:31,557
+leave.
 
 41
-00:01:48,597 --> 00:01:52,006
-And so they got the Constitution changed. And in January of
+00:01:31,887 --> 00:01:33,673
+So they had a real reason to be mad.
 
 42
-00:01:52,006 --> 00:01:54,663
-1920, it was against the law to make it, or to
+00:01:34,003 --> 00:01:35,458
+They had a really good reason.
 
 43
-00:01:54,663 --> 00:01:57,610
-move it, or to sell it. All across the country. And
+00:01:35,688 --> 00:01:38,751
+And it started with women, praying in front of bars. And
 
 44
-00:01:57,610 --> 00:02:00,787
-the people who'd fought for it thought that it'd be the
+00:01:38,751 --> 00:01:42,360
+then there was this group, called the Anti-Saloon League. And they
 
 45
-00:02:00,787 --> 00:02:04,195
-start of a perfect world. They thought that the jails would
+00:01:42,360 --> 00:01:44,164
+were very, very good at politics.
 
 46
-00:02:04,195 --> 00:02:04,715
-be empty.
+00:01:44,394 --> 00:01:47,201
+And they had a lawyer, named Wayne Wheeler. And he looked
 
 47
-00:02:04,955 --> 00:02:06,159
-And everyone just stopped.
+00:01:47,201 --> 00:01:48,679
+like a nice little accountant.
 
 48
-00:02:06,399 --> 00:02:08,930
-There was a run on the liquor stores the night before
+00:01:48,909 --> 00:01:50,437
+And he could make senators cry.
 
 49
-00:02:08,930 --> 00:02:10,219
-that looked like Christmas!
+00:01:50,667 --> 00:01:52,794
+And so they got the Constitution changed.
 
 50
-00:02:10,459 --> 00:02:13,600
-And people got really creative. You could buy a brick of
+00:01:53,024 --> 00:01:56,278
+And in January of 1920, it was against the law to
 
 51
-00:02:13,600 --> 00:02:16,516
-dried grapes, at the store. And there was a label on
+00:01:56,278 --> 00:01:59,068
+make it, or to move it, or to sell it. All
 
 52
-00:02:16,516 --> 00:02:19,376
-it. And it said, whatever you do, don't put this in
+00:01:59,068 --> 00:02:00,329
+across the country.
 
 53
-00:02:19,376 --> 00:02:21,844
-a jug of water, and leave it in a dark place
+00:02:00,559 --> 00:02:03,166
+And the people who'd fought for it thought that it'd be
 
 54
-00:02:21,844 --> 00:02:25,097
-for twenty-one days. Because then it would turn into wine.
+00:02:03,166 --> 00:02:04,540
+the start of a perfect world.
 
 55
-00:02:25,337 --> 00:02:27,426
-Oh NO! I'd HATE for that to happen!
+00:02:04,770 --> 00:02:06,755
+They thought that the jails would be empty.
 
 56
-00:02:27,666 --> 00:02:30,626
-So the bars closed, and the secret bars opened up. In
+00:02:07,085 --> 00:02:08,289
+And everyone just stopped.
 
 57
-00:02:30,626 --> 00:02:33,922
-New York City, there were about thirty thousand of them, by
+00:02:08,619 --> 00:02:11,150
+There was a run on the liquor stores the night before
 
 58
-00:02:33,922 --> 00:02:36,771
-the end of it. That's twice as many as there'd been
+00:02:11,150 --> 00:02:12,439
+that looked like Christmas!
 
 59
-00:02:36,771 --> 00:02:37,777
-when it was legal.
+00:02:12,669 --> 00:02:15,772
+And people got really creative. You could buy a brick of
 
 60
-00:02:38,017 --> 00:02:39,113
-So it made MORE bars.
+00:02:15,772 --> 00:02:18,652
+dried grapes, at the store. And there was a label on
 
 61
-00:02:39,353 --> 00:02:42,389
-It made more bars. And somebody's got to fill them up.
+00:02:18,652 --> 00:02:18,818
+it.
 
 62
-00:02:45,229 --> 00:02:47,165
-So now we've got to talk about paint.
+00:02:19,048 --> 00:02:21,879
+And it said, whatever you do, don't put this in a
 
 63
-00:02:47,406 --> 00:02:47,980
-Paint?
+00:02:21,879 --> 00:02:24,536
+jug of water, and leave it in a dark place for
 
 64
-00:02:48,220 --> 00:02:51,964
-Alcohol's in everything. It's in paint. It's in perfume. It's in
+00:02:24,536 --> 00:02:25,460
+twenty-one days.
 
 65
-00:02:51,964 --> 00:02:55,357
-medicine, and hair tonic, and ink. You can't run a country
+00:02:25,690 --> 00:02:27,287
+Because then it would turn into wine.
 
 66
-00:02:55,357 --> 00:02:58,691
-without it. So the factories were still making it. It was
+00:02:27,617 --> 00:02:29,706
+Oh NO! I'd HATE for that to happen!
 
 67
-00:02:58,691 --> 00:03:02,435
-millions, and millions of gallons. And it's the same exact stuff
+00:02:30,036 --> 00:02:33,022
+So the bars closed, and the secret bars opened up.
 
 68
-00:03:02,435 --> 00:03:03,663
-that's in your drink.
+00:02:33,252 --> 00:02:36,353
+In New York City, there were about thirty thousand of them,
 
 69
-00:03:03,903 --> 00:03:06,030
-So what stops people from just drinking that?
+00:02:36,353 --> 00:02:38,928
+by the end of it. That's twice as many as there'd
 
 70
-00:03:06,270 --> 00:03:09,646
-That's a question that they'd had to answer already. Back in
+00:02:38,928 --> 00:02:40,137
+been when it was legal.
 
 71
-00:03:09,646 --> 00:03:12,573
-1906. Because there was a big tax on liquor. And the
+00:02:40,467 --> 00:02:41,563
+So it made MORE bars.
 
 72
-00:03:12,573 --> 00:03:15,555
-factories said, it's not fair for us to pay it, we're
+00:02:41,893 --> 00:02:43,000
+It made more bars.
 
 73
-00:03:15,555 --> 00:03:19,101
-making paint! So the government said, all right. You don't have
+00:02:43,230 --> 00:02:44,919
+And somebody's got to fill them up.
 
 74
-00:03:19,101 --> 00:03:21,859
-to pay. But you've got to put something in it, so
+00:02:48,349 --> 00:02:50,285
+So now we've got to talk about paint.
 
 75
-00:03:21,859 --> 00:03:23,265
-that nobody can drink it.
+00:02:50,615 --> 00:02:51,190
+Paint?
 
 76
-00:03:23,505 --> 00:03:27,187
-It's called "denaturing." And mostly it was something that made it
+00:02:51,520 --> 00:02:55,681
+Alcohol's in everything. It's in paint. It's in perfume. It's in
 
 77
-00:03:27,187 --> 00:03:30,478
-taste terrible. And some of it was poison. And that's still
+00:02:55,681 --> 00:02:57,892
+medicine, and hair tonic, and ink.
 
 78
-00:03:30,478 --> 00:03:33,769
-done. If you've got rubbing alcohol under your sink, go and
+00:02:58,122 --> 00:03:01,165
+You can't run a country without it. So the factories were
 
 79
-00:03:33,769 --> 00:03:36,223
-look at it. It still says so, on the bottle.
+00:03:01,165 --> 00:03:04,261
+still making it. It was millions, and millions of gallons.
 
 80
-00:03:36,463 --> 00:03:38,424
-Okay. So that part's normal.
+00:03:04,491 --> 00:03:06,943
+And it's the same exact stuff that's in your drink.
 
 81
-00:03:38,664 --> 00:03:40,422
-So far, that part's normal.
+00:03:07,273 --> 00:03:09,400
+So what stops people from just drinking that?
 
 82
-00:03:40,662 --> 00:03:44,577
-But now it's Prohibition. And the bootleggers need something to sell.
+00:03:09,730 --> 00:03:13,363
+That's a question that they'd had to answer already. Back in
 
 83
-00:03:44,577 --> 00:03:47,811
-And there it is. It's just sitting there, in a warehouse.
+00:03:13,363 --> 00:03:16,028
+1906. Because there was a big tax on liquor.
 
 84
-00:03:47,811 --> 00:03:50,988
-So they stole it. It was about sixty million gallons, in
+00:03:16,258 --> 00:03:19,041
+And the factories said, it's not fair for us to pay
 
 85
-00:03:50,988 --> 00:03:51,385
-a year.
+00:03:19,041 --> 00:03:22,425
+it, we're making paint! So the government said, all right. You
 
 86
-00:03:51,625 --> 00:03:52,482
-SIXTY MILLION?
+00:03:22,425 --> 00:03:23,407
+don't have to pay.
 
 87
-00:03:52,722 --> 00:03:53,673
-Where'd they get it from?
+00:03:23,637 --> 00:03:26,101
+But you've got to put something in it, so that nobody
 
 88
-00:03:53,913 --> 00:03:57,222
-All over. They'd set up a fake perfume company. And they'd
+00:03:26,101 --> 00:03:26,705
+can drink it.
 
 89
-00:03:57,222 --> 00:04:00,359
-have all the right papers. And they'd order a train car
+00:03:26,935 --> 00:03:28,228
+It's called "denaturing."
 
 90
-00:04:00,359 --> 00:04:03,668
-full of it, to make perfume. And there wasn't any perfume.
+00:03:28,458 --> 00:03:31,623
+And mostly it was something that made it taste terrible. And
 
 91
-00:04:03,668 --> 00:04:06,235
-There was just a guy named Tony, and a truck.
+00:03:31,623 --> 00:03:33,997
+some of it was poison. And that's still done.
 
 92
-00:04:06,475 --> 00:04:09,618
-And they'd hire a chemist. And they'd pay him more than
+00:03:34,227 --> 00:03:37,432
+If you've got rubbing alcohol under your sink, go and look
 
 93
-00:04:09,618 --> 00:04:12,419
-any college ever would. And it was his job to get
+00:03:37,432 --> 00:03:39,587
+at it. It still says so, on the bottle.
 
 94
-00:04:12,419 --> 00:04:16,134
-the nasty stuff back out. They called it "renaturing." And they'd
+00:03:39,917 --> 00:03:41,878
+Okay. So that part's normal.
 
 95
-00:04:16,134 --> 00:04:19,221
-put in some color, and some flavor. And they'd slap on
+00:03:42,208 --> 00:03:43,966
+So far, that part's normal.
 
 96
-00:04:19,221 --> 00:04:21,964
-a label that said that it was Scotch. And it was
+00:03:44,196 --> 00:03:47,886
+But now it's Prohibition. And the bootleggers need something to sell.
 
 97
-00:04:21,964 --> 00:04:23,165
-mostly fine. Sort of.
+00:03:48,116 --> 00:03:51,047
+And there it is. It's just sitting there, in a warehouse.
 
 98
-00:04:23,405 --> 00:04:24,110
-"Sort of."
+00:03:51,277 --> 00:03:54,497
+So they stole it. It was about sixty million gallons, in
 
 99
-00:04:24,350 --> 00:04:26,027
-You'd live. Mostly.
+00:03:54,497 --> 00:03:54,899
+a year.
 
 100
-00:04:28,867 --> 00:04:32,934
-So by 1926, the government's losing. It's been six years. There's
+00:03:55,229 --> 00:03:56,086
+SIXTY MILLION?
 
 101
-00:04:32,934 --> 00:04:37,062
-more drinking than ever. And Al Capone's getting rich. And they've
+00:03:56,316 --> 00:03:57,267
+Where'd they get it from?
 
 102
-00:04:37,062 --> 00:04:40,941
-only got a couple thousand agents, for the entire country. And
+00:03:57,597 --> 00:03:58,272
+All over.
 
 103
-00:04:40,941 --> 00:04:42,880
-half of them are taking bribes.
+00:03:58,502 --> 00:04:01,484
+They'd set up a fake perfume company. And they'd have all
 
 104
-00:04:43,120 --> 00:04:46,386
-And so somebody at the Treasury Department says, well, what if
+00:04:01,484 --> 00:04:02,373
+the right papers.
 
 105
-00:04:46,386 --> 00:04:49,126
-we make it harder to clean? What if we use something
+00:04:02,603 --> 00:04:05,221
+And they'd order a train car full of it, to make
 
 106
-00:04:49,126 --> 00:04:50,812
-that the chemists can't get out?
+00:04:05,221 --> 00:04:07,293
+perfume. And there wasn't any perfume.
 
 107
-00:04:51,052 --> 00:04:51,715
-Like what?
+00:04:07,523 --> 00:04:09,889
+There was just a guy named Tony, and a truck.
 
 108
-00:04:51,955 --> 00:04:55,559
-Methanol. It's called wood alcohol. And it looks the same. And
+00:04:10,119 --> 00:04:13,097
+And they'd hire a chemist. And they'd pay him more than
 
 109
-00:04:55,559 --> 00:04:58,814
-it smells almost the same. You can't really tell. And it
+00:04:13,097 --> 00:04:15,751
+any college ever would. And it was his job to get
 
 110
-00:04:58,814 --> 00:05:02,011
-makes you drunk, just like the other one does. And then
+00:04:15,751 --> 00:04:17,105
+the nasty stuff back out.
 
 111
-00:05:02,011 --> 00:05:03,929
-you go home, and you go to sleep.
+00:04:17,335 --> 00:04:20,806
+They called it "renaturing." And they'd put in some color, and
 
 112
-00:05:04,169 --> 00:05:07,125
-And your body turns it into something else. It turns it
+00:04:20,806 --> 00:04:21,477
+some flavor.
 
 113
-00:05:07,125 --> 00:05:10,457
-into formaldehyde. That's what they use to keep dead things in
+00:04:21,707 --> 00:04:24,479
+And they'd slap on a label that said that it was
 
 114
-00:05:10,457 --> 00:05:12,553
-jars. And then it goes after your eyes.
+00:04:24,479 --> 00:04:26,789
+Scotch. And it was mostly fine. Sort of.
 
 115
-00:05:12,793 --> 00:05:14,022
-That's why they went blind.
+00:04:27,119 --> 00:04:27,824
+"Sort of."
 
 116
-00:05:14,262 --> 00:05:17,602
-That's why they went blind. It doesn't take much. It can
+00:04:28,154 --> 00:04:29,832
+You'd live. Mostly.
 
 117
-00:05:17,602 --> 00:05:21,001
-be a few spoonfuls. And there isn't any warning. You feel
+00:04:33,262 --> 00:04:37,566
+So by 1926, the government's losing. It's been six years.
 
 118
-00:05:21,001 --> 00:05:22,373
-okay, for almost a day.
+00:04:37,796 --> 00:04:39,233
+There's more drinking than ever.
 
 119
-00:05:22,613 --> 00:05:25,099
-So by the time that you know, it's already too late.
+00:04:39,463 --> 00:04:41,121
+And Al Capone's getting rich.
 
 120
-00:05:25,339 --> 00:05:28,316
-It's already too late. And the people who'd had the same
+00:04:41,351 --> 00:04:44,713
+And they've only got a couple thousand agents, for the entire
 
 121
-00:05:28,316 --> 00:05:30,337
-bottle as you are all at home, asleep.
+00:04:44,713 --> 00:04:45,154
+country.
 
 122
-00:05:30,577 --> 00:05:33,656
-So they told the factories to double it. And it wasn't
+00:04:45,384 --> 00:04:47,234
+And half of them are taking bribes.
 
 123
-00:05:33,656 --> 00:05:36,450
-a secret. It was in the New York Times. There was
+00:04:47,464 --> 00:04:50,922
+And so somebody at the Treasury Department says, well, what if
 
 124
-00:05:36,450 --> 00:05:40,328
-a headline that said, "Government to Double Alcohol Poison Content."
+00:04:50,922 --> 00:04:52,428
+we make it harder to clean?
 
 125
-00:05:40,568 --> 00:05:41,373
-They ANNOUNCED it?
+00:04:52,658 --> 00:04:55,146
+What if we use something that the chemists can't get out?
 
 126
-00:05:41,613 --> 00:05:42,542
-They announced it!
+00:04:55,476 --> 00:04:56,139
+Like what?
 
 127
-00:05:42,782 --> 00:05:45,428
-So this is the part that you've got to get right.
+00:04:56,469 --> 00:04:57,219
+Methanol.
 
 128
-00:05:45,428 --> 00:05:48,507
-The government did not sneak into bars, and put poison in
+00:04:57,449 --> 00:05:00,608
+It's called wood alcohol. And it looks the same. And it
 
 129
-00:05:48,507 --> 00:05:51,964
-people's drinks. They didn't do that. They poisoned the stuff in
+00:05:00,608 --> 00:05:03,251
+smells almost the same. You can't really tell.
 
 130
-00:05:51,964 --> 00:05:54,935
-the factory. And they put a skull and crossbones on it.
+00:05:03,481 --> 00:05:06,051
+And it makes you drunk, just like the other one does.
 
 131
-00:05:55,175 --> 00:05:56,891
-But they knew that it was getting stolen.
+00:05:06,281 --> 00:05:08,414
+And then you go home, and you go to sleep.
 
 132
-00:05:57,131 --> 00:06:00,116
-They knew that it was getting stolen. They knew that it
+00:05:08,644 --> 00:05:10,694
+And your body turns it into something else.
 
 133
-00:06:00,116 --> 00:06:03,102
-was getting sold. And they knew who was drinking it. So
+00:05:11,144 --> 00:05:14,374
+It turns it into formaldehyde. That's what they use to keep
 
 134
-00:06:03,102 --> 00:06:05,327
-was it a plan to kill people? Or was it a
+00:05:14,374 --> 00:05:15,469
+dead things in jars.
 
 135
-00:06:05,327 --> 00:06:08,204
-warning label, and they just didn't care who read it?
+00:05:15,919 --> 00:05:17,447
+And then it goes after your eyes.
 
 136
-00:06:08,444 --> 00:06:09,770
-I don't love either of those.
+00:05:17,997 --> 00:05:19,227
+That's why they went blind.
 
 137
-00:06:12,610 --> 00:06:16,705
-Okay. So here's our doctor. His name's Charles Norris. And he's
+00:05:19,557 --> 00:05:22,360
+That's why they went blind. It doesn't take much.
 
 138
-00:06:16,705 --> 00:06:20,151
-enormous. He's got a big beard, and a big voice. He's
+00:05:22,590 --> 00:05:25,444
+It can be a few spoonfuls. And there isn't any warning.
 
 139
-00:06:20,151 --> 00:06:23,336
-from a rich family. And he took a job that nobody
+00:05:25,674 --> 00:05:27,647
+You feel okay, for almost a day.
 
 140
-00:06:23,336 --> 00:06:27,431
-else wanted. He's the first medical examiner that New York City
+00:05:27,977 --> 00:05:30,463
+So by the time that you know, it's already too late.
 
 141
-00:06:27,431 --> 00:06:28,016
-ever had.
+00:05:30,793 --> 00:05:33,771
+It's already too late. And the people who'd had the same
 
 142
-00:06:28,256 --> 00:06:29,001
-What's that?
+00:05:33,771 --> 00:05:35,791
+bottle as you are all at home, asleep.
 
 143
-00:06:29,241 --> 00:06:32,389
-If somebody dies, and you don't know why, then he finds
+00:05:36,021 --> 00:05:39,032
+So they told the factories to double it. And it wasn't
 
 144
-00:06:32,389 --> 00:06:35,366
-out. And before him, it was a mess. They'd just give
+00:05:39,032 --> 00:05:41,206
+a secret. It was in the New York Times.
 
 145
-00:06:35,366 --> 00:06:39,717
-that job to somebody's cousin. They'd hired undertakers, and house painters.
+00:05:41,436 --> 00:05:45,256
+There was a headline that said, "Government to Double Alcohol Poison
 
 146
-00:06:39,717 --> 00:06:42,694
-One time, somebody wrote down that a man had died of
+00:05:45,256 --> 00:05:45,762
+Content."
 
 147
-00:06:42,694 --> 00:06:43,610
-"an act of God."
+00:05:46,092 --> 00:05:46,897
+They ANNOUNCED it?
 
 148
-00:06:43,850 --> 00:06:45,071
-That's not a cause of death!
+00:05:47,227 --> 00:05:48,156
+They announced it!
 
 149
-00:06:45,311 --> 00:06:48,313
-And you could pay them to write down whatever you wanted.
+00:05:48,386 --> 00:05:50,639
+So this is the part that you've got to get right.
 
 150
-00:06:48,313 --> 00:06:50,842
-And so Norris came in, and he cleaned it all up.
+00:05:50,869 --> 00:05:54,186
+The government did not sneak into bars, and put poison in
 
 151
-00:06:50,842 --> 00:06:53,581
-And when the city wouldn't pay for his lab, he'd pay
+00:05:54,186 --> 00:05:56,338
+people's drinks. They didn't do that.
 
 152
-00:06:53,581 --> 00:06:54,371
-for it himself.
+00:05:56,568 --> 00:05:58,391
+They poisoned the stuff in the factory.
 
 153
-00:06:54,611 --> 00:06:56,101
-Why would you do that, if you were rich?
+00:05:58,621 --> 00:06:00,509
+And they put a skull and crossbones on it.
 
 154
-00:06:56,341 --> 00:06:59,501
-He thought that everybody ought to count. That was it. It
+00:06:00,839 --> 00:06:02,555
+But they knew that it was getting stolen.
 
 155
-00:06:59,501 --> 00:07:02,772
-didn't matter if you were a banker, or somebody that they'd
+00:06:02,885 --> 00:06:04,565
+They knew that it was getting stolen.
 
 156
-00:07:02,772 --> 00:07:05,488
-found on a bench. If you'd died in his city, then
+00:06:04,795 --> 00:06:07,517
+They knew that it was getting sold. And they knew who
 
 157
-00:07:05,488 --> 00:07:06,708
-he wanted to know why.
+00:06:07,517 --> 00:06:08,339
+was drinking it.
 
 158
-00:07:06,948 --> 00:07:10,880
-And his partner's Alexander Gettler. He's a chemist. And he's this
+00:06:08,569 --> 00:06:10,894
+So was it a plan to kill people? Or was it
 
 159
-00:07:10,880 --> 00:07:14,395
-quiet, stubborn little guy, who likes to bet on horses. And
+00:06:10,894 --> 00:06:13,938
+a warning label, and they just didn't care who read it?
 
 160
-00:07:14,395 --> 00:07:17,790
-he basically invented how you find poison in a body. He'd
+00:06:14,268 --> 00:06:15,594
+I don't love either of those.
 
 161
-00:07:17,790 --> 00:07:20,888
-go to the butcher shop, and he'd buy some liver. And
+00:06:19,024 --> 00:06:23,534
+Okay. So here's our doctor. His name's Charles Norris. And he's
 
 162
-00:07:20,888 --> 00:07:23,748
-he'd put poison in it. And then he'd try to find
+00:06:23,534 --> 00:06:24,179
+enormous.
 
 163
-00:07:23,748 --> 00:07:26,250
-it again. Hundreds, and hundreds of times.
+00:06:24,409 --> 00:06:27,151
+He's got a big beard, and a big voice. He's from
 
 164
-00:07:26,490 --> 00:07:28,454
-That's so gross. And so good.
+00:06:27,151 --> 00:06:27,951
+a rich family.
 
 165
-00:07:28,694 --> 00:07:32,070
-And back in 1918, before any of this had even started,
+00:06:28,181 --> 00:06:31,296
+And he took a job that nobody else wanted. He's the
 
 166
-00:07:32,070 --> 00:07:35,509
-he'd warned everybody. He said that if you ban it, then
+00:06:31,296 --> 00:06:34,411
+first medical examiner that New York City ever had.
 
 167
-00:07:35,509 --> 00:07:39,072
-people are going to drink wood alcohol. And it's going to
+00:06:34,741 --> 00:06:35,485
+What's that?
 
 168
-00:07:39,072 --> 00:07:39,697
-kill them.
+00:06:35,815 --> 00:06:38,785
+If somebody dies, and you don't know why, then he finds
 
 169
-00:07:39,937 --> 00:07:41,243
-And nobody listened to him.
-
-170
-00:07:41,483 --> 00:07:43,806
-You could make a drinking game out of that, on this
-
-171
-00:07:43,806 --> 00:07:44,171
-channel.
-
-172
-00:07:44,411 --> 00:07:47,950
-So on New Year's Day, 1927, there are forty-one people in
-
-173
-00:07:47,950 --> 00:07:51,862
-the morgue at Bellevue. From one holiday. And Gettler tests all
-
-174
-00:07:51,862 --> 00:07:55,339
-of the bottles. Every one that the police can bring him.
-
-175
-00:07:55,339 --> 00:07:58,381
-And there's wood alcohol in just about all of it.
-
-176
-00:07:58,621 --> 00:08:01,774
-And Norris calls up all of the reporters. And he says,
-
-177
-00:08:01,774 --> 00:08:05,919
-"The government knows that it's not stopping drinking by putting poison
-
-178
-00:08:05,919 --> 00:08:09,948
-in alcohol. Yet it continues its poisoning processes, heedless of the
-
-179
-00:08:09,948 --> 00:08:14,035
-fact that people determined to drink are daily absorbing that poison."
-
-180
-00:08:14,275 --> 00:08:15,170
-Get them, Norris.
-
-181
-00:08:15,410 --> 00:08:17,915
-And he said that they had to be charged with the
-
-182
-00:08:17,915 --> 00:08:21,202
-moral responsibility for the deaths. Even if you couldn't do it
-
-183
-00:08:21,202 --> 00:08:21,776
-in a court.
-
-184
-00:08:24,616 --> 00:08:27,748
-So what did they say back? Wayne Wheeler, the lawyer, he
-
-185
-00:08:27,748 --> 00:08:30,880
-said that the government didn't owe it to anyone to make
-
-186
-00:08:30,880 --> 00:08:33,956
-poison safe to drink. He said that anyone who drinks it
-
-187
-00:08:33,956 --> 00:08:35,411
-is doing it to themselves.
-
-188
-00:08:35,651 --> 00:08:36,125
-Wow.
-
-189
-00:08:36,365 --> 00:08:39,318
-And there was a man at the Treasury, whose whole job
-
-190
-00:08:39,318 --> 00:08:42,669
-was running this. And he said that these people were "dying
-
-191
-00:08:42,669 --> 00:08:45,395
-off fast from poison hooch." And if it gave us a
-
-192
-00:08:45,395 --> 00:08:48,405
-sober America, then "a good job will have been done."
-
-193
-00:08:48,645 --> 00:08:50,332
-He SAID that? Out loud?
-
-194
-00:08:50,882 --> 00:08:52,435
-He said it to the newspapers.
-
-195
-00:08:52,675 --> 00:08:56,037
-And it got really loud, in Congress. There was a senator
-
-196
-00:08:56,037 --> 00:09:00,120
-from New Jersey, named Edwards. And he called it "legalized murder."
-
-197
-00:09:00,120 --> 00:09:03,962
-And another one, from Missouri, said that only somebody with the
-
-198
-00:09:03,962 --> 00:09:06,963
-instincts of a wild beast would want to kill a man
-
-199
-00:09:06,963 --> 00:09:08,104
-for taking a drink.
-
-200
-00:09:08,344 --> 00:09:11,722
-And here's the thing that made Norris the angriest. It wasn't
-
-201
-00:09:11,722 --> 00:09:14,656
-everybody. If you were rich, then you had a guy. He'd
-
-202
-00:09:14,656 --> 00:09:17,923
-bring you the real stuff, from Canada. Or your doctor would
-
-203
-00:09:17,923 --> 00:09:21,412
-write you a prescription. That was legal! You could get whiskey
-
-204
-00:09:21,412 --> 00:09:22,408
-at the drug store!
-
-205
-00:09:22,648 --> 00:09:23,248
-For WHAT?
-
-206
-00:09:23,488 --> 00:09:24,452
-For your "nerves."
-
-207
-00:09:24,692 --> 00:09:27,221
-But if you were poor, then you bought it in a
-
-208
-00:09:27,221 --> 00:09:30,257
-paper cup, for a dime. Out of somebody's back room. So
-
-209
-00:09:30,257 --> 00:09:32,843
-it was the guy who'd just got off work. It was
-
-210
-00:09:32,843 --> 00:09:35,822
-the maid. And Norris said it, over and over. It's the
-
-211
-00:09:35,822 --> 00:09:39,307
-poor who are dying of this. Because they can't afford anything
-
-212
-00:09:39,307 --> 00:09:39,588
-else.
-
-213
-00:09:39,828 --> 00:09:43,357
-Four hundred people died from it in New York City, in
-
-214
-00:09:43,357 --> 00:09:46,419
-1926. And the next year, it was seven hundred.
-
-215
-00:09:49,259 --> 00:09:52,975
-And it wasn't only that one poison, either. In 1930, there's
-
-216
-00:09:52,975 --> 00:09:56,257
-a doctor in Oklahoma City. And men start coming in to
-
-217
-00:09:56,257 --> 00:09:59,787
-see him, and they can't feel their feet. They've got this
-
-218
-00:09:59,787 --> 00:10:03,689
-strange walk. Their toes hit the ground first. Tap, click. Tap,
-
-219
-00:10:03,689 --> 00:10:04,061
-click.
-
-220
-00:10:04,301 --> 00:10:04,987
-What is it?
-
-221
-00:10:05,227 --> 00:10:08,603
-It's called Jamaica Ginger. People called it Jake. It was a
-
-222
-00:10:08,603 --> 00:10:12,208
-medicine, for an upset stomach. And it was about eighty percent
-
-223
-00:10:12,208 --> 00:10:15,870
-alcohol. And you could buy it anywhere. And the government said,
-
-224
-00:10:15,870 --> 00:10:18,903
-okay, then you've got to put so much bitter ginger in
-
-225
-00:10:18,903 --> 00:10:20,676
-it, that nobody could stand it.
-
-226
-00:10:20,916 --> 00:10:24,151
-So two guys in Boston thought that they'd be clever. They'd
-
-227
-00:10:24,151 --> 00:10:27,550
-find something else to put in there. Something that'd pass the
-
-228
-00:10:27,550 --> 00:10:30,346
-test, but it wouldn't taste so bad. And they used a
-
-229
-00:10:30,346 --> 00:10:31,881
-chemical for making plastic.
-
-230
-00:10:32,121 --> 00:10:32,822
-PLASTIC?
-
-231
-00:10:33,062 --> 00:10:35,771
-They thought it was safe. And it kills the nerves in
-
-232
-00:10:35,771 --> 00:10:38,844
-your legs. There were at least fifty thousand people. And a
-
-233
-00:10:38,844 --> 00:10:41,708
-lot of them never walked right again. And they were the
-
-234
-00:10:41,708 --> 00:10:44,729
-poorest people in the whole country. And there are a dozen
-
-235
-00:10:44,729 --> 00:10:47,542
-blues songs about it. That's one of the main ways that
-
-236
-00:10:47,542 --> 00:10:48,219
-we even know.
-
-237
-00:10:48,459 --> 00:10:51,368
-They'd get up in the morning, and their legs just wouldn't
-
-238
-00:10:51,368 --> 00:10:54,126
-listen to them. And a lot of them were ashamed, because
-
-239
-00:10:54,126 --> 00:10:57,586
-everyone could hear them coming. Everybody knew what that walk meant.
-
-240
-00:10:57,826 --> 00:10:59,104
-What happened to the two guys?
-
-241
-00:10:59,344 --> 00:11:01,427
-They got two years. Suspended.
-
-242
-00:11:01,667 --> 00:11:02,377
-So nothing.
-
-243
-00:11:02,617 --> 00:11:05,551
-So nothing. And do you know who ended up fixing that
-
-244
-00:11:05,551 --> 00:11:08,767
-kind of thing? It took years. But after enough people got
-
-245
-00:11:08,767 --> 00:11:11,757
-hurt, there was finally a law that said you've got to
-
-246
-00:11:11,757 --> 00:11:15,086
-prove that a medicine's safe, before you sell it. And we've
-
-247
-00:11:15,086 --> 00:11:16,158
-still got that one.
-
-248
-00:11:18,998 --> 00:11:22,160
-So by the end of the twenties, almost everyone knows that
-
-249
-00:11:22,160 --> 00:11:25,268
-it isn't working. And some people had been saying it all
-
-250
-00:11:25,268 --> 00:11:28,764
-along. There was a congressman from New York, named La Guardia.
-
-251
-00:11:28,764 --> 00:11:31,927
-The airport's named after him. And he mixed up some beer,
-
-252
-00:11:31,927 --> 00:11:34,868
-in front of a bunch of reporters, right in the middle
-
-253
-00:11:34,868 --> 00:11:37,698
-of his office. And he dared somebody to arrest him.
-
-254
-00:11:37,938 --> 00:11:38,550
-Did they?
-
-255
-00:11:38,790 --> 00:11:41,486
-A cop came by. And he said that he didn't really
-
-256
-00:11:41,486 --> 00:11:42,777
-know anything about it.
-
-257
-00:11:43,017 --> 00:11:44,982
-So nobody even WANTED to enforce it.
-
-258
-00:11:45,222 --> 00:11:48,284
-The police in New York had pretty much stopped trying. And
-
-259
-00:11:48,284 --> 00:11:51,821
-the juries wouldn't convict anyone. They'd ask to see the evidence,
-
-260
-00:11:51,821 --> 00:11:53,141
-and then they'd drink it.
-
-261
-00:11:53,381 --> 00:11:54,282
-No they did not!
-
-262
-00:11:54,522 --> 00:11:58,511
-That really happened! In Los Angeles! The jury drank the evidence!
-
-263
-00:11:58,511 --> 00:12:01,473
-And then the judge had to let the guy go, because
-
-264
-00:12:01,473 --> 00:12:02,803
-there wasn't any left!
-
-265
-00:12:03,043 --> 00:12:06,572
-And then the stock market crashed. And the government's broke. And
-
-266
-00:12:06,572 --> 00:12:08,925
-do you know what used to pay for a big piece
-
-267
-00:12:08,925 --> 00:12:11,974
-of the government? Before there was an income tax, it was
-
-268
-00:12:11,974 --> 00:12:13,632
-as much as forty percent of it.
-
-269
-00:12:13,872 --> 00:12:15,003
-The tax on alcohol.
-
-270
-00:12:15,243 --> 00:12:18,040
-The tax on alcohol! So all of a sudden, a whole
-
-271
-00:12:18,040 --> 00:12:21,610
-bunch of senators found out that they'd changed their minds.
-
-272
-00:12:21,850 --> 00:12:25,277
-And in December of 1933, it was over. It's still the
-
-273
-00:12:25,277 --> 00:12:29,627
-only time that we've ever changed the Constitution, and then said,
-
-274
-00:12:29,627 --> 00:12:30,352
-never mind.
-
-275
-00:12:30,592 --> 00:12:33,939
-And there wasn't a big announcement about the poison. Nobody said
-
-276
-00:12:33,939 --> 00:12:36,823
-that they were sorry. It just stopped being in the news.
-
-277
-00:12:37,063 --> 00:12:40,388
-And the factories still made the stuff, of course. For paint,
-
-278
-00:12:40,388 --> 00:12:43,223
-and for perfume. It just wasn't worth it to steal it
-
-279
-00:12:43,223 --> 00:12:45,894
-anymore. You could go and buy a real bottle, at a
-
-280
-00:12:45,894 --> 00:12:49,056
-real store, and it wouldn't hurt you. Well, not like that.
-
-281
-00:12:49,296 --> 00:12:51,615
-And how many people was it? All together?
-
-282
-00:12:54,455 --> 00:12:57,618
-So here's where you've got to be careful. You're going to
-
-283
-00:12:57,618 --> 00:13:00,948
-see it all over the internet, that the government killed ten
-
-284
-00:13:00,948 --> 00:13:04,445
-thousand people. And that number's an estimate. It comes from a
-
-285
-00:13:04,445 --> 00:13:08,330
-really good science writer, named Deborah Blum. And she's careful with
-
-286
-00:13:08,330 --> 00:13:10,161
-it. She says "by some estimates."
-
-287
-00:13:10,401 --> 00:13:11,874
-So she's telling you that it's fuzzy.
-
-288
-00:13:12,114 --> 00:13:15,168
-She's telling you that it's fuzzy. And then somebody makes a
-
-289
-00:13:15,168 --> 00:13:18,018
-picture with big letters on it, and they leave that part
-
-290
-00:13:18,018 --> 00:13:18,221
+00:06:38,785 --> 00:06:39,001
 out.
 
+170
+00:06:39,231 --> 00:06:42,139
+And before him, it was a mess. They'd just give that
+
+171
+00:06:42,139 --> 00:06:46,108
+job to somebody's cousin. They'd hired undertakers, and house painters.
+
+172
+00:06:46,338 --> 00:06:49,264
+One time, somebody wrote down that a man had died of
+
+173
+00:06:49,264 --> 00:06:50,164
+"an act of God."
+
+174
+00:06:50,494 --> 00:06:51,715
+That's not a cause of death!
+
+175
+00:06:52,045 --> 00:06:54,696
+And you could pay them to write down whatever you wanted.
+
+176
+00:06:54,926 --> 00:06:57,457
+And so Norris came in, and he cleaned it all up.
+
+177
+00:06:57,687 --> 00:07:00,325
+And when the city wouldn't pay for his lab, he'd pay
+
+178
+00:07:00,325 --> 00:07:01,086
+for it himself.
+
+179
+00:07:01,416 --> 00:07:02,905
+Why would you do that, if you were rich?
+
+180
+00:07:03,235 --> 00:07:06,184
+He thought that everybody ought to count. That was it.
+
+181
+00:07:06,414 --> 00:07:09,383
+It didn't matter if you were a banker, or somebody that
+
+182
+00:07:09,383 --> 00:07:12,135
+they'd found on a bench. If you'd died in his city,
+
+183
+00:07:12,135 --> 00:07:13,592
+then he wanted to know why.
+
+184
+00:07:13,822 --> 00:07:16,988
+And his partner's Alexander Gettler. He's a chemist.
+
+185
+00:07:17,218 --> 00:07:20,661
+And he's this quiet, stubborn little guy, who likes to bet
+
+186
+00:07:20,661 --> 00:07:24,163
+on horses. And he basically invented how you find poison in
+
+187
+00:07:24,163 --> 00:07:24,578
+a body.
+
+188
+00:07:24,808 --> 00:07:27,519
+He'd go to the butcher shop, and he'd buy some liver.
+
+189
+00:07:27,749 --> 00:07:30,422
+And he'd put poison in it. And then he'd try to
+
+190
+00:07:30,422 --> 00:07:33,094
+find it again. Hundreds, and hundreds of times.
+
+191
+00:07:33,424 --> 00:07:35,388
+That's so gross. And so good.
+
+192
+00:07:35,718 --> 00:07:39,423
+And back in 1918, before any of this had even started,
+
+193
+00:07:39,423 --> 00:07:40,932
+he'd warned everybody.
+
+194
+00:07:41,162 --> 00:07:43,881
+He said that if you ban it, then people are going
+
+195
+00:07:43,881 --> 00:07:46,712
+to drink wood alcohol. And it's going to kill them.
+
+196
+00:07:47,042 --> 00:07:48,347
+And nobody listened to him.
+
+197
+00:07:48,677 --> 00:07:51,000
+You could make a drinking game out of that, on this
+
+198
+00:07:51,000 --> 00:07:51,365
+channel.
+
+199
+00:07:51,595 --> 00:07:55,482
+So on New Year's Day, 1927, there are forty-one people in
+
+200
+00:07:55,482 --> 00:07:57,051
+the morgue at Bellevue.
+
+201
+00:07:57,281 --> 00:07:58,394
+From one holiday.
+
+202
+00:07:58,624 --> 00:08:01,675
+And Gettler tests all of the bottles. Every one that the
+
+203
+00:08:01,675 --> 00:08:02,819
+police can bring him.
+
+204
+00:08:03,049 --> 00:08:05,536
+And there's wood alcohol in just about all of it.
+
+205
+00:08:05,766 --> 00:08:08,818
+And Norris calls up all of the reporters. And he says,
+
+206
+00:08:08,818 --> 00:08:12,832
+"The government knows that it's not stopping drinking by putting poison
+
+207
+00:08:12,832 --> 00:08:13,454
+in alcohol.
+
+208
+00:08:13,684 --> 00:08:17,633
+Yet it continues its poisoning processes, heedless of the fact that
+
+209
+00:08:17,633 --> 00:08:21,169
+people determined to drink are daily absorbing that poison."
+
+210
+00:08:21,499 --> 00:08:22,395
+Get them, Norris.
+
+211
+00:08:22,725 --> 00:08:25,229
+And he said that they had to be charged with the
+
+212
+00:08:25,229 --> 00:08:28,516
+moral responsibility for the deaths. Even if you couldn't do it
+
+213
+00:08:28,516 --> 00:08:29,090
+in a court.
+
+214
+00:08:32,520 --> 00:08:35,614
+So what did they say back? Wayne Wheeler, the lawyer, he
+
+215
+00:08:35,614 --> 00:08:38,709
+said that the government didn't owe it to anyone to make
+
+216
+00:08:38,709 --> 00:08:39,869
+poison safe to drink.
+
+217
+00:08:40,099 --> 00:08:42,707
+He said that anyone who drinks it is doing it to
+
+218
+00:08:42,707 --> 00:08:43,305
+themselves.
+
+219
+00:08:43,635 --> 00:08:44,109
+Wow.
+
+220
+00:08:44,439 --> 00:08:47,145
+And there was a man at the Treasury, whose whole job
+
+221
+00:08:47,145 --> 00:08:50,215
+was running this. And he said that these people were "dying
+
+222
+00:08:50,215 --> 00:08:51,673
+off fast from poison hooch."
+
+223
+00:08:51,903 --> 00:08:54,611
+And if it gave us a sober America, then "a good
+
+224
+00:08:54,611 --> 00:08:56,051
+job will have been done."
+
+225
+00:08:56,381 --> 00:08:58,068
+He SAID that? Out loud?
+
+226
+00:08:58,398 --> 00:08:59,952
+He said it to the newspapers.
+
+227
+00:09:00,182 --> 00:09:02,262
+And it got really loud, in Congress.
+
+228
+00:09:02,492 --> 00:09:05,711
+There was a senator from New Jersey, named Edwards. And he
+
+229
+00:09:05,711 --> 00:09:07,321
+called it "legalized murder."
+
+230
+00:09:07,551 --> 00:09:11,249
+And another one, from Missouri, said that only somebody with the
+
+231
+00:09:11,249 --> 00:09:14,138
+instincts of a wild beast would want to kill a man
+
+232
+00:09:14,138 --> 00:09:15,236
+for taking a drink.
+
+233
+00:09:15,466 --> 00:09:18,048
+And here's the thing that made Norris the angriest.
+
+234
+00:09:18,278 --> 00:09:19,542
+It wasn't everybody.
+
+235
+00:09:19,772 --> 00:09:22,288
+If you were rich, then you had a guy. He'd bring
+
+236
+00:09:22,288 --> 00:09:23,965
+you the real stuff, from Canada.
+
+237
+00:09:24,195 --> 00:09:27,489
+Or your doctor would write you a prescription. That was legal!
+
+238
+00:09:27,719 --> 00:09:29,490
+You could get whiskey at the drug store!
+
+239
+00:09:29,820 --> 00:09:30,420
+For WHAT?
+
+240
+00:09:30,750 --> 00:09:31,713
+For your "nerves."
+
+241
+00:09:31,943 --> 00:09:34,292
+But if you were poor, then you bought it in a
+
+242
+00:09:34,292 --> 00:09:36,953
+paper cup, for a dime. Out of somebody's back room.
+
+243
+00:09:37,183 --> 00:09:39,786
+So it was the guy who'd just got off work. It
+
+244
+00:09:39,786 --> 00:09:40,539
+was the maid.
+
+245
+00:09:40,769 --> 00:09:43,603
+And Norris said it, over and over. It's the poor who
+
+246
+00:09:43,603 --> 00:09:46,820
+are dying of this. Because they can't afford anything else.
+
+247
+00:09:47,050 --> 00:09:50,987
+Four hundred people died from it in New York City, in
+
+248
+00:09:50,987 --> 00:09:51,359
+1926.
+
+249
+00:09:51,589 --> 00:09:53,631
+And the next year, it was seven hundred.
+
+250
+00:09:57,061 --> 00:10:00,942
+And it wasn't only that one poison, either. In 1930, there's
+
+251
+00:10:00,942 --> 00:10:02,624
+a doctor in Oklahoma City.
+
+252
+00:10:02,854 --> 00:10:05,413
+And men start coming in to see him, and they can't
+
+253
+00:10:05,413 --> 00:10:06,232
+feel their feet.
+
+254
+00:10:06,462 --> 00:10:10,403
+They've got this strange walk. Their toes hit the ground first.
+
+255
+00:10:10,403 --> 00:10:11,842
+Tap, click. Tap, click.
+
+256
+00:10:12,172 --> 00:10:12,859
+What is it?
+
+257
+00:10:13,189 --> 00:10:14,804
+It's called Jamaica Ginger.
+
+258
+00:10:15,034 --> 00:10:18,086
+People called it Jake. It was a medicine, for an upset
+
+259
+00:10:18,086 --> 00:10:21,647
+stomach. And it was about eighty percent alcohol. And you could
+
+260
+00:10:21,647 --> 00:10:22,552
+buy it anywhere.
+
+261
+00:10:22,782 --> 00:10:25,780
+And the government said, okay, then you've got to put so
+
+262
+00:10:25,780 --> 00:10:28,618
+much bitter ginger in it, that nobody could stand it.
+
+263
+00:10:28,848 --> 00:10:31,898
+So two guys in Boston thought that they'd be clever. They'd
+
+264
+00:10:31,898 --> 00:10:33,759
+find something else to put in there.
+
+265
+00:10:33,989 --> 00:10:37,366
+Something that'd pass the test, but it wouldn't taste so bad.
+
+266
+00:10:37,366 --> 00:10:39,802
+And they used a chemical for making plastic.
+
+267
+00:10:40,132 --> 00:10:40,834
+PLASTIC?
+
+268
+00:10:41,164 --> 00:10:42,336
+They thought it was safe.
+
+269
+00:10:42,566 --> 00:10:45,119
+And it kills the nerves in your legs. There were at
+
+270
+00:10:45,119 --> 00:10:48,072
+least fifty thousand people. And a lot of them never walked
+
+271
+00:10:48,072 --> 00:10:50,975
+right again. And they were the poorest people in the whole
+
+272
+00:10:50,975 --> 00:10:51,375
+country.
+
+273
+00:10:51,605 --> 00:10:54,454
+And there are a dozen blues songs about it. That's one
+
+274
+00:10:54,454 --> 00:10:56,301
+of the main ways that we even know.
+
+275
+00:10:56,531 --> 00:10:59,217
+They'd get up in the morning, and their legs just wouldn't
+
+276
+00:10:59,217 --> 00:10:59,911
+listen to them.
+
+277
+00:11:00,141 --> 00:11:03,150
+And a lot of them were ashamed, because everyone could hear
+
+278
+00:11:03,150 --> 00:11:05,648
+them coming. Everybody knew what that walk meant.
+
+279
+00:11:05,978 --> 00:11:07,256
+What happened to the two guys?
+
+280
+00:11:07,586 --> 00:11:09,668
+They got two years. Suspended.
+
+281
+00:11:09,998 --> 00:11:10,709
+So nothing.
+
+282
+00:11:11,039 --> 00:11:13,821
+So nothing. And do you know who ended up fixing that
+
+283
+00:11:13,821 --> 00:11:14,570
+kind of thing?
+
+284
+00:11:14,800 --> 00:11:18,075
+It took years. But after enough people got hurt, there was
+
+285
+00:11:18,075 --> 00:11:20,899
+finally a law that said you've got to prove that a
+
+286
+00:11:20,899 --> 00:11:24,343
+medicine's safe, before you sell it. And we've still got that
+
+287
+00:11:24,343 --> 00:11:24,569
+one.
+
+288
+00:11:27,999 --> 00:11:31,033
+So by the end of the twenties, almost everyone knows that
+
+289
+00:11:31,033 --> 00:11:34,013
+it isn't working. And some people had been saying it all
+
+290
+00:11:34,013 --> 00:11:34,332
+along.
+
 291
-00:13:18,461 --> 00:13:21,700
-And we can't really know. Because some people got it from
+00:11:34,562 --> 00:11:38,015
+There was a congressman from New York, named La Guardia. The
 
 292
-00:13:21,700 --> 00:13:24,996
-the government's poison. And some people got it from a guy
+00:11:38,015 --> 00:11:39,512
+airport's named after him.
 
 293
-00:13:24,996 --> 00:13:28,064
-who'd made his own wood alcohol, in a barn. And nobody
+00:11:39,742 --> 00:11:42,197
+And he mixed up some beer, in front of a bunch
 
 294
-00:13:28,064 --> 00:13:29,087
-was keeping track.
+00:11:42,197 --> 00:11:45,132
+of reporters, right in the middle of his office. And he
 
 295
-00:13:29,327 --> 00:13:31,382
-So it's not "they tried to kill everybody."
+00:11:45,132 --> 00:11:46,680
+dared somebody to arrest him.
 
 296
-00:13:31,622 --> 00:13:34,607
-No. I think it's sadder than that. I think that they
+00:11:47,010 --> 00:11:47,622
+Did they?
 
 297
-00:13:34,607 --> 00:13:38,223
-figured the only people who'd get hurt were people who'd broken
+00:11:47,952 --> 00:11:50,648
+A cop came by. And he said that he didn't really
 
 298
-00:13:38,223 --> 00:13:39,830
-the law. And so it was okay.
+00:11:50,648 --> 00:11:51,939
+know anything about it.
 
 299
-00:13:40,070 --> 00:13:42,332
-Oh. Yeah. That's worse.
+00:11:52,269 --> 00:11:54,234
+So nobody even WANTED to enforce it.
 
 300
-00:13:42,882 --> 00:13:46,229
-Norris had a name for it. They used to call Prohibition
+00:11:54,564 --> 00:11:57,384
+The police in New York had pretty much stopped trying.
 
 301
-00:13:46,229 --> 00:13:50,246
-"the noble experiment." And he called it "our noble experiment, in
+00:11:57,614 --> 00:11:59,550
+And the juries wouldn't convict anyone.
 
 302
-00:13:50,246 --> 00:13:51,159
-extermination."
+00:11:59,780 --> 00:12:02,462
+They'd ask to see the evidence, and then they'd drink it.
 
 303
-00:13:51,399 --> 00:13:54,502
-He worked himself to death. He died in 1935. He was
+00:12:02,792 --> 00:12:03,693
+No they did not!
 
 304
-00:13:54,502 --> 00:13:59,250
-sixty-seven. And Gettler stayed on, for another twenty-something years. And he
+00:12:04,023 --> 00:12:08,260
+That really happened! In Los Angeles! The jury drank the evidence!
 
 305
-00:13:59,250 --> 00:14:03,023
-trained almost everyone who came after him. So every time that
+00:12:08,490 --> 00:12:11,115
+And then the judge had to let the guy go, because
 
 306
-00:14:03,023 --> 00:14:06,127
-you watch one of those shows, with a crime lab? And
+00:12:11,115 --> 00:12:12,294
+there wasn't any left!
 
 307
-00:14:06,127 --> 00:14:09,718
-there's somebody in a white coat, holding up a little tube?
+00:12:12,524 --> 00:12:14,135
+And then the stock market crashed.
 
 308
-00:14:09,958 --> 00:14:10,676
-That's them.
+00:12:14,365 --> 00:12:17,367
+And the government's broke. And do you know what used to
 
 309
-00:14:10,916 --> 00:14:14,883
-That's Norris, and Gettler. They started that. With their own money,
+00:12:17,367 --> 00:12:20,316
+pay for a big piece of the government? Before there was
 
 310
-00:14:14,883 --> 00:14:15,758
-and some liver.
+00:12:20,316 --> 00:12:22,943
+an income tax, it was as much as forty percent of
 
 311
-00:14:15,998 --> 00:14:18,277
-So what do I do with this one? It just makes
+00:12:22,943 --> 00:12:23,103
+it.
 
 312
-00:14:18,277 --> 00:14:18,640
-me mad.
+00:12:23,433 --> 00:12:24,565
+The tax on alcohol.
 
 313
-00:14:18,880 --> 00:14:21,920
-I think that you're supposed to be mad. But I'll tell
+00:12:24,895 --> 00:12:26,150
+The tax on alcohol!
 
 314
-00:14:21,920 --> 00:14:25,132
-you what I took from it. They'd decided that some people
+00:12:26,380 --> 00:12:29,236
+So all of a sudden, a whole bunch of senators found
 
 315
-00:14:25,132 --> 00:14:27,885
-were the bad guys. And once you do that, you can
+00:12:29,236 --> 00:12:31,251
+out that they'd changed their minds.
 
 316
-00:14:27,885 --> 00:14:31,040
-stop counting them. And there was one man who just kept
+00:12:31,481 --> 00:12:34,269
+And in December of 1933, it was over.
 
 317
-00:14:31,040 --> 00:14:34,195
-on counting. He wrote down every one. He'd say, this is
+00:12:34,499 --> 00:12:38,427
+It's still the only time that we've ever changed the Constitution,
 
 318
-00:14:34,195 --> 00:14:36,776
-a person. This is a person. This is a person.
+00:12:38,427 --> 00:12:39,974
+and then said, never mind.
 
 319
-00:14:37,016 --> 00:14:38,133
-I really like Norris.
+00:12:40,204 --> 00:12:42,765
+And there wasn't a big announcement about the poison.
 
 320
-00:14:38,373 --> 00:14:39,625
-I really like Norris.
+00:12:42,995 --> 00:12:45,964
+Nobody said that they were sorry. It just stopped being in
 
 321
-00:14:39,865 --> 00:14:42,866
-So here's my question. Whose fault do you think it was?
+00:12:45,964 --> 00:12:46,424
+the news.
 
 322
-00:14:42,866 --> 00:14:46,140
-Was it the government, or the bootleggers, or the people who
+00:12:46,654 --> 00:12:49,808
+And the factories still made the stuff, of course. For paint,
 
 323
-00:14:46,140 --> 00:14:48,705
-took a drink? There's a lot of room to argue in
+00:12:49,808 --> 00:12:52,496
+and for perfume. It just wasn't worth it to steal it
 
 324
-00:14:48,705 --> 00:14:50,942
-this one. Be nice to each other about it.
+00:12:52,496 --> 00:12:52,909
+anymore.
 
 325
-00:14:51,182 --> 00:14:54,105
-And go read the label on your rubbing alcohol. And then
+00:12:53,139 --> 00:12:55,664
+You could go and buy a real bottle, at a real
 
 326
-00:14:54,105 --> 00:14:54,743
-put it back.
+00:12:55,664 --> 00:12:58,638
+store, and it wouldn't hurt you. Well, not like that.
 
 327
-00:14:54,983 --> 00:14:58,039
-Please put it back. Subscribe, and we'll see you in the
+00:12:58,968 --> 00:13:01,286
+And how many people was it? All together?
 
 328
-00:14:58,039 --> 00:14:58,539
-next one.
+00:13:04,716 --> 00:13:07,774
+So here's where you've got to be careful. You're going to
 
 329
-00:14:58,779 --> 00:15:01,412
+00:13:07,774 --> 00:13:10,992
+see it all over the internet, that the government killed ten
+
+330
+00:13:10,992 --> 00:13:13,513
+thousand people. And that number's an estimate.
+
+331
+00:13:13,743 --> 00:13:17,274
+It comes from a really good science writer, named Deborah Blum.
+
+332
+00:13:17,274 --> 00:13:20,413
+And she's careful with it. She says "by some estimates."
+
+333
+00:13:20,743 --> 00:13:22,216
+So she's telling you that it's fuzzy.
+
+334
+00:13:22,546 --> 00:13:24,017
+She's telling you that it's fuzzy.
+
+335
+00:13:24,247 --> 00:13:27,161
+And then somebody makes a picture with big letters on it,
+
+336
+00:13:27,161 --> 00:13:28,643
+and they leave that part out.
+
+337
+00:13:28,873 --> 00:13:31,825
+And we can't really know. Because some people got it from
+
+338
+00:13:31,825 --> 00:13:33,068
+the government's poison.
+
+339
+00:13:33,298 --> 00:13:36,102
+And some people got it from a guy who'd made his
+
+340
+00:13:36,102 --> 00:13:39,489
+own wood alcohol, in a barn. And nobody was keeping track.
+
+341
+00:13:39,819 --> 00:13:41,874
+So it's not "they tried to kill everybody."
+
+342
+00:13:42,204 --> 00:13:44,257
+No. I think it's sadder than that.
+
+343
+00:13:44,487 --> 00:13:47,526
+I think that they figured the only people who'd get hurt
+
+344
+00:13:47,526 --> 00:13:50,402
+were people who'd broken the law. And so it was okay.
+
+345
+00:13:50,732 --> 00:13:52,994
+Oh. Yeah. That's worse.
+
+346
+00:13:53,324 --> 00:13:56,546
+Norris had a name for it. They used to call Prohibition
+
+347
+00:13:56,546 --> 00:13:57,894
+"the noble experiment."
+
+348
+00:13:58,124 --> 00:14:01,381
+And he called it "our noble experiment, in extermination."
+
+349
+00:14:01,611 --> 00:14:05,503
+He worked himself to death. He died in 1935. He was
+
+350
+00:14:05,503 --> 00:14:06,418
+sixty-seven.
+
+351
+00:14:06,648 --> 00:14:10,712
+And Gettler stayed on, for another twenty-something years. And he trained
+
+352
+00:14:10,712 --> 00:14:12,661
+almost everyone who came after him.
+
+353
+00:14:12,891 --> 00:14:15,797
+So every time that you watch one of those shows, with
+
+354
+00:14:15,797 --> 00:14:18,978
+a crime lab? And there's somebody in a white coat, holding
+
+355
+00:14:18,978 --> 00:14:19,910
+up a little tube?
+
+356
+00:14:20,240 --> 00:14:20,958
+That's them.
+
+357
+00:14:21,288 --> 00:14:25,255
+That's Norris, and Gettler. They started that. With their own money,
+
+358
+00:14:25,255 --> 00:14:26,130
+and some liver.
+
+359
+00:14:26,460 --> 00:14:28,739
+So what do I do with this one? It just makes
+
+360
+00:14:28,739 --> 00:14:29,102
+me mad.
+
+361
+00:14:29,432 --> 00:14:31,922
+I think that you're supposed to be mad. But I'll tell
+
+362
+00:14:31,922 --> 00:14:33,050
+you what I took from it.
+
+363
+00:14:33,280 --> 00:14:36,421
+They'd decided that some people were the bad guys. And once
+
+364
+00:14:36,421 --> 00:14:38,551
+you do that, you can stop counting them.
+
+365
+00:14:38,781 --> 00:14:42,002
+And there was one man who just kept on counting. He
+
+366
+00:14:42,002 --> 00:14:45,413
+wrote down every one. He'd say, this is a person. This
+
+367
+00:14:45,413 --> 00:14:47,308
+is a person. This is a person.
+
+368
+00:14:47,638 --> 00:14:48,755
+I really like Norris.
+
+369
+00:14:49,085 --> 00:14:50,337
+I really like Norris.
+
+370
+00:14:50,567 --> 00:14:53,568
+So here's my question. Whose fault do you think it was?
+
+371
+00:14:53,568 --> 00:14:56,842
+Was it the government, or the bootleggers, or the people who
+
+372
+00:14:56,842 --> 00:14:59,407
+took a drink? There's a lot of room to argue in
+
+373
+00:14:59,407 --> 00:15:01,644
+this one. Be nice to each other about it.
+
+374
+00:15:01,974 --> 00:15:04,897
+And go read the label on your rubbing alcohol. And then
+
+375
+00:15:04,897 --> 00:15:05,535
+put it back.
+
+376
+00:15:05,865 --> 00:15:08,921
+Please put it back. Subscribe, and we'll see you in the
+
+377
+00:15:08,921 --> 00:15:09,421
+next one.
+
+378
+00:15:09,751 --> 00:15:12,384
 I'm having a glass of water. I'm testing it first.

@@ -29,4 +29,4 @@ Each video has four files with the same name: `.mp4` (the video), `.jpg` (the co
 | 17 | The Pharaoh They Tried to Erase | 15:12 | Made, waiting for go |
 | 18 | The Vikings Who Disappeared From Greenland | 15:03 | Made, waiting for go |
 | 19 | How America Turned to Dust | 14:58 | Made, waiting for go |
-| 20 | When the Government Poisoned the Alcohol | 15:02 | Made, waiting for go |
+| 20 | When the Government Poisoned the Alcohol | 15:13 | Made, waiting for go |
