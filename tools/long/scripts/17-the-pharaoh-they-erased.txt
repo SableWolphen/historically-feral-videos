@@ -80,6 +80,8 @@ H(smug): She did not.
 == Part two | How to become a king
 [pic room:c8a870:floor:columns | hatq determined ; priest neutral ; boy neutral | | The first few years]
 H: So for a few years, she does what she's supposed to. In the pictures, she's standing behind the little boy. She's in a dress. And then, a little bit at a time, it changes. She's standing in front. And she's making offerings to the gods. And only a king's allowed to do that.
+H: And a king needs a queen, for all of the big ceremonies. So she gives that job to her daughter, Neferure.
+M: That's actually kind of sweet.
 H: And then by about year seven, she's got the crown on. And she's King.
 M: King? Or Queen?
 H: There wasn't a word for it. In their language, "queen" just means "the king's wife." There's no word for a woman who's in charge. So she had to be the king.
@@ -98,6 +100,11 @@ H(laugh): Exactly! And she's got the priests on her side. And she says that her 
 == Part three | The good years
 [pic sky:day:sand | hat happy ; worker happy ; worker2 happy | temple .5 1290 .6 | She builds everything]
 H: So what does she do with it? You've got to understand that kings before her mostly went out and conquered things. That was the job. And she did send out the army, a few times. But that's not what she wanted to be known for. She builds. She fixes temples that had been broken for a hundred years. She put up these giant stone needles, called obelisks, at Karnak. They were almost a hundred feet tall. And they're each cut out of just one piece of rock.
+M: How do you even do that?
+H: By hand! They had balls of really hard rock. And they just pounded on it, all day long. And she brags about it. She had it carved right there on the stone, that the whole job took seven months.
+M(shock): Seven months? I've been painting my kitchen for two years.
+H(laugh): And there's another one, that's still lying in the quarry, and a lot of people think it was hers. It would've been the biggest one ever made. And it cracked. So they just left it there.
+M(laugh): Oh, somebody had a really bad day at work.
 [big 320 TONS | one single stone]
 H: One of them's still standing. And it weighs about three hundred and twenty tons. And she had the tops covered in gold. So when the sun came up, it'd light up like a match, and you could see it for miles.
 M: And that was so that everybody'd remember her.
