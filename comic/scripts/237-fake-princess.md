@@ -22,4 +22,4 @@
 | 7 | Tag: **HER PICTURE IS IN THE PAPER** | "So the newspaper prints her picture. Follow, because somebody is about to recognize her." |
 | 8 | Speech bubble: **WAIT. I KNOW HER!** | "A woman who rents out rooms sees it. And she says, that is no princess. That is Mary." |
 | 9 | Tag: **MARY WILLCOCKS** | "She's a shoemaker's daughter, from Devon. There is no island. She made up the whole language." |
-| 10 | On screen: **Would you have known?** | "And the village lady? She paid for her trip to America. Later, Mary came home, and sold leeches to a hospital." |
+| 10 | On screen: **Would you have known?** | "And the rich lady? She helped her get to America. Later, Mary came home, and sold leeches to a hospital." |

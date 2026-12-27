@@ -18,8 +18,8 @@
 | 3 | Tag: **83% SAID NO** | "So the government asks people, should we switch? And eighty three percent say no." |
 | 4 | Speech bubble: **WE ARE DOING IT ANYWAY** | "And the government says, great. We are doing it anyway." |
 | 5 | Tag: **H-DAY** | "They call it Dagen H. They put the logo on milk cartons. They put it on underwear." |
-| 6 | Tag: **THERE WAS A SONG** | "They even hold a contest, for a song about it. And it goes up the charts. Follow if you would dance to a traffic song." |
-| 7 | Tag: **360,000 SIGNS** | "And every road sign in the country has to change. So in one night, workers go out, and move all of them." |
+| 6 | Tag: **THERE WAS A SONG** | "They even hold a contest, for a song about it. The winner is called, Keep to the right, Svensson. Follow if you would dance to that." |
+| 7 | Tag: **350,000 SIGNS** | "And every road sign in the country has to change. So in one night, workers go out, and move all of them." |
 | 8 | Speech bubble: **EVERYBODY STOP** | "September third. Ten minutes to five in the morning. Every car stops. They slowly roll over to the other side. And they wait." |
 | 9 | Speech bubble: **NOW GO!** | "And at five o'clock, they go. And everybody waits for the disaster." |
 | 10 | On screen: **Would you have driven that day?** | "And it never came. There were fewer crashes than normal. Because for once, everybody was paying attention." |

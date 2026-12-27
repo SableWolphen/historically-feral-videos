@@ -109,7 +109,7 @@ video(n=229,old=88,slug='ghost-army',title="America's Secret Army Was Made of Ba
  ('T:FRANCE, 1944',"It's World War Two. And there's a secret group of eleven hundred men. Their whole job is pretending to be a giant army.",'field|gen:determined:point'),
  ('T:ARTISTS',"A lot of them aren't normal soldiers. They're painters, designers, and actors. People who know how to put on a show.",'trees|art:happy:hold:palette a2:grin:hold:palette'),
  ('S:PSSSHT!','They blow up rubber tanks, trucks, and even airplanes. From the sky, it looks completely real.','field|a2:happy:cheer',('airtank',800,1330,.6)),
- ('B:DON\'T POP IT!',"Two men can pick one up, and carry it. So nobody can get too close, or the whole trick is over.",'field|art:shout:cheer a2:worried:chin'),
+ ('B:DON\'T POP IT!',"A few men can pick one up, and carry it. So nobody can get too close, or the whole trick is over.",'field|art:shout:cheer a2:worried:chin'),
  ('T:FAKE SOUNDS','At night, they play recordings of tanks on giant speakers. You can hear them fifteen miles away. Follow if you would have run.','N ntrees|ger:shock:cover',),
  ('T:FAKE RADIO',"They send fake radio messages, too. They even copy how real soldiers type. And the enemy believes it.",'N dark|ger:worried:chin',('radio',800,1330,.8)),
  ('T:THE BIG ONE','Near the end, they fake a huge river crossing. The Germans rush over to stop it. And the real army crosses somewhere else.','sea|gen:smug:point art:laugh:cheer'),

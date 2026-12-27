@@ -48,7 +48,7 @@ video(n=234,old=104,slug='poon-lim',title='He Survived 133 Days Alone on a Raft 
  ('B:HEY! OVER HERE!','And here is the worst part. A ship sees him. And it keeps going.','sea|poo:shout:cheer',('ship',830,1100,.45)),
  ('T:SO CLOSE','A Navy plane spots him, too. He\'s saved! And then a storm hits, and they lose him.','storm|poo:shock:cover|rain flash',('plane',800,820,.8)),
  ('T:DAY 133','But he keeps going. Until one day, the water changes color. He is near land. And three fishermen find him, off Brazil.','sunset|f1:shock:point poo:tired:wave'),
- ('T:HE COULD STILL WALK','After four months at sea, he walks off the boat by himself. The king of England gives him a medal.','palace|king:happy:point poo:happy:down',),
+ ('T:HE MADE IT','He is so weak, they have to lift him out. But three days later, he is walking again. And the king of England gives him a medal.','palace|king:happy:point poo:happy:down',),
  ('Q:How long would you last?','They told him he set a world record. And he said, I hope no one will ever have to break it.','dusk|poo:smile:wave')],
  gag=[('storm|poo@.5:shout:cheer|rain','HELP!','R','boom crash',('raft',.5,1560,1.7,None,S(z=3)),('wave',1.5,1650,.9,'#3f7fa8',S(x=1.05,d=1.8))),('sea|poo@.5:tired:down|','DAY 133','W','down',('raft',.5,1560,1.7,None,S(z=3)))])
 video(n=235,old=110,slug='nellie-bly',title='She Raced Around the World in 72 Days 🌍',hook='She raced around the world',cap='One dress, one coat, one bag. And a monkey.',tags='#womenshistory #travel',mood='adventure',top='The race around the world',poll=('Could you pack that light?','Yes','I need 3 bags'),
@@ -89,7 +89,7 @@ video(n=237,old=115,slug='fake-princess',title='A Fake Princess Fooled a Whole T
  ('T:HER PICTURE IS IN THE PAPER','So the newspaper prints her picture. Follow, because somebody is about to recognize her.','street|lad:happy:hold:newspaper'),
  ('B:WAIT. I KNOW HER!','A woman who rents out rooms sees it. And she says, that is no princess. That is Mary.','room|nea:shock:hold:newspaper'),
  ('T:MARY WILLCOCKS',"She's a shoemaker's daughter, from Devon. There is no island. She made up the whole language.",'blue|mar:grin:shrug lad:shock:cover'),
- ('Q:Would you have known?','And the village lady? She paid for her trip to America. Later, Mary came home, and sold leeches to a hospital.','sunset|mar:smug:wave')],
+ ('Q:Would you have known?','And the rich lady? She helped her get to America. Later, Mary came home, and sold leeches to a hospital.','sunset|mar:smug:wave')],
  gag=[('hall|car@.5:smug:wave|','BOW TO ME!','Y','bell'),('red|nea@.27:shout:point mar@.74:gag:cover|','THAT IS MARY!','W','slap boing')])
 video(n=238,old=116,slug='lost-son',title='A Butcher Said He Was Her Long Lost Son ⚖️',hook='The butcher and the lost son',cap='He looked nothing like him.',tags='#victorian #truecrime',mood='adventure',top='The fake son',poll=('Was he really her son?','No way','Maybe'),
  cast=S(mom=('cat',S(outfit='dress',oc='#2a2a34',hat='bonnet',lashes=True)),rog=('cat',S(outfit='suit',oc='#3a4a6a')),but=('boar',S(outfit='apron',oc='#d8d0c8')),b2=('boar',S(outfit='suit',oc='#3a3a4a',hat='tophat')),fam=('lynx',S(outfit='suit',oc='#6a3a4a')),jud=('walrus',S(outfit='coat',oc='#8a2a34',oc2='#f4f4f4',hat='wig'))),

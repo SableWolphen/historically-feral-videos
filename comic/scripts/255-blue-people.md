@@ -16,7 +16,7 @@
 | 1 | Tag: **THIS IS REAL** | "There was a real family in Kentucky, with blue skin. Actually blue. For more than a hundred years." |
 | 2 | Tag: **TROUBLESOME CREEK** | "It starts around eighteen twenty. Martin Fugate moves out to the hills, near a place called Troublesome Creek." |
 | 3 | Tag: **ONE IN A MILLION LUCK** | "He marries a woman named Elizabeth. And by pure luck, they both carry the same super rare gene." |
-| 4 | Speech bubble: **UH... HONEY?** | "They have seven kids. And four of them come out blue." |
+| 4 | Speech bubble: **UH... HONEY?** | "They have a lot of kids. And four of them come out blue." |
 | 5 | Tag: **NO ROADS** | "There are barely any roads out there. So people marry whoever is close by. Sometimes, that is family. And the blue keeps coming back." |
 | 6 | Speech bubble: **ARE YOU OK?** | "So are they sick? Mostly, no. Their blood just carries oxygen in a different way. A lot of them live into their eighties. Follow if you did not see that coming." |
 | 7 | Tag: **THE BLUE CURE** | "Then in the nineteen sixties, a doctor finds the cure. And it is a blue dye. You fix blue people, with more blue." |

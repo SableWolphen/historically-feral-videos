@@ -46,7 +46,7 @@ video(n=244,old=142,slug='seacat-simon',title='The Navy Cat Who Won a Medal 🐈
  ('S:BOOM!','Then the ship sails up a river in China, in the middle of a civil war. And somebody starts shooting at it.','storm||flash',('ship',540,1240,1.1,'steam'),('fire',620,1330,.6)),
  ('T:HE WAS HIT','A shell goes right through the captain\'s cabin. The captain dies. Simon is burned, with four pieces of metal in him.','N dark|sim:tired:down med:worried:chin'),
  ('T:NOT GIVING UP','The medical crew cleans him up. They think he has one night left. Follow, because Simon does not agree.','N blue|med:shock:chin'),
- ('T:STUCK WITH THE RATS',"The ship is stuck there for ten weeks. It's hot. Food is running out. And the rats are eating what's left.",'dark||',('rats',540,1260,1.1,dict(n=6,run=420,tail=1))),
+ ('T:STUCK WITH THE RATS',"The ship is stuck there for over three months. It's hot. Food is running out. And the rats are eating what's left.",'dark||',('rats',540,1260,1.1,dict(n=6,run=420,tail=1))),
  ('T:BACK TO WORK','So Simon goes back to work. He even takes out the biggest, meanest rat on the ship. And he sits with the hurt sailors, to cheer them up.','N room|sim:determined:fist'),
  ('T:ABLE SEACAT SIMON','Then one night, they escape in the dark. And when they get home, Simon is famous. They even give him a rank.','sea|sa:happy:cheer off:smug:wave'),
  ('Q:What rank would he get?','He died before he got his medal. And the whole crew came to his funeral.','dusk||',('grave',540,1360,1.5,dict(txt='ABLE/SEACAT/SIMON')))],

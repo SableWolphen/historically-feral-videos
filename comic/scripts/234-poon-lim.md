@@ -21,5 +21,5 @@
 | 6 | Speech bubble: **HEY! OVER HERE!** | "And here is the worst part. A ship sees him. And it keeps going." |
 | 7 | Tag: **SO CLOSE** | "A Navy plane spots him, too. He's saved! And then a storm hits, and they lose him." |
 | 8 | Tag: **DAY 133** | "But he keeps going. Until one day, the water changes color. He is near land. And three fishermen find him, off Brazil." |
-| 9 | Tag: **HE COULD STILL WALK** | "After four months at sea, he walks off the boat by himself. The king of England gives him a medal." |
+| 9 | Tag: **HE MADE IT** | "He is so weak, they have to lift him out. But three days later, he is walking again. And the king of England gives him a medal." |
 | 10 | On screen: **How long would you last?** | "They told him he set a world record. And he said, I hope no one will ever have to break it." |

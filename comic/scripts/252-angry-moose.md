@@ -19,7 +19,7 @@
 | 4 | Tag: **HE NEEDS PROOF** | "Then he moves to Paris. And he decides that numbers aren't enough. He needs something huge." |
 | 5 | Speech bubble: **SEND ME A MOOSE** | "So he writes to a friend in New Hampshire. Please send me a moose. A big one. Follow if you have a friend who would do it." |
 | 6 | Tag: **HIS POOR FRIEND** | "And his friend, a general, has to actually go and do it. In the middle of winter." |
-| 7 | Tag: **A YEAR LATER** | "It takes about a year. The box gets lost. The bill is huge. And finally, it shows up in Paris." |
+| 7 | Tag: **A YEAR LATER** | "It takes more than a year. The bill is huge. And finally, a giant box shows up in Paris." |
 | 8 | Tag: **SLIGHTLY DAMAGED** | "But most of the hair has fallen off. And the antlers aren't even from the same moose." |
 | 9 | Speech bubble: **SORRY ABOUT THE HAIR** | "He sends it over anyway. With a note. Sorry about the hair. And I promise, the antlers are usually bigger." |
 | 10 | On screen: **Too far, or fair?** | "Jefferson says that Buffon promised to fix his next book. And then he died, before he could." |

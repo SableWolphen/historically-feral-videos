@@ -3,7 +3,7 @@ CAST = {'ski': ('owl', {'outfit': 'suit', 'oc': '#4a5a7a', 'glasses': True}), 'g
 MAPS = {}
 ROWS = [
     {'bg': 'burst:blue', 'props': [('pigeon', 540, 1230, 1.7, {'goggles': 1})], 'shots': 'pp'},
-    {'bg': 'sky:day:grass:hills', 'chars': ['ski:happy:chin'], 'props': [('train', 800, 1200, 0.5)], 'shots': 'wcw'},
+    {'bg': 'sky:day:grass:hills', 'chars': ['ski:happy:chin'], 'props': [('pigeon', 800, 1330, 0.8)], 'shots': 'wcw'},
     {'bg': 'sky:day:grass:hills', 'chars': ['ski:shock:point'], 'props': [('pigeon', 800, 1330, 0.8)], 'bubble_char': 'ski', 'shots': 'wcw'},
     {'bg': 'room:a8987a:floor:window,shelf', 'chars': ['gen:shock:hold:cash', 'ski:grin:shrug'], 'bubble_char': 'gen', 'shots': 'wcxw'},
     {'bg': 'room:a8bcc8:floor:window', 'props': [('pigeon', 230, 1300, 0.85, {'goggles': 1}), ('pigeon', 540, 1300, 0.85, {'goggles': 1}), ('pigeon', 850, 1300, 0.85, {'goggles': 1})], 'shots': 'pp'},
