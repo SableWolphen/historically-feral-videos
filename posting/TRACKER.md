@@ -12,7 +12,7 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | App | Live | Scheduled | Planned | Skip | Missing, no day yet |
 |---|---|---|---|---|---|
 | Tiktok | 14 | 50 | 83 | 0 | 0 |
-| Youtube | 11 | 74 | 62 | 0 | 0 |
+| Youtube | 11 | 88 | 48 | 0 | 0 |
 | Instagram | 1 | 26 | 120 | 0 | 0 |
 | Facebook | 0 | 26 | 121 | 0 | 0 |
 
@@ -103,20 +103,20 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 272 | astronauts and Santa | live Dec 25 | live Dec 25 | plan Jan 1 5PM | plan Jan 1 5PM |
 | 274 | first Christmas card | live Dec 25 | live Dec 25 | plan Jan 2 4PM | plan Jan 2 4PM |
 | 275 | Washington on Christmas | live Dec 25 | live Dec 25 | plan Jan 3 4PM | plan Jan 3 4PM |
-| 218 | mailed kids | plan Feb 1 11AM | plan Feb 2 | plan Feb 1 | plan Feb 1 |
-| 216 | vampire girl | plan Feb 1 7PM | plan Feb 2 | plan Feb 1 | plan Feb 1 |
-| 209 | exploding whale | plan Feb 2 11AM | plan Feb 3 | plan Feb 2 | plan Feb 2 |
-| 220 | fake captain | plan Feb 2 7PM | plan Feb 3 | plan Feb 2 | plan Feb 2 |
-| 215 | lighthouse men | plan Feb 3 11AM | plan Feb 4 | plan Feb 3 | plan Feb 3 |
-| 211 | baboon railway | plan Feb 3 7PM | plan Feb 4 | plan Feb 3 | plan Feb 3 |
-| 219 | toilet submarine | plan Feb 4 11AM | plan Feb 5 | plan Feb 4 | plan Feb 4 |
-| 214 | glass king | plan Feb 4 7PM | plan Feb 5 | plan Feb 4 | plan Feb 4 |
-| 210 | spy cat | plan Feb 5 11AM | plan Feb 6 | plan Feb 5 | plan Feb 5 |
-| 213 | roman auction | plan Feb 5 7PM | plan Feb 6 | plan Feb 5 | plan Feb 5 |
-| 217 | sleeping village | plan Feb 6 10AM | plan Feb 7 | plan Feb 6 | plan Feb 6 |
-| 212 | rat tails | plan Feb 6 7PM | plan Feb 7 | plan Feb 6 | plan Feb 6 |
-| 221 | lawn chair | plan Feb 7 10AM | plan Feb 8 | plan Feb 7 | plan Feb 7 |
-| 224 | tv hijack | plan Feb 7 7PM | plan Feb 8 | plan Feb 7 | plan Feb 7 |
+| 218 | mailed kids | plan Feb 1 11AM | set Feb 2 | plan Feb 1 | plan Feb 1 |
+| 216 | vampire girl | plan Feb 1 7PM | set Feb 2 | plan Feb 1 | plan Feb 1 |
+| 209 | exploding whale | plan Feb 2 11AM | set Feb 3 | plan Feb 2 | plan Feb 2 |
+| 220 | fake captain | plan Feb 2 7PM | set Feb 3 | plan Feb 2 | plan Feb 2 |
+| 215 | lighthouse men | plan Feb 3 11AM | set Feb 4 | plan Feb 3 | plan Feb 3 |
+| 211 | baboon railway | plan Feb 3 7PM | set Feb 4 | plan Feb 3 | plan Feb 3 |
+| 219 | toilet submarine | plan Feb 4 11AM | set Feb 5 | plan Feb 4 | plan Feb 4 |
+| 214 | glass king | plan Feb 4 7PM | set Feb 5 | plan Feb 4 | plan Feb 4 |
+| 210 | spy cat | plan Feb 5 11AM | set Feb 6 | plan Feb 5 | plan Feb 5 |
+| 213 | roman auction | plan Feb 5 7PM | set Feb 6 | plan Feb 5 | plan Feb 5 |
+| 217 | sleeping village | plan Feb 6 10AM | set Feb 7 | plan Feb 6 | plan Feb 6 |
+| 212 | rat tails | plan Feb 6 7PM | set Feb 7 | plan Feb 6 | plan Feb 6 |
+| 221 | lawn chair | plan Feb 7 10AM | set Feb 8 | plan Feb 7 | plan Feb 7 |
+| 224 | tv hijack | plan Feb 7 7PM | set Feb 8 | plan Feb 7 | plan Feb 7 |
 | 232 | spy nickel | plan Feb 8 11AM | plan Feb 9 | plan Feb 8 | plan Feb 8 |
 | 256 | dyatlov pass | plan Feb 8 7PM | plan Feb 9 | plan Feb 8 | plan Feb 8 |
 | 223 | pizza funeral | plan Feb 9 11AM | plan Feb 10 | plan Feb 9 | plan Feb 9 |

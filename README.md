@@ -7,7 +7,7 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 | App | ✅ Posted | 📅 Scheduled | ⏳ Planned | ➖ Not going |
 |---|---|---|---|---|
 | **TikTok** | 14 | 50 | 83 | 0 |
-| **YouTube** | 11 | 74 | 62 | 0 |
+| **YouTube** | 11 | 88 | 48 | 0 |
 | **Instagram** | 1 | 26 | 120 | 0 |
 | **Facebook** | 0 | 26 | 121 | 0 |
 
@@ -112,20 +112,20 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 | 30 | Two Scientists Fought So Hard They Named 136 New Species 🦕 | ⏳ Jan 21 | 📅 Jan 19 | ⏳ Jan 25 | ⏳ Jan 25 |
 | 34 | A Giraffe Arrived in China and People Thought It Was Magic 🦒 | ⏳ Jan 22 | 📅 Jan 20 | ⏳ Jan 24 | ⏳ Jan 24 |
 | 38 | A Volcano Is the Reason Frankenstein Exists 🌋 | ⏳ Jan 23 | 📅 Jan 23 | ⏳ Jan 27 | ⏳ Jan 27 |
-| 218 | People Used to Mail Their Kids 📬 | ⏳ Feb 1 | ⏳ Feb 2 | ⏳ Feb 1 | ⏳ Feb 1 |
-| 216 | They Thought She Was a Vampire 🧛 | ⏳ Feb 1 | ⏳ Feb 2 | ⏳ Feb 1 | ⏳ Feb 1 |
-| 209 | Oregon Blew Up a Dead Whale 🐋 | ⏳ Feb 2 | ⏳ Feb 3 | ⏳ Feb 2 | ⏳ Feb 2 |
-| 220 | He Robbed a Town With a Costume 🎖️ | ⏳ Feb 2 | ⏳ Feb 3 | ⏳ Feb 2 | ⏳ Feb 2 |
-| 215 | 3 Men Vanished From This Lighthouse 🌊 | ⏳ Feb 3 | ⏳ Feb 4 | ⏳ Feb 3 | ⏳ Feb 3 |
-| 211 | A Baboon Worked for the Railway 🚂 | ⏳ Feb 3 | ⏳ Feb 4 | ⏳ Feb 3 | ⏳ Feb 3 |
-| 219 | A Toilet Sank This Submarine 🚽 | ⏳ Feb 4 | ⏳ Feb 5 | ⏳ Feb 4 | ⏳ Feb 4 |
-| 214 | The King Who Thought He Was Made of Glass 👑 | ⏳ Feb 4 | ⏳ Feb 5 | ⏳ Feb 4 | ⏳ Feb 4 |
-| 210 | The CIA Tried to Make a Cat a Spy 🐈 | ⏳ Feb 5 | ⏳ Feb 6 | ⏳ Feb 5 | ⏳ Feb 5 |
-| 213 | The Roman Empire Was Sold at an Auction 🔨 | ⏳ Feb 5 | ⏳ Feb 6 | ⏳ Feb 5 | ⏳ Feb 5 |
-| 217 | The Village That Couldn't Stay Awake 😴 | ⏳ Feb 6 | ⏳ Feb 7 | ⏳ Feb 6 | ⏳ Feb 6 |
-| 212 | They Paid People to Kill Rats. It Backfired. 🐀 | ⏳ Feb 6 | ⏳ Feb 7 | ⏳ Feb 6 | ⏳ Feb 6 |
-| 221 | He Flew to 16,000 Feet in a Lawn Chair 🎈 | ⏳ Feb 7 | ⏳ Feb 8 | ⏳ Feb 7 | ⏳ Feb 7 |
-| 224 | Someone Hijacked Live TV and Was Never Caught 📺 | ⏳ Feb 7 | ⏳ Feb 8 | ⏳ Feb 7 | ⏳ Feb 7 |
+| 218 | People Used to Mail Their Kids 📬 | ⏳ Feb 1 | 📅 Feb 2 | ⏳ Feb 1 | ⏳ Feb 1 |
+| 216 | They Thought She Was a Vampire 🧛 | ⏳ Feb 1 | 📅 Feb 2 | ⏳ Feb 1 | ⏳ Feb 1 |
+| 209 | Oregon Blew Up a Dead Whale 🐋 | ⏳ Feb 2 | 📅 Feb 3 | ⏳ Feb 2 | ⏳ Feb 2 |
+| 220 | He Robbed a Town With a Costume 🎖️ | ⏳ Feb 2 | 📅 Feb 3 | ⏳ Feb 2 | ⏳ Feb 2 |
+| 215 | 3 Men Vanished From This Lighthouse 🌊 | ⏳ Feb 3 | 📅 Feb 4 | ⏳ Feb 3 | ⏳ Feb 3 |
+| 211 | A Baboon Worked for the Railway 🚂 | ⏳ Feb 3 | 📅 Feb 4 | ⏳ Feb 3 | ⏳ Feb 3 |
+| 219 | A Toilet Sank This Submarine 🚽 | ⏳ Feb 4 | 📅 Feb 5 | ⏳ Feb 4 | ⏳ Feb 4 |
+| 214 | The King Who Thought He Was Made of Glass 👑 | ⏳ Feb 4 | 📅 Feb 5 | ⏳ Feb 4 | ⏳ Feb 4 |
+| 210 | The CIA Tried to Make a Cat a Spy 🐈 | ⏳ Feb 5 | 📅 Feb 6 | ⏳ Feb 5 | ⏳ Feb 5 |
+| 213 | The Roman Empire Was Sold at an Auction 🔨 | ⏳ Feb 5 | 📅 Feb 6 | ⏳ Feb 5 | ⏳ Feb 5 |
+| 217 | The Village That Couldn't Stay Awake 😴 | ⏳ Feb 6 | 📅 Feb 7 | ⏳ Feb 6 | ⏳ Feb 6 |
+| 212 | They Paid People to Kill Rats. It Backfired. 🐀 | ⏳ Feb 6 | 📅 Feb 7 | ⏳ Feb 6 | ⏳ Feb 6 |
+| 221 | He Flew to 16,000 Feet in a Lawn Chair 🎈 | ⏳ Feb 7 | 📅 Feb 8 | ⏳ Feb 7 | ⏳ Feb 7 |
+| 224 | Someone Hijacked Live TV and Was Never Caught 📺 | ⏳ Feb 7 | 📅 Feb 8 | ⏳ Feb 7 | ⏳ Feb 7 |
 | 232 | A Paperboy Dropped a Nickel and Found a Spy 🪙 | ⏳ Feb 8 | ⏳ Feb 9 | ⏳ Feb 8 | ⏳ Feb 8 |
 | 256 | Why Did 9 Hikers Cut Their Way Out? 🏔️ | ⏳ Feb 8 | ⏳ Feb 9 | ⏳ Feb 8 | ⏳ Feb 8 |
 | 223 | He Held a Funeral for 30,000 Pizzas 🍕 | ⏳ Feb 9 | ⏳ Feb 10 | ⏳ Feb 9 | ⏳ Feb 9 |
