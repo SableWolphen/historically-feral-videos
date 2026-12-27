@@ -24,3 +24,10 @@
 - Every line opens the next question. Answer one, open another, until the end.
 - Ask for the follow inside the story, in character, right before the big moment. Not only at the end.
 - Tense moment and big words from the first frame.
+
+## Opening rules added Dec 26, 2026 (from the owner's bizzarehistory.tv screenshots)
+- Two short sentences: something strange, then the dark or funny twist. "In the 1920s, factory girls glowed in the dark. It was killing them."
+- Test on 3 to 5 videos: put the full spoken sentence on screen in the opening instead of big sound words. Compare how long people stay.
+- Use #animation as one of the five tags.
+- Topic ideas to research and write ourselves: the man whose muscles turned to bone (Harry Eastlack), the radioactive apartment wall in Kramatorsk.
+- No "my last video got X views" openings.
