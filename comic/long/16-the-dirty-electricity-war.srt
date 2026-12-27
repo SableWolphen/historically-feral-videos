@@ -1,0 +1,1291 @@
+1
+00:00:00,250 --> 00:00:03,105
+It's a hot summer night, in New York. And there's a
+
+2
+00:00:03,105 --> 00:00:06,632
+room full of reporters and engineers, at a college. And there's
+
+3
+00:00:06,632 --> 00:00:09,544
+a man on the stage, named Harold Brown. And he's got
+
+4
+00:00:09,544 --> 00:00:12,175
+a cage up there. And in the cage, there's a big
+
+5
+00:00:12,175 --> 00:00:12,735
+black dog.
+
+6
+00:00:12,975 --> 00:00:13,950
+I don't like this.
+
+7
+00:00:14,190 --> 00:00:17,015
+And there's wires on the dog. And he's about to prove
+
+8
+00:00:17,015 --> 00:00:20,799
+something about electricity. And I'm going to stop right there. Because
+
+9
+00:00:20,799 --> 00:00:23,570
+you don't need to see it. But people in the audience
+
+10
+00:00:23,570 --> 00:00:26,181
+were yelling at him to stop. And some of them got
+
+11
+00:00:26,181 --> 00:00:27,141
+up and walked out.
+
+12
+00:00:27,381 --> 00:00:28,655
+Why would anybody DO that?
+
+13
+00:00:28,895 --> 00:00:30,091
+To sell light bulbs.
+
+14
+00:00:30,331 --> 00:00:30,830
+What?
+
+15
+00:00:31,070 --> 00:00:34,778
+That's the real reason. There were two companies, fighting over what
+
+16
+00:00:34,778 --> 00:00:37,831
+kind of electricity was going to go into your house. And
+
+17
+00:00:37,831 --> 00:00:40,829
+one of them had decided to win, by scaring everybody to
+
+18
+00:00:40,829 --> 00:00:43,664
+death. And do you want to know whose company it was?
+
+19
+00:00:43,904 --> 00:00:45,269
+It was Thomas Edison's.
+
+20
+00:00:45,509 --> 00:00:47,320
+EDISON? Light bulb Edison?
+
+21
+00:00:47,560 --> 00:00:51,582
+Light bulb Edison. This is the nastiest business fight in American
+
+22
+00:00:51,582 --> 00:00:55,359
+history. It's got spies, and secret payments, and it's got the
+
+23
+00:00:55,359 --> 00:00:59,259
+invention of the electric chair. And it all happened because one
+
+24
+00:00:59,259 --> 00:01:02,427
+really, really smart man couldn't stand being wrong.
+
+25
+00:01:02,667 --> 00:01:05,481
+And there's Tesla in this one, right? Please tell me there's
+
+26
+00:01:05,481 --> 00:01:05,763
+Tesla.
+
+27
+00:01:06,003 --> 00:01:07,202
+There's so much Tesla.
+
+28
+00:01:10,042 --> 00:01:13,382
+Okay. So picture what it's like before this. When the sun
+
+29
+00:01:13,382 --> 00:01:16,898
+goes down, it's dark. You've got candles, and you've got gas
+
+30
+00:01:16,898 --> 00:01:20,356
+lamps. And they smell, and they flicker, and every so often
+
+31
+00:01:20,356 --> 00:01:21,879
+one burns your house down.
+
+32
+00:01:22,119 --> 00:01:25,114
+And then in 1879, Edison gets a light bulb to work.
+
+33
+00:01:25,114 --> 00:01:28,167
+He wasn't the first one who'd ever tried it. But his
+
+34
+00:01:28,167 --> 00:01:31,454
+was the first one that lasted, and that you could really
+
+35
+00:01:31,454 --> 00:01:35,271
+sell. And he figures out something that nobody else had. Nobody's
+
+36
+00:01:35,271 --> 00:01:38,383
+going to buy a light bulb, if there's nothing to plug
+
+37
+00:01:38,383 --> 00:01:38,911
+it in to.
+
+38
+00:01:39,151 --> 00:01:41,350
+Oh. So he's got to sell the whole thing.
+
+39
+00:01:41,590 --> 00:01:44,704
+He's got to invent the power company! So he digs up
+
+40
+00:01:44,704 --> 00:01:47,757
+the streets in New York. And he puts in the wires.
+
+41
+00:01:47,757 --> 00:01:51,115
+And he builds a big power station, on Pearl Street. And
+
+42
+00:01:51,115 --> 00:01:55,084
+on September 4th, 1882, he's standing in his banker's office. And
+
+43
+00:01:55,084 --> 00:01:56,732
+somebody throws the switch.
+
+44
+00:01:56,972 --> 00:01:57,935
+Whose office was it?
+
+45
+00:01:58,175 --> 00:02:02,050
+J.P. Morgan's. He was about the richest banker in America. And
+
+46
+00:02:02,050 --> 00:02:05,612
+his was one of the first houses with electric lights, and
+
+47
+00:02:05,612 --> 00:02:09,300
+it kept on catching fire. The neighbors hated it. And we'll
+
+48
+00:02:09,300 --> 00:02:10,175
+see him again.
+
+49
+00:02:10,415 --> 00:02:14,113
+And it works. There are eighty-two customers. And they've got four
+
+50
+00:02:14,113 --> 00:02:15,233
+hundred light bulbs.
+
+51
+00:02:15,473 --> 00:02:19,150
+But there's a problem. It's how he does it. His electricity's
+
+52
+00:02:19,150 --> 00:02:22,587
+called DC. Direct current. That means that it all goes in
+
+53
+00:02:22,587 --> 00:02:26,204
+one direction, like water through a hose. And it's safe, and
+
+54
+00:02:26,204 --> 00:02:29,519
+it's steady. But after about a mile, it's gone. It just
+
+55
+00:02:29,519 --> 00:02:31,448
+gets used up, heating the wires.
+
+56
+00:02:31,688 --> 00:02:34,295
+So everyone's got to live within a mile of a power
+
+57
+00:02:34,295 --> 00:02:34,712
+station?
+
+58
+00:02:34,952 --> 00:02:38,853
+Everyone! So you'd need one in every single neighborhood in America.
+
+59
+00:02:38,853 --> 00:02:41,893
+And you'd need copper wires as thick as your arm. And
+
+60
+00:02:41,893 --> 00:02:44,590
+for a farmer way out in the country, forget it.
+
+61
+00:02:47,430 --> 00:02:50,415
+And then this tall, skinny guy gets off of a boat,
+
+62
+00:02:50,415 --> 00:02:54,593
+from Europe. He's twenty-eight. He's from what's Croatia now, and he's
+
+63
+00:02:54,593 --> 00:02:57,876
+Serbian. And he says that he's got four cents, and some
+
+64
+00:02:57,876 --> 00:03:01,100
+poems. And a letter for Thomas Edison. And his name is
+
+65
+00:03:01,100 --> 00:03:01,876
+Nikola Tesla.
+
+66
+00:03:02,116 --> 00:03:02,723
+TESLA!
+
+67
+00:03:02,963 --> 00:03:06,625
+Tesla! And you've got to picture it. Edison's messy. He sleeps
+
+68
+00:03:06,625 --> 00:03:09,814
+on the floor, in his clothes. And he figures stuff out
+
+69
+00:03:09,814 --> 00:03:13,239
+by trying it a thousand different ways. And Tesla shows up
+
+70
+00:03:13,239 --> 00:03:16,428
+in white gloves. And he does the entire machine in his
+
+71
+00:03:16,428 --> 00:03:16,724
+head.
+
+72
+00:03:16,964 --> 00:03:18,134
+They're going to hate each other.
+
+73
+00:03:18,374 --> 00:03:22,332
+You'd think so! But Edison was impressed. After one all-nighter, he
+
+74
+00:03:22,332 --> 00:03:24,046
+said, that's a damn good man.
+
+75
+00:03:24,286 --> 00:03:27,711
+So Tesla goes to work for him. And he fixes everything.
+
+76
+00:03:27,711 --> 00:03:30,887
+And he tells Edison that there's a better way to do
+
+77
+00:03:30,887 --> 00:03:35,433
+this. It's called AC. Alternating current. The electricity goes back, and
+
+78
+00:03:35,433 --> 00:03:37,924
+forth, and back, and forth, really fast.
+
+79
+00:03:38,164 --> 00:03:39,147
+And why's that better?
+
+80
+00:03:39,387 --> 00:03:42,505
+Because with AC, you can use a thing called a transformer.
+
+81
+00:03:42,505 --> 00:03:44,923
+And it can push the power up to a really high
+
+82
+00:03:44,923 --> 00:03:47,987
+pressure. And then it'll go for hundreds of miles, down a
+
+83
+00:03:47,987 --> 00:03:50,997
+skinny little wire. And then on the other end, you bring
+
+84
+00:03:50,997 --> 00:03:52,878
+it back down again, for your house.
+
+85
+00:03:53,118 --> 00:03:54,968
+So you'd only need ONE power station.
+
+86
+00:03:55,208 --> 00:03:58,429
+You'd only need one, for an entire city! And Edison said
+
+87
+00:03:58,429 --> 00:04:01,591
+that it was a splendid idea. And that it was completely
+
+88
+00:04:01,591 --> 00:04:02,282
+impractical.
+
+89
+00:04:02,522 --> 00:04:05,613
+And there's a story Tesla told. One of the managers said
+
+90
+00:04:05,613 --> 00:04:08,705
+that there'd be fifty thousand dollars in it for him, if
+
+91
+00:04:08,705 --> 00:04:11,797
+he could make their machines better. And he worked on it
+
+92
+00:04:11,797 --> 00:04:14,281
+for months. And he did it. And he went to get
+
+93
+00:04:14,281 --> 00:04:17,097
+his money. And they told him that it'd been a joke.
+
+94
+00:04:17,337 --> 00:04:18,004
+A JOKE?
+
+95
+00:04:18,244 --> 00:04:21,425
+So he quit. And for a while, he was digging ditches.
+
+96
+00:04:21,425 --> 00:04:24,544
+For two dollars a day. The guy who's about to light
+
+97
+00:04:24,544 --> 00:04:25,767
+up the entire world.
+
+98
+00:04:28,607 --> 00:04:32,262
+So now we need our third guy. George Westinghouse. He's in
+
+99
+00:04:32,262 --> 00:04:36,357
+Pittsburgh. And he's huge. He's got a gigantic mustache. And he's
+
+100
+00:04:36,357 --> 00:04:40,200
+already rich, because he invented the brakes that they use on
+
+101
+00:04:40,200 --> 00:04:42,595
+trains. They saved thousands of lives.
+
+102
+00:04:42,835 --> 00:04:46,374
+And everybody liked him. He gave people half of the day
+
+103
+00:04:46,374 --> 00:04:49,914
+off on Saturdays, and nobody did that. And he sees this
+
+104
+00:04:49,914 --> 00:04:53,325
+AC thing, over in Europe. And he goes, oh. That's it.
+
+105
+00:04:53,325 --> 00:04:54,290
+That's the one.
+
+106
+00:04:54,530 --> 00:04:55,472
+And he's got the money.
+
+107
+00:04:55,712 --> 00:04:59,024
+So he buys the parts. And in 1886, he lights up
+
+108
+00:04:59,024 --> 00:05:02,759
+a little town. And by 1887, after just one year, he's
+
+109
+00:05:02,759 --> 00:05:06,845
+got more than half as many power stations as Edison's got.
+
+110
+00:05:07,085 --> 00:05:08,614
+Edison's not going to like that.
+
+111
+00:05:08,854 --> 00:05:11,998
+Edison did not like that. And he writes to somebody at
+
+112
+00:05:11,998 --> 00:05:15,782
+his company. And he says, "Just as certain as death, Westinghouse
+
+113
+00:05:15,782 --> 00:05:18,110
+will kill a customer within six months."
+
+114
+00:05:18,350 --> 00:05:23,014
+And meanwhile, Tesla's stopped digging ditches. Because he's invented a motor.
+
+115
+00:05:23,014 --> 00:05:25,824
+It runs on AC. And nobody else in the world can
+
+116
+00:05:25,824 --> 00:05:29,232
+make one that works. And Westinghouse goes to see it. And
+
+117
+00:05:29,232 --> 00:05:32,401
+he buys the whole thing. And he promises to pay Tesla
+
+118
+00:05:32,401 --> 00:05:36,228
+two dollars and fifty cents, for every single horsepower that he
+
+119
+00:05:36,228 --> 00:05:36,885
+ever sells.
+
+120
+00:05:37,125 --> 00:05:37,920
+Is that a lot?
+
+121
+00:05:38,160 --> 00:05:39,218
+Remember that number.
+
+122
+00:05:39,458 --> 00:05:42,122
+And I want to be fair to Edison for a second.
+
+123
+00:05:42,122 --> 00:05:45,498
+He wasn't making it all up. AC really was dangerous, back
+
+124
+00:05:45,498 --> 00:05:49,466
+then. Everybody's wires were just hanging over the street, in these
+
+125
+00:05:49,466 --> 00:05:52,900
+big, messy tangles. There were dozens of them on one pole.
+
+126
+00:05:52,900 --> 00:05:56,572
+And they'd snap, and they'd fall down on people. People really
+
+127
+00:05:56,572 --> 00:05:56,868
+died.
+
+128
+00:05:57,108 --> 00:05:58,058
+So he had a point.
+
+129
+00:05:58,298 --> 00:06:00,588
+He had a point. And then he ruined it.
+
+130
+00:06:03,428 --> 00:06:06,743
+So there's this dentist, in Buffalo. And he's on a committee,
+
+131
+00:06:06,743 --> 00:06:09,568
+for the State of New York. And they're looking for a
+
+132
+00:06:09,568 --> 00:06:12,991
+better way to execute people. Because hanging was awful, and it
+
+133
+00:06:12,991 --> 00:06:15,762
+went wrong all the time. And he'd heard about a man
+
+134
+00:06:15,762 --> 00:06:18,479
+who'd touched a generator, and he died right away.
+
+135
+00:06:18,719 --> 00:06:21,721
+So he writes to Thomas Edison. And he says, could you
+
+136
+00:06:21,721 --> 00:06:23,307
+kill a man with electricity?
+
+137
+00:06:23,547 --> 00:06:24,351
+What did he say?
+
+138
+00:06:24,591 --> 00:06:27,654
+At first, Edison says no. He says that he's against the
+
+139
+00:06:27,654 --> 00:06:30,606
+death penalty. He'd like to see it gone. And then the
+
+140
+00:06:30,606 --> 00:06:31,999
+dentist writes him again.
+
+141
+00:06:32,239 --> 00:06:32,837
+Oh no.
+
+142
+00:06:33,077 --> 00:06:36,271
+And Edison thinks about it. And he writes back. And he
+
+143
+00:06:36,271 --> 00:06:39,761
+says that the best machine for the job would be alternating
+
+144
+00:06:39,761 --> 00:06:43,487
+current. And they're made mostly by Mister George Westinghouse.
+
+145
+00:06:43,727 --> 00:06:44,599
+Oh, that's EVIL.
+
+146
+00:06:45,149 --> 00:06:48,171
+Isn't it? He's not just going to say that it's dangerous.
+
+147
+00:06:48,171 --> 00:06:50,769
+He's going to make it the thing that they use for
+
+148
+00:06:50,769 --> 00:06:53,844
+killing people. He wanted it so that every time you turned
+
+149
+00:06:53,844 --> 00:06:55,594
+on a light, you'd think about it.
+
+150
+00:06:55,834 --> 00:06:58,750
+So a bunch of dogs started to go missing, around his
+
+151
+00:06:58,750 --> 00:07:02,227
+lab in New Jersey. Because he was paying the neighborhood kids
+
+152
+00:07:02,227 --> 00:07:03,965
+twenty-five cents for each one.
+
+153
+00:07:04,205 --> 00:07:05,798
+No. No, Thomas.
+
+154
+00:07:06,038 --> 00:07:09,603
+And that's where that man Harold Brown comes in. He'd written
+
+155
+00:07:09,603 --> 00:07:12,642
+a letter to the newspaper, about how AC was going to
+
+156
+00:07:12,642 --> 00:07:15,856
+murder everyone. And Edison let him use his lab, and he
+
+157
+00:07:15,856 --> 00:07:18,603
+gave him a helper. And they did it to dogs. And
+
+158
+00:07:18,603 --> 00:07:21,466
+then they did it to some calves. And a horse. And
+
+159
+00:07:21,466 --> 00:07:24,914
+they always used AC. And they always invited the reporters.
+
+160
+00:07:25,154 --> 00:07:28,862
+And Brown's telling everyone that he's just a regular citizen. And
+
+161
+00:07:28,862 --> 00:07:32,401
+nobody's paying him. And then somebody broke into his desk. And
+
+162
+00:07:32,401 --> 00:07:35,660
+they stole his letters, and they gave them to a newspaper.
+
+163
+00:07:35,660 --> 00:07:39,143
+And it turned out that he'd been working with Edison's company
+
+164
+00:07:39,143 --> 00:07:40,041
+the entire time.
+
+165
+00:07:40,281 --> 00:07:40,882
+GOT him!
+
+166
+00:07:41,122 --> 00:07:44,121
+And one time, he challenged Westinghouse to a duel.
+
+167
+00:07:44,361 --> 00:07:45,205
+With pistols?
+
+168
+00:07:45,445 --> 00:07:49,582
+With electricity! He'd take DC, and Westinghouse would take AC! And
+
+169
+00:07:49,582 --> 00:07:53,533
+they'd each get a bigger shock, every time, until somebody quit!
+
+170
+00:07:53,773 --> 00:07:54,554
+Did he do it?
+
+171
+00:07:54,794 --> 00:07:56,501
+Westinghouse didn't write back.
+
+172
+00:07:56,741 --> 00:07:58,249
+Honestly? Smart.
+
+173
+00:07:58,489 --> 00:08:01,980
+He just kept on writing really calm letters to the newspapers.
+
+174
+00:08:01,980 --> 00:08:05,189
+He'd say, look, here's how many of my stations we've got.
+
+175
+00:08:05,189 --> 00:08:08,623
+Here's how many fires there've been. And nobody wants to read
+
+176
+00:08:08,623 --> 00:08:11,607
+a calm letter, when there's a guy on a stage, yelling
+
+177
+00:08:11,607 --> 00:08:12,283
+about death.
+
+178
+00:08:15,123 --> 00:08:18,384
+So New York State says, okay. We'll do it. We're going
+
+179
+00:08:18,384 --> 00:08:22,250
+to use an electric chair. And Brown needs a Westinghouse machine
+
+180
+00:08:22,250 --> 00:08:26,236
+for it. And Westinghouse says, absolutely not. I'm not selling you
+
+181
+00:08:26,236 --> 00:08:29,256
+one. So Brown buys three of them, used. And he had
+
+182
+00:08:29,256 --> 00:08:32,457
+them shipped around in secret, so that nobody'd know.
+
+183
+00:08:32,697 --> 00:08:35,069
+And they even tried to come up with a new word
+
+184
+00:08:35,069 --> 00:08:38,008
+for it. One of Edison's lawyers said that they should say
+
+185
+00:08:38,008 --> 00:08:39,864
+that a man had been "Westinghoused."
+
+186
+00:08:40,104 --> 00:08:41,786
+They wanted to make his NAME mean that!
+
+187
+00:08:42,026 --> 00:08:42,917
+They really did.
+
+188
+00:08:43,157 --> 00:08:46,703
+And the first person was a man named William Kemmler. He'd
+
+189
+00:08:46,703 --> 00:08:51,105
+killed somebody. And Westinghouse secretly paid for his lawyers. It cost
+
+190
+00:08:51,105 --> 00:08:54,590
+him about a hundred thousand dollars. And it went all the
+
+191
+00:08:54,590 --> 00:08:57,096
+way up to the Supreme Court. And he lost.
+
+192
+00:08:57,336 --> 00:08:59,985
+And in August of 1890, they did it. And it went
+
+193
+00:08:59,985 --> 00:09:03,366
+horribly wrong. They thought it was over, and it wasn't. And
+
+194
+00:09:03,366 --> 00:09:06,466
+I'm not going to describe it. There were people in that
+
+195
+00:09:06,466 --> 00:09:07,424
+room who fainted.
+
+196
+00:09:07,664 --> 00:09:10,768
+And they asked Westinghouse about it. And he said that they'd
+
+197
+00:09:10,768 --> 00:09:12,244
+have done better with an axe.
+
+198
+00:09:12,484 --> 00:09:15,382
+And do you want to hear the strangest thing? It didn't
+
+199
+00:09:15,382 --> 00:09:19,461
+even work. People were horrified. But they didn't stop buying Westinghouse's
+
+200
+00:09:19,461 --> 00:09:22,573
+lights. That same year, he sold more than ever. Because it
+
+201
+00:09:22,573 --> 00:09:24,720
+was cheaper, and it reached their house.
+
+202
+00:09:24,960 --> 00:09:27,218
+So all of that was so that people would buy a
+
+203
+00:09:27,218 --> 00:09:28,673
+different kind of light bulb.
+
+204
+00:09:28,913 --> 00:09:29,422
+Yeah.
+
+205
+00:09:29,662 --> 00:09:32,092
+And then there was a man up on a pole. Right
+
+206
+00:09:32,092 --> 00:09:35,350
+in the middle of Manhattan, at lunchtime. His name was John
+
+207
+00:09:35,350 --> 00:09:38,277
+Feeks. And he was a lineman. And he touched the wrong
+
+208
+00:09:38,277 --> 00:09:41,812
+wire. And thousands of people were standing there, and there was
+
+209
+00:09:41,812 --> 00:09:43,468
+nothing that anybody could do.
+
+210
+00:09:43,708 --> 00:09:46,528
+And after that, the city went out there with axes. And
+
+211
+00:09:46,528 --> 00:09:49,610
+they chopped down all of the poles. And they made everybody
+
+212
+00:09:49,610 --> 00:09:52,534
+bury the wires. And that's why there still aren't any in
+
+213
+00:09:52,534 --> 00:09:53,056
+Manhattan.
+
+214
+00:09:55,896 --> 00:09:59,357
+So who won? Well, here's a twist for you. Edison's own
+
+215
+00:09:59,357 --> 00:10:02,498
+company was sick of it. They all knew that AC was
+
+216
+00:10:02,498 --> 00:10:06,344
+better. And they couldn't tell him. And the big banker, J.P.
+
+217
+00:10:06,344 --> 00:10:09,676
+Morgan, was behind all of the money. And in 1892, he
+
+218
+00:10:09,676 --> 00:10:12,625
+put together two companies into one giant one.
+
+219
+00:10:12,865 --> 00:10:15,967
+And it used to be called Edison General Electric. And they
+
+220
+00:10:15,967 --> 00:10:17,251
+took his name off of it.
+
+221
+00:10:17,491 --> 00:10:18,716
+They took EDISON off of it?
+
+222
+00:10:18,956 --> 00:10:22,342
+He found out about it practically the day that it happened.
+
+223
+00:10:22,342 --> 00:10:25,842
+And it's just called General Electric now. G.E. And the first
+
+224
+00:10:25,842 --> 00:10:28,195
+thing that they did was start selling AC.
+
+225
+00:10:28,435 --> 00:10:30,479
+Wow. I almost feel bad for him.
+
+226
+00:10:31,029 --> 00:10:34,768
+But that fight had almost killed Westinghouse, too. He was broke.
+
+227
+00:10:34,768 --> 00:10:37,471
+And his bankers told him that he had to get rid
+
+228
+00:10:37,471 --> 00:10:41,153
+of that deal with Tesla. Two fifty for every horsepower. Because
+
+229
+00:10:41,153 --> 00:10:44,087
+it was going to be worth millions. Maybe a lot more
+
+230
+00:10:44,087 --> 00:10:44,662
+than that.
+
+231
+00:10:44,902 --> 00:10:47,957
+So he goes to see him. And he's really honest about
+
+232
+00:10:47,957 --> 00:10:51,610
+it. He says, your decision determines the fate of my company.
+
+233
+00:10:51,850 --> 00:10:52,963
+What did Tesla do?
+
+234
+00:10:53,203 --> 00:10:56,448
+And Tesla says, you were my friend. You believed in me,
+
+235
+00:10:56,448 --> 00:10:59,753
+when nobody else did. And he picked up the contract. And
+
+236
+00:10:59,753 --> 00:11:00,579
+he tore it up.
+
+237
+00:11:00,819 --> 00:11:01,637
+He tore it UP?
+
+238
+00:11:02,187 --> 00:11:05,047
+That's how the story's told. And we know for sure that
+
+239
+00:11:05,047 --> 00:11:07,536
+he let him out of the deal, for one payment. He
+
+240
+00:11:07,536 --> 00:11:10,555
+gave up what might've been one of the biggest fortunes on
+
+241
+00:11:10,555 --> 00:11:13,574
+the planet. So that everybody could have his electricity.
+
+242
+00:11:13,814 --> 00:11:16,085
+That's the best and the worst thing that I've ever heard.
+
+243
+00:11:18,925 --> 00:11:22,116
+So it's 1893. And there's going to be a World's Fair,
+
+244
+00:11:22,116 --> 00:11:25,787
+in Chicago. It's the biggest one ever. And they need somebody
+
+245
+00:11:25,787 --> 00:11:29,219
+to light it up. And General Electric says that it'll cost
+
+246
+00:11:29,219 --> 00:11:33,131
+about half a million dollars. And Westinghouse comes in way under
+
+247
+00:11:33,131 --> 00:11:34,395
+that. And he gets it.
+
+248
+00:11:34,635 --> 00:11:36,064
+I bet that Edison took it well.
+
+249
+00:11:36,304 --> 00:11:39,205
+He was so mad, that he wouldn't sell him any light
+
+250
+00:11:39,205 --> 00:11:43,036
+bulbs! Edison's side had the patent! So Westinghouse had to invent
+
+251
+00:11:43,036 --> 00:11:45,473
+his own kind of bulb. And he had to make a
+
+252
+00:11:45,473 --> 00:11:48,433
+quarter of a million of them. In just a few months.
+
+253
+00:11:48,673 --> 00:11:51,651
+And on May 1st, the President pushes a button. And a
+
+254
+00:11:51,651 --> 00:11:54,972
+hundred thousand lights come on, all at the same time. And
+
+255
+00:11:54,972 --> 00:11:58,351
+you've got to remember, most of those people had never seen
+
+256
+00:11:58,351 --> 00:12:01,673
+a light bulb. Not even one. There were people crying. They
+
+257
+00:12:01,673 --> 00:12:03,105
+called it the White City.
+
+258
+00:12:03,345 --> 00:12:06,907
+And twenty-seven million people came. That's more than a third of
+
+259
+00:12:06,907 --> 00:12:10,524
+the whole country, if they'd all been American. And Tesla's there,
+
+260
+00:12:10,524 --> 00:12:13,593
+in white tie, with thick cork shoes on. And he's letting
+
+261
+00:12:13,593 --> 00:12:16,662
+a couple hundred thousand volts of AC run over his body.
+
+262
+00:12:16,662 --> 00:12:19,293
+And there's lightning coming out of his fingers.
+
+263
+00:12:19,533 --> 00:12:20,546
+Doesn't that kill you?
+
+264
+00:12:20,786 --> 00:12:23,306
+Not the way he did it. It was so fast that
+
+265
+00:12:23,306 --> 00:12:26,666
+it mostly just ran along the outside of him. He'd worked
+
+266
+00:12:26,666 --> 00:12:28,586
+it all out. Please don't try it.
+
+267
+00:12:28,826 --> 00:12:30,346
+So THAT'S how you answer the dogs.
+
+268
+00:12:30,586 --> 00:12:34,568
+That's how you answer the dogs! He's going, look! It's fine!
+
+269
+00:12:34,568 --> 00:12:35,165
+I'm FINE!
+
+270
+00:12:35,405 --> 00:12:38,694
+And right after that, they needed somebody to put a power
+
+271
+00:12:38,694 --> 00:12:42,213
+plant on Niagara Falls. And they gave it to Westinghouse. And
+
+272
+00:12:42,213 --> 00:12:44,867
+when he was a kid, Tesla had seen a picture of
+
+273
+00:12:44,867 --> 00:12:47,867
+the falls. And he'd told his uncle that one day he'd
+
+274
+00:12:47,867 --> 00:12:50,867
+go to America, and he'd put a big wheel under there.
+
+275
+00:12:51,107 --> 00:12:51,911
+And he DID it!
+
+276
+00:12:52,151 --> 00:12:55,257
+He did it. And in 1896, they threw the switch. And
+
+277
+00:12:55,257 --> 00:12:59,295
+there were street cars running in Buffalo, more than twenty miles
+
+278
+00:12:59,295 --> 00:13:00,848
+away. Off of a waterfall.
+
+279
+00:13:03,688 --> 00:13:06,629
+So AC won. It's what's in your wall right now. But
+
+280
+00:13:06,629 --> 00:13:10,511
+the people are a different story. Westinghouse lost control of his
+
+281
+00:13:10,511 --> 00:13:13,747
+company, in a big crash. And Tesla lived in hotels, and
+
+282
+00:13:13,747 --> 00:13:16,570
+he didn't pay the bill. And he fell in love with
+
+283
+00:13:16,570 --> 00:13:17,099
+a pigeon.
+
+284
+00:13:17,339 --> 00:13:18,035
+A PIGEON?
+
+285
+00:13:18,275 --> 00:13:21,449
+She was white. She used to come to his window. He
+
+286
+00:13:21,449 --> 00:13:24,559
+said that he loved her, the way that a man loves
+
+287
+00:13:24,559 --> 00:13:27,668
+a woman. He died all alone in his room, in 1943.
+
+288
+00:13:27,908 --> 00:13:30,485
+I need everyone to stop dying alone in this channel.
+
+289
+00:13:30,725 --> 00:13:34,214
+And I've got to clear something up. Because somebody's going to
+
+290
+00:13:34,214 --> 00:13:37,592
+put it in the comments. There's this story that Edison killed
+
+291
+00:13:37,592 --> 00:13:40,305
+an elephant, to win this war. Her name was Topsy.
+
+292
+00:13:40,545 --> 00:13:41,391
+I HAVE heard that.
+
+293
+00:13:41,631 --> 00:13:44,960
+There was an elephant. And it was horrible, and it really
+
+294
+00:13:44,960 --> 00:13:47,763
+did happen. But it was in 1903. The war had been
+
+295
+00:13:47,763 --> 00:13:50,625
+over for ten years. And the circus did it. And it
+
+296
+00:13:50,625 --> 00:13:53,837
+was a film company with Edison's name on it that showed
+
+297
+00:13:53,837 --> 00:13:57,108
+up with a camera. He wasn't there. There isn't any proof
+
+298
+00:13:57,108 --> 00:13:58,685
+that he even knew about it.
+
+299
+00:13:58,925 --> 00:14:01,511
+So he did the dogs. But he didn't do the elephant.
+
+300
+00:14:01,751 --> 00:14:03,397
+Be mad at him for the right things.
+
+301
+00:14:03,637 --> 00:14:06,325
+And it still took a really long time to get to
+
+302
+00:14:06,325 --> 00:14:09,713
+everybody. In 1930, about nine out of ten farms in America
+
+303
+00:14:09,713 --> 00:14:13,161
+still didn't have any power at all. And then the government
+
+304
+00:14:13,161 --> 00:14:16,375
+put up the lines. And there are people who remember the
+
+305
+00:14:16,375 --> 00:14:19,705
+night that it came. They'd sit there in the kitchen, just
+
+306
+00:14:19,705 --> 00:14:22,393
+flipping the switch. On, and off. On, and off.
+
+307
+00:14:22,633 --> 00:14:23,607
+I'd do that, too.
+
+308
+00:14:23,847 --> 00:14:27,531
+And when he was old, Edison said that the biggest mistake
+
+309
+00:14:27,531 --> 00:14:30,828
+he'd ever made was not listening to Tesla about AC.
+
+310
+00:14:31,068 --> 00:14:33,481
+You know what bugs me? He didn't need to do any
+
+311
+00:14:33,481 --> 00:14:35,329
+of it. He was already Thomas Edison.
+
+312
+00:14:35,569 --> 00:14:39,022
+That's it, isn't it? He'd already won. He'd given people light.
+
+313
+00:14:39,022 --> 00:14:42,036
+And he couldn't stand it that somebody had a better way
+
+314
+00:14:42,036 --> 00:14:43,571
+to carry it down the street.
+
+315
+00:14:43,811 --> 00:14:47,712
+And here's a funny little ending. It took New York City
+
+316
+00:14:47,712 --> 00:14:51,400
+until 2007 to turn off the very last one of Edison's
+
+317
+00:14:51,400 --> 00:14:55,514
+DC lines. And now your phone's DC. Your laptop's DC. Solar
+
+318
+00:14:55,514 --> 00:14:58,990
+panels are DC. So he's kind of making a comeback.
+
+319
+00:14:59,230 --> 00:15:00,551
+He'd be SO annoying about that.
+
+320
+00:15:00,791 --> 00:15:04,518
+He'd be unbearable. So whose side are you on? Team Edison,
+
+321
+00:15:04,518 --> 00:15:08,244
+Team Tesla, or Team Westinghouse? Tell us in the comments.
+
+322
+00:15:08,484 --> 00:15:09,330
+Team Pigeon.
+
+323
+00:15:09,570 --> 00:15:12,993
+Team Pigeon. Subscribe, and we'll see you in the next one!
