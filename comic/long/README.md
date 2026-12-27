@@ -16,3 +16,4 @@ Each video has four files with the same name: `.mp4` (the video), `.jpg` (the co
 | 8 | What Really Happened to the Donner Party | 15:04 | Made, waiting for go |
 | 9 | How a Handful of Salt Shook the British Empire | 14:58 | Made, waiting for go |
 | 10 | Why Kings Kept Trying to Ban Coffee | 15:27 | Made, waiting for go |
+| 11 | How the Potato Conquered Europe | 15:32 | Made, waiting for go |
