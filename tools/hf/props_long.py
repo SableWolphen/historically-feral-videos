@@ -387,4 +387,4 @@ def tallgrass(c, t, o):   # a waving clump of prairie grass
     r = random.Random(9)
     for i in range(34):
         x = r.uniform(-240, 240); h = r.uniform(120, 260); s = 26 * math.sin(t * 2 + x * .01) + r.uniform(-14, 14); k = ('#5a9a3e', '#7ab04a', '#9ab850', '#4a8436')[i % 4]
-        cel(c, P(('M', x - 11, 0), ('Q', x - 4 + s * .3, -h * .6, x + s, -h), ('Q', x + 10 + s * .3, -h * .5, x + 11, 0), ('Z',)), k, lw=5)
+        cel(c, P(('M', x - 18, 0), ('Q', x - 9 + s * .3, -h * .6, x + s, -h), ('Q', x + 17 + s * .3, -h * .5, x + 18, 0), ('Z',)), k, lw=3.5)

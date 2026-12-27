@@ -9,4 +9,4 @@ while time.time() - t0 < 5000:
         r = subprocess.run(['python3', 'tale.py', n, O + n + '.mp4'], capture_output=True, text=True); print(time.strftime('%H:%M'), n, r.returncode, (r.stdout + r.stderr)[-600:], flush=True); os.remove(O + n + '.lock')
         if r.returncode: bad.add(n)
         break
-    else: time.sleep(10)
+    else: break   # nothing left to do
