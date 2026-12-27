@@ -182,13 +182,13 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 
 | # | Video | YouTube | File finished? | Link |
 |---|---|---|---|---|
-| 02 | 129 Men Sailed Into the Arctic. None Came Back. | plan Dec 27 4PM | yes |  |
+| 02 | 129 Men Sailed Into the Arctic. None Came Back. | set Dec 27 4PM | yes | https://youtu.be/w-ye6CEx3Tw |
 | 20 | When the Government Poisoned Alcohol on Purpose | set Jan 3 10AM | yes | https://youtu.be/5KIKKpnSbb4 |
 | 04 | The Shipwreck Where Surviving Was the Worst Part | plan Jan 10 10AM | not yet |  |
 | 16 | Edison's Dirty War Over Electricity | plan Jan 17 10AM | not yet |  |
 | 13 | The Real Ponzi Behind the Ponzi Scheme | plan Jan 24 10AM | not yet |  |
 | 18 | The Vikings Who Vanished From Greenland | plan Jan 31 10AM | not yet |  |
-| 01 | He Stole a Warship to Free His Family | plan Feb 7 10AM | yes |  |
+| 01 | He Stole a Warship to Free His Family | set Feb 7 10AM | yes | https://youtu.be/x3SF8WhOzVI |
 | 07 | The Real Count of Monte Cristo | plan Feb 14 10AM | not yet |  |
 | 08 | The Shortcut That Doomed the Donner Party | plan Feb 21 10AM | not yet |  |
 | 03 | Henry Ford's Doomed City in the Amazon Jungle | plan Feb 28 10AM | not yet |  |

@@ -29,13 +29,13 @@ One every Sunday at 10 AM Central, on YouTube only. If it says 📅 or ✅ it is
 
 | # | Video | Where it is | Link |
 |---|---|---|---|
-| 02 | 129 Men Sailed Into the Arctic. None Came Back. | ⏳ Not uploaded yet, planned for Dec 27 4PM |  |
+| 02 | 129 Men Sailed Into the Arctic. None Came Back. | 📅 Uploaded and scheduled for Dec 27 4PM | https://youtu.be/w-ye6CEx3Tw |
 | 20 | When the Government Poisoned Alcohol on Purpose | 📅 Uploaded and scheduled for Jan 3 10AM | https://youtu.be/5KIKKpnSbb4 |
 | 04 | The Shipwreck Where Surviving Was the Worst Part | 🛠️ Being made, planned for Jan 10 10AM |  |
 | 16 | Edison's Dirty War Over Electricity | 🛠️ Being made, planned for Jan 17 10AM |  |
 | 13 | The Real Ponzi Behind the Ponzi Scheme | 🛠️ Being made, planned for Jan 24 10AM |  |
 | 18 | The Vikings Who Vanished From Greenland | 🛠️ Being made, planned for Jan 31 10AM |  |
-| 01 | He Stole a Warship to Free His Family | ⏳ Not uploaded yet, planned for Feb 7 10AM |  |
+| 01 | He Stole a Warship to Free His Family | 📅 Uploaded and scheduled for Feb 7 10AM | https://youtu.be/x3SF8WhOzVI |
 | 07 | The Real Count of Monte Cristo | 🛠️ Being made, planned for Feb 14 10AM |  |
 | 08 | The Shortcut That Doomed the Donner Party | 🛠️ Being made, planned for Feb 21 10AM |  |
 | 03 | Henry Ford's Doomed City in the Amazon Jungle | 🛠️ Being made, planned for Feb 28 10AM |  |

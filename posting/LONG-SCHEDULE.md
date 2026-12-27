@@ -6,17 +6,17 @@ The owner asked for one extra release on Sunday, Dec 27, 2026 at 4 PM, so the re
 
 Before each one goes up: check trending searches (see `CHECK-TRENDS-FIRST.md`), set "not made for kids", keep #history. No Short within 4 hours of it. Claude uploads them (the owner asked for this on Dec 27, 2026) through the owner's Chrome.
 
-**How to upload one:** open YouTube Studio for the Historically Feral channel (UCG9SIFmDQ4aPWTw5SBaRF4A), never the personal one. The normal upload tool stops at 10 MB, so on the Studio page load the finished `.mp4` from this repo's raw GitHub link, open Upload videos, and hand that file to the page's own file box. Then: title and description from the `.txt`, thumbnail from the `.jpg`, not made for kids, no paid promotion, AI question "No" (fully animated cartoon, none of the listed realistic uses; YouTube's help page says animation does not need the label), tags, schedule Sunday 10:00 AM Chicago time. Afterwards check that the Notices column is clear.
+**How to upload one:** open YouTube Studio for the Historically Feral channel (UCG9SIFmDQ4aPWTw5SBaRF4A), never the personal one. The normal upload tool stops at 10 MB, so on the Studio page load the finished `.mp4` from this repo's raw GitHub link, open Upload videos, and hand that file to the page's own file box. Then: title and description from the `.txt`, thumbnail from the `.jpg`, not made for kids, no paid promotion, AI question "No" (fully animated cartoon, none of the listed realistic uses; YouTube's help page says animation does not need the label), tags, schedule Sunday 10:00 AM Chicago time (the time box ignores the first try, so enter it twice and look before pressing Schedule). Afterwards check that the Notices column is clear.
 
 | Date | # | Title | Why then | Status |
 |---|---|---|---|---|
-| Sun Dec 27, 2026 (4 PM) | 02 | 129 Men Sailed Into the Arctic. None Came Back. |  | plan |
+| Sun Dec 27, 2026 (4 PM) | 02 | 129 Men Sailed Into the Arctic. None Came Back. |  | **scheduled on YouTube** https://youtu.be/w-ye6CEx3Tw |
 | Sun Jan 3, 2027 | 20 | When the Government Poisoned Alcohol on Purpose | New Year: about drinking and Prohibition | **scheduled on YouTube** https://youtu.be/5KIKKpnSbb4 |
 | Sun Jan 10, 2027 | 04 | The Shipwreck Where Surviving Was the Worst Part |  | plan |
 | Sun Jan 17, 2027 | 16 | Edison's Dirty War Over Electricity |  | plan |
 | Sun Jan 24, 2027 | 13 | The Real Ponzi Behind the Ponzi Scheme |  | plan |
 | Sun Jan 31, 2027 | 18 | The Vikings Who Vanished From Greenland |  | plan |
-| Sun Feb 7, 2027 | 01 | He Stole a Warship to Free His Family | Black History Month | plan |
+| Sun Feb 7, 2027 | 01 | He Stole a Warship to Free His Family | Black History Month | **scheduled on YouTube** https://youtu.be/x3SF8WhOzVI |
 | Sun Feb 14, 2027 | 07 | The Real Count of Monte Cristo | Black History Month (General Dumas) | plan |
 | Sun Feb 21, 2027 | 08 | The Shortcut That Doomed the Donner Party | the rescue was in February | plan |
 | Sun Feb 28, 2027 | 03 | Henry Ford's Doomed City in the Amazon Jungle |  | plan |
