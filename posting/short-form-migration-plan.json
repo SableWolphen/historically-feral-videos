@@ -2122,9 +2122,16 @@
         "instagram": "plan Feb 13",
         "facebook": "plan Feb 13"
       },
-      "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "status": "partially_verified",
+      "verified_platform_ids": {
+        "youtube": "DbS9G17f48o"
+      },
+      "verified_actual_timestamps": {
+        "youtube": "2027-05-17T18:00:00-05:00"
+      },
+      "original_observed_timestamps": {
+        "youtube": "2027-02-14T11:00:00-06:00"
+      }
     },
     {
       "story_id": "257",
@@ -2143,9 +2150,16 @@
         "instagram": "plan Feb 13",
         "facebook": "plan Feb 13"
       },
-      "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "status": "partially_verified",
+      "verified_platform_ids": {
+        "youtube": "Al5xrQOjR2k"
+      },
+      "verified_actual_timestamps": {
+        "youtube": "2027-05-18T17:30:00-05:00"
+      },
+      "original_observed_timestamps": {
+        "youtube": "2027-02-14T20:00:00-06:00"
+      }
     },
     {
       "story_id": "248",
