@@ -1,5 +1,5 @@
 TITLE: The Explosion That Flattened a City
-THUMB: 9:04 IN THE MORNING. A CITY | GONE | her shock | vince worried | sky:day:sea:hills / / blast .6 1350 .9
+THUMB: 9:04 A.M. A CITY IS | GONE | her shock | vince worried | sky:day:sea:hills / / blast .6 1350 .9
 LOOK: photo
 ACCENT: #ff9a4a
 DARK: #1c1a24

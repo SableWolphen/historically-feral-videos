@@ -1,0 +1,18 @@
+"""Check finished long videos, copy them into comic/long, list them in the README, and push. Never posts anything."""
+import os, re, glob, json, shutil, subprocess as sp
+S = '/tmp/claude-0/s/372052600955/scratchpad/show/'; H = '/home/claude/hf/'; R = H + 'comic/long/'; new = []
+sh = lambda c: sp.run(c, shell=True, capture_output=True, text=True, cwd=H)
+for f in sorted(glob.glob(S + '[0-9]*.mp4')):
+    n = os.path.basename(f)[:-4]
+    if os.path.exists(R + n + '.mp4') and os.path.getmtime(R + n + '.mp4') >= os.path.getmtime(f): continue
+    q = json.loads(sh(f'ffprobe -v error -show_entries format=duration,size:stream=codec_type,width,height,duration -of json {f}').stdout); v = [s for s in q['streams'] if s['codec_type'] == 'video'][0]; a = [s for s in q['streams'] if s['codec_type'] == 'audio'][0]; d = float(q['format']['duration']); mb = int(q['format']['size']) / 1e6
+    lo = sh(f'ffmpeg -v info -i {f} -af loudnorm=print_format=summary -vn -f null - 2>&1 | grep "Input Integrated"').stdout.split(); lu = float(lo[2]); bl = sh(f'ffmpeg -v info -i {f} -vf fps=1,blackdetect=d=1.5:pix_th=0.04 -an -f null - 2>&1 | grep -c black_start').stdout.strip()
+    ok = d >= 895 and mb < 97 and v['width'] == 1920 and abs(float(v['duration']) - float(a['duration'])) < 1 and -16 < lu < -12 and bl == '0'
+    print(n, f'{int(d // 60)}:{int(d % 60):02d} {mb:.0f} MB {lu} LUFS black {bl}', 'OK' if ok else 'PROBLEM', flush=True)
+    if ok: [shutil.copy(S + n + e, R) for e in ('.mp4', '.jpg', '.srt', '.txt')]; new.append(n)
+rows = []
+for f in sorted(glob.glob(R + '[0-9]*.mp4')):
+    n = os.path.basename(f)[:-4]; d = float(sh(f'ffprobe -v error -show_entries format=duration -of csv=p=0 {f}').stdout); t = open(R + n + '.txt', encoding='utf8').readline().strip(); rows.append(f'| {int(n[:2])} | {t} | {int(d // 60)}:{int(d % 60):02d} | Made, waiting for go |')
+t = open(R + 'README.md', encoding='utf8').read(); t = t[:t.index('|---')] + '|---|---|---|---|\n' + '\n'.join(rows) + '\n'; open(R + 'README.md', 'w', encoding='utf8').write(t)
+for n in new:   # one push per video keeps each push small
+    print(sh(f'git add comic/long/{n}.* comic/long/README.md && git commit -qm "Long video: {n} (not posted)" && git pull -q --rebase --autostash && git push -q origin HEAD:main 2>&1 | grep -v -i "warning" ; git status -sb | head -1').stdout.strip(), n, flush=True)

@@ -120,6 +120,8 @@ H: If somebody dies, and you don't know why, then he finds out. And before him, 
 M(laugh): That's not a cause of death!
 H(laugh): And you could pay them to write down whatever you wanted. And so Norris came in, and he cleaned it all up. And when the city wouldn't pay for his lab, he'd pay for it himself.
 [pic room:c8d0c8:floor:shelf | gettler determined ; norris neutral | jar .35 1330 .7 ; bottle .5 1330 .7 ; bulb .7 1290 .5 | Alexander Gettler]
+M: Why would you do that, if you were rich?
+H: He thought that everybody ought to count. That was it. It didn't matter if you were a banker, or somebody that they'd found on a bench. If you'd died in his city, then he wanted to know why.
 H: And his partner's Alexander Gettler. He's a chemist. And he's this quiet, stubborn little guy, who likes to bet on horses. And he basically invented how you find poison in a body. He'd go to the butcher shop, and he'd buy some liver. And he'd put poison in it. And then he'd try to find it again. Hundreds, and hundreds of times.
 M: That's so gross. And so good.
 H: And back in 1918, before any of this had even started, he'd warned everybody. He said that if you ban it, then people are going to drink wood alcohol. And it's going to kill them.
@@ -157,6 +159,7 @@ H: It's called Jamaica Ginger. People called it Jake. It was a medicine, for an 
 H: So two guys in Boston thought that they'd be clever. They'd find something else to put in there. Something that'd pass the test, but it wouldn't taste so bad. And they used a chemical for making plastic.
 M(shock): PLASTIC?
 H(sad): They thought it was safe. And it kills the nerves in your legs. There were at least fifty thousand people. And a lot of them never walked right again. And they were the poorest people in the whole country. And there are a dozen blues songs about it. That's one of the main ways that we even know.
+H: They'd get up in the morning, and their legs just wouldn't listen to them. And a lot of them were ashamed, because everyone could hear them coming. Everybody knew what that walk meant.
 M(sad): What happened to the two guys?
 H(angry): They got two years. Suspended.
 

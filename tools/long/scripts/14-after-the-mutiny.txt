@@ -1,5 +1,5 @@
 TITLE: What Happened After the Mutiny on the Bounty
-THUMB: THEY FOUND A SECRET ISLAND. THEN IT WENT | WRONG | him worried | christian worried | sky:day:jungle / / fire .6 1330 1.0
+THUMB: THE SECRET ISLAND WENT | WRONG | him worried | christian worried | sky:day:jungle / / fire .6 1330 1.0
 LOOK: engraving
 ACCENT: #7ae0c8
 DARK: #10242a
