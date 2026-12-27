@@ -232,9 +232,17 @@
         "instagram": "set Jan 5 7PM",
         "facebook": "set Jan 5 7PM"
       },
-      "status": "requires_live_reconciliation",
+      "status": "partially_verified",
       "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_actual_timestamps": {
+        "facebook": "2027-01-08T07:00:00-06:00",
+        "instagram": "2027-01-08T17:30:00-06:00"
+      },
+      "original_observed_timestamps": {
+        "facebook": "2027-01-05T19:00:00-06:00",
+        "instagram": "2027-01-05T19:00:00-06:00"
+      },
+      "verification_note": "Meta Business Suite reported 'Your post has been rescheduled' for each existing Reel; after reload, both matching unique platform/caption rows showed Jan 8 and Public. Entered times were 7:00 AM FB and 5:30 PM IG; Central assumed from original UI 7 PM matching legacy tracker. Stable Reel IDs could not be read from Copy reel ID; reconcile from UI before further edits."
     },
     {
       "story_id": "43",
@@ -3134,5 +3142,18 @@
       "verified_platform_ids": {},
       "verified_actual_timestamps": {}
     }
-  ]
+  ],
+  "platform_observed_blockers": {
+    "tiktok": {
+      "date": "2026-12-27",
+      "studio_message": "Scheduled posts cannot be edited.",
+      "example_post_id": "7723825355554884878",
+      "original_time": "2027-01-20T19:00:00-06:00",
+      "action": "Preserve existing scheduled TikTok posts; do not delete/re-upload. Apply new times to future unoccupied slots only."
+    },
+    "meta": {
+      "date": "2026-12-27",
+      "note": "Reschedule dialog January 2027 calendar Next month button disabled. Leave target dates outside selectable range intact; verify actual date availability on future runs."
+    }
+  }
 }
