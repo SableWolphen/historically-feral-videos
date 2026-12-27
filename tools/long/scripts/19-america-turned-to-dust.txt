@@ -1,5 +1,5 @@
 TITLE: How America Turned to Dust
-THUMB: THE DAY THE SKY TURNED | BLACK | him shock | farmer worried | sky:red:field / / dustwall .5 1300 1.2
+THUMB: THE DAY THE SKY TURNED | BLACK | him shock | farmer worried | sky:red:field / / house .5 1200 .3 ; dustwall .5 1300 1.2
 LOOK: photo
 ACCENT: #ffb03a
 DARK: #2a1a0c
@@ -39,7 +39,7 @@ SAY: Comanche=Kuh-man-chee
 [pic sky:day:field | farmer happy ; wife happy ; kid happy | house .5 1190 .8 | April 14, 1935: a perfect Sunday]
 H: So it's Palm Sunday, in 1935, in Oklahoma. And it's beautiful. The sky's blue. And that's a big deal, because it hasn't been blue for weeks. So people open up their windows. They hang out the laundry. They go on picnics.
 H(hush): And then in the middle of the afternoon, it gets cold. It drops about thirty degrees. And there are birds. There's thousands of them, all flying the same way, and they're screaming. And people look up, to see what they're flying away from.
-[full sky:red:field | | dustwall .5 1420 1.5 | 4:00 p.m.]
+[full sky:day:field | | dustwall .5 1290 .9 ; house .28 1240 .5 ; tree .74 1260 .5 | 4:00 p.m.]
 H: And there's a wall. It's black. It's thousands of feet high. And it goes from one side of the world to the other. It's moving at sixty miles an hour. And it's not making any sound.
 M(shock): What IS it?
 H(beat): It's dirt.
@@ -86,7 +86,7 @@ H: You plant twice as much. And then a lot of them just gave up, and they walked
 H(hush): And in 1931, it stopped raining.
 
 == Part three | Black blizzards
-[pic sky:red:field | farmer worried ; wife worried ; kid worried | dustwall .5 1300 .9 | 1932]
+[pic sky:day:field | farmer worried ; wife worried ; kid worried | dustwall .5 1300 .9 | 1932]
 H: So the wind blows, like it always has. But now there's nothing holding on. And the first big one came in 1932. And the weather people didn't even know what to call it. It looked like a mountain range that was moving.
 [list Big dust storms | 1932: 14 | 1933: 38 | 1934: the driest year in 1,000 years]
 H: They counted fourteen of them, that year. And the next year, it was thirty-eight. And they came in colors. If it was black, then it was from Kansas. And if it was red, it was Oklahoma. And the yellow ones were from Texas.
@@ -130,7 +130,7 @@ M(laugh): Oh, come ON!
 == Part five | Black Sunday
 [pic sky:day:field | kid happy ; wife happy ; farmer happy | car .5 1330 .8 | The morning of April 14]
 H: So now you know what it felt like, on that beautiful morning. It'd been three years. And finally there's a day, when you can breathe.
-[full sky:red:field +dark | | dustwall .5 1420 1.6 | Black Sunday]
+[full sky:day:field | | dustwall .5 1270 1.0 ; car .5 1360 .6 | Black Sunday]
 H(hush): And it came down out of the north. And it covered everything, from Nebraska to Texas.
 [pic sky:night:field +dark | kid shock ; farmer shock | car .5 1330 .9 | "I couldn't see anything at all"]
 H: There was a thirteen year old boy in Dodge City, named Harley Holladay. And he was outside. And he had to crawl along the ground, to find his own front door. He could hear his dad calling to him.
@@ -160,7 +160,7 @@ M(shock beat): No. To WASHINGTON?
 H: It started in New Mexico! And it's been blowing across the entire country, for days! And he knows exactly what time it's going to get there. So he slows down.
 [big HE STALLED | on purpose]
 H(laugh): He talks slower. He goes back over his charts. He asks if there are any more questions. And one of the congressmen looks up. And he says, it's getting dark. Perhaps a rainstorm is brewing. And another one says, perhaps it's dust. And they all get up, and they go over to the window.
-[full sky:red:street:modern +dark | | dustwall .5 1300 .8 | Out the window]
+[full sky:day:street:modern | | dustwall .5 1200 .7 | Out the window]
 H: And the sky over the Capitol's turning the color of copper. And the sun goes out. And that's a farm. That's somebody's farm. It's come two thousand miles, to land on their desks.
 [quote It does look like dust. | Hugh Bennett]
 H(smug): And Hugh Bennett walks up next to them. And he looks out, too. And he says, "You know, I think you're right. It does look like dust."

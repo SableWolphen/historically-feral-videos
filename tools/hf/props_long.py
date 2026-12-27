@@ -108,3 +108,8 @@ def mast(c, t, o):
     for r in (70, 130, 190):
         for q in (0, math.pi): c.new_sub_path(); c.arc(0, -770, r + 8 * math.sin(t * 4), q - .55, q + .55); c.set_source_rgb(*R.col('#ffd23a')); c.set_line_width(13); c.stroke()
     cel(c, ellipse_path(0, -770, 24, 24), '#e8443a', lw=7)
+@pr
+def dustwall(c, t, o):   # a rolling black wall of dirt with a solid base
+    r = random.Random(7); flat(c, poly_path([(-1350, 60), (-1350, -420), (1350, -420), (1350, 60)]), '#3a2a22', ink=False)
+    for j, k in enumerate(('#2e211b', '#3a2a22', '#463329', '#523d31')):
+        for i in range(22): x = -1350 + i * 128 + r.uniform(-40, 40); y = -470 + j * 145 + r.uniform(-60, 50); q = r.uniform(80, 165); flat(c, ellipse_path(x + 10 * math.sin(t + i), y, q, q * .86), k, lw=0 if j % 2 else 5, ink=not j % 2); curve(c, (x - q * .5, y - q * .2), (x - q * .2, y - q * .6), (x + q * .3, y - q * .55), (x + q * .45, y - q * .1), lw=4, c='#6a5040')
