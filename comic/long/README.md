@@ -1,5 +1,7 @@
 # Long YouTube videos
 
+**First, every time: do [CHECK-TRENDS-FIRST.md](../../posting/CHECK-TRENDS-FIRST.md), then pick the hashtags.**
+
 Made and **waiting for the go**. Nothing in this folder has been posted anywhere.
 
 Each video has four files with the same name: `.mp4` (the video), `.jpg` (the cover), `.srt` (captions) and `.txt` (title, description, chapters and where the facts come from).
@@ -19,3 +21,5 @@ Each video has four files with the same name: `.mp4` (the video), `.jpg` (the co
 | 11 | How the Potato Conquered Europe | 15:32 | Made, waiting for go |
 | 12 | The Explosion That Flattened a City | 15:03 | Made, waiting for go |
 | 13 | The Real Ponzi Behind the Ponzi Scheme | 15:00 | Made, waiting for go |
+| 14 | What Happened After the Mutiny on the Bounty | 14:59 | Made, waiting for go |
+| 15 | The Day Constantinople Fell | 15:09 | Made, waiting for go |
