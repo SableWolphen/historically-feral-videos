@@ -22,3 +22,36 @@ for v in d['videos']: out.append("| "+" | ".join([v['n'],v['title']]+[cell(v.get
 out+=["","## Notes",""]+["- "+x for x in d['notes']]
 open(R+'/TRACKER.md','w').write("\n".join(out)+"\n")
 print(tot)
+
+# ---- the front page of the repo: the same list, easy to read
+import re, glob
+ROOT=os.path.join(R,'..'); TODAY=(D.datetime.now(D.timezone.utc)-D.timedelta(hours=6)).date()
+def title(v):
+    if v['n']!='old':
+        for f in glob.glob(f"{ROOT}/comic/scripts/{v['n']}-*.md"):
+            m=re.search(r'\*\*Title:\*\* (.*)',open(f,encoding='utf-8').read())
+            if m: return m.group(1).strip().replace('|','/')
+    return v['title'][:1].upper()+v['title'][1:]
+def when(x):
+    m=re.search(r'(Dec|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov) (\d+)',x or '')
+    if not m: return None
+    mo=D.datetime.strptime(m.group(1),'%b').month; return D.date(2026 if mo==12 else 2027,mo,int(m.group(2)))
+def nice(x):
+    x=cell(x); d=when(x); day=f"{d:%b} {d.day}" if d else ''; k=x.split()[0]
+    if k=='live': return f"✅ {day}".strip()
+    if k=='set': return f"📅 {day}" if d is None or d>=TODAY else f"🔎 {day}"
+    if k=='plan': return f"⏳ {day}"
+    return '➖' if k=='skip' else '❌'
+key=lambda v: min([w for w in (when(v.get(a)) for a in APPS) if w] or [D.date(2099,1,1)])
+vs=sorted(d['videos'],key=key); NAME=dict(tiktok='TikTok',youtube='YouTube',instagram='Instagram',facebook='Facebook')
+o=["# Historically Feral: which video is where","",f"Last updated {TODAY:%B} {TODAY.day}, {TODAY.year}. The nightly jobs update this page when they load videos into an app.","",
+"✅ posted  ·  📅 scheduled in the app  ·  ⏳ planned, not loaded into the app yet  ·  🔎 its day has passed, not checked yet  ·  ➖ not going there on purpose  ·  ❌ missing","",
+"| App | ✅ Posted | 📅 Scheduled | ⏳ Planned | ➖ Not going |","|---|---|---|---|---|"]
+for a in APPS: t=tot[a]; o.append(f"| **{NAME[a]}** | {t['live']} | {t['set']} | {t['plan']} | {t['skip']} |")
+o+=["","## Coming up in the next 7 days","","| Day | "+" | ".join(NAME[a] for a in APPS)+" |","|---|---|---|---|---|"]
+for i in range(7):
+    q=TODAY+D.timedelta(days=i); o.append(f"| **{q:%a %b} {q.day}** | "+" | ".join("<br>".join(('📅 ' if v[a].startswith('set') else '✅ ' if v[a].startswith('live') else '⏳ ')+title(v) for v in d['videos'] if when(v.get(a))==q) or 'nothing' for a in APPS)+" |")
+o+=["","## Every video","","| # | Video | TikTok | YouTube | Instagram | Facebook |","|---|---|---|---|---|---|"]
+o+=[f"| {v['n']} | {title(v)} | "+" | ".join(nice(v.get(a)) for a in APPS)+" |" for v in vs]
+o+=["","Exact times and rules: [posting/TRACKER.md](posting/TRACKER.md). This page is made by `tools/hf/tracker.py` from `posting/tracker.json`, so change that file and not this one.",""]
+open(ROOT+'/README.md','w').write("\n".join(o))
