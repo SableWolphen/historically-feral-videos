@@ -1,0 +1,124 @@
+And there's a brand new ship :: ndeck | | ship .5 1320 1.5 #f0e6d4 | S:WHOOSH!
+And the lookout sees something :: ndeck | sailor:shock:point skip:tired:down | | B:IS THAT... ROCKS?
+The captain says no :: ndeck | skip:smug:shrug sailor:worried:cover | moon .8 500 1 | B:IT'S JUST THE MOON
+It wasn't the moon :: storm | | wreck .5 1290 1.6 | S:CRUNCH!!! | rain flash
+So they hit a reef :: storm | sailor:shock:cheer woman:shock:cover preacher:shock:cover | wreck .5 1240 .8 | S:HOLD ON! | rain
+And the rest of them, nearly three hundred :: sky:day:sand:sea | sailor:tired:cheer woman:tired:down soldier:tired:cheer | | S:LAND!
+By the time a rescue ship :: sky:dusk:sand:sea | | grave .2 1330 .7 ; grave .4 1330 .7 ; grave .6 1330 .7 ; grave .8 1330 .7 | | dark
+It was one man. :: sky:dusk:sand:sea | jeron2:smug:chin | | T:THIS GUY | dark
+And he used to be a pharmacist :: lab | jeron:smile:hold:pot | bottle .75 1.2 | T:HIS OLD JOB
+But there's also a guy in it named :: sky:gold:sand:sea | hayes:happy:wave | | T:WIEBBE HAYES!
+It was called the VOC :: deck | gov:smug:point | ship .3 1240 .6 #f0e6d4 ; ship .75 1260 .8 #f0e6d4 | T:THE BIGGEST COMPANY
+And they'd sail to Asia with silver :: burst:gold | | chest .35 1430 1.4 ; sack .7 1430 1.4 SPICE | S:SILVER FOR SPICE
+It was her first trip ever :: sky:day:sea | sailor:laugh:cheer | ship .75 1270 1 #f0e6d4 | S:BRAND NEW!
+Sailors, and soldiers, and also :: room:5a4634:floor:cabin | sailor:happy:wave woman:happy:hold:baby soldier:happy:wave | | T:340 PEOPLE
+And there were twelve chests :: room:5a4634:floor:cabin | pels:smug:hold:cash | chest .5 1 ; chest .72 1 ; chest .9 1 | S:CLINK!
+He's a businessman. :: deck | pels:smug:hold:paper skip:angry:down | | B:I OWN A NICE HAT
+That's number two, Adriaen :: deck | skip:angry:hold:glass | barrel .78 1 | T:THE CAPTAIN
+And at their stop in South Africa :: sky:day:sand:sea | pels:shout:point skip:shock:down sailor:gag:cover | | B:YOU'RE A DISGRACE!
+He'd owned a pharmacy :: lab | jeron:smile:wave | bottle .75 1.2 | T:JERONIMUS
+And then his baby died :: home | jeron:sad:down | | | night
+And right around then, a friend :: town | jeron:worried:chin soldier:angry:point | | B:YOU'RE UNDER ARREST!
+And Jeronimus seems to have believed :: room:4a4a3a:floor:shelf | jeron:smug:shrug | | B:NOTHING IS WRONG | night
+So he signed up with the VOC :: deck | jeron:smug:wave | ship .8 1250 .7 #f0e6d4 | T:TIME TO GO
+He was a really, really good :: deck | jeron:grin:point woman:laugh:down sailor:laugh:down | | S:HA HA HA!
+He wasn't a drunk :: deck | jeron:smile:hold:baby woman:happy:chin | | T:HE SEEMED SO NICE
+And they've got nothing to do :: room:3a3a4a:floor:cabin | skip:tired:chin jeron:smug:chin | chest .5 1 | T:MONTHS OF THIS | night
+Get rid of Pelsaert :: = | jeron:smug:point skip:grin:fist | chest .5 1 | B:LET'S BE PIRATES | night
+They started picking out who :: = | jeron:smug:point thug:grin:chin thug2:grin:chin | | S:PSST!
+The captain was the one steering :: ndeck | skip:smug:point | ship .85 1210 .3 #f0e6d4 | B:OOPS. WRONG WAY.
+The captain had been bothering her :: deck | lucretia:angry:point skip:shock:down | | B:LEAVE ME ALONE
+And one night, a group of men :: ndeck | lucretia:shock:cover thug:angry:point thug2:angry:point | | S:GRAB HER! | dark
+They wanted Pelsaert to punish :: ndeck | jeron:smug:chin skip:smug:chin | | T:IT WAS A TRAP
+He was really sick :: room:4a3a4a:floor:cabin | pels:gag:down lucretia:angry:point | bed .75 1330 .8 | B:I KNOW THAT VOICE!
+And then they hit the reef. :: storm | | wreck .5 1290 1.6 | S:CRASH! | rain flash
+It's a bunch of little flat :: sky:day:sand:sea | pels:shock:shrug | rock .3 1370 1 ; rock .75 1380 1.2 | B:THAT'S IT?!
+There are no trees. :: sky:day:sand:sea | sailor:gag:shrug woman:worried:down | | T:NO TREES. NO WATER.
+You could walk across it :: sky:day:sand:sea | sailor:tired:down | | S:DONE! | run
+And it was gone in days :: sky:day:sand:sea | sailor:gag:down soldier:gag:cover | barrel .5 1 | T:EMPTY
+Around twenty of them died :: sky:dusk:sand:sea | preacher:sad:down woman:sad:down | grave .5 1330 .8
+And they take almost all of the :: deck | pels:worried:down skip:determined:point sailor:tired:down | lifeboat .5 1370 1.2 | B:WE'LL BE RIGHT BACK
+And then they keep going :: sky:dusk:sea | | lifeboat .5 1290 .8 | T:NOT COMING BACK
+It took thirty-three days :: sky:day:sea | pels:tired:down skip:tired:point | lifeboat .5 1340 1.3 | T:DAY 33
+Under a barrel of bread :: sky:day:sand:sea | woman:shock:hold:paper soldier:angry:fist | barrel .5 1 | B:THEY LEFT A NOTE?!
+There were over two hundred people :: sky:day:sand:sea | woman:worried:down preacher:worried:down soldier:worried:down | | T:WHO'S IN CHARGE?
+And about seventy men were still :: storm | sailor:laugh:hold:glass thug:laugh:hold:glass | wreck .5 1240 .8 | S:CHEERS!
+And Jeronimus was out there :: storm | jeron:worried:cover | wreck .8 1240 .9 | B:I CAN'T SWIM
+But Jeronimus held on :: storm | jeron:shock:cheer | raft .5 1380 1.3 | S:SPLASH! | rain
+And everybody was so happy :: sky:day:sand:sea | woman:laugh:cheer preacher:laugh:cheer jeron:tired:wave | | S:HE'S ALIVE!
+Finally, here's somebody who :: sky:day:sand:sea | jeron:smile:down woman:happy:point | tent .8 1330 .9 | B:YOU'RE IN CHARGE!
+He got the tents up :: sky:day:sand:sea | jeron:happy:point sailor:happy:down | tent .3 1330 .9 ; tent .75 1330 .9 | S:TA-DA!
+And all of the weapons. :: sky:day:sand:sea | jeron:smug:hold:sword | chest .6 1 ; barrel .8 1 | T:"FOR SAFETY"
+When a rescue ship came :: sky:dusk:sand:sea | jeron:smug:chin | ship .82 1210 .5 #f0e6d4 | T:HIS REAL PLAN
+But he had two problems :: sky:day:sand:sea | jeron:worried:chin | barrel .75 .8 | T:NOT ENOUGH FOOD
+So he needed there to be :: sky:night:sand:sea | jeron2:smug:down | | | dark
+He sends a big group out :: sky:day:sand:sea | jeron:smile:wave woman:happy:wave preacher:happy:wave | raft .5 1370 .9 | B:PLENTY OF WATER THERE!
+He takes their weapons first :: sky:day:sand:sea | jeron:smug:hold:sword soldier:worried:shrug | | B:YOU WON'T NEED THIS
+He says, light a fire :: sky:day:sand:sea | jeron:smile:point hayes:determined:down | fire .75 1370 .7 | B:JUST LIGHT A FIRE
+He'd sent them there to die :: sky:dusk:sand:sea | jeron2:smug:wave | raft .8 1240 .5
+And his name was Wiebbe Hayes. :: sky:gold:sand:sea | hayes:determined:fist | | G:WIEBBE HAYES
+And I'm not going to describe :: sky:night:sand:sea | woman:worried:cover preacher:worried:down | tent .5 1330 .9 | | dark
+Someone would get sent out fishing :: sky:dusk:sea | | raft .5 1290 .9 | T:HE NEVER CAME BACK
+And people wanted to believe :: sky:day:sand:sea | jeron2:smile:shrug woman:worried:down preacher:worried:down | | B:SO SAD. BAD LUCK.
+And he never killed anyone :: sky:night:sand:sea | jeron2:smug:chin | tent .78 1330 .9 | | dark
+He'd pick out some scared young :: sky:night:sand:sea | jeron2:smug:point sailor:shock:cover | | B:ARE YOU WITH ME? | dark
+And after a few weeks, it wasn't :: sky:night:sand:sea | thug:angry:down thug2:angry:down | tent .5 1330 .8 | | dark
+You could see the entire island :: sky:dusk:sand:sea | woman:worried:down sailor:worried:down | tent .8 1330 .6 | T:NOWHERE TO HIDE
+He's walking around on this :: sky:day:sand:sea | jeron2:smug:down | chest .75 1 | S:FANCY! | run
+He made everybody sign :: sky:day:sand:sea | jeron2:smug:point sailor:sad:hold:quill thug:grin:chin | | B:SIGN HERE
+And he gave himself a new title :: burst:gold | jeron2:smug:fist | | T:"CAPTAIN-GENERAL"
+One night they invited him :: sky:night:sand:sea | preacher:worried:down jeron2:smile:point | tent .5 1330 .9 | B:COME, EAT | dark
+And he had to go on living :: sky:night:sand:sea | preacher:sad:down | | | dark
+She held out for twelve days :: sky:dusk:sand:sea | lucretia:determined:down | tent .75 1330 .9
+The survivors called the island :: sky:storm:sand:sea | | grave .1 1330 .7 ; grave .28 1330 .7 ; grave .46 1330 .7 ; grave .64 1330 .7 ; grave .82 1330 .7 | T:BATAVIA'S GRAVEYARD | rain
+And they walk around for almost :: field | hayes:tired:down soldier:tired:down soldier2:tired:down | | T:THREE WEEKS LOOKING | run
+And they find water. :: field | hayes:laugh:cheer soldier:laugh:cheer | well .5 1330 1 | S:WATER!!!
+And there are fish everywhere :: field | soldier2:laugh:hold:drumstick soldier:laugh:hold:drumstick | fire .5 1370 .8 | S:YUM!
+They'd never seen one before :: field | hayes:gag:shrug | bunny .7 1370 1.4 | B:WEIRD CAT
+They found water! :: field | hayes:laugh:cheer soldier:laugh:cheer | fire .3 1370 .7 ; fire .5 1370 .7 ; fire .7 1370 .7 | B:COME GET US!
+And nobody comes. :: sky:dusk:grass:sea | hayes:worried:chin | smoke .75 1330 .9 | S:...
+And then, one night, people start :: sky:night:grass:sea | sailor:shock:cover hayes:shock:point | wave .5 1420 .9 | S:HELP US!
+And they told Wiebbe Hayes :: sky:night:grass:sea | sailor:sad:point hayes:shock:cover soldier:shock:cover | fire .85 1370 .6 | 
+So they made pikes, out of :: field | soldier:determined:hold:sword soldier2:determined:fist | post .5 1330 1 | S:BANG BANG!
+They piled up coral rock :: field | hayes:determined:point | fort .7 1300 .8 ; rock .4 1370 .9 | T:BUILD A WALL
+So there were around forty-five :: field | hayes:determined:down soldier:determined:down soldier2:determined:down sailor:determined:down | | T:45 PEOPLE
+They're the oldest European :: sky:sunset:grass:sea | | fort .5 1300 1.1 | T:STILL STANDING TODAY
+So Jeronimus finally realizes :: sky:day:sand:sea | jeron2:shock:point thug:shock:down | smoke .8 1250 .6 | B:THEY'RE ALIVE?!
+So he attacks. :: sky:day:mud:sea | thug:shout:fist thug2:shout:fist | | S:CHARGE! | run
+And his men have to walk :: sky:day:mud:sea | thug:gag:down thug2:shock:cover | rock .5 900 .6 ; rock .3 1000 .5 | S:SPLAT! BONK!
+And they ran away. :: sky:day:mud:sea | thug:shock:cheer thug2:shock:cheer | | S:NOPE! NOPE! | run
+Because he'd never met anybody :: sky:day:sand:sea | jeron2:smug:chin | | B:WATCH AND LEARN
+He brings them cloth, and wine :: field | jeron2:grin:hold:gift hayes:neutral:down | bottle .8 1 | B:FRIENDS?
+And behind his back :: field | jeron2:grin:hold:cash soldier:neutral:down | | B:PSST. MONEY.
+Not one. :: field | hayes:angry:point jeron2:shock:cheer soldier:angry:fist | | B:GET HIM!
+They put the Captain-General :: field | jeron:gag:down hayes:laugh:point | pit .5 1400 1 | S:PLUCK PLUCK
+What's left of the gang :: sky:day:sand:sea | thug:shout:point thug2:grin:hold:sword | cannon .75 1350 .8 | S:BOOM! | flash
+Four of Hayes's men are shot :: field | soldier:sad:down soldier2:shock:cover hayes:shout:point | smoke .8 1300 .9 | B:GET DOWN!
+There's a sail. :: sky:day:sea | hayes:shock:point | ship .8 1230 .7 #f0e6d4 | S:A SAIL!!
+He's back! :: deck | pels:determined:point | ship .82 1240 .7 #f0e6d4 | T:PELSAERT'S BACK
+And it took him sixty-three days :: deck | pels:tired:hold:paper sailor:tired:point | | B:LEFT? NO, RIGHT?
+And Pelsaert had to walk in :: hall | pels:sad:shrug gov:shout:point | | B:YOU LOST WHAT?!
+And they gave him some divers :: deck | diver:happy:wave pels:worried:down | chest .5 1 | T:FOR THE SILVER
+No, the captain got arrested :: jail | skip:angry:fist | | S:CLANK! | night
+He thinks he's rescuing :: deck | pels:happy:wave | ship .82 1240 .7 #f0e6d4 | B:I BROUGHT BREAD!
+And if the killers get there :: sky:day:sea | thug:shout:point thug2:angry:fist | boat .5 1360 1.2 | B:ROW! ROW!
+Wiebbe Hayes and three men ran :: field | hayes:shout:point soldier:shout:fist | | S:GO GO GO! | run
+And the killers were rowing too :: sky:day:sea | | boat .2 1330 1 ; boat .8 1330 1 ; ship .5 1210 .6 #f0e6d4 | S:SPLASH SPLASH!
+And Pelsaert has just stepped ashore :: sky:day:sand:sea | hayes:shout:point pels:shock:hold:pot | ship .85 1210 .5 #f0e6d4 | B:GO BACK! NOW!
+And a few minutes later, the other :: deck | thug:grin:hold:sword thug2:grin:hold:sword | boat .5 1370 1.2 | T:THE KILLERS ARRIVE
+And the cannons are pointed right :: deck | pels:angry:point sailor:angry:fist | cannon .5 1340 1.2 | S:DROP THEM!
+And Jeronimus kept changing :: sky:day:sand:sea | jeron:gag:shrug pels:angry:down | | B:IT WASN'T ME! OKAY, IT WAS!
+On October 2nd, they hanged him :: sky:storm:sand:sea | hayes:determined:down pels:sad:down soldier:determined:down | | T:OCTOBER 2, 1629 | dark
+They got left on the mainland :: sky:day:sand:sea | thug2:shock:shrug sailor:sad:down | ship .85 1200 .35 #f0e6d4 | T:LEFT BEHIND
+And nobody ever saw them again :: sky:dusk:sand:sea | thug2:sad:down | | T:???
+And when she got there, she found :: town | lucretia:sad:down | letter .72 1330 1
+The captain was thrown :: jail | skip:sad:down | | | night dark
+And Wiebbe Hayes got promoted :: hall | hayes:laugh:cheer gov:smile:hold:paper | medal .5 1200 1.2 | S:PROMOTED!
+And then in 1963, a lobster :: sky:day:sea | diver:shock:point | boat .5 1330 1 ; wreck .85 1360 .4 | S:FOUND IT!
+And there was that stone gateway :: burst:blue | diver:shock:point | temple .6 1370 .9 | T:THE STONE GATE
+In 2017, they uncovered five :: sky:day:sand:sea | diver:sad:down | grave .3 1330 .6 ; grave .42 1330 .6 ; grave .54 1330 .6 ; grave .66 1330 .6 ; grave .78 1330 .6
+And he had every reason :: office | pels:smug:hold:quill | letter .78 1330 1 | T:HIS SIDE OF IT
+It's in a museum :: hall | diver:happy:point woman:happy:chin | temple .5 1330 .8 | T:FREMANTLE, AUSTRALIA
+One island had a leader :: sky:dusk:sand:sea | jeron2:smug:down | chest .75 1 | T:ISLAND ONE
+And the other island had a guy :: sky:day:grass:sea | hayes:happy:wave soldier:happy:down | fire .75 1370 .8 | T:ISLAND TWO
+You just washed up on that beach :: sky:day:sand:sea | jeron:grin:wave | tent .8 1330 .8 | B:WELCOME! TRUST ME!

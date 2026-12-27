@@ -1,0 +1,114 @@
+A search party is walking :: snow | atk:worried:point cherry:worried:down | sled .5 1330 .8 | | snow
+It's the top of a tent :: snow | atk:shock:point cherry:shock:cover | tent .75 1380 .5 | S:LOOK! | snow
+They've been dead for almost :: nsnow | atk:sad:down cherry:sad:down | tent .5 1330 1 | | snow dark
+And they were eleven miles away :: snow | atk:sad:down | polarflag .85 1230 .3 britain ; barrel .92 1240 .3 | T:SO CLOSE | snow
+And in the tent, they find a diary :: burst:night | | letter .3 1330 1.6 ; rock .62 1370 1.5 | T:A DIARY AND ROCKS
+They went to the same place :: snow | nor:laugh:cheer amund:happy:wave | sled .5 1330 .9 | S:WE'RE HOME!
+They had more food than :: snow | nor:laugh:hold:drumstick nor2:gag:down | cans .5 1 | B:I'M SO FULL
+And you're going to want to yell :: snow | scott:determined:point amund:determined:point | post .5 1330 1.3 | T:TWO PATHS
+It's the coldest place on Earth :: nsnow | nor2:gag:cover | iceblock .75 1330 1 | S:BRRRR! | snow
+And nobody had ever stood there :: snow | | | G:NOBODY | snow
+He's British, and he's handsome :: town | scottu:smug:wave king:happy:chin | | S:OOH! AHH!
+And he announces to the whole :: hall | scottu:smug:point | mics .5 1330 .8 | B:TO THE SOUTH POLE!
+Eight thousand people applied :: town | scottu:happy:hold:paper | crowd .5 1650 1 front | S:PICK ME! PICK ME!
+And he's already done something :: deck | amunds:determined:point | boat .75 1330 1.4 | T:ROALD AMUNDSEN
+He did it in a tiny fishing :: snow | amund:happy:wave nor:happy:wave | boat .5 1340 1.4 | S:TINY!
+And he got stuck in the ice :: nsnow | amund:tired:shrug | boat .72 1330 1.4 | T:STUCK. AGAIN. | snow
+And he asked them to teach him :: snow | amund:determined:hold:quill teacher:happy:point | hut .5 1330 .9 | B:TEACH ME EVERYTHING
+He'd raised all of his money :: office | amunds:grin:hold:cash king:happy:chin | bigmap .5 1330 .9 | B:NORTH POLE, PLEASE!
+And then, in 1909, two different :: office | amunds:shock:hold:newspaper | | S:TOO LATE!
+So he's got a ship, and a crew :: deck | amunds:worried:cover | ship .75 1260 .9 #c8d0d8 ; paper .5 1.2 | T:DEEP IN DEBT
+And he doesn't tell anyone :: office | amunds:smug:chin | bigmap .72 1330 1 | S:SHHH... | night
+The King thinks he's going north :: palace | king:happy:point amunds:smile:down | | B:NORTH, RIGHT?
+His own crew thinks they're :: deck | nor:happy:point nor2:happy:point johan:happy:down | | B:NORTH!
+They had a hundred dogs :: deck | nor2:gag:shrug | house .8 1330 .8 | S:WOOF! WOOF! WOOF!
+And he calls everyone up on deck :: deck | amund:determined:point nor:shock:down nor2:shock:down | bigmap .5 1330 1 | B:SURPRISE!
+And every man says yes :: deck | nor:laugh:cheer nor2:laugh:cheer johan:laugh:cheer | | S:YES! YES! YES!
+It was waiting for him in Australia :: beach | scottu:shock:hold:paper | | T:A TELEGRAM
+And now it's a race. :: burst:red | scott:determined:point amund:determined:point | | S:GO!!!
+They both land in January :: snow | | ship .2 1240 .7 #f0e6d4 ; ship .8 1240 .7 #c8d0d8 | T:BOTH TEAMS LAND
+And Amundsen's spot is already :: snow | amund:smug:chin nor:smug:chin | house .5 1330 .8 | S:60 MILES CLOSER
+He's got around a hundred :: snow | nor:laugh:cheer nor2:happy:point | sled .5 1330 1 | S:WOOF WOOF!
+Scott's plan has got motor sleds :: snow | scott:gag:shrug bowers:worried:down | car .2 1330 .7 ; sled .85 1330 .7 | T:A LITTLE OF EVERYTHING
+It's heavy, so it sinks :: snow | oates:gag:shrug | wheat .75 1330 .8 | B:HE'S STUCK AGAIN | snow
+And it eats hay. :: snow | oates:gag:hold:pail | wheat .75 1330 1.2 | T:HAY. IN ANTARCTICA.
+And the motor sleds cost way :: snow | scottu:shock:hold:cash | car .75 1350 1.1 | S:SO EXPENSIVE!
+When they were unloading :: sky:day:ice | scott:shock:cheer bowers:shock:cheer | car .5 1450 1 | S:CRACK! SPLOOSH!
+Amundsen's team wore loose fur :: snow | amund:happy:chin nor:happy:wave | | T:NICE AND WARM
+And when you pull a sled in wool :: snow | scott:tired:down bowers:gag:down | sled .5 1330 .9 | S:SWEAT! FREEZE! | snow
+Before the winter, both teams :: snow | nor2:determined:hold:shovel | barrel .7 1 ; polarflag .85 1330 .8 norway | T:BURIED SNACKS
+And then he thinks, what if :: snow | amund:worried:chin | | B:BUT WHAT IF... | snow
+So he puts out a line of flags :: snow | | polarflag .08 1300 .6 norway ; polarflag .25 1300 .6 norway ; polarflag .42 1300 .6 norway ; polarflag .59 1300 .6 norway ; polarflag .76 1300 .6 norway ; polarflag .93 1300 .6 norway | S:CAN'T MISS IT!
+It's supposed to go at eighty :: snow | scott:tired:point oates:angry:down | barrel .5 1 | B:FAR ENOUGH? | snow
+And he says, keep going. :: snow | oates:angry:point scott:sad:down | | B:30 MORE MILES! | snow
+So they drop it where they are :: snow | scott:determined:down | barrel .7 1 ; polarflag .85 1330 .9 britain | T:30 MILES SHORT | snow
+If he'd listened to Oates :: snow | oates:sad:down | tent .3 1330 .7 ; barrel .8 .9 | | snow dark
+The sun goes down in April :: nsnow | | hut .5 1330 1.1 | S:GOODNIGHT, SUN | snow
+They shave down the sleds :: home | nor:happy:hold:shovel amund:determined:point | sled .5 1330 1 | S:SCRAPE SCRAPE | night
+Three of Scott's men go for a walk :: nsnow | wilson:happy:wave bowers:happy:wave cherry:worried:wave | | B:BACK SOON! | snow
+To get penguin eggs. :: nsnow | cherry:gag:point | penguin .75 1330 1.2 | T:FOR SCIENCE | snow
+It got down to seventy-seven :: nsnow | cherry:shock:cover bowers:gag:down | iceblock .5 1330 .9 | S:-77! | snow
+Their tent blew away. :: nsnow | wilson:shock:cheer cherry:shock:cheer | tent .7 800 .7 | S:WHOOSH! | run snow
+One of them was shivering :: nsnow | cherry:gag:cover | | S:CHATTER CRACK! | snow
+And they did bring home three eggs :: snow | cherry:laugh:cheer wilson:happy:point | | S:THREE WHOLE EGGS!
+And the man at the desk acted :: office | cherry:shock:down king:tired:shrug | | B:PUT IT OVER THERE
+He wrote a book about it :: office | cherry:tired:hold:quill | lantern .78 1330 1 | T:WORST. TRIP. EVER. | night
+He was so scared of losing :: nsnow | amund:shout:point nor2:shock:down | sled .5 1330 .9 | B:GO NOW! | snow
+And they had to turn around :: nsnow | nor:gag:cover nor2:gag:cover | sled .5 1330 .9 | S:TOO COLD! | run snow
+He left his slowest men behind :: nsnow | nor2:sad:down johan:angry:point | | B:HEY! WAIT! | snow
+And the next morning, in front :: home | johan:shout:point amund:angry:down nor:shock:cover | | B:THAT'S NOT A LEADER
+He kicked him off :: home | amund:angry:point johan:sad:down | | B:YOU'RE OUT
+And they go flying. :: snow | amund:laugh:cheer nor:laugh:cheer | sled .5 1330 1 | S:WHEEEE! | run
+They rest. :: snow | nor:sleep:down nor2:sleep:down | tent .5 1330 1 | S:ZZZZ
+And they break down after fifty :: snow | bowers:shock:cover scott:angry:shrug | car .5 1350 1.1 ; smoke .55 1200 .8 | S:POOF!
+Scott had left him at home :: home | evans:sad:shrug | | T:THE ONLY REPAIR GUY
+And by the time they got to :: sky:day:snow:mountains | scott:tired:down oates:tired:down evans:tired:down | sled .5 1330 .9 | S:HEAVE! | run
+He always knew that he wouldn't :: snow | amund:sad:hold:quill | paper .78 1.4
+And nobody wanted to talk :: nsnow | nor:sad:down nor2:sad:down | fire .5 1370 .6 | | dark
+They're there. :: snow | nor2:shout:cheer nor:shout:cheer | | S:STOP!!!
+And five men all put their hands :: snow | amund:happy:point nor:happy:point nor2:happy:point | polarflag .5 1330 1.3 norway | T:ALL TOGETHER
+And he writes that nobody :: snow | amund:gag:shrug | polarflag .78 1330 1 norway | B:WRONG POLE!
+And they leave a little tent :: snow | | tent .5 1330 1.3 ; polarflag .7 1330 1 norway | T:A LITTLE TENT
+And a letter for the King :: snow | amund:smug:hold:letter | tent .75 1330 .9 | B:MAIL THIS FOR ME?
+If they'd died on the way :: burst:blue | | letter .5 1330 2 | T:THE PROOF
+And everything had been packed :: snow | bowers:worried:chin | tent .5 1330 .8 ; barrel .78 .9 | T:PACKED FOR FOUR
+And at the last minute, he picks five :: snow | scott:determined:point evans:happy:down bowers:gag:shrug oates:tired:down | | B:ACTUALLY... FIVE
+So he had to walk. :: snow | bowers:tired:down | | S:CRUNCH CRUNCH | run
+It's a little black dot :: snow | bowers:worried:point wilson:worried:down | polarflag .88 1220 .2 norway | B:WHAT'S THAT?
+And it's a flag. :: snow | scott:shock:cover | polarflag .7 1330 1.2 norway | T:TOO LATE
+They found the tent. :: snow | scott:sad:hold:letter bowers:sad:down | tent .5 1330 .9 | T:34 DAYS LATE
+You've never seen five people :: snow | scott:tired:down oates:tired:down evans:tired:down wilson:tired:down | | S:CLICK. | 
+And he took the letter with him :: snow | scott:sad:hold:letter | | | run snow
+And they're starving :: snow | evans:sad:down bowers:gag:down | pail .5 1380 .9 | T:HALF THE FOOD THEY NEEDED | snow
+Hauling a sled like that burns :: snow | scott:tired:down wilson:tired:down | sled .5 1330 1 | S:HUFF! PUFF! | run snow
+They had leaves in them :: burst:gold | wilson:shock:point | rock .65 1400 1.6 | T:LEAVES! IN ROCK!
+That it used to be covered :: jungle | wilson:laugh:cheer | penguin .75 1330 1.1 | T:ANTARCTICA, LONG AGO
+For a few hours, they weren't :: snow | wilson:laugh:hold:gold scott:smile:chin | rock .5 1370 .9 | T:A GOOD DAY
+He was the biggest one :: snow | evans:sad:hold:pot scott:sad:down | | T:EDGAR EVANS | snow
+And he died that night. :: nsnow | scott:sad:down wilson:sad:down | grave .5 1330 .8 | | snow
+And the fuel's gone. :: snow | bowers:shock:hold:pail | barrel .7 1 | S:EMPTY!! | snow
+And you can't melt snow. :: nsnow | wilson:gag:down oates:gag:down | tent .5 1330 .8 | T:NO FIRE. NO WATER. | snow
+So he had all of his cans soldered :: home | amund:determined:hold:pot | cans .65 1.4 | S:SEALED SHUT!
+Oates has frostbite :: nsnow | oates:tired:cover | tent .75 1330 .9 | | snow
+And they won't leave him. :: nsnow | scott:determined:down oates:sad:down wilson:determined:down | | B:WE'RE NOT LEAVING YOU | snow
+And one morning, in the middle :: snow | oates:determined:down | tent .3 1330 1 | | snow dark
+And he walked out :: sky:storm:snow | | tent .3 1330 1 | T:MARCH 1912 | snow dark
+Scott wrote about how brave :: nsnow | scott:sad:hold:quill | lantern .78 1330 1 | | snow
+It's Cherry-Garrard, from the penguin :: snow | cherry:worried:wave | barrel .75 1 | T:CHERRY! | snow
+And he waited there for about :: snow | cherry:worried:chin atk:tired:down | clock .5 1330 .7 | T:WAITING... | snow
+So on March 10th, he turned :: snow | cherry:sad:down | sled .72 1330 .9 | B:NOBODY'S COMING | snow
+And he thought about it every day :: home | cherry:sad:down | lantern .78 1330 1 | | night dark
+They had food for two days :: nsnow | scott:tired:down wilson:sad:down bowers:sad:down | | | snow dark
+Scott wrote to his wife. :: nsnow | scott:sad:hold:quill | lantern .75 1330 1.1 | T:HIS LAST LETTERS | snow dark
+All five men were fine. :: snow | amund:happy:wave nor:laugh:cheer nor2:laugh:cheer | hut .5 1330 .9 | S:BREAKFAST TIME!
+And on March 7th, he sailed :: deck | amunds:happy:cheer | ship .78 1250 .9 #c8d0d8 | B:WE WON!
+They said it was sneaky :: hall | king:angry:point amunds:shock:shrug | | B:DOGS? HOW RUDE!
+There were statues everywhere :: town | | statue .3 1330 1.1 ; statue .7 1330 1.1 | T:SCOTT, THE HERO
+And the man who'd actually won :: town | amunds:sad:down | statue .75 1330 1.2 | S:...
+In 1928, another explorer crashed :: snow | king:shock:cover | smoke .7 1300 1.1 | S:CRASH!
+And he got on a plane :: sky:storm:sea | amunds:determined:point | airliner .7 760 .6 army | T:HE WENT ANYWAY
+And his plane never came back :: sky:dusk:sea | | airliner .7 700 .3 army | | dark
+The weather that March :: snow | cherry:tired:shrug | tent .75 1330 .8 | S:EXTRA COLD | snow
+And defeat is for the one :: snow | amund:determined:point scott:sad:down | | | snow
+People live there all year :: snow | nor:happy:wave | house .3 1300 .9 ; house .7 1300 .9 ; polarflag .5 1330 1 norway | T:THE SOUTH POLE NOW
+Which team would you have joined :: snow | scott:happy:wave amund:happy:wave | sled .5 1330 .9 | T:TEAM SCOTT OR TEAM AMUNDSEN?

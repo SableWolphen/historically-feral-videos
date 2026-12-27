@@ -51,7 +51,7 @@ def parse(fn):
     return meta, cast, sc, lines
 DEF = dict(paper=(.5, 1330, 2.2), crowd=(.5, 1500, 1.), capitol=(.5, 1420, 1.15), hospitalbed=(.5, 1500, 1.1), barback=(.5, 1290, 1.), labwall=(.5, 1290, 1.), blast=(.5, 1250, 1.2), smoke=(.5, 1330, 1.1), protest=(.5, 1060, 1.2), ship=(.5, 1330, 1.), xmastree=(.82, 1330, 1.))
 def prop(z):
-    z = z.split(); n = z[0]; fr = 'front' in z; r = [q for q in z[1:] if q not in ('front', '-')]; num = []
+    z = z.split(); n = dict(boat='lifeboat', tower='watertower', statue='hero').get(z[0], z[0]); fr = 'front' in z; r = [q for q in z[1:] if q not in ('front', '-')]; num = []
     while r and re.fullmatch(r'-?\d*\.?\d+', r[0]) and len(num) < 3 and not (len(num) == 1 and float(r[0]) > 1700): num.append(float(r.pop(0)))
     x, y, k = DEF.get(n, (.5, 1330, .95))
     if num: x = num[0]
@@ -201,7 +201,7 @@ def build(name, out, sheet, a0=0, a1=1e9):
         elif k == 'quote':
             S.sunburst(c, *pal, rot=t * .1); c.set_source_surface(RR.overlay('day'), 0, 0); c.paint(); q = S_['q'] + ['']; z = 104 if len(q[0]) < 110 else 84 if len(q[0]) < 190 else 70; ls = S.wrap(c, '“' + q[0] + '”', z, 1480); h = len(ls) * z * 1.16 + 260; paper(c, tr, 0, 860 - h / 2, 1640, h, '#ffffff')
             for n, w in enumerate(ls): S.text(c, w, 0, -h / 2 + 60 + z * .9 + n * z * 1.16, z, '#2a1c18', font='Bangers', stroke=0, shadow=False)
-            S.text(c, '— ' + q[1], 0, h / 2 - 60, 74, '#c8232c', font='Bangers', stroke=0, shadow=False); c.restore(); cap = False; pop_him(c, l, i, t, f)
+            S.text(c, '— ' + q[1], 0, h / 2 - 60, min(74, 74 * 1500 / max(1, S.text_width(c, '— ' + q[1], 74, 'Bangers'))), '#c8232c', font='Bangers', stroke=0, shadow=False); c.restore(); cap = False; pop_him(c, l, i, t, f)
         else:
             RUN[0] = S_['run']; row = S_['row']; bc = row.get('bubble_char')
             for v in cast.values(): v[1].pop('talk', None)
