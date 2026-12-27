@@ -184,7 +184,7 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 |---|---|---|---|---|
 | 02 | 129 Men Sailed Into the Arctic. None Came Back. | set Dec 27 4PM | yes | https://youtu.be/w-ye6CEx3Tw |
 | 20 | When the Government Poisoned Alcohol on Purpose | set Jan 3 10AM | yes | https://youtu.be/5KIKKpnSbb4 |
-| 04 | The Shipwreck Where Surviving Was the Worst Part | plan Jan 10 10AM | yes |  |
+| 04 | The Shipwreck Where Surviving Was the Worst Part | set Jan 10 10AM | yes | https://youtu.be/eQb4UGRZg14 |
 | 16 | Edison's Dirty War Over Electricity | plan Jan 17 10AM | not yet |  |
 | 13 | The Real Ponzi Behind the Ponzi Scheme | plan Jan 24 10AM | not yet |  |
 | 18 | The Vikings Who Vanished From Greenland | plan Jan 31 10AM | not yet |  |

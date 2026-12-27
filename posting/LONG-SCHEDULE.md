@@ -12,7 +12,7 @@ Before each one goes up: check trending searches (see `CHECK-TRENDS-FIRST.md`), 
 |---|---|---|---|---|
 | Sun Dec 27, 2026 (4 PM) | 02 | 129 Men Sailed Into the Arctic. None Came Back. |  | **scheduled on YouTube** https://youtu.be/w-ye6CEx3Tw |
 | Sun Jan 3, 2027 | 20 | When the Government Poisoned Alcohol on Purpose | New Year: about drinking and Prohibition | **scheduled on YouTube** https://youtu.be/5KIKKpnSbb4 |
-| Sun Jan 10, 2027 | 04 | The Shipwreck Where Surviving Was the Worst Part |  | plan |
+| Sun Jan 10, 2027 | 04 | The Shipwreck Where Surviving Was the Worst Part |  | **scheduled on YouTube** https://youtu.be/eQb4UGRZg14 |
 | Sun Jan 17, 2027 | 16 | Edison's Dirty War Over Electricity |  | plan |
 | Sun Jan 24, 2027 | 13 | The Real Ponzi Behind the Ponzi Scheme |  | plan |
 | Sun Jan 31, 2027 | 18 | The Vikings Who Vanished From Greenland |  | plan |
