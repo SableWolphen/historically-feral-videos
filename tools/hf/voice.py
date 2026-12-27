@@ -65,6 +65,8 @@ def sentences(text):
     return [p for p in parts if p.strip()]
 
 def synth(text, speed=None):
+    if re.fullmatch(r'n\d', VOICE):   # the more natural voices
+        import natural; a, sr = natural.synth(text, VOICE, speed or 1.0); n = int(len(a) * SR / sr); return trim(np.interp(np.arange(n) * sr / SR, np.arange(len(a)), a).astype(np.float32) if sr != SR else a)
     k = kokoro()
     a, sr = k.create(spoken(text), voice=VOICE, speed=speed or SPEED, lang='en-us')
     return trim(np.asarray(a, dtype=np.float32))

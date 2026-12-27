@@ -1,0 +1,83 @@
+TITLE: The Year the Government Poisoned the Alcohol
+MUSIC: sneaky
+CAST: norris bear outfit=suit oc=#2a2a34 acc=beard
+CAST: gettler raccoon outfit=smock oc=#e8eef0 glasses=yes
+CAST: nurse sheep outfit=dress oc=#e8eef4 lashes=yes hat=bonnet hc=#ffffff
+CAST: doc owl outfit=smock oc=#f0f4f8 glasses=yes
+CAST: drunk fox outfit=suit oc=#5a4a5a hat=boater hc=#e8dcc0
+CAST: drunk2 basset outfit=tunic oc=#6a5a4a hat=cap hc=#4a4a3a
+CAST: flapper cat outfit=dress oc=#c89a3a lashes=yes hat=bandana hc=#e8c86a
+CAST: rich greyhound outfit=suit oc=#1c1c24 hat=tophat hc=#1c1c24
+CAST: wheeler weasel outfit=suit oc=#3a4a5a glasses=yes
+CAST: lady goat outfit=dress oc=#3a3a4a lashes=yes hat=bonnet hc=#2a2a34
+CAST: boot boar outfit=suit oc=#5a2a3a hat=fieldhat hc=#3a2a34
+CAST: chem weasel outfit=smock oc=#c8c8b8 acc=mustache
+CAST: agent bulldog outfit=uniform oc=#22365c hat=police hc=#22365c
+CAST: boss walrus outfit=suit oc=#4a4a54 acc=mustache
+CAST: sen1 lion outfit=suit oc=#3a2a4a
+CAST: laguardia terrier outfit=suit oc=#5a5a4a
+CAST: worker otter outfit=tunic oc=#5a6a7a hat=cap hc=#3a3a44
+CAST: wife deer outfit=dress oc=#6a5a7a lashes=yes
+SAY: Norris=Nor-iss
+SAY: Gettler=Get-ler
+SAY: methanol=meth-uh-nall
+SAY: Bellevue=Bell-view
+SAY: Laguardia=Luh-gwar-dee-uh
+SAY: La Guardia=Luh Gwar-dee-uh
+CAST: santa goat outfit=coat oc=#c8303a hat=santa acc=beard
+
+{ncity | drunk:shock:cheer | | S:HELP!! | run snow shots=wc}
+H: It's Christmas Eve, 1926. And a man is running down the street, in New York City.
+{ncity | santa:angry:fist | bat .66 1180 1.1 - front | B:GET BACK HERE! | run snow shots=ww}
+H: He says that Santa Claus is chasing him. With a baseball bat.
+M(laugh): What?!
+{hospital | drunk:shock:cover nurse:happy:chin | xmastree .5 1330 .8 | B:SANTA'S AFTER ME! | night}
+H: He runs into the hospital. And the nurses think it's kind of funny. It's the holidays. He's had too much to drink.
+{hospital | nurse:worried:cover doc:sad:down | hospitalbed .5 1500 1.1 - front | | night shots=wc}
+H(hush): But before they can even find out what's wrong with him, he dies.
+{hospital | drunk2:shock:point | | B:GIANT SPIDERS! | night shots=w}
+H: And then another man comes in. And he's seeing things, too.
+{hospital | flapper:worried:cover doc:worried:point | | B:I CAN'T SEE! | night shots=wc}
+H: And then a woman comes in. And she's gone blind.
+{hospital | | crowd .5 1500 1.0 sick | S:60 PEOPLE! | night shots=p}
+H: And by the end of the night, there's more than sixty of them.
+{grave | doc:sad:down | grave .2 1370 .9 ; grave .8 1370 .9 ; grave .93 1350 .7 | | shots=w}
+H(hush): In two days, twenty-three people are dead.
+{lab | doc:determined:point gettler:worried:chin | bottle .5 1400 1.1 XXX | T:THE LAB}
+M(worried): So somebody made bad alcohol?
+H: That's what the doctors think, too. So they test it.
+{burst:green | | bottle .5 1480 1.9 XXX | S:POISON! | flash}
+H: And it's full of poison. And somebody put it in there on purpose.
+M(shock): Who?!
+{sky:night:grass:moon | | capitol .5 1420 1.15 | | shots=p}
+H(beat): The United States government.
+{two}
+M(smug): No way. That's one of those fake internet stories.
+H(smug point): Half of it is! But the other half's true. And you're gonna get the whole thing.
+{title | THE GOVERNMENT / POISONED IT}
+{saloon | drunk:laugh:cheer boot:laugh:cheer worker:grin:cheer | barrel .5 1330 .9 | T:THE 1800s}
+H: So let's back up. In the 1800s, America drinks a lot. It's about three times as much as people drink now.
+{city | worker:happy:hold:cash | | T:FRIDAY | shots=w}
+H: A man gets paid on a Friday.
+{saloon | worker:laugh:cheer boot:smug:chin | bottle .5 1400 1.0 | T:FRIDAY NIGHT | shots=w}
+H: He goes to the bar.
+{dusk | worker:sad:shrug | | T:SUNDAY | shots=w}
+H: And by Sunday, it's all gone.
+{home | wife:sad:down | | | night shots=wc}
+H: And his wife can't do anything about it. She can't vote. And she can't just leave.
+M(sad): Okay, so I'd be mad too.
+{city | lady:shout:fist wife:determined:fist | protest .5 1060 1.2 CLOSE/THE_BARS | S:NO MORE!}
+H: Oh, they're really mad. So women start praying, and singing, right in front of the bars.
+{office | wheeler:smug:point | letter .82 1330 .9 | T:WAYNE WHEELER}
+H: And they've got a guy, named Wayne Wheeler. He's a lawyer. And he looks like a nice little accountant.
+{hall | sen1:sad:cover wheeler:smug:chin | | B:OKAY! YOU WIN! | shots=wx}
+H: And he can make senators cry.
+{sky:day:grass | | capitol .5 1420 1.15 | T:JANUARY 1920}
+H: And he wins. In January of 1920, alcohol is against the law.
+{ncity | agent:determined:point boot:shock:cheer | barrel .5 1350 1.0 | B:STOP RIGHT THERE! | shots=wcx}
+H: You can't make it. You can't move it. And you can't sell it. In the whole country.
+{club | flapper:laugh:cheer rich:laugh:cheer drunk:laugh:cheer | notes .3 760 1.0 ; notes .72 760 1.0 | S:PARTY!}
+M(smug): And everybody just stopped drinking?
+H: No! New York gets about thirty thousand secret bars. That's twice as many as before.
+{ncity | boot:grin:point | barrel .72 1370 1.0 ; barrel .86 1370 1.0 ; barrel .79 1160 1.0 | B:WHO'S THIRSTY? | shots=wcw}
+H: But somebody's got to fill all of them up. And that's where this story goes really, really wrong.

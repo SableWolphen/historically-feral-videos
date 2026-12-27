@@ -193,3 +193,40 @@ def school(c, t, o):   # a little prairie school made of dirt bricks; o='off' wh
 @pr
 def weeds(c, t, o):
     for i, x in enumerate((-190, -70, 60, 190)): h = (330, 420, 360, 300)[i]; q = 12 * math.sin(t * 2 + i); curve(c, (x, 0), (x, -h * .4), (x + q, -h * .7), (x + q, -h), lw=16); [flat(c, ellipse_path(x + q + dx, -h + dy, 34, 34), '#ffd23e', lw=7) for dx, dy in ((-44, 10), (44, 10), (0, -34), (0, 30))]; [flat(c, ellipse_path(x + dx, -h * .4, 40, 16), '#5a8a3a', lw=6) for dx in (-36, 36)]
+@pr
+def bat(c, t, o): c.rotate(-.5 + .5 * math.sin(t * 9)); cel(c, P(('M', -16, 40), ('L', -20, -190), ('C', -52, -300, -56, -430, 0, -450), ('C', 56, -430, 52, -300, 20, -190), ('L', 16, 40), ('Z',)), '#d8a45c', light=(12, -6), lw=OUT); cel(c, ellipse_path(0, 44, 30, 18), '#b8843c', lw=8); [line(c, [(-18, y), (18, y - 12)], lw=6, c='#7a4a2a') for y in (20, -10, -40, -70)]
+@pr
+def capitol(c, t, o):
+    box(c, -760, -300, 1520, 300, '#f0ece4', OUT); [box(c, x, -262, 40, 230, '#ffffff', 7) for x in range(-700, 700, 104)]; box(c, -800, -340, 1600, 46, '#d8d0c4', 9); cel(c, poly_path([(-250, -336), (0, -450), (250, -336)]), '#ffffff', lw=OUT); box(c, -190, -580, 380, 150, '#f0ece4', OUT); [box(c, x, -560, 26, 116, '#ffffff', 6) for x in range(-160, 170, 54)]
+    cel(c, P(('M', -180, -580), ('C', -180, -800, -60, -860, 0, -870), ('C', 60, -860, 180, -800, 180, -580), ('Z',)), '#f8f6f0', light=(16, -8), lw=OUT); [curve(c, (x, -580), (x * .95, -740), (x * .5, -830), (0, -866), lw=6) for x in (-90, 0, 90)]; box(c, -34, -940, 68, 76, '#f0ece4', 9); line(c, [(0, -940), (0, -1010)], lw=12); [cel(c, poly_path([(-820 - q * 30, -30 + q * 30), (820 + q * 30, -30 + q * 30), (820 + q * 30, q * 30), (-820 - q * 30, q * 30)]), '#c8c0b4', lw=7) for q in (0, 1)]
+@pr
+def hospitalbed(c, t, o):   # opt: blanket colour
+    [line(c, [(x, -330 if x < 0 else -210), (x, 0)], lw=26, c='#8a98a8') for x in (-430, 430)]; box(c, -430, -190, 860, 70, '#dfe8ee', OUT); cel(c, ellipse_path(-300, -222, 130, 52), '#ffffff', lw=OUT); y = 6 * math.sin(t * 2)
+    cel(c, P(('M', -190, -180), ('C', -150, -330 + y, 60, -300 + y, 180, -262), ('C', 300, -290, 380, -260, 420, -180), ('L', 420, -120), ('L', -190, -120), ('Z',)), '#' + (o or '7aa8c8'), light=(0, -14), lw=OUT)
+@pr
+def protest(c, t, o):   # a sign on a stick; opt: words with _ for spaces
+    c.rotate(.05 * math.sin(t * 5)); box(c, -14, -330, 28, 330, '#b8843c', 9); box(c, -230, -620, 460, 300, '#fff6dc', OUT); w = (o or 'NO').replace('_', ' ').split('/'); [S.text(c, z, 0, -470 + (i - (len(w) - 1) / 2) * 110 + 34, 104, '#c8232c', font='Bangers', stroke=0, shadow=False) for i, z in enumerate(w)]
+def _shelf(c, wood, dark, cols, lab):
+    r = random.Random(4)
+    for y in (-760, -520): box(c, -900, y, 1800, 26, wood, 9); x = -870
+    for y in (-760, -520):
+        x = -860
+        while x < 840:
+            w = r.uniform(34, 52); h = r.uniform(120, 176); k = r.choice(cols)
+            if lab: cel(c, P(('M', x, y), ('L', x + w * .32, y - h * .55), ('L', x + w * .32, y - h), ('L', x + w * .9, y - h), ('L', x + w * .9, y - h * .55), ('L', x + w * 1.22, y), ('Z',)), '#e4f2f4', lw=7); flat(c, poly_path([(x + 8, y - 6), (x + w * .28, y - h * .4), (x + w * .94, y - h * .4), (x + w * 1.12, y - 6)]), k, lw=0, ink=False)
+            else: cel(c, P(('M', x, y), ('L', x, y - h * .6), ('Q', x + w * .3, y - h * .7, x + w * .34, y - h), ('L', x + w * .66, y - h), ('Q', x + w * .7, y - h * .7, x + w, y - h * .6), ('L', x + w, y), ('Z',)), k, light=(5, 0), lw=7); box(c, x + 4, y - h * .42, w - 8, h * .22, '#fff3d6', 4)
+            x += w + r.uniform(26, 46)
+@pr
+def barback(c, t, o): box(c, -960, -1010, 1920, 600, '#6a3c22', OUT); _shelf(c, '#8a5430', 0, ('#4a8a4a', '#c87a2a', '#8a3a2a', '#d8b04a', '#3a6a5a'), 0); box(c, -1100, -330, 2200, 330, '#7a4628', OUT); box(c, -1140, -380, 2280, 60, '#a8683c', OUT); [box(c, x, -270, 220, 210, '#8a5230', 7) for x in range(-1050, 1000, 290)]
+@pr
+def labwall(c, t, o): _shelf(c, '#b8c8c8', 0, ('#6ac87a', '#5aa8d8', '#d86a8a', '#e8c04a', '#a87ad8'), 1); box(c, -1100, -300, 2200, 300, '#c8d4d4', OUT); box(c, -1140, -350, 2280, 56, '#8aa0a4', OUT)
+@pr
+def crowd(c, t, o):   # rows of heads; opt sick = worried faces
+    r = random.Random(8); C = ('#c8784a', '#8a6a5a', '#e8d4b8', '#6a6a78', '#d89a5a', '#a88a6a', '#4a3e44')
+    for j in range(4):
+        for i in range(13):
+            x = -1080 + i * 180 + (90 if j % 2 else 0); y = -520 + j * 170 + 8 * math.sin(t * 5 + i * 1.7 + j); k = r.choice(C); u = r.random(); cel(c, P(('M', x - 86, y + 210), ('C', x - 80, y + 90, x + 80, y + 90, x + 86, y + 210), ('Z',)), r.choice(('#5a7a9a', '#a84a5a', '#6a8a5a', '#8a6a9a', '#c89a4a')), lw=8)
+            for q in (-1, 1): (cel(c, poly_path([(x + q * 62, y), (x + q * 66, y - 104), (x + q * 14, y - 56)]), k, lw=8) if u < .6 else cel(c, ellipse_path(x + q * 52, y - 50, 27, 27), k, lw=8))
+            cel(c, ellipse_path(x, y, 72, 66), k, light=(8, -6), lw=8); flat(c, ellipse_path(x, y + 24, 32, 23), '#f4e6d2', lw=5); flat(c, ellipse_path(x, y + 12, 10, 7), '#2a2028', lw=0, ink=False)
+            for q in (-1, 1): flat(c, ellipse_path(x + q * 27, y - 12, 14, 16), '#ffffff', lw=5); flat(c, ellipse_path(x + q * 27 + 3 * math.sin(t + i), y - 10, 6, 7), '#2a2028', lw=0, ink=False)
+            (curve(c, (x - 12, y + 41), (x - 5, y + 30), (x + 5, y + 30), (x + 12, y + 41), lw=5) if o == 'sick' else flat(c, ellipse_path(x, y + 36, 11, 8), '#8a2a3a', lw=4))
