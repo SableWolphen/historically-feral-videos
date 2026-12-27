@@ -1,6 +1,6 @@
 """Check finished long videos, copy them into comic/long, list them in the README, and push. Never posts anything."""
 import os, re, glob, json, shutil, subprocess as sp
-S = '/tmp/claude-0/s/372052600955/scratchpad/show/'; H = '/home/claude/hf/'; R = H + 'comic/long/'; new = []
+S = '/tmp/claude-0/s/372052600955/scratchpad/tale/'; H = '/home/claude/hf/'; R = H + 'comic/long/'; new = []
 sh = lambda c: sp.run(c, shell=True, capture_output=True, text=True, cwd=H)
 for f in sorted(glob.glob(S + '[0-9]*.mp4')):
     n = os.path.basename(f)[:-4]

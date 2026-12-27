@@ -194,7 +194,7 @@ def school(c, t, o):   # a little prairie school made of dirt bricks; o='off' wh
 def weeds(c, t, o):
     for i, x in enumerate((-190, -70, 60, 190)): h = (330, 420, 360, 300)[i]; q = 12 * math.sin(t * 2 + i); curve(c, (x, 0), (x, -h * .4), (x + q, -h * .7), (x + q, -h), lw=16); [flat(c, ellipse_path(x + q + dx, -h + dy, 34, 34), '#ffd23e', lw=7) for dx, dy in ((-44, 10), (44, 10), (0, -34), (0, 30))]; [flat(c, ellipse_path(x + dx, -h * .4, 40, 16), '#5a8a3a', lw=6) for dx in (-36, 36)]
 @pr
-def bat(c, t, o): c.rotate(-.5 + .5 * math.sin(t * 9)); cel(c, P(('M', -16, 40), ('L', -20, -190), ('C', -52, -300, -56, -430, 0, -450), ('C', 56, -430, 52, -300, 20, -190), ('L', 16, 40), ('Z',)), '#d8a45c', light=(12, -6), lw=OUT); cel(c, ellipse_path(0, 44, 30, 18), '#b8843c', lw=8); [line(c, [(-18, y), (18, y - 12)], lw=6, c='#7a4a2a') for y in (20, -10, -40, -70)]
+def bat(c, t, o): c.rotate(.25 + .35 * math.sin(t * 9)); cel(c, P(('M', -16, 40), ('L', -20, -190), ('C', -52, -300, -56, -430, 0, -450), ('C', 56, -430, 52, -300, 20, -190), ('L', 16, 40), ('Z',)), '#d8a45c', light=(12, -6), lw=OUT); cel(c, ellipse_path(0, 44, 30, 18), '#b8843c', lw=8); [line(c, [(-18, y), (18, y - 12)], lw=6, c='#7a4a2a') for y in (20, -10, -40, -70)]
 @pr
 def capitol(c, t, o):
     box(c, -760, -300, 1520, 300, '#f0ece4', OUT); [box(c, x, -262, 40, 230, '#ffffff', 7) for x in range(-700, 700, 104)]; box(c, -800, -340, 1600, 46, '#d8d0c4', 9); cel(c, poly_path([(-250, -336), (0, -450), (250, -336)]), '#ffffff', lw=OUT); box(c, -190, -580, 380, 150, '#f0ece4', OUT); [box(c, x, -560, 26, 116, '#ffffff', 6) for x in range(-160, 170, 54)]

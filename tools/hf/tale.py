@@ -8,7 +8,7 @@ import show as SH, doc as X, long as LG, props_long
 from doc import S, V, K, M, RR, W, H
 from PIL import Image
 FPS = 24; POP = {}
-BG = dict(hospital='room:cfe0dc:floor:window', lab='room:a8c0b8:floor', saloon='room:8a5432:floor', home='room:c8a078:floor:window', office='room:b0906a:floor:shelf', hall='room:c8b898:floor:columns', club='room:7a2a3a:floor:curtain', jail='room:8a8e98:stone:bars', city='sky:day:street:modern', ncity='sky:night:street:modern:moon', dusk='sky:dusk:street:modern', field='sky:day:grass:hills', grave='sky:storm:grass:hills', study='room:5a3f78:floor:shelf')
+BG = dict(hospital='room:cfe0dc:floor:window', lab='room:a8c0b8:floor', saloon='room:8a5432:floor', home='room:c8a078:floor:window', office='room:b0906a:floor:shelf', hall='room:c8b898:floor:columns', club='room:7a2a3a:floor:curtain', jail='room:8a8e98:floor:stone,bars', city='sky:day:street:modern', ncity='sky:night:street:modern:moon', dusk='sky:dusk:street:modern', field='sky:day:grass:hills', grave='sky:storm:grass:hills', study='room:5a3f78:floor:shelf', factory='room:9a8a78:floor:stone', court='room:a87a4a:floor:columns', church='room:b8a890:floor:stone,columns', palace='room:c89a5a:floor:columns,curtain', cave='room:5a5048:floor:stone', cabin='room:8a5a34:floor:cabin', deck='sky:day:sea', ndeck='sky:night:sea:moon', storm='sky:storm:sea', snow='sky:snow:snow', nsnow='sky:night:snow:mountains', desert='sky:day:sand:mountains', forest='sky:day:grass:pines', nforest='sky:night:grass:pines:moon', jungle='sky:day:jungle', town='sky:day:street:euro', ntown='sky:night:street:euro:moon', beach='sky:day:sand:palms', nfield='sky:night:grass:hills:moon', stormfield='sky:storm:grass:hills')
 RUN = [0.]; _dc = RR.draw_chars
 def draw_chars(ctx, cast, chars, shot, t, tshot, enter, low, painted=None): return _dc(ctx, cast, chars, shot, t + (t * 1.2 if RUN[0] else 0), tshot, enter, low - (abs(math.sin(t * 9)) * 70 if RUN[0] else 0), painted)
 RR.draw_chars = draw_chars
@@ -49,6 +49,96 @@ def parse(fn):
             lines.append(dict(who='her' if m[1] == 'H' else 'him', say=m[3], ex=next((q for q in tg if q in SH.EX), 'neutral'), pose=next((q for q in tg if q in SH.PO), 'down'), hush='hush' in tg, beat='beat' in tg, sc=len(sc) - 1))
     for a, b in zip(lines, lines[1:] + [None]): a['pause'] = .16 + (.55 if b and b.get('beat') else 0) + (.25 if a.get('hush') else 0)
     return meta, cast, sc, lines
+DEF = dict(paper=(.5, 1330, 2.2), crowd=(.5, 1500, 1.), capitol=(.5, 1420, 1.15), hospitalbed=(.5, 1500, 1.1), barback=(.5, 1290, 1.), labwall=(.5, 1290, 1.), blast=(.5, 1250, 1.2), smoke=(.5, 1330, 1.1), protest=(.5, 1060, 1.2), ship=(.5, 1330, 1.), xmastree=(.82, 1330, 1.))
+def prop(z):
+    z = z.split(); n = z[0]; fr = 'front' in z; r = [q for q in z[1:] if q not in ('front', '-')]; num = []
+    while r and re.fullmatch(r'-?\d*\.?\d+', r[0]) and len(num) < 3 and not (len(num) == 1 and float(r[0]) > 1700): num.append(float(r.pop(0)))
+    x, y, k = DEF.get(n, (.5, 1330, .95))
+    if num: x = num[0]
+    if len(num) == 3: y, k = num[1:]
+    elif len(num) == 2: (y, k) = (num[1], k) if num[1] > 20 else (y, num[1] * (2 if n == 'paper' else 1))
+    if n == 'paper' and len(num) == 3: k *= 1.5
+    return (n, x * W - LG.DX, y, k, r[0] if r else None, fr)
+def scene(bg, ch, pr, tx, fl, prev=None):
+    """one full-screen picture"""
+    if bg == '=': bg = prev['bg0']; fl = fl + (' night' if prev['row'].get('mood') == 'night' and 'day' not in fl.split() else '')
+    f = fl.split(); extra = []
+    if ' +' in bg: bg, *q = bg.split(' +'); f += [z.strip() for z in q]
+    row = dict(bg=BG.get(bg, bg.replace(':dawn:', ':gold:')), props=[]); s = dict(kind='scene', row=row, bg0=bg, run='run' in f, shots=next((z[6:] for z in f if z.startswith('shots=')), None))
+    if re.fullmatch(r'sky:\w+:(snow|ice)', row['bg']): row['bg'] += ':mountains'
+    if ch: row['chars'] = ch
+    if bg in ('lab', 'saloon'): row['props'].append(prop(dict(lab='labwall', saloon='barback')[bg]))
+    row['props'] += [prop(z) for z in pr if z.strip()]
+    if 'night' in f: row['mood'] = 'night'
+    row['fx'] = [z for z in f if z in ('dark', 'red', 'flash', 'snow', 'rain', 'stink', 'sparkles')]; rd = dict(tag='', sfx='', big='', bubble='')
+    for z in tx.split('//'):
+        z = z.strip()
+        if z: rd[dict(T='tag', S='sfx', G='big', B='bubble')[z[0]]] = z[2:].strip()
+    s['rd'] = rd
+    if rd['bubble']: assert ch, tx; row['bubble_char'] = ch[0].split(':')[0]
+    return s
+norm = lambda x: re.sub(r'[^a-z0-9 ]', '', x.lower()).split()
+def pic(a, cap=1):
+    q = [z.strip() for z in a.split('|')] + ['', '', '']; ch = []
+    for z in q[1].split(';'):
+        z = z.split()
+        if z and not any(w.split(':')[0] == z[0] for w in ch): ch.append(':'.join([z[0], z[1] if len(z) > 1 else 'neutral', z[2] if len(z) > 2 else 'down'] + (['hold', z[3]] if 0 else [])))
+    return scene(q[0], ch, q[2].split(';'), 'T:' + q[3] if q[3] and cap and len(q[3]) < 34 else '', '')
+def load(name):
+    """the checked long script (tools/long/scripts) plus its board of extra scenes (tools/long/tales/NAME.board): START OF A SENTENCE :: scene"""
+    ep = SH.parse(name); T = '/home/claude/hf/tools/long/'; bd = []
+    for ln in open(f'{T}tales/{name}.board', encoding='utf8'):
+        ln = ln.strip()
+        if ln.startswith('CAST:'):
+            n, sp, *kw = ln[5:].split(); ep['cast'][n] = (sp, {q.split('=')[0]: (tuple(q.split('=')[1].split(',')) if q[:3] == 'acc' else True if q.endswith('=yes') else q.split('=')[1]) for q in kw}); continue
+        if ln and ln[0] != '#': a, b = ln.split('::', 1); bd.append((norm(a), b.strip(), a.strip()))
+    sc = []; L = []; ptr = 0; last = [None]; late = None; bursts = ['red', 'blue', 'gold', 'green']; nb = 0
+    def add(s):
+        sc.append(s)
+        if s['kind'] == 'scene': last[0] = s
+    for l in ep['lines']:
+        v = l.get('view'); late = None
+        if v:
+            k, a = v
+            if k == 'part': n, t = (a.split('|') + [''])[:2]; add(dict(kind='title', text=f'{n.strip()} / {t.strip()}', part=1)); L.append(dict(who=None, say='', len=2.8, sc=len(sc) - 1, part=1)); continue
+            if k in ('pic', 'full'): add(pic(a))
+            elif k == 'big': q = [z.strip() for z in a.split('|')] + ['']; add(dict(kind='big', q=q)); nb += 1
+            elif k == 'split': a_, b_, *cp = a.split('//'); cp = (cp[0].split('|') if cp else []) + ['', '']; s1, late = pic(a_), pic(b_); s1['rd']['tag'], late['rd']['tag'] = cp[0].strip(), cp[1].strip(); add(s1)
+            elif k == 'two': add(dict(kind='two'))
+            else: add(dict(kind=k, q=[z.strip() for z in a.split('|')]))
+        parts = [z for z in re.split(r'(?<=[.!?])\s+(?=[A-Z"\'0-9])|(?<=[.!?]["\'])\s+(?=[A-Z"0-9])', l['say'].strip()) if z]; cur = []
+        def flush():
+            if cur: L.append({**{k: l.get(k) for k in ('who', 'ex', 'pose', 'hush')}, 'say': ' '.join(cur), 'sc': len(sc) - 1, 'beat': l.get('pause', 0) > .4 and not L or False}); cur.clear()
+        for i, s in enumerate(parts):
+            hit = next((q for q in range(ptr, min(ptr + 7, len(bd))) if norm(s)[:len(bd[q][0])] == bd[q][0]), None)
+            if hit is not None:
+                for q in range(ptr, hit): print('   ! not found:', bd[q][2], flush=True)
+                ptr = hit
+                flush(); q = [z.strip() for z in bd[ptr][1].split('|')] + [''] * 5; add(dict(kind='two') if q[0] == 'two' else scene(q[0], q[1].split(), q[2].split(';'), q[3], q[4], last[0])); ptr += 1; late = None
+            elif late and i: flush(); add(late); late = None
+            cur.append(s)
+        flush()
+    if ptr < len(bd): print('   ! board stuck at:', bd[ptr][2], '|', len(bd) - ptr, 'left', flush=True)
+    use = sorted({l['sc'] for l in L}); m = {o: n for n, o in enumerate(use)}; sc = [sc[o] for o in use]
+    for l in L: l['sc'] = m[l['sc']]
+    for a, b in zip(L, L[1:] + [None]): a['pause'] = .23 + (.22 if a.get('hush') else 0) + (.1 if b and b['who'] != a['who'] else 0) + (.3 if b and b['who'] is None else 0)
+    return ep, sc, L
+def check(name):
+    import lint_long as Q
+    ep, sc, L = load(name); E = []; EXP = set(Q.rg_expr); cast = ep['cast']
+    for s in sc:
+        if s['kind'] != 'scene': continue
+        for z in s['row'].get('chars', ()):
+            z = z.split(':')
+            if z[0] not in cast: E.append('who? ' + z[0])
+            if len(z) > 1 and z[1] not in EXP: E.append('face? ' + z[1])
+            if len(z) > 3 and z[3] not in Q.HOLD: E.append('hold? ' + z[3])
+            if len(z) > 2 and z[2] not in Q.POSES: E.append('pose? ' + z[2])
+        for z in s['row']['props']:
+            if z[0] not in Q.props: E.append('prop? ' + z[0])
+    w = [sum(len(l['say'].split()) for l in L if l['sc'] == j) for j in range(len(sc))]; print(name, len(sc), 'scenes', sum(w), 'words'); [print('   !', e) for e in E]
+    for j, k in enumerate(w):
+        if k > 36: print('   long', k, 'words:', next(l['say'] for l in L if l['sc'] == j)[:70])
 def caps_of(lines, sp):   # words share out each sentence by how long they are
     ws = []
     for i, (l, (a, b)) in enumerate(zip(lines, sp)):
@@ -56,46 +146,85 @@ def caps_of(lines, sp):   # words share out each sentence by how long they are
         w = l['say'].split(); z = [len(re.sub(r'\W', '', q)) + 1.6 + (3.2 if q[-1] in '.!?' else 1.2 if q[-1] == ',' else 0) for q in w]; tot = sum(z) - (3.2 if w[-1][-1] in '.!?' else 0); t = a
         for q, k in zip(w, z): d = (b - a) * k / tot; ws.append((q, t, min(b, t + d), i)); t += d
     return RR.chunk_words(ws)
-def build(fn, out, sheet):
-    meta, cast, sc, L = parse(fn); cast = RR.make_cast(cast); a, sp = X.speak(L); total = len(a) / V.SR; caps = caps_of(L, sp); nfr = int(total * FPS); hop = V.SR // FPS
+def paper(c, t, x0, y0, w, h, tint='#fff6dc'):
+    c.save(); c.translate(W / 2, y0 + h / 2); c.rotate(-.012 + .004 * math.sin(t * 1.3)); k = RR.pop(t, .3); c.scale(k, k); c.rectangle(-w / 2 + 20, -h / 2 + 24, w, h); c.set_source_rgba(.07, .03, .12, .38); c.fill(); c.rectangle(-w / 2, -h / 2, w, h); c.set_source_rgb(*X.D.hexc(tint)); c.fill_preserve(); c.set_source_rgb(*X.D.hexc(X.INK)); c.set_line_width(11); c.stroke()
+def build(name, out, sheet, a0=0, a1=1e9):
+    full = not os.path.exists(name)
+    if full: ep, sc, L = load(name); cast = ep['cast']; music = ep['music']
+    else: meta, cast, sc, L = parse(name); music = (meta.get('music') or ['sneaky'])[0].split()
+    cast = RR.make_cast(cast); a, sp = X.speak(L); total = len(a) / V.SR; caps = caps_of(L, sp); nfr = int(total * FPS); hop = V.SR // FPS; gm = {}
     for j, s in enumerate(sc): i = [i for i, l in enumerate(L) if l['sc'] == j]; s['t0'] = 0 if j == 0 else sp[i[0]][0] - .1
     for s, q in zip(sc, sc[1:] + [None]): s['t1'] = q['t0'] if q else total
     shots = []
     for j, s in enumerate(sc):
-        d = s['t1'] - s['t0']; ch = [RR.parse_char(z) for z in s['row'].get('chars', ())] if s['kind'] == 'scene' else []; n = max(1, round(d / 2.6)); pat = s.get('shots') or ('p' * n if not ch else ('wcwcwc')[:n] if len(ch) == 1 else ('wcxwcx')[:n] if len(ch) == 2 else 'wcwxwc'[:n])
+        d = s['t1'] - s['t0']; ch = [RR.parse_char(z) for z in s['row'].get('chars', ())] if s['kind'] == 'scene' else []; n = max(1, round(d / 2.6)); pat = s.get('shots') or ('p' * n if not ch else ('wc' * 20)[:n] if len(ch) == 1 else ('wcx' * 20)[:n] if len(ch) == 2 else ('wcwx' * 20)[:n])
         if s['kind'] != 'scene': pat = 'p'
+        while len(pat) > 1 and d / len(pat) < 1.3: pat = pat[:-1]
         for k, z in enumerate(pat): shots.append(dict(sc=j, kind=z, t0=s['t0'] + d * k / len(pat), t1=s['t0'] + d * (k + 1) / len(pat), chars=ch, first=k == 0 and j > 0, cam=('in', 'out', 'l', 'in', 'r')[(j + k) % 5]))
-    print(f'{total / 60:.2f} min', len(sc), 'scenes', len(shots), 'shots', sum(len(l['say'].split()) for l in L), 'words', 'longest', round(max(s['t1'] - s['t0'] for s in sc), 1), flush=True)
+    print(os.path.basename(name), f'{total / 60:.2f} min', len(sc), 'scenes', len(shots), 'shots', sum(len(l['say'].split()) for l in L), 'words', 'longest', round(max(s['t1'] - s['t0'] for s in sc), 1), flush=True)
     amp = {k: np.zeros(nfr + 3) for k in ('her', 'him')}
     for l, (s0, s1) in zip(L, sp):
         if l['who']:
             for f in range(int(s0 * FPS), min(nfr, int(s1 * FPS) + 1)): x = a[f * hop:(f + 1) * hop]; amp[l['who']][f] = min(1, math.sqrt(float((x ** 2).mean()) if len(x) else 0) / .15)
-    cache = {}
+    cache = {}; starts = [s['t0'] for s in shots]; lst = [x[0] - .1 for x in sp]; import bisect
+    def pop_him(c, l, i, t, f):
+        if l['who'] == 'him' and t < sp[i][1] + .25: c.save(); c.translate(0, LG.Y0); c.scale(1.25, 1.25); SH.host(c, 'him', 1660, t, l['ex'], l['pose'], float(amp['him'][f]), True, .66, t - sp[i][0] + .1); c.restore()
     def draw(c, t):
-        s = [s for s in shots if s['t0'] <= t + 1e-6][-1]; j = s['sc']; S_ = sc[j]; tr = t - S_['t0']; ts = t - s['t0']; i = max([i for i in range(len(L)) if sp[i][0] - .1 <= t] or [0]); l = L[i]; f = min(nfr, int(t * FPS)); c.identity_matrix()
-        if S_['kind'] == 'title':
-            S.sunburst(c, '#ffd75e', '#f6bc3c', rot=t * .15); c.set_source_surface(RR.overlay('gold'), 0, 0); c.paint(); z = S_['text'].split('/')
-            for k, w in enumerate(z): S.bigtext(c, w.strip(), 905 + (k - (len(z) - 1) / 2) * 330, size=300 if k == len(z) - 1 else 190, scale=RR.pop(tr - .1 - k * .35), rot=-.03)
+        s = shots[max(0, bisect.bisect_right(starts, t + 1e-6) - 1)]; j = s['sc']; S_ = sc[j]; tr = t - S_['t0']; ts = t - s['t0']; i = max(0, bisect.bisect_right(lst, t) - 1); l = L[i]; f = min(nfr, int(t * FPS)); c.identity_matrix(); k = S_['kind']; cap = True; pal = (('#ffd75e', '#f6bc3c'), ('#9ad4ea', '#6fb8d8'), ('#aedda4', '#86c480'), ('#f7a08a', '#ec7c68'))[j % 4]
+        if k == 'title':
+            S.sunburst(c, '#ffd75e', '#f6bc3c', rot=t * .15); c.set_source_surface(RR.overlay('gold'), 0, 0); c.paint(); z = [w.strip() for w in S_['text'].split('/')]; big = z[-1]; ls = S.wrap(c, big.upper(), 250, W * .74) if len(big) > 13 else [big.upper()]
+            if len(z) > 1: S.tag(c, z[0], W / 2, 560 if len(ls) > 1 else 640, size=130, scale=1.3 * RR.pop(tr - .05), rot=-.03, fill='#ffffff')
+            for q, w in enumerate(ls): S.bigtext(c, w, 960 + (q - (len(ls) - 1) / 2) * 270, size=300 if len(ls) == 1 else 230, scale=RR.pop(tr - .25 - q * .15), rot=-.03)
             return
-        if S_['kind'] == 'two':
-            c.save(); RR.camera(c, 'in', min(1, tr / 8), .4); X.put(c, X.still('study', lambda q: LG.draw_bg(q, dict(bg=BG['study']), 1.), 3, .75), .75); c.restore(); c.set_source_surface(RR.overlay('day'), 0, 0); c.paint(); c.save(); c.translate(0, LG.Y0); c.scale(1.25, 1.25); w = l['who'] or 'her'
-            for k, x, fl in (('her', 520, False), ('him', 1400, True)): SH.host(c, k, x, t, l.get('ex', 'neutral') if k == w else 'neutral', l.get('pose', 'down') if k == w else 'down', float(amp[k][f]), fl, .98, tr)
+        if k == 'two':
+            c.save(); RR.camera(c, 'in', min(1, tr / 8), .4); X.put(c, X.still('study', lambda q: LG.draw_bg(q, dict(bg=BG['study']), 1.), 3, .75), .75); c.restore(); c.set_source_surface(RR.overlay('day'), 0, 0); c.paint(); c.save(); c.translate(0, LG.Y0); c.scale(1.25, 1.25); w = l['who'] or 'her'; rx = dict(laugh='happy', shock='worried', worried='worried', sad='sad', angry='worried').get(l.get('ex'), 'neutral')
+            for q, x, fl in (('her', 520, False), ('him', 1400, True)): SH.host(c, q, x, t, (l.get('ex') or 'neutral') if q == w else rx, (l.get('pose') or 'down') if q == w else 'down', float(amp[q][f]), fl, .98, tr)
             c.restore()
+        elif k == 'big':
+            S.sunburst(c, *pal, rot=t * .15); c.set_source_surface(RR.overlay('day'), 0, 0); c.paint(); q = S_['q']; z = min(520, 520 * 1700 / max(1, S.text_width(c, q[0].upper(), 520, 'Bangers'))); S.bigtext(c, q[0].upper(), 900 if q[1] else 1000, size=z, scale=RR.pop(tr - .05) * (1 + .015 * math.sin(t * 6)), rot=-.03)
+            if q[1]: S.tag(c, q[1], W / 2, 1210, scale=1.35 * RR.pop(tr - .5), rot=.015, fill='#ffffff')
+            pop_him(c, l, i, t, f)
+        elif k == 'map':
+            if j not in gm:
+                gm.clear(); q = S_['q']; lon, lat, deg = [z if z == 'polar' else float(z) for z in q[0].split(',')]; labs = []
+                for z in q[1].split(';'): n, x, y = [w.strip() for w in z.split(',')]; labs.append((n.rstrip('*'), float(x), float(y), 1 if n.endswith('*') else 0))
+                rt = [tuple(map(float, z.split(','))) for z in q[2].split('>')] if len(q) > 2 and q[2] else None; MP.YEAR = 0; gm[j] = MP.GeoMap((lon, lat, deg, labs, rt)); S_['cap'] = q[3] if len(q) > 3 else ''
+            c.save(); gm[j].paint(c, tr, S.text, S.text_width); c.restore(); c.set_source_surface(RR.overlay('day'), 0, 0); c.paint()
+            if S_['cap']: S.tag(c, S_['cap'], W / 2, 350, scale=RR.pop(tr - .6), rot=-.02)
+            pop_him(c, l, i, t, f)
+        elif k == 'list':
+            S.sunburst(c, *pal, rot=t * .1); c.set_source_surface(RR.overlay('day'), 0, 0); c.paint(); q = S_['q']; it = q[1:]; paper(c, tr, 0, 330, 1420, 1060); S.text(c, q[0].upper(), 0, -390, min(130, 130 * 1300 / max(1, S.text_width(c, q[0].upper(), 130, 'Bangers'))), '#c8232c', font='Bangers', stroke=0, shadow=False); gap = min(165, 720 / max(1, len(it))); d = S_['t1'] - S_['t0']
+            for n, z in enumerate(it):
+                u = tr - .5 - n * min(1.8, d * .6 / len(it))
+                if u > 0: zz = min(84, 84 * 1240 / max(1, S.text_width(c, z, 84, 'Bangers'))); kk = RR.pop(u); c.save(); c.translate(-620, -250 + n * gap); c.scale(kk, kk); S.text(c, z, 0, 0, zz, '#2a1c18', font='Bangers', stroke=0, align='left', shadow=False); c.restore()
+            c.restore(); pop_him(c, l, i, t, f)
+        elif k == 'quote':
+            S.sunburst(c, *pal, rot=t * .1); c.set_source_surface(RR.overlay('day'), 0, 0); c.paint(); q = S_['q'] + ['']; z = 104 if len(q[0]) < 110 else 84 if len(q[0]) < 190 else 70; ls = S.wrap(c, '“' + q[0] + '”', z, 1480); h = len(ls) * z * 1.16 + 260; paper(c, tr, 0, 860 - h / 2, 1640, h, '#ffffff')
+            for n, w in enumerate(ls): S.text(c, w, 0, -h / 2 + 60 + z * .9 + n * z * 1.16, z, '#2a1c18', font='Bangers', stroke=0, shadow=False)
+            S.text(c, '— ' + q[1], 0, h / 2 - 60, 74, '#c8232c', font='Bangers', stroke=0, shadow=False); c.restore(); cap = False; pop_him(c, l, i, t, f)
         else:
             RUN[0] = S_['run']; row = S_['row']; bc = row.get('bubble_char')
-            for k, v in cast.items(): v[1].pop('talk', None)
+            for v in cast.values(): v[1].pop('talk', None)
             if bc and .4 < tr < 3: cast[bc][1]['talk'] = abs(math.sin(t * 11)) * .8
-            LG.paint_row(c, 'x', row, S_['rd'], s, cast, {}, j, t, tr, ts, min(1, ts / max(.1, s['t1'] - s['t0'])), cache, 'day'); c.identity_matrix()
-            if l['who'] == 'him' and t < sp[i][1] + .25: c.save(); c.translate(0, LG.Y0); c.scale(1.25, 1.25); SH.host(c, 'him', 1660, t, l['ex'], l['pose'], float(amp['him'][f]), True, .66, t - sp[i][0] + .1); c.restore()
-        if S_['kind'] != 'scene' or not S_['rd']['big'] or True: LG.capt(c, caps, t)
-    if sheet: LG.stills(out, [s['t0'] + min(1.5, (s['t1'] - s['t0']) * .75) for s in shots], draw); return
+            LG.paint_row(c, 'x', row, S_['rd'], s, cast, {}, j, t, tr, ts, min(1, ts / max(.1, s['t1'] - s['t0'])), cache, 'day'); c.identity_matrix(); pop_him(c, l, i, t, f)
+        if cap: LG.capt(c, caps, t)
+    if sheet:
+        ts = [s['t0'] + min(1.6, (s['t1'] - s['t0']) * .75) if s['kind'] == 'scene' else s['t0'] + (s['t1'] - s['t0']) * .85 for s in sc]; surf = LG.surface(); th = []
+        for t in ts: c = cairo.Context(surf); draw(c, t); surf.flush(); th.append(Image.frombuffer('RGBA', (1920, 1080), bytes(surf.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB').resize((256, 144)))
+        o = Image.new('RGB', (256 * 9, 144 * math.ceil(len(th) / 9))); [o.paste(x, (i % 9 * 256, i // 9 * 144)) for i, x in enumerate(th)]; o.save(out, quality=88); return
     fx = np.zeros(len(a), np.float32); r2 = np.random.default_rng(5)
-    for s in shots[1:]:
-        z = M.cue('whoosh' if s['first'] else 'tick', r2) * .7; p = max(0, int((s['t0'] - .08) * V.SR)); z = z[:max(0, len(fx) - p)]; fx[p:p + len(z)] += z
+    def put(z, t): p = max(0, int(t * V.SR)); z = z[:max(0, len(fx) - p)]; fx[p:p + len(z)] += z
+    for s in shots[1:]: put(M.cue('whoosh' if s['first'] else 'tick', r2) * (.4 if s['first'] else .55), s['t0'] - .08)
     for s in sc:
-        if s['kind'] == 'scene' and any(s['rd'].values()): z = M.cue('pop', r2); p = int((s['t0'] + .25) * V.SR); z = z[:max(0, len(fx) - p)]; fx[p:p + len(z)] += z
-    y = K.under(a, V.SR, (meta.get('music') or ['sneaky'])[0].split()[0], fx, level=.10, bass=.06); wav = out + '.wav'; sf.write(wav, np.clip(y * .9, -1, 1), K.SR); surf = LG.surface()
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', '1920x1080', '-r', str(FPS), '-i', '-', '-i', wav, '-t', f'{nfr / FPS:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-af', 'loudnorm=I=-14:TP=-1.5', '-movflags', '+faststart', '-f', 'mp4', out + '.part'], stdin=subprocess.PIPE)
+        if s['kind'] == 'scene' and any(s['rd'].values()): put(M.cue('pop', r2), s['t0'] + .25)
+    cut = sorted({0, len(L)} | {i for i, l in enumerate(L) if l.get('part')}); tmp = out + '.part'; wav = out + '.wav'; W_ = sf.SoundFile(wav, 'w', K.SR, 2, subtype='PCM_16')
+    for q, (i0, i1) in enumerate(zip(cut, cut[1:])):   # new music for each part
+        s0 = 0 if i0 == 0 else int(sp[i0][0] * V.SR); s1 = len(a) if i1 == len(L) else int(sp[i1][0] * V.SR); y = K.under(a[s0:s1], V.SR, music[q % len(music)], fx[s0:s1], level=.10, bass=.06); need = int(s1 / V.SR * K.SR) - int(s0 / V.SR * K.SR); y = y[:need] if len(y) >= need else np.pad(y, ((0, need - len(y)), (0, 0))); W_.write(np.clip(y * .9, -1, 1))
+    W_.close()
+    if full: b = out[:-4]; SH.srt(L, sp, b + '.srt'); SH.describe(ep, [{**l, 'view': ('part', sc[l['sc']].get('text', '').replace('/', '|'))} for l in L], sp, b + '.txt'); X.CAST.update(cast); SH.cover({**ep, 'look': 'story'}, b + '.jpg')
+    surf = LG.surface(); p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', '1920x1080', '-r', str(FPS), '-i', '-', '-i', wav, '-t', f'{nfr / FPS:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '26', '-maxrate', '740k', '-bufsize', '4M', '-tune', 'animation', '-pix_fmt', 'yuv420p', '-g', '240', '-c:a', 'aac', '-b:a', '112k', '-ar', '48000', '-af', 'loudnorm=I=-14:TP=-1.5', '-movflags', '+faststart', '-f', 'mp4', tmp], stdin=subprocess.PIPE)
     for i in range(nfr): c = cairo.Context(surf); draw(c, i / FPS); surf.flush(); p.stdin.write(bytes(surf.get_data()))
-    p.stdin.close(); assert p.wait() == 0; os.replace(out + '.part', out); os.remove(wav); print('done', os.path.getsize(out) // 1000000, 'MB')
-if __name__ == '__main__': build(sys.argv[1], sys.argv[2], '--sheet' in sys.argv)
+    p.stdin.close(); assert p.wait() == 0; os.replace(tmp, out); os.remove(wav); print(os.path.basename(name), 'done', os.path.getsize(out) // 1000000, 'MB', flush=True)
+if __name__ == '__main__':
+    if sys.argv[1] == 'check': [check(n) for n in sys.argv[2:]]
+    else: build(sys.argv[1], sys.argv[2], '--sheet' in sys.argv)

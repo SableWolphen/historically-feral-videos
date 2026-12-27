@@ -219,7 +219,7 @@ def describe(ep, L, sp, fn):
     open(fn, 'w', encoding='utf8').write('\n'.join(o + ['', 'Where the facts come from:'] + ep['sources'] + ['', ep['tags']]) + '\n')
 def cover(ep, fn):
     """THUMB: small line | BIG LINE | host expr | character expr | background scene"""
-    l1, l2, h, ch, bg = [z.strip() for z in ep['thumb'].split('|', 4)]; bgi = tint(raw(scene(bg.replace('/', '|'))[0]), ep['dark'], ep['lite'], 4, 1.0); s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 1920, 1080); c = cairo.Context(s); c.set_source_surface(surf(bgi), 0, 0); c.paint()
+    l1, l2, h, ch, bg = [z.strip() for z in ep['thumb'].split('|', 4)]; im0 = raw(scene(bg.replace('/', '|'))[0]); bgi = im0.filter(ImageFilter.GaussianBlur(3)) if ep['look'] == 'story' else tint(im0, ep['dark'], ep['lite'], 4, 1.0); s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 1920, 1080); c = cairo.Context(s); c.set_source_surface(surf(bgi), 0, 0); c.paint()
     def cutout(surface, x=None, y=None, box=None):   # white edge and shadow around one thing
         a = np.asarray(Image.frombuffer('RGBA', (1920, 1080), bytes(surface.get_data()), 'raw', 'BGRA', 0, 1), float); al = a[..., 3:] / 255; im = Image.fromarray(np.clip(np.concatenate([np.where(al > 0, a[..., :3] / np.maximum(al, 1e-3), 0), a[..., 3:]], 2), 0, 255).astype('uint8')); bb = im.getbbox(); im = im.crop(bb); k = min(box[0] / im.width, box[1] / im.height); im = im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS); o = Image.new('RGBA', (1920, 1080), (0, 0, 0, 0)); o.paste(im, (int(x - im.width / 2), int(y - im.height)))
         A = o.split()[3]; e = A.filter(ImageFilter.GaussianBlur(7)).point(lambda v: 255 if v > 40 else 0).filter(ImageFilter.GaussianBlur(1.5))
