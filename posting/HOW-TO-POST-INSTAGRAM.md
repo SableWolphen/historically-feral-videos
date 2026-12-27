@@ -1,5 +1,7 @@
 # How to add reels to Instagram's schedule
 
+**First, every time: do [CHECK-TRENDS-FIRST.md](CHECK-TRENDS-FIRST.md), then pick the hashtags.**
+
 The owner approved scheduling the rows in `instagram-queue.md`, on @historically_feral and the Historically Feral Facebook Page, only with Meta Business Suite.
 
 Rules

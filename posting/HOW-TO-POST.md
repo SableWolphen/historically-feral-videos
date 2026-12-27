@@ -1,5 +1,7 @@
 # How to add videos to TikTok's schedule
 
+**First, every time: do [CHECK-TRENDS-FIRST.md](CHECK-TRENDS-FIRST.md), then pick the hashtags.**
+
 The owner approved posting the videos in `tiktok-queue.md` at the listed times. Only those, only on @historicallyferal, only with TikTok's own scheduler.
 
 Rules
