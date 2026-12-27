@@ -1,0 +1,181 @@
+And there's a wedding. :: field | sigrid:happy:hold:flower thor:happy:down | bells .8 900 1 | S:DING DONG!
+It's in a little stone church :: sky:day:sea:hills | | church .5 1330 1.1 | T:GREENLAND
+The bride's named Sigrid. :: burst:gold | sigrid:happy:wave thor:happy:wave | | T:SIGRID AND THORSTEIN
+And it's a big party. :: field | farmer:laugh:cheer wife:laugh:cheer hunter:laugh:hold:mug | | S:PARTY!
+And that's the last thing that :: nfield | | church .5 1330 1.1 | S:...
+There'd been Vikings living in :: field | farmer:happy:wave wife:happy:wave | turfhouse .8 1330 .7 | S:400 YEARS!
+They had farms. :: field | farmer:happy:down | cow .72 1370 .8 | S:MOO!
+They had a cathedral, with :: field | bishop:happy:point | church .75 1330 1.2 | S:BONG!
+And after that wedding, there's :: burst:night | priest:worried:shrug | letter .75 1330 1.2 | S:NO MORE LETTERS
+There's not one more ship. :: storm | | | S:NO MORE SHIPS
+And when somebody finally went :: stormfield | hans:shock:cover | turfhouse .75 1330 .8 | B:HELLO? ANYBODY?
+There were just the walls. :: stormfield | hans:worried:down | ruins .72 1330 .8 | S:BAAA
+And no bodies lying around. :: stormfield | hans:shock:shrug | | S:NOBODY!
+In one house, it looked like :: stormfield | hans:shock:chin | turfhouse .72 1330 1 | S:CLICK.
+And for a long time, everybody :: hall | bishop:smug:point king1:smug:point | | B:EASY! THEY WERE DUMB!
+His name's Erik the Red. :: burst:red | erik:angry:fist | | T:ERIK THE RED
+And he'd been thrown out of Norway :: sky:day:sea:hills | king1:shout:point erik:gag:cheer | | B:OUT! | run
+So he moved to Iceland. :: snow | erik:grin:wave | | T:ICELAND
+And then HE killed somebody :: snow | hunter:shout:point erik:shock:cheer | | B:YOU TOO! OUT! | run
+So he gets in his boat, around :: sea | erik:determined:down | lifeboat .5 1430 1.1 | S:WEST!
+And he finds this enormous island. :: sky:snow:ice | erik:shock:point | | S:SO MUCH ICE!
+But down at the bottom, there :: field | erik:happy:point | tallgrass .75 1370 1 | S:GRASS!!!
+And he needs people to come :: field | erik:tired:chin | | B:I'M LONELY
+I'm going to call it Greenland. :: burst:green | erik:grin:cheer | | S:GREENLAND!
+And it worked! :: burst:gold | farmer:happy:cheer wife:happy:cheer | | B:SOUNDS LOVELY!
+In 985, twenty-five ships set :: sea | | ship .15 1290 .5 #c8323a ; ship .33 1330 .55 #e8dcc8 ; ship .5 1290 .5 #c8323a ; ship .68 1330 .55 #e8dcc8 ; ship .86 1290 .5 #c8323a | S:25 SHIPS!
+And only fourteen of them made it. :: storm | farmer:shock:cover | ship .75 1330 .8 #c8323a | S:ONLY 14... | rain
+There were two main places. :: field | farmer:happy:point | turfhouse .75 1330 .9 | T:EASTERN & WESTERN SETTLEMENTS
+And they're both on the west :: burst:blue | erik:gag:shrug | | B:DON'T ASK
+It's dark for most of the winter. :: nsnow | wife:tired:hold:lamp farmer:tired:down | | S:STILL DARK
+So if you want wood, you've :: sky:day:sea:mountains | farmer:neutral:chin | | T:WAITING FOR A LOG
+Your house is made of stone :: field | wife:happy:point | turfhouse .72 1330 1.2 | S:GRASS ON THE ROOF!
+And the cows stay in for so long :: cabin | farmer:worried:down | cow .72 1370 .9 | S:MOO... | night
+And you've got to carry them :: field | farmer:gag:up hunter:gag:up | cow .5 1000 .7 | S:HNNNNGH!
+You carry the cow! :: burst:gold | farmer:tired:up | cow .5 1050 .8 | S:MOOOO!
+They had about five hundred :: field | | turfhouse .2 1330 .6 ; turfhouse .5 1330 .6 ; turfhouse .8 1330 .6 | S:500 FARMS!
+He's Leif Erikson. :: burst:blue | thor:smug:up | | T:LEIF ERIKSON
+And he got to Canada. :: forest | thor:happy:cheer | | S:CANADA!
+Five hundred years before Columbus. :: burst:gold | thor:smug:shrug | | S:FIRST!
+It was called the Medieval Warm :: field | farmer:happy:down | sun .75 900 .8 | S:WARM!
+And they had their cows, and :: field | wife:happy:down | cow .72 1370 .9 | S:MOO!
+And they built themselves a fancy :: field | bishop:smug:point | church .75 1330 1.2 | B:FANCY!
+And then it got cold. :: snow | farmer:shock:cover wife:shock:cover | | S:BRRRR! | snow
+And the people of the north :: sky:snow:ice | inuit:happy:wave inuit2:happy:wave | | S:COZY!
+And the Vikings looked at that. :: sky:snow:ice | farmer:gag:chin inuit:neutral:down | | B:NO, THANK YOU
+We eat beef. :: burst:red | farmer:angry:point | meat .75 1430 1.3 | S:BEEF! WOOL!
+And they froze to death, being :: nsnow | farmer:gag:cover | | S:TOO STUBBORN? | snow
+And there's a very famous book :: study | sci2:neutral:hold:letter | | T:A FAMOUS BOOK
+And then they went and they looked :: burst:green | sci:grin:point | | S:LOOK IN THE TRASH!
+Look in their garbage. :: field | sci:happy:hold:shovel | bones .72 1370 1.1 | S:OOH, GARBAGE!
+And there are these huge piles :: sky:day:mud | sci2:shock:point | bones .72 1370 1.4 | S:BONES!
+So a bunch of scientists have :: sky:day:mud | sci:tired:hold:shovel sci2:tired:hold:shovel | bones .5 1370 .8 | T:40 YEARS OF DIGGING
+And it's seals. :: burst:blue | sci:shock:up | bones .75 1430 1.2 | S:SEALS!
+About half of all of the bones :: study | sci2:happy:point | | S:HALF!
+And they tested the skeletons :: lab | sci2:determined:chin | bones .75 1330 1 | S:HMMM...
+When they first got there, it was :: cabin | farmer:neutral:hold:pot | | T:1/3 SEAFOOD
+And by the end, it's up to about :: cabin | farmer:happy:hold:pot wife:happy:hold:pot | | T:80% SEAFOOD!
+They'd figured out the seals :: sky:day:sea:hills | hunter:smug:point farmer:happy:down | | B:HERE THEY COME!
+They even watered them. :: field | farmer:happy:hold:pail | tallgrass .72 1370 1 | S:SPLASH!
+And he stood up, and he said :: hall | sci:determined:up sci2:shock:down | | S:I WAS WRONG!
+It's the best thing that a :: burst:gold | sci:happy:shrug sci2:laugh:cheer | | S:YAY!
+Nobody sails across the ocean :: sea | farmer:gag:shrug | cow .72 1370 .7 | B:ALL THIS... FOR A COW?
+They've got walrus. :: sky:day:ice | hunter:grin:point | walrus .72 1370 1 | S:WALRUS!
+In the Middle Ages, that's what :: burst:gold | king1:grin:cheer | tusks .75 1430 1.2 | S:IVORY!!!
+If you were a bishop, or if :: palace | king1:happy:hold:glass bishop:happy:hold:glass | tusks .8 1370 .8 | B:I MUST HAVE IT!
+And all of the elephants were :: study | bishop:sad:shrug | | B:NO ELEPHANTS HERE
+So walrus was the best there was. :: burst:gold | hunter:smug:up | tusks .75 1430 1.3 | S:NUMBER ONE!
+Do you know the Lewis chessmen? :: hall | bishop:neutral:chin | chessman .75 1330 1 | S:THESE GUYS!
+They're walrus. :: burst:blue | | chessman .3 1400 1.1 ; chessman .7 1400 1.1 | S:WORRIED!
+And there's a record, from :: study | ivar:neutral:hold:quill | | T:1327
+It's got the tusks from about :: sea | hunter:shock:point | ship .72 1290 .9 #c8323a ; tusks .72 1170 .5 | S:260 WALRUSES!
+And that one load was worth :: burst:gold | king1:shock:cover | tusks .75 1430 1.3 | S:SO MUCH MONEY!
+They'd cut the skin into ropes :: field | hunter2:determined:hold:razor | | S:SNIIIIIP!
+And it was the strongest rope :: deck | hunter:gag:up hunter2:gag:up | | S:PULL!
+And once in a while, they'd :: sky:day:ice | hunter:shock:point | polarbear .72 1370 .9 | S:AWWW!
+And you could trade one for a bishop :: burst:gold | bishop:gag:down | polarbear .75 1430 1 | S:1 BEAR = 1 BISHOP
+They sent the King of Norway :: palace | king1:laugh:cheer | polarbear .72 1370 .9 | B:IT'S SO FLUFFY!
+So every summer, the men got :: sea | hunter:determined:down hunter2:determined:down | lifeboat .5 1430 1.1 | S:ROW! ROW! ROW!
+It was six hundred miles, up :: sky:day:sea:mountains | hunter:tired:down | lifeboat .5 1430 1.1 | S:600 MILES!
+And the walruses weigh more :: sky:day:ice | hunter2:shock:cover | walrus .72 1370 1.2 | S:HE'S HUGE!
+And they'd have to do it with :: sky:day:ice | hunter:gag:fist hunter2:gag:fist | walrus .8 1370 .9 | B:YOU GO FIRST
+And then they'd have to row it :: sky:dusk:sea | hunter:tired:down hunter2:tired:down | tusks .8 1370 .6 | S:ROW... ROW...
+So there's this tiny little town :: field | wife:happy:down | turfhouse .75 1330 .9 | T:TINY TOWN
+And it's plugged straight into :: palace | king1:grin:hold:gold | tusks .8 1370 .8 | S:RICH KINGS!
+It wasn't a farm that went wrong. :: burst:gold | hunter:grin:cheer | tusks .75 1430 1.2 | S:GOLD RUSH TOWN!
+You'd put up with a lot, for :: snow | farmer:tired:hold:gold | turfhouse .75 1330 .9 | B:WORTH IT!
+In 1257, there's a volcano, on :: burst:red | sci:shock:cover | vesuvius .75 1430 1 | S:KABOOOM! | shake
+And it puts so much stuff in :: sky:storm:sea | | bigcloud .3 1000 .8 ; bigcloud .75 950 .9 | S:WHO TURNED OFF THE SUN?
+And they can see it, in the ice :: lab | sci2:shock:point | iceblock .72 1330 1 | S:ASH!
+And after that, there's more :: sky:storm:ice | hunter:worried:down | | S:CRUNCH! CRUNCH!
+And the summer gets shorter. :: snow | farmer:sad:shrug | wheat .75 1330 .8 | S:ALREADY?!
+And it was already the hardest :: storm | hunter2:shock:cover | bigwave .72 1360 1 | S:AAAAH! | rain
+The trade routes to Africa open :: beach | king1:happy:cheer | ship .75 1290 .8 #f0e6d4 | S:ELEPHANT IVORY!
+And it's bigger. :: burst:gold | king1:grin:point | tusks .75 1430 1.6 | S:BIGGER! PRETTIER!
+So nobody needs a walrus. :: sky:day:ice | | walrus .5 1370 1.2 | S:PHEW!
+It's gone out of style. :: palace | king1:gag:wave hunter:shock:hold:gold | tusks .8 1370 .8 | B:SO LAST CENTURY
+You've just rowed twelve hundred :: deck | hunter:tired:shrug hunter2:tired:down | tusks .8 1370 .8 | S:1,200 MILES!
+And somebody tells you that nobody's :: burst:red | king1:smug:wave hunter:gag:cheer | | S:NOPE!
+And the Black Death gets to :: sky:storm:street:euro | king1:shock:cover | | T:THE BLACK DEATH
+And it kills about half of :: sky:dusk:street:euro | priest:sad:down | |
+And that's where all of the ships :: sky:storm:sea | | ship .5 1290 .9 #d8ccb8 | T:THE LAST SHIPS
+As far as we know, the plague :: field | farmer:worried:chin wife:worried:chin | | B:WHERE IS EVERYBODY?
+And in 1369, it sank. :: storm | | ship .5 1370 .9 #d8ccb8 | S:GLUG GLUG... | rain
+And nobody ever sent another one. :: sky:dusk:sea:hills | wife:sad:down farmer:sad:down | | S:...
+And one of the scientists said :: study | sci2:neutral:point | | T:GLOBALIZATION + A PANDEMIC
+It's farther north, and it's :: snow | wife:neutral:down | turfhouse .75 1330 .7 | T:THE WESTERN SETTLEMENT
+And around 1360, nobody had :: study | bishop:worried:hold:letter | | B:NO NEWS?
+His name's Ivar Bardarson. :: sea | ivar:determined:down | lifeboat .5 1430 1 | T:IVAR
+And he gets there. :: stormfield | ivar:neutral:wave | turfhouse .75 1330 .9 | B:KNOCK KNOCK?
+The doors are open. :: stormfield | ivar:shock:cover | turfhouse .75 1330 1 | S:NOBODY!
+And the cows, and the sheep :: stormfield | ivar:gag:chin | cow .72 1370 .9 | S:MOO?
+And he thought that the Inuit :: stormfield | ivar:shock:point | | B:THEY WERE ATTACKED!
+And he took all of the animals :: sea | ivar:gag:down | lifeboat .6 1430 1.1 ; cow .72 1290 .6 | S:SQUISH! MOO!
+He only went to one farm. :: field | ivar:grin:shrug | | S:JUST ONE!
+And do you know what the church :: burst:gold | ivar:grin:hold:paper | | S:TAX TIME!
+There's a historian who thinks :: study | sci2:happy:chin | | S:HEE HEE!
+They saw him coming, and they :: field | farmer:grin:down wife:grin:cover | rock .5 1400 1.3 | B:SHHH! TAX MAN!
+We've dated the bones. :: lab | sci:happy:point | bones .75 1330 1 | S:STILL HERE!
+But there's one farm that wasn't :: nsnow | | turfhouse .5 1330 1 | S:... | snow
+In the last layer, on top of :: sky:storm:mud | sci:sad:down | |
+A farmer doesn't eat his dog. :: sky:storm:mud | sci2:sad:cover sci:sad:down | |
+Not unless it's the last winter. :: nsnow | farmer:sad:down wife:sad:down | turfhouse .8 1330 .8 | | snow
+Everything valuable is just gone. :: field | sci:shock:point | turfhouse .75 1330 .9 | S:PACKED UP!
+And there's one goat, who'd :: field | | goat .5 1370 1.2 | S:BAAA?
+And on the way out, somebody :: field | wife:sad:down | turfhouse .75 1330 1 | S:CLICK.
+And they were only a few miles :: field | farmer:sad:down wife:neutral:down | turfhouse .2 1290 .5 ; turfhouse .82 1290 .5 | T:NEIGHBORS
+They're the ancestors of the :: sky:snow:ice | inuit:happy:wave inuit2:happy:wave | | T:THE THULE
+And they'd come across from Canada :: sky:snow:ice | inuit:determined:down | | S:WHOOSH!
+There's a record from Iceland :: study | ivar:worried:hold:quill | | T:1379
+And there are some Inuit stories :: sky:night:ice | inuit2:neutral:point inuit:neutral:chin | fire .8 1370 .6 | B:LET ME TELL YOU A STORY
+In one of them, it starts over :: sky:snow:ice | hunter:angry:point inuit:shock:down | | B:NICE HAT, WEIRDO
+And they play games together. :: sky:snow:ice | hunter:laugh:cheer inuit:laugh:cheer | | S:GAME TIME!
+There's chess pieces, and bits :: sky:snow:ice | inuit:happy:chin | chessman .72 1370 .9 | S:OOH!
+There's one little wooden doll :: sky:snow:ice | inuit2:happy:point | | T:A LITTLE CARVED DOLL
+But what they didn't do, as far :: study | sci2:sad:shrug | |
+There aren't any kayaks. :: sky:day:ice | farmer:gag:shrug | | S:NO KAYAKS!
+Hunting seals through a hole :: sky:snow:ice | farmer:gag:cover | pit .72 1400 .8 | S:SO COLD! | snow
+You start when you're four. :: sky:snow:ice | inuit:happy:point inuit2:smug:down | pit .8 1400 .7 | B:SIMPLE!
+You can't just watch somebody :: sky:snow:ice | hunter:gag:cheer | pit .75 1400 1 | S:SPLASH!
+They were a few hours away from :: sky:snow:ice | inuit:neutral:wave farmer:worried:down | | B:NEED HELP?
+And I really don't know if it was :: burst:blue | farmer:worried:chin | | S:PRIDE? FEAR?
+The ships have stopped. :: sky:storm:sea | thor:worried:down | | S:NO SHIPS
+They were from Iceland. :: snow | sigrid:happy:wave thor:happy:wave | | T:ICELAND
+And their ship had gotten blown :: storm | sigrid:shock:cover thor:shock:cover | ship .8 1330 .7 #d8ccb8 | S:WHOOPS! | rain shake
+And they were stuck in Greenland :: field | thor:gag:shrug sigrid:gag:shrug | | S:4 YEARS!
+And they fell in love! :: burst:red | thor:happy:hold:flower sigrid:happy:cover | | S:AWWW!
+And the only reason that we know :: court | bishop:neutral:point thor:worried:down | | B:PROVE YOU'RE MARRIED!
+So there are letters. :: study | priest:happy:hold:quill | letter .75 1330 1 | S:THEY SAID "I DO"!
+Nobody in there says, oh, by :: field | farmer:happy:down wife:happy:down | | B:ALL GOOD HERE!
+It's just normal. :: field | wife:neutral:down | cow .72 1370 .9 | S:MOO!
+The year before the wedding, they :: nfield | priest:angry:point | fire .75 1330 .9 | T:WITCHCRAFT!
+They said that he'd used magic :: burst:red | hunter2:worried:shrug priest:angry:point | |
+But it tells you that they'd :: field | bishop:neutral:down wife:grin:cover | | S:PSST! GOSSIP!
+So it's a real town. :: field | farmer:happy:wave wife:happy:wave | church .8 1330 .9 |
+And they looked back. :: sky:storm:sea | sigrid:sad:wave thor:sad:down | |
+And there were probably people :: sky:storm:sea:hills | farmer:sad:wave wife:sad:wave hunter:sad:wave | | B:GOODBYE!
+And we don't know one single :: sky:storm:sea:hills | | | 
+In 1721, a priest named Hans :: sea | hans:determined:down | ship .75 1290 .9 #f0e6d4 | T:HANS EGEDE, 1721
+He thinks that they're still there. :: sea | hans:happy:wave | | B:I'M COMING, EVERYONE!
+And he's worried that nobody's :: deck | hans:worried:hold:letter | | B:DO THEY EVEN KNOW?
+And he finds the Inuit. :: field | hans:happy:wave inuit:neutral:down | | B:WHERE ARE THE OTHERS?
+And they took him, and they :: sky:dusk:grass:hills | inuit:sad:point hans:sad:down | ruins .78 1330 .8 |
+In one of them, a bunch of :: nfield | inuit2:neutral:point | fire .8 1370 .6 | B:STRANGERS CAME...
+And they robbed everybody, and :: nfield | hunter2:angry:hold:sword | turfhouse .75 1330 .9 ; fire .75 1230 .8 | S:PIRATES?!
+And some of the women and kids :: nfield | wife:worried:down inuit:happy:wave | | B:COME WITH US!
+And there's a letter from a :: palace | bishop:neutral:hold:letter | |
+There were maybe a thousand people :: field | farmer:neutral:down wife:neutral:down hunter:neutral:down | | T:1,000 LEFT
+And every summer, almost every :: sea | hunter:determined:down hunter2:determined:down | lifeboat .5 1430 1.1 |
+So what if there was one storm? :: storm | | bigwave .5 1360 1.4 ; lifeboat .82 1290 .5 | S:WHOOOOSH! | rain shake
+It happened in Scotland, in 1881. :: storm | hans:sad:down | |
+The young people left. :: sea | sigrid:sad:wave | lifeboat .75 1370 .8 | B:BYE, MOM!
+A ship comes by, and your daughter :: sky:dusk:sea:hills | wife:sad:wave farmer:sad:down | ship .78 1270 .6 #d8ccb8 |
+And then one year, there aren't :: sky:dusk:sea:hills | hunter:sad:shrug | lifeboat .75 1400 .9 | S:NOT ENOUGH ROWERS
+And there aren't enough people :: sky:dusk:grass:hills | priest:sad:down | church .78 1330 1 | S:NO MORE WEDDINGS
+They found a dress in the graveyard :: sky:dusk:grass:hills | sci:sad:down | grave .72 1330 1 ; flower .85 1370 1 | T:1430
+It's every small town, where :: sky:dusk:grass:hills | | turfhouse .25 1330 .8 ; turfhouse .75 1330 .8 | S:CLOSED
+They did almost everything right :: field | farmer:happy:up wife:happy:up | cow .5 1370 .6 | S:500 YEARS!
+That's almost twice as long as :: burst:blue | farmer:smug:shrug | | S:BEAT THAT!
+It hasn't got a roof. :: sky:sunset:grass:hills | hans:smile:down | church .75 1330 1.1 |
+And the window's still there :: sky:sunset:grass:hills | sigrid:happy:hold:flower | church .78 1330 1 |
+And would you have gotten on :: sky:dusk:sea:hills | wife:worried:chin | ship .75 1290 .8 #d8ccb8 ; goat .3 1370 .8 | B:GET ON THE SHIP?

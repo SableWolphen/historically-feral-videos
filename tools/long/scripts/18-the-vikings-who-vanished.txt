@@ -11,7 +11,7 @@ SOURCE: Smithsonian Magazine, "Why Did Greenland's Vikings Vanish?" https://www.
 SOURCE: World History Encyclopedia, "The Disappearance of Norse Greenland" https://www.worldhistory.org/article/2825/the-disappearance-of-norse-greenland/
 CAST: thor bear outfit=coat oc=#5a4a3a hat=cap hc=#4a3a2a acc=beard
 CAST: sigrid fox outfit=dress oc=#8a3a4a lashes=yes hat=bonnet hc=#e8e0d0
-CAST: erik lion outfit=coat oc=#7a3a2a hat=viking hc=#9a9aa8 acc=beard
+CAST: erik lion outfit=coat oc=#7a3a2a acc=beard
 CAST: priest sheep outfit=robe oc=#3a3440 hat=hood hc=#3a3440
 CAST: bishop goat outfit=robe oc=#7a4a8a hat=popecap hc=#f0e8dc acc=beard
 CAST: farmer badger outfit=tunic oc=#6a5a4a hat=hood hc=#5a4a3a
@@ -66,7 +66,7 @@ H(smug): It's an ad.
 [map -40,64,30 | Eastern Settlement*,-46,60.9 ; Western Settlement,-51,64.3 ; Iceland,-19,65 ; Norway,5.5,61 | -21.9,64.1>-32,63>-42,59.6>-46,60.9 | The trip to Greenland, 985 AD]
 H: And it worked! In 985, twenty-five ships set out from Iceland. And only fourteen of them made it. And that's how it started. There were two main places. They called them the Eastern Settlement, and the Western Settlement. And they're both on the west coast.
 M: Of course they are.
-[pic sky:day:grass:hills | farmer happy ; wife happy | house .5 1190 .8 ; goat .82 1330 .6 | About 2,500 people]
+[pic sky:day:grass:hills | farmer happy ; wife happy | turfhouse .5 1190 .8 ; goat .82 1330 .6 | About 2,500 people]
 H: And think about what it's like. It's dark for most of the winter. There aren't any real trees. So if you want wood, you've got to wait for it to float in from Siberia. Your house is made of stone and dirt, with grass on the roof. And the cows stay in for so long, that by the spring they're too weak to walk. And you've got to carry them out to the field.
 M: You CARRY the COW?
 H(happy): You carry the cow!
@@ -127,7 +127,7 @@ H: So here's the first thing. In 1257, there's a volcano, on an island in Indone
 H: And they can see it, in the ice in Greenland. There's a little stripe of ash. And after that, there's more ice in the water. And there's more storms. And the summer gets shorter.
 M: So the boat trip gets harder.
 H: And it was already the hardest trip in the world.
-[pic room:6a4a3a:floor:columns | king1 smug ; bishop neutral | chest .5 1330 .8 ; statue .82 1260 .5 | The price of ivory falls]
+[pic room:6a4a3a:floor:columns | king1 smug ; bishop neutral | chest .5 1330 .8 ; tusks .85 1330 .5 | The price of ivory falls]
 H: Second thing. The trade routes to Africa open up again. And now there's elephant ivory everywhere. And it's bigger. And it's whiter. And it's prettier. So nobody needs a walrus. It's gone out of style.
 M: They got out of style?
 H: They did! After three hundred years! Can you imagine? You've just rowed twelve hundred miles. And somebody tells you that nobody's wearing it anymore.
@@ -146,23 +146,23 @@ H: So the Western Settlement went first. It's farther north, and it's smaller. A
 H(hush): And he gets there. And there's nobody. The doors are open. There's no people. And the cows, and the sheep, are just walking around in the grass.
 M(shock): The COWS were still there?
 H: That's what he said. And he thought that the Inuit must have attacked them. And he took all of the animals that he could fit in his boat. And he left.
-[pic sky:day:grass:hills | farmer smug ; wife smug ; ivar shock | house .5 1190 .7 ; rock .82 1330 .8 | One very funny theory]
+[pic sky:day:grass:hills | farmer smug ; wife smug ; ivar shock | turfhouse .5 1190 .7 ; rock .82 1330 .8 | One very funny theory]
 H(smug): But here's a thing. He only went to one farm. And he worked for the church. And do you know what the church was sending him to do?
 M: What?
 H: Collect the taxes.
 M(laugh): They HID from him!
 H(laugh): There's a historian who thinks so! They saw him coming, and they all went up in the hills! And we don't know. But there were still people living in that area, for years after that. We've dated the bones. So somebody was there.
-[pic sky:snow:snow:hills | sci sad ; sci2 worried | house .5 1190 .6 ; bones .82 1330 .7 | The last winter at one farm]
+[pic sky:snow:snow:hills | sci sad ; sci2 worried | turfhouse .5 1190 .6 ; bones .82 1330 .7 | The last winter at one farm]
 H(sad): But there's one farm that wasn't a joke. In the last layer, on top of everything else, there are little bits of a dog. And the baby animals are gone, too. A farmer doesn't eat his dog. And he doesn't eat all of next year's cows. Not unless it's the last winter.
 M(sad): Oh no.
-[pic sky:day:grass:hills | sci happy ; sci2 neutral | house .5 1190 .7 ; goat .82 1330 .7 | The Farm Beneath the Sand]
+[pic sky:day:grass:hills | sci happy ; sci2 neutral | turfhouse .5 1190 .7 ; goat .82 1330 .7 | The Farm Beneath the Sand]
 H: But at another one, it's the opposite. Everything valuable is just gone. It's been packed up. And there's one goat, who'd been left behind. And she'd wandered back in, and she'd died in the hallway. And on the way out, somebody had closed the door.
 M(sad): So one house starved, and one house moved.
 H: And they were only a few miles apart. They probably knew each other's names.
 H: And that might be the whole answer, right there.
 
 == Part six | What about the Inuit?
-[pic sky:snow:ice | inuit neutral ; inuit2 neutral ; hunter neutral | sled .5 1300 .8 | The neighbors]
+[pic sky:snow:ice | inuit neutral ; inuit2 neutral ; hunter neutral | | The neighbors]
 H: So what about their neighbors? The people that we call the Thule. They're the ancestors of the Inuit today. And they'd come across from Canada, around the year 1200. And they were moving south. So for a couple hundred years, they were both there.
 M: Did they fight?
 H: Sometimes. There's a record from Iceland, from 1379. It says that eighteen Vikings were killed, and two boys were taken away. And there are some Inuit stories, too. In one of them, it starts over an insult. And in another one, they're friends. And they play games together.

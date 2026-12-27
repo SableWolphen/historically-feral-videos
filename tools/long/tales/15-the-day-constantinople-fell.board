@@ -1,0 +1,188 @@
+And there's a city with a wall :: nfield | | walls .5 1330 1.2 | T:CONSTANTINOPLE
+And that wall's never been broken. :: burst:blue | guard:smug:point | walls .75 1430 .6 | S:1,000 YEARS!
+And on the inside of it, everyone's :: church | monk:sad:down lady:sad:down kid:sad:down | | | night
+And they're crying, and they're :: church | lady:sad:cover const:sad:down | | B:I'M SORRY | night
+And on the other side of the wall :: nfield | janis:neutral:down janis2:neutral:down | tent .8 1330 .9 | S:...
+And there are about eighty thousand :: nfield | | tent .15 1330 .8 ; tent .38 1330 .8 ; tent .62 1330 .8 ; tent .85 1330 .8 | S:80,000 MEN!
+And for the last seven weeks :: burst:red | janis:shout:cheer janis2:shout:cheer | | S:BOOM! BANG! AAAH!
+Because tomorrow's the day. :: nfield | mehmed:determined:down | tent .8 1330 .9 | T:TOMORROW
+One's the Sultan. :: burst:red | mehmed:smug:down | | T:THE SULTAN, 21
+He's wanted this one thing since :: field | mehmed:happy:point | walls .78 1290 .3 | B:I WANT THAT CITY
+And the other one's the Emperor. :: burst:blue | const:sad:down | crowngold .75 1330 .8 | T:THE EMPEROR, 48
+And he's the very last Roman :: palace | const:sad:cover | | S:THE LAST ONE EVER | night
+With Julius Caesar, and :: burst:gold | const:smug:point | ruins .78 1400 .8 | S:ROMANS!
+And it happened about forty :: sea | sailor:happy:point | ship .72 1290 .8 #f0e6d4 | T:40 YEARS BEFORE COLUMBUS
+And there's a giant gun, and :: burst:red | orban:grin:point | cannon .75 1430 1.2 | S:GIANT GUN!
+And there's a fleet of ships :: sky:day:grass:hills | sailor:shock:shrug | ship .72 1290 .9 #e8dcc8 | S:OVER A HILL?!
+The Roman Empire got so big :: palace | const:gag:shrug | crowngold .75 1330 .8 | S:TOO BIG!
+And you've probably heard that Rome :: burst:red | venice:shock:cover | ruins .75 1430 .9 | S:CRASH! 476!
+The east half just kept on :: burst:gold | const:smug:shrug | | S:1,000 MORE YEARS!
+And it's right on the spot :: sky:day:sea:hills | const:happy:point | ship .72 1290 .7 #f0e6d4 | T:EUROPE MEETS ASIA
+All of the ships have to go :: sky:day:sea:hills | | ship .22 1290 .6 #f0e6d4 ; ship .52 1310 .7 #f0e6d4 ; ship .82 1290 .6 #f0e6d4 | S:BUSY!
+They had streetlights. :: ntown | lady:happy:point | lantern .8 1330 1.2 | S:STREETLIGHTS!
+They had hospitals. :: hospital | monk:happy:wave | hospitalbed .75 1330 1 | S:HOSPITALS!
+And when I say a wall, I want :: field | guard:smug:point | walls .75 1330 .5 | S:THREE WALLS!
+And it's sixty feet wide. :: field | venice:shock:down | trench .72 1370 1 | S:1. A DITCH!
+And then there's a wall. :: field | venice:tired:up | walls .72 1330 .4 | S:2. A WALL!
+And if you get over that, there's :: field | venice:gag:up | walls .72 1330 .5 | S:3. ANOTHER WALL!
+And if you get over that one :: burst:red | venice:shock:cheer | walls .75 1430 .8 | S:4. THE BIG ONE!!!
+And everyone tried it. :: field | janis:angry:cheer janis2:angry:cheer | walls .8 1330 .5 | S:CHARGE! | run
+The Vikings came down from Russia. :: snow | orban:angry:hold:sword | | T:EVEN VIKINGS
+And they'd all look up at it :: field | orban:shock:down venice:shock:down | walls .85 1330 .6 | B:NOPE. BYE.
+It was the Crusaders. :: field | venice:angry:hold:sword guard:shock:cover | | T:CRUSADERS, 1204
+They were supposed to be going :: field | venice:gag:hold:paper | | B:WRONG WAY? OOPS
+And they robbed the place :: palace | venice:grin:hold:gold guard:shock:cheer | chest .85 1330 .9 | S:YOINK! YOINK!
+They took the gold off of :: church | venice:grin:hold:gold monk:shock:cover | door .85 1330 1 | S:THE DOORS?!
+There are four big bronze horses :: town | venice:smug:point | | T:STILL IN VENICE
+And it's a big part of why :: hall | const:angry:down venice:neutral:shrug | | B:NO HELP FOR YOU
+It used to have half a million :: sky:day:street:euro | lady:happy:down guard2:happy:down | | S:500,000 PEOPLE
+And now it's down to about :: sky:dusk:grass:hills | kid:sad:down | ruins .72 1330 .9 | S:50,000
+There are farms inside of :: field | lady:neutral:hold:shovel | wheat .75 1330 1 ; walls .3 1290 .3 | T:FARMS IN THE CITY?
+There are sheep walking around :: field | monk:gag:chin | ruins .75 1330 1 | B:BAAA
+And the entire Roman Empire :: burst:blue | const:sad:shrug | | S:JUST ONE CITY
+They're Turkish, and they're Muslim :: sky:day:street:asia | janis:happy:wave zag:happy:down | | T:THE OTTOMANS
+So this city's just sitting :: burst:red | mehmed:grin:chin | cake .75 1430 1 | S:LIKE A CRUMB!
+And in 1451, there's a brand :: palace | mehmed:smug:wave | | T:MEHMED II, 19
+And everybody thinks that he's :: palace | zag:laugh:cover halil:laugh:cover | | S:HA HA HA!
+His dad retired, when he was :: palace | mehmed:shock:down halil:tired:wave | crowngold .8 1330 .8 | T:KING AT 12!
+And it went so badly that :: palace | mehmed:gag:shrug halil:angry:point | | S:OUT! | run
+And the kings in Europe heard :: palace | venice:laugh:cheer const:happy:down | | B:OH GOOD! IT'S THE KID!
+He speaks about five languages. :: study | mehmed:smug:hold:letter | | S:HI! HOLA! CIAO!
+He's reading about Alexander :: study | mehmed:determined:hold:letter | | T:HIS HERO: ALEXANDER
+And he's up all night, drawing :: study | mehmed:determined:hold:quill | lantern .75 1330 1 | S:SCRIBBLE! | night
+And there's a story that one :: palace | halil:shock:cover | | B:HE WANTS ME... NOW?! | night
+So he brings a big dish :: palace | halil:worried:hold:gold mehmed:neutral:down | | B:P-PLEASE TAKE THIS | night
+And he says, I only want one :: burst:red | mehmed:determined:point | | S:GIVE ME CONSTANTINOPLE
+There's a skinny little channel :: sky:day:sea:hills | zag:neutral:hold:paper | | T:THE BOSPORUS
+And he builds a huge castle :: sky:day:sea:hills | mehmed:grin:point | fort .72 1310 1 | S:4 MONTHS!
+And anybody who sails by :: sky:day:sea:hills | janis:shout:point | cannon .75 1330 1 | B:STOP OR ELSE!
+And a ship from Venice tried it. :: sea | venice:shock:cheer | ship .75 1290 .8 #f0e6d4 | S:BOOM! | shake
+Nobody's bringing you any bread. :: field | kid:sad:down lady:worried:down | | B:NO BREAD?
+So now there's this guy, named :: sky:day:grass:hills | orban:happy:wave | cannon .75 1330 1 | T:ORBAN
+And he makes cannons. :: burst:red | orban:laugh:cheer | cannon .75 1430 1.2 | S:BOOM! BOOM!
+And he says, I can build :: palace | orban:grin:point const:shock:down | | B:BIGGEST GUN IN THE WORLD!
+And he hasn't got any money. :: palace | const:gag:shrug orban:neutral:wave | wallet .8 1330 1 | S:EMPTY!
+So he goes to Mehmed. :: palace | orban:happy:wave mehmed:shock:chin | | B:HI. LIKE CANNONS?
+And Orban says that he could :: burst:red | orban:laugh:cheer mehmed:grin:down | walls .5 1430 .5 | S:SMASH ANY WALL!
+And Mehmed says, how much :: palace | mehmed:smug:hold:gold orban:shock:cheer | chest .8 1370 1 | S:4X THE MONEY!
+And it took three months :: factory | orban:determined:fist | cannon .75 1330 1.2 | S:CLANG! CLANG!
+A man could crawl inside :: field | janis:gag:wave | cannon .72 1330 1.3 | B:HELLOOOO IN THERE!
+And it fired a stone ball :: field | janis2:shock:down | rock .75 1370 1.3 | S:1,000 POUNDS!
+And they had to warn everyone :: town | zag:shout:point lady:shock:cover kid:shock:cover | | B:COVER YOUR EARS!
+It's a hundred and forty miles. :: field | orban:shock:hold:paper | cannon .75 1330 1 | S:140 MILES?!
+It took sixty oxen to pull it :: field | janis:gag:up janis2:gag:up | cannon .8 1330 1 | S:HEAVE! HEAVE!
+And they only went about two :: field | janis:tired:down | cannon .75 1330 1 | T:2 MILES A DAY
+And the thing with those old :: field | guard:smug:point | walls .75 1330 .5 | T:GOOD VS LADDERS
+Nobody back then had ever imagined :: burst:red | guard:shock:cover | cannon .75 1430 1.2 | S:UH OH!
+So in the city, the Emperor :: hall | monk:neutral:hold:quill const:worried:down | | T:COUNT EVERYBODY
+Everybody who can hold a sword :: church | monk:gag:hold:sword guard2:determined:hold:sword | | B:ME?!
+And he says, never tell anyone :: palace | const:shock:hold:letter gius:neutral:down | | B:SHHH! FEWER THAN 5,000!
+For twelve miles of it! :: field | guard:shock:shrug | walls .75 1330 .5 | S:12 MILES!
+And there's about two thousand :: deck | venice:determined:wave gius:determined:wave | | B:WE'LL HELP!
+And outside, there's about :: burst:red | janis:angry:fist janis2:angry:fist zag:angry:fist | | S:7,000 VS 80,000
+In January, two ships had come :: sky:day:sea:hills | const:happy:wave | ship .6 1290 .6 #f0e6d4 ; ship .83 1290 .6 #f0e6d4 | S:HOORAY!
+And there's a man on them :: deck | gius:smug:down | | T:GIUSTINIANI
+And he'd brought seven hundred :: deck | gius:determined:point guard:happy:down guard2:happy:down | | S:700 MEN!
+He knows how to defend a wall. :: burst:gold | gius:smug:up | walls .75 1430 .6 | S:WALL EXPERT!
+And the Emperor put him in charge :: palace | const:happy:point gius:determined:down | | B:YOU'RE THE BOSS!
+And I want you to remember him :: burst:red | gius:determined:down | | T:REMEMBER HIM
+On April 6th, the big gun :: field | orban:shout:point | cannon .75 1330 1.2 ; blast .92 1250 .4 | S:BOOOOM! | shake
+And it takes three hours :: field | orban:tired:shrug janis:tired:down | cannon .8 1330 1 | T:3 HOURS TO RELOAD
+But every time that it does :: field | guard:shock:cover | walls .5 1330 .6 ; rubble .75 1370 1.2 | S:CRUMBLE! | shake
+And every night, the entire city :: nfield | lady:determined:down monk:determined:down kid:determined:down | | S:EVERYBODY OUT!
+And they fill up the holes :: nfield | gius:determined:point lady:determined:hold:shovel | barrel .7 1330 .9 ; barrel .85 1330 .9 | B:DIRT! BARRELS! GO!
+Because the cannonballs just went :: field | orban:shock:down janis:shock:down | barrel .8 1330 1 | S:...THUMP
+Every single night, for seven :: burst:blue | gius:tired:fist lady:tired:fist | | S:EVERY NIGHT!
+So on April 20th, four big :: sea | sailor:determined:wave | ship .6 1290 .6 #f0e6d4 ; ship .83 1300 .7 #f0e6d4 | T:FOOD IS COMING!
+And Mehmed sends out about :: sky:day:sea:hills | mehmed:angry:point | lifeboat .62 1380 .6 ; lifeboat .8 1420 .6 ; lifeboat .9 1360 .5 | S:GET THEM!
+And everyone in the city's up :: field | lady:worried:cover kid:worried:point monk:worried:down | walls .5 1290 .4 | B:GO! GO! GO!
+And the big ships are so tall :: deck | sailor:grin:up | rock .75 1330 .9 | S:BONK! BONK!
+And they get through. :: burst:gold | lady:laugh:cheer kid:laugh:cheer monk:laugh:cheer | | S:YAAAAY!
+And Mehmed's so angry that :: sky:day:sea:hills | mehmed:shout:fist | | S:SPLASH! SPLASH! | run
+He's yelling at his boats. :: burst:red | mehmed:shout:point | | B:ROW FASTER!!!
+And the walls over there are :: sky:day:sea:hills | mehmed:grin:chin | walls .75 1310 .3 | T:WEAK WALLS
+But the city had a giant iron :: sky:day:sea:hills | | subnet .5 1330 1.2 | S:NO ENTRY!
+And nobody could get past. :: sky:day:sea:hills | sailor:gag:shrug | subnet .75 1330 .7 | S:BONK!
+Out of logs. :: nfield | janis:determined:up janis2:determined:up | tree .8 1330 1 | S:CHOP! CHOP!
+And they covered it with grease. :: nfield | janis2:gag:hold:pail | | S:SLIPPERY!
+And they put his ships on wheels :: nfield | sailor:shock:cover | ship .72 1290 .8 #e8dcc8 | S:WHEELS?!
+And they pulled them up out :: nfield | janis:gag:up janis2:gag:up | ship .8 1290 .7 #e8dcc8 | S:HEAVE! HO!
+And down the other side. :: sky:dawn:grass:hills | janis:laugh:cheer | ship .72 1290 .9 #e8dcc8 | S:WHEEEE! | run
+And they had their sails up! :: burst:gold | sailor:laugh:cheer janis:laugh:cheer | ship .5 1100 .5 #e8dcc8 | S:ROW! ROW! IN THE AIR!
+And the people in the city got :: field | lady:sleep:up kid:sleep:up | | S:YAAAWN
+And there were seventy ships :: sky:day:sea:hills | lady:shock:cover | ship .5 1270 .5 #e8dcc8 ; ship .68 1300 .6 #e8dcc8 ; ship .87 1280 .5 #e8dcc8 | S:WHAT?!
+Mehmed had silver miners :: cave | janis:determined:hold:shovel janis2:determined:hold:shovel | lantern .8 1330 1 | S:DIG DIG DIG!
+And in the city, there's this one :: cave | grant:smug:wave | | T:GRANT
+And he'd put buckets of water :: cave | grant:neutral:chin | pail .72 1370 1.1 | S:DRIP...
+And he'd watch for ripples. :: cave | grant:shock:point | pail .72 1370 1.2 | S:WOBBLE! WOBBLE!
+And then he'd dig down, and :: cave | grant:grin:point janis:shock:cheer | | B:FOUND YOU!
+He got every single tunnel. :: burst:gold | grant:laugh:cheer | | S:EVERY ONE!
+And they've been waiting for :: field | const:tired:down guard:tired:down | | B:ANY DAY NOW...
+So twelve men get dressed up :: ndeck | sailor:grin:down guard2:gag:down | | T:SECRET DISGUISES
+And they sneak out in a little :: nsea | sailor:worried:point | lifeboat .75 1400 .9 | S:SHHH!
+And there's nobody coming. :: sea | sailor:sad:down | | S:NOTHING
+They're out. :: sea | sailor:worried:chin guard2:worried:chin | lifeboat .5 1430 1 | T:FREE TO GO
+And one of them says, that's :: sea | guard2:shout:point sailor:sad:down | | B:LET'S GO HOME!
+And they went back, to tell :: sea | sailor:determined:point guard2:sad:down | lifeboat .5 1430 1 | T:THEY WENT BACK
+And he thanked every one of them :: palace | const:sad:down sailor:sad:down guard2:sad:down | | B:THANK YOU
+And there was an old prophecy :: nfield | monk:worried:point | moon .8 480 1 | T:THE PROPHECY
+And on the night of the full moon :: nfield | lady:shock:cover | | S:THE MOON WENT DARK! | dark
+And the next day, they're carrying :: church | monk:determined:up guard:determined:up | icon .5 1000 1 | 
+And it falls. :: church | monk:shock:cover | icon .75 1330 1.1 | S:THUD! | shake
+And then there's a storm, with :: storm | guard:shock:cover | | S:BONK! BONK! HAIL! | rain
+And then there's a fog, so :: stormfield | guard2:worried:hold:lamp | | B:WHERE AM I?
+And there was this strange red :: nfield | lady:shock:point | church .75 1330 1.1 | S:RED LIGHT?! | red
+And some scientists think it :: burst:red | grant:neutral:point | vesuvius .75 1430 .9 | S:A VOLCANO!
+It was almost over for Mehmed :: field | mehmed:worried:down | tent .8 1330 .9 | 
+His army was sick of it! :: field | janis:angry:shrug janis2:tired:down | | B:CAN WE GO HOME?
+Halil, the old man, he tells :: field | halil:tired:point mehmed:worried:chin | | B:LET'S GO HOME
+And there's a younger general :: field | zag:angry:fist mehmed:determined:down | | B:ONE! MORE! TIME!
+And Mehmed picks Tuesday. :: burst:red | mehmed:determined:point | | S:TUESDAY!
+And he'd offered Constantine a deal. :: hall | zag:neutral:hold:letter const:worried:down | | B:JUST LEAVE. YOU CAN LIVE.
+And he said no. :: burst:blue | const:determined:down | | S:NO.
+So at one thirty in the morning :: nfield | janis:shout:cheer | walls .75 1330 .4 | S:BOOM! BOOM! BOOM! | shake
+First it's the soldiers who :: nfield | janis2:gag:hold:sword sailor:worried:hold:sword | | T:WAVE 1
+They're just there to make :: nfield | guard:tired:hold:sword guard2:tired:hold:sword | | S:HUFF... PUFF...
+And then the second wave comes in. :: nfield | zag:angry:hold:sword janis:angry:hold:sword | | T:WAVE 2 | run
+And the Emperor himself goes :: nfield | const:shout:hold:sword guard:determined:hold:sword | | B:PUSH THEM OUT! | run
+And here come the Janissaries. :: sky:dawn:grass:hills | janis:determined:hold:sword janis2:determined:hold:sword zag:determined:down | | T:THE JANISSARIES
+And they still hold. :: sky:dawn:grass:hills | guard:determined:hold:sword guard2:determined:hold:sword | walls .5 1290 .4 | S:HOLD!!!
+And then Giustiniani gets hit. :: burst:red | gius:shock:cover | | S:OOF! | shake
+And he asks them to carry him :: sky:dawn:grass:hills | gius:sad:cover guard2:worried:down | |
+And the Emperor's begging him. :: sky:dawn:grass:hills | const:worried:point gius:sad:down | | B:PLEASE STAY!
+And they open up a gate in :: sky:dawn:grass:hills | gius:sad:down | walls .75 1330 .5 ; door .6 1330 .8 | S:CREEEAK
+And his own men see him leaving. :: sky:dawn:grass:hills | guard:shock:point guard2:shock:cover | | B:HE'S LEAVING?!
+And they run for the gate. :: sky:dawn:grass:hills | guard:shock:cheer guard2:shock:cheer monk:shock:cheer | | S:RUN! | run
+There was a little door, on :: nfield | | walls .35 1330 .7 ; door .75 1330 1 | T:THE KERKOPORTA
+And that night, somebody had :: burst:blue | guard2:gag:cover | door .75 1430 1.2 | S:OOPS!
+And about fifty Janissaries just :: nfield | janis:shock:shrug janis2:grin:point | door .8 1330 1.1 | B:IT'S... OPEN?
+And they went up a tower, and :: sky:dawn:grass:hills | janis:laugh:cheer | fort .75 1330 .7 | S:FLAG'S UP!
+They were fixing the walls all :: field | guard:tired:hold:shovel guard2:sleep:down | walls .5 1290 .3 | S:ZZZZ
+And somebody yells, the city's :: sky:dawn:grass:hills | guard:shout:cheer | | S:THE CITY IS LOST!
+And he takes off everything :: sky:dawn:grass:hills | const:sad:down | crowngold .72 1370 .9 | S:CLINK
+And he pulls out his sword. :: sky:dawn:grass:hills | const:determined:hold:sword | | S:SHING!
+And he runs straight into :: burst:red | const:shout:hold:sword | | | run
+And nobody ever saw him again. :: sky:dawn:grass:hills | | crowngold .5 1370 1 |
+And that's the end of the Roman :: sky:sunset:grass:hills | | ruins .5 1330 1.2 | T:2,200 YEARS
+So by the rules back then, if :: stormfield | janis:angry:down lady:sad:down | |
+And tens of thousands were :: stormfield | lady:sad:cover kid:sad:down | |
+There were people who'd run to :: church | monk:sad:down lady:sad:down kid:sad:cover | door .85 1330 1 |
+And that afternoon, Mehmed rode :: field | mehmed:determined:down | church .78 1330 1 | T:MEHMED THE CONQUEROR
+And he stopped the looting early. :: field | mehmed:angry:up janis:shock:down | | B:ENOUGH!
+And he picked up some dirt :: field | mehmed:sad:down | church .78 1330 1 |
+And he turned it into a mosque. :: sky:day:street:asia | zag:happy:down janis:happy:down | | 
+And then he went, and he walked :: sky:dusk:grass:hills | mehmed:sad:down | ruins .75 1330 1.1 | S:TAP... TAP... TAP...
+And he's standing in an empty :: hall | mehmed:sad:down | |
+And he built it back up. :: sky:day:street:asia | mehmed:happy:point | | S:BUILD! BUILD!
+He brought in Christians, and :: sky:day:street:asia | monk:happy:down lady:happy:down janis:happy:wave | | S:WELCOME!
+And a lot of Greek scholars :: town | grant:happy:hold:letter monk:happy:hold:letter | | T:HELLO, ITALY
+And it got a lot more expensive :: town | venice:shock:hold:gold | sack .75 1330 1 PEPPER | S:HOW MUCH?!
+So sailors in Portugal, and :: sea | sailor:happy:hold:paper | ship .75 1290 .8 #f0e6d4 | B:LET'S GO AROUND!
+There's a highway that goes :: field | | walls .5 1310 .8 ; car .5 1400 1 | S:HONK! HONK!
+And people grow vegetables in :: field | lady:happy:hold:shovel | potatoes .7 1370 .8 ; walls .5 1290 .3 | S:LETTUCE!
+You can go and buy a head :: field | kid:laugh:cheer lady:happy:down | walls .5 1290 .3 | B:FRESH FROM THE DITCH!
+And the big chain's still there :: hall | kid:shock:point | | T:AT THE MUSEUM
+The links are as long as :: hall | kid:happy:up | | S:THIS BIG!
+If you're Greek, it's one of :: burst:blue | lady:sad:down | | T:THE SADDEST DAY
+And if you're Turkish, it's :: burst:red | janis:happy:cheer | | T:THE PROUDEST DAY
+So which side would you be on? :: field | guard:neutral:point janis:neutral:point | walls .5 1290 .4 | S:PICK A SIDE!

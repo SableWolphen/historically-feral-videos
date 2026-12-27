@@ -2,14 +2,16 @@
 import os, re, glob, json, shutil, subprocess as sp
 S = '/tmp/claude-0/s/372052600955/scratchpad/tale/'; H = '/home/claude/hf/'; R = H + 'comic/long/'; new = []
 sh = lambda c: sp.run(c, shell=True, capture_output=True, text=True, cwd=H)
-for f in sorted(glob.glob(S + '[0-9]*.mp4')):
+for f in sorted([x for x in glob.glob(S + '[0-9]*.mp4') if '.sq.' not in x and not os.path.islink(x)]):
     n = os.path.basename(f)[:-4]
     if os.path.exists(R + n + '.mp4') and os.path.getmtime(R + n + '.mp4') >= os.path.getmtime(f): continue
     q = json.loads(sh(f'ffprobe -v error -show_entries format=duration,size:stream=codec_type,width,height,duration -of json {f}').stdout); v = [s for s in q['streams'] if s['codec_type'] == 'video'][0]; a = [s for s in q['streams'] if s['codec_type'] == 'audio'][0]; d = float(q['format']['duration']); mb = int(q['format']['size']) / 1e6
     lo = sh(f'ffmpeg -v info -i {f} -af loudnorm=print_format=summary -vn -f null - 2>&1 | grep "Input Integrated"').stdout.split(); lu = float(lo[2]); bl = sh(f'ffmpeg -v info -i {f} -vf fps=1,blackdetect=d=1.5:pix_th=0.04 -an -f null - 2>&1 | grep -c black_start').stdout.strip()
+    if mb >= 97:   # a little too big for GitHub: squeeze the picture part, keep the sound
+        k = int(94e6 * 8 / d / 1000 - 118); t = f[:-4] + '.sq.mp4'; sh(f'ffmpeg -v error -y -i {f} -c:v libx264 -preset fast -crf 25 -maxrate {k}k -bufsize 4M -tune animation -pix_fmt yuv420p -g 240 -c:a copy -movflags +faststart {t}.part.mp4 && mv {t}.part.mp4 {f}'); mb = os.path.getsize(f) / 1e6
     ok = d >= 895 and mb < 97 and v['width'] == 1920 and abs(float(v['duration']) - float(a['duration'])) < 1 and -16 < lu < -12 and bl == '0'
     print(n, f'{int(d // 60)}:{int(d % 60):02d} {mb:.0f} MB {lu} LUFS black {bl}', 'OK' if ok else 'PROBLEM', flush=True)
-    if ok: [shutil.copy(S + n + e, R) for e in ('.mp4', '.jpg', '.srt', '.txt')]; new.append(n)
+    if ok: [shutil.copy(S + n + e, R) for e in ('.mp4', '.jpg', '.srt', '.txt')]; new.append(n); os.remove(f); os.symlink(R + n + '.mp4', f)   # one copy on disk is enough
 rows = []
 for f in sorted(glob.glob(R + '[0-9]*.mp4')):
     n = os.path.basename(f)[:-4]; d = float(sh(f'ffprobe -v error -show_entries format=duration -of csv=p=0 {f}').stdout); t = open(R + n + '.txt', encoding='utf8').readline().strip(); rows.append(f'| {int(n[:2])} | {t} | {int(d // 60)}:{int(d % 60):02d} | Made, waiting for go |')

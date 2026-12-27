@@ -1,0 +1,163 @@
+The sky's blue. :: field | kid:happy:cheer kid2:happy:cheer | house .8 1330 .9 | S:BLUE SKY!
+So people open up their windows. :: home | wife:happy:up | | S:FRESH AIR!
+They hang out the laundry. :: field | wife:happy:down | pants .72 1330 1 ; coat .88 1330 1 | S:FLAP FLAP
+And then in the middle of the :: field | wife:shock:cover kid:worried:cover | | S:BRRR! SO COLD!
+And there are birds. :: field | kid:shock:point | | S:SCREEECH! SCREEECH!
+And people look up, to see :: field | farmer:worried:chin wife:worried:chin | | B:WHAT ARE THEY RUNNING FROM?
+And there's a wall. :: field | farmer:shock:cover | dustwall .5 1290 .9 | S:A WALL?!
+It's thousands of feet high. :: field | | dustwall .5 1290 1.1 ; house .5 1370 .5 | S:THOUSANDS OF FEET!
+It's moving at sixty miles :: field | kid:shock:down kid2:shock:down | dustwall .5 1290 1 | S:60 MILES AN HOUR! | run
+It used to be somebody's field. :: burst:red | farmer:sad:down | sack .75 1430 1.3 DIRT | S:MY FARM?!
+And when it hit, the sun went out. :: nfield | farmer:shock:cover wife:shock:cover | | S:LIGHTS OUT! | dark
+People got down on their knees :: nfield | wife:sad:cover farmer2:sad:cover | | S:THE END?! | dark
+We did it. :: burst:red | farmer:gag:point farmer2:gag:point | | S:WE DID IT.
+And it was one of the biggest :: burst:blue | farmer:shock:cover | | S:OOPS!
+And he did it with the best timing :: burst:gold | bennett:grin:wave | bigclock .75 1330 1 4.00 | S:PERFECT TIMING!
+And it's windy. :: field | cowboy:gag:cover | | S:WHOOOOSH!
+And for thousands of years, it :: field | native:smile:down | tallgrass .3 1370 1 ; tallgrass .7 1370 1 ; tallgrass .85 1370 1 | S:GRASS! GRASS! GRASS!
+It's called buffalo grass. :: field | native:happy:point | tallgrass .72 1370 1.2 | T:BUFFALO GRASS
+But the roots go down, and :: burst:gold | | roots .5 1330 1.3 | S:DOWN, DOWN, DOWN!
+It didn't matter if it didn't :: field | | sun .75 800 1 ; tallgrass .3 1370 1 ; tallgrass .7 1370 1 | S:NO RAIN? NO PROBLEM!
+It didn't matter how hard the wind :: stormfield | | tallgrass .25 1370 1 ; tallgrass .5 1370 1 ; tallgrass .75 1370 1 | S:STILL HERE!
+And millions of buffalo lived :: field | | buffalo .25 1330 .8 ; buffalo .5 1370 1 ; buffalo .78 1330 .8 | S:THUNDER! THUNDER!
+And the Comanche, and other :: field | native:happy:wave | buffalo .75 1330 .9 ; tent .3 1290 .5 | T:THE COMANCHE
+And then the government sent :: stormfield | sen1:angry:point native:sad:down | |
+And hunters killed almost every :: sky:dusk:grass:hills | native:sad:down | bones .72 1370 1 |
+And even they looked at it, and :: field | cowboy:determined:point | cow .75 1370 .9 | B:DON'T EVER PLOW IT!
+There's not enough water. :: field | cowboy:gag:shrug | pail .75 1370 1 | S:DRIP.
+And then the train companies :: town | seller:grin:chin | train .75 1290 .7 | S:$$$!
+So they printed up these :: town | seller:grin:point | tree .75 1330 .8 | B:RIVERS! TREES!
+And there were these men who'd :: field | seller:smug:point farmer:shock:chin | | S:"RAIN FOLLOWS THE PLOW!"
+So if you dig up the ground :: burst:blue | seller:grin:cheer | bigcloud .75 900 .6 | S:DIG = RAIN?!
+And there was a real college :: hall | sen2:smug:point | | B:TRUST ME, I'M A PROFESSOR
+And if you were a poor family :: town | farmer:worried:chin wife:happy:point | paper .75 1330 1 | S:FREE FARM!
+So people came. :: field | farmer:happy:wave wife:happy:wave | wagon .75 1330 1 | S:HERE WE COME!
+And the government would give :: field | sen1:happy:point farmer:happy:cheer | | B:JUST FARM IT!
+And you'd build yourself a house :: field | farmer:smug:point | turfhouse .72 1330 1 | S:A DIRT HOUSE!
+And then the First World War starts. :: stormfield | | cannon .3 1330 1 ; blast .75 1250 .7 | S:BOOM! | shake
+And the price of wheat goes from :: burst:gold | farmer:laugh:cheer | coins .75 1430 1.3 | S:80 CENTS TO $2!
+And the government's telling :: town | sen1:determined:point | sack .75 1330 1 WHEAT | B:WHEAT WINS WARS!
+And right then, along comes the tractor. :: field | farmer:shock:cheer | tractor .72 1370 1 | S:PUTT PUTT PUTT!
+It used to take you a whole day :: field | farmer2:tired:down | | T:3 ACRES A DAY
+And now you can do fifty. :: field | farmer:grin:cheer | tractor .72 1370 1.1 | S:50 ACRES! | run
+So they plowed all night. :: nfield | farmer:tired:down | tractor .72 1370 1 | S:PUTT PUTT... ZZZ
+They called them "suitcase farmers." :: town | seller:smug:wave | chest .75 1330 .9 | T:SUITCASE FARMERS
+And he'd come out on the train :: field | seller:grin:point | tractor .75 1370 1 | S:RIIIIP!
+And then he'd go home, and he'd :: town | seller:grin:hold:cash | train .75 1290 .7 | B:SEE YOU ON PAYDAY!
+In just the last half of the :: field | | tractor .2 1330 .8 ; tractor .5 1370 .9 ; tractor .8 1330 .8 | S:RIP! RIP! RIP!
+It'd taken thousands of years :: field | native:sad:down | tallgrass .75 1370 .7 |
+And it rained that whole time. :: stormfield | farmer:laugh:cheer wife:laugh:cheer | wheat .8 1330 1.2 | S:RAIN! | rain
+And then it's 1929, and the stock :: city | sen2:shock:cheer | | S:CRASH!
+And now there's so much wheat :: field | farmer:shock:shrug | sack .3 1370 1 WHEAT ; sack .72 1370 1 WHEAT ; sack .87 1370 1 WHEAT | S:TOO MUCH!
+There were piles of it just :: field | farmer2:gag:cover | sack .72 1370 1.3 WHEAT | S:PEE-YEW! | stink
+And so what do you do, if you've :: home | farmer:worried:hold:paper wife:worried:down | | B:HOW DO WE PAY?
+And then a lot of them just gave :: field | farmer2:sad:wave | | S:I QUIT
+And they left the ground open. :: sky:dusk:mud | | |
+And in 1931, it stopped raining. :: sky:gold:mud | farmer:worried:up | sun .75 850 1 | S:NO RAIN
+So the wind blows, like it always :: sky:gold:mud | farmer:worried:cover | | S:WHOOOOSH!
+And the first big one came in 1932. :: field | farmer:shock:point | dustwall .5 1290 .9 | T:1932
+And the weather people didn't :: office | reporter:gag:shrug | | B:IT'S A... UM...
+And the next year, it was thirty-eight. :: burst:red | farmer:shock:cover | | S:38 STORMS!
+And they came in colors. :: field | kid:shock:chin | dustwall .5 1290 .9 | T:BLACK = KANSAS
+And if it was red, it was :: sky:red:field | kid2:shock:point | | T:RED = OKLAHOMA
+And the yellow ones were :: sky:gold:mud | kid:gag:shrug | | T:YELLOW = TEXAS
+They'd put wet sheets up over :: home | wife:determined:up | | S:FLOP!
+And they'd stuff rags under :: home | wife:tired:down | door .75 1330 1 | S:STUFF! STUFF!
+And in the morning, you'd wake :: home | kid:shock:cover | | S:COUGH! COUGH!
+You had to set the table with :: home | wife:neutral:point | | T:PLATES UPSIDE DOWN!
+And you still ate dirt. :: home | kid2:gag:cover farmer:gag:cover | | S:CRUNCH!
+And there's so much dust :: sky:red:field | farmer2:shock:cover | zap .75 1330 1 | S:ZZZAP!
+So there were blue sparks on :: sky:red:field | | wire .3 1330 1 ; zap .6 1300 .9 | S:CRACKLE!
+If you shook somebody's hand :: burst:gold | farmer:shock:cheer farmer2:shock:cheer | zap .5 1330 1 | S:ZAP!! | shake
+Your car would just die. :: sky:red:field | farmer:gag:shrug | car .72 1370 1.2 | S:PUTT... PFFT.
+So people drove around with a chain :: sky:red:field | farmer2:smug:point | car .72 1370 1.2 | S:CLINK CLINK CLINK
+There were hundreds of thousands :: field | kid:shock:cover | bunnies .72 1370 1.2 | S:RABBITS!!!
+And they ate whatever was left. :: field | farmer:angry:cheer | bunnies .3 1370 1 ; bunnies .75 1370 1.1 | S:MUNCH! MUNCH!
+And then there were grasshoppers. :: burst:green | farmer:shock:cover wife:shock:cover | | S:BZZZZZZZZ!
+And then they'd eat the handles :: field | farmer:gag:hold:shovel | | S:CHOMP!
+And they'd eat the wash, right :: field | wife:shock:point | pants .75 1330 1 | S:MY PANTS!
+If you breathe that, every day :: hospital | farmer:sad:cover | hospitalbed .75 1330 1 |
+And there wasn't anything that :: hospital | doc:sad:down | hospitalbed .75 1330 1 |
+They handed out thousands of :: hospital | doc:determined:point wife:worried:down | | T:MASKS FOR EVERYONE
+It was mostly the babies, and :: sky:dusk:grass:hills | wife:sad:down | flower .75 1370 1 |
+You couldn't ever get away from :: home | wife:tired:cover | | S:WHOOOOO... | night
+Because they'd cleaned the whole :: home | wife:sad:down | | S:AGAIN?!
+There was a man who came to :: town | rain:grin:wave | | T:THE RAINMAKER
+He'd do it with dynamite. :: burst:red | rain:laugh:cheer | blast .75 1250 .8 | S:BOOM! RAIN!
+And they paid him five hundred :: town | farmer:happy:hold:cash rain:grin:hold:cash | | S:$500!
+And it turned out to be a day :: field | rain:gag:shrug | dustwall .5 1290 .9 | B:UH...
+And he set off his bombs anyway. :: sky:red:field | rain:laugh:cheer farmer:shock:cover | blast .75 1100 .9 | S:BOOM! BOOM! | shake
+And it did snow, a tiny bit :: snow | rain:smug:point | | B:YOU'RE WELCOME!
+And he hated that people were leaving. :: office | mccarty:angry:fist | | T:JOHN McCARTY
+And you'd sign a card. :: office | farmer:determined:hold:quill mccarty:happy:down | paper .8 1330 .9 | S:SIGN HERE!
+He wrote that the storms were :: office | mccarty:laugh:hold:quill | | B:SO BEAUTIFUL! COME SEE!
+He moved to Amarillo. :: town | mccarty:grin:wave farmer:shock:down | car .8 1330 .9 | S:BYE! | run
+It'd been three years. :: field | wife:happy:cheer kid:happy:cheer | house .8 1330 .8 | S:AHHHH!
+And it came down out of the north. :: field | | dustwall .5 1290 1.1 ; house .5 1400 .5 | S:BLACK SUNDAY
+And it covered everything, from :: nfield | | | S:... | dark
+There was a thirteen year old boy :: nfield | kid:shock:cover | | T:HARLEY, AGE 13 | dark
+And he had to crawl along the ground :: nfield | kid:worried:down | house .78 1330 .9 | S:WHERE'S MY HOUSE? | dark
+He could hear his dad calling :: nfield | farmer:shout:cheer | house .8 1330 .9 | B:HARLEY! OVER HERE! | dark
+There was a family who got out :: nfield | wife:worried:down kid2:worried:down | hut .75 1330 1 | S:KNOCK KNOCK! | dark
+And they all sat together in :: cabin | farmer:neutral:down wife:neutral:down kid2:neutral:down | | B:WHO'S THERE? WHO ISN'T? | night dark
+And there was a woman whose car :: nfield | wife:worried:cover | car .75 1370 1.1 | S:PFFT! | dark
+And her husband drove back and :: nfield | farmer2:worried:point | car .72 1370 1.1 | S:HONK! HONK! | dark run
+And they had the light bulb on. :: home | woody:neutral:up farmer:worried:down | bulb .75 1330 .7 | S:SO DIM... | night dark
+And they were saying goodbye to :: home | wife:sad:down farmer:sad:down | | B:SO LONG... | night
+And there's a twenty-two year :: home | woody:neutral:chin | guitar .75 1370 1 | S:HMMM... | night
+And it was Woody Guthrie. :: burst:gold | woody:laugh:cheer | guitar .75 1430 1 | S:WOODY GUTHRIE!
+He got that from what everybody :: home | woody:happy:down | guitar .75 1370 1 ; notes .4 800 1 | S:STRUM! STRUM! | night
+And it's one of the reasons that :: burst:blue | cowboy:happy:down | guitar .75 1430 1 | T:BOB DYLAN
+And the next day, he's typing up :: office | reporter:determined:down | | S:CLACK! CLACK! CLACK!
+And he writes about life in :: burst:red | reporter:determined:point | newspaper .75 1400 1.3 DUST_BOWL | S:"THE DUST BOWL"
+His name's Hugh Hammond Bennett. :: burst:gold | bennett:happy:wave | | T:HUGH BENNETT
+And he's a scientist, and what :: field | bennett:laugh:point | sack .75 1370 1.2 DIRT | S:I LOVE DIRT!
+And nobody would listen. :: hall | bennett:shout:point sen1:sleep:down | | B:WE'RE KILLING IT!
+The government had put out this :: hall | sen2:smug:hold:letter | | B:DIRT LASTS FOREVER!
+And Bennett said that he'd never :: burst:red | bennett:angry:fist | | S:WRONG!!!
+And he's in Washington, in front :: hall | bennett:determined:point sen1:neutral:down sen2:neutral:down | | T:WASHINGTON, D.C.
+And they're bored. :: hall | sen1:sleep:down sen2:sleep:down | | S:YAAAAWN!
+He's been getting telegrams :: hall | bennett:grin:hold:letter | | S:PSST! STORM'S COMING!
+And it's been blowing across :: field | | dustwall .5 1290 .9 ; train .75 1400 .6 | S:NEXT STOP: WASHINGTON!
+And he knows exactly what time :: hall | bennett:smug:chin | bigclock .75 1330 1 1.50 | S:ANY MINUTE NOW...
+He talks slower. :: hall | bennett:grin:down sen1:gag:down | | S:SOOOO... SLOOOW...
+He asks if there are any more :: hall | bennett:smug:point sen2:tired:shrug | | B:ANY MORE QUESTIONS? ANYONE?
+And he says, it's getting dark. :: hall | sen1:shock:point | | B:IS IT GOING TO RAIN? | dark
+And they all get up, and they :: hall | sen1:shock:cover sen2:shock:cover bennett:smug:down | | S:GASP! | dark run
+And the sky over the Capitol's :: sky:red:street:modern | | capitol .5 1330 1 | S:WHOOOOSH!
+That's somebody's farm. :: burst:red | sen2:shock:cover | sack .75 1430 1.3 DIRT | S:PLOP!
+And Hugh Bennett walks up next :: hall | bennett:smug:down sen1:shock:down | | S:STEP... STEP... | dark
+It does look like dust." :: burst:gold | bennett:grin:shrug | | S:MIC DROP!
+Not one person. :: hall | sen1:happy:up sen2:happy:up | | S:YES! YES! YES!
+And the President signed it, on :: office | fdr:happy:hold:quill bennett:happy:down | | S:SIGNED!
+Bennett says that you've got to :: field | bennett:determined:point farmer:neutral:chin | tractor .82 1330 .7 | S:NO STRAIGHT LINES!
+And you plant different things :: field | farmer:happy:down | wheat .3 1330 1 ; tallgrass .75 1370 1.2 | S:STRIPES!
+You just let the grass come back :: field | bennett:smile:down | tallgrass .3 1370 1 ; tallgrass .72 1370 1 ; tallgrass .87 1370 1 | S:SHHH... RESTING
+And the farmers said, my granddad :: field | farmer2:angry:fist | | B:GRANDPA PLOWED IT STRAIGHT!
+And so the government paid them. :: field | farmer2:grin:hold:cash bennett:smug:down | | S:OKAY, FINE!
+And President Roosevelt had an idea. :: office | fdr:happy:up | bulb .75 1330 1.3 | S:DING!
+He wanted to plant a wall of trees. :: field | fdr:laugh:point sen2:laugh:cover | tree .8 1330 .8 | S:A WALL OF TREES?!
+It was regular guys, who needed :: field | ccc:determined:hold:shovel farmer:determined:hold:shovel | tree .8 1330 .5 | S:DIG! PLANT! DIG!
+And they planted two hundred :: field | | tree .1 1330 1 ; tree .26 1330 1 ; tree .42 1330 1 ; tree .58 1330 1 ; tree .74 1330 1 ; tree .9 1330 1 | S:220 MILLION!
+You'll be driving through Kansas :: field | kid:happy:point | tree .6 1290 .8 ; tree .75 1290 .8 ; tree .9 1290 .8 ; car .72 1400 .9 | S:HEY, TREES!
+And a lot of them headed for :: desert | farmer:tired:down wife:tired:down | car .8 1330 1 | S:CALIFORNIA!
+And people out there called them :: beach | seller:smug:point farmer:sad:down | | B:OKIES!
+There were police at the state :: desert | sen1:angry:up farmer:sad:down | | S:TURN AROUND!
+Most of the people in the Dust :: field | farmer:determined:fist wife:determined:fist | house .85 1290 .6 | S:3 OUT OF 4 STAYED!
+They'd shovel out the house in :: home | farmer:tired:hold:shovel | sack .75 1330 1 DIRT | S:SCOOP! SCOOP!
+And then the kids went to school :: field | kid:happy:wave kid2:happy:wave | school .75 1330 .9 | S:RING RING!
+There were dances. :: hall | wife:laugh:cheer farmer:laugh:cheer | notes .5 850 1 | S:YEE-HAW! | run
+One lady said that they just kept :: field | wife:smile:chin | | B:NEXT YEAR...
+And then in the fall of 1939, it :: stormfield | farmer:shock:up | | S:PLIP... PLOP... | rain
+And people stood outside in it :: stormfield | farmer:sad:cheer wife:laugh:cheer kid:laugh:cheer | | S:RAIN!!! | rain
+It'd already started to work. :: burst:gold | bennett:laugh:cheer | | S:IT WORKED!
+It was the strips, and the trees :: field | bennett:happy:point | tree .75 1330 1 ; tallgrass .3 1370 1 |
+And they put the grass back. :: field | ccc:happy:down farmer:happy:down | sack .8 1370 1 SEEDS | S:ONE SEED AT A TIME
+It's called the National Grasslands. :: field | kid2:happy:point | tallgrass .72 1370 1.2 | T:NATIONAL GRASSLANDS
+And there are buffalo on some :: field | | buffalo .5 1370 1.2 | S:SNORT!
+If you walk out there, you can :: field | bennett:neutral:point | tallgrass .72 1370 1 | S:OLD GRASS!
+They put some of the buffalo back. :: field | native:happy:down | buffalo .75 1370 1 | S:WELCOME BACK!
+We found out that there's a giant :: burst:blue | farmer:shock:point | well .75 1330 1.1 | S:A SECRET LAKE!
+And it's going down. :: burst:red | farmer:worried:chin | well .75 1330 1.1 | S:GLUG... GLUG...
+And the Comanche knew it. :: field | cowboy:neutral:down native:neutral:down | tallgrass .8 1370 .8 | B:WE TOLD YOU
+Because there's a lot of people :: home | wife:happy:wave kid:happy:down | | T:ASK YOUR GRANDMA!

@@ -68,11 +68,11 @@ M(sad): You'd want it to be true.
 [quote Rain follows the plow. | an actual thing that people were told]
 
 == Part two | The great plow-up
-[pic sky:day:field | farmer happy ; wife happy ; farmer2 happy | house .5 1190 .7 ; train .82 1200 .4 | 1914 to 1929]
+[pic sky:day:field | farmer happy ; wife happy ; farmer2 happy | house .5 1190 .7 | 1914 to 1929]
 H: So people came. A lot of them were poor. And they'd never owned anything. And the government would give you the land for free, if you'd just farm it. And you'd build yourself a house out of dirt.
 H: And then the First World War starts. And Europe can't grow any food. And the price of wheat goes from about eighty cents, to two dollars. And the government's telling everyone that wheat will win the war.
 M: So everybody plants wheat.
-[pic sky:day:field | farmer happy ; farmer2 smug | car .5 1330 1.0 ; coins .82 1330 .7 | The tractor]
+[pic sky:day:field | farmer happy ; farmer2 smug | tractor .5 1330 .9 | The tractor]
 H: Everybody plants wheat. And right then, along comes the tractor. It used to take you a whole day to plow three acres, with a horse. And now you can do fifty. And you can put headlights on it. So they plowed all night.
 H: And there were people who didn't even live there. They called them "suitcase farmers." There'd be a banker, or a teacher, from the city. And he'd come out on the train, and he'd plow up a thousand acres. And then he'd go home, and he'd come back when it was time to get paid.
 [big 5 MILLION ACRES | of grass, torn up in about five years]

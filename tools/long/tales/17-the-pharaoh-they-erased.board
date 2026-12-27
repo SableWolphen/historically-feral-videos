@@ -1,0 +1,170 @@
+And there's a man up on a ladder :: desert | worker2:determined:up | templewall .7 1330 .9 | S:TAP... TAP... TAP...
+And there's a picture on the wall :: desert | | templewall .5 1330 1.2 | T:A PHARAOH
+And he's being really careful. :: desert | worker2:determined:point | templewall .72 1330 1 gone | S:CHIP! CHIP!
+And when he's done, there's a :: burst:gold | | templewall .5 1380 1.1 gone | S:WHO WAS THAT?!
+Because in Egypt, if nobody says :: egypt | priest:worried:point | | B:SAY THE NAME!
+Not just dead. :: burst:night | priest:shock:cover | | S:GONE!
+Because about three thousand years :: study | champ:shock:hold:paper | | T:3,000 YEARS LATER
+And there's a king there, with :: desert | champ:neutral:chin | templewall .75 1330 1 | B:NICE BEARD
+And all of the words say "she." :: burst:blue | champ:shock:cover | | S:"SHE"?!
+Her name was Hatshepsut. :: burst:gold | hatb:smug:wave | | S:HATSHEPSUT!
+She was one of the best builders :: desert | hatb:happy:point | obelisk .75 1330 .9 | S:BUILD! BUILD! BUILD!
+And somebody tried to scrub :: burst:red | worker2:determined:fist | templewall .75 1430 .8 gone | S:SCRUB! SCRUB!
+And who tried to erase her :: burst:blue | thut:neutral:shrug priest:neutral:shrug | | B:WASN'T ME!
+The pyramids are already a thousand :: desert | worker:happy:point | pyramid .75 1330 1.4 | T:ALREADY 1,000 YEARS OLD
+King Tut won't be born for :: egypt | boy:neutral:shrug | | S:NOT BORN YET!
+And Cleopatra's closer to us :: burst:blue | hatq:shock:cover | | S:MIND BLOWN!
+Thutmose the First. :: burst:red | dad:smug:down | | T:THUTMOSE I
+He's a big, tough soldier king. :: desert | dad:determined:hold:sword | | S:GRRRR!
+And she's his oldest daughter :: egypt | hatq:happy:wave dad:happy:down | | B:THAT'S MY GIRL!
+And when he dies, there's no :: egypt | priest:worried:shrug hatq:sad:down | crowngold .8 1330 .8 | S:NOW WHAT?
+So they do what royal families :: egypt | hatq:gag:down hubby:gag:down priest:happy:up | flower .85 1330 .8 | S:UM... OKAY
+It's how they kept it all in :: egypt | priest:neutral:shrug | | B:THE GODS DID IT TOO
+And her husband's Thutmose the :: egypt | hubby:tired:wave | | T:THUTMOSE II
+And he's kind of sick, and he :: egypt | hubby:sleep:down hatq:tired:chin | | S:ZZZZ
+And then he dies, too. :: ndesert | hatq:sad:down | flower .75 1370 1 |
+And he's a toddler. :: egypt | boy:happy:wave priest:shock:down | crowngold .8 1330 .8 | B:HI!
+And he's now Thutmose the Third :: burst:gold | boy:happy:cheer | crowngold .75 1430 1.3 | S:KING OF EGYPT!
+And he can't really run a country :: egypt | boy:gag:shrug priest:worried:hold:scroll | | B:GOO GOO?
+The queen steps in, until he's :: egypt | hatq:determined:point boy:happy:down | | B:I'LL HANDLE IT
+In the pictures, she's standing :: egypt | boy:happy:down hatq:smile:down | | T:BEHIND THE KING
+And then, a little bit at a time :: egypt | hatq:smug:chin | | S:ONE LITTLE STEP...
+And she's making offerings to :: egypt | hatq:determined:hold:flower priest:shock:down | | B:ONLY KINGS DO THAT!
+And a king needs a queen, for :: egypt | hatq:happy:point | | B:YOU GET MY OLD JOB!
+And then by about year seven :: burst:gold | hat:smug:down | crowngold .75 1430 1.4 | S:KING HATSHEPSUT!
+In their language, "queen" just :: egypt | priest:neutral:hold:scroll | | T:"QUEEN" = KING'S WIFE
+So she had to be the king. :: burst:red | hat:determined:up | | S:FINE. I'M KING.
+It's a fake one. :: egypt | hatb:grin:chin | | S:FAKE BEARD!
+It's tied on with a string. :: egypt | dad:gag:chin hatb:smug:chin | | S:BOING!
+It's part of the outfit. :: egypt | hatb:smug:point | crowngold .8 1330 .8 | T:JUST THE UNIFORM
+She put on the beard! :: burst:gold | hatb:laugh:cheer | | S:BEARD TIME!
+And everybody used to think that :: study | win:angry:point | | B:IT'S A TRICK!
+Because the words right next :: desert | hatb:smug:point | templewall .75 1330 1 | B:READ THE SIGN!
+She wants you to know. :: burst:red | hatb:laugh:shrug | | S:BOTH!
+One of those is where we get :: egypt | hat:neutral:down | temple .78 1330 .6 | T:"PHARAOH" = BIG HOUSE
+It used to be the palace. :: desert | hat:happy:point | temple .72 1330 1 | S:BIG HOUSE!
+She tells them a story. :: egypt | hat:smug:point worker:neutral:down worker2:neutral:down | | B:GATHER ROUND!
+And it says that the great god :: burst:gold | priest:shock:cover | sun .75 900 1 | S:AMUN!
+And he said that he picked her :: burst:gold | hat:laugh:cheer | | S:CHOSEN ONE!
+And she's got the priests :: egypt | priest:grin:up hat:smug:down | | B:YEP. THE GODS SAID SO
+You've got to understand that :: desert | dad:angry:hold:sword hubby:tired:hold:sword | | S:CONQUER! CONQUER!
+And she did send out the army :: desert | thut:determined:hold:sword | tent .8 1330 .9 | 
+She fixes temples that had been :: desert | worker:happy:up hat:happy:point | temple .75 1330 .9 | S:FIXED!
+She put up these giant stone :: desert | hat:happy:up | obelisk .75 1330 1 | S:WHOOOA!
+And they're each cut out of just :: desert | worker:tired:shrug | rock .75 1370 1.2 | S:ONE ROCK!
+They had balls of really hard :: desert | worker:tired:fist worker2:tired:fist | rock .8 1370 1 | S:BONK! BONK! BONK!
+She had it carved right there :: desert | hat:smug:point | obelisk .75 1330 1 | T:DONE IN 7 MONTHS!
+And there's another one, that's :: desert | worker:neutral:point | rock .72 1370 1.4 | T:THE BIGGEST ONE EVER
+And it cracked. :: burst:red | worker:shock:cover worker2:shock:cover | rock .5 1430 1.2 | S:CRACK! | shake
+So they just left it there. :: desert | worker:gag:shrug worker2:gag:shrug | rock .8 1370 1.2 | B:LUNCH?
+And it weighs about three hundred :: burst:blue | worker:shock:up | obelisk .75 1400 1 | S:SO HEAVY!
+And she had the tops covered :: desert | hat:happy:point | obelisk .75 1330 1 ; sparkles .75 700 1 | S:BLING!
+So when the sun came up, it'd :: sky:gold:sand | | obelisk .35 1330 1 ; obelisk .65 1330 1 ; sun .5 900 .9 | S:SHINY!
+In Egypt, a building's a machine :: burst:gold | worker:happy:point priest:happy:point | | B:HATSHEPSUT! HATSHEPSUT!
+It's built right up against :: sky:day:sand:mountains | hat:smug:down | temple .72 1330 1.1 | S:HER MASTERPIECE!
+And ramps, and gardens. :: sky:day:sand:mountains | | temple .5 1330 1.2 ; tree .15 1370 .8 ; tree .85 1370 .8 |
+It looks like it's modern. :: sky:day:sand:mountains | win:shock:point | temple .72 1330 1.1 | B:WHO BUILT THIS? LAST WEEK?
+And people still say that it's :: burst:gold | win:happy:cheer | temple .75 1430 .9 | S:WOW!
+And the man who ran the job was :: egypt | sen:smug:wave | | T:SENENMUT
+His parents weren't anybody. :: desert | sen:neutral:shrug | hut .8 1330 .9 | B:JUST A REGULAR GUY
+And he ends up with something :: burst:blue | sen:laugh:cheer | | S:90 JOB TITLES!
+And he's her daughter's teacher. :: egypt | sen:happy:hold:scroll hatq:happy:down | | S:A! B! C!
+There's a cave, right above :: cave | worker:happy:hold:mug worker2:happy:hold:mug | | T:BREAK ROOM
+And somebody drew a really rude :: cave | worker2:laugh:point worker:laugh:cover | | S:TEE HEE HEE!
+But he hid little pictures of :: egypt | sen:grin:chin | stonedoor .75 1330 1 | S:SHHH!
+So when you'd open one up :: egypt | priest:neutral:point | stonedoor .75 1330 1 | S:HIDDEN!
+There was this place, called Punt. :: burst:blue | hat:happy:chin | | S:PUNT!
+And it's where incense came from. :: jungle | punt:happy:hold:pot | chest .75 1330 1 | S:SMELLS GREAT!
+And nobody had been there for :: study | priest:neutral:hold:scroll | | T:A FAIRY TALE?
+So she sent five ships. :: sea | | ship .15 1290 .55 #f0e6d4 ; ship .33 1330 .6 #f0e6d4 ; ship .5 1290 .55 #f0e6d4 ; ship .68 1330 .6 #f0e6d4 ; ship .86 1290 .55 #f0e6d4 | S:FIVE SHIPS!
+If you're a king that some :: egypt | priest:worried:chin worker:worried:chin | | B:IS SHE REALLY KING?
+And you want to come home with :: burst:gold | hat:grin:point | chest .75 1430 1.4 | S:BOATLOADS OF GOLD!
+And they had to carry those :: desert | worker:tired:up worker2:tired:up | raft .8 1370 .8 | S:SO! HOT!
+And put them together, on the :: beach | worker:tired:fist | ship .72 1290 .9 #f0e6d4 | S:BANG! BANG!
+And they found it. :: burst:gold | worker:laugh:cheer worker2:laugh:cheer | | S:LAND HO!!!
+There are houses, up on stilts :: jungle | punt:happy:wave | hut .72 1150 .8 | T:HOUSES ON STILTS
+And there's fish that are so :: sea | doc:happy:point | | B:I KNOW THAT FISH!
+And there's the queen of Punt :: jungle | puntq:happy:wave | flower .75 1330 1 | T:THE QUEEN OF PUNT
+And the writing says, "This is :: egypt | worker2:grin:hold:quill | templewall .75 1330 .9 | S:HEE HEE!
+And they brought back gold, and :: sea | worker:happy:down sen:happy:hold:gold | chest .8 1330 1 | S:TREASURE!
+And they brought back thirty-one :: deck | worker:tired:up | tree .3 1330 .8 ; tree .7 1330 .8 ; tree .87 1330 .8 | S:31 TREES!
+And she planted them out in :: sky:day:sand:mountains | hat:happy:hold:shovel | tree .3 1330 1 ; tree .75 1330 1 | S:MY GARDEN!
+And it's the first time that :: burst:gold | hat:smug:point | tree .75 1430 1.3 | S:A FIRST!
+It's one of the great mysteries. :: study | doc:gag:shrug champ:gag:shrug | | S:WHERE IS IT?!
+But a few years ago, scientists :: lab | doc:shock:point | mummy .75 1370 .9 | T:BABOON MUMMIES!
+So it was the baboons that :: burst:gold | doc:laugh:cheer | | S:THANKS, BABOONS!
+Because he's not little anymore. :: desert | thut:determined:fist | | S:ALL GROWN UP!
+And he's in charge of the army. :: desert | thut:determined:point worker:determined:hold:sword worker2:determined:hold:sword | | S:HUP! HUP! HUP!
+That's the big question! :: burst:red | thut:neutral:chin | | S:HE COULD HAVE...
+For twenty years. :: egypt | thut:happy:down hat:happy:down | | T:20 YEARS OF PEACE
+And then she died. :: ndesert | thut:sad:down | flower .75 1370 1.1 | T:1458 BC
+And he buried her like a king :: ndesert | thut:sad:hold:flower priest:sad:down | |
+And he went off, and he became :: desert | thut:determined:hold:sword | | S:CHARGE!
+He won seventeen wars. :: burst:gold | thut:laugh:cheer | | S:17 AND 0!
+And then twenty years go by. :: desert | thut:tired:down | |
+The pictures get scratched out. :: desert | worker2:determined:fist | templewall .72 1330 1 gone | S:SCRATCH!
+The name gets cut off, and they :: egypt | worker:neutral:hold:quill | | S:SWAP!
+They built a wall around her :: desert | worker:determined:up | obelisk .75 1330 1 ; walls .75 1330 .4 | S:NOTHING TO SEE HERE
+And they pull all of her statues :: desert | worker:determined:down worker2:determined:down | kingstatue .75 1330 .95 | S:PULL!
+And they smash them. :: burst:red | worker2:angry:fist | rubble .75 1430 1.4 | S:SMASH! | shake
+And they throw them in a pit. :: desert | worker:tired:shrug | pit .72 1370 1 ; rubble .72 1370 .8 | S:CLUNK!
+And for three thousand years :: ndesert | | pyramid .3 1330 1.2 ; pyramid .7 1330 1.6 | | S:...
+She's not on the lists of kings. :: study | champ:neutral:hold:scroll | | B:HER NAME'S MISSING
+And then a Frenchman named :: study | champ:laugh:cheer | scroll .75 1330 1 | S:I CAN READ IT!
+And he goes to that temple. :: desert | champ:happy:down | temple .75 1330 1 |
+And he's so confused. :: burst:blue | champ:gag:shrug | | S:HUH?!
+He wrote that he was surprised :: study | champ:shock:hold:quill | | B:A KING... WITH A BEARD... SHE?
+And they're digging right in :: desert | win:determined:hold:shovel | temple .75 1290 .7 | S:DIG DIG DIG!
+And they find two huge pits. :: desert | win:shock:point | pit .72 1370 1.2 | S:WHOA!
+And they're full of broken faces. :: desert | win:shock:cover | rubble .72 1370 1.5 | S:THOUSANDS OF PIECES!
+So whoever did it wanted ::  burst:blue | worker2:grin:shrug | | S:VERY, VERY SURE
+It looks like a crime scene. :: burst:red | win:worried:chin | rubble .75 1430 1.3 | S:WHO DID THIS?!
+It was like doing a hundred jigsaw :: study | win:tired:chin | rubble .72 1370 1.2 | S:THIS ONE? NO. THIS ONE?
+And it's her face. :: burst:gold | win:laugh:cheer hatq:smile:down | | S:THERE SHE IS!
+You can go and see her in New :: hall | doc:happy:point | kingstatue .75 1330 .95 | T:NEW YORK
+And then the experts decided :: study | win:smug:point champ:neutral:chin | | B:I KNOW WHAT HAPPENED!
+She stole the crown from a sweet :: burst:red | hatb:grin:up boy:sad:down | | S:HEE HEE HEE!
+And one of them called her :: study | win:angry:hold:quill | | B:VAIN! AMBITIOUS!
+And so when he finally got big :: burst:red | thut:shout:fist | rubble .75 1430 1 | S:SMASH!
+And everybody believed that :: hall | carter:neutral:down champ:neutral:down | | T:FOR 50 YEARS
+There are plenty of kings who :: egypt | dad:grin:shrug | crowngold .8 1330 .8 | B:NICE THRONE. MINE NOW.
+And those guys get called "ambitious :: egypt | dad:smug:wave hubby:happy:up | | S:WHAT A GO-GETTER!
+In 2025, a researcher named Jun :: study | doc:determined:down | chest .75 1330 1 | T:2025!
+And he read all of the notes :: study | doc:neutral:hold:paper | paper .75 1330 1.2 | S:FLIP... FLIP...
+And they weren't smashed up :: burst:blue | doc:shock:point | kingstatue .75 1400 .95 | S:THE FACE IS FINE?!
+The neck, and the waist, and :: study | doc:determined:point | kingstatue .75 1330 .95 | S:SNAP! SNAP! SNAP!
+And the Egyptians did that to :: egypt | priest:neutral:shrug | kingstatue .78 1330 .95 | T:KINGS TOO!
+It was sort of alive. :: egypt | priest:shock:cover | kingstatue .75 1330 .95 ; sparkles .75 900 1 | S:IT'S ALIVE!
+So when a king was gone, and :: egypt | priest:determined:point | kingstatue .75 1330 .95 | S:CLICK. OFF!
+And most of the rest of the damage :: desert | worker:happy:up worker2:happy:up | rubble .8 1370 1 | B:FREE BRICKS!
+That was on purpose. :: burst:red | thut:neutral:chin | templewall .75 1430 .8 gone | S:ON PURPOSE
+They left the queen parts alone. :: desert | doc:neutral:point | templewall .72 1330 .9 | T:QUEEN PARTS: FINE
+He was old. :: egypt | thut:tired:down boy:neutral:down | crowngold .8 1330 .8 | B:SOON THIS IS YOURS
+And there might've been somebody :: egypt | thut:worried:chin priest:worried:down | | S:UH OH...
+From one Thutmose, to the next :: egypt | dad:neutral:down hubby:neutral:down thut:neutral:down | | T:DAD, DAD, DAD
+And she's a bump in the road. :: burst:blue | hatb:angry:shrug | | S:A BUMP?!
+It was paperwork. :: study | thut:tired:hold:quill | paper .75 1330 1.2 | S:STAMP!
+And it was empty. :: cave | carter:shock:shrug | | S:EMPTY!
+And back in 1903, a man named :: desert | carter:happy:point | stonedoor .75 1330 1 | T:HOWARD CARTER
+There's two old ladies. :: cave | carter:neutral:hold:lamp | mummy .35 1400 .9 ; mummy .75 1400 .9 | S:HELLO?
+And the other one's just lying :: cave | carter:gag:chin | mummy .72 1400 1.1 | B:NOBODY SPECIAL
+And he locks it back up. :: desert | carter:neutral:wave | stonedoor .75 1330 1 | S:CLICK!
+So in 2007, there's an archaeologist :: lab | zahi:determined:point | | T:ZAHI HAWASS
+And there's this one little :: lab | zahi:happy:hold:letter | chest .72 1330 .8 | S:HER NAME'S ON IT!
+And it's got her insides in it. :: burst:green | doc:gag:cover | chest .75 1430 1 | S:EWWWW!
+And there's something else :: lab | zahi:shock:chin | chest .72 1330 1 | S:RATTLE! RATTLE!
+And it's a back tooth. :: burst:blue | doc:shock:point | tooth .75 1430 1.3 | S:A TOOTH!
+So they go and they scan all :: lab | doc:determined:down | mummy .72 1370 1 | S:BEEP... BEEP...
+And there's this old lady, off :: lab | zahi:shock:point | mummy .72 1370 1 | B:THE LADY ON THE FLOOR!
+And there's one root still in it. :: burst:red | zahi:shock:cover doc:shock:cover | tooth .5 1430 1 | S:NO WAY!
+The lady that Howard Carter left :: burst:gold | hat:laugh:cheer | mummy .75 1430 .9 | S:THE KING OF EGYPT!
+There was supposed to be DNA :: study | doc:neutral:shrug | | B:A REALLY GOOD GUESS
+And she'd had a hard time. :: egypt | hatq:tired:cover | |
+And it was a skin cream. :: egypt | hatq:neutral:hold:pot | |
+She had itchy skin. :: egypt | hatq:gag:cover | | S:SCRATCH SCRATCH
+Because there's something that :: desert | hat:worried:chin | obelisk .75 1330 1 | 
+She wondered what people were :: ndesert | hat:worried:down | obelisk .75 1330 1 | B:WILL THEY REMEMBER ME?
+And they built a wall around :: desert | worker:determined:point | obelisk .75 1330 1 ; walls .75 1330 .4 |
+It kept the wind off. :: sky:storm:sand | hat:smug:down | obelisk .75 1330 1 | S:WHOOOOSH!
+It's one of the best ones that's :: burst:gold | hat:laugh:cheer | obelisk .75 1400 1 | S:STILL STANDING!
+So go ahead, and put it in the :: burst:gold | hatb:happy:point | | S:SAY HER NAME!

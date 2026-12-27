@@ -280,3 +280,111 @@ def bigclock(c, t, o):   # opt HH.MM
 def coconuts(c, t, o):
     for x, y in ((-130, -62), (0, -62), (130, -62), (-66, -165), (66, -165), (0, -262)):
         cel(c, ellipse_path(x, y, 70, 64), '#7a4a2c', light=(12, -10), lw=OUT); [flat(c, ellipse_path(x + a, y + b, 9, 9), '#2c1810', lw=0) for a, b in ((-14, -14), (14, -14), (0, 10))]
+@pr
+def icon(c, t, o):   # an old holy picture in a gold frame
+    box(c, -150, -400, 300, 400, '#d8a83a'); box(c, -118, -368, 236, 336, '#e8c860', 7); cel(c, ellipse_path(0, -240, 84, 84), '#ffe9a0', lw=7); cel(c, P(('M', -84, -34), ('C', -90, -170, -60, -300, 0, -306), ('C', 60, -300, 90, -170, 84, -34), ('Z',)), '#3a4a8a', light=(10, -8), lw=7); cel(c, ellipse_path(0, -232, 38, 48), '#c89a6a', lw=6)
+@pr
+def pigeon(c, t, o):   # a white pigeon
+    k = 6 * math.sin(t * 5); line(c, [(-14, -40), (-14, 0)], lw=10, c='#d8705a'); line(c, [(26, -40), (26, 0)], lw=10, c='#d8705a')
+    cel(c, P(('M', -230, -70), ('L', -110, -150), ('C', -60, -230, 40, -230, 60, -250 + k), ('C', 60, -330 + k, 160, -340 + k, 160, -260 + k), ('C', 160, -120, 110, -30, 0, -30), ('C', -70, -30, -110, -60, -230, -70), ('Z',)), '#f8f8ff', light=(12, -10), lw=OUT)
+    cel(c, P(('M', -130, -110), ('C', -60, -210, 20, -190, 40, -150), ('C', 10, -80, -60, -70, -130, -110), ('Z',)), '#d8dcec', light=(8, -8), lw=8)
+    cel(c, poly_path([(156, -286 + k), (206, -266 + k), (154, -250 + k)]), '#e8a040', lw=7); flat(c, ellipse_path(118, -282 + k, 12, 13), INK, lw=0); flat(c, ellipse_path(122, -286 + k, 4, 4), '#ffffff', lw=0)
+@pr
+def zap(c, t, o):   # electric sparks
+    r = random.Random(int(t * 12)); 
+    for a in range(-4, 5):
+        x = y = 0; L = [(0, -300)]
+        for i in range(1, 5): L.append((a * 34 * i + r.uniform(-34, 34), -300 - i * 60 + abs(a) * 26 * i / 2 + r.uniform(-30, 30)))
+        line(c, L, lw=22, c='#5a8af0'); line(c, L, lw=9, c='#f4fbff')
+@pr
+def falls(c, t, o):   # a big waterfall
+    cel(c, P(('M', -420, 0), ('L', -400, -420), ('L', 400, -420), ('L', 440, 0), ('Z',)), '#6a7a5a', light=(14, -10), lw=OUT); cel(c, P(('M', -250, 20), ('L', -240, -426), ('Q', 0, -460, 240, -426), ('L', 260, 20), ('Z',)), '#6ab4dc', light=(12, -8), lw=OUT)
+    for i in range(8): y = (t * 260 + i * 83) % 330; x = -205 + i * 58; line(c, [(x, -400 + y), (x, -330 + y)], lw=11, c='#e8f8ff')
+    for i in range(7): cel(c, ellipse_path(-270 + i * 90, 12 + 8 * math.sin(t * 4 + i), 62, 42), '#f4fbff', lw=7)
+@pr
+def obelisk(c, t, o):   # tall stone needle with a gold tip
+    cel(c, poly_path([(-70, 0), (-48, -720), (48, -720), (70, 0)]), '#d8b078', light=(12, -8), lw=OUT); cel(c, poly_path([(-48, -720), (0, -800), (48, -720)]), '#ffd450', light=(8, -6), lw=OUT); box(c, -110, -30, 220, 40, '#c89c64', OUT)
+    for i, k in enumerate((0, 1, 2, 0, 3, 1, 2, 3)): glyph(c, 0, -90 - i * 76, .62, k)
+def glyph(c, x, y, s, k):
+    c.save(); c.translate(x, y); c.scale(s, s); q = '#7a4a2a'
+    if k == 0: cel(c, ellipse_path(0, -30, 30, 18), '#f0dcb0', lw=6); flat(c, ellipse_path(0, -30, 9, 9), q, lw=0)
+    elif k == 1: cel(c, ellipse_path(0, -52, 14, 18), '#f0dcb0', lw=6); line(c, [(0, -34), (0, 6)], lw=9, c=q); line(c, [(-26, -24), (26, -24)], lw=9, c=q)
+    elif k == 2: [line(c, [(-34, -8 - j * 20), (-17, -18 - j * 20), (0, -8 - j * 20), (17, -18 - j * 20), (34, -8 - j * 20)], lw=7, c=q) for j in range(3)]
+    else: cel(c, ellipse_path(0, -32, 24, 24), '#e0a040', lw=6)
+    c.restore()
+@pr
+def templewall(c, t, o):   # carved wall; opt gone = the figure has been chiselled out
+    box(c, -430, -640, 860, 640, '#dcb882'); box(c, -460, -690, 920, 60, '#c89c64', OUT)
+    for r in range(3):
+        for i in range(3): glyph(c, -340 + i * 78, -430 + r * 170, 1.05, (r * 2 + i) % 4); glyph(c, 186 + i * 78, -430 + r * 170, 1.05, (r + i * 3 + 1) % 4)
+    fig = P(('M', -76, -40), ('L', -56, -250), ('L', -96, -330), ('L', -52, -380), ('C', -62, -440, -60, -560, 0, -580), ('C', 60, -560, 62, -440, 52, -380), ('L', 96, -330), ('L', 56, -250), ('L', 76, -40), ('Z',))
+    if o == 'gone': cel(c, fig, '#a87e50', light=(-10, 10), lw=OUT); r = random.Random(3); [line(c, [(x, y), (x + 16, y + 20)], lw=5, c='#7a5634') for x, y in ((r.uniform(-50, 34), r.uniform(-540, -80)) for _ in range(22))]
+    else: cel(c, fig, '#e8a848', light=(12, -10), lw=OUT); line(c, [(-26, -480), (-8, -480)], lw=9); line(c, [(12, -480), (30, -480)], lw=9); cel(c, poly_path([(-14, -424), (14, -424), (8, -350), (-8, -350)]), '#4a6ac0', lw=7)
+@pr
+def mummy(c, t, o):   # a wrapped mummy lying down
+    cel(c, P(('M', -300, 0), ('C', -340, -60, -300, -120, -230, -110), ('C', -180, -130, 200, -120, 290, -90), ('L', 300, -10), ('Z',)), '#e8dcc0', light=(12, -10), lw=OUT); [line(c, [(x, -112 + abs(x) * .03), (x + 34, -4)], lw=6, c='#b8a884') for x in range(-190, 260, 52)]; [flat(c, ellipse_path(x, -72, 9, 7), INK, lw=0) for x in (-276, -246)]
+@pr
+def tooth(c, t, o): cel(c, P(('M', -110, -300), ('C', -130, -180, -100, -150, -90, -90), ('C', -84, -20, -60, 10, -46, -20), ('C', -30, -90, -20, -130, 0, -130), ('C', 20, -130, 40, -110, 46, -76), ('L', 70, -96), ('C', 100, -150, 130, -180, 110, -300), ('C', 90, -360, 30, -340, 0, -326), ('C', -30, -340, -90, -360, -110, -300), ('Z',)), '#fff8e8', light=(16, -12), lw=OUT)
+@pr
+def kingstatue(c, t, o):   # stone statue of a pharaoh
+    k = '#d8b88a'; box(c, -130, -70, 260, 80, '#c0a070'); cel(c, P(('M', -80, -70), ('L', -70, -300), ('L', -104, -390), ('L', -40, -420), ('L', 40, -420), ('L', 104, -390), ('L', 70, -300), ('L', 80, -70), ('Z',)), k, light=(12, -10), lw=OUT); line(c, [(-86, -380), (50, -270)], lw=22); line(c, [(86, -380), (-50, -270)], lw=22); line(c, [(-86, -380), (50, -270)], lw=9, c='#e8b83a'); line(c, [(86, -380), (-50, -270)], lw=9, c='#4a6ac0')
+    cel(c, P(('M', -96, -410), ('C', -90, -560, -70, -610, 0, -610), ('C', 70, -610, 90, -560, 96, -410), ('Z',)), '#e8c060', light=(10, -8), lw=OUT); cel(c, ellipse_path(0, -500, 52, 64), k, lw=8); [flat(c, ellipse_path(x, -512, 9, 7), INK, lw=0) for x in (-20, 20)]; curve(c, (-16, -474), (0, -464), (10, -466), (20, -478), lw=6); cel(c, poly_path([(-14, -440), (14, -440), (9, -370), (-9, -370)]), '#4a6ac0', lw=7)
+@pr
+def stonedoor(c, t, o): box(c, -170, -540, 340, 540, '#c89c64'); box(c, -210, -580, 420, 60, '#b8884e', OUT); box(c, -110, -470, 220, 470, '#7a5636', OUT); line(c, [(0, -470), (0, 0)], lw=8); cel(c, ellipse_path(26, -230, 14, 14), '#e8b83a', lw=6)
+@pr
+def cow(c, t, o):   # a dairy cow, side on
+    for x in (-190, -110, 90, 160): box(c, x, -130, 46, 130, '#f4ece0', 8); box(c, x, -26, 46, 28, '#4a3a34', 6)
+    cel(c, P(('M', -240, -300), ('C', -230, -350, 160, -350, 210, -310), ('C', 240, -220, 220, -130, 180, -110), ('L', -200, -110), ('C', -250, -140, -260, -240, -240, -300), ('Z',)), '#f8f2e8', light=(14, -12), lw=OUT)
+    for x, y, a, b in ((-140, -260, 62, 46), (20, -210, 78, 54), (120, -290, 40, 26)): cel(c, ellipse_path(x, y, a, b), '#6a4632', lw=6)
+    cel(c, ellipse_path(-30, -104, 46, 26), '#f0a8a0', lw=7); curve(c, (-240, -290), (-300, -240), (-290, -180), (-300, -130), lw=12)
+    cel(c, P(('M', 170, -330), ('C', 180, -430, 320, -430, 330, -350), ('L', 350, -280), ('C', 350, -230, 230, -230, 220, -270), ('Z',)), '#f8f2e8', light=(10, -8), lw=OUT); cel(c, ellipse_path(296, -262, 60, 36), '#f0b8a8', lw=7); [flat(c, ellipse_path(x, -262, 8, 8), INK, lw=0) for x in (276, 316)]; [flat(c, ellipse_path(x, -346, 11, 14), INK, lw=0) for x in (236, 296)]
+    for x, d in ((196, -1), (316, 1)): cel(c, P(('M', x, -404), ('Q', x + d * 34, -430, x + d * 26, -466), ('Q', x + d * 4, -440, x - d * 20, -412), ('Z',)), '#e8dcc0', lw=7)
+@pr
+def walrus(c, t, o):   # a big walrus lying on the ice
+    cel(c, P(('M', -330, 0), ('C', -300, -120, -140, -250, 40, -290), ('C', 100, -380, 240, -360, 250, -250), ('C', 260, -140, 230, -40, 210, 0), ('Z',)), '#a8785a', light=(16, -14), lw=OUT); cel(c, P(('M', -330, 0), ('L', -410, -70), ('L', -360, 10), ('L', -410, 40), ('Z',)), '#8a5e44', lw=OUT)
+    cel(c, P(('M', 20, -100), ('C', 60, -90, 60, -10, 10, 10), ('L', -50, 6), ('C', -30, -30, -10, -70, 20, -100), ('Z',)), '#8a5e44', lw=8)
+    for x in (170, 226): cel(c, poly_path([(x - 14, -210), (x + 14, -210), (x + 2, -50)]), '#fff8e4', lw=8)
+    cel(c, ellipse_path(164, -226, 44, 34), '#d0a084', lw=7); cel(c, ellipse_path(232, -226, 40, 34), '#d0a084', lw=7); flat(c, ellipse_path(198, -254, 20, 13), INK, lw=0); [flat(c, ellipse_path(x, -300, 10, 12), INK, lw=0) for x in (150, 220)]
+@pr
+def tusks(c, t, o):   # a pile of ivory tusks
+    for i, (x, y, a) in enumerate(((-150, 0, .1), (-60, -6, -.1), (40, 0, .12), (140, -4, -.06), (-100, -60, 0), (10, -64, .06), (100, -58, -.1), (-30, -118, .04), (60, -120, -.05))):
+        c.save(); c.translate(x, y); c.rotate(a); cel(c, P(('M', -130, 0), ('C', -60, -80, 60, -90, 150, -30), ('C', 60, -44, -20, -30, -110, 26), ('Z',)), '#fff6e0', light=(8, -8), lw=8); c.restore()
+@pr
+def chessman(c, t, o):   # little ivory chess king with a worried face
+    box(c, -110, -50, 220, 54, '#e8d8b0'); cel(c, P(('M', -92, -50), ('C', -110, -200, -80, -290, 0, -300), ('C', 80, -290, 110, -200, 92, -50), ('Z',)), '#f4e8c8', light=(12, -10), lw=OUT); cel(c, ellipse_path(0, -330, 74, 80), '#f4e8c8', light=(8, -8), lw=OUT); cel(c, poly_path([(-70, -384), (-78, -470), (-36, -430), (0, -480), (36, -430), (78, -470), (70, -384)]), '#e0cc98', lw=OUT)
+    for x in (-28, 28): cel(c, ellipse_path(x, -340, 20, 22), '#ffffff', lw=6); flat(c, ellipse_path(x, -338, 8, 9), INK, lw=0); line(c, [(x - 22, -368 + (8 if x < 0 else -8)), (x + 22, -368 + (-8 if x < 0 else 8))], lw=7)
+    curve(c, (-24, -284), (-10, -300), (10, -300), (24, -284), lw=8); line(c, [(-60, -180), (40, -120)], lw=18); line(c, [(-60, -180), (40, -120)], lw=8, c='#e0cc98')
+@pr
+def turfhouse(c, t, o):   # low stone house with grass on the roof
+    box(c, -260, -170, 520, 170, '#9a9088'); r = random.Random(5); [cel(c, ellipse_path(x, y, 34, 20), '#aea49c', lw=5) for x, y in ((-210 + i * 70 + (j % 2) * 30, -140 + j * 44) for j in range(3) for i in range(7)) if x < 230 and not -70 < x < 70]
+    cel(c, P(('M', -310, -160), ('C', -240, -330, 240, -330, 310, -160), ('Z',)), '#6a9a4a', light=(12, -10), lw=OUT); [line(c, [(x, -170 - 130 * math.cos(x / 210)), (x + 8, -196 - 130 * math.cos(x / 210))], lw=7, c='#3e6a2e') for x in range(-240, 250, 36)]; box(c, -56, -150, 112, 150, '#6a4632', OUT); cel(c, ellipse_path(30, -74, 8, 8), '#e8b83a', lw=5)
+@pr
+def polarbear(c, t, o):   # small white bear cub sitting
+    cel(c, ellipse_path(0, -110, 120, 112), '#f8fbff', light=(12, -12), lw=OUT); [cel(c, ellipse_path(x, -16, 46, 28), '#f8fbff', lw=8) for x in (-70, 70)]; [cel(c, ellipse_path(x, -326, 32, 32), '#e8eef8', lw=8) for x in (-74, 74)]; cel(c, ellipse_path(0, -254, 102, 88), '#f8fbff', light=(10, -10), lw=OUT); cel(c, ellipse_path(0, -226, 44, 32), '#e8eef8', lw=6); flat(c, ellipse_path(0, -240, 18, 12), INK, lw=0); [flat(c, ellipse_path(x, -276, 10, 12), INK, lw=0) for x in (-40, 40)]; curve(c, (-14, -218), (-4, -210), (4, -210), (14, -218), lw=6)
+@pr
+def tractor(c, t, o):   # 1920s farm tractor with steel wheels
+    box(c, -60, -250, 250, 130, '#c8583a', OUT); box(c, 120, -330, 22, 90, '#4a4a58', 8); [cel(c, ellipse_path(136 + i * 26, -360 - i * 44 + 6 * math.sin(t * 4 + i), 18 + i * 8, 16 + i * 7), '#b8b4c0', lw=6) for i in range(3)]; box(c, -190, -190, 140, 40, '#8a4030', 8); box(c, -190, -290, 26, 110, '#4a3a34', 8); line(c, [(-60, -250), (-100, -310)], lw=12); cel(c, ellipse_path(-108, -314, 34, 12), '#4a4a58', lw=7)
+    for x, r in ((-120, 130), (150, 76)):
+        for i in range(12): a = i * math.pi / 6 + t * 1.2; line(c, [(x + math.cos(a) * (r - 6), -r + math.sin(a) * (r - 6)), (x + math.cos(a) * (r + 14), -r + math.sin(a) * (r + 14))], lw=16)
+        cel(c, ellipse_path(x, -r, r, r), '#8a8a98', lw=OUT); cel(c, ellipse_path(x, -r, r * .74, r * .74), '#d8b888', lw=8); [line(c, [(x, -r), (x + math.cos(i * math.pi / 4 + t * 1.2) * r * .74, -r + math.sin(i * math.pi / 4 + t * 1.2) * r * .74)], lw=9, c='#6a6a78') for i in range(8)]; cel(c, ellipse_path(x, -r, r * .18, r * .18), '#c8583a', lw=7)
+@pr
+def buffalo(c, t, o):   # an American bison
+    for x in (-190, -130, 60, 120): box(c, x, -110, 40, 110, '#5a3a28', 8)
+    cel(c, P(('M', -260, -230), ('C', -200, -290, -60, -270, 20, -350), ('C', 90, -420, 200, -390, 230, -290), ('C', 250, -200, 200, -90, 120, -90), ('L', -220, -100), ('C', -270, -130, -280, -200, -260, -230), ('Z',)), '#7a5034', light=(14, -12), lw=OUT); curve(c, (-256, -220), (-310, -190), (-300, -140), (-306, -110), lw=11)
+    cel(c, P(('M', 60, -330), ('C', 180, -370, 310, -310, 320, -210), ('C', 324, -120, 260, -70, 220, -40), ('C', 200, -80, 100, -90, 70, -160), ('C', 30, -220, 30, -290, 60, -330), ('Z',)), '#4a2e20', light=(10, -8), lw=OUT); cel(c, P(('M', 214, -300), ('Q', 266, -320, 262, -376), ('Q', 230, -350, 190, -322), ('Z',)), '#f0e4c8', lw=7); flat(c, ellipse_path(250, -220, 13, 14), '#ffffff', lw=5); flat(c, ellipse_path(254, -220, 6, 7), INK, lw=0); cel(c, ellipse_path(296, -150, 28, 20), '#2e1c14', lw=6)
+@pr
+def guitar(c, t, o):
+    c.save(); c.rotate(.5); cel(c, P(('M', -90, 0), ('C', -150, -80, -100, -150, -70, -170), ('C', -100, -230, -60, -290, 0, -290), ('C', 60, -290, 100, -230, 70, -170), ('C', 100, -150, 150, -80, 90, 0), ('C', 50, 30, -50, 30, -90, 0), ('Z',)), '#d89a4a', light=(14, -10), lw=OUT); cel(c, ellipse_path(0, -170, 40, 40), '#4a2e1c', lw=7); box(c, -22, -560, 44, 380, '#6a4028', 8); box(c, -34, -640, 68, 90, '#4a2e1c', 8); [line(c, [(x, -620), (x, -60)], lw=3, c='#f4ecd8') for x in (-12, -4, 4, 12)]; box(c, -50, -66, 100, 20, '#4a2e1c', 6); c.restore()
+@pr
+def roots(c, t, o):   # short grass on top, very deep roots under it
+    box(c, -420, -260, 840, 330, '#8a5a3a'); box(c, -420, -290, 840, 40, '#5a9a4a', OUT); r = random.Random(7)
+    for i in range(22):
+        x = -400 + i * 38; [line(c, [(x, -286), (x + d, -340)], lw=8, c='#4a8a3a') for d in (-12, 0, 12)]; y = -250; q = x; p = [(q, y)]
+        while y < 40: y += 48; q += r.uniform(-13, 13); p.append((q, y))
+        line(c, p, lw=6, c='#ecd8a8')
+@pr
+def tallgrass(c, t, o):   # a waving clump of prairie grass
+    r = random.Random(9)
+    for i in range(34):
+        x = r.uniform(-240, 240); h = r.uniform(120, 260); s = 26 * math.sin(t * 2 + x * .01) + r.uniform(-14, 14); k = ('#5a9a3e', '#7ab04a', '#9ab850', '#4a8436')[i % 4]
+        cel(c, P(('M', x - 11, 0), ('Q', x - 4 + s * .3, -h * .6, x + s, -h), ('Q', x + 10 + s * .3, -h * .5, x + 11, 0), ('Z',)), k, lw=5)

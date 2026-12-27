@@ -42,7 +42,7 @@ SAY: Deir=Dair
 SAY: obelisks=ob-uh-lisks
 SAY: Ty=Tie
 
-[pic sky:day:sand | worker worried ; worker2 determined | temple .5 1290 .5 ; statue .82 1260 .6 | Egypt, about 1430 BC]
+[pic sky:day:sand | worker worried ; worker2 determined | temple .5 1290 .5 ; kingstatue .82 1260 .6 | Egypt, about 1430 BC]
 H: So we're in ancient Egypt. And there's a man up on a ladder, at a temple. And he's got a hammer, and a chisel. And there's a picture on the wall, of a pharaoh. And he's being really careful. He's cutting out just the face, and just the name. And he's leaving everything around it.
 H(hush): And when he's done, there's a hole in the wall that's shaped exactly like a person.
 M: Why would you do that?
@@ -159,7 +159,7 @@ H: So she's gone. And for three thousand years, nobody knows that she was ever t
 H: He wrote that he was surprised to see here a king with a beard, and that everything about him was written as if he were a woman.
 M(happy): He found the "she."
 H: He found the "she"!
-[pic sky:day:sand | win happy ; worker shock | statue .5 1260 .7 ; stone .82 1330 .7 | The pits, 1920s]
+[pic sky:day:sand | win happy ; worker shock | kingstatue .5 1260 .7 ; stone .82 1330 .7 | The pits, 1920s]
 H: And then in the 1920s, there's an American team, from the big museum in New York. And they're digging right in front of the temple. And they find two huge pits. And they're full of broken faces. There's thousands of pieces. Some of them are as big as a car. And some of them fit in your hand.
 M: So whoever did it wanted to be really sure.
 H: That's what everyone thought, when they saw it. It looks like a crime scene.
