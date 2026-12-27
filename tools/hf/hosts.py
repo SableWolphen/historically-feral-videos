@@ -54,7 +54,7 @@ def hair(c, s, hs, part, under_hat=False):
     if hs == 'wavy': wavy(c, s['hair'], part)
     elif hs == 'fluffy': fluffy(c, s['hair'], part)
     else: _hair(c, s, hs, part, under_hat)
-    if part == 'front' and s.get('blush'):
+    if part == 'front' and s.get('blush') and not s.get('host'):
         for x0, x1, w in ((6, 82, 17), (118, 162, 13)): curve(c, (x0, -362), (x0 + (x1 - x0) * .3, -384), (x0 + (x1 - x0) * .7, -384), (x1, -366), lw=w, c='#1d1226')
         for x, y, r in ((22, -232, 40), (150 if s.get('mz') else 164, -240, 26)):
             g = cairo.RadialGradient(x, y, 2, x, y, r); g.add_color_stop_rgba(0, 1, .35, .5, .5); g.add_color_stop_rgba(1, 1, .35, .5, 0); c.set_source(g); c.save(); c.translate(x, y); c.scale(1, .62); c.translate(-x, -y); c.new_path(); c.arc(x, y, r, 0, 7); c.fill(); c.restore()
@@ -77,6 +77,67 @@ def neck(c, s, kind):
         for sg, x in ((-1, -6), (1, 26)):
             cel(c, P(('M', x, 126), ('C', x + sg * 40, 90, x + sg * 120, 30, x + sg * 140, -66), ('C', x + sg * 214, -50, x + sg * 224, 20, x + sg * 180, 70), ('C', x + sg * 130, 122, x + sg * 60, 150, x, 176), ('Z',)), k, light=(10, -12), lw=OUT)
             q = ((x + sg * 52, 132), (x + sg * 60, 190), (x + sg * 50, 230), (x + sg * 56, 282)); curve(c, *q, lw=17); curve(c, *q, lw=9, c='#f4ecff')
+
+# ------------------------------------------------------------------ their own faces: short muzzle, big bright eyes, fluffy ears
+def heye(c, x, y, rx, ry, s, lid, look, shut=None, near=True, wide=1.):
+    k = s['eye']; sg = 1 if near else -1
+    if shut:
+        d = -1 if shut == 'happy' else 1; curve(c, (x - rx, y + 4 * d), (x - rx * .5, y + ry * .62 * d), (x + rx * .5, y + ry * .62 * d), (x + rx, y + 4 * d), lw=11)
+        if s.get('lashes'): [line(c, [(x - sg * rx * a, y + ry * .34 * d * b), (x - sg * rx * (a + .34), y + ry * .34 * d * b + 14)], lw=7) for a, b in ((.92, .3), (.62, .9))]
+        return
+    ry *= wide; top = y - ry + 2 * ry * lid
+    p = P(('M', x - rx, y + ry * .10), ('C', x - rx * .86, y - ry * .74, x - rx * .2, y - ry * 1.02, x + rx * .22, y - ry), ('C', x + rx * .8, y - ry * .92, x + rx * 1.06, y - ry * .3, x + rx, y + ry * .22), ('C', x + rx * .8, y + ry * .92, x - rx * .5, y + ry * 1.04, x - rx, y + ry * .10), ('Z',))
+    flat(c, p, '#ffffff', ink=False); c.save(); p(c); c.clip(); c.rectangle(x - rx * 2, y - ry * 2, rx * 4, ry * .95); c.set_source_rgba(.36, .2, .52, .20); c.fill()
+    ix, iy, ir, ih = x + rx * .10 + look[0] * rx * .2, y + ry * .06 + look[1] * ry * .12, rx * (.70 if wide <= 1 else .54), ry * (.86 if wide <= 1 else .62)
+    flat(c, ellipse_path(ix, iy, ir, ih), dark(k, .62), ink=False); g = cairo.LinearGradient(0, iy - ih, 0, iy + ih); g.add_color_stop_rgb(0, *dark(k, .45)); g.add_color_stop_rgb(.5, *col(k)); g.add_color_stop_rgb(1, *lite(k, .66)); ellipse_path(ix, iy, ir * .87, ih * .89)(c); c.set_source(g); c.fill()
+    flat(c, ellipse_path(ix, iy - ih * .04, ir * .40, ih * .46), '#150c1e', ink=False); flat(c, ellipse_path(ix + ir * .36, iy - ih * .42, ir * .30, ih * .24), '#ffffff', ink=False); flat(c, ellipse_path(ix - ir * .36, iy + ih * .48, ir * .17, ih * .13), '#ffffff', ink=False)
+    if lid > .02: c.rectangle(x - rx * 2, y - ry * 2, rx * 4, top - y + ry * 2); c.set_source_rgb(*shade(s['_face'], .2)); c.fill()
+    c.restore()
+    ty = max(y - ry, top); c.set_source_rgb(*INK); c.move_to(x - rx * 1.10, y + ry * (.12 if lid < .3 else .2)); c.curve_to(x - rx * .9, ty - ry * .02 + (y - ty) * .22, x - rx * .3, ty - 6, x + rx * .2, ty - 5); c.curve_to(x + rx * .8, ty - 2, x + rx * 1.08, ty + (y - ty) * .5, x + rx * 1.08, y + ry * .16)
+    c.curve_to(x + rx * .92, ty + (y - ty) * .7, x + rx * .6, ty + 13, x + rx * .2, ty + 11); c.curve_to(x - rx * .3, ty + 11, x - rx * .72, ty + (y - ty) * .55 + 8, x - rx * 1.10, y + ry * .12); c.close_path(); c.fill()
+    curve(c, (x - rx * .55, y + ry * .90), (x - rx * .2, y + ry * 1.04), (x + rx * .4, y + ry * 1.0), (x + rx * .76, y + ry * .66), lw=5)
+    if s.get('lashes'):
+        ex_ = x - rx * 1.02 if near else x + rx * 1.02
+        for q, (dx, dy) in enumerate(((30, 12), (30, 30), (20, 42))): bx, by = ex_ + sg * q * rx * .30, y + ry * .06 - q * ry * .30 + (ty - y + ry) * .5; c.move_to(bx, by - 6); c.line_to(bx - sg * dx, by - dy); c.line_to(bx + sg * 9, by + 6); c.close_path(); c.set_source_rgb(*INK); c.fill()
+def ear(c, x, y, a, w, h, outer, inner, tw):
+    c.save(); c.translate(x, y); c.rotate(a + tw); cel(c, P(('M', -w, 26), ('C', -w * 1.02, -h * .46, -w * .42, -h * .9, 0, -h), ('C', w * .5, -h * .84, w * 1.02, -h * .4, w, 26), ('Z',)), outer, light=(9, -8), lw=OUT)
+    flat(c, P(('M', -w * .60, 16), ('C', -w * .64, -h * .38, -w * .26, -h * .68, 2, -h * .80), ('C', w * .34, -h * .64, w * .66, -h * .34, w * .62, 16), ('Z',)), inner, lw=5)
+    q = [(-w * .74, 34), (-w * .58, -h * .30), (-w * .38, -h * .12), (-w * .26, -h * .50), (-w * .04, -h * .18), (w * .12, -h * .46), (w * .30, -h * .12), (w * .50, -h * .28), (w * .72, 34)]
+    flat(c, P(('M', *q[0]), *R.jag(q, 8), ('Z',)), '#fff4f8', lw=5); c.restore()
+_head = R.head
+def head(c, s, ex, t=0., blink=0., look=(0, 0), talk=0., tw=0., hs=None, hatk=None, hc=None):
+    if not s.get('host'): return _head(c, s, ex, t, blink, look, talk, tw, hs, hatk, hc)
+    fur, light, h = s['fur'], s['light'], s['hair']; her = s['host'] == 'her'; s['_face'] = s['face_'] = light; ls = mix(col(light), (.62, .34, .60), .34)
+    hair(c, s, hs, 'back'); ear(c, 118, -424, .30, 62, 170, dark(fur, .12) if not her else '#2b1f33', '#f0a8bc', -tw)
+    J = [(-96, -96), (-150, -84), (-124, -124), (-182, -134), (-142, -168), (-196, -196), (-150, -224)]
+    o = max(talk, dict(happy=.34, laugh=.95, shock=.7, shout=.9).get(ex, 0)); j = o * 30
+    sk = P(('M', -150, -224), ('C', -172, -330, -146, -470, 10, -478), ('C', 126, -480, 186, -410, 190, -318), ('C', 192, -290, 196, -270, 206, -254), ('C', 228, -240, 232, -212, 214, -194), ('C', 204, -160 + j * .5, 176, -128 + j, 128, -112 + j), ('C', 84, -98 + j * .6, 20, -84, -30, -86), ('Q', -62, -92, -96, -96), *R.jag(J, 7), ('Z',))
+    cel(c, sk, fur, light=(0, 0), lw=OUT); c.save(); sk(c); c.clip()
+    flat(c, P(('M', -260, -600), ('L', -120, -600), ('C', -150, -400, -130, -260, -120, -190), ('L', -90, -60), ('L', -260, 0), ('Z',)), shade(fur, .34), ink=False)
+    m = [(-34, -400), (-58, -330), (-84, -300), (-74, -262), (-112, -232), (-88, -200), (-122, -166), (-84, -152), (-92, -118), (-50, -40)]   # pale face, darker fur around it
+    flat(c, P(('M', *m[0]), *R.jag(m, 7), ('L', 320, 0), ('L', 320, -300), ('C', 236, -330, 200, -390, 178, -420), ('C', 120, -380, 30, -370, -34, -400), ('Z',)), light, ink=False)
+    flat(c, P(('M', -60, -470), ('L', 240, -470), ('L', 240, -350), ('C', 150, -386, 40, -384, -80, -330), ('Z',)), mix(col(light), (.42, .22, .5), .42), ink=False)
+    flat(c, P(('M', -70, -90), ('C', 20, -124, 110, -124 + j, 214, -194 + j * .3), ('L', 240, -40), ('L', -70, -20), ('Z',)), ls, ink=False)
+    for x, y, r, al in ((6, -212, 58, .62), (188, -226, 34, .5)):
+        g = cairo.RadialGradient(x, y, 2, x, y, r); g.add_color_stop_rgba(0, 1, .36, .52, al); g.add_color_stop_rgba(1, 1, .36, .52, 0); c.save(); c.translate(x, y); c.scale(1, .56); c.translate(-x, -y); c.new_path(); c.arc(x, y, r, 0, 7); c.set_source(g); c.fill(); c.restore()
+    for q in (-14, 6, 26): line(c, [(q, -220), (q - 9, -202)], lw=5, c='#e0567a')
+    c.restore(); sk(c); c.set_source_rgb(*INK); c.set_line_width(OUT); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
+    lid = max(dict(smug=.34, tired=.5, sad=.3, angry=.26, determined=.2, worried=0., neutral=.10 if her else .06, happy=.08).get(ex, 0), min(blink, .8)); shut = 'happy' if ex == 'laugh' else 'down' if blink > .85 or ex == 'sleep' else None; wide = 1.12 if ex == 'shock' else 1.
+    heye(c, 156, -286, 30, 52, s, lid, look, shut, False, wide); heye(c, 58, -284, 47, 58, s, lid, look, shut, True, wide)
+    bt = dict(worried=-16, sad=-18, angry=20, determined=14, shock=-6, smug=4).get(ex, 0); by = -22 if ex in ('shock', 'laugh', 'happy') else 0; bk = '#2c1e3c' if her else '#20304e'
+    for x0, x1, w, d in ((16, 98, 19 if not her else 14, 1), (132, 180, 15 if not her else 11, -1)):
+        ya, yb = -358 + by - bt * d * .5 * (1 if d > 0 else -1) * -1, -362 + by + bt * .5 * d; c.move_to(x0 - 6, ya + 8); c.curve_to(x0 + (x1 - x0) * .3, ya - 22, x0 + (x1 - x0) * .75, yb - 18, x1 + 4, yb + 2); c.curve_to(x0 + (x1 - x0) * .7, yb - 18 + w, x0 + (x1 - x0) * .3, ya - 22 + w * 1.3, x0 - 6, ya + 8); c.close_path(); c.set_source_rgb(*col(bk)); c.fill()
+    nx, ny = 206, -250; flat(c, P(('M', nx - 21, ny - 6), ('C', nx - 14, ny - 21, nx + 16, ny - 21, nx + 21, ny - 5), ('C', nx + 18, ny + 10, nx + 8, ny + 19, nx, ny + 19), ('C', nx - 9, ny + 18, nx - 20, ny + 7, nx - 21, ny - 6), ('Z',)), '#1d1424', lw=5); flat(c, ellipse_path(nx - 2, ny - 9, 8, 4), '#8d7a98', ink=False)
+    if o > .08:
+        w = 1 if ex in ('laugh', 'shout') else .8 if ex != 'shock' else .55; xl = 178 - 92 * w
+        mp = P(('M', xl, -196), ('C', xl + 30, -180, 168, -178, 204, -208), ('C', 208, -178 + j, 180, -150 + j * 1.25, 146, -146 + j * 1.2), ('C', xl + 28, -148 + j, xl + 4, -168 + j * .5, xl, -196), ('Z',)); mp(c); c.set_source_rgb(*col('#5c1230')); c.fill(); c.save(); mp(c); c.clip(); flat(c, ellipse_path(150, -140 + j, 44, 24, -.15), '#f07a94', ink=False); flat(c, P(('M', 184, -206), ('L', 204, -212), ('L', 192, -178), ('Z',)), '#fffdf8', lw=3)
+        c.restore(); mp(c); c.set_source_rgb(*INK); c.set_line_width(7); c.stroke()
+    elif ex in ('sad', 'worried', 'angry'): curve(c, (112, -166), (138, -186), (172, -186), (204, -178), lw=7.5)
+    else:
+        curve(c, (nx, ny + 18), (nx, ny + 34), (nx - 8, ny + 48), (nx - 20, ny + 52), lw=6); a = 20 if ex == 'smug' else 0; curve(c, (100, -204 - a), (116, -176), (156, -174), (186, -198), lw=7.5); curve(c, (92, -208 - a), (98, -200 - a), (104, -198 - a), (112, -200 - a), lw=6)
+        if ex == 'smug' or not her: flat(c, P(('M', 158, -184), ('L', 174, -190), ('L', 169, -166), ('Z',)), '#fffdf8', lw=4)
+    ear(c, -66, -436, -.30, 78, 214, dark(fur, .12) if not her else '#2b1f33', '#f0a8bc', tw); hair(c, s, hs, 'front')
+R.head = head
 _tail = R.tail
 def tail(c, s, t):
     if not s.get('blush'): _tail(c, s, t)   # the hosts sit behind a desk
