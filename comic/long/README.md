@@ -12,7 +12,7 @@ Each video has four files with the same name: `.mp4` (the video), `.jpg` (the th
 |---|---|---|---|---|---|
 | 1 | <img src="01-stole-a-warship.jpg" width="240"> | **He Stole a Warship to Free His Family** | `01-stole-a-warship.mp4` | 17:23 | 📅 Uploaded, scheduled Feb 7 10AM. Do not upload again |
 | 2 | <img src="02-lost-in-the-ice.jpg" width="240"> | **129 Men Sailed Into the Arctic. None Came Back.** | `02-lost-in-the-ice.mp4` | 16:15 | 📅 Uploaded, scheduled Dec 27 4PM. Do not upload again |
-| 3 | <img src="03-fords-jungle-city.jpg" width="240"> | **Henry Ford's Doomed City in the Amazon Jungle** | `03-fords-jungle-city.mp4` | 15:30 | Old style, being remade |
+| 3 | <img src="03-fords-jungle-city.jpg" width="240"> | **Henry Ford's Doomed City in the Amazon Jungle** | `03-fords-jungle-city.mp4` | 15:42 | ⏳ Finished, not uploaded yet (planned Feb 28 10AM) |
 | 4 | <img src="04-surviving-was-worse.jpg" width="240"> | **The Shipwreck Where Surviving Was the Worst Part** | `04-surviving-was-worse.mp4` | 15:25 | Old style, being remade |
 | 5 | <img src="05-race-to-the-pole.jpg" width="240"> | **Two Teams Raced to the South Pole. Only One Came Home.** | `05-race-to-the-pole.mp4` | 15:19 | Old style, being remade |
 | 6 | <img src="06-goat-doctor.jpg" width="240"> | **The Fake Doctor Who Got Rich Off Goats** | `06-goat-doctor.mp4` | 15:10 | Old style, being remade |

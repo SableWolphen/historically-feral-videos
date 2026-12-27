@@ -1,1399 +1,1595 @@
 1
-00:00:00,250 --> 00:00:03,525
-You're on a boat, deep in the Amazon rainforest. You've been
+00:00:00,250 --> 00:00:02,994
+You're on a boat, deep in the Amazon rainforest.
 
 2
-00:00:03,525 --> 00:00:06,800
-going up this river for days. There's nothing but trees. And
+00:00:03,224 --> 00:00:06,463
+You've been going up this river for days. There's nothing but
 
 3
-00:00:06,800 --> 00:00:09,802
-then you come around a bend, and there's a water tower.
+00:00:06,463 --> 00:00:06,782
+trees.
 
 4
-00:00:10,042 --> 00:00:10,868
-A water tower.
+00:00:07,012 --> 00:00:09,496
+And then you come around a bend, and there's a water
 
 5
-00:00:11,108 --> 00:00:14,949
-With an American town under it. White houses in rows. Sidewalks.
+00:00:09,496 --> 00:00:09,782
+tower.
 
 6
-00:00:14,949 --> 00:00:18,909
-Fire hydrants from Michigan. There's a golf course. There's a hall
+00:00:10,112 --> 00:00:10,938
+A water tower.
 
 7
-00:00:18,909 --> 00:00:20,889
-where they make you square dance.
+00:00:11,268 --> 00:00:12,878
+With an American town under it.
 
 8
-00:00:21,129 --> 00:00:21,925
-In the JUNGLE?
+00:00:13,108 --> 00:00:17,806
+White houses in rows. Sidewalks. Fire hydrants from Michigan. There's a
 
 9
-00:00:22,165 --> 00:00:22,952
-In the jungle.
+00:00:17,806 --> 00:00:18,600
+golf course.
 
 10
-00:00:23,192 --> 00:00:26,305
-This is Fordlandia. It was built by the richest man in
+00:00:18,830 --> 00:00:21,029
+There's a hall where they make you square dance.
 
 11
-00:00:26,305 --> 00:00:29,648
-the world, who wanted two things. He wanted rubber for his
+00:00:21,359 --> 00:00:22,155
+In the JUNGLE?
 
 12
-00:00:29,648 --> 00:00:32,646
-cars. And he wanted to prove he could make a perfect
+00:00:22,485 --> 00:00:23,272
+In the jungle.
 
 13
-00:00:32,646 --> 00:00:34,029
-town, anywhere on Earth.
+00:00:23,502 --> 00:00:26,687
+This is Fordlandia. It was built by the richest man in
 
 14
-00:00:34,269 --> 00:00:34,982
-And did he?
+00:00:26,687 --> 00:00:28,634
+the world, who wanted two things.
 
 15
-00:00:35,222 --> 00:00:36,727
-They rioted over the oatmeal.
+00:00:28,864 --> 00:00:30,532
+He wanted rubber for his cars.
 
 16
-00:00:36,967 --> 00:00:37,954
-Hold on, go back.
+00:00:30,762 --> 00:00:33,405
+And he wanted to prove he could make a perfect town,
 
 17
-00:00:38,194 --> 00:00:40,881
-I will. We'll get to the oatmeal. But you need to
+00:00:33,405 --> 00:00:34,319
+anywhere on Earth.
 
 18
-00:00:40,881 --> 00:00:44,006
-know how it got that bad. Because every single thing that
+00:00:34,649 --> 00:00:35,362
+And did he?
 
 19
-00:00:44,006 --> 00:00:47,296
-went wrong, somebody could have told him about first. And he
+00:00:35,692 --> 00:00:37,197
+They rioted over the oatmeal.
 
 20
-00:00:47,296 --> 00:00:47,954
-never asked.
+00:00:37,527 --> 00:00:38,514
+Hold on, go back.
 
 21
-00:00:50,794 --> 00:00:54,623
-So. Henry Ford. By the 1920s, he's selling cars faster than
+00:00:38,844 --> 00:00:41,522
+I will. We'll get to the oatmeal. But you need to
 
 22
-00:00:54,623 --> 00:00:57,739
-anyone ever has. And he had one big rule for how
+00:00:41,522 --> 00:00:42,889
+know how it got that bad.
 
 23
-00:00:57,739 --> 00:01:01,828
-to do business. He didn't like buying things from other people.
+00:00:43,119 --> 00:00:46,699
+Because every single thing that went wrong, somebody could have told
 
 24
-00:01:02,068 --> 00:01:02,978
-Like, at the store?
+00:00:46,699 --> 00:00:48,594
+him about first. And he never asked.
 
 25
-00:01:03,218 --> 00:01:06,241
-Like, at all. Ford wanted to own every step. So he
+00:00:52,024 --> 00:00:53,629
+So. Henry Ford.
 
 26
-00:01:06,241 --> 00:01:09,748
-bought the iron mines. He bought the coal mines. He bought
+00:00:53,859 --> 00:00:57,667
+By the 1920s, he's selling cars faster than anyone ever has.
 
 27
-00:01:09,748 --> 00:01:13,074
-forests for the wood, and ships, and a railroad to move
+00:00:57,667 --> 00:01:00,651
+And he had one big rule for how to do business.
 
 28
-00:01:13,074 --> 00:01:13,920
-it all around.
+00:01:00,881 --> 00:01:03,038
+He didn't like buying things from other people.
 
 29
-00:01:14,160 --> 00:01:16,802
-But there was one thing that every car needs, and he
+00:01:03,368 --> 00:01:04,278
+Like, at the store?
 
 30
-00:01:16,802 --> 00:01:19,037
-couldn't make it, and he couldn't dig it up.
+00:01:04,608 --> 00:01:07,346
+Like, at all. Ford wanted to own every step.
 
 31
-00:01:19,277 --> 00:01:19,865
-Tires.
+00:01:07,576 --> 00:01:10,610
+So he bought the iron mines. He bought the coal mines.
 
 32
-00:01:20,105 --> 00:01:24,355
-Rubber. Tires, hoses, seals. And back then, rubber came from one
+00:01:10,840 --> 00:01:14,051
+He bought forests for the wood, and ships, and a railroad
 
 33
-00:01:24,355 --> 00:01:26,281
-place. It came out of a tree.
+00:01:14,051 --> 00:01:15,290
+to move it all around.
 
 34
-00:01:26,521 --> 00:01:30,273
-Now, rubber trees come from the Amazon. For a long time,
+00:01:15,520 --> 00:01:18,162
+But there was one thing that every car needs, and he
 
 35
-00:01:30,273 --> 00:01:33,690
-Brazil was the only place that had them, and it got
+00:01:18,162 --> 00:01:20,397
+couldn't make it, and he couldn't dig it up.
 
 36
-00:01:33,690 --> 00:01:38,313
-incredibly rich. And then, in 1876, an Englishman named Henry Wickham
+00:01:20,727 --> 00:01:21,315
+Tires.
 
 37
-00:01:38,313 --> 00:01:38,983
-showed up.
+00:01:21,645 --> 00:01:26,049
+Rubber. Tires, hoses, seals. And back then, rubber came from one
 
 38
-00:01:39,223 --> 00:01:42,296
-He loaded up tens of thousands of rubber tree seeds. And
+00:01:26,049 --> 00:01:26,462
+place.
 
 39
-00:01:42,296 --> 00:01:45,478
-he told the officials it was just some delicate plants for
+00:01:26,692 --> 00:01:27,811
+It came out of a tree.
 
 40
-00:01:45,478 --> 00:01:46,521
-the Queen's garden.
+00:01:28,041 --> 00:01:30,352
+Now, rubber trees come from the Amazon.
 
 41
-00:01:46,761 --> 00:01:47,743
-He stole the trees?
+00:01:30,582 --> 00:01:34,021
+For a long time, Brazil was the only place that had
 
 42
-00:01:47,983 --> 00:01:51,303
-He took the seeds. And the British planted them on the
+00:01:34,021 --> 00:01:37,729
+them, and it got incredibly rich. And then, in 1876, an
 
 43
-00:01:51,303 --> 00:01:54,747
-other side of the world, in places like Malaya. And they
+00:01:37,729 --> 00:01:40,493
+Englishman named Henry Wickham showed up.
 
 44
-00:01:54,747 --> 00:01:58,129
-grew like crazy over there. So by the 1920s, almost all
+00:01:40,723 --> 00:01:43,645
+He loaded up tens of thousands of rubber tree seeds.
 
 45
-00:01:58,129 --> 00:02:02,065
-the rubber on Earth came from Asia, and Europeans controlled the
+00:01:43,875 --> 00:01:46,837
+And he told the officials it was just some delicate plants
 
 46
-00:02:02,065 --> 00:02:02,434
-price.
+00:01:46,837 --> 00:01:48,011
+for the Queen's garden.
 
 47
-00:02:02,674 --> 00:02:05,797
-And Ford hated that. He was not going to let somebody
+00:01:48,341 --> 00:01:49,323
+He stole the trees?
 
 48
-00:02:05,797 --> 00:02:08,684
-else set the price on his tires. So he decided to
+00:01:49,653 --> 00:01:50,747
+He took the seeds.
 
 49
-00:02:08,684 --> 00:02:09,451
-grow his own.
+00:01:50,977 --> 00:01:53,833
+And the British planted them on the other side of the
 
 50
-00:02:09,691 --> 00:02:12,643
-And there was a second reason, and I think it's the
+00:01:53,833 --> 00:01:57,012
+world, in places like Malaya. And they grew like crazy over
 
 51
-00:02:12,643 --> 00:02:15,768
-bigger one. Ford was in his sixties by now. He'd grown
-
-52
-00:02:15,768 --> 00:02:18,431
-up on a farm. And his own cars had pretty much
-
-53
-00:02:18,431 --> 00:02:21,383
-ended the world he grew up in. The small towns, the
-
-54
-00:02:21,383 --> 00:02:23,583
-barns, the dances on a Saturday night.
-
-55
-00:02:23,823 --> 00:02:24,678
-So he missed it.
-
-56
-00:02:24,918 --> 00:02:28,406
-He missed it a lot. He'd already tried building little model
-
-57
-00:02:28,406 --> 00:02:31,603
-towns in Michigan. And he had some really ugly ideas in
-
-58
-00:02:31,603 --> 00:02:35,032
-there too, about who was ruining the country. He even owned
-
-59
-00:02:35,032 --> 00:02:38,636
-a newspaper that spread hate about Jewish people, until he got
-
-60
-00:02:38,636 --> 00:02:41,775
-sued and had to apologize. So this wasn't just a sweet
-
-61
-00:02:41,775 --> 00:02:45,204
-old man who liked fiddles. He thought he knew how everybody
-
-62
-00:02:45,204 --> 00:02:48,401
-ought to live. And the jungle looked like a clean sheet
-
-63
-00:02:48,401 --> 00:02:48,925
-of paper.
-
-64
-00:02:49,165 --> 00:02:50,584
-There were already people there, though.
-
-65
-00:02:50,824 --> 00:02:51,610
-There sure were.
-
-66
-00:02:51,850 --> 00:02:55,147
-Okay, but going to where the trees are from. Honestly? That
-
-67
-00:02:55,147 --> 00:02:56,098
-part makes sense.
-
-68
-00:02:56,338 --> 00:02:59,379
-It does make sense! That's the trap. Hold on to one
-
-69
-00:02:59,379 --> 00:03:02,718
-question for me, okay? If Brazil is where the trees come
-
-70
-00:03:02,718 --> 00:03:05,998
-from, why weren't there any big rubber farms in Brazil?
-
-71
-00:03:06,238 --> 00:03:07,697
-I don't know. Why?
-
-72
-00:03:07,937 --> 00:03:09,767
-Nobody at Ford asked that either.
-
-73
-00:03:12,607 --> 00:03:15,726
-So Ford's people go looking for land. And they meet a
-
-74
-00:03:15,726 --> 00:03:20,315
-Brazilian businessman named Villares. And he's really, really helpful. He says
-
-75
-00:03:20,315 --> 00:03:21,845
-he knows the perfect spot.
-
-76
-00:03:22,085 --> 00:03:22,683
-Oh no.
-
-77
-00:03:22,923 --> 00:03:25,899
-He takes them up a river called the Tapajos. He shows
-
-78
-00:03:25,899 --> 00:03:29,099
-them this beautiful piece of land. And they write back to
-
-79
-00:03:29,099 --> 00:03:30,727
-Michigan and say, this is it.
-
-80
-00:03:30,967 --> 00:03:31,713
-Who owned it?
-
-81
-00:03:31,953 --> 00:03:33,148
-Villares owned it.
-
-82
-00:03:33,388 --> 00:03:34,341
-Of COURSE he did!
-
-83
-00:03:34,581 --> 00:03:37,531
-And they got about two and a half million acres. That's
-
-84
-00:03:37,531 --> 00:03:41,500
-bigger than Delaware. And here's the thing. Brazil's government would have
-
-85
-00:03:41,500 --> 00:03:44,449
-just given him land. They were thrilled to have him. He
-
-86
-00:03:44,449 --> 00:03:45,093
-paid anyway.
-
-87
-00:03:45,333 --> 00:03:48,204
-And nobody checked the soil. It was hilly, and it was
-
-88
-00:03:48,204 --> 00:03:51,128
-rocky, and it was sandy. When it rained, the good dirt
-
-89
-00:03:51,128 --> 00:03:53,999
-just washed off down the slope. And part of the year,
-
-90
-00:03:53,999 --> 00:03:56,869
-the river got so low that big ships couldn't even get
-
-91
-00:03:56,869 --> 00:03:57,194
+00:01:57,012 --> 00:01:57,335
 there.
 
+52
+00:01:57,565 --> 00:02:01,024
+So by the 1920s, almost all the rubber on Earth came
+
+53
+00:02:01,024 --> 00:02:04,084
+from Asia, and Europeans controlled the price.
+
+54
+00:02:04,314 --> 00:02:05,610
+And Ford hated that.
+
+55
+00:02:05,840 --> 00:02:08,653
+He was not going to let somebody else set the price
+
+56
+00:02:08,653 --> 00:02:11,081
+on his tires. So he decided to grow his own.
+
+57
+00:02:11,311 --> 00:02:14,023
+And there was a second reason, and I think it's the
+
+58
+00:02:14,023 --> 00:02:16,310
+bigger one. Ford was in his sixties by now.
+
+59
+00:02:16,540 --> 00:02:17,846
+He'd grown up on a farm.
+
+60
+00:02:18,076 --> 00:02:20,940
+And his own cars had pretty much ended the world he
+
+61
+00:02:20,940 --> 00:02:21,558
+grew up in.
+
+62
+00:02:21,788 --> 00:02:25,173
+The small towns, the barns, the dances on a Saturday night.
+
+63
+00:02:25,503 --> 00:02:26,358
+So he missed it.
+
+64
+00:02:26,688 --> 00:02:27,777
+He missed it a lot.
+
+65
+00:02:28,007 --> 00:02:31,102
+He'd already tried building little model towns in Michigan.
+
+66
+00:02:31,332 --> 00:02:34,442
+And he had some really ugly ideas in there too, about
+
+67
+00:02:34,442 --> 00:02:37,905
+who was ruining the country. He even owned a newspaper that
+
+68
+00:02:37,905 --> 00:02:41,309
+spread hate about Jewish people, until he got sued and had
+
+69
+00:02:41,309 --> 00:02:44,420
+to apologize. So this wasn't just a sweet old man who
+
+70
+00:02:44,420 --> 00:02:45,241
+liked fiddles.
+
+71
+00:02:45,471 --> 00:02:47,970
+He thought he knew how everybody ought to live.
+
+72
+00:02:48,200 --> 00:02:50,655
+And the jungle looked like a clean sheet of paper.
+
+73
+00:02:50,985 --> 00:02:52,404
+There were already people there, though.
+
+74
+00:02:52,734 --> 00:02:53,520
+There sure were.
+
+75
+00:02:53,850 --> 00:02:57,147
+Okay, but going to where the trees are from. Honestly? That
+
+76
+00:02:57,147 --> 00:02:58,098
+part makes sense.
+
+77
+00:02:58,428 --> 00:03:01,611
+It does make sense! That's the trap. Hold on to one
+
+78
+00:03:01,611 --> 00:03:02,984
+question for me, okay?
+
+79
+00:03:03,214 --> 00:03:06,365
+If Brazil is where the trees come from, why weren't there
+
+80
+00:03:06,365 --> 00:03:08,078
+any big rubber farms in Brazil?
+
+81
+00:03:08,408 --> 00:03:09,867
+I don't know. Why?
+
+82
+00:03:10,197 --> 00:03:12,027
+Nobody at Ford asked that either.
+
+83
+00:03:15,457 --> 00:03:18,568
+So Ford's people go looking for land. And they meet a
+
+84
+00:03:18,568 --> 00:03:20,740
+Brazilian businessman named Villares.
+
+85
+00:03:20,970 --> 00:03:24,403
+And he's really, really helpful. He says he knows the perfect
+
+86
+00:03:24,403 --> 00:03:24,685
+spot.
+
+87
+00:03:25,015 --> 00:03:25,613
+Oh no.
+
+88
+00:03:25,943 --> 00:03:28,525
+He takes them up a river called the Tapajos.
+
+89
+00:03:28,755 --> 00:03:31,797
+He shows them this beautiful piece of land. And they write
+
+90
+00:03:31,797 --> 00:03:33,737
+back to Michigan and say, this is it.
+
+91
+00:03:34,067 --> 00:03:34,813
+Who owned it?
+
 92
-00:03:57,434 --> 00:03:58,873
-So how did they find that out?
+00:03:35,143 --> 00:03:36,338
+Villares owned it.
 
 93
-00:03:59,113 --> 00:04:00,166
-They sent the ships.
+00:03:36,668 --> 00:03:37,621
+Of COURSE he did!
 
 94
-00:04:00,406 --> 00:04:04,017
-In 1928, Ford loaded a whole town onto ships. I mean
+00:03:37,951 --> 00:03:40,195
+And they got about two and a half million acres.
 
 95
-00:04:04,017 --> 00:04:07,836
-it. There was a power plant. A sawmill. A train engine.
+00:03:40,425 --> 00:03:42,960
+That's bigger than Delaware. And here's the thing.
 
 96
-00:04:07,836 --> 00:04:12,419
-Doorknobs. There were buildings in pieces, ready to bolt together.
+00:03:43,190 --> 00:03:46,942
+Brazil's government would have just given him land. They were thrilled
 
 97
-00:04:12,659 --> 00:04:15,657
-And it went up the Amazon, and got stuck, because the
+00:03:46,942 --> 00:03:48,443
+to have him. He paid anyway.
 
 98
-00:04:15,657 --> 00:04:18,372
-water was too low. So they had to wait, and move
+00:03:48,673 --> 00:03:50,093
+And nobody checked the soil.
 
 99
-00:04:18,372 --> 00:04:21,199
-it all onto smaller boats, a little bit at a time.
+00:03:50,323 --> 00:03:52,893
+It was hilly, and it was rocky, and it was sandy.
 
 100
-00:04:21,439 --> 00:04:23,264
-Did any of these people own a calendar?
+00:03:53,123 --> 00:03:55,933
+When it rained, the good dirt just washed off down the
 
 101
-00:04:23,504 --> 00:04:27,071
-And the people they sent did not all behave. There's this
+00:03:55,933 --> 00:03:58,484
+slope. And part of the year, the river got so low
 
 102
-00:04:27,071 --> 00:04:30,326
-one story. In 1929, a Ford employee gets sent up the
+00:03:58,484 --> 00:04:00,514
+that big ships couldn't even get there.
 
 103
-00:04:30,326 --> 00:04:33,580
-river to buy rubber seeds. And instead, he goes on a
+00:04:00,844 --> 00:04:02,283
+So how did they find that out?
 
 104
-00:04:33,580 --> 00:04:36,772
-trip with a boat full of booze. And he's going from
+00:04:02,613 --> 00:04:03,666
+They sent the ships.
 
 105
-00:04:36,772 --> 00:04:40,339
-place to place, pouring perfume on the cows and the pigs.
+00:04:03,896 --> 00:04:08,115
+In 1928, Ford loaded a whole town onto ships. I mean
 
 106
-00:04:40,579 --> 00:04:41,305
-On the PIGS?
+00:04:08,115 --> 00:04:08,359
+it.
 
 107
-00:04:41,545 --> 00:04:44,939
-He told them, "Mr. Ford has lots of money. You might
+00:04:08,589 --> 00:04:12,463
+There was a power plant. A sawmill. A train engine. Doorknobs.
 
 108
-00:04:44,939 --> 00:04:46,506
-as well smell good too."
+00:04:12,463 --> 00:04:15,899
+There were buildings in pieces, ready to bolt together.
 
 109
-00:04:46,746 --> 00:04:49,502
-I love him. He's the only one having a good time.
+00:04:16,129 --> 00:04:19,049
+And it went up the Amazon, and got stuck, because the
 
 110
-00:04:49,742 --> 00:04:52,636
-And did you notice who I haven't mentioned? In all of
+00:04:19,049 --> 00:04:20,041
+water was too low.
 
 111
-00:04:52,636 --> 00:04:55,148
-those engineers, and managers, and carpenters?
+00:04:20,271 --> 00:04:22,993
+So they had to wait, and move it all onto smaller
 
 112
-00:04:55,388 --> 00:04:55,858
-Who?
+00:04:22,993 --> 00:04:24,659
+boats, a little bit at a time.
 
 113
-00:04:56,098 --> 00:04:57,719
-Anybody who knew about plants.
+00:04:24,989 --> 00:04:26,814
+Did any of these people own a calendar?
 
 114
-00:04:57,959 --> 00:04:59,264
-They didn't bring a TREE person?
+00:04:27,144 --> 00:04:30,348
+And the people they sent did not all behave. There's this
 
 115
-00:04:59,504 --> 00:05:03,006
-Ford didn't trust experts. He really didn't. He was proud of
+00:04:30,348 --> 00:04:30,911
+one story.
 
 116
-00:05:03,006 --> 00:05:06,274
-it. He thought experts were just people who told you why
+00:04:31,141 --> 00:04:34,472
+In 1929, a Ford employee gets sent up the river to
 
 117
-00:05:06,274 --> 00:05:09,368
-things couldn't be done. So he sent men who were good
+00:04:34,472 --> 00:04:38,004
+buy rubber seeds. And instead, he goes on a trip with
 
 118
-00:05:09,368 --> 00:05:10,243
-at making cars.
+00:04:38,004 --> 00:04:39,403
+a boat full of booze.
 
 119
-00:05:13,083 --> 00:05:16,383
-So they burn down the trees, and they start building. And
+00:04:39,633 --> 00:04:42,934
+And he's going from place to place, pouring perfume on the
 
 120
-00:05:16,383 --> 00:05:20,261
-they build Michigan. The managers got white houses with porches, on
+00:04:42,934 --> 00:04:43,959
+cows and the pigs.
 
 121
-00:05:20,261 --> 00:05:21,940
-a street with real sidewalks.
+00:04:44,289 --> 00:04:45,015
+On the PIGS?
 
 122
-00:05:22,180 --> 00:05:25,622
-And the workers got houses too, with metal roofs. In the
+00:04:45,345 --> 00:04:48,739
+He told them, "Mr. Ford has lots of money. You might
 
 123
-00:05:25,622 --> 00:05:26,299
-rainforest.
+00:04:48,739 --> 00:04:50,306
+as well smell good too."
 
 124
-00:05:26,539 --> 00:05:27,311
-Is that bad?
+00:04:50,636 --> 00:04:53,392
+I love him. He's the only one having a good time.
 
 125
-00:05:27,551 --> 00:05:29,271
-Think about a car parked in the sun.
+00:04:53,722 --> 00:04:56,616
+And did you notice who I haven't mentioned? In all of
 
 126
-00:05:29,511 --> 00:05:31,073
-Oh. So it's an oven.
+00:04:56,616 --> 00:04:59,128
+those engineers, and managers, and carpenters?
 
 127
-00:05:31,313 --> 00:05:34,535
-It's an oven. People there had been building houses out of
+00:04:59,458 --> 00:04:59,928
+Who?
 
 128
-00:05:34,535 --> 00:05:38,202
-palm leaves forever, because the air moves through them. And these
+00:05:00,258 --> 00:05:01,879
+Anybody who knew about plants.
 
 129
-00:05:38,202 --> 00:05:40,646
-got so hot at night that nobody could sleep.
+00:05:02,209 --> 00:05:03,514
+They didn't bring a TREE person?
 
 130
-00:05:40,886 --> 00:05:44,074
-And then there were the rules. No alcohol. Not even in
+00:05:03,844 --> 00:05:07,314
+Ford didn't trust experts. He really didn't. He was proud of
 
 131
-00:05:44,074 --> 00:05:47,439
-your own house. And they checked. They went door to door.
+00:05:07,314 --> 00:05:10,553
+it. He thought experts were just people who told you why
 
 132
-00:05:47,679 --> 00:05:49,239
-Was drinking illegal in Brazil?
+00:05:10,553 --> 00:05:11,941
+things couldn't be done.
 
 133
-00:05:49,479 --> 00:05:53,236
-No! It was illegal in America, that was Prohibition. It was
+00:05:12,171 --> 00:05:14,573
+So he sent men who were good at making cars.
 
 134
-00:05:53,236 --> 00:05:56,420
-totally legal in Brazil. Ford just didn't like it.
+00:05:18,003 --> 00:05:20,596
+So they burn down the trees, and they start building.
 
 135
-00:05:56,660 --> 00:05:59,586
-And he did like square dancing. That's how he met his
+00:05:20,826 --> 00:05:22,044
+And they build Michigan.
 
 136
-00:05:59,586 --> 00:06:02,457
-wife. So he built a dance hall. And there were these
+00:05:22,274 --> 00:05:25,927
+The managers got white houses with porches, on a street with
 
 137
-00:06:02,457 --> 00:06:05,990
-workers who'd been clearing jungle in the heat all day, learning
+00:05:25,927 --> 00:05:26,840
+real sidewalks.
 
 138
-00:06:05,990 --> 00:06:06,653
-to do-si-do.
+00:05:27,070 --> 00:05:30,512
+And the workers got houses too, with metal roofs. In the
 
 139
-00:06:06,893 --> 00:06:10,237
-I'm sorry. I'm so sorry. It's just the picture of it.
+00:05:30,512 --> 00:05:31,189
+rainforest.
 
 140
-00:06:10,477 --> 00:06:13,248
-They also got poetry readings. In English.
+00:05:31,519 --> 00:05:32,291
+Is that bad?
 
 141
-00:06:13,488 --> 00:06:16,622
-So, obviously, people found a way around it. There was a
+00:05:32,621 --> 00:05:34,341
+Think about a car parked in the sun.
 
 142
-00:06:16,622 --> 00:06:19,869
-little island up the river, outside of Ford's land. And it
+00:05:34,671 --> 00:05:36,233
+Oh. So it's an oven.
 
 143
-00:06:19,869 --> 00:06:23,115
-filled up with bars and nightclubs. And they called it the
+00:05:36,563 --> 00:05:37,346
+It's an oven.
 
 144
-00:06:23,115 --> 00:06:24,235
-Island of Innocence.
+00:05:37,576 --> 00:05:40,931
+People there had been building houses out of palm leaves forever,
 
 145
-00:06:24,475 --> 00:06:25,994
-That's the best name I've ever heard.
+00:05:40,931 --> 00:05:42,737
+because the air moves through them.
 
 146
-00:06:26,234 --> 00:06:29,215
-And they snuck the liquor back into town by boat. They
+00:05:42,967 --> 00:05:45,876
+And these got so hot at night that nobody could sleep.
 
 147
-00:06:29,215 --> 00:06:30,815
-hid it inside of watermelons.
+00:05:46,106 --> 00:05:49,287
+And then there were the rules. No alcohol. Not even in
 
 148
-00:06:31,055 --> 00:06:32,381
-Okay, those are my people.
+00:05:49,287 --> 00:05:50,171
+your own house.
 
 149
-00:06:35,221 --> 00:06:38,447
-But this part is less funny. Because the biggest problem was
+00:05:50,401 --> 00:05:52,649
+And they checked. They went door to door.
 
 150
-00:06:38,447 --> 00:06:38,985
-the clock.
+00:05:52,979 --> 00:05:54,539
+Was drinking illegal in Brazil?
 
 151
-00:06:39,225 --> 00:06:41,716
-If you live there, you know how to work in that
+00:05:54,869 --> 00:05:58,295
+No! It was illegal in America, that was Prohibition.
 
 152
-00:06:41,716 --> 00:06:44,472
-heat. You get up before the sun. You work early. You
+00:05:58,525 --> 00:06:01,800
+It was totally legal in Brazil. Ford just didn't like it.
 
 153
-00:06:44,472 --> 00:06:47,387
-stop in the middle of the day, when it's dangerous. And
+00:06:02,030 --> 00:06:03,557
+And he did like square dancing.
 
 154
-00:06:47,387 --> 00:06:49,454
-then you go back out when it cools off.
+00:06:03,787 --> 00:06:06,392
+That's how he met his wife. So he built a dance
 
 155
-00:06:49,694 --> 00:06:50,644
-That's just smart.
+00:06:06,392 --> 00:06:06,669
+hall.
 
 156
-00:06:50,884 --> 00:06:54,303
-That's just how you stay alive. And Ford's managers looked at
+00:06:06,899 --> 00:06:10,161
+And there were these workers who'd been clearing jungle in the
 
 157
-00:06:54,303 --> 00:06:56,994
-it and saw lazy people. So they put a whistle up
+00:06:10,161 --> 00:06:12,003
+heat all day, learning to do-si-do.
 
 158
-00:06:56,994 --> 00:07:00,077
-on the water tower. You could hear it seven miles away.
+00:06:12,333 --> 00:06:15,677
+I'm sorry. I'm so sorry. It's just the picture of it.
 
 159
-00:07:00,077 --> 00:07:03,833
-And they put in punch clocks. And everybody worked straight through
+00:06:16,007 --> 00:06:18,778
+They also got poetry readings. In English.
 
 160
-00:07:03,833 --> 00:07:06,580
-the hottest part of the day. In the open, with no
+00:06:19,008 --> 00:06:22,235
+So, obviously, people found a way around it. There was a
 
 161
-00:07:06,580 --> 00:07:09,103
-shade, because they'd cut down all the trees.
+00:06:22,235 --> 00:06:25,174
+little island up the river, outside of Ford's land.
 
 162
-00:07:09,343 --> 00:07:11,801
-Three hundred and sixty-five DAY machines?
+00:06:25,404 --> 00:06:28,366
+And it filled up with bars and nightclubs. And they called
 
 163
-00:07:12,041 --> 00:07:14,953
-That's really how one of them put it. He was annoyed
+00:06:28,366 --> 00:06:29,745
+it the Island of Innocence.
 
 164
-00:07:14,953 --> 00:07:18,090
-that people kept going home, to plant their own food and
+00:06:30,075 --> 00:06:31,594
+That's the best name I've ever heard.
 
 165
-00:07:18,090 --> 00:07:21,338
-see their families. It was hard, he said, to make machines
+00:06:31,924 --> 00:06:34,363
+And they snuck the liquor back into town by boat.
 
 166
-00:07:21,338 --> 00:07:22,010
-out of them.
+00:06:34,593 --> 00:06:36,495
+They hid it inside of watermelons.
 
 167
-00:07:22,250 --> 00:07:23,518
-He said that part out loud.
+00:06:36,825 --> 00:06:38,151
+Okay, those are my people.
 
 168
-00:07:23,758 --> 00:07:27,118
-And they were clearing jungle. So there were ants, and hornets,
+00:06:41,581 --> 00:06:44,807
+But this part is less funny. Because the biggest problem was
 
 169
-00:07:27,118 --> 00:07:30,638
-and scorpions, and pit vipers. There was malaria. There were pools
+00:06:44,807 --> 00:06:45,345
+the clock.
 
 170
-00:07:30,638 --> 00:07:34,479
-of still water everywhere from the building, and that's where mosquitoes
+00:06:45,575 --> 00:06:47,827
+If you live there, you know how to work in that
 
 171
-00:07:34,479 --> 00:07:35,279
-lay their eggs.
+00:06:47,827 --> 00:06:48,067
+heat.
 
 172
-00:07:35,519 --> 00:07:36,822
-So why did people stay?
+00:06:48,297 --> 00:06:50,767
+You get up before the sun. You work early.
 
 173
-00:07:37,062 --> 00:07:40,522
-Money, mostly. The pay was about double what you'd get anywhere
+00:06:50,997 --> 00:06:53,683
+You stop in the middle of the day, when it's dangerous.
 
 174
-00:07:40,522 --> 00:07:43,873
-else around there. It was thirty-seven cents a day. And there
+00:06:53,683 --> 00:06:55,784
+And then you go back out when it cools off.
 
 175
-00:07:43,873 --> 00:07:45,906
-was a good hospital, and it was free.
+00:06:56,114 --> 00:06:57,064
+That's just smart.
 
 176
-00:07:46,146 --> 00:07:48,750
-And I want to be fair here. That was real. For
+00:06:57,394 --> 00:06:58,991
+That's just how you stay alive.
 
 177
-00:07:48,750 --> 00:07:51,694
-a lot of families, it was the first time they'd ever
+00:06:59,221 --> 00:07:02,397
+And Ford's managers looked at it and saw lazy people.
 
 178
-00:07:51,694 --> 00:07:54,468
-seen a doctor. It wasn't a prison. It was a place
+00:07:02,627 --> 00:07:05,168
+So they put a whistle up on the water tower. You
 
 179
-00:07:54,468 --> 00:07:57,581
-that did some good things for you, and never once asked
+00:07:05,168 --> 00:07:07,973
+could hear it seven miles away. And they put in punch
 
 180
-00:07:57,581 --> 00:07:58,714
-you what you wanted.
+00:07:07,973 --> 00:07:08,343
+clocks.
 
 181
-00:07:58,954 --> 00:08:01,831
-That's kind of worse, somehow. It's like when someone gives you
+00:07:08,573 --> 00:07:12,105
+And everybody worked straight through the hottest part of the day.
 
 182
-00:08:01,831 --> 00:08:03,338
-a present that's really for them.
+00:07:12,105 --> 00:07:15,048
+In the open, with no shade, because they'd cut down all
 
 183
-00:08:03,578 --> 00:08:05,108
-That's exactly what it was.
+00:07:15,048 --> 00:07:15,583
+the trees.
 
 184
-00:08:07,948 --> 00:08:09,514
-Okay. The oatmeal.
+00:07:15,913 --> 00:07:18,371
+Three hundred and sixty-five DAY machines?
 
 185
-00:08:09,754 --> 00:08:10,371
-Finally!
+00:07:18,701 --> 00:07:20,248
+That's really how one of them put it.
 
 186
-00:08:10,611 --> 00:08:14,055
-Ford had very strong opinions about food. He was into health
+00:07:20,478 --> 00:07:23,844
+He was annoyed that people kept going home, to plant their
 
 187
-00:08:14,055 --> 00:08:17,500
-food. So he decided what everyone down there would eat, too.
+00:07:23,844 --> 00:07:26,977
+own food and see their families. It was hard, he said,
 
 188
-00:08:17,740 --> 00:08:21,443
-Oatmeal and canned peaches for breakfast. Brown rice and whole wheat
+00:07:26,977 --> 00:07:28,660
+to make machines out of them.
 
 189
-00:08:21,443 --> 00:08:24,112
-bread for dinner. And it came out of your pay. If
+00:07:28,990 --> 00:07:30,258
+He said that part out loud.
 
 190
-00:08:24,112 --> 00:08:26,618
-you skipped the meal, they charged you anyway.
+00:07:30,588 --> 00:07:31,855
+And they were clearing jungle.
 
 191
-00:08:26,858 --> 00:08:29,625
-They're in the Amazon. There's fruit growing on the TREES.
+00:07:32,085 --> 00:07:35,720
+So there were ants, and hornets, and scorpions, and pit vipers.
 
 192
-00:08:29,865 --> 00:08:32,959
-And there's fish in the river. And they're eating peaches out
+00:07:35,720 --> 00:07:36,759
+There was malaria.
 
 193
-00:08:32,959 --> 00:08:34,076
-of a can from America.
+00:07:36,989 --> 00:07:40,176
+There were pools of still water everywhere from the building, and
 
 194
-00:08:34,316 --> 00:08:38,433
-So it's December 22nd, 1930. It's three days before Christmas. And
+00:07:40,176 --> 00:07:42,089
+that's where mosquitoes lay their eggs.
 
 195
-00:08:38,433 --> 00:08:42,301
-up until now, the skilled workers have been sitting at tables,
+00:07:42,419 --> 00:07:43,722
+So why did people stay?
 
 196
-00:08:42,301 --> 00:08:45,920
-with waiters. But the managers want to save money. So they
+00:07:44,052 --> 00:07:47,579
+Money, mostly. The pay was about double what you'd get anywhere
 
 197
-00:08:45,920 --> 00:08:47,792
-switch it to a cafeteria line.
+00:07:47,579 --> 00:07:48,587
+else around there.
 
 198
-00:08:48,032 --> 00:08:48,984
-Like a school lunch.
+00:07:48,817 --> 00:07:51,547
+It was thirty-seven cents a day. And there was a good
 
 199
-00:08:49,224 --> 00:08:52,082
-Like a school lunch. Stand in line with a tray, in
+00:07:51,547 --> 00:07:52,886
+hospital, and it was free.
 
 200
-00:08:52,082 --> 00:08:54,882
-a hot room with a metal roof, for food you didn't
+00:07:53,116 --> 00:07:55,499
+And I want to be fair here. That was real.
 
 201
-00:08:54,882 --> 00:08:56,711
-pick, that you already paid for.
+00:07:55,729 --> 00:07:58,547
+For a lot of families, it was the first time they'd
 
 202
-00:08:56,951 --> 00:08:59,590
-And one man walks up to the manager. And he says
+00:07:58,547 --> 00:08:01,199
+ever seen a doctor. It wasn't a prison. It was a
 
 203
-00:08:59,590 --> 00:09:02,834
-something like, we're not dogs. We're not going to eat like
+00:08:01,199 --> 00:08:04,237
+place that did some good things for you, and never once
 
 204
-00:09:02,834 --> 00:09:03,108
-this.
+00:08:04,237 --> 00:08:05,674
+asked you what you wanted.
 
 205
-00:09:03,348 --> 00:09:04,091
-Good for him.
+00:08:06,004 --> 00:08:08,881
+That's kind of worse, somehow. It's like when someone gives you
 
 206
-00:09:04,331 --> 00:09:05,561
-And the manager laughed.
+00:08:08,881 --> 00:08:10,388
+a present that's really for them.
 
 207
-00:09:05,801 --> 00:09:06,617
-Oh, you idiot.
+00:08:10,718 --> 00:08:12,248
+That's exactly what it was.
 
 208
-00:09:07,167 --> 00:09:10,510
-The whole room goes. They start with the pans. They bang
+00:08:15,678 --> 00:08:17,244
+Okay. The oatmeal.
 
 209
-00:09:10,510 --> 00:09:13,973
-them, and then they throw them. In Brazil, they still call
+00:08:17,574 --> 00:08:18,191
+Finally!
 
 210
-00:09:13,973 --> 00:09:16,959
-it that. Quebra-Panelas. The breaking of the pans.
+00:08:18,521 --> 00:08:20,945
+Ford had very strong opinions about food.
 
 211
-00:09:17,199 --> 00:09:20,553
-And then they went outside. They smashed the trucks. They cut
+00:08:21,175 --> 00:08:24,262
+He was into health food. So he decided what everyone down
 
 212
-00:09:20,553 --> 00:09:24,347
-the telegraph wires. They wrecked the office, and burned the records.
+00:08:24,262 --> 00:08:25,400
+there would eat, too.
 
 213
-00:09:24,347 --> 00:09:27,096
-And you know what they went after, one by one, all
+00:08:25,630 --> 00:08:27,987
+Oatmeal and canned peaches for breakfast.
 
 214
-00:09:27,096 --> 00:09:27,646
-over town?
+00:08:28,217 --> 00:08:31,056
+Brown rice and whole wheat bread for dinner. And it came
 
 215
-00:09:27,886 --> 00:09:28,776
-The time clocks.
+00:08:31,056 --> 00:08:31,867
+out of your pay.
 
 216
-00:09:29,016 --> 00:09:30,539
-Every single time clock.
+00:08:32,097 --> 00:08:34,488
+If you skipped the meal, they charged you anyway.
 
 217
-00:09:30,779 --> 00:09:33,644
-The managers and the cook took off. Some of them got
+00:08:34,818 --> 00:08:37,585
+They're in the Amazon. There's fruit growing on the TREES.
 
 218
-00:09:33,644 --> 00:09:36,344
-onto a boat, and floated out in the middle of the
+00:08:37,915 --> 00:08:39,264
+And there's fish in the river.
 
 219
-00:09:36,344 --> 00:09:39,374
-river. And some just ran into the jungle, and hid there
+00:08:39,494 --> 00:08:42,116
+And they're eating peaches out of a can from America.
 
 220
-00:09:39,374 --> 00:09:39,870
-for days.
+00:08:42,346 --> 00:08:46,925
+So it's December 22nd, 1930. It's three days before Christmas.
 
 221
-00:09:40,110 --> 00:09:41,145
-Was anybody hurt?
+00:08:47,155 --> 00:08:50,343
+And up until now, the skilled workers have been sitting at
 
 222
-00:09:41,385 --> 00:09:45,025
-Nobody was killed. And that's amazing, when you think about it.
+00:08:50,343 --> 00:08:53,531
+tables, with waiters. But the managers want to save money.
 
 223
-00:09:45,025 --> 00:09:47,741
-A few days later the army showed up, and it was
+00:08:53,761 --> 00:08:55,802
+So they switch it to a cafeteria line.
 
 224
-00:09:47,741 --> 00:09:49,763
-over. And they did change the food.
+00:08:56,132 --> 00:08:57,084
+Like a school lunch.
 
 225
-00:09:50,003 --> 00:09:51,059
-How'd it look back home?
+00:08:57,414 --> 00:08:58,462
+Like a school lunch.
 
 226
-00:09:51,299 --> 00:09:55,792
-The newspapers in America called it a "native uprising." Nobody mentioned
+00:08:58,692 --> 00:09:01,228
+Stand in line with a tray, in a hot room with
 
 227
-00:09:55,792 --> 00:09:56,408
-the trays.
+00:09:01,228 --> 00:09:04,384
+a metal roof, for food you didn't pick, that you already
 
 228
-00:09:56,648 --> 00:09:57,892
-So they got what they wanted.
+00:09:04,384 --> 00:09:04,891
+paid for.
 
 229
-00:09:58,132 --> 00:10:01,507
-They got better food. But the company fired nearly everyone, and
+00:09:05,121 --> 00:09:07,760
+And one man walks up to the manager. And he says
 
 230
-00:10:01,507 --> 00:10:04,512
-started again. And do you know what's wild? In the middle
+00:09:07,760 --> 00:09:11,004
+something like, we're not dogs. We're not going to eat like
 
 231
-00:10:04,512 --> 00:10:07,360
-of all of this, they still weren't getting any rubber.
+00:09:11,004 --> 00:09:11,278
+this.
 
 232
-00:10:10,200 --> 00:10:13,849
-So remember my question. If rubber trees come from Brazil, why
+00:09:11,608 --> 00:09:12,351
+Good for him.
 
 233
-00:10:13,849 --> 00:10:16,203
-aren't there any rubber farms in Brazil?
+00:09:12,681 --> 00:09:13,911
+And the manager laughed.
 
 234
-00:10:16,443 --> 00:10:18,284
-I've been thinking about it this whole time.
+00:09:14,241 --> 00:09:15,057
+Oh, you idiot.
 
 235
-00:10:18,524 --> 00:10:21,699
-Okay. So if you walk through the wild jungle, and you
+00:09:15,387 --> 00:09:16,513
+The whole room goes.
 
 236
-00:10:21,699 --> 00:10:24,575
-find a rubber tree, the next one might be a long
+00:09:16,743 --> 00:09:19,984
+They start with the pans. They bang them, and then they
 
 237
-00:10:24,575 --> 00:10:28,110
-way off. They grow really far apart. There's maybe seven of
+00:09:19,984 --> 00:09:23,931
+throw them. In Brazil, they still call it that. Quebra-Panelas. The
 
 238
-00:10:28,110 --> 00:10:29,068
-them on an acre.
+00:09:23,931 --> 00:09:25,169
+breaking of the pans.
 
 239
-00:10:29,308 --> 00:10:32,672
-And Ford's people planted two hundred to an acre. In nice,
+00:09:25,399 --> 00:09:26,642
+And then they went outside.
 
 240
-00:10:32,672 --> 00:10:34,412
-straight rows, like a factory.
+00:09:26,872 --> 00:09:29,927
+They smashed the trucks. They cut the telegraph wires.
 
 241
-00:10:34,652 --> 00:10:35,493
-And that's bad.
+00:09:30,157 --> 00:09:33,329
+They wrecked the office, and burned the records. And you know
 
 242
-00:10:35,733 --> 00:10:39,351
-In Brazil it is. Because everything that eats rubber trees lives
+00:09:33,329 --> 00:09:35,826
+what they went after, one by one, all over town?
 
 243
-00:10:39,351 --> 00:10:43,364
-in Brazil. There's a fungus called leaf blight. There are caterpillars,
+00:09:36,156 --> 00:09:37,046
+The time clocks.
 
 244
-00:10:43,364 --> 00:10:46,360
-and ants, and mites. In the wild, they can't get from
+00:09:37,376 --> 00:09:38,899
+Every single time clock.
 
 245
-00:10:46,360 --> 00:10:49,186
-one tree to the next, because it's too far. But if
+00:09:39,129 --> 00:09:41,863
+The managers and the cook took off. Some of them got
 
 246
-00:10:49,186 --> 00:10:52,012
-you plant them so close that their leaves touch...
+00:09:41,863 --> 00:09:44,440
+onto a boat, and floated out in the middle of the
 
 247
-00:10:52,252 --> 00:10:53,141
-You made a buffet.
+00:09:44,440 --> 00:09:44,756
+river.
 
 248
-00:10:53,381 --> 00:10:57,215
-He made a buffet! He built a two-hundred-tree-per-acre buffet. The trees
+00:09:44,986 --> 00:09:47,927
+And some just ran into the jungle, and hid there for
 
 249
-00:10:57,215 --> 00:11:00,144
-would grow up just tall enough for the branches to meet
+00:09:47,927 --> 00:09:48,210
+days.
 
 250
-00:11:00,144 --> 00:11:03,073
-over the rows. And then the blight would go through and
+00:09:48,540 --> 00:09:49,575
+Was anybody hurt?
 
 251
-00:11:03,073 --> 00:11:04,351
-take off all the leaves.
+00:09:49,905 --> 00:09:53,448
+Nobody was killed. And that's amazing, when you think about it.
 
 252
-00:11:04,591 --> 00:11:07,605
-And that's why it worked in Asia. When Wickham took the
+00:09:53,678 --> 00:09:56,354
+A few days later the army showed up, and it was
 
 253
-00:11:07,605 --> 00:11:10,728
-seeds, he left all the bugs behind. Over there, you could
+00:09:56,354 --> 00:09:56,639
+over.
 
 254
-00:11:10,728 --> 00:11:13,577
-plant them as close as you wanted. The only place in
+00:09:56,869 --> 00:09:58,263
+And they did change the food.
 
 255
-00:11:13,577 --> 00:11:16,590
-the world where you couldn't have a big rubber farm was
+00:09:58,593 --> 00:09:59,649
+How'd it look back home?
 
 256
-00:11:16,590 --> 00:11:18,344
-the place where rubber was from.
+00:09:59,979 --> 00:10:04,472
+The newspapers in America called it a "native uprising." Nobody mentioned
 
 257
-00:11:18,584 --> 00:11:20,627
-That is so good. And so painful.
+00:10:04,472 --> 00:10:05,088
+the trays.
 
 258
-00:11:21,177 --> 00:11:24,857
-In 1933, about five years in, they finally hired a real
+00:10:05,418 --> 00:10:06,662
+So they got what they wanted.
 
 259
-00:11:24,857 --> 00:11:28,403
-plant expert. He looked at the land, and told them it
+00:10:06,992 --> 00:10:08,181
+They got better food.
 
 260
-00:11:28,403 --> 00:11:30,276
-would never work. Not there.
+00:10:08,411 --> 00:10:11,918
+But the company fired nearly everyone, and started again. And do
 
 261
-00:11:30,516 --> 00:11:31,299
-So they quit?
+00:10:11,918 --> 00:10:13,069
+you know what's wild?
 
 262
-00:11:31,539 --> 00:11:34,691
-You'd think so. But look at what they'd just done. After
+00:10:13,299 --> 00:10:15,723
+In the middle of all of this, they still weren't getting
 
 263
-00:11:34,691 --> 00:11:37,899
-the riot, they rebuilt the whole town, and made it nicer.
+00:10:15,723 --> 00:10:16,200
+any rubber.
 
 264
-00:11:37,899 --> 00:11:41,444
-There were hundreds of houses now. They had shops, and swimming
+00:10:19,630 --> 00:10:23,279
+So remember my question. If rubber trees come from Brazil, why
 
 265
-00:11:41,444 --> 00:11:44,370
-pools, and a movie theater. By then there were a lot
+00:10:23,279 --> 00:10:25,633
+aren't there any rubber farms in Brazil?
 
 266
-00:11:44,370 --> 00:11:47,466
-of people living a real life there. So nobody wanted to
+00:10:25,963 --> 00:10:27,804
+I've been thinking about it this whole time.
 
 267
-00:11:47,466 --> 00:11:50,223
-be the one to go back to Michigan, and tell Henry
+00:10:28,134 --> 00:10:28,713
+Okay.
 
 268
-00:11:50,223 --> 00:11:50,505
-Ford.
+00:10:28,943 --> 00:10:31,918
+So if you walk through the wild jungle, and you find
 
 269
-00:11:50,745 --> 00:11:52,179
-I would not want to have that meeting.
+00:10:31,918 --> 00:10:34,606
+a rubber tree, the next one might be a long way
 
 270
-00:11:55,019 --> 00:11:58,474
-They built another one. In 1934, they traded some of the
+00:10:34,606 --> 00:10:38,039
+off. They grow really far apart. There's maybe seven of them
 
 271
-00:11:58,474 --> 00:12:01,868
-land for a flatter piece down the river. And they named
+00:10:38,039 --> 00:10:38,668
+on an acre.
 
 272
-00:12:01,868 --> 00:12:05,570
-that one Belterra. And honestly, it was a nicer town. They'd
+00:10:38,898 --> 00:10:41,489
+And Ford's people planted two hundred to an acre.
 
 273
-00:12:05,570 --> 00:12:06,866
-learned a few things.
+00:10:41,719 --> 00:10:43,992
+In nice, straight rows, like a factory.
 
 274
-00:12:07,106 --> 00:12:10,156
-They grafted the trees, too. That's when you take a piece
+00:10:44,322 --> 00:10:45,163
+And that's bad.
 
 275
-00:12:10,156 --> 00:12:12,992
-of one plant and join it onto another one. They'd use
+00:10:45,493 --> 00:10:46,557
+In Brazil it is.
 
 276
-00:12:12,992 --> 00:12:15,936
-strong roots, and a trunk that made lots of rubber, and
+00:10:46,787 --> 00:10:50,629
+Because everything that eats rubber trees lives in Brazil. There's a
 
 277
-00:12:15,936 --> 00:12:18,023
-leaves that could fight off the blight.
+00:10:50,629 --> 00:10:54,640
+fungus called leaf blight. There are caterpillars, and ants, and mites.
 
 278
-00:12:18,263 --> 00:12:19,369
-That's actually clever.
+00:10:54,870 --> 00:10:57,373
+In the wild, they can't get from one tree to the
 
 279
-00:12:19,609 --> 00:12:23,217
-It's really clever! It's also really slow, when you've got to
+00:10:57,373 --> 00:11:00,084
+next, because it's too far. But if you plant them so
 
 280
-00:12:23,217 --> 00:12:25,347
-do it by hand, on millions of trees.
+00:11:00,084 --> 00:11:01,752
+close that their leaves touch...
 
 281
-00:12:25,587 --> 00:12:28,735
-And then the caterpillars showed up. So they paid people to
+00:11:02,082 --> 00:11:02,971
+You made a buffet.
 
 282
-00:12:28,735 --> 00:12:31,029
-pick them off of the leaves, one at a time.
+00:11:03,301 --> 00:11:04,273
+He made a buffet!
 
 283
-00:12:31,269 --> 00:12:31,915
-By hand?
+00:11:04,503 --> 00:11:08,387
+He built a two-hundred-tree-per-acre buffet. The trees would grow up just
 
 284
-00:12:32,155 --> 00:12:32,876
-By hand.
+00:11:08,387 --> 00:11:11,100
+tall enough for the branches to meet over the rows.
 
 285
-00:12:33,116 --> 00:12:36,486
-And I love this part. In 1939, the workers down there
+00:11:11,330 --> 00:11:13,749
+And then the blight would go through and take off all
 
 286
-00:12:36,486 --> 00:12:40,428
-formed a union. And you've got to understand, Henry Ford hated
+00:11:13,749 --> 00:11:14,251
+the leaves.
 
 287
-00:12:40,428 --> 00:12:44,242
-unions. Back in Detroit, his guards had beaten up people for
+00:11:14,481 --> 00:11:16,066
+And that's why it worked in Asia.
 
 288
-00:12:44,242 --> 00:12:46,086
-handing out flyers about one.
+00:11:16,296 --> 00:11:19,363
+When Wickham took the seeds, he left all the bugs behind.
 
 289
-00:12:46,326 --> 00:12:47,441
-So did he shut it down?
+00:11:19,363 --> 00:11:22,376
+Over there, you could plant them as close as you wanted.
 
 290
-00:12:47,681 --> 00:12:51,335
-He couldn't. It was Brazil. So the workers in his jungle
+00:11:22,606 --> 00:11:25,436
+The only place in the world where you couldn't have a
 
 291
-00:12:51,335 --> 00:12:54,728
-town got a union years before the workers in his own
+00:11:25,436 --> 00:11:28,214
+big rubber farm was the place where rubber was from.
 
 292
-00:12:54,728 --> 00:12:55,511
-factory did.
+00:11:28,544 --> 00:11:30,587
+That is so good. And so painful.
 
 293
-00:12:55,751 --> 00:12:56,996
-Oh, he must have been SO mad.
+00:11:30,917 --> 00:11:35,097
+In 1933, about five years in, they finally hired a real
 
 294
-00:12:57,236 --> 00:12:59,277
-I hope they had oatmeal to celebrate.
+00:11:35,097 --> 00:11:36,085
+plant expert.
 
 295
-00:12:59,517 --> 00:13:03,222
-The goal was thirty-eight thousand tons of rubber a year. The
+00:11:36,315 --> 00:11:39,124
+He looked at the land, and told them it would never
 
 296
-00:13:03,222 --> 00:13:06,684
-best year they ever had, in 1942, they made seven hundred
+00:11:39,124 --> 00:11:40,006
+work. Not there.
 
 297
-00:13:06,684 --> 00:13:07,292
-and fifty.
+00:11:40,336 --> 00:11:41,119
+So they quit?
 
 298
-00:13:07,532 --> 00:13:08,779
-That's like... two percent.
+00:11:41,449 --> 00:11:44,057
+You'd think so. But look at what they'd just done.
 
 299
-00:13:09,019 --> 00:13:11,493
-That's two percent. After fourteen years.
+00:11:44,287 --> 00:11:47,293
+After the riot, they rebuilt the whole town, and made it
 
 300
-00:13:11,733 --> 00:13:15,203
-Then in the war, scientists figured out how to make rubber
+00:11:47,293 --> 00:11:49,494
+nicer. There were hundreds of houses now.
 
 301
-00:13:15,203 --> 00:13:18,255
-in a factory, out of oil. And in 1945, Henry Ford's
+00:11:49,724 --> 00:11:52,957
+They had shops, and swimming pools, and a movie theater. By
 
 302
-00:13:18,255 --> 00:13:21,546
-grandson took over the company. And he took one look at
+00:11:52,957 --> 00:11:55,697
+then there were a lot of people living a real life
 
 303
-00:13:21,546 --> 00:13:23,341
-this thing, and got rid of it.
+00:11:55,697 --> 00:11:56,025
+there.
 
 304
-00:13:23,581 --> 00:13:27,632
-They'd lost more than twenty million dollars. That's hundreds of millions
+00:11:56,255 --> 00:11:58,711
+So nobody wanted to be the one to go back to
 
 305
-00:13:27,632 --> 00:13:30,629
-today. And he sold the entire place back to Brazil for
+00:11:58,711 --> 00:12:00,385
+Michigan, and tell Henry Ford.
 
 306
-00:13:30,629 --> 00:13:32,682
-about two hundred and fifty thousand.
+00:12:00,715 --> 00:12:02,149
+I would not want to have that meeting.
 
 307
-00:13:32,922 --> 00:13:35,176
-And the people who lived there? Did they know?
+00:12:05,579 --> 00:12:09,063
+They built another one. In 1934, they traded some of the
 
 308
-00:13:35,416 --> 00:13:38,519
-No. The Americans got on a boat and left. That's how
+00:12:09,063 --> 00:12:11,552
+land for a flatter piece down the river.
 
 309
-00:13:38,519 --> 00:13:41,741
-a lot of the workers found out. They just watched them
+00:12:11,782 --> 00:12:15,069
+And they named that one Belterra. And honestly, it was a
 
 310
-00:13:41,741 --> 00:13:41,920
-go.
+00:12:15,069 --> 00:12:17,416
+nicer town. They'd learned a few things.
 
 311
-00:13:42,160 --> 00:13:43,355
-After seventeen years.
+00:12:17,646 --> 00:12:20,634
+They grafted the trees, too. That's when you take a piece
 
 312
-00:13:46,505 --> 00:13:48,946
-And you can still go there. It's about a day and
+00:12:20,634 --> 00:12:22,836
+of one plant and join it onto another one.
 
 313
-00:13:48,946 --> 00:13:51,945
-a half on a boat. The factory buildings are still standing,
+00:12:23,066 --> 00:12:25,887
+They'd use strong roots, and a trunk that made lots of
 
 314
-00:13:51,945 --> 00:13:54,742
-with a lot of the glass gone. There were machines still
+00:12:25,887 --> 00:12:28,553
+rubber, and leaves that could fight off the blight.
 
 315
-00:13:54,742 --> 00:13:56,776
-in there with "Detroit" stamped on them.
+00:12:28,883 --> 00:12:29,989
+That's actually clever.
 
 316
-00:13:57,016 --> 00:14:00,137
-But people call it a ghost town, and that's not true.
+00:12:30,319 --> 00:12:31,296
+It's really clever!
 
 317
-00:14:00,137 --> 00:14:03,907
-A couple thousand people live there. Families moved into the old
+00:12:31,526 --> 00:12:34,461
+It's also really slow, when you've got to do it by
 
 318
-00:14:03,907 --> 00:14:07,324
-houses. They grow food, and raise cows. And that big water
+00:12:34,461 --> 00:12:36,047
+hand, on millions of trees.
 
 319
-00:14:07,324 --> 00:14:08,384
-tower is still up.
+00:12:36,277 --> 00:12:37,860
+And then the caterpillars showed up.
 
 320
-00:14:08,624 --> 00:14:10,619
-And I bet nobody makes them square dance.
+00:12:38,090 --> 00:12:40,930
+So they paid people to pick them off of the leaves,
 
 321
-00:14:10,859 --> 00:14:11,622
-Not once.
+00:12:40,930 --> 00:12:41,709
+one at a time.
 
 322
-00:14:11,862 --> 00:14:15,823
-But here's my favorite part. Ford lived until 1947. He owned
+00:12:42,039 --> 00:12:42,685
+By hand?
 
 323
-00:14:15,823 --> 00:14:19,783
-that place for seventeen years. He picked the rules, and the
+00:12:43,015 --> 00:12:43,736
+By hand.
 
 324
-00:14:19,783 --> 00:14:23,348
-food, and the dances. And he never went. Not one time.
+00:12:43,966 --> 00:12:47,451
+And I love this part. In 1939, the workers down there
 
 325
-00:14:23,588 --> 00:14:25,200
-He never even SAW it?
+00:12:47,451 --> 00:12:51,527
+formed a union. And you've got to understand, Henry Ford hated
 
 326
-00:14:25,440 --> 00:14:28,507
-There were always reasons. He was busy, or it was the
+00:12:51,527 --> 00:12:51,988
+unions.
 
 327
-00:14:28,507 --> 00:14:32,095
-wrong season. So he'd read the reports. He'd send back orders.
+00:12:52,218 --> 00:12:55,705
+Back in Detroit, his guards had beaten up people for handing
 
 328
-00:14:32,095 --> 00:14:34,989
-And I don't think he ever found out what it really
+00:12:55,705 --> 00:12:56,926
+out flyers about one.
 
 329
-00:14:34,989 --> 00:14:37,940
-felt like, to stand in that metal room in the heat,
+00:12:57,256 --> 00:12:58,371
+So did he shut it down?
 
 330
-00:14:37,940 --> 00:14:39,271
-with a tray of oatmeal.
+00:12:58,701 --> 00:13:00,556
+He couldn't. It was Brazil.
 
 331
-00:14:39,511 --> 00:14:42,746
-And there were people getting rubber out of that forest the
+00:13:00,786 --> 00:13:03,931
+So the workers in his jungle town got a union years
 
 332
-00:14:42,746 --> 00:14:46,201
-whole time. They'd been doing it for generations. They'd walk a
+00:13:03,931 --> 00:13:06,521
+before the workers in his own factory did.
 
 333
-00:14:46,201 --> 00:14:49,107
-path through the wild trees, one to the next, and cut
+00:13:06,851 --> 00:13:08,096
+Oh, he must have been SO mad.
 
 334
-00:14:49,107 --> 00:14:51,575
-a little line in the bark, and hang a cup. It
+00:13:08,426 --> 00:13:10,467
+I hope they had oatmeal to celebrate.
 
 335
-00:14:51,575 --> 00:14:53,933
-was slow, and it was hard, and a lot of the
+00:13:10,697 --> 00:13:13,611
+The goal was thirty-eight thousand tons of rubber a year.
 
 336
-00:14:53,933 --> 00:14:56,675
-bosses who ran it were awful. But the trees lived.
+00:13:13,841 --> 00:13:17,290
+The best year they ever had, in 1942, they made seven
 
 337
-00:14:56,915 --> 00:14:59,813
-You know what gets me? Every answer was already there. The
+00:13:17,290 --> 00:13:18,462
+hundred and fifty.
 
 338
-00:14:59,813 --> 00:15:02,761
-people who lived there knew about the houses, and the heat,
+00:13:18,792 --> 00:13:20,039
+That's like... two percent.
 
 339
-00:15:02,761 --> 00:15:04,210
-and the river, and the trees.
+00:13:20,369 --> 00:13:22,843
+That's two percent. After fourteen years.
 
 340
-00:15:04,450 --> 00:15:07,719
-Every one of them. He had thousands of experts working for
+00:13:23,073 --> 00:13:26,720
+Then in the war, scientists figured out how to make rubber
 
 341
-00:15:07,719 --> 00:15:11,157
-him. He was paying them thirty-seven cents a day, and telling
+00:13:26,720 --> 00:13:29,926
+in a factory, out of oil. And in 1945, Henry Ford's
 
 342
-00:15:11,157 --> 00:15:12,115
-them to be quiet.
+00:13:29,926 --> 00:13:31,876
+grandson took over the company.
 
 343
-00:15:12,355 --> 00:15:12,846
-Oof.
+00:13:32,106 --> 00:13:34,381
+And he took one look at this thing, and got rid
 
 344
-00:15:13,396 --> 00:15:16,045
-So I want to know. Could you have lasted a week
+00:13:34,381 --> 00:13:34,671
+of it.
 
 345
-00:15:16,045 --> 00:15:18,863
-in Fordlandia? Or are you on the first boat to the
+00:13:34,901 --> 00:13:38,679
+They'd lost more than twenty million dollars. That's hundreds of millions
 
 346
-00:15:18,863 --> 00:15:19,990
-Island of Innocence?
+00:13:38,679 --> 00:13:38,989
+today.
 
 347
-00:15:20,230 --> 00:15:22,674
-I'm already on the boat. I've got a watermelon.
+00:13:39,219 --> 00:13:42,231
+And he sold the entire place back to Brazil for about
 
 348
-00:15:22,914 --> 00:15:25,695
-Tell us in the comments. And if you like this kind
+00:13:42,231 --> 00:13:43,992
+two hundred and fifty thousand.
 
 349
-00:15:25,695 --> 00:15:28,477
-of story, subscribe, because we've got a lot more.
+00:13:44,322 --> 00:13:46,576
+And the people who lived there? Did they know?
 
 350
-00:15:28,717 --> 00:15:29,677
+00:13:46,906 --> 00:13:47,406
+No.
+
+351
+00:13:47,636 --> 00:13:50,302
+The Americans got on a boat and left. That's how a
+
+352
+00:13:50,302 --> 00:13:51,848
+lot of the workers found out.
+
+353
+00:13:52,078 --> 00:13:53,390
+They just watched them go.
+
+354
+00:13:53,720 --> 00:13:54,915
+After seventeen years.
+
+355
+00:13:58,345 --> 00:14:00,736
+And you can still go there. It's about a day and
+
+356
+00:14:00,736 --> 00:14:01,583
+a half on a boat.
+
+357
+00:14:01,813 --> 00:14:04,760
+The factory buildings are still standing, with a lot of the
+
+358
+00:14:04,760 --> 00:14:08,206
+glass gone. There were machines still in there with "Detroit" stamped
+
+359
+00:14:08,206 --> 00:14:08,606
+on them.
+
+360
+00:14:08,836 --> 00:14:11,922
+But people call it a ghost town, and that's not true.
+
+361
+00:14:11,922 --> 00:14:15,650
+A couple thousand people live there. Families moved into the old
+
+362
+00:14:15,650 --> 00:14:16,058
+houses.
+
+363
+00:14:16,288 --> 00:14:19,505
+They grow food, and raise cows. And that big water tower
+
+364
+00:14:19,505 --> 00:14:20,194
+is still up.
+
+365
+00:14:20,524 --> 00:14:22,519
+And I bet nobody makes them square dance.
+
+366
+00:14:22,849 --> 00:14:23,612
+Not once.
+
+367
+00:14:23,842 --> 00:14:27,703
+But here's my favorite part. Ford lived until 1947. He owned
+
+368
+00:14:27,703 --> 00:14:31,563
+that place for seventeen years. He picked the rules, and the
+
+369
+00:14:31,563 --> 00:14:32,914
+food, and the dances.
+
+370
+00:14:33,144 --> 00:14:35,318
+And he never went. Not one time.
+
+371
+00:14:35,648 --> 00:14:37,260
+He never even SAW it?
+
+372
+00:14:37,590 --> 00:14:40,571
+There were always reasons. He was busy, or it was the
+
+373
+00:14:40,571 --> 00:14:41,302
+wrong season.
+
+374
+00:14:41,532 --> 00:14:44,518
+So he'd read the reports. He'd send back orders.
+
+375
+00:14:44,748 --> 00:14:47,431
+And I don't think he ever found out what it really
+
+376
+00:14:47,431 --> 00:14:50,167
+felt like, to stand in that metal room in the heat,
+
+377
+00:14:50,167 --> 00:14:51,401
+with a tray of oatmeal.
+
+378
+00:14:51,631 --> 00:14:54,485
+And there were people getting rubber out of that forest the
+
+379
+00:14:54,485 --> 00:14:56,855
+whole time. They'd been doing it for generations.
+
+380
+00:14:57,085 --> 00:15:00,078
+They'd walk a path through the wild trees, one to the
+
+381
+00:15:00,078 --> 00:15:02,846
+next, and cut a little line in the bark, and hang
+
+382
+00:15:02,846 --> 00:15:05,219
+a cup. It was slow, and it was hard, and a
+
+383
+00:15:05,219 --> 00:15:07,479
+lot of the bosses who ran it were awful.
+
+384
+00:15:07,709 --> 00:15:08,775
+But the trees lived.
+
+385
+00:15:09,105 --> 00:15:12,003
+You know what gets me? Every answer was already there. The
+
+386
+00:15:12,003 --> 00:15:14,951
+people who lived there knew about the houses, and the heat,
+
+387
+00:15:14,951 --> 00:15:16,400
+and the river, and the trees.
+
+388
+00:15:16,730 --> 00:15:17,726
+Every one of them.
+
+389
+00:15:17,956 --> 00:15:21,116
+He had thousands of experts working for him. He was paying
+
+390
+00:15:21,116 --> 00:15:24,385
+them thirty-seven cents a day, and telling them to be quiet.
+
+391
+00:15:24,715 --> 00:15:25,206
+Oof.
+
+392
+00:15:25,536 --> 00:15:28,240
+So I want to know. Could you have lasted a week
+
+393
+00:15:28,240 --> 00:15:29,046
+in Fordlandia?
+
+394
+00:15:29,276 --> 00:15:31,603
+Or are you on the first boat to the Island of
+
+395
+00:15:31,603 --> 00:15:32,120
+Innocence?
+
+396
+00:15:32,450 --> 00:15:34,894
+I'm already on the boat. I've got a watermelon.
+
+397
+00:15:35,224 --> 00:15:38,005
+Tell us in the comments. And if you like this kind
+
+398
+00:15:38,005 --> 00:15:40,787
+of story, subscribe, because we've got a lot more.
+
+399
+00:15:41,117 --> 00:15:42,077
 See you next time!
