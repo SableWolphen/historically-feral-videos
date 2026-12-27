@@ -20,7 +20,7 @@ CAST = RR.make_cast({
     'ott': ('otter', dict(outfit='coat', oc='#5a4a3a', hat='cap', hc='#3a3a44')),
     'mou': ('mouse', dict(outfit='coat', oc='#4a6a5a')), 'ham': ('hamster', dict(outfit='dress', oc='#a85a4a')),
 })
-CAST['her'][0].update(blush=1, host='her', _paw='#4a3a50'); CAST['him'][0].update(blush=1, host='him')
+CAST['her'][0].update(mz=.70, blush=1, _paw='#4a3a50'); CAST['him'][0].update(blush=1)
 ease = lambda x: (lambda q: 1 - (1 - q) ** 3)(max(0, min(1, x)))
 def rr(c, x, y, w, h, r):
     c.new_sub_path(); c.arc(x + w - r, y + r, r, -math.pi / 2, 0); c.arc(x + w - r, y + h - r, r, 0, math.pi / 2); c.arc(x + r, y + h - r, r, math.pi / 2, math.pi); c.arc(x + r, y + r, r, math.pi, 1.5 * math.pi); c.close_path()

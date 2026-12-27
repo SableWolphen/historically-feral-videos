@@ -50,7 +50,9 @@ def wavy(c, h, part):
         g = cairo.LinearGradient(0, -330, 0, -110); g.add_color_stop_rgb(0, *col(h)); g.add_color_stop_rgb(.5, *mix(col(h), col('#a433cc'), .7)); g.add_color_stop_rgb(1, *col('#e05af2'))
         shape(c, right, h); shape(c, left, g)
         c.save(); left(c); c.clip()
+        c.save(); c.rectangle(-400, -330, 800, 600); c.clip()
         flat(c, P(('M', 50, -506), ('C', -60, -470, -128, -400, -140, -290), ('C', -146, -230, -160, -180, -176, -130), ('L', -150, -120), ('C', -128, -190, -128, -250, -108, -300), ('C', -84, -384, -30, -440, 62, -480), ('Z',)), '#d64af0', ink=False)
+        c.restore()
         curve(c, (56, -478), (-40, -440), (-60, -390), (-52, -300), lw=5, c=sh); curve(c, (62, -474), (20, -440), (-2, -410), (-6, -372), lw=5, c=sh)
         c.restore(); c.save(); right(c); c.clip(); curve(c, (84, -476), (150, -440), (176, -390), (178, -334), lw=5, c=sh); c.restore()
         for q in (((-140, -424), (-110, -466), (-64, -488), (-14, -490)), ((126, -466), (160, -444), (180, -412), (188, -376))): curve(c, *q, lw=9, c=hi)
@@ -83,7 +85,7 @@ def outfit(c, s, kind, k, k2):
 def neck(c, s, kind):
     if kind == 'hoodie':
         k = s['_oc']; cel(c, P(('M', -150, 40), ('C', -250, 0, -260, -110, -170, -150), ('L', 170, -150), ('C', 250, -110, 240, 0, 160, 40), ('Z',)), dark(k, .12), light=(16, -10), lw=OUT)
-    if kind == 'cardi': c.save(); c.translate(16, 0); c.scale(.80, 1); _neck(c, s, kind); c.restore()
+    if kind == 'cardi': flat(c, P(('M', -120, -140), ('L', 160, -140), ('L', 160, 60), ('L', -120, 60), ('Z',)), '#2c1c36', ink=False); c.save(); c.translate(16, 0); c.scale(.80, 1); _neck(c, s, kind); c.restore()
     else: _neck(c, s, kind)
     if kind == 'hoodie':
         for sg, x in ((-1, -6), (1, 26)):
