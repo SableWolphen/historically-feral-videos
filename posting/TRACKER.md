@@ -54,9 +54,9 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 | 40 | bosco dog mayor | set Jan 3 7PM | set Jan 16 | plan Jan 22 12PM | plan Jan 22 12PM |
 | 41 | mary celeste | plan Jan 23 10AM | set Jan 21 | plan Jan 15 12PM | plan Jan 15 12PM |
 | 42 | roanoke | set Jan 6 7PM | set Jan 24 | plan Jan 11 12PM | plan Jan 11 12PM |
-| 43 | first speeding ticket | plan Jan 26 7PM | set Dec 28 | set Dec 30 12PM | set Dec 30 12PM |
-| 44 | leaning tower | plan Jan 28 11AM | set Dec 27 | set Jan 1 12PM | set Jan 1 12PM |
-| 45 | pony express | plan Jan 25 11AM | live Dec 26 | set Dec 31 7PM | set Dec 31 7PM |
+| 43 | first speeding ticket | plan Jan 26 7PM | set Dec 28 | set Dec 30 11:10AM | set Dec 30 7:15AM |
+| 44 | leaning tower | plan Jan 28 11AM | set Dec 27 | set Jan 1 5:10AM | set Jan 1 7:15AM |
+| 45 | pony express | plan Jan 25 11AM | live Dec 26 | set Dec 31 5:10PM | set Dec 31 5:15PM |
 | 46 | eiffel tower con | live Dec 24 | set Jan 11 | live Dec 26 | plan Dec 30 3PM |
 | 47 | wojtek the bear | set Jan 11 11AM | set Jan 9 | plan Jan 13 12PM | plan Jan 13 12PM |
 | 48 | pig war | set Jan 9 10AM | set Jan 7 | plan Jan 24 12PM | plan Jan 24 12PM |
@@ -66,35 +66,35 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 | 52 | berners street hoax | live Dec 24 | set Jan 15 | plan Jan 15 9PM | plan Jan 15 9PM |
 | 53 | green children | set Jan 3 10AM | set Jan 13 | plan Jan 14 8AM | plan Jan 14 8AM |
 | 54 | db cooper | set Jan 10 7PM | set Jan 5 | plan Jan 6 12PM | plan Jan 6 12PM |
-| 55 | napoleon rabbits | set Jan 6 11AM | set Jan 3 | set Dec 30 6PM | set Dec 30 6PM |
+| 55 | napoleon rabbits | set Jan 6 11AM | set Jan 3 | set Dec 30 5:10PM | set Dec 30 5:15PM |
 | 56 | molasses flood | plan Jan 24 10AM | set Jan 15 | plan Jan 19 3PM | plan Jan 19 3PM |
 | 57 | tycho brahe | set Jan 4 11AM | set Jan 24 | plan Jan 12 3PM | plan Jan 12 3PM |
 | 58 | eggnog riot | live Dec 27 | set Dec 27 | plan Dec 28 3PM | plan Dec 28 3PM |
 | 59 | christmas ban | live Dec 26 | live Dec 26 | plan Dec 27 3PM | plan Dec 27 3PM |
 | 65 | times square ball | set Dec 31 7PM | set Dec 31 | plan Dec 31 12PM | plan Dec 31 12PM |
 | 166 | radium girls | set Dec 29 7PM | set Feb 1 | plan Jan 17 12PM | plan Jan 17 12PM |
-| 167 | poison candy | set Jan 20 11AM | set Feb 1 | set Jan 3 12PM | set Jan 3 12PM |
-| 186 | twelve grapes | set Dec 31 11AM | set Dec 31 | set Dec 31 8AM | set Dec 31 8AM |
-| 187 | slapped king | set Jan 1 11AM | set Jan 1 | set Jan 1 9PM | set Jan 1 9PM |
+| 167 | poison candy | set Jan 20 11AM | set Feb 1 | set Jan 3 7:10PM | set Jan 3 7:15AM |
+| 186 | twelve grapes | set Dec 31 11AM | set Dec 31 | set Dec 31 8:10AM | set Dec 31 8:15AM |
+| 187 | slapped king | set Jan 1 11AM | set Jan 1 | set Jan 1 9:10PM | set Jan 1 5:15PM |
 | 188 | longest year | set Jan 1 7PM | set Jan 1 | plan Jan 26 3PM | plan Jan 26 3PM |
-| 189 | emu war | set Jan 8 11AM | set Dec 28 | set Jan 3 8PM | set Jan 3 8PM |
+| 189 | emu war | set Jan 8 11AM | set Dec 28 | set Jan 3 9:10PM | set Jan 3 9:15AM |
 | 190 | war of the bucket | set Jan 19 7PM | set Dec 30 | plan Jan 8 12PM | plan Jan 8 12PM |
 | 191 | 38 minute war | set Jan 19 11AM | set Dec 29 | plan Jan 7 7PM | plan Jan 7 7PM |
-| 192 | 1904 marathon | set Jan 18 7PM | set Jan 19 | set Dec 28 7PM | set Dec 28 7PM |
+| 192 | 1904 marathon | set Jan 18 7PM | set Jan 19 | set Dec 28 7:10PM | set Dec 28 9:15PM |
 | 193 | kentucky meat shower | set Jan 18 11AM | set Jan 25 | set Jan 4 12PM | set Jan 4 12PM |
-| 194 | alcatraz heads | set Dec 27 7PM | live Dec 26 | set Jan 2 8PM | set Jan 2 8PM |
+| 194 | alcatraz heads | set Dec 27 7PM | live Dec 26 | set Jan 2 9:10PM | set Jan 2 9:15PM |
 | 195 | major general penguin | plan Jan 24 7PM | set Jan 25 | set Jan 7 8AM | set Jan 7 8AM |
 | 196 | rats in court | plan Jan 27 11AM | set Jan 27 | set Jan 11 7PM | set Jan 11 7PM |
 | 197 | straw hat riot | plan Jan 27 7PM | set Jan 28 | live Dec 26 | live Dec 26 |
 | 198 | dancing plague | plan Jan 31 10AM | set Jan 31 | set Dec 27 12PM | set Dec 27 12PM |
-| 199 | balloonfest | plan Jan 29 11AM | set Jan 29 | set Dec 28 12PM | set Dec 28 12PM |
+| 199 | balloonfest | plan Jan 29 11AM | set Jan 29 | set Dec 28 5:10PM | set Dec 28 6:15PM |
 | 200 | headless chicken | live Dec 23 (older version) | set Jan 26 | plan Jan 5 3PM | plan Jan 5 3PM |
 | 201 | cardiff giant | plan Jan 29 7PM | set Jan 29 | set Jan 4 7PM | set Jan 4 7PM |
 | 202 | charge more | plan Jan 28 7PM | set Jan 28 | set Dec 27 8PM | set Dec 27 8PM |
 | 203 | berlin wall note | plan Jan 25 7PM | set Jan 26 | set Jan 6 6PM | set Jan 6 6PM |
-| 204 | both bombs | plan Jan 30 7PM | set Jan 30 | set Jan 2 12PM | set Jan 2 12PM |
-| 205 | pompeii got out | plan Jan 30 10AM | set Jan 30 | set Dec 29 3PM | set Dec 29 3PM |
-| 206 | dead pope trial | plan Jan 26 11AM | set Jan 27 | set Dec 29 7PM | set Dec 29 7PM |
+| 204 | both bombs | plan Jan 30 7PM | set Jan 30 | set Jan 2 7:10PM | set Jan 2 5:15AM |
+| 205 | pompeii got out | plan Jan 30 10AM | set Jan 30 | set Dec 29 2:10PM | set Dec 29 7:15AM |
+| 206 | dead pope trial | plan Jan 26 11AM | set Jan 27 | set Dec 29 6:10PM | set Dec 29 6:15PM |
 | 207 | beavers dropped from a plane | live Dec 23 (older version) | live Dec 23 (older version) | plan Jan 6 9AM | plan Jan 6 9AM |
 | 208 | pig on trial | live Dec 23 (older version) | live Dec 23 (older version) | plan Jan 10 4PM | plan Jan 10 4PM |
 | 271 | Christmas truce | live Dec 24 | live Dec 24 | plan Dec 30 8AM | plan Dec 30 8AM |
@@ -184,24 +184,24 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 |---|---|---|---|---|
 | 02 | 129 Men Sailed Into the Arctic. None Came Back. | live Dec 27 12PM | yes | https://youtu.be/w-ye6CEx3Tw |
 | 20 | When the Government Poisoned Alcohol on Purpose | set Jan 3 9AM | yes | https://youtu.be/5KIKKpnSbb4 |
-| 04 | The Shipwreck Where Surviving Was the Worst Part | set Jan 10 10AM | yes | https://youtu.be/eQb4UGRZg14 |
-| 16 | Edison's Dirty War Over Electricity | plan Jan 17 10AM | not yet |  |
-| 13 | The Real Ponzi Behind the Ponzi Scheme | plan Jan 24 10AM | not yet |  |
-| 18 | The Vikings Who Vanished From Greenland | plan Jan 31 10AM | not yet |  |
-| 01 | He Stole a Warship to Free His Family | set Feb 7 10AM | yes | https://youtu.be/x3SF8WhOzVI |
-| 07 | The Real Count of Monte Cristo | plan Feb 14 10AM | not yet |  |
-| 08 | The Shortcut That Doomed the Donner Party | plan Feb 21 10AM | not yet |  |
-| 03 | Henry Ford's Doomed City in the Amazon Jungle | set Feb 28 10AM | yes | https://youtu.be/TEdyd9r7_SQ |
-| 17 | She Was Pharaoh. Then Someone Erased Her. | plan Mar 7 10AM | not yet |  |
-| 09 | How a Handful of Salt Shook the British Empire | plan Mar 14 10AM | not yet |  |
-| 05 | Two Teams Raced to the South Pole. Only One Came Home. | plan Mar 21 10AM | yes |  |
-| 06 | The Fake Doctor Who Got Rich Off Goats | plan Mar 28 10AM | not yet |  |
-| 11 | Why Europe Was Terrified of the Potato | plan Apr 4 10AM | not yet |  |
-| 19 | The Day the Sky Turned to Dust | plan Apr 11 10AM | not yet |  |
-| 10 | Kings Kept Banning Coffee. It Never Worked. | plan Apr 18 10AM | not yet |  |
-| 14 | What the Movies Leave Out About the Mutiny on the Bounty | plan Apr 25 10AM | not yet |  |
-| 12 | The Ship That Flattened a City in Seconds | plan May 2 10AM | not yet |  |
-| 15 | The Day the Roman Empire Finally Ended | plan May 9 10AM | not yet |  |
+| 04 | The Shipwreck Where Surviving Was the Worst Part | set Jan 10 9AM | yes | https://youtu.be/eQb4UGRZg14 |
+| 16 | Edison's Dirty War Over Electricity | plan Jan 17 9AM | not yet |  |
+| 13 | The Real Ponzi Behind the Ponzi Scheme | plan Jan 24 9AM | not yet |  |
+| 18 | The Vikings Who Vanished From Greenland | plan Jan 31 9AM | not yet |  |
+| 01 | He Stole a Warship to Free His Family | set Feb 7 9AM | yes | https://youtu.be/x3SF8WhOzVI |
+| 07 | The Real Count of Monte Cristo | plan Feb 14 9AM | not yet |  |
+| 08 | The Shortcut That Doomed the Donner Party | plan Feb 21 9AM | not yet |  |
+| 03 | Henry Ford's Doomed City in the Amazon Jungle | set Feb 28 9AM | yes | https://youtu.be/TEdyd9r7_SQ |
+| 17 | She Was Pharaoh. Then Someone Erased Her. | plan Mar 7 9AM | not yet |  |
+| 09 | How a Handful of Salt Shook the British Empire | plan Mar 14 9AM | not yet |  |
+| 05 | Two Teams Raced to the South Pole. Only One Came Home. | plan Mar 21 9AM | yes |  |
+| 06 | The Fake Doctor Who Got Rich Off Goats | plan Mar 28 9AM | not yet |  |
+| 11 | Why Europe Was Terrified of the Potato | plan Apr 4 9AM | not yet |  |
+| 19 | The Day the Sky Turned to Dust | plan Apr 11 9AM | not yet |  |
+| 10 | Kings Kept Banning Coffee. It Never Worked. | plan Apr 18 9AM | not yet |  |
+| 14 | What the Movies Leave Out About the Mutiny on the Bounty | plan Apr 25 9AM | not yet |  |
+| 12 | The Ship That Flattened a City in Seconds | plan May 2 9AM | not yet |  |
+| 15 | The Day the Roman Empire Finally Ended | plan May 9 9AM | not yet |  |
 
 ## Notes
 

@@ -1,12 +1,12 @@
 # Long YouTube videos: one a week
 
-**Every Sunday at 10 AM Central** (picked by the owner Dec 27, 2026; best slot of the week in the Buffer and vidIQ studies).
+**Every Sunday at 10 AM Eastern (9 AM Central, 7 AM Pacific)** (picked by the owner Dec 27, 2026; best slot of the week in the Buffer and vidIQ studies).
 
 The owner asked for one extra release on Sunday, Dec 27, 2026 at noon, so the rest moved up a week where they could.
 
 Before each one goes up: check trending searches (see `CHECK-TRENDS-FIRST.md`), set "not made for kids", keep #history. No Short within 4 hours of it. Claude uploads them (the owner asked for this on Dec 27, 2026) through the owner's Chrome.
 
-**How to upload one:** open YouTube Studio for the Historically Feral channel (UCG9SIFmDQ4aPWTw5SBaRF4A), never the personal one. The normal upload tool stops at 10 MB, so on the Studio page load the finished `.mp4` from this repo's raw GitHub link, open Upload videos, and hand that file to the page's own file box. Then: title and description from the `.txt`, thumbnail from the `.jpg`, not made for kids, no paid promotion, AI question "No" (fully animated cartoon, none of the listed realistic uses; YouTube's help page says animation does not need the label), tags, schedule Sunday 10:00 AM Chicago time (the time box ignores the first try, so enter it twice and look before pressing Schedule). Afterwards check that the Notices column is clear.
+**How to upload one:** open YouTube Studio for the Historically Feral channel (UCG9SIFmDQ4aPWTw5SBaRF4A), never the personal one. The normal upload tool stops at 10 MB, so on the Studio page load the finished `.mp4` from this repo's raw GitHub link, open Upload videos, and hand that file to the page's own file box. Then: title and description from the `.txt`, thumbnail from the `.jpg`, not made for kids, no paid promotion, AI question "No" (fully animated cartoon, none of the listed realistic uses; YouTube's help page says animation does not need the label), tags, schedule Sunday 9:00 AM Chicago time (the time box ignores the first try, so enter it twice and look before pressing Schedule). Afterwards check that the Notices column is clear.
 
 | Date | # | Title | Why then | Status |
 |---|---|---|---|---|
