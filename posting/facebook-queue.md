@@ -1,5 +1,7 @@
 # Facebook: what is scheduled (times are Central)
 
+> **Owner-approved migration (Dec 27, 2026):** The dates and times below are legacy queue snapshots. Use [POSTING-TIMES.md](POSTING-TIMES.md) and [posting-times.json](posting-times.json) for the new five-per-week per-platform calendar. Preserve published posts and existing IDs; update tracking only after verified Studio edits.
+
 Rule from the owner (Dec 26, 2026): whatever posts on Instagram also posts on the Facebook Page, same day, same time, same poll.
 The Page and Instagram are connected in Business Suite now (business 2483854785484051, Page asset 1520959667770817).
 

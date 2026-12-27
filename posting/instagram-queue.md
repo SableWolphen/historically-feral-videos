@@ -1,5 +1,7 @@
 # Instagram: what is scheduled (times are Central)
 
+> **Owner-approved migration (Dec 27, 2026):** The dates and times below are legacy queue snapshots. Use [POSTING-TIMES.md](POSTING-TIMES.md) and [posting-times.json](posting-times.json) for the new five-per-week per-platform calendar. Preserve published posts and existing IDs; update tracking only after verified Studio edits.
+
 Two reels a day (from Dec 26) on @historically_feral, scheduled in Meta Business Suite. Every reel has a poll.
 
 | Date | Time | Video | Poll question | Answer 1 | Answer 2 |
