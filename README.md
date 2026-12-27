@@ -1,6 +1,6 @@
 # Historically Feral: which video is where
 
-Last updated December 26, 2026. The nightly jobs update this page when they load videos into an app.
+Last updated December 27, 2026. The nightly jobs update this page when they load videos into an app.
 
 ✅ posted  ·  📅 scheduled in the app  ·  ⏳ planned, not loaded into the app yet  ·  🔎 its day has passed, not checked yet  ·  ➖ not going there on purpose  ·  ❌ missing
 
@@ -15,13 +15,13 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 
 | Day | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|
-| **Sat Dec 26** | ✅ A Stray Dog Snuck Into the Army and Became a Sergeant 🐶<br>✅ Christmas Was Illegal in Boston 🚫🎄 | ✅ The Pony Express Only Lasted a Year and a Half 🐎<br>✅ Christmas Was Illegal in Boston 🚫🎄<br>✅ They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | ✅ He Sold the Eiffel Tower. It Wasn't His. 🗼<br>✅ New York Rioted for 8 Days Over Hats 🎩 | ✅ New York Rioted for 8 Days Over Hats 🎩 |
 | **Sun Dec 27** | 📅 Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 Army Cadets Rioted Over Eggnog on Christmas 🥛 | ⏳ Christmas Was Illegal in Boston 🚫🎄<br>📅 The Plague That Made People Dance for Days 💃<br>📅 He Told His Kidnappers to Charge MORE 💀 | ⏳ Christmas Was Illegal in Boston 🚫🎄<br>📅 The Plague That Made People Dance for Days 💃<br>📅 He Told His Kidnappers to Charge MORE 💀 |
 | **Mon Dec 28** | 📅 They Threw Three Officials Out a Castle Window 🪟<br>📅 He Walked Out of the Louvre With the Mona Lisa 🖼️ | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>📅 The Army Went to War With Birds. The Birds Won. 🪶 | ⏳ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 He Won Olympic Gold on Rat Poison 🏅<br>📅 When Cleveland Released 1.5 Million Balloons 🎈 | ⏳ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 He Won Olympic Gold on Rat Poison 🏅<br>📅 When Cleveland Released 1.5 Million Balloons 🎈 |
 | **Tue Dec 29** | 📅 Russia Made Men Pay to Keep Their Beards 🧔<br>📅 The Girls Who Glowed in the Dark ☢️ | 📅 Russia Made Men Pay to Keep Their Beards 🧔<br>📅 This War Lasted 38 Minutes ⏱️ | 📅 The Part of Pompeii Nobody Tells You 🌋<br>📅 They Put a Dead Pope on Trial 💀<br>⏳ Why Japan Eats KFC on Christmas 🍗🎄 | 📅 The Part of Pompeii Nobody Tells You 🌋<br>📅 They Put a Dead Pope on Trial 💀<br>⏳ Why Japan Eats KFC on Christmas 🍗🎄 |
 | **Wed Dec 30** | 📅 This Horse Had a Marble House and Servants 🐎<br>📅 This Dog Waited at a Train Station for 10 Years 🐕 | 📅 This Dog Waited at a Train Station for 10 Years 🐕<br>📅 They Won a War and Took a Bucket 🪣 | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>📅 Napoleon Got Chased Off by Bunnies 🐰<br>⏳ Enemies Stopped a War to Sing 🎄 | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>⏳ He Sold the Eiffel Tower. It Wasn't His. 🗼<br>📅 Napoleon Got Chased Off by Bunnies 🐰<br>⏳ Enemies Stopped a War to Sing 🎄 |
 | **Thu Dec 31** | 📅 Why We Drop a Giant Ball on New Year's Eve 🎆<br>📅 Why Spain Eats 12 Grapes at Midnight 🍇 | 📅 Why We Drop a Giant Ball on New Year's Eve 🎆<br>📅 Why Spain Eats 12 Grapes at Midnight 🍇 | 📅 The Pony Express Only Lasted a Year and a Half 🐎<br>⏳ Why We Drop a Giant Ball on New Year's Eve 🎆<br>📅 Why Spain Eats 12 Grapes at Midnight 🍇 | 📅 The Pony Express Only Lasted a Year and a Half 🐎<br>⏳ Why We Drop a Giant Ball on New Year's Eve 🎆<br>📅 Why Spain Eats 12 Grapes at Midnight 🍇 |
 | **Fri Jan 1** | 📅 The King Who Got Slapped Every New Year 👋<br>📅 The Year That Lasted 445 Days 📅 | 📅 The King Who Got Slapped Every New Year 👋<br>📅 The Year That Lasted 445 Days 📅 | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 The King Who Got Slapped Every New Year 👋<br>⏳ Astronauts Reported Santa as a UFO 🛸🎅 | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 The King Who Got Slapped Every New Year 👋<br>⏳ Astronauts Reported Santa as a UFO 🛸🎅 |
+| **Sat Jan 2** | 📅 Their Ship Sank in Antarctica. Nobody Was Coming. 🧊<br>📅 A Newspaper Said There Were Bat-People on the Moon 🌙 | 📅 A Newspaper Said There Were Bat-People on the Moon 🌙<br>📅 This King Gave Away So Much Gold It Crashed a City 💰 | 📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️<br>📅 He Survived Hiroshima. Then He Went Home to Nagasaki.<br>⏳ The First Christmas Card Caused a Scandal 💌🍷 | 📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️<br>📅 He Survived Hiroshima. Then He Went Home to Nagasaki.<br>⏳ The First Christmas Card Caused a Scandal 💌🍷 |
 
 ## Every video
 
@@ -174,5 +174,15 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 | 229 | America's Secret Army Was Made of Balloons 🎈 | ⏳ Mar 2 | ⏳ Mar 3 | ⏳ Mar 2 | ⏳ Mar 2 |
 | 266 | Chicago Lifted Its Buildings With People Inside 🏙️ | ⏳ Mar 3 | ⏳ Mar 4 | ⏳ Mar 3 | ⏳ Mar 3 |
 | 261 | America Built a Bat Bomb 🦇 | ⏳ Mar 3 | ⏳ Mar 4 | ⏳ Mar 3 | ⏳ Mar 3 |
+| 277 | She Was Napping. Then a Space Rock Hit Her ☄️ | ❌ | ❌ | ❌ | ❌ |
+| 278 | Farmers’ Pants Kept Blowing Up 👖💥 | ❌ | ❌ | ❌ | ❌ |
+| 279 | Shoe Stores Used to X-Ray Your Feet 🦶 | ❌ | ❌ | ❌ | ❌ |
+| 280 | The Meeting That Fell Into a Toilet 🚽 | ❌ | ❌ | ❌ | ❌ |
+| 281 | 40,000 People Watched Two Trains Crash 🚂💥 | ❌ | ❌ | ❌ | ❌ |
+| 282 | The Plane That Ran Out of Gas at 41,000 Feet ✈️ | ❌ | ❌ | ❌ | ❌ |
+| 283 | The Pilot Got Sucked Out the Window 🪟 | ❌ | ❌ | ❌ | ❌ |
+| 284 | Her Elevator Fell 75 Floors 🛗 | ❌ | ❌ | ❌ | ❌ |
+| 285 | Jail Saved His Life 🌋 | ❌ | ❌ | ❌ | ❌ |
+| 286 | The Wind Took the Roof Off Her School ❄️ | ❌ | ❌ | ❌ | ❌ |
 
 Exact times and rules: [posting/TRACKER.md](posting/TRACKER.md). This page is made by `tools/hf/tracker.py` from `posting/tracker.json`, so change that file and not this one.

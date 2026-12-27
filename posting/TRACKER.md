@@ -11,10 +11,10 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 
 | App | Live | Scheduled | Planned | Skip | Missing, no day yet |
 |---|---|---|---|---|---|
-| Tiktok | 14 | 50 | 83 | 0 | 0 |
-| Youtube | 11 | 100 | 36 | 0 | 0 |
-| Instagram | 2 | 25 | 120 | 0 | 0 |
-| Facebook | 1 | 25 | 121 | 0 | 0 |
+| Tiktok | 14 | 50 | 83 | 0 | 10 |
+| Youtube | 11 | 100 | 36 | 0 | 10 |
+| Instagram | 2 | 25 | 120 | 0 | 10 |
+| Facebook | 1 | 25 | 121 | 0 | 10 |
 
 | # | Video | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|---|
@@ -165,6 +165,16 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 229 | ghost army | plan Mar 2 7PM | plan Mar 3 | plan Mar 2 | plan Mar 2 |
 | 266 | raising chicago | plan Mar 3 11AM | plan Mar 4 | plan Mar 3 | plan Mar 3 |
 | 261 | bat bomb | plan Mar 3 7PM | plan Mar 4 | plan Mar 3 | plan Mar 3 |
+| 277 | hit by a space rock (TEST) | missing | missing | missing | missing |
+| 278 | exploding pants (TEST) | missing | missing | missing | missing |
+| 279 | xray shoe store (TEST) | missing | missing | missing | missing |
+| 280 | toilet meeting (TEST) | missing | missing | missing | missing |
+| 281 | crash at crush (TEST) | missing | missing | missing | missing |
+| 282 | plane ran out of gas (TEST) | missing | missing | missing | missing |
+| 283 | pilot out the window (TEST) | missing | missing | missing | missing |
+| 284 | elevator fell 75 floors (TEST) | missing | missing | missing | missing |
+| 285 | saved by jail (TEST) | missing | missing | missing | missing |
+| 286 | teacher in the blizzard (TEST) | missing | missing | missing | missing |
 
 ## Notes
 
@@ -177,3 +187,4 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 - Never delete, edit, hide or repost anything that is already live, on any app.
 - Dec 26, later: the owner said to add the 8 that were not going to Instagram and Facebook. The 6 Christmas stories use new comic versions (271 to 276) and beavers and pigs use 207 and 208. Those 8 files are for Instagram and Facebook only. TikTok and YouTube already have older versions, so never post them there.
 - YouTube times: 11 AM and 8 PM Central, Fridays 11 AM and 6 PM, Saturdays 11 AM and 5 PM. Never more than 2 a day and never less than 5 hours apart.
+- 277 to 286 are the 10 TEST Shorts (viewer in the story, faster pictures, no question or like-and-follow at the end). Do not post them until the owner says go. After posting, compare "viewed vs swiped away" and "average percentage viewed" with the older Shorts.
