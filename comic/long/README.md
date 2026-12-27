@@ -6,27 +6,27 @@
 
 Made and **waiting for the go**. Nothing in this folder has been posted anywhere.
 
-Each video has four files with the same name: `.mp4` (the video), `.jpg` (the cover), `.srt` (captions) and `.txt` (title, description, chapters and where the facts come from).
+Each video has four files with the same name: `.mp4` (the video), `.jpg` (the thumbnail), `.srt` (captions) and `.txt` (title, description, chapters and where the facts come from).
 
-| # | Video | Length | Status |
-|---|---|---|---|
-| 1 | He Stole a Warship to Free His Family | 17:13 | Made, waiting for go |
-| 2 | The Arctic Expedition That Vanished | 16:05 | Made, waiting for go |
-| 3 | Henry Ford's Doomed City in the Amazon | 15:30 | Made, waiting for go |
-| 4 | The Shipwreck Where Surviving Was Worse | 15:25 | Made, waiting for go |
-| 5 | The Race to the South Pole Only One Team Survived | 15:19 | Made, waiting for go |
-| 6 | The Fake Doctor Who Got Rich Off Goats | 15:10 | Made, waiting for go |
-| 7 | The Real Count of Monte Cristo | 15:06 | Made, waiting for go |
-| 8 | What Really Happened to the Donner Party | 15:04 | Made, waiting for go |
-| 9 | How a Handful of Salt Shook the British Empire | 15:06 | Made, waiting for go |
-| 10 | Why Kings Kept Trying to Ban Coffee | 15:27 | Made, waiting for go |
-| 11 | How the Potato Conquered Europe | 15:32 | Made, waiting for go |
-| 12 | The Explosion That Flattened a City | 15:03 | Made, waiting for go |
-| 13 | The Real Ponzi Behind the Ponzi Scheme | 15:00 | Made, waiting for go |
-| 14 | What Happened After the Mutiny on the Bounty | 14:59 | Made, waiting for go |
-| 15 | The Day Constantinople Fell | 15:09 | Made, waiting for go |
-| 16 | The Dirty War Over Electricity | 15:13 | Made, waiting for go |
-| 17 | The Pharaoh They Tried to Erase | 15:12 | Made, waiting for go |
-| 18 | The Vikings Who Disappeared From Greenland | 15:03 | Made, waiting for go |
-| 19 | How America Turned to Dust | 14:58 | Made, waiting for go |
-| 20 | When the Government Poisoned the Alcohol | 15:13 | Made, waiting for go |
+| # | Thumbnail | Title | Video file | Length | Status |
+|---|---|---|---|---|---|
+| 1 | <img src="01-stole-a-warship.jpg" width="240"> | **He Stole a Warship to Free His Family** | `01-stole-a-warship.mp4` | 17:13 | Old style, being remade |
+| 2 | <img src="02-lost-in-the-ice.jpg" width="240"> | **129 Men Sailed Into the Arctic. None Came Back.** | `02-lost-in-the-ice.mp4` | 16:05 | Old style, being remade |
+| 3 | <img src="03-fords-jungle-city.jpg" width="240"> | **Henry Ford's Doomed City in the Amazon Jungle** | `03-fords-jungle-city.mp4` | 15:30 | Old style, being remade |
+| 4 | <img src="04-surviving-was-worse.jpg" width="240"> | **The Shipwreck Where Surviving Was the Worst Part** | `04-surviving-was-worse.mp4` | 15:25 | Old style, being remade |
+| 5 | <img src="05-race-to-the-pole.jpg" width="240"> | **Two Teams Raced to the South Pole. Only One Came Home.** | `05-race-to-the-pole.mp4` | 15:19 | Old style, being remade |
+| 6 | <img src="06-goat-doctor.jpg" width="240"> | **The Fake Doctor Who Got Rich Off Goats** | `06-goat-doctor.mp4` | 15:10 | Old style, being remade |
+| 7 | <img src="07-real-monte-cristo.jpg" width="240"> | **The Real Count of Monte Cristo** | `07-real-monte-cristo.mp4` | 15:06 | Old style, being remade |
+| 8 | <img src="08-donner-party.jpg" width="240"> | **The Shortcut That Doomed the Donner Party** | `08-donner-party.mp4` | 15:04 | Old style, being remade |
+| 9 | <img src="09-salt-and-the-empire.jpg" width="240"> | **How a Handful of Salt Shook the British Empire** | `09-salt-and-the-empire.mp4` | 15:06 | Old style, being remade |
+| 10 | <img src="10-war-on-coffee.jpg" width="240"> | **Kings Kept Banning Coffee. It Never Worked.** | `10-war-on-coffee.mp4` | 15:27 | Old style, being remade |
+| 11 | <img src="11-how-the-potato-won.jpg" width="240"> | **Why Europe Was Terrified of the Potato** | `11-how-the-potato-won.mp4` | 15:32 | Old style, being remade |
+| 12 | <img src="12-the-day-halifax-blew-up.jpg" width="240"> | **The Ship That Flattened a City in Seconds** | `12-the-day-halifax-blew-up.mp4` | 15:03 | Old style, being remade |
+| 13 | <img src="13-the-first-ponzi.jpg" width="240"> | **The Real Ponzi Behind the Ponzi Scheme** | `13-the-first-ponzi.mp4` | 15:00 | Old style, being remade |
+| 14 | <img src="14-after-the-mutiny.jpg" width="240"> | **What the Movies Leave Out About the Mutiny on the Bounty** | `14-after-the-mutiny.mp4` | 14:59 | Old style, being remade |
+| 15 | <img src="15-the-day-constantinople-fell.jpg" width="240"> | **The Day the Roman Empire Finally Ended** | `15-the-day-constantinople-fell.mp4` | 15:09 | Old style, being remade |
+| 16 | <img src="16-the-dirty-electricity-war.jpg" width="240"> | **Edison's Dirty War Over Electricity** | `16-the-dirty-electricity-war.mp4` | 15:13 | Old style, being remade |
+| 17 | <img src="17-the-pharaoh-they-erased.jpg" width="240"> | **She Was Pharaoh. Then Someone Erased Her.** | `17-the-pharaoh-they-erased.mp4` | 15:12 | Old style, being remade |
+| 18 | <img src="18-the-vikings-who-vanished.jpg" width="240"> | **The Vikings Who Vanished From Greenland** | `18-the-vikings-who-vanished.mp4` | 15:03 | Old style, being remade |
+| 19 | <img src="19-america-turned-to-dust.jpg" width="240"> | **The Day the Sky Turned to Dust** | `19-america-turned-to-dust.mp4` | 14:58 | Old style, being remade |
+| 20 | <img src="20-the-poisoned-alcohol.jpg" width="240"> | **When the Government Poisoned Alcohol on Purpose** | `20-the-poisoned-alcohol.mp4` | 15:13 | New story style |

@@ -1,4 +1,4 @@
-TITLE: The Arctic Expedition That Vanished
+TITLE: 129 Men Sailed Into the Arctic. None Came Back.
 THUMB: 129 MEN | VANISHED | him worried | franklin worried | sky:snow:ice / / iceship .55 1150 .9
 LOOK: engraving
 ACCENT: #a9e4ff

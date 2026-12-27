@@ -1,4 +1,4 @@
-TITLE: The Race to the South Pole Only One Team Survived
+TITLE: Two Teams Raced to the South Pole. Only One Came Home.
 THUMB: TWO TEAMS. ONE | CAME BACK | him worried | scott sad | sky:storm:snow +snow / / polarflag .6 1300 1.0 norway
 LOOK: engraving
 ACCENT: #9fdcff

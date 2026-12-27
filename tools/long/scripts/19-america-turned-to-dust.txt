@@ -1,4 +1,4 @@
-TITLE: How America Turned to Dust
+TITLE: The Day the Sky Turned to Dust
 THUMB: THE DAY THE SKY TURNED | BLACK | him shock | farmer worried | sky:red:field / / house .5 1200 .3 ; dustwall .5 1300 1.2
 LOOK: photo
 ACCENT: #ffb03a

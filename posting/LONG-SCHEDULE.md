@@ -6,23 +6,23 @@ Before each one goes up: check trending searches (see `CHECK-TRENDS-FIRST.md`), 
 
 | Date | # | Title | Why then | Status |
 |---|---|---|---|---|
-| Sun Jan 3, 2027 | 20 | When the Government Poisoned the Alcohol | New Year: about drinking and Prohibition | plan |
-| Sun Jan 10, 2027 | 02 | The Arctic Expedition That Vanished |  | plan |
-| Sun Jan 17, 2027 | 04 | The Shipwreck Where Surviving Was Worse |  | plan |
-| Sun Jan 24, 2027 | 16 | The Dirty War Over Electricity |  | plan |
+| Sun Jan 3, 2027 | 20 | When the Government Poisoned Alcohol on Purpose | New Year: about drinking and Prohibition | plan |
+| Sun Jan 10, 2027 | 02 | 129 Men Sailed Into the Arctic. None Came Back. |  | plan |
+| Sun Jan 17, 2027 | 04 | The Shipwreck Where Surviving Was the Worst Part |  | plan |
+| Sun Jan 24, 2027 | 16 | Edison's Dirty War Over Electricity |  | plan |
 | Sun Jan 31, 2027 | 13 | The Real Ponzi Behind the Ponzi Scheme |  | plan |
 | Sun Feb 7, 2027 | 01 | He Stole a Warship to Free His Family | Black History Month | plan |
 | Sun Feb 14, 2027 | 07 | The Real Count of Monte Cristo | Black History Month (General Dumas) | plan |
-| Sun Feb 21, 2027 | 08 | What Really Happened to the Donner Party | the rescue was in February | plan |
-| Sun Feb 28, 2027 | 18 | The Vikings Who Disappeared From Greenland |  | plan |
-| Sun Mar 7, 2027 | 17 | The Pharaoh They Tried to Erase | Women's History Month | plan |
+| Sun Feb 21, 2027 | 08 | The Shortcut That Doomed the Donner Party | the rescue was in February | plan |
+| Sun Feb 28, 2027 | 18 | The Vikings Who Vanished From Greenland |  | plan |
+| Sun Mar 7, 2027 | 17 | She Was Pharaoh. Then Someone Erased Her. | Women's History Month | plan |
 | Sun Mar 14, 2027 | 09 | How a Handful of Salt Shook the British Empire | the Salt March was in March and April | plan |
-| Sun Mar 21, 2027 | 05 | The Race to the South Pole Only One Team Survived | Scott died in late March | plan |
-| Sun Mar 28, 2027 | 03 | Henry Ford's Doomed City in the Amazon |  | plan |
+| Sun Mar 21, 2027 | 05 | Two Teams Raced to the South Pole. Only One Came Home. | Scott died in late March | plan |
+| Sun Mar 28, 2027 | 03 | Henry Ford's Doomed City in the Amazon Jungle |  | plan |
 | Sun Apr 4, 2027 | 06 | The Fake Doctor Who Got Rich Off Goats |  | plan |
-| Sun Apr 11, 2027 | 19 | How America Turned to Dust | Black Sunday was April 14 | plan |
-| Sun Apr 18, 2027 | 11 | How the Potato Conquered Europe |  | plan |
-| Sun Apr 25, 2027 | 14 | What Happened After the Mutiny on the Bounty | the mutiny was April 28 | plan |
-| Sun May 2, 2027 | 10 | Why Kings Kept Trying to Ban Coffee |  | plan |
-| Sun May 9, 2027 | 12 | The Explosion That Flattened a City |  | plan |
-| Sun May 16, 2027 | 15 | The Day Constantinople Fell | the city fell May 29 | plan |
+| Sun Apr 11, 2027 | 19 | The Day the Sky Turned to Dust | Black Sunday was April 14 | plan |
+| Sun Apr 18, 2027 | 11 | Why Europe Was Terrified of the Potato |  | plan |
+| Sun Apr 25, 2027 | 14 | What the Movies Leave Out About the Mutiny on the Bounty | the mutiny was April 28 | plan |
+| Sun May 2, 2027 | 10 | Kings Kept Banning Coffee. It Never Worked. |  | plan |
+| Sun May 9, 2027 | 12 | The Ship That Flattened a City in Seconds |  | plan |
+| Sun May 16, 2027 | 15 | The Day the Roman Empire Finally Ended | the city fell May 29 | plan |

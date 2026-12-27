@@ -1,4 +1,4 @@
-TITLE: What Really Happened to the Donner Party
+TITLE: The Shortcut That Doomed the Donner Party
 THUMB: THEY TOOK A | SHORTCUT | her worried | reed worried | sky:snow:snow:mountains +snow / / wagon .58 1300 1.0
 LOOK: photo
 ACCENT: #ffdf8a

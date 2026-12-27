@@ -1,4 +1,4 @@
-TITLE: The Pharaoh They Tried to Erase
+TITLE: She Was Pharaoh. Then Someone Erased Her.
 THUMB: THEY TRIED TO | ERASE HER | her determined | hat smug | sky:day:sand / / temple .6 1290 .9
 LOOK: engraving
 ACCENT: #ffcf4a

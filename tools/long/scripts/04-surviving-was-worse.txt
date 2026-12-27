@@ -1,4 +1,4 @@
-TITLE: The Shipwreck Where Surviving Was Worse
+TITLE: The Shipwreck Where Surviving Was the Worst Part
 THUMB: THE SHIPWRECK WAS THE | GOOD PART | her worried | jeron smug | sky:storm:sea / / wreck .55 1180 .9
 LOOK: engraving
 ACCENT: #ff8a6a

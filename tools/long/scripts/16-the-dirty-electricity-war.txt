@@ -1,4 +1,4 @@
-TITLE: The Dirty War Over Electricity
+TITLE: Edison's Dirty War Over Electricity
 THUMB: EDISON'S DIRTIEST | TRICK | him shock | edison smug | room:3a3a4a:floor:shelf / / bulb .6 1330 1.0
 LOOK: photo
 ACCENT: #ffe04a
