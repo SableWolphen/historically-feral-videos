@@ -221,4 +221,10 @@ def pigeon(ctx, t, o):
     cel(ctx, PP([(96, -126), (190, -96), (100, -78)]), '#e8b03a', lw=8); flat(ctx, E_(92, -128, 16, 13), '#f8f4ea', lw=6)
     if o.get('goggles'): line(ctx, [(-62, -140), (96, -140)], lw=22); line(ctx, [(-62, -140), (96, -140)], lw=12, c='#8a5a3a'); cel(ctx, E_(38, -136, 46, 44), '#c8a04a', lw=9); flat(ctx, E_(38, -136, 32, 30), '#d8f0f8', lw=6)
     flat(ctx, E_(40, -136, 22 if not o.get('goggles') else 18, 22 if not o.get('goggles') else 18), '#f0904a', lw=6); flat(ctx, E_(44, -136, 9, 9), '#17141d', ink=False); ctx.restore()
-P5 = dict(bats=bats, pigeon=pigeon, subm=subm, lawnchair=lawnchair, pizza=pizza, nickel=nickel, bolt=bolt, jacks=jacks, lifthouse=lifthouse, airtank=airtank, tvset=tvset, chessbox=chessbox, fairies=fairies, skull=skull, tablet=tablet, falls=falls, barrel2=barrel2, rope=rope, stove=stove, earjar=earjar, bottle=bottle, whirl=whirl, mermaid=mermaid, fort=fort, flagpole=flagpole, cod=cod, cuttent=cuttent, footprints=tracks_, coffin=coffin, ironbar=ironbar, station=satellite, gas=gascloud, moosebox=moosehead, mosquito=bee)
+def chutecap(ctx, t, o):
+    ctx.rotate(math.sin(t * 1.4) * .08)
+    for x in (-250, -90, 90, 250): line(ctx, [(x, -330), (x * .22, 40)], lw=6)
+    cel(ctx, P(('M', -300, -320), ('C', -290, -620, 290, -620, 300, -320), ('Q', 225, -370, 150, -320), ('Q', 75, -370, 0, -320), ('Q', -75, -370, -150, -320), ('Q', -225, -370, -300, -320), ('Z',)), '#f08a3a', light=(20, -14), lw=11)
+    for x in (-150, 0, 150): curve(ctx, (x, -322), (x * .9, -430), (x * .5, -520), (0, -545), lw=6)
+    cel(ctx, PP([(-90, 200), (90, 200), (54, 30), (-54, 30)]), '#e8ecf4', light=(12, 0), lw=10); cel(ctx, E_(0, 112, 36, 36), '#5a90b8', lw=8); cel(ctx, PP([(-98, 200), (98, 200), (84, 236), (-84, 236)]), '#6a7484', lw=8)
+P5 = dict(chutecap=chutecap, bats=bats, pigeon=pigeon, subm=subm, lawnchair=lawnchair, pizza=pizza, nickel=nickel, bolt=bolt, jacks=jacks, lifthouse=lifthouse, airtank=airtank, tvset=tvset, chessbox=chessbox, fairies=fairies, skull=skull, tablet=tablet, falls=falls, barrel2=barrel2, rope=rope, stove=stove, earjar=earjar, bottle=bottle, whirl=whirl, mermaid=mermaid, fort=fort, flagpole=flagpole, cod=cod, cuttent=cuttent, footprints=tracks_, coffin=coffin, ironbar=ironbar, station=satellite, gas=gascloud, moosebox=moosehead, mosquito=bee)

@@ -3,11 +3,11 @@ CAST = {'poo': ('panda', {'outfit': 'tunic', 'oc': '#5a7a9a'}), 'wet': ('panda',
 MAPS = {}
 ROWS = [
     {'bg': 'sky:day:sea', 'chars': ['poo:worried:cover'], 'props': [('raft', 540, 1560, 1.7, None, True)], 'shots': 'wcw'},
-    {'bg': 'sky:night:sea:moon', 'props': [('ship', 540, 1240, 1.1), ('fire', 540, 1330, 0.8)], 'fx': ['flash'], 'shots': 'pp'},
+    {'bg': 'sky:night:sea:moon', 'props': [('ship', 540, 1240, 1.1, 'steam'), ('fire', 540, 1330, 0.8)], 'fx': ['flash'], 'shots': 'pp'},
     {'bg': 'sky:night:sea:moon', 'chars': ['poo:sad:down'], 'props': [('raft', 540, 1560, 1.7, None, True)], 'bubble_char': 'poo', 'shots': 'wcw'},
     {'bg': 'sky:storm:sea', 'chars': ['poo:determined:hold:pail'], 'fx': ['rain'], 'shots': 'wcw'},
     {'bg': 'sky:day:sea', 'props': [('cod', 540, 1180, 0.95)], 'shots': 'pp'},
-    {'bg': 'sky:day:sea', 'chars': ['poo:shout:cheer'], 'props': [('ship', 830, 1100, 0.45)], 'bubble_char': 'poo', 'shots': 'wcw'},
+    {'bg': 'sky:day:sea', 'chars': ['poo:shout:cheer'], 'props': [('ship', 830, 1100, 0.45, 'steam')], 'bubble_char': 'poo', 'shots': 'wcw'},
     {'bg': 'sky:storm:sea', 'chars': ['poo:shock:cover'], 'props': [('plane', 800, 820, 0.8)], 'fx': ['rain', 'flash'], 'shots': 'wcw'},
     {'bg': 'sky:sunset:sea:sun', 'chars': ['f1:shock:point', 'poo:tired:wave'], 'shots': 'wcxw'},
     {'bg': 'room:d8c8a0:floor:columns,curtain', 'chars': ['king:happy:point', 'poo:happy:down'], 'shots': 'wcxw'},

@@ -60,7 +60,7 @@ video(n=245,old=144,slug='space-cat',title='The Only Cat to Ever Go to Space ðŸ
  ('T:ONE GOT PICKED','And they pick one. A small black and white cat, who stays calm through everything. Follow if your cat would never.','blue|sc:happy:point fel:happy:down'),
  ('S:WHOOSH!','They launch her from the Sahara Desert, early in the morning. Almost a hundred miles, straight up.','sky:night:sea:moon||',('capsule',540,1000,1.0),('fire',540,1500,1.0)),
  ('T:FLOATING','For about five minutes, she is floating. Higher than any cat had ever been.','nsea|ast:shock:cheer',('moon',830,900,1.0)),
- ('T:13 MINUTES LATER','Then a parachute opens, and her capsule drifts down. A helicopter picks her up. And she is alive.','sky:day:sand:hills||',('parachute',540,1080,1.4)),
+ ('T:13 MINUTES LATER','Then a parachute opens, and her capsule drifts down. A helicopter picks her up. And she is alive.','sky:day:sand:hills||',('chutecap',540,1230,1.25)),
  ('T:THE SAD PART',"It didn't end the way you'd want. About two months later, the scientists put her down, to study her. And then, she was forgotten.",'dusk|fel:sad:down'),
  ('Q:Did you know her name?','Her name was FÃ©licette. And in twenty nineteen, she finally got a statue. Sitting on top of the Earth, looking up.','sky:night:grass:moon|man:happy:hold:flower fel:happy:down')],
  gag=[('sky:night:desert:moon|ast@.5:worried:down>shock:cheer|','3... 2... 1...','Y','pop pop boom'),('nsea|ast@.5:shock:cheer|','CAT IN SPACE!','W','whoosh bell',('moon',.8,900,1.0))])

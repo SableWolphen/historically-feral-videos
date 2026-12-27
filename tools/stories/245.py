@@ -9,7 +9,7 @@ ROWS = [
     {'bg': 'room:a8bcc8:floor:window', 'chars': ['sc:happy:point', 'fel:happy:down'], 'shots': 'wcxw'},
     {'bg': 'sky:night:sea:moon', 'props': [('capsule', 540, 1000, 1.0), ('fire', 540, 1500, 1.0)], 'shots': 'pp'},
     {'bg': 'sky:night:sea:moon', 'chars': ['ast:shock:cheer'], 'props': [('moon', 830, 900, 1.0)], 'shots': 'wcw'},
-    {'bg': 'sky:day:sand:hills', 'props': [('parachute', 540, 1080, 1.4)], 'shots': 'pp'},
+    {'bg': 'sky:day:sand:hills', 'props': [('chutecap', 540, 1230, 1.25)], 'shots': 'pp'},
     {'bg': 'sky:sunset:grass:hills:sun', 'chars': ['fel:sad:down'], 'shots': 'wcw'},
     {'bg': 'sky:night:grass:moon', 'chars': ['man:happy:hold:flower', 'fel:happy:down'], 'shots': 'wcxw'},
 ]

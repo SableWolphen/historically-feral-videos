@@ -15,8 +15,8 @@
 |---|---|---|
 | 1 | Tag: **REST IN PIZZA** | "This man held a funeral for about thirty thousand pizzas. And hundreds of people came." |
 | 2 | Tag: **MICHIGAN, 1973** | "His name is Mario Fabbrini. He has a frozen pizza factory, in a tiny town. And business is good." |
-| 3 | Speech bubble: **STOP THE PIZZA!** | "Then he gets a phone call. The mushrooms he bought might have botulism. That is a deadly poison." |
-| 4 | Tag: **THE MICE DIED** | "They fed some to a couple of mice. And the mice died. So he has to take back every mushroom pizza he sold." |
+| 3 | Speech bubble: **STOP THE PIZZA!** | "Then he gets terrible news. The mushrooms he bought might have botulism. That is a deadly poison." |
+| 4 | Tag: **THE MICE DIED** | "They fed some to lab mice. And the mice died. So he has to take back every mushroom pizza he sold." |
 | 5 | Tag: **NOW WHAT?** | "Now he has a mountain of bad pizza. He could just throw it out, and hope nobody notices." |
 | 6 | Tag: **HE DID THE OPPOSITE** | "Instead, he invites everybody. He wants people to see he's doing the right thing. Follow if you respect a man who buries a pizza." |
 | 7 | SFX: **THUD!** | "Four dump trucks tip them into a hole eighteen feet deep. Pepperoni, sausage, and cheese, gone forever." |
