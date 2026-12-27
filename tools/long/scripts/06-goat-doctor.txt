@@ -230,6 +230,8 @@ M: And all it costs is seven hundred and fifty dollars.
 H: And that recipe never went away. Find something that people are embarrassed about. Tell them the experts are hiding the truth. Be really nice. And then sell them a bottle.
 M(worried): Yeah. I think I've scrolled past that guy today.
 H(smug): We all have. He just doesn't have the goat anymore.
+M: So what do you do about it?
+H: You ask one more question. That's all that it took, in that courtroom. How does it work? And then what happens? And if he gets mad at you for asking, then there's your answer.
 [pic sky:sunset:grass | farmer neutral ; farmer2 neutral | goat .5 1330 1.0 | The goats never got a dime]
 H: The town of Milford's not even there now. Not the old one. They built a dam in the sixties, and it's all at the bottom of a lake.
 M: He did promise a lake in every county.

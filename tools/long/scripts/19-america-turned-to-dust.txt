@@ -196,6 +196,8 @@ H(happy): And it kept on raining. And people stood outside in it, and they cried
 H: And you know what? It'd already started to work. By 1938, there was sixty-five percent less dirt blowing away. And that was BEFORE it rained. So it wasn't only luck. It was the strips, and the trees, and the grass.
 [pic sky:day:grass | bennett happy ; farmer happy | sack .5 1330 .7 seeds ; tree .82 1230 .8 | Putting it back]
 H: And the government bought up a bunch of the worst land. And they put the grass back. By hand. One seed at a time. And you can go and visit it now. It's called the National Grasslands. There's nearly four million acres of it. And there are buffalo on some of it.
+M: One seed at a time? How long does that take?
+H: It took years. And it's still not the same. If you walk out there, you can tell which part was plowed, and which part never was. Even now. The old grass has a hundred kinds of plants in it. And the new part's still got maybe a dozen.
 M(happy): They put the buffalo back.
 H(happy): They put some of the buffalo back.
 [two]

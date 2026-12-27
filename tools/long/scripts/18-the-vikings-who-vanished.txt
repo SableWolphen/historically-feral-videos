@@ -158,6 +158,7 @@ M(sad): Oh no.
 [pic sky:day:grass:hills | sci happy ; sci2 neutral | house .5 1190 .7 ; goat .82 1330 .7 | The Farm Beneath the Sand]
 H: But at another one, it's the opposite. Everything valuable is just gone. It's been packed up. And there's one goat, who'd been left behind. And she'd wandered back in, and she'd died in the hallway. And on the way out, somebody had closed the door.
 M(sad): So one house starved, and one house moved.
+H: And they were only a few miles apart. They probably knew each other's names.
 H: And that might be the whole answer, right there.
 
 == Part six | What about the Inuit?
