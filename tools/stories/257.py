@@ -1,6 +1,6 @@
 MOOD = 'serious'
 CAST = {'eph': ('goat', {'outfit': 'tunic', 'oc': '#c8783a'}), 'sc': ('owl', {'outfit': 'tunic', 'oc': '#8a7a5a', 'glasses': True}), 'eng': ('beaver', {'outfit': 'tunic', 'oc': '#d88a3a', 'hat': 'hardhat'})}
-MAPS = {1: (6.5, 4.0, 8.0, [('Lake Nyos', 10.3, 6.44, 1), ('Cameroon', 12.6, 5.2, 2), ('Yaoundé', 11.52, 3.87, 0)], None)}
+MAPS = {1: (11.0, 5.6, 9.0, [('Lake Nyos', 10.3, 6.44, 1), ('Cameroon', 12.6, 5.2, 2), ('Yaoundé', 11.52, 3.87, 0)], None)}
 ROWS = [
     {'bg': 'sky:night:sea:moon', 'props': [('gas', 540, 1150, 1.1)], 'shots': 'pp'},
     {'bg': 'map:cameroon'},

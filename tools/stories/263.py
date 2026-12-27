@@ -1,6 +1,6 @@
 MOOD = 'adventure'
 CAST = {'bob': ('dog', {'outfit': 'none', 'fur': '#b87a4a', 'light': '#f8f0e0'}), 'b2': ('dog', {'outfit': 'none', 'fur': '#8a6a4a', 'light': '#d8c8b0'}), 'dad': ('retriever', {'outfit': 'suit', 'oc': '#5a6a4a', 'hat': 'cap'}), 'girl': ('rabbit', {'outfit': 'dress', 'oc': '#c86a8a', 'lashes': True}), 'nur': ('cat', {'outfit': 'apron', 'oc': '#7a9ac8', 'lashes': True})}
-MAPS = {3: (-104.5, 43.0, 42.0, [('Indiana', -86.4, 41.0, 0), ('Oregon', -122.8, 45.0, 1)], None)}
+MAPS = {3: (-104.5, 41.0, 54.0, [('Indiana', -86.4, 41.0, 0), ('Oregon', -122.8, 45.0, 1)], None)}
 ROWS = [
     {'bg': 'sky:day:snow:mountains', 'chars': ['bob:determined:down'], 'shots': 'wcw'},
     {'bg': 'sky:day:grass:hills', 'chars': ['dad:happy:wave', 'bob:happy:cheer'], 'props': [('car', 800, 1420, 0.6, '#4a6a8a')], 'shots': 'wcxw'},

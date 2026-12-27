@@ -26,7 +26,7 @@ video(n=262,old=77,slug='syrup-heist',title='Thieves Stole $18 Million of Maple 
  ('Q:Best thing to steal?','It is one of the biggest robberies in the history of Canada. And it was for pancakes.','gold|ch:laugh:cheer')],
  gag=[('N dark|t1@.5:grin:point|','GET THE GOLD!','Y','step step',('barrel2',.5,1640,.8,None,S(z=3))),('snow|ch@.5:shock:cover|','NOT THE SYRUP!','R','boing splat')])
 video(n=263,old=78,slug='bobbie-wonder-dog',title='This Lost Dog Walked 2,500 Miles Home 🐕',hook='He walked 2,500 miles home',cap='Through rivers, mountains, and winter.',tags='#dogsoftiktok #truestory',mood='adventure',top='The dog who walked home',poll=('Would your pet come back?','For dinner','Never'),
- maps={3:(-104.5,43.0,42.0,[('Indiana',-86.4,41.0,0),('Oregon',-122.8,45.0,1)],None)},
+ maps={3:(-104.5,41.0,54.0,[('Indiana',-86.4,41.0,0),('Oregon',-122.8,45.0,1)],None)},
  cast=S(bob=('dog',S(outfit='none',fur='#b87a4a',light='#f8f0e0')),b2=('dog',S(outfit='none',fur='#8a6a4a',light='#d8c8b0')),dad=('retriever',S(outfit='suit',oc='#5a6a4a',hat='cap')),girl=('rabbit',S(outfit='dress',oc='#c86a8a',lashes=True)),nur=('cat',S(outfit='apron',oc='#7a9ac8',lashes=True))),
  rows=[('T:GOOD BOY','This lost dog walked twenty five hundred miles, to get back home.','snow|bob:determined:down'),
  ('T:1923',"His name is Bobbie. His family drives him all the way from Oregon to Indiana, for vacation.",'field|dad:happy:wave bob:happy:cheer',('car',800,1420,.6,'#4a6a8a')),

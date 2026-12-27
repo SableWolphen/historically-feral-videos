@@ -78,7 +78,7 @@ video(n=256,old=178,slug='dyatlov-pass',title='Why Did 9 Hikers Cut Their Way Ou
  ('Q:What do you think happened?',"It doesn't explain everything. But today, that place has his name. Dyatlov Pass.",'dusk|dya:happy:wave')],
  gag=[('nsnow|h2@.27:sleep:down>shock:cheer h3@.74:sleep:down>shock:cover|','GET OUT!','R','crash boom'),('nsnow||snow','BUT WHY?','W','slap whoosh',('cuttent',.5,1300,1.15))])
 video(n=257,old=179,slug='killer-lake',title='The Lake That Killed 1,700 People in One Night 🌫️',hook='The lake that killed in one night',cap='No fire. No flood. Just silence.',tags='#lakenyos #darkhistory',mood='serious',top='The killer lake',poll=('Had you heard of this?','Yes','First time'),
- maps={1:(6.5,4.0,8.0,[('Lake Nyos',10.30,6.44,1),('Cameroon',12.6,5.2,2),('Yaoundé',11.52,3.87,0)],None)},
+ maps={1:(11.0,5.6,9.0,[('Lake Nyos',10.30,6.44,1),('Cameroon',12.6,5.2,2),('Yaoundé',11.52,3.87,0)],None)},
  cast=S(eph=('goat',S(outfit='tunic',oc='#c8783a')),sc=('owl',S(outfit='tunic',oc='#8a7a5a',glasses=True)),eng=('beaver',S(outfit='tunic',oc='#d88a3a',hat='hardhat'))),
  rows=[('T:ONE NIGHT','This lake killed more than seventeen hundred people. In one single night.','nsea||',('gas',540,1150,1.1)),
  ('T:CAMEROON, 1986',"It's in Cameroon, in West Africa. The lake is called Nyos. And it's beautiful, and quiet.",'map:cameroon'),
