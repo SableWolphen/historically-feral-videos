@@ -22,7 +22,7 @@ V = []
 def video(**k): V.append(k)
 def write(v):
     n, old, slug = v['n'], v['old'], v['slug']; rows = v['rows']; assert len(rows) == 10, (n, len(rows)); chk = v.get('chk') or re.search(r'\*\*Checked against:\*\* (.*)', open(glob.glob(f'{R}comic/scripts/{old}-*.md')[0]).read()).group(1)
-    t = f"# {n} · {v['title']}\n\n- **Video file:** comic/{n}-{slug}.mp4\n- **Title:** {v['title']}\n- **Hook:** {v['hook']}\n- **Caption:** {v['cap']} {v['poll'][0]}\n- **Hashtags:** #history #historytok #furrytok {v['tags']}\n- **Tone:** {v['mood']}\n- **Top line:** {v['top']}\n- **Poll:** {' / '.join(v['poll'])}\n- **Checked against:** {chk}\n- **Replaces:** the painted video {old}, which was never posted\n\n| Time | On screen | Narrator |\n|---|---|---|\n"
+    t = f"# {n} · {v['title']}\n\n- **Video file:** comic/{n}-{slug}.mp4\n- **Title:** {v['title']}\n- **Hook:** {v['hook']}\n- **Caption:** {v['cap']} {v['poll'][0]}\n- **Hashtags:** #history #historytok #furrytok {v['tags']}\n- **Tone:** {v['mood']}\n- **Top line:** {v['top']}\n- **Poll:** {' / '.join(v['poll'])}\n- **Checked against:** {chk}\n- **Replaces:** {v.get('note') or f'the painted video {old}, which was never posted'}\n\n| Time | On screen | Narrator |\n|---|---|---|\n"
     rows = list(rows)
     for i, r in enumerate(rows, 1): t += f'| {i} | {SCREEN[r[0][0]]}: **{r[0][2:]}** | "{r[1]}" |\n'
     open(f'{R}comic/scripts/{n}-{slug}.md', 'w').write(t); used = set(re.findall(r'\b([a-z0-9]+)[@:]', ' '.join(r[2].split('|')[1] for r in rows if '|' in r[2]) + ' ' + ' '.join(g[0].split('|')[1] for g in v['gag'] if '|' in g[0])))

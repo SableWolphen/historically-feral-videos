@@ -1253,5 +1253,93 @@
   "short": "Mar 3, 2027|6|0|PM",
   "keys": "0600P",
   "repo": "comic/261-bat-bomb.mp4"
+ },
+ "276": {
+  "file": "276-japan-christmas-chicken.mp4",
+  "cap": "Why Japan Eats KFC on Christmas 🍗🎄 One ad campaign started a national tradition. Would you eat it? #history #historytok #furryart #japan #christmas",
+  "q": "Would you eat it?",
+  "a": "Extra crispy",
+  "b": "Turkey for me",
+  "day": "29 December 2026",
+  "short": "Dec 29, 2026|10|0|AM",
+  "keys": "1000A",
+  "repo": "comic/276-japan-christmas-chicken.mp4"
+ },
+ "271": {
+  "file": "271-christmas-truce.mp4",
+  "cap": "Enemies Stopped a War to Sing 🎄 Christmas Eve, 1914. Then somebody started singing. Would you have climbed out? #history #historytok #furryart #ww1 #christmas",
+  "q": "Would you have climbed out?",
+  "a": "Yes",
+  "b": "Too scared",
+  "day": "30 December 2026",
+  "short": "Dec 30, 2026|8|0|AM",
+  "keys": "0800A",
+  "repo": "comic/271-christmas-truce.mp4"
+ },
+ "272": {
+  "file": "272-santa-ufo.mp4",
+  "cap": "Astronauts Reported Santa as a UFO 🛸🎅 The first song ever played in space was a prank. What would you play? #history #historytok #furryart #space #christmas",
+  "q": "What would you play?",
+  "a": "A Christmas song",
+  "b": "Something loud",
+  "day": "1 January 2027",
+  "short": "Jan 1, 2027|5|0|PM",
+  "keys": "0500P",
+  "repo": "comic/272-santa-ufo.mp4"
+ },
+ "274": {
+  "file": "274-first-christmas-card.mp4",
+  "cap": "The First Christmas Card Caused a Scandal 💌🍷 He just wanted to skip writing letters. Do you still send cards? #history #historytok #furryart #victorian #christmas",
+  "q": "Do you still send cards?",
+  "a": "Yes",
+  "b": "I just text",
+  "day": "2 January 2027",
+  "short": "Jan 2, 2027|4|0|PM",
+  "keys": "0400P",
+  "repo": "comic/274-first-christmas-card.mp4"
+ },
+ "275": {
+  "file": "275-washington-christmas.mp4",
+  "cap": "Washington Attacked on Christmas Night 🎄⚔️ An icy river, a huge storm, and one last chance. Would you have crossed? #history #historytok #furryart #americanhistory #christmas",
+  "q": "Would you have crossed?",
+  "a": "For freedom",
+  "b": "Too cold",
+  "day": "3 January 2027",
+  "short": "Jan 3, 2027|4|0|PM",
+  "keys": "0400P",
+  "repo": "comic/275-washington-christmas.mp4"
+ },
+ "273": {
+  "file": "273-santa-hotline.mp4",
+  "cap": "A Kid Called the Military Asking for Santa ☎️🎅 One wrong number started all of this. Did you track Santa? #history #historytok #furryart #santa #christmas",
+  "q": "Did you track Santa?",
+  "a": "Every year",
+  "b": "Never",
+  "day": "4 January 2027",
+  "short": "Jan 4, 2027|9|0|AM",
+  "keys": "0900A",
+  "repo": "comic/273-santa-hotline.mp4"
+ },
+ "207": {
+  "file": "207-beaver-drop.mp4",
+  "cap": "Idaho Threw 76 Beavers Out of a Plane 🦫 They tested it on one very patient beaver first. Would you have jumped? #history #historytok #furryart #idaho #funnyhistory",
+  "q": "Would you have jumped?",
+  "a": "Geronimo!",
+  "b": "No chance",
+  "day": "6 January 2027",
+  "short": "Jan 6, 2027|9|0|AM",
+  "keys": "0900A",
+  "repo": "comic/207-beaver-drop.mp4"
+ },
+ "208": {
+  "file": "208-pigs-in-court.mp4",
+  "cap": "This Pig Got Arrested. So Did Her Babies. 🐷 A real judge. Real lawyers. Would you let the piglets go? #history #historytok #furryart #medieval #weirdhistory",
+  "q": "Would you defend the pig?",
+  "a": "Free the pig",
+  "b": "Guilty",
+  "day": "10 January 2027",
+  "short": "Jan 10, 2027|4|0|PM",
+  "keys": "0400P",
+  "repo": "comic/208-pigs-in-court.mp4"
  }
 }

@@ -6,43 +6,43 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 
 | App | ✅ Posted | 📅 Scheduled | ⏳ Planned | ➖ Not going |
 |---|---|---|---|---|
-| **TikTok** | 13 | 50 | 84 | 0 |
-| **YouTube** | 9 | 76 | 62 | 0 |
-| **Instagram** | 1 | 26 | 112 | 8 |
-| **Facebook** | 0 | 26 | 113 | 8 |
+| **TikTok** | 14 | 49 | 84 | 0 |
+| **YouTube** | 11 | 74 | 62 | 0 |
+| **Instagram** | 1 | 26 | 120 | 0 |
+| **Facebook** | 0 | 26 | 121 | 0 |
 
 ## Coming up in the next 7 days
 
 | Day | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|
-| **Sat Dec 26** | ✅ A Stray Dog Snuck Into the Army and Became a Sergeant 🐶<br>📅 Christmas Was Illegal in Boston 🚫🎄 | ✅ The Pony Express Only Lasted a Year and a Half 🐎<br>📅 Christmas Was Illegal in Boston 🚫🎄<br>📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | ✅ He Sold the Eiffel Tower. It Wasn't His. 🗼<br>📅 New York Rioted for 8 Days Over Hats 🎩 | 📅 New York Rioted for 8 Days Over Hats 🎩 |
+| **Sat Dec 26** | ✅ A Stray Dog Snuck Into the Army and Became a Sergeant 🐶<br>✅ Christmas Was Illegal in Boston 🚫🎄 | ✅ The Pony Express Only Lasted a Year and a Half 🐎<br>✅ Christmas Was Illegal in Boston 🚫🎄<br>✅ They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | ✅ He Sold the Eiffel Tower. It Wasn't His. 🗼<br>📅 New York Rioted for 8 Days Over Hats 🎩 | 📅 New York Rioted for 8 Days Over Hats 🎩 |
 | **Sun Dec 27** | 📅 Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 Army Cadets Rioted Over Eggnog on Christmas 🥛 | ⏳ Christmas Was Illegal in Boston 🚫🎄<br>📅 The Plague That Made People Dance for Days 💃<br>📅 He Told His Kidnappers to Charge MORE 💀 | ⏳ Christmas Was Illegal in Boston 🚫🎄<br>📅 The Plague That Made People Dance for Days 💃<br>📅 He Told His Kidnappers to Charge MORE 💀 |
-| **Mon Dec 28** | 📅 They Threw Three Officials Out a Castle Window 🪟<br>📅 He Walked Out of the Louvre With the Mona Lisa 🖼️ | 📅 A Stray Dog Snuck Into the Army and Became a Sergeant 🐶<br>📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>📅 The Army Went to War With Birds. The Birds Won. 🪶 | ⏳ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 He Won Olympic Gold on Rat Poison 🏅<br>📅 When Cleveland Released 1.5 Million Balloons 🎈 | ⏳ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 He Won Olympic Gold on Rat Poison 🏅<br>📅 When Cleveland Released 1.5 Million Balloons 🎈 |
-| **Tue Dec 29** | 📅 Russia Made Men Pay to Keep Their Beards 🧔<br>📅 The Girls Who Glowed in the Dark ☢️ | 📅 Russia Made Men Pay to Keep Their Beards 🧔<br>📅 The Girls Who Glowed in the Dark ☢️<br>📅 This War Lasted 38 Minutes ⏱️ | 📅 The Part of Pompeii Nobody Tells You 🌋<br>📅 They Put a Dead Pope on Trial 💀 | 📅 The Part of Pompeii Nobody Tells You 🌋<br>📅 They Put a Dead Pope on Trial 💀 |
-| **Wed Dec 30** | 📅 This Horse Had a Marble House and Servants 🐎<br>📅 This Dog Waited at a Train Station for 10 Years 🐕 | 📅 This Dog Waited at a Train Station for 10 Years 🐕<br>📅 He Sold Poison Candy to a Whole Town 🍬<br>📅 They Won a War and Took a Bucket 🪣 | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>📅 Napoleon Got Chased Off by Bunnies 🐰 | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>⏳ He Sold the Eiffel Tower. It Wasn't His. 🗼<br>📅 Napoleon Got Chased Off by Bunnies 🐰 |
+| **Mon Dec 28** | 📅 They Threw Three Officials Out a Castle Window 🪟<br>📅 He Walked Out of the Louvre With the Mona Lisa 🖼️ | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>📅 The Army Went to War With Birds. The Birds Won. 🪶 | ⏳ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 He Won Olympic Gold on Rat Poison 🏅<br>📅 When Cleveland Released 1.5 Million Balloons 🎈 | ⏳ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 He Won Olympic Gold on Rat Poison 🏅<br>📅 When Cleveland Released 1.5 Million Balloons 🎈 |
+| **Tue Dec 29** | 📅 Russia Made Men Pay to Keep Their Beards 🧔<br>📅 The Girls Who Glowed in the Dark ☢️ | 📅 Russia Made Men Pay to Keep Their Beards 🧔<br>📅 This War Lasted 38 Minutes ⏱️ | 📅 The Part of Pompeii Nobody Tells You 🌋<br>📅 They Put a Dead Pope on Trial 💀<br>⏳ Why Japan Eats KFC on Christmas 🍗🎄 | 📅 The Part of Pompeii Nobody Tells You 🌋<br>📅 They Put a Dead Pope on Trial 💀<br>⏳ Why Japan Eats KFC on Christmas 🍗🎄 |
+| **Wed Dec 30** | 📅 This Horse Had a Marble House and Servants 🐎<br>📅 This Dog Waited at a Train Station for 10 Years 🐕 | 📅 This Dog Waited at a Train Station for 10 Years 🐕<br>📅 They Won a War and Took a Bucket 🪣 | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>📅 Napoleon Got Chased Off by Bunnies 🐰<br>⏳ Enemies Stopped a War to Sing 🎄 | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>⏳ He Sold the Eiffel Tower. It Wasn't His. 🗼<br>📅 Napoleon Got Chased Off by Bunnies 🐰<br>⏳ Enemies Stopped a War to Sing 🎄 |
 | **Thu Dec 31** | 📅 Why We Drop a Giant Ball on New Year's Eve 🎆<br>📅 Why Spain Eats 12 Grapes at Midnight 🍇 | 📅 Why We Drop a Giant Ball on New Year's Eve 🎆<br>📅 Why Spain Eats 12 Grapes at Midnight 🍇 | 📅 The Pony Express Only Lasted a Year and a Half 🐎<br>⏳ Why We Drop a Giant Ball on New Year's Eve 🎆<br>📅 Why Spain Eats 12 Grapes at Midnight 🍇 | 📅 The Pony Express Only Lasted a Year and a Half 🐎<br>⏳ Why We Drop a Giant Ball on New Year's Eve 🎆<br>📅 Why Spain Eats 12 Grapes at Midnight 🍇 |
-| **Fri Jan 1** | 📅 The King Who Got Slapped Every New Year 👋<br>📅 The Year That Lasted 445 Days 📅 | 📅 The King Who Got Slapped Every New Year 👋<br>📅 The Year That Lasted 445 Days 📅 | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 The King Who Got Slapped Every New Year 👋 | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 The King Who Got Slapped Every New Year 👋 |
+| **Fri Jan 1** | 📅 The King Who Got Slapped Every New Year 👋<br>📅 The Year That Lasted 445 Days 📅 | 📅 The King Who Got Slapped Every New Year 👋<br>📅 The Year That Lasted 445 Days 📅 | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 The King Who Got Slapped Every New Year 👋<br>⏳ Astronauts Reported Santa as a UFO 🛸🎅 | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 The King Who Got Slapped Every New Year 👋<br>⏳ Astronauts Reported Santa as a UFO 🛸🎅 |
 
 ## Every video
 
 | # | Video | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|---|
 | 200 | This Chicken Lived 18 Months Without a Head 🐔 | ✅ Dec 23 | 📅 Jan 26 | ⏳ Jan 5 | ⏳ Jan 5 |
-| 207 | Idaho Threw 76 Beavers Out of a Plane 🦫 | ✅ Dec 23 | ✅ Dec 23 | ➖ | ➖ |
-| 208 | This Pig Got Arrested. So Did Her Babies. 🐷 | ✅ Dec 23 | ✅ Dec 23 | ➖ | ➖ |
+| 207 | Idaho Threw 76 Beavers Out of a Plane 🦫 | ✅ Dec 23 | ✅ Dec 23 | ⏳ Jan 6 | ⏳ Jan 6 |
+| 208 | This Pig Got Arrested. So Did Her Babies. 🐷 | ✅ Dec 23 | ✅ Dec 23 | ⏳ Jan 10 | ⏳ Jan 10 |
 | 46 | He Sold the Eiffel Tower. It Wasn't His. 🗼 | ✅ Dec 24 | 📅 Jan 11 | ✅ Dec 26 | ⏳ Dec 30 |
 | 52 | He Pranked One House and Broke London 🚪 | ✅ Dec 24 | 📅 Jan 15 | ⏳ Jan 15 | ⏳ Jan 15 |
-| old | Christmas truce | ✅ Dec 24 | ✅ Dec 24 | ➖ | ➖ |
+| 271 | Enemies Stopped a War to Sing 🎄 | ✅ Dec 24 | ✅ Dec 24 | ⏳ Dec 30 | ⏳ Dec 30 |
 | 16 | Four Students Stole the Royal Coronation Stone 🪨 | ✅ Dec 25 | 📅 Jan 7 | 📅 Jan 8 | 📅 Jan 8 |
-| old | Kid calls the military (Santa line) | ✅ Dec 25 | ✅ Dec 25 | ➖ | ➖ |
-| old | Japan and KFC | ✅ Dec 25 | ✅ Dec 25 | ➖ | ➖ |
-| old | Astronauts and Santa | ✅ Dec 25 | ✅ Dec 25 | ➖ | ➖ |
-| old | First Christmas card | ✅ Dec 25 | ✅ Dec 25 | ➖ | ➖ |
-| old | Washington on Christmas | ✅ Dec 25 | ✅ Dec 25 | ➖ | ➖ |
-| 09 | A Stray Dog Snuck Into the Army and Became a Sergeant 🐶 | ✅ Dec 26 | 📅 Dec 28 | ⏳ Jan 10 | ⏳ Jan 10 |
+| 273 | A Kid Called the Military Asking for Santa ☎️🎅 | ✅ Dec 25 | ✅ Dec 25 | ⏳ Jan 4 | ⏳ Jan 4 |
+| 276 | Why Japan Eats KFC on Christmas 🍗🎄 | ✅ Dec 25 | ✅ Dec 25 | ⏳ Dec 29 | ⏳ Dec 29 |
+| 272 | Astronauts Reported Santa as a UFO 🛸🎅 | ✅ Dec 25 | ✅ Dec 25 | ⏳ Jan 1 | ⏳ Jan 1 |
+| 274 | The First Christmas Card Caused a Scandal 💌🍷 | ✅ Dec 25 | ✅ Dec 25 | ⏳ Jan 2 | ⏳ Jan 2 |
+| 275 | Washington Attacked on Christmas Night 🎄⚔️ | ✅ Dec 25 | ✅ Dec 25 | ⏳ Jan 3 | ⏳ Jan 3 |
+| 09 | A Stray Dog Snuck Into the Army and Became a Sergeant 🐶 | ✅ Dec 26 | 📅 Jan 31 | ⏳ Jan 10 | ⏳ Jan 10 |
 | 45 | The Pony Express Only Lasted a Year and a Half 🐎 | ⏳ Jan 25 | ✅ Dec 26 | 📅 Dec 31 | 📅 Dec 31 |
-| 59 | Christmas Was Illegal in Boston 🚫🎄 | 📅 Dec 26 | 📅 Dec 26 | ⏳ Dec 27 | ⏳ Dec 27 |
-| 194 | They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | 📅 Dec 27 | 📅 Dec 26 | 📅 Jan 2 | 📅 Jan 2 |
+| 59 | Christmas Was Illegal in Boston 🚫🎄 | ✅ Dec 26 | ✅ Dec 26 | ⏳ Dec 27 | ⏳ Dec 27 |
+| 194 | They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | 📅 Dec 27 | ✅ Dec 26 | 📅 Jan 2 | 📅 Jan 2 |
 | 197 | New York Rioted for 8 Days Over Hats 🎩 | ⏳ Jan 27 | 📅 Jan 28 | 📅 Dec 26 | 📅 Dec 26 |
 | 44 | The Leaning Tower Started Leaning Before It Was Finished 🗼 | ⏳ Jan 28 | 📅 Dec 27 | 📅 Jan 1 | 📅 Jan 1 |
 | 58 | Army Cadets Rioted Over Eggnog on Christmas 🥛 | 📅 Dec 27 | 📅 Dec 27 | ⏳ Dec 28 | ⏳ Dec 28 |
@@ -55,14 +55,13 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 | 192 | He Won Olympic Gold on Rat Poison 🏅 | 📅 Jan 18 | 📅 Jan 19 | 📅 Dec 28 | 📅 Dec 28 |
 | 199 | When Cleveland Released 1.5 Million Balloons 🎈 | ⏳ Jan 29 | 📅 Jan 29 | 📅 Dec 28 | 📅 Dec 28 |
 | 18 | Russia Made Men Pay to Keep Their Beards 🧔 | 📅 Dec 29 | 📅 Dec 29 | ⏳ Jan 20 | ⏳ Jan 20 |
-| 166 | The Girls Who Glowed in the Dark ☢️ | 📅 Dec 29 | 📅 Dec 29 | ⏳ Jan 17 | ⏳ Jan 17 |
+| 166 | The Girls Who Glowed in the Dark ☢️ | 📅 Dec 29 | 📅 Feb 1 | ⏳ Jan 17 | ⏳ Jan 17 |
 | 191 | This War Lasted 38 Minutes ⏱️ | 📅 Jan 19 | 📅 Dec 29 | ⏳ Jan 7 | ⏳ Jan 7 |
 | 205 | The Part of Pompeii Nobody Tells You 🌋 | ⏳ Jan 30 | 📅 Jan 30 | 📅 Dec 29 | 📅 Dec 29 |
 | 206 | They Put a Dead Pope on Trial 💀 | ⏳ Jan 26 | 📅 Jan 27 | 📅 Dec 29 | 📅 Dec 29 |
 | 19 | This Horse Had a Marble House and Servants 🐎 | 📅 Dec 30 | 📅 Jan 6 | ⏳ Jan 31 | ⏳ Jan 31 |
 | 23 | This Dog Waited at a Train Station for 10 Years 🐕 | 📅 Dec 30 | 📅 Dec 30 | ⏳ Jan 18 | ⏳ Jan 18 |
 | 55 | Napoleon Got Chased Off by Bunnies 🐰 | 📅 Jan 6 | 📅 Jan 3 | 📅 Dec 30 | 📅 Dec 30 |
-| 167 | He Sold Poison Candy to a Whole Town 🍬 | 📅 Jan 20 | 📅 Dec 30 | 📅 Jan 3 | 📅 Jan 3 |
 | 190 | They Won a War and Took a Bucket 🪣 | 📅 Jan 19 | 📅 Dec 30 | ⏳ Jan 8 | ⏳ Jan 8 |
 | 65 | Why We Drop a Giant Ball on New Year's Eve 🎆 | 📅 Dec 31 | 📅 Dec 31 | ⏳ Dec 31 | ⏳ Dec 31 |
 | 186 | Why Spain Eats 12 Grapes at Midnight 🍇 | 📅 Dec 31 | 📅 Dec 31 | 📅 Dec 31 | 📅 Dec 31 |
@@ -75,6 +74,7 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 | 10 | One Pigeon Saved 194 Soldiers 🕊️ | 📅 Jan 9 | 📅 Jan 3 | ⏳ Jan 25 | ⏳ Jan 25 |
 | 40 | A Dog Beat Two Humans to Become Mayor 🐕 | 📅 Jan 3 | 📅 Jan 16 | ⏳ Jan 22 | ⏳ Jan 22 |
 | 53 | Two Green Children Appeared Out of Nowhere 🌿 | 📅 Jan 3 | 📅 Jan 13 | ⏳ Jan 14 | ⏳ Jan 14 |
+| 167 | He Sold Poison Candy to a Whole Town 🍬 | 📅 Jan 20 | 📅 Feb 1 | 📅 Jan 3 | 📅 Jan 3 |
 | 35 | Abraham Lincoln Was in the Wrestling Hall of Fame 🤼 | 📅 Jan 4 | 📅 Jan 21 | ⏳ Jan 18 | ⏳ Jan 18 |
 | 57 | He Lost His Nose Fighting About Math 👃 | 📅 Jan 4 | 📅 Jan 24 | ⏳ Jan 12 | ⏳ Jan 12 |
 | 193 | It Rained Meat in Kentucky. Two Guys Ate It. 🥩 | 📅 Jan 18 | 📅 Jan 25 | 📅 Jan 4 | 📅 Jan 4 |
@@ -112,67 +112,67 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 | 30 | Two Scientists Fought So Hard They Named 136 New Species 🦕 | ⏳ Jan 21 | 📅 Jan 19 | ⏳ Jan 25 | ⏳ Jan 25 |
 | 34 | A Giraffe Arrived in China and People Thought It Was Magic 🦒 | ⏳ Jan 22 | 📅 Jan 20 | ⏳ Jan 24 | ⏳ Jan 24 |
 | 38 | A Volcano Is the Reason Frankenstein Exists 🌋 | ⏳ Jan 23 | 📅 Jan 23 | ⏳ Jan 27 | ⏳ Jan 27 |
-| 218 | People Used to Mail Their Kids 📬 | ⏳ Feb 1 | ⏳ Feb 1 | ⏳ Feb 1 | ⏳ Feb 1 |
-| 216 | They Thought She Was a Vampire 🧛 | ⏳ Feb 1 | ⏳ Feb 1 | ⏳ Feb 1 | ⏳ Feb 1 |
-| 209 | Oregon Blew Up a Dead Whale 🐋 | ⏳ Feb 2 | ⏳ Feb 2 | ⏳ Feb 2 | ⏳ Feb 2 |
-| 220 | He Robbed a Town With a Costume 🎖️ | ⏳ Feb 2 | ⏳ Feb 2 | ⏳ Feb 2 | ⏳ Feb 2 |
-| 215 | 3 Men Vanished From This Lighthouse 🌊 | ⏳ Feb 3 | ⏳ Feb 3 | ⏳ Feb 3 | ⏳ Feb 3 |
-| 211 | A Baboon Worked for the Railway 🚂 | ⏳ Feb 3 | ⏳ Feb 3 | ⏳ Feb 3 | ⏳ Feb 3 |
-| 219 | A Toilet Sank This Submarine 🚽 | ⏳ Feb 4 | ⏳ Feb 4 | ⏳ Feb 4 | ⏳ Feb 4 |
-| 214 | The King Who Thought He Was Made of Glass 👑 | ⏳ Feb 4 | ⏳ Feb 4 | ⏳ Feb 4 | ⏳ Feb 4 |
-| 210 | The CIA Tried to Make a Cat a Spy 🐈 | ⏳ Feb 5 | ⏳ Feb 5 | ⏳ Feb 5 | ⏳ Feb 5 |
-| 213 | The Roman Empire Was Sold at an Auction 🔨 | ⏳ Feb 5 | ⏳ Feb 5 | ⏳ Feb 5 | ⏳ Feb 5 |
-| 217 | The Village That Couldn't Stay Awake 😴 | ⏳ Feb 6 | ⏳ Feb 6 | ⏳ Feb 6 | ⏳ Feb 6 |
-| 212 | They Paid People to Kill Rats. It Backfired. 🐀 | ⏳ Feb 6 | ⏳ Feb 6 | ⏳ Feb 6 | ⏳ Feb 6 |
-| 221 | He Flew to 16,000 Feet in a Lawn Chair 🎈 | ⏳ Feb 7 | ⏳ Feb 7 | ⏳ Feb 7 | ⏳ Feb 7 |
-| 224 | Someone Hijacked Live TV and Was Never Caught 📺 | ⏳ Feb 7 | ⏳ Feb 7 | ⏳ Feb 7 | ⏳ Feb 7 |
-| 232 | A Paperboy Dropped a Nickel and Found a Spy 🪙 | ⏳ Feb 8 | ⏳ Feb 8 | ⏳ Feb 8 | ⏳ Feb 8 |
-| 256 | Why Did 9 Hikers Cut Their Way Out? 🏔️ | ⏳ Feb 8 | ⏳ Feb 8 | ⏳ Feb 8 | ⏳ Feb 8 |
-| 223 | He Held a Funeral for 30,000 Pizzas 🍕 | ⏳ Feb 9 | ⏳ Feb 9 | ⏳ Feb 9 | ⏳ Feb 9 |
-| 226 | A Fake Doctor Did Real Surgery on a Warship 🩺 | ⏳ Feb 9 | ⏳ Feb 9 | ⏳ Feb 9 | ⏳ Feb 9 |
-| 246 | Australia Gave NASA a Ticket for Littering 🎫 | ⏳ Feb 10 | ⏳ Feb 10 | ⏳ Feb 10 | ⏳ Feb 10 |
-| 249 | They Stole a Famous Composer's Head 🎼 | ⏳ Feb 10 | ⏳ Feb 10 | ⏳ Feb 10 | ⏳ Feb 10 |
-| 222 | Lightning Hit Him 7 Times ⚡ | ⏳ Feb 11 | ⏳ Feb 11 | ⏳ Feb 11 | ⏳ Feb 11 |
-| 238 | A Butcher Said He Was Her Long Lost Son ⚖️ | ⏳ Feb 11 | ⏳ Feb 11 | ⏳ Feb 11 | ⏳ Feb 11 |
-| 250 | They Fought a War Over a Guy's Ear 👂 | ⏳ Feb 12 | ⏳ Feb 12 | ⏳ Feb 12 | ⏳ Feb 12 |
-| 231 | The Fake Officer Who Fooled Hitler 🕵️ | ⏳ Feb 12 | ⏳ Feb 12 | ⏳ Feb 12 | ⏳ Feb 12 |
-| 225 | She Went Over Niagara Falls in a Barrel. At 63. 🛢️ | ⏳ Feb 13 | ⏳ Feb 13 | ⏳ Feb 13 | ⏳ Feb 13 |
-| 257 | The Lake That Killed 1,700 People in One Night 🌫️ | ⏳ Feb 13 | ⏳ Feb 13 | ⏳ Feb 13 | ⏳ Feb 13 |
-| 248 | He Sold Tickets to See a Fake Mermaid 🧜 | ⏳ Feb 14 | ⏳ Feb 14 | ⏳ Feb 14 | ⏳ Feb 14 |
-| 263 | This Lost Dog Walked 2,500 Miles Home 🐕 | ⏳ Feb 14 | ⏳ Feb 14 | ⏳ Feb 14 | ⏳ Feb 14 |
-| 228 | America Once Had an Emperor 👑 | ⏳ Feb 15 | ⏳ Feb 15 | ⏳ Feb 15 | ⏳ Feb 15 |
-| 241 | Hikers Found a Body. It Was 5,000 Years Old. 🧊 | ⏳ Feb 15 | ⏳ Feb 15 | ⏳ Feb 15 | ⏳ Feb 15 |
-| 259 | Pepsi Once Got Paid in Submarines 🥤 | ⏳ Feb 16 | ⏳ Feb 16 | ⏳ Feb 16 | ⏳ Feb 16 |
-| 233 | Two Girls Tricked the Creator of Sherlock Holmes 🧚 | ⏳ Feb 16 | ⏳ Feb 16 | ⏳ Feb 16 | ⏳ Feb 16 |
-| 254 | The Cook Who Made Everyone Sick 🍳 | ⏳ Feb 17 | ⏳ Feb 17 | ⏳ Feb 17 | ⏳ Feb 17 |
-| 262 | Thieves Stole $18 Million of Maple Syrup 🍁 | ⏳ Feb 17 | ⏳ Feb 17 | ⏳ Feb 17 | ⏳ Feb 17 |
-| 230 | A Chess Robot Beat Napoleon. In the 1800s. ♟️ | ⏳ Feb 18 | ⏳ Feb 18 | ⏳ Feb 18 | ⏳ Feb 18 |
-| 234 | He Survived 133 Days Alone on a Raft 🌊 | ⏳ Feb 18 | ⏳ Feb 18 | ⏳ Feb 18 | ⏳ Feb 18 |
-| 264 | He Was So Bad at Business That He Got Rich 💰 | ⏳ Feb 19 | ⏳ Feb 19 | ⏳ Feb 19 | ⏳ Feb 19 |
-| 253 | He Drank 1,400 Bottles of Radioactive Water ☢️ | ⏳ Feb 19 | ⏳ Feb 19 | ⏳ Feb 19 | ⏳ Feb 19 |
-| 236 | He Cooked an Omelet on a Tightrope Over Niagara 🍳 | ⏳ Feb 20 | ⏳ Feb 20 | ⏳ Feb 20 | ⏳ Feb 20 |
-| 239 | The Fake Skull That Fooled Science for 41 Years 💀 | ⏳ Feb 20 | ⏳ Feb 20 | ⏳ Feb 20 | ⏳ Feb 20 |
-| 267 | Canada and Denmark Fought a War With Whisky 🥃 | ⏳ Feb 21 | ⏳ Feb 21 | ⏳ Feb 21 | ⏳ Feb 21 |
-| 258 | They Sold Bodies to a Medical School 💀 | ⏳ Feb 21 | ⏳ Feb 21 | ⏳ Feb 21 | ⏳ Feb 21 |
-| 245 | The Only Cat to Ever Go to Space 🐈‍⬛ | ⏳ Feb 22 | ⏳ Feb 22 | ⏳ Feb 22 | ⏳ Feb 22 |
-| 227 | He Left His Fortune to Whoever Had the Most Babies 👶 | ⏳ Feb 22 | ⏳ Feb 22 | ⏳ Feb 22 | ⏳ Feb 22 |
-| 260 | They Drilled One Hole and the Lake Disappeared 🌀 | ⏳ Feb 23 | ⏳ Feb 23 | ⏳ Feb 23 | ⏳ Feb 23 |
-| 243 | The Worst Reviewed Business in History ⭐ | ⏳ Feb 23 | ⏳ Feb 23 | ⏳ Feb 23 | ⏳ Feb 23 |
-| 235 | She Raced Around the World in 72 Days 🌍 | ⏳ Feb 24 | ⏳ Feb 24 | ⏳ Feb 24 | ⏳ Feb 24 |
-| 247 | An Iron Bar Went Through His Head. He Walked Away. 🧠 | ⏳ Feb 24 | ⏳ Feb 24 | ⏳ Feb 24 | ⏳ Feb 24 |
-| 265 | They Trained Pigeons to Steer Bombs 🐦 | ⏳ Feb 25 | ⏳ Feb 25 | ⏳ Feb 25 | ⏳ Feb 25 |
-| 270 | He Took Over a Sea Fort and Called It a Country 🏴 | ⏳ Feb 25 | ⏳ Feb 25 | ⏳ Feb 25 | ⏳ Feb 25 |
-| 252 | He Mailed a Dead Moose to France to Win an Argument 🫎 | ⏳ Feb 26 | ⏳ Feb 26 | ⏳ Feb 26 | ⏳ Feb 26 |
-| 242 | The Truth About King Tut's Curse 🪦 | ⏳ Feb 26 | ⏳ Feb 26 | ⏳ Feb 26 | ⏳ Feb 26 |
-| 237 | A Fake Princess Fooled a Whole Town 👑 | ⏳ Feb 27 | ⏳ Feb 27 | ⏳ Feb 27 | ⏳ Feb 27 |
-| 269 | He Built His Own Country. Italy Blew It Up. 🌹 | ⏳ Feb 27 | ⏳ Feb 27 | ⏳ Feb 27 | ⏳ Feb 27 |
-| 255 | The Real Blue People of Kentucky 💙 | ⏳ Feb 28 | ⏳ Feb 28 | ⏳ Feb 28 | ⏳ Feb 28 |
-| 268 | A Whole Country Switched Sides of the Road Overnight 🚗 | ⏳ Feb 28 | ⏳ Feb 28 | ⏳ Feb 28 | ⏳ Feb 28 |
-| 251 | Iceland Beat Britain in a War Over Fish 🐟 | ⏳ Mar 1 | ⏳ Mar 1 | ⏳ Mar 1 | ⏳ Mar 1 |
-| 240 | This Mighty Warship Sank Before Leaving Home ⛵ | ⏳ Mar 1 | ⏳ Mar 1 | ⏳ Mar 1 | ⏳ Mar 1 |
-| 244 | The Navy Cat Who Won a Medal 🐈 | ⏳ Mar 2 | ⏳ Mar 2 | ⏳ Mar 2 | ⏳ Mar 2 |
-| 229 | America's Secret Army Was Made of Balloons 🎈 | ⏳ Mar 2 | ⏳ Mar 2 | ⏳ Mar 2 | ⏳ Mar 2 |
-| 266 | Chicago Lifted Its Buildings With People Inside 🏙️ | ⏳ Mar 3 | ⏳ Mar 3 | ⏳ Mar 3 | ⏳ Mar 3 |
-| 261 | America Built a Bat Bomb 🦇 | ⏳ Mar 3 | ⏳ Mar 3 | ⏳ Mar 3 | ⏳ Mar 3 |
+| 218 | People Used to Mail Their Kids 📬 | ⏳ Feb 1 | ⏳ Feb 2 | ⏳ Feb 1 | ⏳ Feb 1 |
+| 216 | They Thought She Was a Vampire 🧛 | ⏳ Feb 1 | ⏳ Feb 2 | ⏳ Feb 1 | ⏳ Feb 1 |
+| 209 | Oregon Blew Up a Dead Whale 🐋 | ⏳ Feb 2 | ⏳ Feb 3 | ⏳ Feb 2 | ⏳ Feb 2 |
+| 220 | He Robbed a Town With a Costume 🎖️ | ⏳ Feb 2 | ⏳ Feb 3 | ⏳ Feb 2 | ⏳ Feb 2 |
+| 215 | 3 Men Vanished From This Lighthouse 🌊 | ⏳ Feb 3 | ⏳ Feb 4 | ⏳ Feb 3 | ⏳ Feb 3 |
+| 211 | A Baboon Worked for the Railway 🚂 | ⏳ Feb 3 | ⏳ Feb 4 | ⏳ Feb 3 | ⏳ Feb 3 |
+| 219 | A Toilet Sank This Submarine 🚽 | ⏳ Feb 4 | ⏳ Feb 5 | ⏳ Feb 4 | ⏳ Feb 4 |
+| 214 | The King Who Thought He Was Made of Glass 👑 | ⏳ Feb 4 | ⏳ Feb 5 | ⏳ Feb 4 | ⏳ Feb 4 |
+| 210 | The CIA Tried to Make a Cat a Spy 🐈 | ⏳ Feb 5 | ⏳ Feb 6 | ⏳ Feb 5 | ⏳ Feb 5 |
+| 213 | The Roman Empire Was Sold at an Auction 🔨 | ⏳ Feb 5 | ⏳ Feb 6 | ⏳ Feb 5 | ⏳ Feb 5 |
+| 217 | The Village That Couldn't Stay Awake 😴 | ⏳ Feb 6 | ⏳ Feb 7 | ⏳ Feb 6 | ⏳ Feb 6 |
+| 212 | They Paid People to Kill Rats. It Backfired. 🐀 | ⏳ Feb 6 | ⏳ Feb 7 | ⏳ Feb 6 | ⏳ Feb 6 |
+| 221 | He Flew to 16,000 Feet in a Lawn Chair 🎈 | ⏳ Feb 7 | ⏳ Feb 8 | ⏳ Feb 7 | ⏳ Feb 7 |
+| 224 | Someone Hijacked Live TV and Was Never Caught 📺 | ⏳ Feb 7 | ⏳ Feb 8 | ⏳ Feb 7 | ⏳ Feb 7 |
+| 232 | A Paperboy Dropped a Nickel and Found a Spy 🪙 | ⏳ Feb 8 | ⏳ Feb 9 | ⏳ Feb 8 | ⏳ Feb 8 |
+| 256 | Why Did 9 Hikers Cut Their Way Out? 🏔️ | ⏳ Feb 8 | ⏳ Feb 9 | ⏳ Feb 8 | ⏳ Feb 8 |
+| 223 | He Held a Funeral for 30,000 Pizzas 🍕 | ⏳ Feb 9 | ⏳ Feb 10 | ⏳ Feb 9 | ⏳ Feb 9 |
+| 226 | A Fake Doctor Did Real Surgery on a Warship 🩺 | ⏳ Feb 9 | ⏳ Feb 10 | ⏳ Feb 9 | ⏳ Feb 9 |
+| 246 | Australia Gave NASA a Ticket for Littering 🎫 | ⏳ Feb 10 | ⏳ Feb 11 | ⏳ Feb 10 | ⏳ Feb 10 |
+| 249 | They Stole a Famous Composer's Head 🎼 | ⏳ Feb 10 | ⏳ Feb 11 | ⏳ Feb 10 | ⏳ Feb 10 |
+| 222 | Lightning Hit Him 7 Times ⚡ | ⏳ Feb 11 | ⏳ Feb 12 | ⏳ Feb 11 | ⏳ Feb 11 |
+| 238 | A Butcher Said He Was Her Long Lost Son ⚖️ | ⏳ Feb 11 | ⏳ Feb 12 | ⏳ Feb 11 | ⏳ Feb 11 |
+| 250 | They Fought a War Over a Guy's Ear 👂 | ⏳ Feb 12 | ⏳ Feb 13 | ⏳ Feb 12 | ⏳ Feb 12 |
+| 231 | The Fake Officer Who Fooled Hitler 🕵️ | ⏳ Feb 12 | ⏳ Feb 13 | ⏳ Feb 12 | ⏳ Feb 12 |
+| 225 | She Went Over Niagara Falls in a Barrel. At 63. 🛢️ | ⏳ Feb 13 | ⏳ Feb 14 | ⏳ Feb 13 | ⏳ Feb 13 |
+| 257 | The Lake That Killed 1,700 People in One Night 🌫️ | ⏳ Feb 13 | ⏳ Feb 14 | ⏳ Feb 13 | ⏳ Feb 13 |
+| 248 | He Sold Tickets to See a Fake Mermaid 🧜 | ⏳ Feb 14 | ⏳ Feb 15 | ⏳ Feb 14 | ⏳ Feb 14 |
+| 263 | This Lost Dog Walked 2,500 Miles Home 🐕 | ⏳ Feb 14 | ⏳ Feb 15 | ⏳ Feb 14 | ⏳ Feb 14 |
+| 228 | America Once Had an Emperor 👑 | ⏳ Feb 15 | ⏳ Feb 16 | ⏳ Feb 15 | ⏳ Feb 15 |
+| 241 | Hikers Found a Body. It Was 5,000 Years Old. 🧊 | ⏳ Feb 15 | ⏳ Feb 16 | ⏳ Feb 15 | ⏳ Feb 15 |
+| 259 | Pepsi Once Got Paid in Submarines 🥤 | ⏳ Feb 16 | ⏳ Feb 17 | ⏳ Feb 16 | ⏳ Feb 16 |
+| 233 | Two Girls Tricked the Creator of Sherlock Holmes 🧚 | ⏳ Feb 16 | ⏳ Feb 17 | ⏳ Feb 16 | ⏳ Feb 16 |
+| 254 | The Cook Who Made Everyone Sick 🍳 | ⏳ Feb 17 | ⏳ Feb 18 | ⏳ Feb 17 | ⏳ Feb 17 |
+| 262 | Thieves Stole $18 Million of Maple Syrup 🍁 | ⏳ Feb 17 | ⏳ Feb 18 | ⏳ Feb 17 | ⏳ Feb 17 |
+| 230 | A Chess Robot Beat Napoleon. In the 1800s. ♟️ | ⏳ Feb 18 | ⏳ Feb 19 | ⏳ Feb 18 | ⏳ Feb 18 |
+| 234 | He Survived 133 Days Alone on a Raft 🌊 | ⏳ Feb 18 | ⏳ Feb 19 | ⏳ Feb 18 | ⏳ Feb 18 |
+| 264 | He Was So Bad at Business That He Got Rich 💰 | ⏳ Feb 19 | ⏳ Feb 20 | ⏳ Feb 19 | ⏳ Feb 19 |
+| 253 | He Drank 1,400 Bottles of Radioactive Water ☢️ | ⏳ Feb 19 | ⏳ Feb 20 | ⏳ Feb 19 | ⏳ Feb 19 |
+| 236 | He Cooked an Omelet on a Tightrope Over Niagara 🍳 | ⏳ Feb 20 | ⏳ Feb 21 | ⏳ Feb 20 | ⏳ Feb 20 |
+| 239 | The Fake Skull That Fooled Science for 41 Years 💀 | ⏳ Feb 20 | ⏳ Feb 21 | ⏳ Feb 20 | ⏳ Feb 20 |
+| 267 | Canada and Denmark Fought a War With Whisky 🥃 | ⏳ Feb 21 | ⏳ Feb 22 | ⏳ Feb 21 | ⏳ Feb 21 |
+| 258 | They Sold Bodies to a Medical School 💀 | ⏳ Feb 21 | ⏳ Feb 22 | ⏳ Feb 21 | ⏳ Feb 21 |
+| 245 | The Only Cat to Ever Go to Space 🐈‍⬛ | ⏳ Feb 22 | ⏳ Feb 23 | ⏳ Feb 22 | ⏳ Feb 22 |
+| 227 | He Left His Fortune to Whoever Had the Most Babies 👶 | ⏳ Feb 22 | ⏳ Feb 23 | ⏳ Feb 22 | ⏳ Feb 22 |
+| 260 | They Drilled One Hole and the Lake Disappeared 🌀 | ⏳ Feb 23 | ⏳ Feb 24 | ⏳ Feb 23 | ⏳ Feb 23 |
+| 243 | The Worst Reviewed Business in History ⭐ | ⏳ Feb 23 | ⏳ Feb 24 | ⏳ Feb 23 | ⏳ Feb 23 |
+| 235 | She Raced Around the World in 72 Days 🌍 | ⏳ Feb 24 | ⏳ Feb 25 | ⏳ Feb 24 | ⏳ Feb 24 |
+| 247 | An Iron Bar Went Through His Head. He Walked Away. 🧠 | ⏳ Feb 24 | ⏳ Feb 25 | ⏳ Feb 24 | ⏳ Feb 24 |
+| 265 | They Trained Pigeons to Steer Bombs 🐦 | ⏳ Feb 25 | ⏳ Feb 26 | ⏳ Feb 25 | ⏳ Feb 25 |
+| 270 | He Took Over a Sea Fort and Called It a Country 🏴 | ⏳ Feb 25 | ⏳ Feb 26 | ⏳ Feb 25 | ⏳ Feb 25 |
+| 252 | He Mailed a Dead Moose to France to Win an Argument 🫎 | ⏳ Feb 26 | ⏳ Feb 27 | ⏳ Feb 26 | ⏳ Feb 26 |
+| 242 | The Truth About King Tut's Curse 🪦 | ⏳ Feb 26 | ⏳ Feb 27 | ⏳ Feb 26 | ⏳ Feb 26 |
+| 237 | A Fake Princess Fooled a Whole Town 👑 | ⏳ Feb 27 | ⏳ Feb 28 | ⏳ Feb 27 | ⏳ Feb 27 |
+| 269 | He Built His Own Country. Italy Blew It Up. 🌹 | ⏳ Feb 27 | ⏳ Feb 28 | ⏳ Feb 27 | ⏳ Feb 27 |
+| 255 | The Real Blue People of Kentucky 💙 | ⏳ Feb 28 | ⏳ Mar 1 | ⏳ Feb 28 | ⏳ Feb 28 |
+| 268 | A Whole Country Switched Sides of the Road Overnight 🚗 | ⏳ Feb 28 | ⏳ Mar 1 | ⏳ Feb 28 | ⏳ Feb 28 |
+| 251 | Iceland Beat Britain in a War Over Fish 🐟 | ⏳ Mar 1 | ⏳ Mar 2 | ⏳ Mar 1 | ⏳ Mar 1 |
+| 240 | This Mighty Warship Sank Before Leaving Home ⛵ | ⏳ Mar 1 | ⏳ Mar 2 | ⏳ Mar 1 | ⏳ Mar 1 |
+| 244 | The Navy Cat Who Won a Medal 🐈 | ⏳ Mar 2 | ⏳ Mar 3 | ⏳ Mar 2 | ⏳ Mar 2 |
+| 229 | America's Secret Army Was Made of Balloons 🎈 | ⏳ Mar 2 | ⏳ Mar 3 | ⏳ Mar 2 | ⏳ Mar 2 |
+| 266 | Chicago Lifted Its Buildings With People Inside 🏙️ | ⏳ Mar 3 | ⏳ Mar 4 | ⏳ Mar 3 | ⏳ Mar 3 |
+| 261 | America Built a Bat Bomb 🦇 | ⏳ Mar 3 | ⏳ Mar 4 | ⏳ Mar 3 | ⏳ Mar 3 |
 
 Exact times and rules: [posting/TRACKER.md](posting/TRACKER.md). This page is made by `tools/hf/tracker.py` from `posting/tracker.json`, so change that file and not this one.

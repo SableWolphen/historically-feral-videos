@@ -11,17 +11,17 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 
 | App | Live | Scheduled | Planned | Skip | Missing, no day yet |
 |---|---|---|---|---|---|
-| Tiktok | 13 | 50 | 84 | 0 | 0 |
-| Youtube | 9 | 76 | 62 | 0 | 0 |
-| Instagram | 1 | 26 | 112 | 8 | 0 |
-| Facebook | 0 | 26 | 113 | 8 | 0 |
+| Tiktok | 14 | 49 | 84 | 0 | 0 |
+| Youtube | 11 | 74 | 62 | 0 | 0 |
+| Instagram | 1 | 26 | 120 | 0 | 0 |
+| Facebook | 0 | 26 | 121 | 0 | 0 |
 
 | # | Video | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|---|
 | 06 | great stink | set Jan 12 11AM | set Jan 5 | plan Jan 22 9PM | plan Jan 22 9PM |
 | 07 | onoda kept fighting | set Jan 7 11AM | set Jan 6 | plan Jan 9 12PM | plan Jan 9 12PM |
 | 08 | prague window | set Dec 28 11AM | set Jan 4 | plan Jan 16 8PM | plan Jan 16 8PM |
-| 09 | sergeant stubby | live Dec 26 | set Dec 28 | plan Jan 10 12PM | plan Jan 10 12PM |
+| 09 | sergeant stubby | live Dec 26 | set Jan 31 | plan Jan 10 12PM | plan Jan 10 12PM |
 | 10 | cher ami | set Jan 9 7PM | set Jan 3 | plan Jan 25 12PM | plan Jan 25 12PM |
 | 11 | endurance | set Jan 2 7PM | set Jan 12 | plan Jan 28 7PM | plan Jan 28 7PM |
 | 12 | moon hoax | set Jan 2 10AM | set Jan 2 | plan Jan 12 7PM | plan Jan 12 7PM |
@@ -70,10 +70,10 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 56 | molasses flood | plan Jan 24 10AM | set Jan 15 | plan Jan 19 3PM | plan Jan 19 3PM |
 | 57 | tycho brahe | set Jan 4 11AM | set Jan 24 | plan Jan 12 3PM | plan Jan 12 3PM |
 | 58 | eggnog riot | set Dec 27 10AM | set Dec 27 | plan Dec 28 3PM | plan Dec 28 3PM |
-| 59 | christmas ban | set Dec 26 7PM | set Dec 26 | plan Dec 27 3PM | plan Dec 27 3PM |
+| 59 | christmas ban | live Dec 26 | live Dec 26 | plan Dec 27 3PM | plan Dec 27 3PM |
 | 65 | times square ball | set Dec 31 7PM | set Dec 31 | plan Dec 31 12PM | plan Dec 31 12PM |
-| 166 | radium girls | set Dec 29 7PM | set Dec 29 | plan Jan 17 12PM | plan Jan 17 12PM |
-| 167 | poison candy | set Jan 20 11AM | set Dec 30 | set Jan 3 12PM | set Jan 3 12PM |
+| 166 | radium girls | set Dec 29 7PM | set Feb 1 | plan Jan 17 12PM | plan Jan 17 12PM |
+| 167 | poison candy | set Jan 20 11AM | set Feb 1 | set Jan 3 12PM | set Jan 3 12PM |
 | 186 | twelve grapes | set Dec 31 11AM | set Dec 31 | set Dec 31 8AM | set Dec 31 8AM |
 | 187 | slapped king | set Jan 1 11AM | set Jan 1 | set Jan 1 9PM | set Jan 1 9PM |
 | 188 | longest year | set Jan 1 7PM | set Jan 1 | plan Jan 26 3PM | plan Jan 26 3PM |
@@ -82,7 +82,7 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 191 | 38 minute war | set Jan 19 11AM | set Dec 29 | plan Jan 7 7PM | plan Jan 7 7PM |
 | 192 | 1904 marathon | set Jan 18 7PM | set Jan 19 | set Dec 28 7PM | set Dec 28 7PM |
 | 193 | kentucky meat shower | set Jan 18 11AM | set Jan 25 | set Jan 4 12PM | set Jan 4 12PM |
-| 194 | alcatraz heads | set Dec 27 7PM | set Dec 26 | set Jan 2 8PM | set Jan 2 8PM |
+| 194 | alcatraz heads | set Dec 27 7PM | live Dec 26 | set Jan 2 8PM | set Jan 2 8PM |
 | 195 | major general penguin | plan Jan 24 7PM | set Jan 25 | set Jan 7 8AM | set Jan 7 8AM |
 | 196 | rats in court | plan Jan 27 11AM | set Jan 27 | set Jan 11 7PM | set Jan 11 7PM |
 | 197 | straw hat riot | plan Jan 27 7PM | set Jan 28 | set Dec 26 8PM | set Dec 26 8PM |
@@ -95,84 +95,85 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 204 | both bombs | plan Jan 30 7PM | set Jan 30 | set Jan 2 12PM | set Jan 2 12PM |
 | 205 | pompeii got out | plan Jan 30 10AM | set Jan 30 | set Dec 29 3PM | set Dec 29 3PM |
 | 206 | dead pope trial | plan Jan 26 11AM | set Jan 27 | set Dec 29 7PM | set Dec 29 7PM |
-| 207 | beavers dropped from a plane | live Dec 23 (older version) | live Dec 23 (older version) | skip (owner said no) | skip (owner said no) |
-| 208 | pig on trial | live Dec 23 (older version) | live Dec 23 (older version) | skip (owner said no) | skip (owner said no) |
-| old | Christmas truce | live Dec 24 | live Dec 24 | skip (leave alone) | skip (leave alone) |
-| old | kid calls the military (Santa line) | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
-| old | Japan and KFC | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
-| old | astronauts and Santa | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
-| old | first Christmas card | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
-| old | Washington on Christmas | live Dec 25 | live Dec 25 | skip (leave alone) | skip (leave alone) |
-| 218 | mailed kids | plan Feb 1 11AM | plan Feb 1 | plan Feb 1 | plan Feb 1 |
-| 216 | vampire girl | plan Feb 1 7PM | plan Feb 1 | plan Feb 1 | plan Feb 1 |
-| 209 | exploding whale | plan Feb 2 11AM | plan Feb 2 | plan Feb 2 | plan Feb 2 |
-| 220 | fake captain | plan Feb 2 7PM | plan Feb 2 | plan Feb 2 | plan Feb 2 |
-| 215 | lighthouse men | plan Feb 3 11AM | plan Feb 3 | plan Feb 3 | plan Feb 3 |
-| 211 | baboon railway | plan Feb 3 7PM | plan Feb 3 | plan Feb 3 | plan Feb 3 |
-| 219 | toilet submarine | plan Feb 4 11AM | plan Feb 4 | plan Feb 4 | plan Feb 4 |
-| 214 | glass king | plan Feb 4 7PM | plan Feb 4 | plan Feb 4 | plan Feb 4 |
-| 210 | spy cat | plan Feb 5 11AM | plan Feb 5 | plan Feb 5 | plan Feb 5 |
-| 213 | roman auction | plan Feb 5 7PM | plan Feb 5 | plan Feb 5 | plan Feb 5 |
-| 217 | sleeping village | plan Feb 6 10AM | plan Feb 6 | plan Feb 6 | plan Feb 6 |
-| 212 | rat tails | plan Feb 6 7PM | plan Feb 6 | plan Feb 6 | plan Feb 6 |
-| 221 | lawn chair | plan Feb 7 10AM | plan Feb 7 | plan Feb 7 | plan Feb 7 |
-| 224 | tv hijack | plan Feb 7 7PM | plan Feb 7 | plan Feb 7 | plan Feb 7 |
-| 232 | spy nickel | plan Feb 8 11AM | plan Feb 8 | plan Feb 8 | plan Feb 8 |
-| 256 | dyatlov pass | plan Feb 8 7PM | plan Feb 8 | plan Feb 8 | plan Feb 8 |
-| 223 | pizza funeral | plan Feb 9 11AM | plan Feb 9 | plan Feb 9 | plan Feb 9 |
-| 226 | fake doctor | plan Feb 9 7PM | plan Feb 9 | plan Feb 9 | plan Feb 9 |
-| 246 | space littering | plan Feb 10 11AM | plan Feb 10 | plan Feb 10 | plan Feb 10 |
-| 249 | haydns head | plan Feb 10 7PM | plan Feb 10 | plan Feb 10 | plan Feb 10 |
-| 222 | lightning man | plan Feb 11 11AM | plan Feb 11 | plan Feb 11 | plan Feb 11 |
-| 238 | lost son | plan Feb 11 7PM | plan Feb 11 | plan Feb 11 | plan Feb 11 |
-| 250 | war of the ear | plan Feb 12 11AM | plan Feb 12 | plan Feb 12 | plan Feb 12 |
-| 231 | man who never was | plan Feb 12 7PM | plan Feb 12 | plan Feb 12 | plan Feb 12 |
-| 225 | niagara barrel | plan Feb 13 10AM | plan Feb 13 | plan Feb 13 | plan Feb 13 |
-| 257 | killer lake | plan Feb 13 7PM | plan Feb 13 | plan Feb 13 | plan Feb 13 |
-| 248 | fake mermaid | plan Feb 14 10AM | plan Feb 14 | plan Feb 14 | plan Feb 14 |
-| 263 | bobbie wonder dog | plan Feb 14 7PM | plan Feb 14 | plan Feb 14 | plan Feb 14 |
-| 228 | emperor norton | plan Feb 15 11AM | plan Feb 15 | plan Feb 15 | plan Feb 15 |
-| 241 | iceman | plan Feb 15 7PM | plan Feb 15 | plan Feb 15 | plan Feb 15 |
-| 259 | pepsi navy | plan Feb 16 11AM | plan Feb 16 | plan Feb 16 | plan Feb 16 |
-| 233 | fake fairies | plan Feb 16 7PM | plan Feb 16 | plan Feb 16 | plan Feb 16 |
-| 254 | typhoid mary | plan Feb 17 11AM | plan Feb 17 | plan Feb 17 | plan Feb 17 |
-| 262 | syrup heist | plan Feb 17 7PM | plan Feb 17 | plan Feb 17 | plan Feb 17 |
-| 230 | chess machine | plan Feb 18 11AM | plan Feb 18 | plan Feb 18 | plan Feb 18 |
-| 234 | poon lim | plan Feb 18 7PM | plan Feb 18 | plan Feb 18 | plan Feb 18 |
-| 264 | worst businessman | plan Feb 19 11AM | plan Feb 19 | plan Feb 19 | plan Feb 19 |
-| 253 | radium drink | plan Feb 19 7PM | plan Feb 19 | plan Feb 19 | plan Feb 19 |
-| 236 | omelet tightrope | plan Feb 20 10AM | plan Feb 20 | plan Feb 20 | plan Feb 20 |
-| 239 | missing link | plan Feb 20 7PM | plan Feb 20 | plan Feb 20 | plan Feb 20 |
-| 267 | whisky war | plan Feb 21 10AM | plan Feb 21 | plan Feb 21 | plan Feb 21 |
-| 258 | body sellers | plan Feb 21 7PM | plan Feb 21 | plan Feb 21 | plan Feb 21 |
-| 245 | space cat | plan Feb 22 11AM | plan Feb 22 | plan Feb 22 | plan Feb 22 |
-| 227 | baby race | plan Feb 22 7PM | plan Feb 22 | plan Feb 22 | plan Feb 22 |
-| 260 | vanishing lake | plan Feb 23 11AM | plan Feb 23 | plan Feb 23 | plan Feb 23 |
-| 243 | worst reviews | plan Feb 23 7PM | plan Feb 23 | plan Feb 23 | plan Feb 23 |
-| 235 | nellie bly | plan Feb 24 11AM | plan Feb 24 | plan Feb 24 | plan Feb 24 |
-| 247 | iron bar | plan Feb 24 7PM | plan Feb 24 | plan Feb 24 | plan Feb 24 |
-| 265 | pigeon missile | plan Feb 25 11AM | plan Feb 25 | plan Feb 25 | plan Feb 25 |
-| 270 | sealand | plan Feb 25 7PM | plan Feb 25 | plan Feb 25 | plan Feb 25 |
-| 252 | angry moose | plan Feb 26 11AM | plan Feb 26 | plan Feb 26 | plan Feb 26 |
-| 242 | mummys curse | plan Feb 26 7PM | plan Feb 26 | plan Feb 26 | plan Feb 26 |
-| 237 | fake princess | plan Feb 27 10AM | plan Feb 27 | plan Feb 27 | plan Feb 27 |
-| 269 | rose island | plan Feb 27 7PM | plan Feb 27 | plan Feb 27 | plan Feb 27 |
-| 255 | blue people | plan Feb 28 10AM | plan Feb 28 | plan Feb 28 | plan Feb 28 |
-| 268 | wrong side | plan Feb 28 7PM | plan Feb 28 | plan Feb 28 | plan Feb 28 |
-| 251 | cod wars | plan Mar 1 11AM | plan Mar 1 | plan Mar 1 | plan Mar 1 |
-| 240 | vasa | plan Mar 1 7PM | plan Mar 1 | plan Mar 1 | plan Mar 1 |
-| 244 | seacat simon | plan Mar 2 11AM | plan Mar 2 | plan Mar 2 | plan Mar 2 |
-| 229 | ghost army | plan Mar 2 7PM | plan Mar 2 | plan Mar 2 | plan Mar 2 |
-| 266 | raising chicago | plan Mar 3 11AM | plan Mar 3 | plan Mar 3 | plan Mar 3 |
-| 261 | bat bomb | plan Mar 3 7PM | plan Mar 3 | plan Mar 3 | plan Mar 3 |
+| 207 | beavers dropped from a plane | live Dec 23 (older version) | live Dec 23 (older version) | plan Jan 6 9AM | plan Jan 6 9AM |
+| 208 | pig on trial | live Dec 23 (older version) | live Dec 23 (older version) | plan Jan 10 4PM | plan Jan 10 4PM |
+| 271 | Christmas truce | live Dec 24 | live Dec 24 | plan Dec 30 8AM | plan Dec 30 8AM |
+| 273 | kid calls the military (Santa line) | live Dec 25 | live Dec 25 | plan Jan 4 9AM | plan Jan 4 9AM |
+| 276 | Japan and KFC | live Dec 25 | live Dec 25 | plan Dec 29 10AM | plan Dec 29 10AM |
+| 272 | astronauts and Santa | live Dec 25 | live Dec 25 | plan Jan 1 5PM | plan Jan 1 5PM |
+| 274 | first Christmas card | live Dec 25 | live Dec 25 | plan Jan 2 4PM | plan Jan 2 4PM |
+| 275 | Washington on Christmas | live Dec 25 | live Dec 25 | plan Jan 3 4PM | plan Jan 3 4PM |
+| 218 | mailed kids | plan Feb 1 11AM | plan Feb 2 | plan Feb 1 | plan Feb 1 |
+| 216 | vampire girl | plan Feb 1 7PM | plan Feb 2 | plan Feb 1 | plan Feb 1 |
+| 209 | exploding whale | plan Feb 2 11AM | plan Feb 3 | plan Feb 2 | plan Feb 2 |
+| 220 | fake captain | plan Feb 2 7PM | plan Feb 3 | plan Feb 2 | plan Feb 2 |
+| 215 | lighthouse men | plan Feb 3 11AM | plan Feb 4 | plan Feb 3 | plan Feb 3 |
+| 211 | baboon railway | plan Feb 3 7PM | plan Feb 4 | plan Feb 3 | plan Feb 3 |
+| 219 | toilet submarine | plan Feb 4 11AM | plan Feb 5 | plan Feb 4 | plan Feb 4 |
+| 214 | glass king | plan Feb 4 7PM | plan Feb 5 | plan Feb 4 | plan Feb 4 |
+| 210 | spy cat | plan Feb 5 11AM | plan Feb 6 | plan Feb 5 | plan Feb 5 |
+| 213 | roman auction | plan Feb 5 7PM | plan Feb 6 | plan Feb 5 | plan Feb 5 |
+| 217 | sleeping village | plan Feb 6 10AM | plan Feb 7 | plan Feb 6 | plan Feb 6 |
+| 212 | rat tails | plan Feb 6 7PM | plan Feb 7 | plan Feb 6 | plan Feb 6 |
+| 221 | lawn chair | plan Feb 7 10AM | plan Feb 8 | plan Feb 7 | plan Feb 7 |
+| 224 | tv hijack | plan Feb 7 7PM | plan Feb 8 | plan Feb 7 | plan Feb 7 |
+| 232 | spy nickel | plan Feb 8 11AM | plan Feb 9 | plan Feb 8 | plan Feb 8 |
+| 256 | dyatlov pass | plan Feb 8 7PM | plan Feb 9 | plan Feb 8 | plan Feb 8 |
+| 223 | pizza funeral | plan Feb 9 11AM | plan Feb 10 | plan Feb 9 | plan Feb 9 |
+| 226 | fake doctor | plan Feb 9 7PM | plan Feb 10 | plan Feb 9 | plan Feb 9 |
+| 246 | space littering | plan Feb 10 11AM | plan Feb 11 | plan Feb 10 | plan Feb 10 |
+| 249 | haydns head | plan Feb 10 7PM | plan Feb 11 | plan Feb 10 | plan Feb 10 |
+| 222 | lightning man | plan Feb 11 11AM | plan Feb 12 | plan Feb 11 | plan Feb 11 |
+| 238 | lost son | plan Feb 11 7PM | plan Feb 12 | plan Feb 11 | plan Feb 11 |
+| 250 | war of the ear | plan Feb 12 11AM | plan Feb 13 | plan Feb 12 | plan Feb 12 |
+| 231 | man who never was | plan Feb 12 7PM | plan Feb 13 | plan Feb 12 | plan Feb 12 |
+| 225 | niagara barrel | plan Feb 13 10AM | plan Feb 14 | plan Feb 13 | plan Feb 13 |
+| 257 | killer lake | plan Feb 13 7PM | plan Feb 14 | plan Feb 13 | plan Feb 13 |
+| 248 | fake mermaid | plan Feb 14 10AM | plan Feb 15 | plan Feb 14 | plan Feb 14 |
+| 263 | bobbie wonder dog | plan Feb 14 7PM | plan Feb 15 | plan Feb 14 | plan Feb 14 |
+| 228 | emperor norton | plan Feb 15 11AM | plan Feb 16 | plan Feb 15 | plan Feb 15 |
+| 241 | iceman | plan Feb 15 7PM | plan Feb 16 | plan Feb 15 | plan Feb 15 |
+| 259 | pepsi navy | plan Feb 16 11AM | plan Feb 17 | plan Feb 16 | plan Feb 16 |
+| 233 | fake fairies | plan Feb 16 7PM | plan Feb 17 | plan Feb 16 | plan Feb 16 |
+| 254 | typhoid mary | plan Feb 17 11AM | plan Feb 18 | plan Feb 17 | plan Feb 17 |
+| 262 | syrup heist | plan Feb 17 7PM | plan Feb 18 | plan Feb 17 | plan Feb 17 |
+| 230 | chess machine | plan Feb 18 11AM | plan Feb 19 | plan Feb 18 | plan Feb 18 |
+| 234 | poon lim | plan Feb 18 7PM | plan Feb 19 | plan Feb 18 | plan Feb 18 |
+| 264 | worst businessman | plan Feb 19 11AM | plan Feb 20 | plan Feb 19 | plan Feb 19 |
+| 253 | radium drink | plan Feb 19 7PM | plan Feb 20 | plan Feb 19 | plan Feb 19 |
+| 236 | omelet tightrope | plan Feb 20 10AM | plan Feb 21 | plan Feb 20 | plan Feb 20 |
+| 239 | missing link | plan Feb 20 7PM | plan Feb 21 | plan Feb 20 | plan Feb 20 |
+| 267 | whisky war | plan Feb 21 10AM | plan Feb 22 | plan Feb 21 | plan Feb 21 |
+| 258 | body sellers | plan Feb 21 7PM | plan Feb 22 | plan Feb 21 | plan Feb 21 |
+| 245 | space cat | plan Feb 22 11AM | plan Feb 23 | plan Feb 22 | plan Feb 22 |
+| 227 | baby race | plan Feb 22 7PM | plan Feb 23 | plan Feb 22 | plan Feb 22 |
+| 260 | vanishing lake | plan Feb 23 11AM | plan Feb 24 | plan Feb 23 | plan Feb 23 |
+| 243 | worst reviews | plan Feb 23 7PM | plan Feb 24 | plan Feb 23 | plan Feb 23 |
+| 235 | nellie bly | plan Feb 24 11AM | plan Feb 25 | plan Feb 24 | plan Feb 24 |
+| 247 | iron bar | plan Feb 24 7PM | plan Feb 25 | plan Feb 24 | plan Feb 24 |
+| 265 | pigeon missile | plan Feb 25 11AM | plan Feb 26 | plan Feb 25 | plan Feb 25 |
+| 270 | sealand | plan Feb 25 7PM | plan Feb 26 | plan Feb 25 | plan Feb 25 |
+| 252 | angry moose | plan Feb 26 11AM | plan Feb 27 | plan Feb 26 | plan Feb 26 |
+| 242 | mummys curse | plan Feb 26 7PM | plan Feb 27 | plan Feb 26 | plan Feb 26 |
+| 237 | fake princess | plan Feb 27 10AM | plan Feb 28 | plan Feb 27 | plan Feb 27 |
+| 269 | rose island | plan Feb 27 7PM | plan Feb 28 | plan Feb 27 | plan Feb 27 |
+| 255 | blue people | plan Feb 28 10AM | plan Mar 1 | plan Feb 28 | plan Feb 28 |
+| 268 | wrong side | plan Feb 28 7PM | plan Mar 1 | plan Feb 28 | plan Feb 28 |
+| 251 | cod wars | plan Mar 1 11AM | plan Mar 2 | plan Mar 1 | plan Mar 1 |
+| 240 | vasa | plan Mar 1 7PM | plan Mar 2 | plan Mar 1 | plan Mar 1 |
+| 244 | seacat simon | plan Mar 2 11AM | plan Mar 3 | plan Mar 2 | plan Mar 2 |
+| 229 | ghost army | plan Mar 2 7PM | plan Mar 3 | plan Mar 2 | plan Mar 2 |
+| 266 | raising chicago | plan Mar 3 11AM | plan Mar 4 | plan Mar 3 | plan Mar 3 |
+| 261 | bat bomb | plan Mar 3 7PM | plan Mar 4 | plan Mar 3 | plan Mar 3 |
 
 ## Notes
 
-- Owner's rule (Dec 26): leave the old videos alone. Never delete, edit, hide, repost or move the older versions that are already live, on any app. The 6 older Christmas videos stay on TikTok and YouTube only.
-- Beavers (207) and pigs in court (208): the owner said on Dec 26 not to post the new versions anywhere. The old ones stay live on TikTok and YouTube.
 - Headless chicken (200): the older version is live on TikTok, so the new one is not posted there.
 - 1904 marathon (192) and meat shower (193): older versions are live on YouTube with over 1,000 views each. The owner asked for new versions of both, so those are scheduled there too (Jan 19 and Jan 25).
 - YouTube also has older copies set to private. Leave them private. 7 old Instagram copies are in Drafts. Do not post them.
 - About 50 painted videos are left in comic/painted/. None of them are planned. They need the song and intro first, and next-batch.md says which stories are already done.
 - Instagram and Facebook: post each planned video to both at once (both boxes ticked). Each one needs a caption and a poll. They only take dates about 4 weeks ahead. Do about 15 at a time, because Facebook pauses uploads after that.
 - Owner's rule (Dec 26): all four apps get the same videos. The days can differ, because each app has its own best times.
+- Never delete, edit, hide or repost anything that is already live, on any app.
+- Dec 26, later: the owner said to add the 8 that were not going to Instagram and Facebook. The 6 Christmas stories use new comic versions (271 to 276) and beavers and pigs use 207 and 208. Those 8 files are for Instagram and Facebook only. TikTok and YouTube already have older versions, so never post them there.
+- YouTube times: 11 AM and 8 PM Central, Fridays 11 AM and 6 PM, Saturdays 11 AM and 5 PM. Never more than 2 a day and never less than 5 hours apart.
