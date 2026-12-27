@@ -194,6 +194,7 @@ H(smug): It's a part of why. They were already looking. But this gave them a big
 [pic sky:day:street:modern | lady happy ; kid happy | walls .5 1300 .3 ; tree .82 1230 .7 | Istanbul today]
 H: And the walls are still there. Most of them. There's a highway that goes right through. And people grow vegetables in the old ditch. They've been doing it for hundreds of years. You can go and buy a head of lettuce, from the ditch that stopped the Huns.
 M(happy): That's the best ending that a wall could have.
+H: And the big chain's still there, too. The one from the harbor. There are pieces of it in the museum. The links are as long as your arm.
 [two]
 M: So who's the bad guy, in this one?
 H: I go back and forth. If you're Greek, it's one of the saddest days there is. Some people still think that Tuesdays are unlucky. And if you're Turkish, it's one of the proudest. And they've got a big party. And it's the exact same day.

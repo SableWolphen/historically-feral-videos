@@ -144,7 +144,7 @@ class View:
         if s.k == 'list':
             s.bgpaint(c, u); x = 690 if s.side else 1230; e = pop(tv, .3); c.save(); c.translate(x, 520); c.rotate(-.012); c.scale(e, e); c.rectangle(-540, -430, 1100, 900); c.set_source_rgba(0, 0, 0, .4); c.fill(); c.rectangle(-560, -450, 1100, 900); c.set_source_rgb(.96, .92, .82); c.fill(); plain(c, s.q[0].upper(), -10, -320, 84, '#8a1f1f', 'Anton', 'c', maxw=960); c.rectangle(-470, -285, 920, 6); c.fill(); it = s.q[1:]; gap = min(150, 640 / max(1, len(it)))
             for i, z in enumerate(it):
-                if tv > .5 + i * min(2.2, s.dur * .7 / len(it)): plain(c, z, -470, -170 + i * gap, min(58, 58 * 30 / max(30, len(z))), '#2a1a18', 'Special Elite')
+                if tv > .5 + i * min(2.2, s.dur * .7 / len(it)): zz = 56 if len(z) <= 31 else 46; ls = wrap(c, z, zz, 'Special Elite', 960); [plain(c, l_, -470, -170 + i * gap + (k_ - (len(ls) - 1) * .5) * zz * 1.05, zz, '#2a1a18', 'Special Elite', maxw=970) for k_, l_ in enumerate(ls)]
             c.restore(); host(c, w, hx_, t, ex, po, a, f, .95, tin); return
         if s.k == 'quote':
             s.bgpaint(c, u); c.set_source_rgba(0, 0, 0, .35); c.paint(); x0 = 130 if s.side else 640; z = 74 if len(s.q[0]) < 120 else 60; L = wrap(c, '“' + s.q[0] + '”', z, 'IM FELL English', 1130, True); y = 500 - len(L) * z * .62; e = min(1, tv / .5); c.push_group()

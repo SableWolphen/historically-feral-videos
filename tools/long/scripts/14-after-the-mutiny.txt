@@ -159,6 +159,8 @@ H(smug): They did not settle down.
 [pic sky:night:jungle | jenny angry fist ; mai angry ; young shock | hut .5 1230 .7 ; lantern .82 1330 .6 | November 1794]
 H: In November, the men found out that the women were planning to kill them in their sleep. And they all said sorry, and everyone made up. And then a few weeks later, the women took all of the guns, and they built themselves a fort. And they'd moved in there. And anytime a guy bothered one of them, they'd all come out together.
 M(cheer happy): YES! Go, Jenny!
+H(happy): There's a line in his journal, where he's just so tired. He says that every time a man was rude, they'd all pack up, and they'd take the kids, and they'd leave. And then he'd have to go and ask them to come back.
+M(smug): Good. He should have to ask.
 
 == Part six | The worst idea anybody ever had
 [pic sky:day:jungle | mccoy happy ; quintal laugh | still .5 1330 .9 | April 20, 1798]

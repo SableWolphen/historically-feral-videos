@@ -186,6 +186,8 @@ H(sad): Six banks went under. And people lost their houses. And it took eight ye
 M(sad): And the skin guy did that.
 H(sad): The skin guy did that. And here's the part that I can't get over. When he was on trial, there were still people waiting outside, to shake his hand. They thought that the government had ruined it. They thought that if everyone had just left him alone, he'd have paid them all.
 [two]
+M: How do you even get mad at him, if you're one of them? You'd have to admit that you fell for it.
+H: And I think that's a big part of it. It's a lot easier to say that somebody took it away from you, than it is to say that it was never there.
 M: Would he have?
 H: It can't ever work. That's just math. You need more new people every month than you had the last one. So pretty soon you need everybody in Boston. And then you need everybody in America. And then you run out of planet.
 
