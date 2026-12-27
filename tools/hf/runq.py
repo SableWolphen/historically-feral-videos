@@ -1,7 +1,7 @@
 """Work queue for the long videos. python3 runq.py sheets | videos     Sheets are made for every script; videos only for names listed in $OUT/ok.txt"""
 import os, sys, time, glob, subprocess
 OUT = '/tmp/claude-0/s/372052600955/scratchpad/show/'; SC = '/home/claude/hf/tools/long/scripts/'; what = sys.argv[1]; env = {**os.environ, 'HF_WIDE': '1'}; t0 = time.time(); bad = {}
-while time.time() - t0 < 5700:
+while time.time() - t0 < 5900:
     todo = None
     for f in sorted(glob.glob(SC + '*.txt')):
         n = os.path.basename(f)[:-4]; m = os.path.getmtime(f)
