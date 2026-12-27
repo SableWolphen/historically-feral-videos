@@ -11,5 +11,8 @@ Each video has four files with the same name: `.mp4` (the video), `.jpg` (the co
 | 3 | Henry Ford's Doomed City in the Amazon | 15:30 | Made, waiting for go |
 | 4 | The Shipwreck Where Surviving Was Worse | 15:25 | Made, waiting for go |
 | 5 | The Race to the South Pole Only One Team Survived | 15:19 | Made, waiting for go |
-| 6 | The Fake Doctor Who Got Rich Off Goats | 14:58 | Made, waiting for go |
+| 6 | The Fake Doctor Who Got Rich Off Goats | 15:10 | Made, waiting for go |
 | 7 | The Real Count of Monte Cristo | 15:06 | Made, waiting for go |
+| 8 | What Really Happened to the Donner Party | 15:04 | Made, waiting for go |
+| 9 | How a Handful of Salt Shook the British Empire | 14:58 | Made, waiting for go |
+| 10 | Why Kings Kept Trying to Ban Coffee | 15:27 | Made, waiting for go |
