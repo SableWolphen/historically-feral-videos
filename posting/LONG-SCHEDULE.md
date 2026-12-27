@@ -19,7 +19,7 @@ Before each one goes up: check trending searches (see `CHECK-TRENDS-FIRST.md`), 
 | Sun Feb 7, 2027 | 01 | He Stole a Warship to Free His Family | Black History Month | **scheduled on YouTube** https://youtu.be/x3SF8WhOzVI |
 | Sun Feb 14, 2027 | 07 | The Real Count of Monte Cristo | Black History Month (General Dumas) | plan |
 | Sun Feb 21, 2027 | 08 | The Shortcut That Doomed the Donner Party | the rescue was in February | plan |
-| Sun Feb 28, 2027 | 03 | Henry Ford's Doomed City in the Amazon Jungle |  | plan |
+| Sun Feb 28, 2027 | 03 | Henry Ford's Doomed City in the Amazon Jungle |  | **scheduled on YouTube** https://youtu.be/TEdyd9r7_SQ |
 | Sun Mar 7, 2027 | 17 | She Was Pharaoh. Then Someone Erased Her. | Women's History Month | plan |
 | Sun Mar 14, 2027 | 09 | How a Handful of Salt Shook the British Empire | the Salt March was in March and April | plan |
 | Sun Mar 21, 2027 | 05 | Two Teams Raced to the South Pole. Only One Came Home. | Scott died in late March | plan |

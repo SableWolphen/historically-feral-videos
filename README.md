@@ -38,7 +38,7 @@ One every Sunday at 10 AM Central, on YouTube only. If it says 📅 or ✅ it is
 | 01 | He Stole a Warship to Free His Family | 📅 Uploaded and scheduled for Feb 7 10AM | https://youtu.be/x3SF8WhOzVI |
 | 07 | The Real Count of Monte Cristo | 🛠️ Being made, planned for Feb 14 10AM |  |
 | 08 | The Shortcut That Doomed the Donner Party | 🛠️ Being made, planned for Feb 21 10AM |  |
-| 03 | Henry Ford's Doomed City in the Amazon Jungle | ⏳ Not uploaded yet, planned for Feb 28 10AM |  |
+| 03 | Henry Ford's Doomed City in the Amazon Jungle | 📅 Uploaded and scheduled for Feb 28 10AM | https://youtu.be/TEdyd9r7_SQ |
 | 17 | She Was Pharaoh. Then Someone Erased Her. | 🛠️ Being made, planned for Mar 7 10AM |  |
 | 09 | How a Handful of Salt Shook the British Empire | 🛠️ Being made, planned for Mar 14 10AM |  |
 | 05 | Two Teams Raced to the South Pole. Only One Came Home. | 🛠️ Being made, planned for Mar 21 10AM |  |

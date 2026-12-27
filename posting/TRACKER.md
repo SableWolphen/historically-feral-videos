@@ -191,7 +191,7 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 | 01 | He Stole a Warship to Free His Family | set Feb 7 10AM | yes | https://youtu.be/x3SF8WhOzVI |
 | 07 | The Real Count of Monte Cristo | plan Feb 14 10AM | not yet |  |
 | 08 | The Shortcut That Doomed the Donner Party | plan Feb 21 10AM | not yet |  |
-| 03 | Henry Ford's Doomed City in the Amazon Jungle | plan Feb 28 10AM | yes |  |
+| 03 | Henry Ford's Doomed City in the Amazon Jungle | set Feb 28 10AM | yes | https://youtu.be/TEdyd9r7_SQ |
 | 17 | She Was Pharaoh. Then Someone Erased Her. | plan Mar 7 10AM | not yet |  |
 | 09 | How a Handful of Salt Shook the British Empire | plan Mar 14 10AM | not yet |  |
 | 05 | Two Teams Raced to the South Pole. Only One Came Home. | plan Mar 21 10AM | not yet |  |
