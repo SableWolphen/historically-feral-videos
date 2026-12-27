@@ -7,3 +7,4 @@ Each video has four files with the same name: `.mp4` (the video), `.jpg` (the co
 | # | Video | Length | Status |
 |---|---|---|---|
 | 1 | He Stole a Warship to Free His Family | 17:13 | Made, waiting for go |
+| 2 | The Arctic Expedition That Vanished | 16:05 | Made, waiting for go |
