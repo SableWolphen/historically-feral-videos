@@ -27,8 +27,8 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 | 12 | moon hoax | set Jan 2 10AM | set Jan 2 | plan Jan 12 7PM | plan Jan 12 7PM |
 | 13 | war of the worlds | set Jan 14 11AM | set Jan 8 | plan Jan 20 6PM | plan Jan 20 6PM |
 | 14 | mansa musa | set Jan 5 11AM | set Jan 2 | plan Jan 14 7PM | plan Jan 14 7PM |
-| 15 | mona lisa theft | set Dec 28 7PM | set Jan 4 | set Jan 5 7PM | set Jan 5 7PM |
-| 16 | stone of scone | live Dec 25 | set Jan 7 | set Jan 8 9PM | set Jan 8 9PM |
+| 15 | mona lisa theft | set Dec 28 7PM | set Jan 4 | set Jan 5 6:10PM | set Jan 5 6:15PM |
+| 16 | stone of scone | live Dec 25 | set Jan 7 | set Jan 8 9:10PM | set Jan 8 5:15PM |
 | 17 | laughter epidemic | set Jan 16 10AM | set Jan 14 | plan Jan 26 7PM | plan Jan 26 7PM |
 | 18 | beard tax | set Dec 29 11AM | set Dec 29 | plan Jan 20 12PM | plan Jan 20 12PM |
 | 19 | caligulas horse | set Dec 30 11AM | set Jan 6 | plan Jan 31 8PM | plan Jan 31 8PM |
@@ -47,7 +47,7 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 | 33 | franklin turkey | set Jan 20 7PM | set Jan 18 | plan Jan 31 12PM | plan Jan 31 12PM |
 | 34 | zheng he giraffe | plan Jan 22 11AM | set Jan 20 | plan Jan 24 8PM | plan Jan 24 8PM |
 | 35 | lincoln wrestler | set Jan 4 7PM | set Jan 21 | plan Jan 18 12PM | plan Jan 18 12PM |
-| 36 | roosevelt speech | set Jan 7 7PM | set Jan 22 | set Jan 10 8PM | set Jan 10 8PM |
+| 36 | roosevelt speech | set Jan 7 7PM | set Jan 22 | set Jan 10 7:10PM | set Jan 10 9:15AM |
 | 37 | jackson parrot | set Jan 5 7PM | set Jan 23 | plan Jan 23 12PM | plan Jan 23 12PM |
 | 38 | frankenstein summer | plan Jan 23 7PM | set Jan 23 | plan Jan 27 12PM | plan Jan 27 12PM |
 | 39 | petrov false alarm | set Jan 16 7PM | set Jan 17 | plan Jan 17 8PM | plan Jan 17 8PM |
@@ -60,7 +60,7 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 | 46 | eiffel tower con | live Dec 24 | set Jan 11 | live Dec 26 | plan Dec 30 3PM |
 | 47 | wojtek the bear | set Jan 11 11AM | set Jan 9 | plan Jan 13 12PM | plan Jan 13 12PM |
 | 48 | pig war | set Jan 9 10AM | set Jan 7 | plan Jan 24 12PM | plan Jan 24 12PM |
-| 49 | fake country | set Jan 17 10AM | set Jan 22 | set Jan 9 8PM | set Jan 9 8PM |
+| 49 | fake country | set Jan 17 10AM | set Jan 22 | set Jan 9 7:10PM | set Jan 9 9:15PM |
 | 50 | violet jessop | set Jan 13 7PM | set Jan 18 | plan Jan 21 8AM | plan Jan 21 8AM |
 | 51 | clever hans | set Jan 13 11AM | set Jan 20 | plan Jan 28 8AM | plan Jan 28 8AM |
 | 52 | berners street hoax | live Dec 24 | set Jan 15 | plan Jan 15 9PM | plan Jan 15 9PM |
@@ -81,17 +81,17 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 | 190 | war of the bucket | set Jan 19 7PM | set Dec 30 | plan Jan 8 12PM | plan Jan 8 12PM |
 | 191 | 38 minute war | set Jan 19 11AM | set Dec 29 | plan Jan 7 7PM | plan Jan 7 7PM |
 | 192 | 1904 marathon | set Jan 18 7PM | set Jan 19 | set Dec 28 7:10PM | set Dec 28 9:15PM |
-| 193 | kentucky meat shower | set Jan 18 11AM | set Jan 25 | set Jan 4 12PM | set Jan 4 12PM |
+| 193 | kentucky meat shower | set Jan 18 11AM | set Jan 25 | set Jan 4 5:10PM | set Jan 4 6:15PM |
 | 194 | alcatraz heads | set Dec 27 7PM | live Dec 26 | set Jan 2 9:10PM | set Jan 2 9:15PM |
-| 195 | major general penguin | plan Jan 24 7PM | set Jan 25 | set Jan 7 8AM | set Jan 7 8AM |
-| 196 | rats in court | plan Jan 27 11AM | set Jan 27 | set Jan 11 7PM | set Jan 11 7PM |
+| 195 | major general penguin | plan Jan 24 7PM | set Jan 25 | set Jan 7 8:10AM | set Jan 7 8:15AM |
+| 196 | rats in court | plan Jan 27 11AM | set Jan 27 | set Jan 11 7:10PM | set Jan 11 6:15PM |
 | 197 | straw hat riot | plan Jan 27 7PM | set Jan 28 | live Dec 26 | live Dec 26 |
 | 198 | dancing plague | plan Jan 31 10AM | set Jan 31 | set Dec 27 12PM | set Dec 27 12PM |
 | 199 | balloonfest | plan Jan 29 11AM | set Jan 29 | set Dec 28 5:10PM | set Dec 28 6:15PM |
 | 200 | headless chicken | live Dec 23 (older version) | set Jan 26 | plan Jan 5 3PM | plan Jan 5 3PM |
-| 201 | cardiff giant | plan Jan 29 7PM | set Jan 29 | set Jan 4 7PM | set Jan 4 7PM |
+| 201 | cardiff giant | plan Jan 29 7PM | set Jan 29 | set Jan 4 7:10PM | set Jan 4 9:15PM |
 | 202 | charge more | plan Jan 28 7PM | set Jan 28 | set Dec 27 8PM | set Dec 27 8PM |
-| 203 | berlin wall note | plan Jan 25 7PM | set Jan 26 | set Jan 6 6PM | set Jan 6 6PM |
+| 203 | berlin wall note | plan Jan 25 7PM | set Jan 26 | set Jan 6 5:10PM | set Jan 6 5:15PM |
 | 204 | both bombs | plan Jan 30 7PM | set Jan 30 | set Jan 2 7:10PM | set Jan 2 5:15AM |
 | 205 | pompeii got out | plan Jan 30 10AM | set Jan 30 | set Dec 29 2:10PM | set Dec 29 7:15AM |
 | 206 | dead pope trial | plan Jan 26 11AM | set Jan 27 | set Dec 29 6:10PM | set Dec 29 6:15PM |
