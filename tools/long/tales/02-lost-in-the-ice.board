@@ -1,0 +1,114 @@
+There's no land that anyone :: snow | sailor:worried:chin sailor2:worried:down | iceship .5 1230 .7 | S:STUCK!
+And the sun is about to go down :: nsnow | | iceship .5 1290 1.1 | T:NO SUN FOR MONTHS | snow
+They've got the best ships :: room:6a4a34:floor:cabin,window | franklin:smug:point fitz:smug:chin | | B:WE THOUGHT OF EVERYTHING
+A hand organ that could play :: = | sailor:laugh:cheer boy:laugh:cheer | notes .3 760 1 ; notes .72 760 1 | S:LA LA LA!
+Not one of them ever came home :: nsnow | | iceship .5 1290 .9 | | snow dark
+There were dozens of search parties :: snow | mcc:shout:point sailor:worried:chin | sled .5 1330 .9 | B:HELLOOO?
+There was a note :: snow | mcc:shock:point | rock .6 1370 1.1 ; paper .6 1200 .6
+They told anyone who asked :: snow | elder:determined:point mcc:smug:shrug | | B:WE SAW THEM
+If you could sail over the top :: sky:day:sea | franklin:happy:point | ship .8 1240 .9 #f0e6d4 | T:THE SHORTCUT
+People had been trying :: snow | | iceship .25 1260 .5 ; iceship .55 1270 .6 ; iceship .82 1260 .5 | S:STUCK. STUCK. STUCK.
+He was eighty years old :: office | barrow:determined:point | bigmap .75 1330 .9 | B:ONE LAST TRY!
+Several others were asked :: office | barrow:shout:point crozier:worried:shrug fitz:worried:shrug | | B:YOU? NO? YOU?
+And he had been to the Arctic :: snow | franklin:tired:down sailor:tired:down | | T:YEARS EARLIER | snow
+They got so hungry :: snow | franklin:gag:cover | fire .75 1370 .7 | S:CHOMP! | night
+And back in England, that made him :: town | franklin:laugh:cheer barrow:laugh:cheer | | S:BOOT MAN! 
+Two warships, the Erebus :: deck | | ship .27 1290 1 #f0e6d4 ; ship .73 1290 1 #f0e6d4 | T:EREBUS AND TERROR
+And they even put train engines :: factory | sailor:shock:point | train .6 1350 1 | S:CHOO CHOO?
+In Greek myths, that's the darkness :: burst:night | | ship .5 1330 1.4 #6a6a7a | S:SPOOKY!
+Eight thousand tins :: factory | sailor2:happy:point | cans .5 1.2 ; cans .72 1.2 ; cans .9 1.2 | S:8,000 CANS
+The company that made them :: factory | barrow:shock:point sailor:shock:hold:pot | cans .5 1.2 | B:HURRY UP! | run
+And a lot of those cans :: burst:red | | cans .5 1430 2.4 | S:DRIP DRIP
+There were crowds :: sky:day:sea | jane:happy:wave boy:laugh:cheer | crowd .5 1700 1 front | S:HOORAY! | shots=ww
+Franklin's daughter wrote :: deck | jane:smile:point | ship .75 1260 1 #f0e6d4 | T:A GOOD SIGN
+She'd wanted this for him :: town | jane:determined:chin | | T:LADY JANE FRANKLIN
+Five men got sick :: deck | sailor2:gag:cover sailor:tired:wave | boat .75 1330 1 | B:BYE!
+They were tied up next to :: sky:day:sea | | ship .3 1280 .9 #f0e6d4 ; ice .72 1280 1.5 | T:WAITING FOR THE ICE
+And that's the last time :: sky:dusk:sea | | ship .5 1230 .5 #f0e6d4 | | dark
+So for two years, nobody even :: office | barrow:sleep:down | clock .78 1330 .9 | S:ZZZZ
+She was asking the Navy :: office | jane:angry:point barrow:tired:shrug | | B:GO LOOK FOR THEM!
+And they offered a reward :: burst:gold | barrow:determined:hold:cash | cash .78 1.4 | S:REWARD!
+More of the map got filled in :: office | mcc:happy:hold:quill | bigmap .7 1330 1.1
+And three graves. :: snow | mcc:shock:cover sailor:sad:down | grave .5 1330 .9 | | snow
+This was where Franklin :: nsnow | franklin:tired:down fitz:tired:down | tent .5 1330 .8 | T:THE FIRST WINTER | snow
+You leave a message under :: snow | mcc:determined:hold:paper | rock .7 1370 1.2 | T:RULE NUMBER ONE
+They searched all over :: snow | mcc:shout:cheer sailor:tired:shrug | rock .5 1370 1 | B:NOTHING! | run
+Hundreds of them, filled :: snow | sailor:shock:point | cans .4 1.1 ; cans .55 1.1 ; cans .7 1.1 ; cans .85 1.1 | S:CLINK CLINK
+And the ground up there never thaws :: snow | doc:determined:hold:shovel | grave .75 1.1 | T:FROZEN SOLID
+They looked like they'd died :: lab | doc:shock:cover | iceblock .7 1330 1.2 | S:WHOA!
+He was only twenty years old :: snow | sailor:smile:down | | T:JOHN TORRINGTON, 20
+But his body also had a lot of lead :: lab | doc:worried:hold:paper | cans .5 1.1 | B:LEAD?!
+And it made sense, because lead :: snow | fitz:gag:shrug franklin:gag:point | | B:LET'S GO THIS WAY!
+They looked at bones from :: lab | doc:determined:chin | bones .5 1390 1.1 | T:CHECKING AGAIN
+It was in the pipes :: home | jane:gag:hold:mug | | T:LEAD WAS EVERYWHERE
+And a Scottish doctor :: snow | rae:happy:wave | sled .75 1330 .9 | T:DR. JOHN RAE
+The wool uniforms, the silver :: snow | franklin:tired:down sailor:tired:down | chest .5 1330 1 | T:TOO MUCH STUFF | snow
+Rae dressed like the Inuit :: snow | rae:grin:cheer hunter:happy:chin | hut .5 1330 .9 | T:WARM AND SMART
+And he talked to people :: nsnow | rae:happy:chin elder:happy:point | fire .5 1370 .8
+And Rae asks where he got it :: snow | rae:shock:point hunter:neutral:hold:gold | | B:WHERE'D YOU GET THAT?
+A few winters back, some families :: snow | sailor:tired:down sailor2:tired:down crozier:tired:down | lifeboat .5 1330 .9 | T:ABOUT 40 MEN | snow
+Later that same season :: nsnow | elder:sad:down hunter:sad:down | tent .5 1330 .8 | | snow
+Silver forks and spoons, with :: burst:blue | | spoon .35 1330 2 ; spoon .5 1330 2 ; medal .7 1200 1.8 | T:FRANKLIN'S THINGS
+From what they'd seen in the camp :: nsnow | elder:sad:down rae:shock:cover | pail .5 1360 1.2 | | dark
+And it ends up in the newspaper :: town | barrow:shock:cover dickens:shock:cover | newspaper .5 1330 1.1 HORROR! | S:WHAT?!
+He'd just asked a lot of people :: snow | rae:determined:hold:paper elder:neutral:point hunter:neutral:point | | T:THE STORIES ALL MATCHED
+And it didn't help, because :: town | jane:shout:point dickens:angry:fist | | B:LIES!
+And she gets one of the most famous :: home | jane:determined:point dickens:smug:chin
+And he wrote pages and pages :: office | dickens:angry:hold:quill | paper .72 1.3 ; paper .85 1.3 | S:SCRIBBLE!
+They were the only ones who told :: snow | elder:sad:down hunter:sad:down | | T:THEY TOLD THE TRUTH
+Other explorers from that time :: palace | barrow:smug:hold:sword mcc:smug:down rae:sad:down | | S:KNIGHTED!
+Because the story people wanted :: office | dickens:smug:hold:quill
+They've crossed all the names :: office | barrow:tired:shrug | paper .7 1.4 | S:GIVE UP
+She pays for her own ship :: deck | jane:determined:hold:cash mcc:happy:chin | ship .5 1220 .8 #f0e6d4 | T:THE FOX
+And he finds a pile of rocks :: snow | sailor:shock:point | rock .55 1370 1.2 ; rock .66 1390 1 | S:HEY!
+And inside it, there's a metal tube :: snow | sailor:shock:hold:scroll | | B:A NOTE!
+It says where they spent :: snow | franklin:happy:wave fitz:happy:hold:quill | iceship .5 1220 .6 | B:ALL WELL!
+And then, around the edges :: burst:night | | letter .5 1330 2 | S:SCRATCH SCRATCH
+The ships had been stuck :: nsnow | | iceship .3 1290 .8 ; iceship .72 1290 .8 | T:STUCK 19 MONTHS | snow
+And Sir John Franklin had died :: nsnow | crozier:sad:down fitz:sad:down | grave .5 1330 1 | T:JUNE 11, 1847 | snow
+He died two weeks after :: snow | crozier:sad:down | grave .75 1330 1 | T:TWO WEEKS | snow
+Captain Crozier is in charge :: snow | crozier:determined:hold:quill | | T:105 MEN LEFT | snow
+Stay on a ship that's getting :: nsnow | crozier:worried:chin | iceship .7 1290 1 | S:CRUNCH! | snow
+Or walk. :: snow | crozier:worried:point | | T:OR WALK | snow
+And they were going to walk it :: snow | sailor:tired:down sailor2:tired:down | lifeboat .5 1330 1.1 | S:HEAVE! | run snow
+There was a trading post :: snow | crozier:tired:point boy:tired:chin | cabin .8 1240 .3 | B:SOMEWHERE THAT WAY? | snow
+And there were two skeletons :: nsnow | mcc:shock:cover | lifeboat .6 1330 1.1 ; bones .82 1360 .8 | | snow
+They were starving to death :: snow | sailor:tired:down boy:sad:down | lifeboat .5 1330 1 ; chest .8 1330 1 | S:WHY?! | snow
+That's kind of a good theory :: snow | mcc:determined:point | lifeboat .5 1330 1 | T:POINTED BACK AT THE SHIPS
+There was a lot of chocolate :: snow | sailor2:tired:hold:cash boy:sad:down | chest .5 1330 1 | T:CHOCOLATE, NO MEAT | snow
+Maybe they were trying to go home :: nsnow | boy:sad:down | iceship .75 1230 .6 | | snow
+Some of them just lying :: nsnow | | tent .3 1330 .8 ; grave .55 1330 .7 ; grave .7 1330 .7 ; grave .85 1330 .7 | | snow dark
+There were cut marks from knives :: lab | doc:sad:hold:paper | bones .5 1390 1.1
+The Inuit had been right :: snow | elder:determined:down hunter:determined:down rae:determined:down | | T:THEY WERE RIGHT
+His great-great-grandson :: hall | dickens:sad:down elder:neutral:down | mics .5 1330 .8 | B:I'M SORRY
+Two enormous warships :: sky:snow:sea | | floes .5 1330 1.2 | T:WHERE ARE THEY?
+When he was a little boy :: home | elder:happy:point louie:shock:chin | fire .5 1370 .8 | T:GREAT-GRANDMA'S STORY | night
+Old guns. :: sky:snow:sea | elder:shock:point | spoon .5 1330 1.4 ; spoon .6 1330 1.4 | B:WHAT'S ALL THIS?
+And a huge chain :: sky:snow:sea | | ship .5 1290 1 #c8d0d8 | S:CLANK!
+And Louie sits there going :: room:7a8a9a:floor:shelf | louie:shock:cover doc:neutral:point | | B:WAIT. I KNOW THIS ONE.
+He went to the elders :: snow | louie:determined:hold:quill elder:happy:point | hut .5 1330 .9 | T:30 YEARS OF ASKING
+And he matched it all up :: office | louie:grin:point | bigmap .7 1330 1.1 | S:IT MATCHES!
+One ship sank in deep water :: sky:storm:sea | | iceship .3 1340 .8 ; ship .75 1240 .6 #c8d0d8 | S:GLUG GLUG
+They said there was a dead man :: room:4a3a30:floor:cabin | hunter:shock:cover | bones .72 1370 1 | S:YIKES! | night dark
+So in September of 2014 :: sky:day:sea | doc:determined:point diver:happy:chin | boat .5 1300 1.2 | T:2014
+And there, in only about :: sky:night:sea | diver:shock:point | wreck .7 1350 1 | S:FOUND IT!
+Right where they'd been saying :: snow | elder:smug:chin hunter:smug:chin | | B:TOLD YOU
+Six years earlier, he'd been out :: snow | hunter:shock:point | post .75 1330 1.4 | B:WHAT IS THAT?
+He took a picture, but :: snow | hunter:gag:shrug | | S:LOST THE CAMERA!
+They turned the ship around :: sky:day:sea | diver:shout:point hunter:laugh:cheer | boat .5 1300 1.2 | B:TURN AROUND! | run
+The windows still had glass :: room:3a5a6a:floor:cabin,window | diver:shock:point | desk .7 1330 1 | T:LIKE THEY JUST LEFT | night
+The place was already called :: burst:gold | hunter:laugh:cheer | | G:TERROR BAY
+Right now, scientists are taking DNA :: lab | doc:determined:point
+He was the captain of the Erebus :: snow | fitz:determined:down | iceship .78 1240 .6 | T:JAMES FITZJAMES
+One of them was David Young :: snow | boy:happy:wave | iceship .78 1240 .6 | T:DAVID YOUNG
+In 1859, they'd found a body :: snow | mcc:sad:down | wallet .5 1360 1.4 ; bones .75 1370 .9 | T:HARRY PEGLAR'S WALLET
+So for over a hundred and sixty years :: lab | doc:worried:chin | wallet .7 1360 1.4 | B:BUT WHOSE CLOTHES?
+They got trapped, and the ice :: nsnow | | iceship .5 1290 1.2 | S:CRACK! | snow
+A hundred and five hungry men :: snow | crozier:tired:down sailor:tired:down sailor2:tired:down boy:tired:down | | | snow
+Small families, spread out :: snow | hunter:happy:point elder:happy:chin | hut .5 1330 1 ; hut .85 1250 .5
+The white men made signs :: snow | crozier:sad:cover hunter:worried:chin | | T:SO HUNGRY
+The hunters gave them some :: snow | hunter:smile:hold:drumstick sailor:shock:cheer | | B:HERE, EAT
+And then in the morning, the families :: snow | elder:sad:down hunter:sad:down | sled .5 1330 1 | | snow
+He looked for him his whole life :: snow | louie:determined:point | rock .75 1370 1.2 | T:STILL LOOKING
+But he got to see both :: sky:sunset:sea | louie:happy:chin | ship .7 1290 1 #f0e6d4
+And the answer was sitting :: home | elder:happy:point louie:happy:chin boy:happy:chin | fire .5 1370 .8 | T:A BEDTIME STORY | night

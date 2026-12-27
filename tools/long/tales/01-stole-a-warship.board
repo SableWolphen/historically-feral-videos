@@ -1,0 +1,122 @@
+A warship is pulling away :: ndeck | | ship .5 1300 1.4 steam | S:CHUG CHUG
+The man on deck is wearing :: ndeck | smalls:determined:down | ship .85 1230 .6 steam | T:THE CAPTAIN'S HAT
+And he's about to steer right past :: ndeck | guard:angry:point officer:determined:down | fort .5 1220 .8 | T:FORT SUMTER
+He is not the captain :: burst:red | smalls:shock:shrug | | S:NOPE!
+He's twenty-three years old :: ndeck | smalls:determined:point
+And he is stealing this ship :: ndeck | | ship .5 1320 1.6 steam | S:STOLEN! | shots=pp
+And hidden down below :: room:4a3a30:floor:cabin | hannah:worried:cover kid:worried:down lydia:worried:down | | B:SHHH! | night
+If one soldier, at one fort :: = | hannah:shock:cover kid:shock:cover | | T:DON'T MAKE A SOUND | night
+He goes for it :: ndeck | smalls:determined:fist | ship .85 1230 .6 steam
+By the end of this story :: field | smalls:happy:point | house .8 1330 1 | T:REMEMBER THIS HOUSE
+It's a pretty little town :: sky:day:sea:hills | | boat .5 1330 1.2 ; house .8 1240 .5 ; house .2 1240 .45 | T:BEAUFORT
+The house belonged to a man :: field | mckee:smug:point | house .82 1330 1 | T:HENRY MCKEE
+And so, by law, did Robert :: field | lydia:sad:down kid:worried:down | cabin .5 1300 .7
+He got to play with :: field | kid:laugh:cheer mckee:neutral:down | ball .5 1380 .8 | S:HA HA!
+She was scared of it :: home | lydia:worried:cover | | | night
+The stories say she had him watch :: town | lydia:sad:down kid:shock:cover | | T:SHE MADE HIM LOOK | dark
+But she knew what was coming :: = | lydia:sad:point kid:sad:down | | | dark
+It was a real city, with a real harbor :: deck | | ship .3 1250 .6 ; ship .72 1290 .9 steam | T:CHARLESTON
+Robert would get a job there :: town | kid:tired:hold:pail mckee:smug:hold:cash | | B:THAT'S MINE
+Robert was allowed to keep :: town | rob:tired:hold:coin | | T:ONE DOLLAR
+First in a hotel :: room:7a5a5a:floor:curtain | rob:tired:hold:pail | | T:HOTEL
+Then he lit the street lamps :: ntown | rob:neutral:hold:lamp | lantern .8 1330 1.2 | T:LAMPLIGHTER
+Then he worked on the docks :: deck | rob:determined:fist | barrel .75 1 ; barrel .87 1 | T:DOCK WORKER
+And finally, he learned how to steer :: deck | rob:happy:point | ship .8 1260 .8 steam | T:HE CAN STEER
+He knew every sandbar :: deck | rob:smug:point crew:happy:chin | | B:ROCKS OVER THERE!
+But the people in charge :: office | mckee:smug:shrug rob:angry:down | | B:YOU'RE A... WHEELMAN
+You're starting to see why :: deck | rob:determined:chin
+She was a maid there :: room:7a5a5a:floor:curtain | hannah:smile:hold:pail rob:happy:wave | | B:HI!
+They got married on Christmas :: church | rob:laugh:cheer hannah:laugh:cheer | xmastree .85 1330 1 | S:JUST MARRIED!
+Hannah already had two daughters :: home | hannah:happy:hold:baby rob:happy:chin
+And this is where it gets scary :: home | hannah:worried:cover rob:worried:down | | | night
+Hannah's owner could sell her :: office | officer:smug:hold:cash hannah:sad:down | | T:ANY DAY HE WANTED
+So he went to Hannah's owner :: office | rob:determined:point officer:smug:chin | | B:HOW MUCH?
+And the answer was eight hundred :: = | officer:smug:shrug rob:shock:cover | | B:$800
+A hundred :: = | rob:sad:hold:cash | | T:HE HAD $100
+In April of 1861, the Civil War :: stormfield | officer:shout:point | cannon .75 1350 1.1 | S:WAR!
+The first shots are fired :: sky:storm:sea | | fort .5 1270 1 ; blast .5 900 .8 | S:BOOM! | flash
+The Confederates take the fort :: deck | officer:smug:cheer | fort .8 1250 .6
+And right away, the Union Navy :: deck | | ship .2 1200 .5 steam ; ship .5 1190 .5 steam ; ship .8 1200 .5 steam | T:THE UNION NAVY
+On one side, his kids could be :: dusk | hannah:sad:hold:baby kid:sad:down | | T:ONE SIDE: SOLD
+On the other side, freedom :: sky:gold:sea | rob:happy:point | ship .8 1190 .5 steam | T:OTHER SIDE: FREE
+It was a fast, shallow steamboat :: deck | | ship .5 1310 1.5 steam | S:CHUG CHUG
+The army used it to move guns :: deck | officer:determined:point crew:tired:down | cannon .5 1340 .9 ; barrel .85 1
+The captain was a man named Relyea :: deck | relyea:smug:chin | | T:CAPTAIN RELYEA
+Everyone else on the crew :: deck | crew:tired:down crew2:tired:down rob:tired:down
+When the captain was off the ship :: deck | crew:laugh:point crew2:laugh:cheer rob:neutral:down | | B:PUT IT ON!
+Because from far away :: deck | smalls:smug:chin relyea:smug:chin | | T:SAME GUY?
+Robert told them to stop :: deck | smalls:angry:point crew:shock:cover | | B:STOP. NOT FUNNY.
+And then he went home :: home | rob:determined:chin | bigmap .8 1330 .8 | T:THE PLAN | night
+The officers were supposed to sleep :: ndeck | relyea:tired:shrug officer:happy:wave | | B:I MISS MY BED
+So the crew would wait :: ndeck | crew:worried:chin smalls:determined:point | | B:NOT YET...
+And then they'd hand the ship :: deck | smalls:happy:wave union:shock:cover | ship .5 1210 .6 steam | B:IT'S A GIFT!
+And the last big one :: sky:dusk:sea | guard:angry:point | fort .5 1240 1 ; cannon .82 1340 .9
+He said that if they got caught :: home | smalls:sad:down hannah:shock:cover | | | night
+She has to sit in the dark :: room:4a3a30:floor:cabin | hannah:worried:cover kid:worried:down | lantern .8 1330 1 | | night dark
+There was one man they didn't trust :: ndeck | crew2:smug:shrug smalls:worried:chin | | B:WHAT'S UP, GUYS?
+They would sink the ship :: storm | | ship .5 1300 1.2 steam | T:OR SINK IT | rain
+By that evening, there are four :: sky:dusk:sea | crew:tired:down officer:smug:point | cannon .5 1340 1 ; cannon .75 1340 1 | T:FOUR BIG GUNS
+They're going home to sleep :: ntown | relyea:tired:wave officer:sleep:down | house .8 1330 .9 | S:ZZZZ
+Could the families come and visit :: ndeck | smalls:smile:point relyea:tired:shrug | | B:JUST A QUICK VISIT?
+So the families come aboard :: room:4a3a30:floor:cabin | hannah:determined:point lydia:shock:cover | | B:TONIGHT. | night
+Some of the women were terrified :: = | lydia:sad:cover kid:sad:down smalls:worried:down | | | night
+They light the boilers :: ndeck | crew:determined:hold:shovel | fire .75 1330 1 | S:WHOOSH!
+And they back the ship away :: ndeck | | ship .5 1310 1.4 steam | T:HERE WE GO
+He saw the ship leave :: ndeck | guard:tired:wave | ship .82 1210 .5 steam | B:MORNING, CAPTAIN
+And they head for the open water :: ndeck | hannah:worried:down kid:worried:down smalls:determined:point | ship .85 1210 .4 steam
+At every fort, a ship had to :: ndeck | | ship .3 1290 1 steam ; fort .8 1240 .6 | S:TOOT TOOT!
+Because he'd been standing at that wheel :: deck | rob:smug:chin relyea:neutral:point | | T:LISTENING. EVERY DAY.
+In their heads, he was part :: deck | relyea:smug:down officer:smug:down
+Fort two :: ndeck | smalls:worried:down | fort .82 1230 .6 | S:TOOT TOOT!
+If he looks like he's in a hurry :: = | smalls:worried:chin | | T:GO SLOW...
+Some of the crew want him :: sky:dusk:sea | crew:shock:point smalls:determined:down | fort .5 1220 .5 | B:GO AROUND IT!
+So they go right by :: sky:dusk:sea | | fort .7 1270 1 ; ship .22 1310 .9 steam | T:RIGHT NEXT TO IT
+He leans on the window :: sky:dusk:sea | smalls:smug:chin | fort .85 1230 .6
+And he gives the signal :: sky:dusk:sea | | ship .5 1310 1.4 steam | S:TOOT TOOOOT!
+They just wait :: sky:dusk:sea | hannah:shock:cover smalls:worried:down crew:shock:cover | | | dark
+And then the fort signals back :: sky:dusk:sea | guard:happy:wave | fort .82 1240 .8 | B:ALL GOOD!
+And only when it's too far :: sky:gold:sea | guard:shock:point officer:shock:cover | fort .5 1220 .6 | B:HEY! COME BACK!
+They're in a Confederate warship :: deck | smalls:shock:cover crew:shock:cheer | ship .85 1210 .5 steam | B:DON'T SHOOT!
+The sailors turn the guns :: sky:storm:sea | union:angry:point | cannon .6 1340 1.2 | S:READY... AIM...
+She'd brought a white bed sheet :: deck | hannah:grin:cheer | whiteflag .8 1300 1 | B:I GOT THIS!
+And at the last second :: deck | union:shock:point dupont:shock:cover | | B:WAIT! WHITE FLAG!
+The Union captain climbs aboard :: deck | union:gag:shrug crew:laugh:cheer | | B:WHO ARE YOU?
+Plus everything he had in his own head :: office | smalls:smug:point dupont:happy:chin | bigmap .5 1330 .9 | B:THEY'RE HERE, HERE, AND HERE
+A week later, the Union walked in :: beach | union:laugh:cheer | whiteflag .8 1330 1 | T:NOBODY HOME
+He called him superior :: = | dupont:happy:hold:letter
+It was a lot of money back then :: deck | smalls:laugh:hold:cash hannah:laugh:cheer | | S:$1,500!
+And they ask for something huge :: office | smalls:determined:point stanton:neutral:chin | | B:LET US FIGHT
+Up to five thousand Black men :: burst:gold | stanton:determined:hold:paper | | S:SIGNED!
+And then he goes back to the war :: deck | smalls:determined:point union:determined:down
+It sinks the next morning :: storm | smalls:tired:down | ship .75 1360 .8 | S:GLUG GLUG | rain
+They come under heavy fire :: storm | | ship .5 1310 1.2 steam ; blast .8 1000 .7 | S:BOOM! | flash
+He goes and hides in :: room:4a3a30:floor:cabin | relyea:shock:cover | barrel .75 1 | T:HIDING IN THE COAL | dark
+So he takes the wheel :: storm | smalls:shout:point | ship .85 1230 .6 steam | B:HOLD ON! | run
+And they tell him to give up :: city | officer:angry:point smalls:shock:down | | B:GET UP
+So he got off and walked :: city | smalls:determined:down | | | run
+It got brought up again and again :: hall | congress:determined:point stanton:neutral:chin | letter .5 1.1 | T:1867: A NEW LAW
+The McKees hadn't paid their taxes :: field | mckee:shock:shrug | house .8 1330 1 ; protest .5 1330 .8 FOR/SALE
+He bought the house :: field | smalls:laugh:cheer | house .8 1330 1.1 | S:SOLD!
+Lydia. :: field | lydia:laugh:cheer smalls:happy:chin | house .5 1300 1.1 | T:THE FRONT DOOR
+She thought she still lived there :: room:8a7a5a:floor:window,curtain | jane:worried:point smalls:sad:down | | B:I'M HOME...
+He let her in :: = | smalls:smile:point jane:smile:down hannah:smile:down
+In South Carolina, it was against the law :: office | officer:angry:point | letter .75 1330 1 | S:NO WRITING!
+He studies for nine months :: home | smalls:tired:hold:quill | lantern .8 1330 1 | | night
+And then he buys a building :: field | smalls:happy:point kid:laugh:cheer | school .5 1300 .9 | T:A SCHOOL
+And the thing he pushes for :: hall | congress:shout:point | | B:SCHOOL FOR EVERY KID
+And in 1874, he gets elected :: sky:day:grass | congress:laugh:cheer | capitol .5 1330 .9 | S:HE WON!
+After the war, there was a period :: city | congress:happy:wave rob:happy:hold:card
+And a lot of white Southerners :: ntown | mckee:angry:fist officer:angry:point
+In 1877, they charged him :: court | officer:smug:point congress:angry:down | gavel .5
+He always said no :: court | congress:determined:fist | | B:I DIDN'T DO IT
+He ran again, and he won again :: city | congress:laugh:cheer | ballot .78 1330 1 | S:AGAIN!
+And this time, the whole point :: hall | mckee:smug:point officer:smug:chin | ballot .5 1330 .9
+And one of them is Robert Smalls :: hall | congress:determined:down | | T:ONE OF SIX
+And he stands up anyway :: hall | congress:determined:point | mics .75 1330 .8
+They passed it anyway :: hall | congress:sad:down mckee:smug:hold:paper
+And a mob is coming :: ncity | officer:angry:fist mckee:angry:fist guard:angry:fist | | | dark
+So Robert Smalls puts out :: ncity | congress:shout:point | fire .8 1330 .8 | B:THIS TOWN WILL BURN | dark
+They put out guards :: jail | officer:worried:down guard:worried:down | | T:THE MOB STOPPED | night
+For a long time, the people who wrote :: office | mckee:smug:hold:quill | letter .8 1330 1 | T:LEFT OUT
+In 2023, the Navy took a warship :: deck | | ship .5 1310 1.5 steam | T:USS ROBERT SMALLS
+All he had was a hat :: ndeck | smalls:determined:down hannah:determined:down kid:smile:down | ship .85 1220 .5 steam
