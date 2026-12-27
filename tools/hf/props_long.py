@@ -241,3 +241,15 @@ def planks(c, t, o):   # inside of a ship or a log cabin: opt ship adds round wi
     for x in (-1080, -360, 360, 1080): box(c, x - 34, -1290, 68, 910, '#6a4526', OUT)
     if o == 'ship': [(cel(c, ellipse_path(x, -850, 122, 122), '#c8a058', lw=OUT), flat(c, ellipse_path(x, -850, 88, 88), '#7ab8d8', lw=8), curve(c, (x - 70, -830), (x - 30, -860), (x + 30, -810), (x + 70, -835), lw=7, c='#ffffff')) for x in (-720, 0, 720)]
     else: [(box(c, x - 120, -970, 240, 230, '#6a4526', OUT), box(c, x - 94, -944, 188, 178, '#9accdc', 7), line(c, [(x, -944), (x, -766)], lw=9), line(c, [(x - 94, -855), (x + 94, -855)], lw=9)) for x in (-720, 720)]
+@pr
+def bazaar(c, t, o):   # a street of flat-roofed houses, arches and domes; opt night = lit windows
+    r = random.Random(6); K = ('#e8cfa0', '#dcb888', '#f0dcb8', '#d8a878') if o != 'night' else ('#6a5a78', '#5c4e70', '#766480', '#64506c'); W_ = '#ffd870' if o == 'night' else '#7a5a48'; x = -1260
+    for tx in (-900, 720): box(c, tx, -640, 74, 640, K[2], OUT); box(c, tx - 16, -520, 106, 30, K[1], 8); cel(c, poly_path([(tx - 12, -640), (tx + 37, -790), (tx + 86, -640)]), '#4a8a8a', lw=OUT)
+    i = 0
+    while x < 1240:
+        w = r.uniform(210, 320); h = r.uniform(250, 420); k = K[i % 4]
+        if i % 3 == 1: cel(c, P(('M', x + 20, -h), ('C', x + 10, -h - 130, x + w * .4, -h - 150, x + w / 2, -h - 210), ('C', x + w * .6, -h - 150, x + w - 10, -h - 130, x + w - 20, -h), ('Z',)), '#5a9a98' if o != 'night' else '#3e5a78', light=(12, -8), lw=OUT)
+        box(c, x, -h, w, h, k, OUT); box(c, x - 8, -h - 22, w + 16, 28, K[(i + 1) % 4], 8)
+        cel(c, P(('M', x + w / 2 - 44, 0), ('L', x + w / 2 - 44, -110), ('C', x + w / 2 - 44, -160, x + w / 2 - 10, -176, x + w / 2, -194), ('C', x + w / 2 + 10, -176, x + w / 2 + 44, -160, x + w / 2 + 44, -110), ('L', x + w / 2 + 44, 0), ('Z',)), '#6a3e2e', lw=8)
+        for q in (.22, .78): cel(c, P(('M', x + w * q - 20, -h + 110), ('L', x + w * q - 20, -h + 60), ('Q', x + w * q, -h + 22, x + w * q + 20, -h + 60), ('L', x + w * q + 20, -h + 110), ('Z',)), W_, lw=6)
+        x += w + 4; i += 1

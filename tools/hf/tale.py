@@ -65,10 +65,11 @@ def scene(bg, ch, pr, tx, fl, prev=None):
     if bg == '=': bg = prev['bg0']; fl = fl + (' night' if prev['row'].get('mood') == 'night' and 'day' not in fl.split() else '')
     f = fl.split(); extra = []
     if ' +' in bg: bg, *q = bg.split(' +'); f += [z.strip() for z in q]
-    row = dict(bg=BG.get(bg, bg.replace(':dawn:', ':gold:')), props=[]); cab = ':cabin' in row['bg']; row['bg'] = re.sub(r':cabin.*', '', row['bg']); s = dict(kind='scene', row=row, bg0=bg, run='run' in f, shots=next((z[6:] for z in f if z.startswith('shots=')), None))
+    row = dict(bg=BG.get(bg, bg.replace(':dawn:', ':gold:')), props=[]); cab = ':cabin' in row['bg']; baz = ':street:asia' in row['bg']; row['bg'] = re.sub(r':cabin.*', '', row['bg']).replace(':street:asia', ':street'); s = dict(kind='scene', row=row, bg0=bg, run='run' in f, shots=next((z[6:] for z in f if z.startswith('shots=')), None))
     if re.fullmatch(r'sky:\w+:(snow|ice)', row['bg']): row['bg'] += ':mountains'
     if ch: row['chars'] = ch
     if bg in ('lab', 'saloon'): row['props'].append(prop(dict(lab='labwall', saloon='barback')[bg]))
+    if baz: row['props'].insert(0, ('bazaar', 540, 1248, 1., 'night' if ':night' in row['bg'] else None, False))
     if cab: row['props'].insert(0, ('planks', 540, 1290, 1., 'logs' if bg == 'cabin' or HUT else 'ship', False))
     row['props'] += [prop(z) for z in pr if z.strip()]
     if 'night' in f: row['mood'] = 'night'

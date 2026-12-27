@@ -39,10 +39,16 @@ def paint_row(ctx, n, row, rd, sh, cast, gm, ri, t, tr, ts, u, cache, mood):
                 cache[key] = (b, q)
             b, q = cache[key]; ctx.translate(-W * .1, -H * .1); ctx.scale(1 / q, 1 / q); ctx.set_source_surface(b, 0, 0); ctx.get_source().set_filter(cairo.FILTER_BILINEAR); ctx.paint()
         ctx.restore()
+        sets = [p for p in row.get('props', ()) if p[0] in ('planks', 'labwall', 'barback', 'bazaar')]
+        if close and sets:   # the walls stay behind the character in a close-up too
+            ctx.save(); RR.camera(ctx, sh['cam'], u, .45); ctx.translate(W / 2, H * .5); ctx.scale(1.2, 1.2); ctx.translate(-W / 2 + DX, -H * .5); RR.draw_props(ctx, cast, dict(row, props=sets), tr, False); ctx.restore()
+        if close and sets and row.get('mood') == 'night': ctx.set_source_rgba(.09, .06, .26, .40); ctx.paint()
         ctx.save(); RR.camera(ctx, sh['cam'], u, 1.0)
         if k == 'q': fx, fy = row.get('focus', (540, H * .55)); ctx.translate(W / 2, H * .5); ctx.scale(1.4, 1.4); ctx.translate(-fx - DX, -fy)
         def props(front): ctx.save(); ctx.translate(DX, 0); RR.draw_props(ctx, cast, row, tr, front); ctx.restore()
-        if not close: props(False)
+        if not close:
+            props(False)
+            if sets and row.get('mood') == 'night': ctx.set_source_rgba(.09, .06, .26, .40); ctx.paint()
         heads = []
         if sh['chars'] and k not in 'pq':
             ctx.push_group(); heads = RR.draw_chars(ctx, cast, sh['chars'], k, t, ts, sh['first'], low); g = ctx.pop_group()
