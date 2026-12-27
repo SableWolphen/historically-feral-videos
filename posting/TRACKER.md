@@ -182,7 +182,7 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 
 | # | Video | YouTube | File finished? | Link |
 |---|---|---|---|---|
-| 02 | 129 Men Sailed Into the Arctic. None Came Back. | plan Dec 27 4PM | not yet |  |
+| 02 | 129 Men Sailed Into the Arctic. None Came Back. | plan Dec 27 4PM | yes |  |
 | 20 | When the Government Poisoned Alcohol on Purpose | set Jan 3 10AM | yes | https://youtu.be/5KIKKpnSbb4 |
 | 04 | The Shipwreck Where Surviving Was the Worst Part | plan Jan 10 10AM | not yet |  |
 | 16 | Edison's Dirty War Over Electricity | plan Jan 17 10AM | not yet |  |

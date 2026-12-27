@@ -29,7 +29,7 @@ One every Sunday at 10 AM Central, on YouTube only. If it says 📅 or ✅ it is
 
 | # | Video | Where it is | Link |
 |---|---|---|---|
-| 02 | 129 Men Sailed Into the Arctic. None Came Back. | 🛠️ Being made, planned for Dec 27 4PM |  |
+| 02 | 129 Men Sailed Into the Arctic. None Came Back. | ⏳ Not uploaded yet, planned for Dec 27 4PM |  |
 | 20 | When the Government Poisoned Alcohol on Purpose | 📅 Uploaded and scheduled for Jan 3 10AM | https://youtu.be/5KIKKpnSbb4 |
 | 04 | The Shipwreck Where Surviving Was the Worst Part | 🛠️ Being made, planned for Jan 10 10AM |  |
 | 16 | Edison's Dirty War Over Electricity | 🛠️ Being made, planned for Jan 17 10AM |  |
