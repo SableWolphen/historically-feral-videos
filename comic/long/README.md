@@ -10,7 +10,7 @@ Each video has four files with the same name: `.mp4` (the video), `.jpg` (the th
 
 | # | Thumbnail | Title | Video file | Length | Status |
 |---|---|---|---|---|---|
-| 1 | <img src="01-stole-a-warship.jpg" width="240"> | **He Stole a Warship to Free His Family** | `01-stole-a-warship.mp4` | 17:13 | Old style, being remade |
+| 1 | <img src="01-stole-a-warship.jpg" width="240"> | **He Stole a Warship to Free His Family** | `01-stole-a-warship.mp4` | 17:23 | New story style |
 | 2 | <img src="02-lost-in-the-ice.jpg" width="240"> | **129 Men Sailed Into the Arctic. None Came Back.** | `02-lost-in-the-ice.mp4` | 16:05 | Old style, being remade |
 | 3 | <img src="03-fords-jungle-city.jpg" width="240"> | **Henry Ford's Doomed City in the Amazon Jungle** | `03-fords-jungle-city.mp4` | 15:30 | Old style, being remade |
 | 4 | <img src="04-surviving-was-worse.jpg" width="240"> | **The Shipwreck Where Surviving Was the Worst Part** | `04-surviving-was-worse.mp4` | 15:25 | Old style, being remade |
@@ -29,4 +29,4 @@ Each video has four files with the same name: `.mp4` (the video), `.jpg` (the th
 | 17 | <img src="17-the-pharaoh-they-erased.jpg" width="240"> | **She Was Pharaoh. Then Someone Erased Her.** | `17-the-pharaoh-they-erased.mp4` | 15:12 | Old style, being remade |
 | 18 | <img src="18-the-vikings-who-vanished.jpg" width="240"> | **The Vikings Who Vanished From Greenland** | `18-the-vikings-who-vanished.mp4` | 15:03 | Old style, being remade |
 | 19 | <img src="19-america-turned-to-dust.jpg" width="240"> | **The Day the Sky Turned to Dust** | `19-america-turned-to-dust.mp4` | 14:58 | Old style, being remade |
-| 20 | <img src="20-the-poisoned-alcohol.jpg" width="240"> | **When the Government Poisoned Alcohol on Purpose** | `20-the-poisoned-alcohol.mp4` | 15:13 | 📅 Uploaded, scheduled Jan 3 10AM. Do not upload again |
+| 20 | <img src="20-the-poisoned-alcohol.jpg" width="240"> | **When the Government Poisoned Alcohol on Purpose** | `20-the-poisoned-alcohol.mp4` | 15:13 | New story style |
