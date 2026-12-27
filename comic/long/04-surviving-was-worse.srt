@@ -1,1355 +1,1539 @@
 1
-00:00:00,250 --> 00:00:03,417
-It's four in the morning. It's pitch dark. And there's a
+00:00:00,250 --> 00:00:02,584
+It's four in the morning. It's pitch dark.
 
 2
-00:00:03,417 --> 00:00:06,810
-brand new ship, full of silver, moving fast. And the lookout
+00:00:02,814 --> 00:00:05,941
+And there's a brand new ship, full of silver, moving fast.
 
 3
-00:00:06,810 --> 00:00:10,260
-sees something white up ahead. He says, that looks like waves
+00:00:06,171 --> 00:00:09,384
+And the lookout sees something white up ahead. He says, that
 
 4
-00:00:10,260 --> 00:00:11,278
-breaking on rocks.
+00:00:09,384 --> 00:00:11,258
+looks like waves breaking on rocks.
 
 5
-00:00:11,518 --> 00:00:12,344
+00:00:11,588 --> 00:00:12,414
 And the captain?
 
 6
-00:00:12,584 --> 00:00:14,853
+00:00:12,744 --> 00:00:15,013
 The captain says no, that's just the moon.
 
 7
-00:00:15,093 --> 00:00:15,691
+00:00:15,343 --> 00:00:15,941
 Oh no.
 
 8
-00:00:15,931 --> 00:00:16,906
+00:00:16,271 --> 00:00:17,246
 It wasn't the moon.
 
 9
-00:00:17,456 --> 00:00:20,323
+00:00:17,476 --> 00:00:20,408
 So they hit a reef, off the coast of Australia, a
 
 10
-00:00:20,323 --> 00:00:24,069
+00:00:20,408 --> 00:00:24,237
 hundred and forty years before Captain Cook ever saw it. They're
 
 11
-00:00:24,069 --> 00:00:27,874
-thousands of miles from anyone. About forty people drown. And the
+00:00:24,237 --> 00:00:27,648
+thousands of miles from anyone. About forty people drown.
 
 12
-00:00:27,874 --> 00:00:30,449
-rest of them, nearly three hundred, get off.
+00:00:27,878 --> 00:00:30,459
+And the rest of them, nearly three hundred, get off.
 
 13
-00:00:30,689 --> 00:00:32,542
+00:00:30,789 --> 00:00:32,642
 Okay. So that's a miracle.
 
 14
-00:00:32,782 --> 00:00:33,866
+00:00:32,972 --> 00:00:34,056
 That's what they thought.
 
 15
-00:00:34,106 --> 00:00:36,890
+00:00:34,506 --> 00:00:37,194
 By the time a rescue ship came back, more than a
 
 16
-00:00:36,890 --> 00:00:40,371
+00:00:37,194 --> 00:00:40,555
 hundred of those people had been murdered. It wasn't the sea
 
 17
-00:00:40,371 --> 00:00:43,387
-that got them. It wasn't thirst. It was one man. And
+00:00:40,555 --> 00:00:42,347
+that got them. It wasn't thirst.
 
 18
-00:00:43,387 --> 00:00:44,953
-he used to be a pharmacist.
+00:00:42,577 --> 00:00:43,521
+It was one man.
 
 19
-00:00:45,193 --> 00:00:46,559
-I have so many questions.
+00:00:43,751 --> 00:00:45,333
+And he used to be a pharmacist.
 
 20
-00:00:46,799 --> 00:00:49,690
-This is the story of the Batavia. And it's a dark
+00:00:45,663 --> 00:00:47,029
+I have so many questions.
 
 21
-00:00:49,690 --> 00:00:52,405
-one, so heads up. But there's also a guy in it
+00:00:47,359 --> 00:00:50,389
+This is the story of the Batavia. And it's a dark
 
 22
-00:00:52,405 --> 00:00:55,296
-named Wiebbe Hayes. And I need you to hold on for
+00:00:50,389 --> 00:00:51,441
+one, so heads up.
 
 23
-00:00:55,296 --> 00:00:58,601
-him, because he is one of my favorite people in history.
+00:00:51,671 --> 00:00:54,595
+But there's also a guy in it named Wiebbe Hayes. And
 
 24
-00:01:01,441 --> 00:01:04,897
-In 1628, the biggest company in the world was Dutch. It
+00:00:54,595 --> 00:00:57,070
+I need you to hold on for him, because he is
 
 25
-00:01:04,897 --> 00:01:08,543
-was called the VOC, the Dutch East India Company. They had
+00:00:57,070 --> 00:00:59,151
+one of my favorite people in history.
 
 26
-00:01:08,543 --> 00:01:12,251
-their own ships, and their own soldiers. And they'd sail to
+00:01:02,581 --> 00:01:06,267
+In 1628, the biggest company in the world was Dutch.
 
 27
-00:01:12,251 --> 00:01:15,016
-Asia with silver, and come home with spices.
+00:01:06,497 --> 00:01:09,784
+It was called the VOC, the Dutch East India Company. They
 
 28
-00:01:15,256 --> 00:01:18,626
-And the Batavia was their newest ship. It was her first
+00:01:09,784 --> 00:01:12,322
+had their own ships, and their own soldiers.
 
 29
-00:01:18,626 --> 00:01:21,568
-trip ever. She was going to a city that was also
+00:01:12,552 --> 00:01:15,732
+And they'd sail to Asia with silver, and come home with
 
 30
-00:01:21,568 --> 00:01:23,958
-called Batavia, which is Jakarta today.
+00:01:15,732 --> 00:01:16,136
+spices.
 
 31
-00:01:24,198 --> 00:01:28,032
-There were about three hundred and forty people on board. Sailors,
+00:01:16,366 --> 00:01:18,470
+And the Batavia was their newest ship.
 
 32
-00:01:28,032 --> 00:01:31,749
-and soldiers, and also families. There were women, and kids. And
+00:01:18,700 --> 00:01:21,512
+It was her first trip ever. She was going to a
 
 33
-00:01:31,749 --> 00:01:34,131
-there were twelve chests of silver coins.
+00:01:21,512 --> 00:01:25,058
+city that was also called Batavia, which is Jakarta today.
 
 34
-00:01:34,371 --> 00:01:36,908
-Twelve chests. That's just asking for trouble.
+00:01:25,288 --> 00:01:28,288
+There were about three hundred and forty people on board.
 
 35
-00:01:37,148 --> 00:01:40,088
-So let me introduce you to three men. Because this whole
+00:01:28,518 --> 00:01:32,814
+Sailors, and soldiers, and also families. There were women, and kids.
 
 36
-00:01:40,088 --> 00:01:41,506
-story is about these three.
+00:01:33,044 --> 00:01:35,201
+And there were twelve chests of silver coins.
 
 37
-00:01:41,746 --> 00:01:45,882
-First, Francisco Pelsaert. He's the commander. But he's not a sailor.
+00:01:35,531 --> 00:01:38,068
+Twelve chests. That's just asking for trouble.
 
 38
-00:01:45,882 --> 00:01:49,599
-He's a businessman. The company put a businessman in charge of
+00:01:38,398 --> 00:01:41,338
+So let me introduce you to three men. Because this whole
 
 39
-00:01:49,599 --> 00:01:51,218
-the ship, over the captain.
+00:01:41,338 --> 00:01:42,756
+story is about these three.
 
 40
-00:01:51,458 --> 00:01:52,768
-I bet the captain loved that.
+00:01:42,986 --> 00:01:47,301
+First, Francisco Pelsaert. He's the commander. But he's not a sailor.
 
 41
-00:01:53,008 --> 00:01:56,917
-The captain hated it. That's number two, Adriaen Jacobsz. He's a
+00:01:47,531 --> 00:01:50,956
+He's a businessman. The company put a businessman in charge of
 
 42
-00:01:56,917 --> 00:02:00,337
-really good sailor, and a really bad drunk. And at their
+00:01:50,956 --> 00:01:52,448
+the ship, over the captain.
 
 43
-00:02:00,337 --> 00:02:03,696
-stop in South Africa, Pelsaert yelled at him for it, in
+00:01:52,778 --> 00:01:54,088
+I bet the captain loved that.
 
 44
-00:02:03,696 --> 00:02:04,795
-front of everyone.
+00:01:54,418 --> 00:01:55,543
+The captain hated it.
 
 45
-00:02:05,035 --> 00:02:06,126
-And who's the third one?
+00:01:55,773 --> 00:01:59,811
+That's number two, Adriaen Jacobsz. He's a really good sailor, and
 
 46
-00:02:06,366 --> 00:02:10,754
-Number three is Jeronimus Cornelisz. He's thirty years old. He'd owned
+00:01:59,811 --> 00:02:00,973
+a really bad drunk.
 
 47
-00:02:10,754 --> 00:02:13,951
-a pharmacy. And then his baby died, and there was a
+00:02:01,203 --> 00:02:04,505
+And at their stop in South Africa, Pelsaert yelled at him
 
 48
-00:02:13,951 --> 00:02:17,649
-scandal about it, and he lost the shop. He lost everything.
+00:02:04,505 --> 00:02:06,185
+for it, in front of everyone.
 
 49
-00:02:17,649 --> 00:02:21,097
-And right around then, a friend of a friend, a painter,
+00:02:06,515 --> 00:02:07,606
+And who's the third one?
 
 50
-00:02:21,097 --> 00:02:23,416
-got arrested for his ideas about God.
+00:02:07,936 --> 00:02:11,924
+Number three is Jeronimus Cornelisz. He's thirty years old.
 
 51
-00:02:23,656 --> 00:02:24,659
-What kind of ideas?
+00:02:12,154 --> 00:02:13,357
+He'd owned a pharmacy.
 
 52
-00:02:24,899 --> 00:02:28,433
-The kind where, if God made everything, then nothing you do
+00:02:13,587 --> 00:02:16,600
+And then his baby died, and there was a scandal about
 
 53
-00:02:28,433 --> 00:02:32,207
-can really be wrong. And Jeronimus seems to have believed that.
+00:02:16,600 --> 00:02:19,158
+it, and he lost the shop. He lost everything.
 
 54
-00:02:32,207 --> 00:02:34,842
-So he signed up with the VOC, and got out of
+00:02:19,388 --> 00:02:22,717
+And right around then, a friend of a friend, a painter,
 
 55
-00:02:34,842 --> 00:02:35,141
-town.
+00:02:22,717 --> 00:02:24,956
+got arrested for his ideas about God.
 
 56
-00:02:35,381 --> 00:02:38,164
-So he's broke, he's in trouble, and he doesn't believe in
+00:02:25,286 --> 00:02:26,290
+What kind of ideas?
 
 57
-00:02:38,164 --> 00:02:38,457
-"bad."
+00:02:26,620 --> 00:02:29,919
+The kind where, if God made everything, then nothing you do
 
 58
-00:02:38,697 --> 00:02:42,089
-And he was charming. Everyone said so. He was a really,
+00:02:29,919 --> 00:02:31,037
+can really be wrong.
 
 59
-00:02:42,089 --> 00:02:43,260
-really good talker.
+00:02:31,267 --> 00:02:33,791
+And Jeronimus seems to have believed that.
 
 60
-00:02:43,500 --> 00:02:45,474
-That's the scariest thing you've said so far.
+00:02:34,021 --> 00:02:36,554
+So he signed up with the VOC, and got out of
 
 61
-00:02:45,714 --> 00:02:48,633
-It should be. Because out of everyone on that ship, he
+00:02:36,554 --> 00:02:36,841
+town.
 
 62
-00:02:48,633 --> 00:02:51,498
-looked like the safe one. He wasn't a drunk, like the
+00:02:37,171 --> 00:02:39,954
+So he's broke, he's in trouble, and he doesn't believe in
 
 63
-00:02:51,498 --> 00:02:54,471
-captain. He was polite, and he was educated. If you had
+00:02:39,954 --> 00:02:40,247
+"bad."
 
 64
-00:02:54,471 --> 00:02:57,661
-to pick somebody to trust with your kids, you'd have picked
+00:02:40,577 --> 00:02:42,889
+And he was charming. Everyone said so.
 
 65
-00:02:57,661 --> 00:02:57,877
-him.
+00:02:43,119 --> 00:02:45,130
+He was a really, really good talker.
 
 66
-00:03:00,717 --> 00:03:03,643
-So you've got a captain who hates his boss. And you've
+00:02:45,460 --> 00:02:47,434
+That's the scariest thing you've said so far.
 
 67
-00:03:03,643 --> 00:03:06,785
-got a broke man who's great at talking people into things.
+00:02:47,764 --> 00:02:50,632
+It should be. Because out of everyone on that ship, he
 
 68
-00:03:06,785 --> 00:03:09,820
-And they've got nothing to do for months except sit next
+00:02:50,632 --> 00:02:51,960
+looked like the safe one.
 
 69
-00:03:09,820 --> 00:03:10,903
-to a pile of silver.
+00:02:52,190 --> 00:02:55,101
+He wasn't a drunk, like the captain. He was polite, and
 
 70
-00:03:11,143 --> 00:03:12,337
-I see where this is going.
+00:02:55,101 --> 00:02:57,906
+he was educated. If you had to pick somebody to trust
 
 71
-00:03:12,577 --> 00:03:15,430
-They were going to take the ship. That's what came out
+00:02:57,906 --> 00:02:59,917
+with your kids, you'd have picked him.
 
 72
-00:03:15,430 --> 00:03:18,548
-at the trial, anyway. Get rid of Pelsaert, keep the silver,
+00:03:03,347 --> 00:03:06,178
+So you've got a captain who hates his boss. And you've
 
 73
-00:03:18,548 --> 00:03:21,507
-turn pirate. They started picking out who was with them.
+00:03:06,178 --> 00:03:09,219
+got a broke man who's great at talking people into things.
 
 74
-00:03:21,747 --> 00:03:25,219
-And after South Africa, the other ships in the fleet just...
+00:03:09,449 --> 00:03:12,451
+And they've got nothing to do for months except sit next
 
 75
-00:03:25,219 --> 00:03:28,575
-drifted out of sight. The captain was the one steering. So
+00:03:12,451 --> 00:03:13,523
+to a pile of silver.
 
 76
-00:03:28,575 --> 00:03:30,600
-now the Batavia was all by herself.
+00:03:13,853 --> 00:03:15,047
+I see where this is going.
 
 77
-00:03:30,840 --> 00:03:34,611
-And then there's Lucretia Jans. She's twenty-seven, and she's on her
+00:03:15,377 --> 00:03:18,013
+They were going to take the ship. That's what came out
 
 78
-00:03:34,611 --> 00:03:37,939
-way to meet her husband. The captain had been bothering her,
+00:03:18,013 --> 00:03:19,039
+at the trial, anyway.
 
 79
-00:03:37,939 --> 00:03:40,602
-and she'd told him no. And one night, a group of
+00:03:19,269 --> 00:03:22,132
+Get rid of Pelsaert, keep the silver, turn pirate.
 
 80
-00:03:40,602 --> 00:03:43,541
-men in masks grabbed her on the deck, and smeared her
+00:03:22,362 --> 00:03:24,287
+They started picking out who was with them.
 
 81
-00:03:43,541 --> 00:03:44,595
-with tar and filth.
+00:03:24,517 --> 00:03:27,796
+And after South Africa, the other ships in the fleet just...
 
 82
-00:03:44,835 --> 00:03:45,334
-What?
+00:03:27,796 --> 00:03:28,944
+drifted out of sight.
 
 83
-00:03:45,574 --> 00:03:48,423
-It was cruel, and people think it was also a trick.
+00:03:29,174 --> 00:03:32,475
+The captain was the one steering. So now the Batavia was
 
 84
-00:03:48,423 --> 00:03:51,887
-They wanted Pelsaert to punish the entire crew for it. Because
+00:03:32,475 --> 00:03:33,360
+all by herself.
 
 85
-00:03:51,887 --> 00:03:55,016
-then everybody would be angry enough to join the mutiny.
+00:03:33,590 --> 00:03:37,367
+And then there's Lucretia Jans. She's twenty-seven, and she's on her
 
 86
-00:03:55,256 --> 00:03:55,968
-And did he?
+00:03:37,367 --> 00:03:38,701
+way to meet her husband.
 
 87
-00:03:56,208 --> 00:03:59,579
-No. He was really sick, and he was careful. She'd recognized
+00:03:38,931 --> 00:03:41,739
+The captain had been bothering her, and she'd told him no.
 
 88
-00:03:59,579 --> 00:04:02,781
-one man's voice. But Pelsaert said he'd deal with it when
+00:03:41,969 --> 00:03:44,702
+And one night, a group of men in masks grabbed her
 
 89
-00:04:02,781 --> 00:04:05,871
-they got to the city. So the plotters were just waiting
+00:03:44,702 --> 00:03:47,325
+on the deck, and smeared her with tar and filth.
 
 90
-00:04:05,871 --> 00:04:06,826
-for their moment.
+00:03:47,655 --> 00:03:48,154
+What?
 
 91
-00:04:07,066 --> 00:04:08,310
-And then they hit the reef.
+00:03:48,484 --> 00:03:51,255
+It was cruel, and people think it was also a trick.
 
 92
-00:04:11,460 --> 00:04:14,272
-So the sun comes up. And they can see where they
+00:03:51,485 --> 00:03:54,864
+They wanted Pelsaert to punish the entire crew for it. Because
 
 93
-00:04:14,272 --> 00:04:17,495
-are. It's a bunch of little flat islands made of broken
+00:03:54,864 --> 00:03:57,915
+then everybody would be angry enough to join the mutiny.
 
 94
-00:04:17,495 --> 00:04:21,127
-coral. There are no trees. There's no fresh water. The highest
+00:03:58,245 --> 00:03:58,958
+And did he?
 
 95
-00:04:21,127 --> 00:04:23,119
-point is about as tall as you are.
-
-96
-00:04:23,359 --> 00:04:26,230
-They got about a hundred and eighty people onto one of
-
-97
-00:04:26,230 --> 00:04:29,260
-them in the first day. It's called Beacon Island now. You
-
-98
-00:04:29,260 --> 00:04:31,280
-could walk across it in a few minutes.
-
-99
-00:04:31,520 --> 00:04:32,533
-And what about water?
-
-100
-00:04:32,773 --> 00:04:35,573
-They had a few barrels. And it was gone in days.
-
-101
-00:04:35,573 --> 00:04:39,539
-People were drinking seawater, and worse. Around twenty of them died
-
-102
-00:04:39,539 --> 00:04:40,473
-that first week.
-
-103
-00:04:40,713 --> 00:04:43,801
-So Pelsaert and the captain take the good boat, to look
-
-104
-00:04:43,801 --> 00:04:46,945
-for water. And they take almost all of the officers, and
-
-105
-00:04:46,945 --> 00:04:50,089
-the best sailors. And they don't find any. And then they
-
-106
-00:04:50,089 --> 00:04:50,707
-keep going.
-
-107
-00:04:50,947 --> 00:04:51,597
-They LEFT?
-
-108
-00:04:51,837 --> 00:04:55,578
-They sailed for the city of Batavia. Almost two thousand miles,
-
-109
-00:04:55,578 --> 00:04:58,844
-in an open boat, with forty-eight people in it. It took
-
-110
-00:04:58,844 --> 00:05:02,467
-thirty-three days. And they all lived. As a piece of sailing,
-
-111
-00:05:02,467 --> 00:05:03,417
-it's incredible.
-
-112
-00:05:03,657 --> 00:05:04,984
-And the people on the island?
-
-113
-00:05:05,224 --> 00:05:07,789
-They left a note. Under a barrel of bread.
-
-114
-00:05:08,029 --> 00:05:08,503
-Wow.
-
-115
-00:05:09,053 --> 00:05:11,675
-To be fair to him, it was probably the only way
-
-116
-00:05:11,675 --> 00:05:14,465
-to get help. But he didn't tell them face to face.
-
-117
-00:05:14,465 --> 00:05:17,589
-And think about what he left behind. There were over two
-
-118
-00:05:17,589 --> 00:05:21,159
-hundred people, no officers, no plan. And about seventy men were
-
-119
-00:05:21,159 --> 00:05:23,279
-still out on the wreck, getting drunk.
-
-120
-00:05:23,519 --> 00:05:24,319
-Out on the WRECK?
-
-121
-00:05:24,559 --> 00:05:27,920
-That's where the silver was. That's where the wine was. And
-
-122
-00:05:27,920 --> 00:05:30,597
-Jeronimus was out there too. He wouldn't leave.
-
-123
-00:05:33,437 --> 00:05:36,692
-After nine days, the ship broke apart. A lot of those
-
-124
-00:05:36,692 --> 00:05:39,886
-men drowned. But Jeronimus held on to a piece of the
-
-125
-00:05:39,886 --> 00:05:43,264
-bow, and he floated in to the island. And everybody was
-
-126
-00:05:43,264 --> 00:05:44,493
-so happy to see him.
-
-127
-00:05:44,733 --> 00:05:45,211
-Why?
-
-128
-00:05:45,451 --> 00:05:48,696
-Because he was an officer! He was the highest rank left.
-
-129
-00:05:48,696 --> 00:05:52,173
-Finally, here's somebody who knows what to do. And they gave
-
-130
-00:05:52,173 --> 00:05:55,012
-him dry clothes, and food, and put him in charge.
-
-131
-00:05:55,252 --> 00:05:58,074
-And at first, he was great. He got the tents up.
-
-132
-00:05:58,074 --> 00:06:01,074
-He collected all of the food in one place, to share
-
-133
-00:06:01,074 --> 00:06:04,250
-it out fairly. And he collected all the boats. And all
-
-134
-00:06:04,250 --> 00:06:05,132
-of the weapons.
-
-135
-00:06:05,372 --> 00:06:06,701
-Oh. Oh no.
-
-136
-00:06:06,941 --> 00:06:08,057
-To keep them safe.
-
-137
-00:06:08,297 --> 00:06:09,497
-That took him, what, a week?
-
-138
-00:06:10,047 --> 00:06:13,205
-About that. And here's how he was thinking. When a rescue
-
-139
-00:06:13,205 --> 00:06:15,753
-ship came, he was going to steal it. He'd be a
-
-140
-00:06:15,753 --> 00:06:18,856
-pirate after all. But he had two problems. There was too
-
-141
-00:06:18,856 --> 00:06:22,014
-little food. And there were too many people who'd say no.
-
-142
-00:06:22,254 --> 00:06:24,278
-So he needed there to be fewer people.
-
-143
-00:06:24,518 --> 00:06:27,615
-He starts out quiet. He splits everyone up. He sends a
-
-144
-00:06:27,615 --> 00:06:30,941
-big group out to one island, and tells them there's water.
-
-145
-00:06:30,941 --> 00:06:34,267
-And there isn't. And he sends about twenty soldiers off to
-
-146
-00:06:34,267 --> 00:06:37,822
-the big islands in the distance, because they're the only ones
-
-147
-00:06:37,822 --> 00:06:41,205
-who might fight him. He takes their weapons first. He says,
-
-148
-00:06:41,205 --> 00:06:44,073
-light a fire if you find water, and we'll come get
-
-149
-00:06:44,073 --> 00:06:44,302
-you.
-
-150
-00:06:44,542 --> 00:06:46,118
-And he's not going to come get them.
-
-151
-00:06:46,358 --> 00:06:49,661
-He'd already looked. He was sure there wasn't any water. He'd
-
-152
-00:06:49,661 --> 00:06:50,906
-sent them there to die.
-
-153
-00:06:51,146 --> 00:06:54,373
-And the leader of those soldiers was a regular guy, with
-
-154
-00:06:54,373 --> 00:06:57,024
-no rank at all. And his name was Wiebbe Hayes.
-
-155
-00:07:00,174 --> 00:07:02,916
-So then it starts. And I'm not going to describe it
-
-156
-00:07:02,916 --> 00:07:05,927
-all. But I want you to understand how it worked, because
-
-157
-00:07:05,927 --> 00:07:07,109
-that's the scary part.
-
-158
-00:07:07,349 --> 00:07:10,490
-At first, they did it in secret. Someone would get sent
-
-159
-00:07:10,490 --> 00:07:13,630
-out fishing on a raft, and not come back. Someone would
-
-160
-00:07:13,630 --> 00:07:17,170
-get accused of stealing wine. And people wanted to believe it.
-
-161
-00:07:17,170 --> 00:07:19,226
-Because Jeronimus was so reasonable.
-
-162
-00:07:19,466 --> 00:07:22,445
-And he never killed anyone with his own hands. He tried
-
-163
-00:07:22,445 --> 00:07:25,261
-one time, with poison, and it didn't work. So he had
-
-164
-00:07:25,261 --> 00:07:28,294
-other people do it. He'd pick out some scared young guy,
-
-165
-00:07:28,294 --> 00:07:30,948
-and give him a knife. And once you'd done it, you
-
-166
-00:07:30,948 --> 00:07:31,436
-were his.
-
-167
-00:07:31,676 --> 00:07:33,039
-So he made them all guilty.
-
-168
-00:07:33,279 --> 00:07:36,638
-And after a few weeks, it wasn't secret anymore. They'd stopped
-
-169
-00:07:36,638 --> 00:07:38,237
-pretending there was a reason.
-
-170
-00:07:38,477 --> 00:07:40,556
-How do you even sleep, in a place like that?
-
-171
-00:07:40,796 --> 00:07:44,051
-You didn't, I think. There was nowhere to go. You could
-
-172
-00:07:44,051 --> 00:07:47,543
-see the entire island from anywhere on it. So everyone just
-
-173
-00:07:47,543 --> 00:07:50,206
-got very, very quiet, and tried to be useful.
-
-174
-00:07:50,446 --> 00:07:54,243
-And meanwhile, he's opened up the chests. He's walking around on
-
-175
-00:07:54,243 --> 00:07:57,803
-this pile of coral in Pelsaert's best red clothes, with gold
-
-176
-00:07:57,803 --> 00:08:00,829
-trim. He made everybody sign an oath to him. And he
-
-177
-00:08:00,829 --> 00:08:03,321
-gave himself a new title. Captain-General.
-
-178
-00:08:03,561 --> 00:08:04,263
-Of a beach.
-
-179
-00:08:04,503 --> 00:08:05,249
-Of a beach.
-
-180
-00:08:05,489 --> 00:08:08,902
-There was a minister on the island, named Gijsbert. One night
-
-181
-00:08:08,902 --> 00:08:12,091
-they invited him to dinner. And while he was eating, they
-
-182
-00:08:12,091 --> 00:08:14,777
-killed his wife, and six of his kids. And he had
-
-183
-00:08:14,777 --> 00:08:17,631
-to go on living there, and he wasn't allowed to cry
-
-184
-00:08:17,631 --> 00:08:18,134
-about it.
-
-185
-00:08:18,374 --> 00:08:19,461
-I don't know what to say.
-
-186
-00:08:20,011 --> 00:08:23,401
-And they kept Lucretia, and some other women, as prisoners. She
-
-187
-00:08:23,401 --> 00:08:26,414
-held out for twelve days, until they told her what would
-
-188
-00:08:26,414 --> 00:08:28,189
-happen to her if she didn't stop.
-
-189
-00:08:28,429 --> 00:08:31,393
-It was more than a hundred people. It might have been
-
-190
-00:08:31,393 --> 00:08:35,810
-a hundred and twenty-five. The survivors called the island Batavia's Graveyard.
-
-191
-00:08:36,050 --> 00:08:38,144
-Please tell me it's time for the soldier guy.
-
-192
-00:08:38,384 --> 00:08:40,009
-It's time for the soldier guy.
-
-193
-00:08:42,849 --> 00:08:46,037
-So Wiebbe Hayes and his soldiers have been dumped on an
-
-194
-00:08:46,037 --> 00:08:49,457
-island to die. And they walk around for almost three weeks.
-
-195
-00:08:49,457 --> 00:08:52,877
-And they find water. There are these wells, under big slabs
-
-196
-00:08:52,877 --> 00:08:56,471
-of rock. It's fresh. And there are fish everywhere, and birds'
-
-197
-00:08:56,471 --> 00:08:59,253
-eggs, and these weird little hopping cat things.
-
-198
-00:08:59,493 --> 00:09:00,570
-Hopping cat things?
-
-199
-00:09:00,810 --> 00:09:04,607
-Wallabies! They'd never seen one before. No one from Europe had
-
-200
-00:09:04,607 --> 00:09:08,344
-ever really written about one. They called them cats. And they
-
-201
-00:09:08,344 --> 00:09:09,188
-ate very well.
-
-202
-00:09:09,428 --> 00:09:11,904
-So he sent them away to die, and they're having a
-
-203
-00:09:11,904 --> 00:09:12,358
-barbecue.
-
-204
-00:09:12,598 --> 00:09:15,929
-So they do what they were told. They light the signal
-
-205
-00:09:15,929 --> 00:09:19,385
-fires. They found water! Come get us! And nobody comes.
-
-206
-00:09:19,625 --> 00:09:22,728
-And then, one night, people start crawling up out of the
-
-207
-00:09:22,728 --> 00:09:25,887
-ocean. They'd swum for it. They were hanging on to pieces
-
-208
-00:09:25,887 --> 00:09:29,156
-of wood. And they told Wiebbe Hayes what was happening over
-
-209
-00:09:29,156 --> 00:09:29,488
-there.
-
-210
-00:09:29,728 --> 00:09:30,571
-What did he do?
-
-211
-00:09:30,811 --> 00:09:34,005
-He got ready. He's got no guns. So they made pikes,
-
-212
-00:09:34,005 --> 00:09:37,324
-out of planks and big long nails from the wreck. They
-
-213
-00:09:37,324 --> 00:09:40,894
-made clubs. They piled up coral rock into walls. And they
-
-214
-00:09:40,894 --> 00:09:42,585
-posted guards by the water.
-
-215
-00:09:42,825 --> 00:09:45,934
-And some people from the other islands had made it over
-
-216
-00:09:45,934 --> 00:09:49,042
-to him by now. So there were around forty-five of them.
-
-217
-00:09:49,042 --> 00:09:51,812
-And they didn't have to follow him. He was just a
-
-218
-00:09:51,812 --> 00:09:54,299
-regular soldier. They voted with their feet.
-
-219
-00:09:54,539 --> 00:09:57,421
-And those walls are still there. You can go and see
-
-220
-00:09:57,421 --> 00:10:01,321
-them. They're the oldest European buildings in all of Australia. Some
-
-221
-00:10:01,321 --> 00:10:04,712
-regular soldier built them out of rocks, a hundred and fifty
-
-222
-00:10:04,712 --> 00:10:08,217
-years before the First Fleet, so he could protect his friends.
-
-223
-00:10:08,457 --> 00:10:10,284
-Okay, now I get why he's your favorite.
-
-224
-00:10:10,524 --> 00:10:14,533
-So Jeronimus finally realizes that those men are alive. And that
-
-225
-00:10:14,533 --> 00:10:17,727
-if a rescue ship comes, they'll get to it first. So
-
-226
-00:10:17,727 --> 00:10:21,297
-he attacks. And his men have to walk across the mudflats,
-
-227
-00:10:21,297 --> 00:10:25,118
-up to their knees, with Hayes's guys up above, throwing rocks
-
-228
-00:10:25,118 --> 00:10:25,619
-at them.
-
-229
-00:10:25,859 --> 00:10:26,356
-And?
-
-230
-00:10:26,596 --> 00:10:29,767
-And they ran away. So they tried again. And they ran
-
-231
-00:10:29,767 --> 00:10:30,438
-away again.
-
-232
-00:10:30,678 --> 00:10:34,180
-So Jeronimus goes, fine. I'll do it myself. I'll talk to
-
-233
-00:10:34,180 --> 00:10:38,495
-them. Because he'd never met anybody he couldn't talk into something.
-
-234
-00:10:38,735 --> 00:10:41,294
-And he goes over there with a few of his men.
-
-235
-00:10:41,294 --> 00:10:44,877
-He brings them cloth, and wine. He's offering peace. And behind
-
-236
-00:10:44,877 --> 00:10:48,460
-his back, he's offering Hayes's soldiers money to switch sides.
-
-237
-00:10:48,700 --> 00:10:49,806
-Did any of them take it?
-
-238
-00:10:50,046 --> 00:10:52,858
-Not one. They grabbed him, and they tied him up.
-
-239
-00:10:53,098 --> 00:10:53,617
-YES!
-
-240
-00:10:53,857 --> 00:10:56,268
-And do you know what they did with him? They put
-
-241
-00:10:56,268 --> 00:10:59,180
-the Captain-General in a hole in the ground, and they made
-
-242
-00:10:59,180 --> 00:11:01,942
-him pluck birds for their dinner. That was his job now.
-
-243
-00:11:02,182 --> 00:11:03,207
-Oh, that's beautiful.
-
-244
-00:11:06,047 --> 00:11:09,261
-So now it's September 17th. What's left of the gang has
-
-245
-00:11:09,261 --> 00:11:12,359
-a new leader, and he's got two working guns. And they
-
-246
-00:11:12,359 --> 00:11:15,808
-attack one more time. And it's going badly. Four of Hayes's
-
-247
-00:11:15,808 --> 00:11:18,497
-men are shot. And right in the middle of it...
-
-248
-00:11:18,737 --> 00:11:19,552
-There's a sail.
-
-249
-00:11:19,792 --> 00:11:20,309
+00:03:59,288 --> 00:03:59,788
 No.
 
+96
+00:04:00,018 --> 00:04:03,222
+He was really sick, and he was careful. She'd recognized one
+
+97
+00:04:03,222 --> 00:04:06,319
+man's voice. But Pelsaert said he'd deal with it when they
+
+98
+00:04:06,319 --> 00:04:09,202
+got to the city. So the plotters were just waiting for
+
+99
+00:04:09,202 --> 00:04:09,896
+their moment.
+
+100
+00:04:10,126 --> 00:04:11,370
+And then they hit the reef.
+
+101
+00:04:14,800 --> 00:04:17,398
+So the sun comes up. And they can see where they
+
+102
+00:04:17,398 --> 00:04:17,614
+are.
+
+103
+00:04:17,844 --> 00:04:21,057
+It's a bunch of little flat islands made of broken coral.
+
+104
+00:04:21,287 --> 00:04:24,818
+There are no trees. There's no fresh water. The highest point
+
+105
+00:04:24,818 --> 00:04:26,439
+is about as tall as you are.
+
+106
+00:04:26,669 --> 00:04:29,565
+They got about a hundred and eighty people onto one of
+
+107
+00:04:29,565 --> 00:04:32,407
+them in the first day. It's called Beacon Island now.
+
+108
+00:04:32,637 --> 00:04:34,580
+You could walk across it in a few minutes.
+
+109
+00:04:34,910 --> 00:04:35,923
+And what about water?
+
+110
+00:04:36,253 --> 00:04:37,450
+They had a few barrels.
+
+111
+00:04:37,680 --> 00:04:41,082
+And it was gone in days. People were drinking seawater, and
+
+112
+00:04:41,082 --> 00:04:41,428
+worse.
+
+113
+00:04:41,658 --> 00:04:43,933
+Around twenty of them died that first week.
+
+114
+00:04:44,163 --> 00:04:47,227
+So Pelsaert and the captain take the good boat, to look
+
+115
+00:04:47,227 --> 00:04:47,784
+for water.
+
+116
+00:04:48,014 --> 00:04:50,944
+And they take almost all of the officers, and the best
+
+117
+00:04:50,944 --> 00:04:52,735
+sailors. And they don't find any.
+
+118
+00:04:52,965 --> 00:04:54,137
+And then they keep going.
+
+119
+00:04:54,467 --> 00:04:55,117
+They LEFT?
+
+120
+00:04:55,447 --> 00:04:59,174
+They sailed for the city of Batavia. Almost two thousand miles,
+
+121
+00:04:59,174 --> 00:05:01,955
+in an open boat, with forty-eight people in it.
+
+122
+00:05:02,185 --> 00:05:05,425
+It took thirty-three days. And they all lived. As a piece
+
+123
+00:05:05,425 --> 00:05:07,017
+of sailing, it's incredible.
+
+124
+00:05:07,347 --> 00:05:08,674
+And the people on the island?
+
+125
+00:05:09,004 --> 00:05:10,043
+They left a note.
+
+126
+00:05:10,273 --> 00:05:11,559
+Under a barrel of bread.
+
+127
+00:05:11,889 --> 00:05:12,363
+Wow.
+
+128
+00:05:12,693 --> 00:05:15,304
+To be fair to him, it was probably the only way
+
+129
+00:05:15,304 --> 00:05:18,082
+to get help. But he didn't tell them face to face.
+
+130
+00:05:18,082 --> 00:05:20,082
+And think about what he left behind.
+
+131
+00:05:20,312 --> 00:05:23,657
+There were over two hundred people, no officers, no plan.
+
+132
+00:05:23,887 --> 00:05:26,617
+And about seventy men were still out on the wreck, getting
+
+133
+00:05:26,617 --> 00:05:26,899
+drunk.
+
+134
+00:05:27,229 --> 00:05:28,029
+Out on the WRECK?
+
+135
+00:05:28,359 --> 00:05:31,094
+That's where the silver was. That's where the wine was.
+
+136
+00:05:31,324 --> 00:05:34,387
+And Jeronimus was out there too. He wouldn't leave.
+
+137
+00:05:37,817 --> 00:05:41,096
+After nine days, the ship broke apart. A lot of those
+
+138
+00:05:41,096 --> 00:05:41,838
+men drowned.
+
+139
+00:05:42,068 --> 00:05:44,877
+But Jeronimus held on to a piece of the bow, and
+
+140
+00:05:44,877 --> 00:05:46,515
+he floated in to the island.
+
+141
+00:05:46,745 --> 00:05:48,853
+And everybody was so happy to see him.
+
+142
+00:05:49,183 --> 00:05:49,661
+Why?
+
+143
+00:05:49,991 --> 00:05:53,071
+Because he was an officer! He was the highest rank left.
+
+144
+00:05:53,301 --> 00:05:56,736
+Finally, here's somebody who knows what to do. And they gave
+
+145
+00:05:56,736 --> 00:05:59,542
+him dry clothes, and food, and put him in charge.
+
+146
+00:05:59,772 --> 00:06:01,231
+And at first, he was great.
+
+147
+00:06:01,461 --> 00:06:04,280
+He got the tents up. He collected all of the food
+
+148
+00:06:04,280 --> 00:06:07,387
+in one place, to share it out fairly. And he collected
+
+149
+00:06:07,387 --> 00:06:08,192
+all the boats.
+
+150
+00:06:08,422 --> 00:06:09,632
+And all of the weapons.
+
+151
+00:06:09,962 --> 00:06:11,291
+Oh. Oh no.
+
+152
+00:06:11,621 --> 00:06:12,737
+To keep them safe.
+
+153
+00:06:13,067 --> 00:06:14,267
+That took him, what, a week?
+
+154
+00:06:14,597 --> 00:06:17,025
+About that. And here's how he was thinking.
+
+155
+00:06:17,255 --> 00:06:19,957
+When a rescue ship came, he was going to steal it.
+
+156
+00:06:19,957 --> 00:06:21,417
+He'd be a pirate after all.
+
+157
+00:06:21,647 --> 00:06:24,482
+But he had two problems. There was too little food. And
+
+158
+00:06:24,482 --> 00:06:26,544
+there were too many people who'd say no.
+
+159
+00:06:26,774 --> 00:06:28,798
+So he needed there to be fewer people.
+
+160
+00:06:29,248 --> 00:06:32,009
+He starts out quiet. He splits everyone up.
+
+161
+00:06:32,239 --> 00:06:34,891
+He sends a big group out to one island, and tells
+
+162
+00:06:34,891 --> 00:06:38,246
+them there's water. And there isn't. And he sends about twenty
+
+163
+00:06:38,246 --> 00:06:41,710
+soldiers off to the big islands in the distance, because they're
+
+164
+00:06:41,710 --> 00:06:43,550
+the only ones who might fight him.
+
+165
+00:06:43,780 --> 00:06:45,304
+He takes their weapons first.
+
+166
+00:06:45,534 --> 00:06:48,286
+He says, light a fire if you find water, and we'll
+
+167
+00:06:48,286 --> 00:06:49,002
+come get you.
+
+168
+00:06:49,332 --> 00:06:50,908
+And he's not going to come get them.
+
+169
+00:06:51,238 --> 00:06:54,100
+He'd already looked. He was sure there wasn't any water.
+
+170
+00:06:54,330 --> 00:06:55,776
+He'd sent them there to die.
+
+171
+00:06:56,006 --> 00:06:59,127
+And the leader of those soldiers was a regular guy, with
+
+172
+00:06:59,127 --> 00:06:59,963
+no rank at all.
+
+173
+00:07:00,193 --> 00:07:01,874
+And his name was Wiebbe Hayes.
+
+174
+00:07:05,304 --> 00:07:06,292
+So then it starts.
+
+175
+00:07:06,522 --> 00:07:08,990
+And I'm not going to describe it all. But I want
+
+176
+00:07:08,990 --> 00:07:12,229
+you to understand how it worked, because that's the scary part.
+
+177
+00:07:12,459 --> 00:07:14,230
+At first, they did it in secret.
+
+178
+00:07:14,460 --> 00:07:17,199
+Someone would get sent out fishing on a raft, and not
+
+179
+00:07:17,199 --> 00:07:19,990
+come back. Someone would get accused of stealing wine.
+
+180
+00:07:20,220 --> 00:07:24,316
+And people wanted to believe it. Because Jeronimus was so reasonable.
+
+181
+00:07:24,546 --> 00:07:27,588
+And he never killed anyone with his own hands. He tried
+
+182
+00:07:27,588 --> 00:07:30,463
+one time, with poison, and it didn't work. So he had
+
+183
+00:07:30,463 --> 00:07:31,514
+other people do it.
+
+184
+00:07:31,744 --> 00:07:34,300
+He'd pick out some scared young guy, and give him a
+
+185
+00:07:34,300 --> 00:07:36,506
+knife. And once you'd done it, you were his.
+
+186
+00:07:36,836 --> 00:07:38,199
+So he made them all guilty.
+
+187
+00:07:38,529 --> 00:07:41,888
+And after a few weeks, it wasn't secret anymore. They'd stopped
+
+188
+00:07:41,888 --> 00:07:43,487
+pretending there was a reason.
+
+189
+00:07:43,817 --> 00:07:45,896
+How do you even sleep, in a place like that?
+
+190
+00:07:46,226 --> 00:07:48,663
+You didn't, I think. There was nowhere to go.
+
+191
+00:07:48,893 --> 00:07:52,141
+You could see the entire island from anywhere on it. So
+
+192
+00:07:52,141 --> 00:07:55,626
+everyone just got very, very quiet, and tried to be useful.
+
+193
+00:07:55,856 --> 00:07:57,989
+And meanwhile, he's opened up the chests.
+
+194
+00:07:58,219 --> 00:08:01,629
+He's walking around on this pile of coral in Pelsaert's best
+
+195
+00:08:01,629 --> 00:08:03,221
+red clothes, with gold trim.
+
+196
+00:08:03,451 --> 00:08:05,559
+He made everybody sign an oath to him.
+
+197
+00:08:05,789 --> 00:08:08,701
+And he gave himself a new title. Captain-General.
+
+198
+00:08:09,031 --> 00:08:09,733
+Of a beach.
+
+199
+00:08:10,063 --> 00:08:10,809
+Of a beach.
+
+200
+00:08:11,039 --> 00:08:13,837
+There was a minister on the island, named Gijsbert.
+
+201
+00:08:14,067 --> 00:08:17,060
+One night they invited him to dinner. And while he was
+
+202
+00:08:17,060 --> 00:08:19,832
+eating, they killed his wife, and six of his kids.
+
+203
+00:08:20,062 --> 00:08:22,447
+And he had to go on living there, and he wasn't
+
+204
+00:08:22,447 --> 00:08:23,664
+allowed to cry about it.
+
+205
+00:08:23,994 --> 00:08:25,081
+I don't know what to say.
+
+206
+00:08:25,411 --> 00:08:28,611
+And they kept Lucretia, and some other women, as prisoners.
+
+207
+00:08:28,841 --> 00:08:31,592
+She held out for twelve days, until they told her what
+
+208
+00:08:31,592 --> 00:08:33,579
+would happen to her if she didn't stop.
+
+209
+00:08:33,809 --> 00:08:36,459
+It was more than a hundred people. It might have been
+
+210
+00:08:36,459 --> 00:08:37,759
+a hundred and twenty-five.
+
+211
+00:08:37,989 --> 00:08:41,180
+The survivors called the island Batavia's Graveyard.
+
+212
+00:08:41,510 --> 00:08:43,604
+Please tell me it's time for the soldier guy.
+
+213
+00:08:43,934 --> 00:08:45,559
+It's time for the soldier guy.
+
+214
+00:08:48,989 --> 00:08:52,154
+So Wiebbe Hayes and his soldiers have been dumped on an
+
+215
+00:08:52,154 --> 00:08:52,960
+island to die.
+
+216
+00:08:53,190 --> 00:08:55,211
+And they walk around for almost three weeks.
+
+217
+00:08:55,441 --> 00:08:59,063
+And they find water. There are these wells, under big slabs
+
+218
+00:08:59,063 --> 00:09:00,291
+of rock. It's fresh.
+
+219
+00:09:00,521 --> 00:09:03,949
+And there are fish everywhere, and birds' eggs, and these weird
+
+220
+00:09:03,949 --> 00:09:05,363
+little hopping cat things.
+
+221
+00:09:05,693 --> 00:09:06,770
+Hopping cat things?
+
+222
+00:09:07,100 --> 00:09:07,825
+Wallabies!
+
+223
+00:09:08,055 --> 00:09:11,356
+They'd never seen one before. No one from Europe had ever
+
+224
+00:09:11,356 --> 00:09:14,889
+really written about one. They called them cats. And they ate
+
+225
+00:09:14,889 --> 00:09:15,468
+very well.
+
+226
+00:09:15,798 --> 00:09:18,274
+So he sent them away to die, and they're having a
+
+227
+00:09:18,274 --> 00:09:18,728
+barbecue.
+
+228
+00:09:19,058 --> 00:09:21,970
+So they do what they were told. They light the signal
+
+229
+00:09:21,970 --> 00:09:22,299
+fires.
+
+230
+00:09:22,529 --> 00:09:24,502
+They found water! Come get us!
+
+231
+00:09:24,732 --> 00:09:25,825
+And nobody comes.
+
+232
+00:09:26,055 --> 00:09:29,185
+And then, one night, people start crawling up out of the
+
+233
+00:09:29,185 --> 00:09:32,371
+ocean. They'd swum for it. They were hanging on to pieces
+
+234
+00:09:32,371 --> 00:09:32,819
+of wood.
+
+235
+00:09:33,049 --> 00:09:35,908
+And they told Wiebbe Hayes what was happening over there.
+
+236
+00:09:36,238 --> 00:09:37,081
+What did he do?
+
+237
+00:09:37,411 --> 00:09:39,714
+He got ready. He's got no guns.
+
+238
+00:09:39,944 --> 00:09:42,924
+So they made pikes, out of planks and big long nails
+
+239
+00:09:42,924 --> 00:09:44,758
+from the wreck. They made clubs.
+
+240
+00:09:44,988 --> 00:09:48,411
+They piled up coral rock into walls. And they posted guards
+
+241
+00:09:48,411 --> 00:09:49,165
+by the water.
+
+242
+00:09:49,395 --> 00:09:52,570
+And some people from the other islands had made it over
+
+243
+00:09:52,570 --> 00:09:53,378
+to him by now.
+
+244
+00:09:53,608 --> 00:09:56,933
+So there were around forty-five of them. And they didn't have
+
+245
+00:09:56,933 --> 00:09:59,986
+to follow him. He was just a regular soldier. They voted
+
+246
+00:09:59,986 --> 00:10:00,859
+with their feet.
+
+247
+00:10:01,089 --> 00:10:03,729
+And those walls are still there. You can go and see
+
+248
+00:10:03,729 --> 00:10:03,988
+them.
+
+249
+00:10:04,218 --> 00:10:08,262
+They're the oldest European buildings in all of Australia. Some regular
+
 250
-00:11:20,549 --> 00:11:23,810
-It's Pelsaert. He's back! He'd made it to the city, and
+00:10:08,262 --> 00:10:11,567
+soldier built them out of rocks, a hundred and fifty years
 
 251
-00:11:23,810 --> 00:11:27,130
-the governor gave him a ship called the Sardam, and sent
+00:10:11,567 --> 00:10:14,757
+before the First Fleet, so he could protect his friends.
 
 252
-00:11:27,130 --> 00:11:30,509
-him right back out. And it took him sixty-three days just
+00:10:15,087 --> 00:10:16,914
+Okay, now I get why he's your favorite.
 
 253
-00:11:30,509 --> 00:11:31,932
-to find the place again.
+00:10:17,244 --> 00:10:21,284
+So Jeronimus finally realizes that those men are alive. And that
 
 254
-00:11:32,172 --> 00:11:35,087
-And you should know how that went, back in the city.
+00:10:21,284 --> 00:10:24,315
+if a rescue ship comes, they'll get to it first.
 
 255
-00:11:35,087 --> 00:11:38,226
-The governor was a hard man named Coen. And Pelsaert had
+00:10:24,545 --> 00:10:25,484
+So he attacks.
 
 256
-00:11:38,226 --> 00:11:41,308
-to walk in there, and explain that he'd lost the newest
+00:10:25,714 --> 00:10:28,643
+And his men have to walk across the mudflats, up to
 
 257
-00:11:41,308 --> 00:11:44,223
-ship in the company. And the silver. And the people.
+00:10:28,643 --> 00:10:32,319
+their knees, with Hayes's guys up above, throwing rocks at them.
 
 258
-00:11:44,463 --> 00:11:45,212
-In that order?
+00:10:32,649 --> 00:10:33,146
+And?
 
 259
-00:11:45,452 --> 00:11:48,031
-Well, the orders he got back were to go and save
+00:10:33,476 --> 00:10:36,647
+And they ran away. So they tried again. And they ran
 
 260
-00:11:48,031 --> 00:11:51,094
-the people, and the silver. And they gave him some divers
+00:10:36,647 --> 00:10:37,318
+away again.
 
 261
-00:11:51,094 --> 00:11:54,102
-from India, too. I'll let you guess what the divers were
+00:10:37,548 --> 00:10:41,562
+So Jeronimus goes, fine. I'll do it myself. I'll talk to
 
 262
-00:11:54,102 --> 00:11:54,317
-for.
+00:10:41,562 --> 00:10:41,920
+them.
 
 263
-00:11:54,557 --> 00:11:56,250
-So the captain just got away with it?
+00:10:42,150 --> 00:10:45,355
+Because he'd never met anybody he couldn't talk into something.
 
 264
-00:11:56,490 --> 00:11:59,933
-No, the captain got arrested the minute that Pelsaert told his
+00:10:45,585 --> 00:10:47,759
+And he goes over there with a few of his men.
 
 265
-00:11:59,933 --> 00:12:00,211
-side.
+00:10:47,989 --> 00:10:51,034
+He brings them cloth, and wine. He's offering peace.
 
 266
-00:12:00,451 --> 00:12:03,534
-And everyone on those islands does the math at the same
+00:10:51,264 --> 00:10:54,959
+And behind his back, he's offering Hayes's soldiers money to switch
 
 267
-00:12:03,534 --> 00:12:07,570
-time. Pelsaert doesn't know anything. He thinks he's rescuing people. So
+00:10:54,959 --> 00:10:55,290
+sides.
 
 268
-00:12:07,570 --> 00:12:10,653
-whoever gets to that ship first gets to tell the story.
+00:10:55,620 --> 00:10:56,726
+Did any of them take it?
 
 269
-00:12:10,653 --> 00:12:13,849
-And if the killers get there first, they're going to take
+00:10:57,056 --> 00:10:59,868
+Not one. They grabbed him, and they tied him up.
 
 270
-00:12:13,849 --> 00:12:14,017
-it.
+00:11:00,198 --> 00:11:00,717
+YES!
 
 271
-00:12:14,257 --> 00:12:15,056
-So they RACED?
+00:11:01,047 --> 00:11:02,627
+And do you know what they did with him?
 
 272
-00:12:15,296 --> 00:12:18,941
-In rowboats. Wiebbe Hayes and three men ran across the island,
+00:11:02,857 --> 00:11:05,808
+They put the Captain-General in a hole in the ground, and
 
 273
-00:12:18,941 --> 00:12:21,881
-jumped in a boat, and rowed as hard as they could.
+00:11:05,808 --> 00:11:08,708
+they made him pluck birds for their dinner. That was his
 
 274
-00:12:21,881 --> 00:12:24,997
-And the killers were rowing too, from the other side.
+00:11:08,708 --> 00:11:09,122
+job now.
 
 275
-00:12:25,237 --> 00:12:28,988
-And Hayes got there first. And Pelsaert has just stepped ashore,
+00:11:09,452 --> 00:11:10,477
+Oh, that's beautiful.
 
 276
-00:12:28,988 --> 00:12:32,445
-with bread and wine for everybody. And Hayes is begging him
+00:11:13,907 --> 00:11:15,741
+So now it's September 17th.
 
 277
-00:12:32,445 --> 00:12:35,492
-to turn around, and get back on his ship. Right now.
+00:11:15,971 --> 00:11:18,769
+What's left of the gang has a new leader, and he's
 
 278
-00:12:35,492 --> 00:12:38,598
-And a few minutes later, the other boat pulls up. And
+00:11:18,769 --> 00:11:21,902
+got two working guns. And they attack one more time. And
 
 279
-00:12:38,598 --> 00:12:41,821
-it's full of men, in stolen red clothes with gold trim,
+00:11:21,902 --> 00:11:22,853
+it's going badly.
 
 280
-00:12:41,821 --> 00:12:43,169
-and they've got swords.
+00:11:23,083 --> 00:11:25,910
+Four of Hayes's men are shot. And right in the middle
 
 281
-00:12:43,409 --> 00:12:44,962
-And the cannons are pointed at them.
+00:11:25,910 --> 00:11:26,337
+of it...
 
 282
-00:12:45,202 --> 00:12:48,207
-And the cannons are pointed right at them. And that was
+00:11:26,567 --> 00:11:27,382
+There's a sail.
 
 283
-00:12:48,207 --> 00:12:48,972
-the end of it.
+00:11:27,712 --> 00:11:28,229
+No.
 
 284
-00:12:51,812 --> 00:12:55,277
-They had the trial right there on the islands. And Jeronimus
+00:11:28,559 --> 00:11:29,509
+It's Pelsaert.
 
 285
-00:12:55,277 --> 00:12:58,742
-kept changing his story. He'd confess, and then he'd take it
+00:11:29,739 --> 00:11:32,779
+He's back! He'd made it to the city, and the governor
 
 286
-00:12:58,742 --> 00:13:02,439
-back. He blamed everybody else. On October 2nd, they hanged him,
+00:11:32,779 --> 00:11:35,819
+gave him a ship called the Sardam, and sent him right
 
 287
-00:13:02,439 --> 00:13:05,211
-and six others. And his own men asked for him to
+00:11:35,819 --> 00:11:36,335
+back out.
 
 288
-00:13:05,211 --> 00:13:08,329
-go first. They wanted to make sure that he didn't talk
+00:11:36,565 --> 00:11:39,592
+And it took him sixty-three days just to find the place
 
 289
-00:13:08,329 --> 00:13:09,369
-his way out of it.
+00:11:39,592 --> 00:11:39,922
+again.
 
 290
-00:13:09,609 --> 00:13:11,145
-That tells you everything about him.
+00:11:40,152 --> 00:11:42,849
+And you should know how that went, back in the city.
 
 291
-00:13:11,695 --> 00:13:14,834
-And two of the younger ones didn't get hanged. They got
+00:11:42,849 --> 00:11:44,871
+The governor was a hard man named Coen.
 
 292
-00:13:14,834 --> 00:13:18,031
-left on the mainland, with some toys and beads to trade.
+00:11:45,101 --> 00:11:48,330
+And Pelsaert had to walk in there, and explain that he'd
 
 293
-00:13:18,031 --> 00:13:21,057
-So the first Europeans that we know of who ever lived
+00:11:48,330 --> 00:11:51,559
+lost the newest ship in the company. And the silver. And
 
 294
-00:13:21,057 --> 00:13:24,710
-in Australia were two murderers. And nobody ever saw them again.
+00:11:51,559 --> 00:11:52,193
+the people.
 
 295
-00:13:24,950 --> 00:13:26,400
-Nobody knows what happened to them?
+00:11:52,523 --> 00:11:53,272
+In that order?
 
 296
-00:13:26,640 --> 00:13:27,647
-Nobody knows.
+00:11:53,602 --> 00:11:56,140
+Well, the orders he got back were to go and save
 
 297
-00:13:27,887 --> 00:13:31,262
-Out of about three hundred and forty people, only around a
+00:11:56,140 --> 00:11:57,567
+the people, and the silver.
 
 298
-00:13:31,262 --> 00:13:34,579
-hundred and twenty ever made it to the city. Lucretia was
+00:11:57,797 --> 00:12:00,645
+And they gave him some divers from India, too. I'll let
 
 299
-00:13:34,579 --> 00:13:37,489
-one of them. And when she got there, she found out
+00:12:00,645 --> 00:12:02,457
+you guess what the divers were for.
 
 300
-00:13:37,489 --> 00:13:39,467
-that her husband was already dead.
+00:12:02,787 --> 00:12:04,480
+So the captain just got away with it?
 
 301
-00:13:39,707 --> 00:13:40,454
-Oh, come on.
+00:12:04,810 --> 00:12:08,253
+No, the captain got arrested the minute that Pelsaert told his
 
 302
-00:13:40,694 --> 00:13:44,103
-The captain was thrown in a dungeon. Pelsaert was blamed for
+00:12:08,253 --> 00:12:08,531
+side.
 
 303
-00:13:44,103 --> 00:13:46,774
-it all, and he got sick and died the next year.
+00:12:08,761 --> 00:12:11,856
+And everyone on those islands does the math at the same
 
 304
-00:13:46,774 --> 00:13:49,899
-And Wiebbe Hayes got promoted. He got better pay, and a
+00:12:11,856 --> 00:12:13,939
+time. Pelsaert doesn't know anything.
 
 305
-00:13:49,899 --> 00:13:53,365
-nicer title. And then he just disappears from the records. We
+00:12:14,169 --> 00:12:17,635
+He thinks he's rescuing people. So whoever gets to that ship
 
 306
-00:13:53,365 --> 00:13:55,013
-don't even know when he died.
+00:12:17,635 --> 00:12:19,310
+first gets to tell the story.
 
 307
-00:13:55,253 --> 00:13:58,558
-And the story kind of faded out, for over three hundred
+00:12:19,540 --> 00:12:22,169
+And if the killers get there first, they're going to take
 
 308
-00:13:58,558 --> 00:14:02,163
-years. And then in 1963, a lobster fisherman helped find the
+00:12:22,169 --> 00:12:22,307
+it.
 
 309
-00:14:02,163 --> 00:14:06,188
-wreck. There were cannons, and thousands of silver coins. And there
+00:12:22,637 --> 00:12:23,436
+So they RACED?
 
 310
-00:14:06,188 --> 00:14:09,853
-was that stone gateway, still in pieces, that was supposed to
+00:12:23,766 --> 00:12:24,610
+In rowboats.
 
 311
-00:14:09,853 --> 00:14:10,874
-go on the castle.
+00:12:24,840 --> 00:12:28,306
+Wiebbe Hayes and three men ran across the island, jumped in
 
 312
-00:14:11,114 --> 00:14:15,118
-And they found the graves. They're still finding them. In 2017,
+00:12:28,306 --> 00:12:30,656
+a boat, and rowed as hard as they could.
 
 313
-00:14:15,118 --> 00:14:19,949
-they uncovered five people, buried together, side by side, really carefully.
+00:12:30,886 --> 00:12:33,447
+And the killers were rowing too, from the other side.
 
 314
-00:14:19,949 --> 00:14:21,728
-Somebody had taken the time.
+00:12:33,677 --> 00:12:35,084
+And Hayes got there first.
 
 315
-00:14:21,968 --> 00:14:24,845
-And that's an important part, by the way. For a long
+00:12:35,314 --> 00:12:38,887
+And Pelsaert has just stepped ashore, with bread and wine for
 
 316
-00:14:24,845 --> 00:14:27,998
-time, all anyone had was Pelsaert's own diary. And he had
+00:12:38,887 --> 00:12:42,343
+everybody. And Hayes is begging him to turn around, and get
 
 317
-00:14:27,998 --> 00:14:31,152
-every reason to make himself look good. But the bones say
+00:12:42,343 --> 00:12:43,983
+back on his ship. Right now.
 
 318
-00:14:31,152 --> 00:14:32,369
-the same thing he did.
+00:12:44,213 --> 00:12:47,197
+And a few minutes later, the other boat pulls up. And
 
 319
-00:14:32,609 --> 00:14:34,029
-So it really happened like that.
+00:12:47,197 --> 00:12:50,294
+it's full of men, in stolen red clothes with gold trim,
 
 320
-00:14:34,269 --> 00:14:37,626
-It happened like that. And the stone gateway got put back
+00:12:50,294 --> 00:12:51,589
+and they've got swords.
 
 321
-00:14:37,626 --> 00:14:41,630
-together. It's in a museum, in Fremantle, in Western Australia, next
+00:12:51,919 --> 00:12:53,472
+And the cannons are pointed at them.
 
 322
-00:14:41,630 --> 00:14:44,810
-to a big piece of the ship. It's this beautiful, fancy
+00:12:53,802 --> 00:12:56,807
+And the cannons are pointed right at them. And that was
 
 323
-00:14:44,810 --> 00:14:47,931
-arch. It took it three hundred and fifty years to get
+00:12:56,807 --> 00:12:57,572
+the end of it.
 
 324
-00:14:47,931 --> 00:14:48,873
-put up anywhere.
+00:13:01,002 --> 00:13:03,174
+They had the trial right there on the islands.
 
 325
-00:14:49,113 --> 00:14:52,135
-I keep thinking about how there were two islands. It's the
+00:13:03,404 --> 00:13:07,431
+And Jeronimus kept changing his story. He'd confess, and then he'd
 
 326
-00:14:52,135 --> 00:14:55,209
-same ship. It's the same people. They had the same problem.
+00:13:07,431 --> 00:13:09,810
+take it back. He blamed everybody else.
 
 327
-00:14:55,449 --> 00:14:58,632
-Right. One island had a leader with a title, who took
+00:13:10,040 --> 00:13:13,151
+On October 2nd, they hanged him, and six others. And his
 
 328
-00:14:58,632 --> 00:15:02,114
-all the food and told everyone he was protecting them. And
+00:13:13,151 --> 00:13:15,872
+own men asked for him to go first. They wanted to
 
 329
-00:15:02,114 --> 00:15:04,997
-the other island had a guy with no title at all,
+00:13:15,872 --> 00:13:18,539
+make sure that he didn't talk his way out of it.
 
 330
-00:15:04,997 --> 00:15:08,239
-who found water, and lit a fire so that everyone could
+00:13:18,869 --> 00:13:20,405
+That tells you everything about him.
 
 331
-00:15:08,239 --> 00:15:08,780
-share it.
+00:13:20,735 --> 00:13:22,847
+And two of the younger ones didn't get hanged.
 
 332
-00:15:09,020 --> 00:15:09,908
-So be a Wiebbe.
+00:13:23,077 --> 00:13:26,234
+They got left on the mainland, with some toys and beads
 
 333
-00:15:10,148 --> 00:15:11,271
-Always be a Wiebbe.
+00:13:26,234 --> 00:13:29,219
+to trade. So the first Europeans that we know of who
 
 334
-00:15:11,511 --> 00:15:14,374
-So tell me something. You just washed up on that beach.
+00:13:29,219 --> 00:13:31,688
+ever lived in Australia were two murderers.
 
 335
-00:15:14,374 --> 00:15:17,028
-Do you trust the nice man with the plan? When would
+00:13:31,918 --> 00:13:33,730
+And nobody ever saw them again.
 
 336
-00:15:17,028 --> 00:15:18,277
-you have figured it out?
+00:13:34,060 --> 00:13:35,510
+Nobody knows what happened to them?
 
 337
-00:15:18,517 --> 00:15:20,830
-Tell us in the comments. And if you like a story
+00:13:35,840 --> 00:13:36,847
+Nobody knows.
 
 338
-00:15:20,830 --> 00:15:23,576
-like this one, subscribe. We've got a whole pile of them.
+00:13:37,077 --> 00:13:40,626
+Out of about three hundred and forty people, only around a
 
 339
-00:15:23,816 --> 00:15:25,227
+00:13:40,626 --> 00:13:44,114
+hundred and twenty ever made it to the city. Lucretia was
+
+340
+00:13:44,114 --> 00:13:44,849
+one of them.
+
+341
+00:13:45,079 --> 00:13:47,793
+And when she got there, she found out that her husband
+
+342
+00:13:47,793 --> 00:13:48,647
+was already dead.
+
+343
+00:13:48,977 --> 00:13:49,724
+Oh, come on.
+
+344
+00:13:50,054 --> 00:13:53,359
+The captain was thrown in a dungeon. Pelsaert was blamed for
+
+345
+00:13:53,359 --> 00:13:55,949
+it all, and he got sick and died the next year.
+
+346
+00:13:56,179 --> 00:13:59,283
+And Wiebbe Hayes got promoted. He got better pay, and a
+
+347
+00:13:59,283 --> 00:14:02,726
+nicer title. And then he just disappears from the records. We
+
+348
+00:14:02,726 --> 00:14:04,363
+don't even know when he died.
+
+349
+00:14:04,593 --> 00:14:07,524
+And the story kind of faded out, for over three hundred
+
+350
+00:14:07,524 --> 00:14:07,843
+years.
+
+351
+00:14:08,073 --> 00:14:11,880
+And then in 1963, a lobster fisherman helped find the wreck.
+
+352
+00:14:11,880 --> 00:14:15,052
+There were cannons, and thousands of silver coins.
+
+353
+00:14:15,282 --> 00:14:18,575
+And there was that stone gateway, still in pieces, that was
+
+354
+00:14:18,575 --> 00:14:20,194
+supposed to go on the castle.
+
+355
+00:14:20,424 --> 00:14:23,091
+And they found the graves. They're still finding them.
+
+356
+00:14:23,321 --> 00:14:27,891
+In 2017, they uncovered five people, buried together, side by side,
+
+357
+00:14:27,891 --> 00:14:31,028
+really carefully. Somebody had taken the time.
+
+358
+00:14:31,258 --> 00:14:34,244
+And that's an important part, by the way. For a long
+
+359
+00:14:34,244 --> 00:14:36,884
+time, all anyone had was Pelsaert's own diary.
+
+360
+00:14:37,114 --> 00:14:39,835
+And he had every reason to make himself look good. But
+
+361
+00:14:39,835 --> 00:14:41,649
+the bones say the same thing he did.
+
+362
+00:14:41,979 --> 00:14:43,399
+So it really happened like that.
+
+363
+00:14:43,729 --> 00:14:46,962
+It happened like that. And the stone gateway got put back
+
+364
+00:14:46,962 --> 00:14:47,473
+together.
+
+365
+00:14:47,703 --> 00:14:51,282
+It's in a museum, in Fremantle, in Western Australia, next to
+
+366
+00:14:51,282 --> 00:14:54,627
+a big piece of the ship. It's this beautiful, fancy arch.
+
+367
+00:14:54,627 --> 00:14:57,619
+It took it three hundred and fifty years to get put
+
+368
+00:14:57,619 --> 00:14:58,323
+up anywhere.
+
+369
+00:14:58,653 --> 00:15:01,675
+I keep thinking about how there were two islands. It's the
+
+370
+00:15:01,675 --> 00:15:04,749
+same ship. It's the same people. They had the same problem.
+
+371
+00:15:05,079 --> 00:15:05,642
+Right.
+
+372
+00:15:05,872 --> 00:15:08,714
+One island had a leader with a title, who took all
+
+373
+00:15:08,714 --> 00:15:11,557
+the food and told everyone he was protecting them.
+
+374
+00:15:11,787 --> 00:15:14,485
+And the other island had a guy with no title at
+
+375
+00:15:14,485 --> 00:15:17,528
+all, who found water, and lit a fire so that everyone
+
+376
+00:15:17,528 --> 00:15:18,390
+could share it.
+
+377
+00:15:18,720 --> 00:15:19,608
+So be a Wiebbe.
+
+378
+00:15:19,938 --> 00:15:21,061
+Always be a Wiebbe.
+
+379
+00:15:21,291 --> 00:15:22,422
+So tell me something.
+
+380
+00:15:22,652 --> 00:15:25,150
+You just washed up on that beach. Do you trust the
+
+381
+00:15:25,150 --> 00:15:27,848
+nice man with the plan? When would you have figured it
+
+382
+00:15:27,848 --> 00:15:28,047
+out?
+
+383
+00:15:28,377 --> 00:15:30,690
+Tell us in the comments. And if you like a story
+
+384
+00:15:30,690 --> 00:15:33,436
+like this one, subscribe. We've got a whole pile of them.
+
+385
+00:15:33,766 --> 00:15:35,177
 We'll see you in the next one.
