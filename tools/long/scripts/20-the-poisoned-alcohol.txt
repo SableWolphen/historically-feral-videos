@@ -156,12 +156,17 @@ H: Four hundred people died from it in New York City, in 1926. And the next year
 H: And it wasn't only that one poison, either. In 1930, there's a doctor in Oklahoma City. And men start coming in to see him, and they can't feel their feet. They've got this strange walk. Their toes hit the ground first. Tap, click. Tap, click.
 M(worried): What is it?
 H: It's called Jamaica Ginger. People called it Jake. It was a medicine, for an upset stomach. And it was about eighty percent alcohol. And you could buy it anywhere. And the government said, okay, then you've got to put so much bitter ginger in it, that nobody could stand it.
+[pic room:4a4a3a:floor:shelf | boot smug ; chem smug | barrel .5 1330 .9 | Two guys in Boston]
 H: So two guys in Boston thought that they'd be clever. They'd find something else to put in there. Something that'd pass the test, but it wouldn't taste so bad. And they used a chemical for making plastic.
 M(shock): PLASTIC?
+[big 50,000+ | people paralyzed]
 H(sad): They thought it was safe. And it kills the nerves in your legs. There were at least fifty thousand people. And a lot of them never walked right again. And they were the poorest people in the whole country. And there are a dozen blues songs about it. That's one of the main ways that we even know.
 H: They'd get up in the morning, and their legs just wouldn't listen to them. And a lot of them were ashamed, because everyone could hear them coming. Everybody knew what that walk meant.
+[two]
 M(sad): What happened to the two guys?
 H(angry): They got two years. Suspended.
+M(shock): So nothing.
+H(angry): So nothing. And do you know who ended up fixing that kind of thing? It took years. But after enough people got hurt, there was finally a law that said you've got to prove that a medicine's safe, before you sell it. And we've still got that one.
 
 == Part seven | How it ended
 [pic sky:day:street:modern | laguardia angry point ; agent worried | newspaper .5 1330 .9 A_JOKE | New York gives up]
