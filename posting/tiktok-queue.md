@@ -5,7 +5,7 @@ Waiting to be scheduled, in order. Times are Central. When a row is scheduled, c
 | Status | File | Date | Time | Caption |
 |---|---|---|---|---|
 | scheduled | ready/167-poison-candy.mp4 | Jan 20, 2027 | 11:00 AM | He Sold Poison Candy to a Whole Town 🍬 Two barrels. One label, on the bottom. Do you check your candy? #history #historytok #furrytok #victorian #darkhistory |
-| waiting | ready/33-franklin-turkey.mp4 | Jan 20, 2027 | 7:00 PM | Ben Franklin Thought the Turkey Was Better Than the Eagle 🦃 Everyone says he wanted it as America's symbol. That's not quite what happened. Team turkey or team eagle? #history #historytok #furrytok #funnyhistory #benfranklin |
+| scheduled | ready/33-franklin-turkey.mp4 | Jan 20, 2027 | 7:00 PM | Ben Franklin Thought the Turkey Was Better Than the Eagle 🦃 Everyone says he wanted it as America's symbol. That's not quite what happened. Team turkey or team eagle? #history #historytok #furrytok #funnyhistory #benfranklin |
 | waiting | ready/30-bone-wars.mp4 | Jan 21, 2027 | 11:00 AM | Two Scientists Fought So Hard They Named 136 New Species 🦕 They started as friends. It did not last. Who would you have worked for? #history #historytok #furrytok #dinosaurs #funnyhistory |
 | waiting | ready/28-napoleon-height.mp4 | Jan 21, 2027 | 7:00 PM | Napoleon Wasn't Actually Short 📏 Everybody "knows" he was tiny. Here's where that came from. What else did history get wrong? #history #historytok #furrytok #napoleon #mythbusting |
 | waiting | ready/34-zheng-he-giraffe.mp4 | Jan 22, 2027 | 11:00 AM | A Giraffe Arrived in China and People Thought It Was Magic 🦒 1414. The emperor's court had never seen anything like it. What would you have called it? #history #historytok #furrytok #china #weirdhistory |

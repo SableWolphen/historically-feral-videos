@@ -11,7 +11,7 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 
 | App | Live | Scheduled | Planned | Skip | Missing, no day yet |
 |---|---|---|---|---|---|
-| Tiktok | 14 | 49 | 84 | 0 | 0 |
+| Tiktok | 14 | 50 | 83 | 0 | 0 |
 | Youtube | 11 | 74 | 62 | 0 | 0 |
 | Instagram | 1 | 26 | 120 | 0 | 0 |
 | Facebook | 0 | 26 | 121 | 0 | 0 |
@@ -44,7 +44,7 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 29 | greenland name | set Jan 12 7PM | set Jan 12 | plan Jan 29 12PM | plan Jan 29 12PM |
 | 30 | bone wars | plan Jan 21 11AM | set Jan 19 | plan Jan 25 7PM | plan Jan 25 7PM |
 | 31 | great fire cheese | set Jan 17 7PM | set Jan 17 | plan Jan 30 12PM | plan Jan 30 12PM |
-| 33 | franklin turkey | plan Jan 20 7PM | set Jan 18 | plan Jan 31 12PM | plan Jan 31 12PM |
+| 33 | franklin turkey | set Jan 20 7PM | set Jan 18 | plan Jan 31 12PM | plan Jan 31 12PM |
 | 34 | zheng he giraffe | plan Jan 22 11AM | set Jan 20 | plan Jan 24 8PM | plan Jan 24 8PM |
 | 35 | lincoln wrestler | set Jan 4 7PM | set Jan 21 | plan Jan 18 12PM | plan Jan 18 12PM |
 | 36 | roosevelt speech | set Jan 7 7PM | set Jan 22 | set Jan 10 8PM | set Jan 10 8PM |

@@ -6,7 +6,7 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 
 | App | ✅ Posted | 📅 Scheduled | ⏳ Planned | ➖ Not going |
 |---|---|---|---|---|
-| **TikTok** | 14 | 49 | 84 | 0 |
+| **TikTok** | 14 | 50 | 83 | 0 |
 | **YouTube** | 11 | 74 | 62 | 0 |
 | **Instagram** | 1 | 26 | 120 | 0 |
 | **Facebook** | 0 | 26 | 121 | 0 |
@@ -108,7 +108,7 @@ Last updated December 26, 2026. The nightly jobs update this page when they load
 | 56 | A Wave of Molasses Hit Boston | ⏳ Jan 24 | 📅 Jan 15 | ⏳ Jan 19 | ⏳ Jan 19 |
 | 39 | The Computer Said Missiles Were Coming. He Didn't Believe It. | 📅 Jan 16 | 📅 Jan 17 | ⏳ Jan 17 | ⏳ Jan 17 |
 | 31 | London Was Burning. He Saved His Cheese. 🧀 | 📅 Jan 17 | 📅 Jan 17 | ⏳ Jan 30 | ⏳ Jan 30 |
-| 33 | Ben Franklin Thought the Turkey Was Better Than the Eagle 🦃 | ⏳ Jan 20 | 📅 Jan 18 | ⏳ Jan 31 | ⏳ Jan 31 |
+| 33 | Ben Franklin Thought the Turkey Was Better Than the Eagle 🦃 | 📅 Jan 20 | 📅 Jan 18 | ⏳ Jan 31 | ⏳ Jan 31 |
 | 30 | Two Scientists Fought So Hard They Named 136 New Species 🦕 | ⏳ Jan 21 | 📅 Jan 19 | ⏳ Jan 25 | ⏳ Jan 25 |
 | 34 | A Giraffe Arrived in China and People Thought It Was Magic 🦒 | ⏳ Jan 22 | 📅 Jan 20 | ⏳ Jan 24 | ⏳ Jan 24 |
 | 38 | A Volcano Is the Reason Frankenstein Exists 🌋 | ⏳ Jan 23 | 📅 Jan 23 | ⏳ Jan 27 | ⏳ Jan 27 |
