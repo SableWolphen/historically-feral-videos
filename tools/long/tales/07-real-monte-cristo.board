@@ -1,0 +1,110 @@
+Nobody's told him what he did :: cave | dumas:angry:shrug | bars .5 1300 1.2 | B:WHAT DID I DO?! | night
+And every time that he eats :: cave | dumas:gag:cover | pail .72 1370 1 | S:UGH! | night
+And he's six feet tall :: field | dumas:determined:fist | | T:THE STRONGEST MAN IN EUROPE
+The Austrians were so scared :: snow | austrian:shock:cover austrian2:shock:cheer | | B:IT'S THE BLACK DEVIL!
+And now he's trying to remember :: cave | dumas:determined:hold:quill | lantern .78 1330 1 | T:HE WRITES IT ALL DOWN | night
+And it's going to be one of the most :: burst:gold | writer:laugh:cheer | letter .75 1330 1.5 | S:BEST SELLER!
+He wrote The Three Musketeers :: town | soldier:laugh:hold:sword soldier2:laugh:hold:sword private:laugh:hold:sword | | S:ALL FOR ONE!
+He got on a very bad boat. :: storm | dumas:gag:cheer | ship .8 1250 .8 #f0e6d4 | S:CREEEAK! | rain
+But before that, he told Napoleon :: desert | dumas:angry:point nap:shock:down | | B:LISTEN HERE...
+It's Haiti today. :: jungle | | hut .3 1330 1 ; palm .7 1330 1.2 | T:SAINT-DOMINGUE
+And it's one of the worst places :: jungle | young:sad:down | wheat .5 1330 1.3 ; wheat .8 1330 1.3 | T:SUGAR | dark
+He's got a title, he's got a fake name :: jungle | father:smug:shrug | chest .75 1330 1 | B:NEVER HEARD OF ME
+And he has a son with a woman :: jungle | father:neutral:down young:smile:wave | hut .5 1330 1
+So when the boy's about fourteen :: deck | father:happy:point young:shock:down | ship .82 1250 .7 #f0e6d4 | B:TIME TO GO HOME
+So he sold him. :: deck | father:neutral:hold:cash young:shock:cover | | | dark
+He got to France, and he got his hands :: palace | father:laugh:hold:cash | chest .75 1330 1 | S:RICH AGAIN!
+And the boy gets off a ship :: town | young:worried:down | ship .85 1230 .5 #f0e6d4 | T:ALL ALONE
+There's this old idea there :: town | young:shock:cheer | | S:FREE!
+So he's got velvet coats :: palace | noble:smug:hold:sword | | S:FANCY!
+He learns to ride :: palace | noble:laugh:cheer marie:laugh:cheer | notes .5 760 1 | S:LA LA LA!
+And he turned out to be ridiculously :: town | noble:determined:hold:sword soldier:shock:cheer | | S:SWISH! CLANG!
+And an officer comes up, and pretends :: room:6a3a4a:floor:curtain | soldier:smug:point noble:angry:down | | B:FETCH MY COAT
+In front of the whole theater. :: = | noble:angry:down marie:shock:cover | crowd .5 1700 1 front
+He's got a foot in each world. :: town | noble:sad:chin | | T:TWO WORLDS
+And they have a huge fight. :: room:6a5a4a:floor:window | father:shout:point noble:shout:fist | | S:YELL! YELL!
+And his father says, great :: = | father:smug:point noble:angry:down | | B:AN OFFICER, OF COURSE
+I'm going in as a private. :: = | noble:determined:point father:shock:cover | | B:NO. THE BOTTOM.
+And he signs up with his mother's :: hall | private:determined:hold:quill soldier:neutral:down | letter .5 1330 1.1 | B:ALEX DUMAS
+And her name's on every library :: office | writer:happy:point | letter .75 1330 1 | T:HER NAME
+He was over six feet tall :: field | private:smug:down soldier:shock:down | | S:WHOA!
+He could stick his fingers :: field | private:grin:cheer soldier:shock:cover | | S:FOUR AT ONCE!
+And they said that he'd sit :: cabin | private:grin:cheer soldier:shock:point soldier2:shock:cover | | B:HE'S LIFTING THE HORSE!
+And he once fought three duels :: town | private:determined:hold:sword | | T:DUELS TODAY: 3 | run
+D'Artagnan's been in Paris :: town | soldier:gag:hold:sword private:grin:hold:sword | clock .5 1330 .7 | B:SEE YOU AT NOON!
+And there's panic everywhere. :: town | inn:shock:cheer marie:shock:cover | fire .5 1370 .8 | S:REVOLUTION! | run
+And he stays at an inn. :: cabin | private:happy:wave inn:neutral:chin | barrel .85 1 | B:GOT A ROOM?
+She was completely gone. :: cabin | marie:laugh:cover private:smile:wave | | S:SWOON!
+He said, you've got to make sergeant :: cabin | inn:angry:point private:worried:down | | B:SERGEANT FIRST!
+You didn't have to be a nobleman :: hall | soldier2:shock:cheer dumas:determined:point | | T:YOU JUST HAD TO BE GOOD
+They'd written it into law. :: hall | dumas:happy:cheer | letter .75 1330 1.3 | T:EQUAL
+He captured a dozen enemy :: field | dumas:determined:point austrian:shock:cheer austrian2:shock:cheer | | B:HANDS UP. ALL OF YOU.
+And then he's in charge of an entire :: field | dumas:determined:point | crowd .5 1650 1 front | T:GENERAL DUMAS!
+And he came home, and he married :: church | dumas:laugh:cheer marie:laugh:cheer inn:shock:down | | S:JUST MARRIED!
+And the enemy's dug in at the top :: snow | austrian:smug:chin | fort .72 1230 .7 ; cannon .5 1350 .8 | T:WAY UP THERE
+He hired local hunters :: sky:snow:snow | dumas:determined:chin inn:happy:point | goat .8 1250 .4 | B:GO THIS WAY
+He got them all white coats :: snow | soldier:happy:wave soldier2:happy:wave | | S:CAN'T SEE ME! | snow
+And they went straight up an ice :: nsnow | dumas:determined:cheer soldier:worried:cheer | iceblock .82 1330 1.5 | S:CLIMB! | run snow
+So he starts picking up his soldiers :: nsnow | dumas:grin:cheer soldier:shock:cheer | walls .78 1330 .5 | S:HEAVE HO! | snow
+They took seventeen hundred prisoners :: snow | dumas:laugh:cheer austrian:tired:down | cannon .5 1350 .9 ; cannon .85 1350 .9 | S:VICTORY!
+If you lost a battle, you were :: town | jailer:angry:point soldier:shock:cover | | B:TRAITOR!
+And one day, he rides into :: town | dumas:shock:point | church .75 1300 .9 | T:A VILLAGE
+And they're about to execute four :: town | soldier2:sad:down inn:sad:down | church .85 1300 .6 | B:WE JUST HID A BELL | dark
+And it was freezing cold out :: snow | dumas:smug:shrug inn:laugh:cheer | fire .5 1370 1.1 | S:TOASTY! | snow
+They sent him to another part :: dusk | dumas:angry:point | house .75 1330 .9 ; fire .78 1300 .8 | B:STOP THIS!
+So a bunch of the people in charge :: hall | jailer:smug:point dumas:smug:shrug | | B:MISTER HUMANITY!
+He got a letter, calling him :: home | dumas:worried:hold:letter marie:shock:cover | | S:UH OH
+So he took his time getting there :: field | dumas:smug:wave | wagon .75 1330 1 | S:LA DEE DA...
+And he's all by himself :: snow | dumas:determined:hold:sword | walls .5 1330 .5 | T:JUST HIM | snow
+And there's a whole squadron :: snow | austrian:shout:fist austrian2:shout:fist | | S:CHARGE!!! | run
+His coat had seven bullet holes :: snow | dumas:smug:chin | | S:7 HOLES!
+That's when they started calling him :: nsnow | dumas:determined:fist | | G:THE BLACK DEVIL
+He's twenty-seven, and he's going :: burst:red | nap:smug:chin | | T:NAPOLEON
+So in 1798, Napoleon takes :: sky:day:sea | nap:smug:point | ship .3 1240 .6 #f0e6d4 ; ship .82 1240 .6 #f0e6d4 | B:TO EGYPT!
+And they see this giant man :: desert | dumas:determined:down nap:angry:down soldier:happy:point | | B:THAT'S THE BOSS!
+They hadn't packed enough water :: desert | soldier:gag:down soldier2:gag:down | sun .85 480 1.2 | S:WATER...
+And Dumas has some of the other :: sky:dusk:sand | dumas:angry:shrug soldier:angry:down soldier2:angry:down | tent .85 1330 .9 | B:WHY ARE WE EVEN HERE?
+And Napoleon was furious. :: sky:night:sand | nap:shout:fist | tent .75 1330 1 | S:WHAT?!
+He said that he'd fight for :: sky:night:sand | dumas:determined:point nap:angry:down | | B:FOR FRANCE. NOT FOR YOU.
+And Napoleon said, fine. :: sky:night:sand | nap:smug:shrug | tent .75 1330 1 | B:FINE. BYE.
+It leaks. :: deck | dumas:shock:point soldier:gag:shrug | pail .5 1370 1 | S:DRIP DRIP DRIP
+They throw away the cannons :: storm | soldier:shock:cheer dumas:determined:cheer | cannon .82 1250 .8 | S:SPLASH! | rain run
+And so they get to Taranto :: sky:dusk:sea:hills | dumas:tired:point | fort .72 1260 .8 | B:LAND! FRIENDS!
+And it had just been crushed :: town | jailer:grin:hold:sword | | T:NOT FRIENDS | dark
+They took his money, and they took :: room:3a3040:floor:stone | jailer:smug:hold:cash dumas:shock:shrug | chest .85 1 | B:MINE NOW
+And they locked him in a fortress :: sky:night:sea | | fort .5 1290 1.2 | S:CLANK!
+He got these terrible stomach :: cave | dumas:gag:cover | pail .72 1370 1 | S:OWW! | night
+And he'd feel a bit better :: cave | doctor:smile:hold:glass dumas:gag:down | | B:DRINK THIS! | night
+He went blind in one eye :: cave | dumas:sad:cover | | | night dark
+And his friends outside were tying :: sky:night:grass | soldier:determined:cheer | walls .78 1330 .6 | S:PSST! PULL!
+And he turned to the page :: cave | dumas:shock:hold:letter | lantern .78 1330 1 | T:"POISON" | night
+But he wrote down all of it :: cave | dumas:determined:hold:quill | paper .78 1.4 | | night
+Every minister, every general :: office | marie:shout:point inn:tired:shrug | letter .5 1330 1 | B:WHERE IS HE?!
+And they're all very sorry. :: hall | father:neutral:shrug jailer:neutral:shrug | | B:SO SORRY
+Napoleon. :: palace | nap:smug:down | | T:THE NEW BOSS
+He's limping, and he's half blind. :: town | old:tired:down | | T:39 YEARS OLD
+And he gets home. :: town | old:sad:down marie:happy:cheer | | S:YOU'RE HOME!
+Napoleon had brought back slavery :: palace | nap:smug:hold:quill | letter .78 1330 1.2 | | dark
+He said they couldn't live :: town | jailer:angry:point old:sad:down | | B:NOT IN PARIS
+And he wrote to Napoleon, over :: home | old:tired:hold:quill | letter .7 1330 .9 ; letter .85 1330 .9 | T:DEAR NAPOLEON... | night
+And he never got an answer. :: palace | nap:smug:shrug | paper .75 1330 1.6 | S:RIP!
+And he was huge. :: home | marie:shock:hold:baby old:laugh:cheer | | S:WAAAAH!
+And he wrote to a friend, and he bragged :: home | old:grin:hold:quill | | B:YOU WON'T BELIEVE THIS!
+And in February of 1806, he died. :: stormfield | marie:sad:down | grave .72 1330 1 | T:FEBRUARY 1806 | rain
+And that night, they'd sent the boy :: home | young:sad:down | | | night dark
+And he says, I'm going to heaven. :: home | young:determined:down marie:shock:cover | | | night dark
+So they were really poor. :: home | marie:sad:down young:sad:down | wallet .8 1370 1.2 | | night
+And the boy grew up, and he moved :: town | writer:happy:hold:quill | | T:PARIS!
+And there's a young sailor in it :: deck | private:happy:wave marie:happy:wave | ship .82 1250 .7 #f0e6d4 | T:EDMOND DANTES
+And some jealous men have him :: cave | private:shock:cheer | bars .5 1300 1.2 | S:CLANK! | night
+And he's rich. :: ndeck | dumas:smug:down | chest .72 1 ; chest .88 1 | S:HE'S BACK
+And one at a time, he takes :: palace | dumas:smug:point jailer:shock:cover doctor:shock:cover | | B:REMEMBER ME? | night
+There was a little spot :: sky:day:sea:hills | writer:happy:point | ship .8 1240 .6 #f0e6d4 | T:MONTE CRISTO
+And then the Nazis came. :: town | writer:angry:down | | | dark
+And in the winter of 1941 :: town | jailer:smug:point | hero .72 1330 1 | S:CRASH! | dark
+And there was a museum, and it had :: hall | reiss:determined:point | chest .72 1370 1.3 | T:THE LOCKED SAFE
+And he bought him some wine. :: cabin | reiss:grin:hold:wine inn:happy:hold:wine | | B:SO... ABOUT THAT SAFE
+And they got a locksmith to blow :: hall | reiss:shock:cover inn:shock:cheer | blast .72 1250 1 | S:KABOOM! | flash
+And it was full of the general's :: hall | reiss:laugh:hold:letter | letter .6 1330 .9 ; letter .74 1330 .9 ; letter .88 1330 .9 | S:JACKPOT!
+And that turned into his book :: burst:gold | reiss:laugh:cheer | medal .75 1100 2 | T:THE BLACK COUNT
+Is it your grandpa? :: home | old:happy:point young:happy:chin | fire .5 1370 .7 | T:ASK THEM

@@ -49,6 +49,7 @@ def parse(fn):
             lines.append(dict(who='her' if m[1] == 'H' else 'him', say=m[3], ex=next((q for q in tg if q in SH.EX), 'neutral'), pose=next((q for q in tg if q in SH.PO), 'down'), hush='hush' in tg, beat='beat' in tg, sc=len(sc) - 1))
     for a, b in zip(lines, lines[1:] + [None]): a['pause'] = .16 + (.55 if b and b.get('beat') else 0) + (.25 if a.get('hush') else 0)
     return meta, cast, sc, lines
+HUT = 0   # 1 when 'cabin' rooms in this story are log cabins, not ships
 DEF = dict(paper=(.5, 1330, 2.2), crowd=(.5, 1500, 1.), capitol=(.5, 1420, 1.15), hospitalbed=(.5, 1500, 1.1), barback=(.5, 1290, 1.), labwall=(.5, 1290, 1.), blast=(.5, 1250, 1.2), smoke=(.5, 1330, 1.1), protest=(.5, 1060, 1.2), ship=(.5, 1330, 1.), xmastree=(.82, 1330, 1.))
 def prop(z):
     z = z.split(); n = dict(boat='lifeboat', tower='watertower', statue='hero').get(z[0], z[0]); fr = 'front' in z; r = [q for q in z[1:] if q not in ('front', '-')]; num = []
@@ -64,10 +65,11 @@ def scene(bg, ch, pr, tx, fl, prev=None):
     if bg == '=': bg = prev['bg0']; fl = fl + (' night' if prev['row'].get('mood') == 'night' and 'day' not in fl.split() else '')
     f = fl.split(); extra = []
     if ' +' in bg: bg, *q = bg.split(' +'); f += [z.strip() for z in q]
-    row = dict(bg=BG.get(bg, bg.replace(':dawn:', ':gold:')), props=[]); s = dict(kind='scene', row=row, bg0=bg, run='run' in f, shots=next((z[6:] for z in f if z.startswith('shots=')), None))
+    row = dict(bg=BG.get(bg, bg.replace(':dawn:', ':gold:')), props=[]); cab = ':cabin' in row['bg']; row['bg'] = re.sub(r':cabin.*', '', row['bg']); s = dict(kind='scene', row=row, bg0=bg, run='run' in f, shots=next((z[6:] for z in f if z.startswith('shots=')), None))
     if re.fullmatch(r'sky:\w+:(snow|ice)', row['bg']): row['bg'] += ':mountains'
     if ch: row['chars'] = ch
     if bg in ('lab', 'saloon'): row['props'].append(prop(dict(lab='labwall', saloon='barback')[bg]))
+    if cab: row['props'].insert(0, ('planks', 540, 1290, 1., 'logs' if bg == 'cabin' or HUT else 'ship', False))
     row['props'] += [prop(z) for z in pr if z.strip()]
     if 'night' in f: row['mood'] = 'night'
     row['fx'] = [z for z in f if z in ('dark', 'red', 'flash', 'snow', 'rain', 'stink', 'sparkles')]; rd = dict(tag='', sfx='', big='', bubble='')
@@ -86,7 +88,7 @@ def pic(a, cap=1):
     return scene(q[0], ch, q[2].split(';'), 'T:' + q[3] if q[3] and cap and len(q[3]) < 34 else '', '')
 def load(name):
     """the checked long script (tools/long/scripts) plus its board of extra scenes (tools/long/tales/NAME.board): START OF A SENTENCE :: scene"""
-    ep = SH.parse(name); T = '/home/claude/hf/tools/long/'; bd = []
+    global HUT; HUT = name[:2] in ('06', '07', '08', '11', '17', '18', '19'); ep = SH.parse(name); T = '/home/claude/hf/tools/long/'; bd = []
     for ln in open(f'{T}tales/{name}.board', encoding='utf8'):
         ln = ln.strip()
         if ln.startswith('CAST:'):

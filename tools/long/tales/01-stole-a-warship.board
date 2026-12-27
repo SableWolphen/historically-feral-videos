@@ -11,7 +11,7 @@ By the end of this story :: field | smalls:happy:point | house .8 1330 1 | T:REM
 It's a pretty little town :: sky:day:sea:hills | | boat .5 1330 1.2 ; house .8 1240 .5 ; house .2 1240 .45 | T:BEAUFORT
 The house belonged to a man :: field | mckee:smug:point | house .82 1330 1 | T:HENRY MCKEE
 And so, by law, did Robert :: field | lydia:sad:down kid:worried:down | cabin .5 1300 .7
-He got to play with :: field | kid:laugh:cheer mckee:neutral:down | ball .5 1380 .8 | S:HA HA!
+He got to play with :: field | kid:laugh:cheer mckee:neutral:down | | S:HA HA!
 She was scared of it :: home | lydia:worried:cover | | | night
 The stories say she had him watch :: town | lydia:sad:down kid:shock:cover | | T:SHE MADE HIM LOOK | dark
 But she knew what was coming :: = | lydia:sad:point kid:sad:down | | | dark
