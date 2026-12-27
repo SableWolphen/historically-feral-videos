@@ -14,7 +14,7 @@
 
 | Time | On screen | Narrator |
 |---|---|---|
-| 1 | Speech bubble: **WE’RE OUT OF GAS** | "You're flying a plane. You're eight miles up. And both of your engines just quit." |
+| 1 | SFX: **SPUTTER...** | "You're flying a plane. You're eight miles up. And both of your engines just quit." |
 | 2 | Tag: **CANADA, 1983** | "You have sixty-one people on board. And the plane is almost brand new. So what happened?" |
 | 3 | Tag: **SOMEBODY DID BAD MATH** | "The gas gauge was broken. So the crew did the math by hand. But they used pounds, and this plane used kilograms." |
 | 4 | Tag: **EMPTY** | "So they took off with less than half the gas they needed. And nobody knew. Until now." |

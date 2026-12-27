@@ -15,6 +15,6 @@ ROWS = [
     {'bg': 'room:c9b8a0:floor:columns', 'chars': ['doc:determined:point'], 'props': [('gavel', 800, 1330, 0.8)], 'shots': 'wcw'},
     {'bg': 'burst:gold', 'chars': ['kid:gag:shrug', 'mom:gag:cover'], 'shots': 'wcxw'},
 ]
-GAG = [('room|kid@.3:happy:point|', 'NEW SHOES!', 'W', 'step boing', ('xraybox', 0.72, 1560, 0.95, None, {'z': 0})), ('green|kid@.5:shock:cheer|flash', 'MY BONES?!', 'Y', 'zap boom', ('footbones', 0.5, 1900, 0.9, None, {'z': 3}))]
+GAG = [('green|kid@.5:shock:cheer|', 'MY BONES?!', 'Y', 'zap boom', ('footbones', 0.5, 1900, 0.9, None, {'z': 3})), ('room|kid@.3:gag:point|', 'I WANTED SHOES', 'W', 'boing', ('xraybox', 0.72, 1560, 0.95, None, {'z': 0}))]
 T0 = 2.0
 LINE = 'You just want new shoes. So the store X-rays your feet.'

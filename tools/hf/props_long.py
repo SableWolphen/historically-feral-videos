@@ -116,7 +116,7 @@ def dustwall(c, t, o):   # a rolling black wall of dirt with a solid base
 # ---- drawings for the test Shorts (277 to 286)
 @pr
 def meteor(c, t, o):
-    for r, k in ((1.0, '#e8542f'), (.72, '#f59a34'), (.44, '#ffe07a')): flat(c, P(('M', -70 * r, -90), ('C', 40, -260 * r - 40, 230 * r, -470 * r - 60 + 14 * math.sin(t * 20), 420 * r, -640 * r), ('C', 330 * r, -420 * r, 240 * r, -170 * r, 90 * r, -20), ('Z',)), k, lw=8 if r == 1 else 0, ink=r == 1)
+    for r, k in () if o == 'rock' else ((1.0, '#e8542f'), (.72, '#f59a34'), (.44, '#ffe07a')): flat(c, P(('M', -70 * r, -90), ('C', 40, -260 * r - 40, 230 * r, -470 * r - 60 + 14 * math.sin(t * 20), 420 * r, -640 * r), ('C', 330 * r, -420 * r, 240 * r, -170 * r, 90 * r, -20), ('Z',)), k, lw=8 if r == 1 else 0, ink=r == 1)
     cel(c, poly_path([(-120, -60), (-90, -150), (-10, -186), (80, -150), (112, -60), (70, 20), (-20, 44), (-100, 10)]), '#5a5058', light=(12, -10), lw=OUT); [flat(c, ellipse_path(x, y, a, a * .8), '#3e363e', lw=5) for x, y, a in ((-40, -90, 26), (40, -40, 20), (30, -120, 14), (-50, -10, 16))]
 @pr
 def pants(c, t, o):   # hanging on a line; o='fire' when they go up
@@ -148,8 +148,48 @@ def bolts(c, t, o):
 @pr
 def cell(c, t, o): cel(c, P(('M', -330, 0), ('L', -330, -220), ('C', -330, -430, 330, -430, 330, -220), ('L', 330, 0), ('Z',)), '#9a9088', light=(16, -10), lw=OUT); [line(c, [(x, y), (x + 90, y)], lw=5, c='#6a625c') for x, y in ((-250, -120), (120, -200), (-200, -260), (170, -90), (-60, -330))]; flat(c, P(('M', -90, 0), ('L', -90, -170), ('C', -90, -250, 90, -250, 90, -170), ('L', 90, 0), ('Z',)), '#241c20', lw=9); [line(c, [(x, 0), (x, -214)], lw=13, c='#5a5a68') for x in (-50, 0, 50)]
 @pr
-def twotrains(c, t, o): c.save(); c.translate(-330, 0); c.scale(.62, .62); S.prop(c, 'train', 0, 0, 1, t); c.restore(); c.save(); c.translate(330, 0); c.scale(-.62, .62); S.prop(c, 'train', 0, 0, 1, t); c.restore(); (L_['blast'](c, t, None) if o == 'boom' else None)
+def twotrains(c, t, o): g = 0 if o == 'boom' else max(0, 260 - 120 * t); c.save(); c.translate(-300 - g, 0); c.scale(.8, .8); S.prop(c, 'train', 0, 0, 1, t); c.restore(); c.save(); c.translate(300 + g, 0); c.scale(-.8, .8); S.prop(c, 'train', 0, 0, 1, t); c.restore(); (L_['blast'](c, t, None) if o == 'boom' else None)
 @pr
 def bigcloud(c, t, o):
     r = random.Random(3); k = ('#3a3038', '#4a3c44', '#5c4a50') if o != 'snow' else ('#b8c8dc', '#d0dcea', '#eaf2fa')
     for j in range(3): [flat(c, ellipse_path(-620 + i * 175 + r.uniform(-30, 30) + 12 * math.sin(t * 1.5 + i), -820 + j * 250 + r.uniform(-60, 60), r.uniform(150, 230), r.uniform(130, 200)), k[j], lw=6) for i in range(8)]
+@pr
+def airliner(c, t, o):   # whole plane, nose to the right; o='army' for the old green bomber, 'slide' nose down
+    if o == 'slide': c.rotate(.16)
+    g = o == 'army'; b, w = ('#6a7a4a', '#4e5c36') if g else ('#f2f4f8', '#b8c0cc')
+    cel(c, poly_path([(-60, -20), (60, -20), (-130, -190), (-190, -190)]), w, lw=OUT)
+    cel(c, poly_path([(-400, -30), (-300, -30), (-390, -250), (-470, -250)]), '#d84a4a' if not g else w, lw=OUT)
+    cel(c, P(('M', -450, -40), ('C', -300, -90, 200, -92, 330, -78), ('C', 440, -64, 470, -20, 420, 14), ('C', 330, 60, -200, 66, -450, -10), ('Z',)), b, light=(0, -16), lw=OUT)
+    if not g: line(c, [(-420, 2), (430, 2)], lw=12, c='#d84a4a')
+    [flat(c, ellipse_path(x, -38, 13, 16), '#8ac0d8', lw=5) for x in range(-250, 280, 54)]; flat(c, poly_path([(345, -66), (398, -56), (424, -26), (350, -26)]), '#8ac0d8', lw=7)
+    cel(c, poly_path([(-40, 6), (110, 6), (-90, 190), (-190, 190)]), w, light=(0, -10), lw=OUT); cel(c, ellipse_path(20, 92, 78, 34), '#8a929e' if not g else '#3e4a2c', lw=OUT)
+    if g: flat(c, ellipse_path(100, 92, 12, 30 + 70 * abs(math.sin(t * 25))), '#e0e0e0', lw=5)
+@pr
+def pilotout(c, t, o):   # the front of the plane, seen from the side, with the captain folded back over the roof
+    f = 10 * math.sin(t * 22)
+    cel(c, P(('M', -700, -360), ('L', 40, -360), ('C', 250, -350, 470, -190, 470, -60), ('C', 460, 60, 240, 120, 40, 120), ('L', -700, 120), ('Z',)), '#f2f4f8', light=(0, -22), lw=OUT); line(c, [(-700, 10), (440, 10)], lw=26, c='#d84a4a')
+    [flat(c, P(('M', x - 34, -70), ('C', x - 34, -170, x + 34, -170, x + 34, -70), ('C', x + 34, -30, x - 34, -30, x - 34, -70), ('Z',)), '#8ac0d8', lw=8) for x in (-460, -330, -200)]
+    flat(c, poly_path([(70, -330), (190, -300), (170, -170), (70, -170)]), '#2a2438', lw=11); flat(c, poly_path([(215, -290), (340, -190), (330, -160), (205, -170)]), '#8ac0d8', lw=9)
+    R.limb(c, ((110, -230), (80, -370), (-20, -420 + f * .4)), 128, '#2a3a5a', w2=118); R.limb(c, ((-20, -430 + f * .4), (-150, -470 + f), (-300, -440 + f * 2)), 58, '#2a3a5a', w2=46); R.limb(c, ((-20, -400), (-140, -400 + f), (-270, -372 + f * 2)), 58, '#2a3a5a', w2=46)
+    [flat(c, ellipse_path(x, y + f * 2, 34, 28), '#b87a4a', lw=8) for x, y in ((-312, -440), (-282, -372))]
+    cel(c, ellipse_path(-110, -520 + f, 92, 82), '#b87a4a', lw=OUT); cel(c, ellipse_path(-196, -506 + f, 58, 40), '#f4e4cc', lw=OUT); flat(c, ellipse_path(-250, -516 + f, 20, 16), '#2a2438', lw=5); cel(c, P(('M', -70, -590 + f), ('C', 20, -640 + f * 3, 90, -600 + f * 3, 110, -560 + f * 4), ('C', 40, -540 + f * 2, -10, -520 + f, -50, -520 + f), ('Z',)), '#8a5230', lw=OUT)
+    flat(c, ellipse_path(-140, -552 + f, 22, 24), '#ffffff', lw=7); flat(c, ellipse_path(-146, -552 + f, 8, 9), '#2a2438', lw=0, ink=False); flat(c, ellipse_path(-190, -476 + f, 22, 16), '#8a2a3a', lw=6)
+    [line(c, [(x + 160 - (t * 900 + x * 3) % 300, y), (x - (t * 900 + x * 3) % 300, y)], lw=9, c='#ffffff') for x, y in ((-300, -640), (300, -480), (-480, -560), (420, -360), (100, -700))]
+@pr
+def pithouse(c, t, o):   # the hall cut open: upstairs, downstairs, and what was underneath; o='fall' when the floors go
+    box(c, -400, -700, 800, 700, '#c8b090', OUT); cel(c, poly_path([(-460, -690), (0, -960), (460, -690)]), '#a8503a', lw=OUT); box(c, -350, -650, 700, 290, '#5a4a5a'); box(c, -350, -320, 700, 290, '#4a3c4a')
+    flat(c, P(('M', -470, 0), ('L', 470, 0), ('L', 470, 360), ('L', -470, 360), ('Z',)), '#6a4a34', lw=OUT); flat(c, P(('M', -330, 0), ('L', 330, 0), ('C', 330, 330, -330, 330, -330, 0), ('Z',)), '#2e2018', lw=10); flat(c, P(('M', -318, 90), ('Q', -160, 60 + 14 * math.sin(t * 3), 0, 90), ('Q', 160, 120 - 14 * math.sin(t * 3), 318, 90), ('C', 280, 320, -280, 320, -318, 90), ('Z',)), '#7a6a2a', lw=9)
+    if o == 'fall': [cel(c, poly_path([(a, b), (a2, b2), (a2, b2 + 34), (a, b + 34)]), '#8a5a34', lw=9) for a, b, a2, b2 in ((-350, -360, -60, -230), (350, -360, 60, -230), (-350, -40, -80, 60), (350, -40, 80, 60))]
+    else: [cel(c, poly_path([(-350, y), (350, y), (350, y + 36), (-350, y + 36)]), '#8a5a34', lw=9) for y in (-362, -36)]
+    for i, k in enumerate(('#4a6a4a', '#7a4a8a', '#3a5a8a', '#a87a3a', '#8a3a4a', '#4a7a8a')):
+        x = -260 + i * 104; y = -366 if o != 'fall' else -560 + ((t * 620 + i * 137) % 700)
+        c.save(); c.translate(x, y); c.rotate(math.sin(t * 6 + i) * .7 if o == 'fall' else 0); cel(c, P(('M', -36, 0), ('L', -28, -110), ('L', 28, -110), ('L', 36, 0), ('Z',)), k, lw=8); hc = ('#c89a6a', '#e8dcc8', '#8a6a5a')[i % 3]; [cel(c, poly_path([(q * 34, -140), (q * 40, -206), (q * 6, -168)]), hc, lw=8) for q in (-1, 1)]; cel(c, ellipse_path(0, -138, 36, 34), hc, lw=8); [flat(c, ellipse_path(q, -142, 6, 8), '#2a2438', lw=0, ink=False) for q in (-12, 12)]; c.restore()
+@pr
+def school(c, t, o):   # a little prairie school made of dirt bricks; o='off' when the wind takes the roof
+    box(c, -300, -330, 600, 330, '#8a6a48', OUT); [line(c, [(x + (30 if j % 2 else 0), -300 + j * 60), (x + 60 + (30 if j % 2 else 0), -300 + j * 60)], lw=6, c='#6a4e34') for j in range(5) for x in range(-280, 200, 110)]
+    box(c, -60, -220, 120, 220, '#4a3428', 9); [box(c, x, -230, 100, 90, '#ffe8a0', 9) for x in (-220, 120)]; c.save()
+    if o == 'off': c.translate(-60 + 30 * math.sin(t * 3), -200 + 20 * math.sin(t * 5)); c.rotate(.3 + .12 * math.sin(t * 6))
+    cel(c, poly_path([(-360, -320), (0, -500), (360, -320), (330, -290), (-330, -290)]), '#7a5a3a', lw=OUT); c.restore()
+@pr
+def weeds(c, t, o):
+    for i, x in enumerate((-190, -70, 60, 190)): h = (330, 420, 360, 300)[i]; q = 12 * math.sin(t * 2 + i); curve(c, (x, 0), (x, -h * .4), (x + q, -h * .7), (x + q, -h), lw=16); [flat(c, ellipse_path(x + q + dx, -h + dy, 34, 34), '#ffd23e', lw=7) for dx, dy in ((-44, 10), (44, 10), (0, -34), (0, 30))]; [flat(c, ellipse_path(x + dx, -h * .4, 40, 16), '#5a8a3a', lw=6) for dx in (-36, 36)]

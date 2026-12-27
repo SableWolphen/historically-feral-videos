@@ -14,7 +14,7 @@
 
 | Time | On screen | Narrator |
 |---|---|---|
-| 1 | Speech bubble: **LET ME OUT!** | "You're locked in jail. And outside, a volcano just blew up the whole city." |
+| 1 | SFX: **BOOM!** | "You're locked in jail. And outside, a volcano just blew up the whole city." |
 | 2 | Tag: **MARTINIQUE, 1902** | "You're Ludger Sylbaris. You live on a beautiful island. And you just got arrested." |
 | 3 | Tag: **THE WORST ROOM** | "Then you try to escape. So they put you in the worst cell they've got. It's stone. It's half under the ground." |
 | 4 | Tag: **NO WINDOWS** | "There's no window. There's just one little door. And you're stuck in there, for eight days." |

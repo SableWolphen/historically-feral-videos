@@ -2,7 +2,7 @@ MOOD = 'adventure'
 CAST = {'lud': ('jackal', {'outfit': 'sweater', 'oc': '#c87a3a'}), 'gua': ('bulldog', {'outfit': 'uniform', 'oc': '#3a4a6a', 'hat': 'police'}), 'res': ('goat', {'outfit': 'tunic', 'oc': '#5a7a5a', 'hat': 'cap'}), 'bar': ('lion', {'outfit': 'suit', 'oc': '#a83a4a', 'hat': 'tophat'})}
 MAPS = {}
 ROWS = [
-    {'bg': 'room:4a4658:floor:stone', 'chars': ['lud:shock:cover'], 'props': [('bars', 540, 1300, 1.0, None, True)], 'fx': ['red'], 'bubble_char': 'lud', 'shots': 'wcw'},
+    {'bg': 'room:4a4658:floor:stone', 'chars': ['lud:shock:cover'], 'props': [('bars', 540, 1300, 1.0, None, True)], 'fx': ['red'], 'shots': 'wcw'},
     {'bg': 'sky:day:sea', 'chars': ['lud:gag:shrug', 'gua:angry:point'], 'shots': 'wcxw'},
     {'bg': 'room:4a4658:floor:stone', 'props': [('cell', 540, 1500, 1.35)], 'shots': 'pp'},
     {'bg': 'room:4a4658:floor:stone', 'mood': 'night', 'chars': ['lud:tired:down'], 'shots': 'wcw'},
@@ -15,6 +15,6 @@ ROWS = [
     {'bg': 'room:7a5a7a:floor:columns,curtain', 'chars': ['bar:laugh:cheer', 'lud:smug:wave'], 'shots': 'wcxw'},
     {'bg': 'sky:sunset:grass:hills:sun', 'chars': ['lud:happy:shrug'], 'shots': 'wcw'},
 ]
-GAG = [('dark|lud@.5:angry:fist|', 'LET ME OUT!', 'W', 'knock knock', ('bars', 0.5, 1700, 1.2, None, {'z': 3})), ('red|lud@.5:shock:cover|flash', 'NEVER MIND!', 'Y', 'boom crash', ('fire', 0.5, 1910, 2.0, None, {'z': 3}))]
+GAG = [('red||', 'THE VOLCANO!', 'Y', 'boom crash', ('vesuvius', 0.5, 1420, 1.15, None, {'z': 0})), ('dark|lud@.5:shock:fist|', 'I’M OK IN HERE', 'W', 'knock', ('bars', 0.5, 1700, 1.2, None, {'z': 3}))]
 T0 = 2.0
 LINE = "You're locked in jail. And outside, a volcano just blew up the whole city."
