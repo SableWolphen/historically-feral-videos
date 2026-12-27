@@ -1233,24 +1233,28 @@
  ],
  "long": [
   {
+   "n": "02",
+   "youtube": "plan Dec 27 4PM"
+  },
+  {
    "n": "20",
    "youtube": "set Jan 3 10AM",
    "link": "https://youtu.be/5KIKKpnSbb4"
   },
   {
-   "n": "02",
+   "n": "04",
    "youtube": "plan Jan 10 10AM"
   },
   {
-   "n": "04",
+   "n": "16",
    "youtube": "plan Jan 17 10AM"
   },
   {
-   "n": "16",
+   "n": "13",
    "youtube": "plan Jan 24 10AM"
   },
   {
-   "n": "13",
+   "n": "18",
    "youtube": "plan Jan 31 10AM"
   },
   {
@@ -1266,7 +1270,7 @@
    "youtube": "plan Feb 21 10AM"
   },
   {
-   "n": "18",
+   "n": "03",
    "youtube": "plan Feb 28 10AM"
   },
   {
@@ -1282,11 +1286,11 @@
    "youtube": "plan Mar 21 10AM"
   },
   {
-   "n": "03",
+   "n": "06",
    "youtube": "plan Mar 28 10AM"
   },
   {
-   "n": "06",
+   "n": "11",
    "youtube": "plan Apr 4 10AM"
   },
   {
@@ -1294,7 +1298,7 @@
    "youtube": "plan Apr 11 10AM"
   },
   {
-   "n": "11",
+   "n": "10",
    "youtube": "plan Apr 18 10AM"
   },
   {
@@ -1302,16 +1306,12 @@
    "youtube": "plan Apr 25 10AM"
   },
   {
-   "n": "10",
+   "n": "12",
    "youtube": "plan May 2 10AM"
   },
   {
-   "n": "12",
-   "youtube": "plan May 9 10AM"
-  },
-  {
    "n": "15",
-   "youtube": "plan May 16 10AM"
+   "youtube": "plan May 9 10AM"
   }
  ]
 }

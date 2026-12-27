@@ -182,26 +182,26 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 
 | # | Video | YouTube | File finished? | Link |
 |---|---|---|---|---|
+| 02 | 129 Men Sailed Into the Arctic. None Came Back. | plan Dec 27 4PM | not yet |  |
 | 20 | When the Government Poisoned Alcohol on Purpose | set Jan 3 10AM | yes | https://youtu.be/5KIKKpnSbb4 |
-| 02 | 129 Men Sailed Into the Arctic. None Came Back. | plan Jan 10 10AM | not yet |  |
-| 04 | The Shipwreck Where Surviving Was the Worst Part | plan Jan 17 10AM | not yet |  |
-| 16 | Edison's Dirty War Over Electricity | plan Jan 24 10AM | not yet |  |
-| 13 | The Real Ponzi Behind the Ponzi Scheme | plan Jan 31 10AM | not yet |  |
-| 01 | He Stole a Warship to Free His Family | plan Feb 7 10AM | not yet |  |
+| 04 | The Shipwreck Where Surviving Was the Worst Part | plan Jan 10 10AM | not yet |  |
+| 16 | Edison's Dirty War Over Electricity | plan Jan 17 10AM | not yet |  |
+| 13 | The Real Ponzi Behind the Ponzi Scheme | plan Jan 24 10AM | not yet |  |
+| 18 | The Vikings Who Vanished From Greenland | plan Jan 31 10AM | not yet |  |
+| 01 | He Stole a Warship to Free His Family | plan Feb 7 10AM | yes |  |
 | 07 | The Real Count of Monte Cristo | plan Feb 14 10AM | not yet |  |
 | 08 | The Shortcut That Doomed the Donner Party | plan Feb 21 10AM | not yet |  |
-| 18 | The Vikings Who Vanished From Greenland | plan Feb 28 10AM | not yet |  |
+| 03 | Henry Ford's Doomed City in the Amazon Jungle | plan Feb 28 10AM | not yet |  |
 | 17 | She Was Pharaoh. Then Someone Erased Her. | plan Mar 7 10AM | not yet |  |
 | 09 | How a Handful of Salt Shook the British Empire | plan Mar 14 10AM | not yet |  |
 | 05 | Two Teams Raced to the South Pole. Only One Came Home. | plan Mar 21 10AM | not yet |  |
-| 03 | Henry Ford's Doomed City in the Amazon Jungle | plan Mar 28 10AM | not yet |  |
-| 06 | The Fake Doctor Who Got Rich Off Goats | plan Apr 4 10AM | not yet |  |
+| 06 | The Fake Doctor Who Got Rich Off Goats | plan Mar 28 10AM | not yet |  |
+| 11 | Why Europe Was Terrified of the Potato | plan Apr 4 10AM | not yet |  |
 | 19 | The Day the Sky Turned to Dust | plan Apr 11 10AM | not yet |  |
-| 11 | Why Europe Was Terrified of the Potato | plan Apr 18 10AM | not yet |  |
+| 10 | Kings Kept Banning Coffee. It Never Worked. | plan Apr 18 10AM | not yet |  |
 | 14 | What the Movies Leave Out About the Mutiny on the Bounty | plan Apr 25 10AM | not yet |  |
-| 10 | Kings Kept Banning Coffee. It Never Worked. | plan May 2 10AM | not yet |  |
-| 12 | The Ship That Flattened a City in Seconds | plan May 9 10AM | not yet |  |
-| 15 | The Day the Roman Empire Finally Ended | plan May 16 10AM | not yet |  |
+| 12 | The Ship That Flattened a City in Seconds | plan May 2 10AM | not yet |  |
+| 15 | The Day the Roman Empire Finally Ended | plan May 9 10AM | not yet |  |
 
 ## Notes
 

@@ -29,26 +29,26 @@ One every Sunday at 10 AM Central, on YouTube only. If it says 📅 or ✅ it is
 
 | # | Video | Where it is | Link |
 |---|---|---|---|
+| 02 | 129 Men Sailed Into the Arctic. None Came Back. | 🛠️ Being made, planned for Dec 27 4PM |  |
 | 20 | When the Government Poisoned Alcohol on Purpose | 📅 Uploaded and scheduled for Jan 3 10AM | https://youtu.be/5KIKKpnSbb4 |
-| 02 | 129 Men Sailed Into the Arctic. None Came Back. | 🛠️ Being made, planned for Jan 10 10AM |  |
-| 04 | The Shipwreck Where Surviving Was the Worst Part | 🛠️ Being made, planned for Jan 17 10AM |  |
-| 16 | Edison's Dirty War Over Electricity | 🛠️ Being made, planned for Jan 24 10AM |  |
-| 13 | The Real Ponzi Behind the Ponzi Scheme | 🛠️ Being made, planned for Jan 31 10AM |  |
-| 01 | He Stole a Warship to Free His Family | 🛠️ Being made, planned for Feb 7 10AM |  |
+| 04 | The Shipwreck Where Surviving Was the Worst Part | 🛠️ Being made, planned for Jan 10 10AM |  |
+| 16 | Edison's Dirty War Over Electricity | 🛠️ Being made, planned for Jan 17 10AM |  |
+| 13 | The Real Ponzi Behind the Ponzi Scheme | 🛠️ Being made, planned for Jan 24 10AM |  |
+| 18 | The Vikings Who Vanished From Greenland | 🛠️ Being made, planned for Jan 31 10AM |  |
+| 01 | He Stole a Warship to Free His Family | ⏳ Not uploaded yet, planned for Feb 7 10AM |  |
 | 07 | The Real Count of Monte Cristo | 🛠️ Being made, planned for Feb 14 10AM |  |
 | 08 | The Shortcut That Doomed the Donner Party | 🛠️ Being made, planned for Feb 21 10AM |  |
-| 18 | The Vikings Who Vanished From Greenland | 🛠️ Being made, planned for Feb 28 10AM |  |
+| 03 | Henry Ford's Doomed City in the Amazon Jungle | 🛠️ Being made, planned for Feb 28 10AM |  |
 | 17 | She Was Pharaoh. Then Someone Erased Her. | 🛠️ Being made, planned for Mar 7 10AM |  |
 | 09 | How a Handful of Salt Shook the British Empire | 🛠️ Being made, planned for Mar 14 10AM |  |
 | 05 | Two Teams Raced to the South Pole. Only One Came Home. | 🛠️ Being made, planned for Mar 21 10AM |  |
-| 03 | Henry Ford's Doomed City in the Amazon Jungle | 🛠️ Being made, planned for Mar 28 10AM |  |
-| 06 | The Fake Doctor Who Got Rich Off Goats | 🛠️ Being made, planned for Apr 4 10AM |  |
+| 06 | The Fake Doctor Who Got Rich Off Goats | 🛠️ Being made, planned for Mar 28 10AM |  |
+| 11 | Why Europe Was Terrified of the Potato | 🛠️ Being made, planned for Apr 4 10AM |  |
 | 19 | The Day the Sky Turned to Dust | 🛠️ Being made, planned for Apr 11 10AM |  |
-| 11 | Why Europe Was Terrified of the Potato | 🛠️ Being made, planned for Apr 18 10AM |  |
+| 10 | Kings Kept Banning Coffee. It Never Worked. | 🛠️ Being made, planned for Apr 18 10AM |  |
 | 14 | What the Movies Leave Out About the Mutiny on the Bounty | 🛠️ Being made, planned for Apr 25 10AM |  |
-| 10 | Kings Kept Banning Coffee. It Never Worked. | 🛠️ Being made, planned for May 2 10AM |  |
-| 12 | The Ship That Flattened a City in Seconds | 🛠️ Being made, planned for May 9 10AM |  |
-| 15 | The Day the Roman Empire Finally Ended | 🛠️ Being made, planned for May 16 10AM |  |
+| 12 | The Ship That Flattened a City in Seconds | 🛠️ Being made, planned for May 2 10AM |  |
+| 15 | The Day the Roman Empire Finally Ended | 🛠️ Being made, planned for May 9 10AM |  |
 
 ## Every Short
 
