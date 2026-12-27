@@ -248,7 +248,7 @@ def fshade(c): return shade(c, .30)
 
 def head(ctx, s, ex, t=0.0, blink=0.0, look=(0, 0), talk=0.0, tw=0.0, hs=None, hatk=None, hc=None):
     if s['snout'] in ('beak', 'longbeak'): return bird_head(ctx, s, ex, blink, look, talk, hatk, hc)
-    fur, light = s['fur'], s['light']; mz = SHORT.get(s['sp'], 1.0); trunk = s['snout'] == 'trunk'
+    fur, light = s['fur'], s['light']; mz = s.get('mz', SHORT.get(s['sp'], 1.0)); trunk = s['snout'] == 'trunk'
     X = lambda x: 150 + (x - 150) * mz if x > 150 else x      # shorter faces keep the same head
     face = s.get('face', fur) if s.get('wool') else fur
     o = OPEN.get(ex, 0)
@@ -849,7 +849,7 @@ def character(ctx, spec_, outfit_='tunic', oc=None, oc2=None, hatk=None, hc=None
     if hatk in COVER or hatk in ('helmet', 'roman', 'viking', 'goggles', 'chef', 'brodie', 'bandana', 'hardhat', 'police', 'cap', 'captain') and hs not in ('long', 'bun'): hs = None
     if hatk and hatk not in COVER and hatk not in ('laurel', 'crown') and hs in ('tuft', 'messy'): hs = 'tuft'
     head(ctx, s, expr, tt, blink, look, talk, tw, hs, hatk if hatk != 'hood' else None, hc)
-    mz = SHORT.get(sp, 1.0); X = lambda x: 150 + (x - 150) * mz if x > 150 else x
+    mz = s.get('mz', SHORT.get(sp, 1.0)); X = lambda x: 150 + (x - 150) * mz if x > 150 else x
     if 'mustache' in acc:
         c = s.get('mustc', s['hair']); x = X(226); w = math.sin(tt * 3) * 2
         cel(ctx, P(('M', x + 10, -206), ('C', x - 20, -218, x - 70, -196, x - 116, -170 + w), ('C', x - 140, -160, x - 160, -178, x - 156, -198 + w), ('C', x - 186, -152, x - 140, -114, x - 90, -128), ('C', x - 46, -136, x - 14, -160, x + 10, -176), ('C', x + 40, -152, x + 66, -176, x + 58, -204), ('C', x + 44, -190, x + 24, -200, x + 10, -206), ('Z',)), c, light=(4, -9), lw=7)

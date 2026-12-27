@@ -55,7 +55,7 @@ def draw_bg(ctx, row, t, layer='all'):
         if mood == 'night': S.stars(ctx, t=t)
         if 'moon' in L: S.prop(ctx, 'moon', 800, 420, .9)
         if 'sun' in L: S.prop(ctx, 'sun', 830, 420, 1.0)
-        if 'noclouds' not in L: S.clouds(ctx, t, seed=len(row['bg']), tint={'day': '#ffffff', 'sunset': '#fbdcbc', 'night': '#4a4478', 'dusk': '#c88a90', 'storm': '#8a92a2', 'snow': '#f4f8fc', 'red': '#7a3038', 'gold': '#fff'}[mood])
+        if 'noclouds' not in L: S.clouds(ctx, t, seed=len(row['bg']), tint={'day': '#ffffff', 'sunset': '#fbdcbc', 'night': '#4a4478', 'dusk': '#c88a90', 'storm': '#8a92a2', 'snow': '#f4f8fc', 'red': '#7a3038', 'gold': '#ffffff'}[mood])
         if 'snowmountains' in L: S.mountains(ctx, gy, m('#8a9cb8'), snowcap=True)
         if 'mountains' in L: S.mountains(ctx, gy, m('#b08468' if 'sand' in L else '#7e9a7a'), big=.8)
         if 'volcano' in L or 'volcanosmoke' in L: S.mountains(ctx, gy, m('#7c6470'), volcano=True, smoke=1.0 if 'volcanosmoke' in L else 0, t=t)
@@ -66,7 +66,7 @@ def draw_bg(ctx, row, t, layer='all'):
             if k in L: S.trees(ctx, gy + 14, tr, n=7 if k == 'jungle' else 6 if k == 'pines' else 4, mood=mood)
         g = next((g for g in ('grass', 'sand', 'snow', 'sea', 'street', 'mud', 'ice', 'floor', 'stage', 'cloudsea', 'soil') if g in L), 'grass'); S.ground(ctx, g, gy, mood, t)
         if 'jungle' in L:
-            for k in range(9):
+            for k in range(int(W / 140) + 2):
                 x = k * 140 - 20; S.cel(ctx, R.P(('M', x - 110, gy + 70), *R.jag([(x - 110, gy + 70), (x - 96, gy - 40), (x - 50, gy + 14), (x - 12, gy - 90), (x + 26, gy + 14), (x + 86, gy - 50), (x + 110, gy + 70)], 10), ('Z',)), m(('#5f8f4a', '#4c7c48')[k % 2]), lw=6)
     elif kind == 'room':
         S.interior(ctx, '#' + (parts[1] or 'c9a27a'), parts[2] if len(parts) > 2 and parts[2] else 'floor', row.get('mood', 'day'), parts[3].split(',') if len(parts) > 3 and parts[3] else (), t)
