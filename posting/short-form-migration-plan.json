@@ -2164,9 +2164,16 @@
         "instagram": "plan Feb 14",
         "facebook": "plan Feb 14"
       },
-      "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "status": "partially_verified",
+      "verified_platform_ids": {
+        "youtube": "9SBj5C9fEfg"
+      },
+      "verified_actual_timestamps": {
+        "youtube": "2027-05-19T18:00:00-05:00"
+      },
+      "original_observed_timestamps": {
+        "youtube": "2027-02-15T11:00:00-06:00"
+      }
     },
     {
       "story_id": "59",
