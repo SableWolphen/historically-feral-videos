@@ -183,7 +183,7 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 | # | Video | YouTube | File finished? | Link |
 |---|---|---|---|---|
 | 02 | 129 Men Sailed Into the Arctic. None Came Back. | live Dec 27 12PM | yes | https://youtu.be/w-ye6CEx3Tw |
-| 20 | When the Government Poisoned Alcohol on Purpose | set Jan 3 10AM | yes | https://youtu.be/5KIKKpnSbb4 |
+| 20 | When the Government Poisoned Alcohol on Purpose | set Jan 3 9AM | yes | https://youtu.be/5KIKKpnSbb4 |
 | 04 | The Shipwreck Where Surviving Was the Worst Part | set Jan 10 10AM | yes | https://youtu.be/eQb4UGRZg14 |
 | 16 | Edison's Dirty War Over Electricity | plan Jan 17 10AM | not yet |  |
 | 13 | The Real Ponzi Behind the Ponzi Scheme | plan Jan 24 10AM | not yet |  |
@@ -194,7 +194,7 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 | 03 | Henry Ford's Doomed City in the Amazon Jungle | set Feb 28 10AM | yes | https://youtu.be/TEdyd9r7_SQ |
 | 17 | She Was Pharaoh. Then Someone Erased Her. | plan Mar 7 10AM | not yet |  |
 | 09 | How a Handful of Salt Shook the British Empire | plan Mar 14 10AM | not yet |  |
-| 05 | Two Teams Raced to the South Pole. Only One Came Home. | plan Mar 21 10AM | not yet |  |
+| 05 | Two Teams Raced to the South Pole. Only One Came Home. | plan Mar 21 10AM | yes |  |
 | 06 | The Fake Doctor Who Got Rich Off Goats | plan Mar 28 10AM | not yet |  |
 | 11 | Why Europe Was Terrified of the Potato | plan Apr 4 10AM | not yet |  |
 | 19 | The Day the Sky Turned to Dust | plan Apr 11 10AM | not yet |  |

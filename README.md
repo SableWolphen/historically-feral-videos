@@ -30,7 +30,7 @@ One every Sunday at 10 AM Central, on YouTube only. If it says 📅 or ✅ it is
 | # | Video | Where it is | Link |
 |---|---|---|---|
 | 02 | 129 Men Sailed Into the Arctic. None Came Back. | ✅ Posted Dec 27 12PM | https://youtu.be/w-ye6CEx3Tw |
-| 20 | When the Government Poisoned Alcohol on Purpose | 📅 Uploaded and scheduled for Jan 3 10AM | https://youtu.be/5KIKKpnSbb4 |
+| 20 | When the Government Poisoned Alcohol on Purpose | 📅 Uploaded and scheduled for Jan 3 9AM | https://youtu.be/5KIKKpnSbb4 |
 | 04 | The Shipwreck Where Surviving Was the Worst Part | 📅 Uploaded and scheduled for Jan 10 10AM | https://youtu.be/eQb4UGRZg14 |
 | 16 | Edison's Dirty War Over Electricity | 🛠️ Being made, planned for Jan 17 10AM |  |
 | 13 | The Real Ponzi Behind the Ponzi Scheme | 🛠️ Being made, planned for Jan 24 10AM |  |
@@ -41,7 +41,7 @@ One every Sunday at 10 AM Central, on YouTube only. If it says 📅 or ✅ it is
 | 03 | Henry Ford's Doomed City in the Amazon Jungle | 📅 Uploaded and scheduled for Feb 28 10AM | https://youtu.be/TEdyd9r7_SQ |
 | 17 | She Was Pharaoh. Then Someone Erased Her. | 🛠️ Being made, planned for Mar 7 10AM |  |
 | 09 | How a Handful of Salt Shook the British Empire | 🛠️ Being made, planned for Mar 14 10AM |  |
-| 05 | Two Teams Raced to the South Pole. Only One Came Home. | 🛠️ Being made, planned for Mar 21 10AM |  |
+| 05 | Two Teams Raced to the South Pole. Only One Came Home. | ⏳ Not uploaded yet, planned for Mar 21 10AM |  |
 | 06 | The Fake Doctor Who Got Rich Off Goats | 🛠️ Being made, planned for Mar 28 10AM |  |
 | 11 | Why Europe Was Terrified of the Potato | 🛠️ Being made, planned for Apr 4 10AM |  |
 | 19 | The Day the Sky Turned to Dust | 🛠️ Being made, planned for Apr 11 10AM |  |
