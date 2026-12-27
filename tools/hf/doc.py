@@ -6,7 +6,7 @@ from long import *
 import rig as R, draw as D, hosts
 WORK = '/tmp/claude-0/s/372052600955/scratchpad/doc'; os.makedirs(WORK + '/tts', exist_ok=True)
 INK = '#1c1518'; TOP, BOT = 230, 1580
-VOICES = dict(her=(os.environ.get('HF_HER', 'n0'), 1.0), him=(os.environ.get('HF_HIM', 'n5'), 1.0))
+VOICES = dict(her=('af_heart', .97), him=('am_puck', 1.0))   # the original voices, picked by the owner Dec 27 2026
 CAST = RR.make_cast({
     'him': ('husky', dict(fur='#4f94e4', light='#fbf3fa', hair='#74b8fa', eye='#2f9dff', hairstyle='fluffy', outfit='hoodie', oc='#3b3164')),
     'her': ('husky', dict(fur='#4a3a50', light='#f3d3dc', hair='#3a2940', eye='#a24ff0', hairstyle='wavy', lashes=True, outfit='cardi', oc='#8f6fd6')),
