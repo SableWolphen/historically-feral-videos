@@ -24,3 +24,6 @@ Each video has four files with the same name: `.mp4` (the video), `.jpg` (the co
 | 14 | What Happened After the Mutiny on the Bounty | 14:59 | Made, waiting for go |
 | 15 | The Day Constantinople Fell | 15:09 | Made, waiting for go |
 | 16 | The Dirty War Over Electricity | 15:13 | Made, waiting for go |
+| 17 | The Pharaoh They Tried to Erase | 15:12 | Made, waiting for go |
+| 18 | The Vikings Who Disappeared From Greenland | 15:03 | Made, waiting for go |
+| 19 | How America Turned to Dust | 14:58 | Made, waiting for go |
