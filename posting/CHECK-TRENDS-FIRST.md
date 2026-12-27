@@ -2,7 +2,7 @@
 
 The owner's standing rule (Dec 27, 2026): do this on our own before posting or scheduling anything, on every app. No need to ask first.
 
-1. In the owner's Chrome, open TikTok's Creator Search Insights (search for it inside TikTok, signed in as @historicallyferal). If it only works in the phone app or Chrome can't be reached, use the newest list in `trending-tags.md`. If that list is over a week old, ask the owner for screenshots of the page after searching "history".
+1. In the owner's Chrome, open TikTok's Creator Search Insights (search for it inside TikTok, signed in as @historicallyferal). It opens at tiktok.com/csi (one slow search at a time). If it or Chrome can't be reached, use the newest list in `trending-tags.md`. If that list is over a week old, ask the owner for screenshots of the page after searching "history".
 2. Search "history", "weird history" and the subject of each video in the batch. Look at Content gap too. Ignore the Suggested list when it isn't about history.
 3. Write the date, topics, search numbers and number of posts in `trending-tags.md`.
 4. For each video keep #history, then add the most searched tags that truly match the story. Put the exact search words in the caption. On TikTok, add #creatorsearchinsights when the video matches a topic from the list.
