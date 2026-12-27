@@ -19,6 +19,12 @@ out+=["| App | Live | Scheduled | Planned | Skip | Missing, no day yet |","|---|
 for a in APPS: t=tot[a]; out.append(f"| {a.title()} | {t['live']} | {t['set']} | {t['plan']} | {t['skip']} | {t['missing']} |")
 out+=["","| # | Video | TikTok | YouTube | Instagram | Facebook |","|---|---|---|---|---|---|"]
 for v in d['videos']: out.append("| "+" | ".join([v['n'],v['title']]+[cell(v.get(a)) for a in APPS])+" |")
+import re as _r, glob as _g
+def ltitle(n):
+    f=_g.glob(os.path.join(R,'..','tools','long','scripts',n+'-*.txt'))[0]; return _r.search(r'(?m)^TITLE: (.*)',open(f,encoding='utf-8').read())[1], os.path.basename(f)[:-4]
+def remade(n): return os.path.exists(os.path.join(R,'..','comic','long',ltitle(n)[1]+'.new'))
+out+=["","## Long YouTube videos (YouTube only)","","Same rule: only upload one if its spot says \"plan\" **and** it is finished in the new style.","","| # | Video | YouTube | File finished? | Link |","|---|---|---|---|---|"]
+out+=[f"| {v['n']} | {ltitle(v['n'])[0]} | {v['youtube']} | {'yes' if remade(v['n']) else 'not yet'} | {v.get('link','')} |" for v in d.get('long',[])]
 out+=["","## Notes",""]+["- "+x for x in d['notes']]
 open(R+'/TRACKER.md','w').write("\n".join(out)+"\n")
 print(tot)
@@ -44,14 +50,17 @@ def nice(x):
     return '➖' if k=='skip' else '❌'
 key=lambda v: min([w for w in (when(v.get(a)) for a in APPS) if w] or [D.date(2099,1,1)])
 vs=sorted(d['videos'],key=key); NAME=dict(tiktok='TikTok',youtube='YouTube',instagram='Instagram',facebook='Facebook')
-o=["# Historically Feral: which video is where","",f"Last updated {TODAY:%B} {TODAY.day}, {TODAY.year}. The nightly jobs update this page when they load videos into an app.","",
+o=["# Historically Feral: which video is where","",f"Last updated {TODAY:%B} {TODAY.day}, {TODAY.year}. It is updated every time something is uploaded or scheduled.","",
 "✅ posted  ·  📅 scheduled in the app  ·  ⏳ planned, not loaded into the app yet  ·  🔎 its day has passed, not checked yet  ·  ➖ not going there on purpose  ·  ❌ missing","",
 "| App | ✅ Posted | 📅 Scheduled | ⏳ Planned | ➖ Not going |","|---|---|---|---|---|"]
 for a in APPS: t=tot[a]; o.append(f"| **{NAME[a]}** | {t['live']} | {t['set']} | {t['plan']} | {t['skip']} |")
 o+=["","## Coming up in the next 7 days","","| Day | "+" | ".join(NAME[a] for a in APPS)+" |","|---|---|---|---|---|"]
 for i in range(7):
     q=TODAY+D.timedelta(days=i); o.append(f"| **{q:%a %b} {q.day}** | "+" | ".join("<br>".join(('📅 ' if v[a].startswith('set') else '✅ ' if v[a].startswith('live') else '⏳ ')+title(v) for v in d['videos'] if when(v.get(a))==q) or 'nothing' for a in APPS)+" |")
-o+=["","## Every video","","| # | Video | TikTok | YouTube | Instagram | Facebook |","|---|---|---|---|---|---|"]
+lc=lambda v: ('✅ Posted ' if v['youtube'].startswith('live') else '📅 Uploaded and scheduled for ' if v['youtube'].startswith('set') else '⏳ Not uploaded yet, planned for ' if remade(v['n']) else '🛠️ Being made, planned for ')+re.sub(r'^\w+ ','',v['youtube'])
+o+=["","## Long YouTube videos","","One every Sunday at 10 AM Central, on YouTube only. If it says 📅 or ✅ it is already on YouTube, so **never upload it again**.","","| # | Video | Where it is | Link |","|---|---|---|---|"]
+o+=[f"| {v['n']} | {ltitle(v['n'])[0]} | {lc(v)} | {v.get('link','')} |" for v in d.get('long',[])]
+o+=["","## Every Short","","| # | Video | TikTok | YouTube | Instagram | Facebook |","|---|---|---|---|---|---|"]
 o+=[f"| {v['n']} | {title(v)} | "+" | ".join(nice(v.get(a)) for a in APPS)+" |" for v in vs]
 o+=["","Exact times and rules: [posting/TRACKER.md](posting/TRACKER.md). This page is made by `tools/hf/tracker.py` from `posting/tracker.json`, so change that file and not this one.",""]
 open(ROOT+'/README.md','w').write("\n".join(o))

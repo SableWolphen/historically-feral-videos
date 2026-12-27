@@ -1,5 +1,5 @@
 {
- "checked": "Dec 26, 2026",
+ "checked": "Dec 27, 2026",
  "videos": [
   {
    "n": "06",
@@ -412,7 +412,7 @@
   {
    "n": "58",
    "title": "eggnog riot",
-   "tiktok": "set Dec 27 10AM",
+   "tiktok": "live Dec 27",
    "youtube": "set Dec 27",
    "instagram": "plan Dec 28 3PM",
    "facebook": "plan Dec 28 3PM"
@@ -893,7 +893,7 @@
    "n": "248",
    "title": "fake mermaid",
    "tiktok": "plan Feb 14 10AM",
-   "youtube": "plan Feb 15",
+   "youtube": "set Feb 15",
    "instagram": "plan Feb 14",
    "facebook": "plan Feb 14"
   },
@@ -1228,6 +1228,90 @@
   "Never delete, edit, hide or repost anything that is already live, on any app.",
   "Dec 26, later: the owner said to add the 8 that were not going to Instagram and Facebook. The 6 Christmas stories use new comic versions (271 to 276) and beavers and pigs use 207 and 208. Those 8 files are for Instagram and Facebook only. TikTok and YouTube already have older versions, so never post them there.",
   "YouTube times: 11 AM and 8 PM Central, Fridays 11 AM and 6 PM, Saturdays 11 AM and 5 PM. Never more than 2 a day and never less than 5 hours apart.",
-  "277 to 286 are the 10 TEST Shorts (viewer in the story, faster pictures, no question or like-and-follow at the end). Do not post them until the owner says go. After posting, compare \"viewed vs swiped away\" and \"average percentage viewed\" with the older Shorts."
+  "277 to 286 are the 10 TEST Shorts (viewer in the story, faster pictures, no question or like-and-follow at the end). Do not post them until the owner says go. After posting, compare \"viewed vs swiped away\" and \"average percentage viewed\" with the older Shorts.",
+  "Long videos (the \"long\" list) go on YouTube only, one every Sunday at 10 AM Central. A \"set\" or \"live\" one is already uploaded: never upload it again."
+ ],
+ "long": [
+  {
+   "n": "20",
+   "youtube": "set Jan 3 10AM",
+   "link": "https://youtu.be/5KIKKpnSbb4"
+  },
+  {
+   "n": "02",
+   "youtube": "plan Jan 10 10AM"
+  },
+  {
+   "n": "04",
+   "youtube": "plan Jan 17 10AM"
+  },
+  {
+   "n": "16",
+   "youtube": "plan Jan 24 10AM"
+  },
+  {
+   "n": "13",
+   "youtube": "plan Jan 31 10AM"
+  },
+  {
+   "n": "01",
+   "youtube": "plan Feb 7 10AM"
+  },
+  {
+   "n": "07",
+   "youtube": "plan Feb 14 10AM"
+  },
+  {
+   "n": "08",
+   "youtube": "plan Feb 21 10AM"
+  },
+  {
+   "n": "18",
+   "youtube": "plan Feb 28 10AM"
+  },
+  {
+   "n": "17",
+   "youtube": "plan Mar 7 10AM"
+  },
+  {
+   "n": "09",
+   "youtube": "plan Mar 14 10AM"
+  },
+  {
+   "n": "05",
+   "youtube": "plan Mar 21 10AM"
+  },
+  {
+   "n": "03",
+   "youtube": "plan Mar 28 10AM"
+  },
+  {
+   "n": "06",
+   "youtube": "plan Apr 4 10AM"
+  },
+  {
+   "n": "19",
+   "youtube": "plan Apr 11 10AM"
+  },
+  {
+   "n": "11",
+   "youtube": "plan Apr 18 10AM"
+  },
+  {
+   "n": "14",
+   "youtube": "plan Apr 25 10AM"
+  },
+  {
+   "n": "10",
+   "youtube": "plan May 2 10AM"
+  },
+  {
+   "n": "12",
+   "youtube": "plan May 9 10AM"
+  },
+  {
+   "n": "15",
+   "youtube": "plan May 16 10AM"
+  }
  ]
 }

@@ -4,7 +4,7 @@
 
 **First, every time: do [CHECK-TRENDS-FIRST.md](../../posting/CHECK-TRENDS-FIRST.md), then pick the hashtags.**
 
-Made and **waiting for the go**. Nothing in this folder has been posted anywhere.
+The Status column says what is already on YouTube. **If it says uploaded or posted, never upload it again.** The front page of this repo has the same list.
 
 Each video has four files with the same name: `.mp4` (the video), `.jpg` (the thumbnail), `.srt` (captions) and `.txt` (title, description, chapters and where the facts come from).
 
@@ -29,4 +29,4 @@ Each video has four files with the same name: `.mp4` (the video), `.jpg` (the th
 | 17 | <img src="17-the-pharaoh-they-erased.jpg" width="240"> | **She Was Pharaoh. Then Someone Erased Her.** | `17-the-pharaoh-they-erased.mp4` | 15:12 | Old style, being remade |
 | 18 | <img src="18-the-vikings-who-vanished.jpg" width="240"> | **The Vikings Who Vanished From Greenland** | `18-the-vikings-who-vanished.mp4` | 15:03 | Old style, being remade |
 | 19 | <img src="19-america-turned-to-dust.jpg" width="240"> | **The Day the Sky Turned to Dust** | `19-america-turned-to-dust.mp4` | 14:58 | Old style, being remade |
-| 20 | <img src="20-the-poisoned-alcohol.jpg" width="240"> | **When the Government Poisoned Alcohol on Purpose** | `20-the-poisoned-alcohol.mp4` | 15:13 | New story style |
+| 20 | <img src="20-the-poisoned-alcohol.jpg" width="240"> | **When the Government Poisoned Alcohol on Purpose** | `20-the-poisoned-alcohol.mp4` | 15:13 | 📅 Uploaded, scheduled Jan 3 10AM. Do not upload again |

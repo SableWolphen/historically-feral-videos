@@ -1,6 +1,6 @@
 # Every video, every app
 
-Checked against the real lists in all four apps on Dec 26, 2026. Times are Central.
+Checked against the real lists in all four apps on Dec 27, 2026. Times are Central.
 
 **Rule: only post a video to an app if its spot says "plan" or "missing". After posting or scheduling, change the spot in `tracker.json`, run `python3 tools/hf/tracker.py`, and push.**
 
@@ -11,8 +11,8 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 
 | App | Live | Scheduled | Planned | Skip | Missing, no day yet |
 |---|---|---|---|---|---|
-| Tiktok | 14 | 50 | 83 | 0 | 10 |
-| Youtube | 11 | 100 | 36 | 0 | 10 |
+| Tiktok | 15 | 49 | 83 | 0 | 10 |
+| Youtube | 11 | 101 | 35 | 0 | 10 |
 | Instagram | 2 | 25 | 120 | 0 | 10 |
 | Facebook | 1 | 25 | 121 | 0 | 10 |
 
@@ -69,7 +69,7 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 55 | napoleon rabbits | set Jan 6 11AM | set Jan 3 | set Dec 30 6PM | set Dec 30 6PM |
 | 56 | molasses flood | plan Jan 24 10AM | set Jan 15 | plan Jan 19 3PM | plan Jan 19 3PM |
 | 57 | tycho brahe | set Jan 4 11AM | set Jan 24 | plan Jan 12 3PM | plan Jan 12 3PM |
-| 58 | eggnog riot | set Dec 27 10AM | set Dec 27 | plan Dec 28 3PM | plan Dec 28 3PM |
+| 58 | eggnog riot | live Dec 27 | set Dec 27 | plan Dec 28 3PM | plan Dec 28 3PM |
 | 59 | christmas ban | live Dec 26 | live Dec 26 | plan Dec 27 3PM | plan Dec 27 3PM |
 | 65 | times square ball | set Dec 31 7PM | set Dec 31 | plan Dec 31 12PM | plan Dec 31 12PM |
 | 166 | radium girls | set Dec 29 7PM | set Feb 1 | plan Jan 17 12PM | plan Jan 17 12PM |
@@ -129,7 +129,7 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 231 | man who never was | plan Feb 12 7PM | set Feb 13 | plan Feb 12 | plan Feb 12 |
 | 225 | niagara barrel | plan Feb 13 10AM | set Feb 14 | plan Feb 13 | plan Feb 13 |
 | 257 | killer lake | plan Feb 13 7PM | set Feb 14 | plan Feb 13 | plan Feb 13 |
-| 248 | fake mermaid | plan Feb 14 10AM | plan Feb 15 | plan Feb 14 | plan Feb 14 |
+| 248 | fake mermaid | plan Feb 14 10AM | set Feb 15 | plan Feb 14 | plan Feb 14 |
 | 263 | bobbie wonder dog | plan Feb 14 7PM | plan Feb 15 | plan Feb 14 | plan Feb 14 |
 | 228 | emperor norton | plan Feb 15 11AM | plan Feb 16 | plan Feb 15 | plan Feb 15 |
 | 241 | iceman | plan Feb 15 7PM | plan Feb 16 | plan Feb 15 | plan Feb 15 |
@@ -176,6 +176,33 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 | 285 | saved by jail (TEST) | missing | missing | missing | missing |
 | 286 | teacher in the blizzard (TEST) | missing | missing | missing | missing |
 
+## Long YouTube videos (YouTube only)
+
+Same rule: only upload one if its spot says "plan" **and** it is finished in the new style.
+
+| # | Video | YouTube | File finished? | Link |
+|---|---|---|---|---|
+| 20 | When the Government Poisoned Alcohol on Purpose | set Jan 3 10AM | yes | https://youtu.be/5KIKKpnSbb4 |
+| 02 | 129 Men Sailed Into the Arctic. None Came Back. | plan Jan 10 10AM | not yet |  |
+| 04 | The Shipwreck Where Surviving Was the Worst Part | plan Jan 17 10AM | not yet |  |
+| 16 | Edison's Dirty War Over Electricity | plan Jan 24 10AM | not yet |  |
+| 13 | The Real Ponzi Behind the Ponzi Scheme | plan Jan 31 10AM | not yet |  |
+| 01 | He Stole a Warship to Free His Family | plan Feb 7 10AM | not yet |  |
+| 07 | The Real Count of Monte Cristo | plan Feb 14 10AM | not yet |  |
+| 08 | The Shortcut That Doomed the Donner Party | plan Feb 21 10AM | not yet |  |
+| 18 | The Vikings Who Vanished From Greenland | plan Feb 28 10AM | not yet |  |
+| 17 | She Was Pharaoh. Then Someone Erased Her. | plan Mar 7 10AM | not yet |  |
+| 09 | How a Handful of Salt Shook the British Empire | plan Mar 14 10AM | not yet |  |
+| 05 | Two Teams Raced to the South Pole. Only One Came Home. | plan Mar 21 10AM | not yet |  |
+| 03 | Henry Ford's Doomed City in the Amazon Jungle | plan Mar 28 10AM | not yet |  |
+| 06 | The Fake Doctor Who Got Rich Off Goats | plan Apr 4 10AM | not yet |  |
+| 19 | The Day the Sky Turned to Dust | plan Apr 11 10AM | not yet |  |
+| 11 | Why Europe Was Terrified of the Potato | plan Apr 18 10AM | not yet |  |
+| 14 | What the Movies Leave Out About the Mutiny on the Bounty | plan Apr 25 10AM | not yet |  |
+| 10 | Kings Kept Banning Coffee. It Never Worked. | plan May 2 10AM | not yet |  |
+| 12 | The Ship That Flattened a City in Seconds | plan May 9 10AM | not yet |  |
+| 15 | The Day the Roman Empire Finally Ended | plan May 16 10AM | not yet |  |
+
 ## Notes
 
 - Headless chicken (200): the older version is live on TikTok, so the new one is not posted there.
@@ -188,3 +215,4 @@ Checked against the real lists in all four apps on Dec 26, 2026. Times are Centr
 - Dec 26, later: the owner said to add the 8 that were not going to Instagram and Facebook. The 6 Christmas stories use new comic versions (271 to 276) and beavers and pigs use 207 and 208. Those 8 files are for Instagram and Facebook only. TikTok and YouTube already have older versions, so never post them there.
 - YouTube times: 11 AM and 8 PM Central, Fridays 11 AM and 6 PM, Saturdays 11 AM and 5 PM. Never more than 2 a day and never less than 5 hours apart.
 - 277 to 286 are the 10 TEST Shorts (viewer in the story, faster pictures, no question or like-and-follow at the end). Do not post them until the owner says go. After posting, compare "viewed vs swiped away" and "average percentage viewed" with the older Shorts.
+- Long videos (the "long" list) go on YouTube only, one every Sunday at 10 AM Central. A "set" or "live" one is already uploaded: never upload it again.

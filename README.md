@@ -1,13 +1,13 @@
 # Historically Feral: which video is where
 
-Last updated December 27, 2026. The nightly jobs update this page when they load videos into an app.
+Last updated December 27, 2026. It is updated every time something is uploaded or scheduled.
 
 ✅ posted  ·  📅 scheduled in the app  ·  ⏳ planned, not loaded into the app yet  ·  🔎 its day has passed, not checked yet  ·  ➖ not going there on purpose  ·  ❌ missing
 
 | App | ✅ Posted | 📅 Scheduled | ⏳ Planned | ➖ Not going |
 |---|---|---|---|---|
-| **TikTok** | 14 | 50 | 83 | 0 |
-| **YouTube** | 11 | 100 | 36 | 0 |
+| **TikTok** | 15 | 49 | 83 | 0 |
+| **YouTube** | 11 | 101 | 35 | 0 |
 | **Instagram** | 2 | 25 | 120 | 0 |
 | **Facebook** | 1 | 25 | 121 | 0 |
 
@@ -15,7 +15,7 @@ Last updated December 27, 2026. The nightly jobs update this page when they load
 
 | Day | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|
-| **Sun Dec 27** | 📅 Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 Army Cadets Rioted Over Eggnog on Christmas 🥛 | ⏳ Christmas Was Illegal in Boston 🚫🎄<br>📅 The Plague That Made People Dance for Days 💃<br>📅 He Told His Kidnappers to Charge MORE 💀 | ⏳ Christmas Was Illegal in Boston 🚫🎄<br>📅 The Plague That Made People Dance for Days 💃<br>📅 He Told His Kidnappers to Charge MORE 💀 |
+| **Sun Dec 27** | ✅ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 Army Cadets Rioted Over Eggnog on Christmas 🥛 | ⏳ Christmas Was Illegal in Boston 🚫🎄<br>📅 The Plague That Made People Dance for Days 💃<br>📅 He Told His Kidnappers to Charge MORE 💀 | ⏳ Christmas Was Illegal in Boston 🚫🎄<br>📅 The Plague That Made People Dance for Days 💃<br>📅 He Told His Kidnappers to Charge MORE 💀 |
 | **Mon Dec 28** | 📅 They Threw Three Officials Out a Castle Window 🪟<br>📅 He Walked Out of the Louvre With the Mona Lisa 🖼️ | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>📅 The Army Went to War With Birds. The Birds Won. 🪶 | ⏳ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 He Won Olympic Gold on Rat Poison 🏅<br>📅 When Cleveland Released 1.5 Million Balloons 🎈 | ⏳ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 He Won Olympic Gold on Rat Poison 🏅<br>📅 When Cleveland Released 1.5 Million Balloons 🎈 |
 | **Tue Dec 29** | 📅 Russia Made Men Pay to Keep Their Beards 🧔<br>📅 The Girls Who Glowed in the Dark ☢️ | 📅 Russia Made Men Pay to Keep Their Beards 🧔<br>📅 This War Lasted 38 Minutes ⏱️ | 📅 The Part of Pompeii Nobody Tells You 🌋<br>📅 They Put a Dead Pope on Trial 💀<br>⏳ Why Japan Eats KFC on Christmas 🍗🎄 | 📅 The Part of Pompeii Nobody Tells You 🌋<br>📅 They Put a Dead Pope on Trial 💀<br>⏳ Why Japan Eats KFC on Christmas 🍗🎄 |
 | **Wed Dec 30** | 📅 This Horse Had a Marble House and Servants 🐎<br>📅 This Dog Waited at a Train Station for 10 Years 🐕 | 📅 This Dog Waited at a Train Station for 10 Years 🐕<br>📅 They Won a War and Took a Bucket 🪣 | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>📅 Napoleon Got Chased Off by Bunnies 🐰<br>⏳ Enemies Stopped a War to Sing 🎄 | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>⏳ He Sold the Eiffel Tower. It Wasn't His. 🗼<br>📅 Napoleon Got Chased Off by Bunnies 🐰<br>⏳ Enemies Stopped a War to Sing 🎄 |
@@ -23,7 +23,34 @@ Last updated December 27, 2026. The nightly jobs update this page when they load
 | **Fri Jan 1** | 📅 The King Who Got Slapped Every New Year 👋<br>📅 The Year That Lasted 445 Days 📅 | 📅 The King Who Got Slapped Every New Year 👋<br>📅 The Year That Lasted 445 Days 📅 | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 The King Who Got Slapped Every New Year 👋<br>⏳ Astronauts Reported Santa as a UFO 🛸🎅 | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 The King Who Got Slapped Every New Year 👋<br>⏳ Astronauts Reported Santa as a UFO 🛸🎅 |
 | **Sat Jan 2** | 📅 Their Ship Sank in Antarctica. Nobody Was Coming. 🧊<br>📅 A Newspaper Said There Were Bat-People on the Moon 🌙 | 📅 A Newspaper Said There Were Bat-People on the Moon 🌙<br>📅 This King Gave Away So Much Gold It Crashed a City 💰 | 📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️<br>📅 He Survived Hiroshima. Then He Went Home to Nagasaki.<br>⏳ The First Christmas Card Caused a Scandal 💌🍷 | 📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️<br>📅 He Survived Hiroshima. Then He Went Home to Nagasaki.<br>⏳ The First Christmas Card Caused a Scandal 💌🍷 |
 
-## Every video
+## Long YouTube videos
+
+One every Sunday at 10 AM Central, on YouTube only. If it says 📅 or ✅ it is already on YouTube, so **never upload it again**.
+
+| # | Video | Where it is | Link |
+|---|---|---|---|
+| 20 | When the Government Poisoned Alcohol on Purpose | 📅 Uploaded and scheduled for Jan 3 10AM | https://youtu.be/5KIKKpnSbb4 |
+| 02 | 129 Men Sailed Into the Arctic. None Came Back. | 🛠️ Being made, planned for Jan 10 10AM |  |
+| 04 | The Shipwreck Where Surviving Was the Worst Part | 🛠️ Being made, planned for Jan 17 10AM |  |
+| 16 | Edison's Dirty War Over Electricity | 🛠️ Being made, planned for Jan 24 10AM |  |
+| 13 | The Real Ponzi Behind the Ponzi Scheme | 🛠️ Being made, planned for Jan 31 10AM |  |
+| 01 | He Stole a Warship to Free His Family | 🛠️ Being made, planned for Feb 7 10AM |  |
+| 07 | The Real Count of Monte Cristo | 🛠️ Being made, planned for Feb 14 10AM |  |
+| 08 | The Shortcut That Doomed the Donner Party | 🛠️ Being made, planned for Feb 21 10AM |  |
+| 18 | The Vikings Who Vanished From Greenland | 🛠️ Being made, planned for Feb 28 10AM |  |
+| 17 | She Was Pharaoh. Then Someone Erased Her. | 🛠️ Being made, planned for Mar 7 10AM |  |
+| 09 | How a Handful of Salt Shook the British Empire | 🛠️ Being made, planned for Mar 14 10AM |  |
+| 05 | Two Teams Raced to the South Pole. Only One Came Home. | 🛠️ Being made, planned for Mar 21 10AM |  |
+| 03 | Henry Ford's Doomed City in the Amazon Jungle | 🛠️ Being made, planned for Mar 28 10AM |  |
+| 06 | The Fake Doctor Who Got Rich Off Goats | 🛠️ Being made, planned for Apr 4 10AM |  |
+| 19 | The Day the Sky Turned to Dust | 🛠️ Being made, planned for Apr 11 10AM |  |
+| 11 | Why Europe Was Terrified of the Potato | 🛠️ Being made, planned for Apr 18 10AM |  |
+| 14 | What the Movies Leave Out About the Mutiny on the Bounty | 🛠️ Being made, planned for Apr 25 10AM |  |
+| 10 | Kings Kept Banning Coffee. It Never Worked. | 🛠️ Being made, planned for May 2 10AM |  |
+| 12 | The Ship That Flattened a City in Seconds | 🛠️ Being made, planned for May 9 10AM |  |
+| 15 | The Day the Roman Empire Finally Ended | 🛠️ Being made, planned for May 16 10AM |  |
+
+## Every Short
 
 | # | Video | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|---|
@@ -45,7 +72,7 @@ Last updated December 27, 2026. The nightly jobs update this page when they load
 | 194 | They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | 📅 Dec 27 | ✅ Dec 26 | 📅 Jan 2 | 📅 Jan 2 |
 | 197 | New York Rioted for 8 Days Over Hats 🎩 | ⏳ Jan 27 | 📅 Jan 28 | ✅ Dec 26 | ✅ Dec 26 |
 | 44 | The Leaning Tower Started Leaning Before It Was Finished 🗼 | ⏳ Jan 28 | 📅 Dec 27 | 📅 Jan 1 | 📅 Jan 1 |
-| 58 | Army Cadets Rioted Over Eggnog on Christmas 🥛 | 📅 Dec 27 | 📅 Dec 27 | ⏳ Dec 28 | ⏳ Dec 28 |
+| 58 | Army Cadets Rioted Over Eggnog on Christmas 🥛 | ✅ Dec 27 | 📅 Dec 27 | ⏳ Dec 28 | ⏳ Dec 28 |
 | 198 | The Plague That Made People Dance for Days 💃 | ⏳ Jan 31 | 📅 Jan 31 | 📅 Dec 27 | 📅 Dec 27 |
 | 202 | He Told His Kidnappers to Charge MORE 💀 | ⏳ Jan 28 | 📅 Jan 28 | 📅 Dec 27 | 📅 Dec 27 |
 | 08 | They Threw Three Officials Out a Castle Window 🪟 | 📅 Dec 28 | 📅 Jan 4 | ⏳ Jan 16 | ⏳ Jan 16 |
@@ -138,7 +165,7 @@ Last updated December 27, 2026. The nightly jobs update this page when they load
 | 231 | The Fake Officer Who Fooled Hitler 🕵️ | ⏳ Feb 12 | 📅 Feb 13 | ⏳ Feb 12 | ⏳ Feb 12 |
 | 225 | She Went Over Niagara Falls in a Barrel. At 63. 🛢️ | ⏳ Feb 13 | 📅 Feb 14 | ⏳ Feb 13 | ⏳ Feb 13 |
 | 257 | The Lake That Killed 1,700 People in One Night 🌫️ | ⏳ Feb 13 | 📅 Feb 14 | ⏳ Feb 13 | ⏳ Feb 13 |
-| 248 | He Sold Tickets to See a Fake Mermaid 🧜 | ⏳ Feb 14 | ⏳ Feb 15 | ⏳ Feb 14 | ⏳ Feb 14 |
+| 248 | He Sold Tickets to See a Fake Mermaid 🧜 | ⏳ Feb 14 | 📅 Feb 15 | ⏳ Feb 14 | ⏳ Feb 14 |
 | 263 | This Lost Dog Walked 2,500 Miles Home 🐕 | ⏳ Feb 14 | ⏳ Feb 15 | ⏳ Feb 14 | ⏳ Feb 14 |
 | 228 | America Once Had an Emperor 👑 | ⏳ Feb 15 | ⏳ Feb 16 | ⏳ Feb 15 | ⏳ Feb 15 |
 | 241 | Hikers Found a Body. It Was 5,000 Years Old. 🧊 | ⏳ Feb 15 | ⏳ Feb 16 | ⏳ Feb 15 | ⏳ Feb 15 |
