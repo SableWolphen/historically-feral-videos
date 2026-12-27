@@ -60,7 +60,9 @@ H: So today, this is a story about bad advice.
 H: So in the spring of 1846, there's a man in Illinois named James Reed. He's got a furniture business, and he's done well. And his wife Margaret gets these terrible headaches. And he keeps reading about this place called California. It's sunny there. There's free land. Nobody ever gets sick.
 H: And he's got neighbors, George and Jacob Donner. They're farmers, and they're in their sixties. And George's wife, Tamsen, is a teacher. She's packing books, and paint, and school supplies. She's going to open up a school for girls out there.
 M(happy): I like her.
-H: You're going to like her a lot.
+H: You're going to like her a lot. She's forty-four. She used to write poems. She's only about five feet tall. And she'd already buried one husband, and two kids. And she'd started all over again.
+M: And now she's doing it one more time.
+H: Out of a wagon.
 [pic sky:day:grass | virginia happy ; patty happy ; reed smug | wagon .5 1290 1.0 | The Pioneer Palace Car]
 H: And Reed doesn't do anything small. He builds this gigantic wagon. It's got two floors. It's got a stove inside, and padded seats, and beds. His daughter Virginia's thirteen, and she called it the Pioneer Palace Car.
 M(smug): So he brought an RV.
@@ -71,7 +73,7 @@ M: And were they late?
 H: They were one of the last wagon trains to leave.
 
 == Part two | The guidebook
-[pic room:7a5a4a:floor:shelf | hastings smug point | paper .5 760 1.6 | Lansford Hastings]
+[pic room:7a5a4a:floor:shelf | hastings smug point | letter .5 1330 1.0 | Lansford Hastings]
 H: So now we've got to talk about Lansford Hastings. He's a lawyer. He's twenty-seven. And he wants to be a big deal in California. Maybe even the president of it, if it turns into its own country. But for that, he needs people to show up.
 M: So he needs a crowd.
 H: He needs a crowd. So he writes a guidebook. And in there, there's one sentence. It says that there's a faster way. You just turn left, before everyone else does, and you go around the bottom of the Great Salt Lake.
@@ -157,6 +159,7 @@ M(sad): He could've just stayed in California.
 H(sad): And after that, they got lost. And there was a blizzard. And they sat in a circle with blankets over the top, and the snow covered them up. For days. And people started to die. And they hadn't eaten for almost a week.
 H(sad hush): And that's when it happened. It's the thing that everybody knows. The ones who were left ate the ones who were gone. They cried. They wouldn't look at each other. And they had one rule, that nobody would ever have to eat their own family.
 M(sad): I don't think that I can judge them.
+H: They were starving, and they were freezing. And there were people at home, in those cabins, who'd die if nobody got through. So it wasn't only about them.
 H: I don't think anyone gets to.
 [pic sky:snow:snow:mountains | luis sad ; salvador sad | tree .85 1230 .8 | Luis and Salvador]
 H(sad): But there's one part that I will judge. Luis and Salvador wouldn't do it. They'd come up there to help. They didn't know these people. And a man named William Foster started talking about killing them for food. And somebody warned them, and they ran. And about a week later, the others found them in the snow, too weak to stand up. And Foster shot them.

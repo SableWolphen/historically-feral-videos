@@ -1,0 +1,216 @@
+TITLE: The Explosion That Flattened a City
+THUMB: 9:04 IN THE MORNING. A CITY | GONE | her shock | vince worried | sky:day:sea:hills / / blast .6 1350 .9
+LOOK: photo
+ACCENT: #ff9a4a
+DARK: #1c1a24
+LITE: #a8a4b8
+MUSIC: sneaky ticking haunted ticking haunted
+DESC: On December 6, 1917, two ships bumped into each other in Halifax harbor. People ran to their windows to watch the pretty fire. Twenty minutes later came the biggest explosion humans had ever made. This is what happened, minute by minute.
+TAGS: #history #halifaxexplosion #canada #ww1 #truestory
+SOURCE: The Canadian Encyclopedia, "Halifax Explosion" https://thecanadianencyclopedia.ca/en/article/halifax-explosion
+SOURCE: Maritime Museum of the Atlantic, "Vincent Coleman and the Halifax Explosion" https://maritimemuseum.novascotia.ca/stories/vincent-coleman-and-halifax-explosion
+SOURCE: CBC, "The Halifax Explosion" survivor stories https://newsinteractives.cbc.ca/halifaxexplosion/stories.html
+SOURCE: U.S. Naval Institute, "Blast in Halifax" https://www.usni.org/magazines/naval-history/1997/december/blast-halifax
+SOURCE: Yankee Magazine, "How Boston Got Its Christmas Tree" https://newengland.com/yankee-magazine/travel/massachusetts/boston/how-boston-got-its-christmas-tree/
+CAST: vince retriever outfit=suit oc=#4a4a5a hat=cap hc=#2a2a38 acc=mustache
+CAST: cap fox outfit=uniform oc=#22365c hat=captain hc=#22365c acc=mustache
+CAST: mackey terrier outfit=coat oc=#4a5a6a hat=cap hc=#3a3a44
+CAST: hayesp boar outfit=coat oc=#5a5a4a hat=cap hc=#3a3a34
+CAST: imo walrus outfit=uniform oc=#2a3a4a hat=captain hc=#2a3a4a
+CAST: sailor otter outfit=tunic oc=#5a7a9a hat=cap hc=#2a3a5a
+CAST: sailor2 badger outfit=tunic oc=#6a5a5a hat=cap hc=#3a3a44
+CAST: kid mouse outfit=tunic oc=#8a6a4a hat=cap hc=#5a4a3a
+CAST: kid2 rabbit outfit=dress oc=#c86a7a lashes=yes hc=#c85a6a
+CAST: mom deer outfit=dress oc=#5a7a6a lashes=yes
+CAST: fire bulldog outfit=uniform oc=#8a2f2f hat=helmet hc=#8a2f2f acc=mustache
+CAST: soldier husky outfit=uniform oc=#7a7a4a hat=cap hc=#6a6a3a
+CAST: nurse sheep outfit=dress oc=#e8eef4 lashes=yes hat=bonnet hc=#ffffff
+CAST: doc owl outfit=smock oc=#f0f4f8 glasses=yes
+CAST: annie hamster outfit=dress oc=#d8a86a lashes=yes hc=#c88a4a
+CAST: mikmaq wolf outfit=jacket oc=#7a5a4a
+CAST: mikmaq2 lynx outfit=dress oc=#6a4a6a lashes=yes hat=bandana hc=#8a4a4a
+CAST: boston greyhound outfit=suit oc=#3a3a44 hat=tophat hc=#2a2a34
+CAST: judge goat outfit=robe oc=#1c1c24 hat=wig hc=#f0ece4
+CAST: bur cat outfit=suit oc=#5a4a5a
+SAY: Mont-Blanc=Mohn Blon
+SAY: Imo=Ee-moh
+SAY: picric=pick-rick
+SAY: Mi'kmaq=Mig-mah
+SAY: Aime=Em-ay
+SAY: Medec=May-deck
+SAY: Halifax=Hal-ih-fax
+
+[full sky:day:sea:hills | | ship .5 1290 1.1 steam ; fire .5 1190 .9 ; smoke .55 1050 1.2 | December 6, 1917]
+H: It's a quarter to nine, on a sunny morning in Canada. And there's a ship on fire in the harbor. And it's really, really pretty.
+M: Pretty?
+H: The flames are green, and purple, and orange. There are little fireworks going off. There's a tower of black smoke, going straight up. And everybody in town's stopping to look. The kids are on their way to school, and they climb up on fences. And the moms bring their babies over to the window.
+M(worried): They should get away from the window.
+H(sad hush): They should get away from the window.
+[big 20 MINUTES | from the first spark to the end]
+H: Because what none of them know is that this ship is one giant bomb. And there's about twenty minutes left. And only a handful of people in the entire city know that. And most of those people are French, and they're running through the streets, screaming about it. And nobody can understand what they're saying.
+M(shock): Oh my gosh.
+H: It'd be the biggest explosion that humans had ever made. And it'd stay that way for twenty-eight years, until the atomic bomb.
+[pic room:6a5a4a:floor:window | vince worried | phone .5 1330 .8 ; clock .82 1330 .6 | One man at his desk]
+H: And there's a man named Vince, at a desk, a couple hundred yards away. He's one of the few people that got warned. And he's up, and he's got his coat on, and he's out the door. And then he stops.
+M: Why?
+H: He remembered that there's a train coming.
+[two]
+H: So today, we're going to go through one morning. Minute by minute. And you're going to meet some people. And I'll be honest with you, not all of them are going to make it.
+
+== Part one | The busiest little city in the war
+[map -62,45,20 | Halifax*,-63.6,44.65 ; Boston,-71.05,42.36 ; New York,-74,40.7 ; St. John's,-52.7,47.56 | | Nova Scotia, Canada]
+H: So this is Halifax. It's on the east coast of Canada. And in 1917, the First World War's been going for three years. And the Germans have submarines out in the Atlantic. So ships can't cross on their own anymore. They've got to meet up, and go over in a big group. And this is where they meet.
+[pic sky:day:sea:hills | sailor happy ; soldier happy ; sailor2 neutral | ship .5 1190 .6 steam | The harbor]
+H: And Halifax has got the perfect harbor. There's a big round basin at the back, where you can hide a hundred ships. And there's just one way in. It's a skinny little channel, called the Narrows. It's about as wide as five football fields.
+M: So everyone's got to go through that one spot.
+H: Everyone's got to go through that one spot. And right on the hill, above the Narrows, there's a neighborhood called Richmond. It's working people. Wooden houses, and a school, and a church, and a train yard.
+[pic sky:day:sea:hills | mikmaq neutral ; mikmaq2 neutral ; kid happy | hut .5 1230 .6 | Turtle Grove]
+H: And right across the water, there's a little village called Turtle Grove. It's Mi'kmaq. Their people had been spending time on that shore for hundreds of years, at least. They had a school. And the government had just been telling them that they had to move. They were packing up.
+M(sad): I don't like that you're telling me about it.
+H(sad): No.
+
+== Part two | The floating bomb
+[pic sky:night:sea | cap worried ; sailor worried | ship .5 1190 .7 steam ; barrel .82 1330 .7 | New York, one week earlier]
+H: So a week before, there's a French ship called the Mont-Blanc. She's old, and she's slow. And she's in New York. And they're filling her up. And the workers who are loading it have to put cloth over their boots, so that the nails won't make a spark.
+M(worried): What's it full of?
+[list What was on the Mont-Blanc | Picric acid: 2,300 tons | TNT: 200 tons | Guncotton | Barrels of benzol, on the deck]
+H: Picric acid. That's an explosive that's a bit stronger than TNT. And they've got more than two thousand tons of it. And they've got the TNT, too. And then at the last minute, they tied barrels of benzol all over the deck. And that's like super gasoline.
+M: So they put gasoline on top of the bombs.
+H: On top of the bombs. And there's steel, too, all around it. So it's basically a giant hand grenade, with a steering wheel.
+[pic sky:dusk:sea | cap worried ; mackey neutral | ship .5 1190 .7 steam | December 5, too late for the gate]
+H: And usually a ship carrying that kind of thing would fly a red flag. So that everyone knows. And the captain, Aime Le Medec, didn't put one up. And he had a reason. If a German submarine sees a red flag, they know exactly who to shoot at.
+M: That actually kind of makes sense.
+H: It does. That's what's so awful. Everyone's got a reason. So they get to Halifax on the evening of December 5th. And there's a net across the harbor, to keep the submarines out. And it's just closed for the night. So they've got to wait until morning.
+[pic sky:dusk:sea:hills | imo angry ; hayesp tired | ship .5 1190 .7 steam | Also stuck: the Imo]
+H: And on the inside, there's another ship who wants to get OUT. She's called the Imo. She's Norwegian. And she's empty. She's going to New York to pick up food, for hungry people in Belgium. And her coal came late. So she missed the gate too. And her captain's really annoyed.
+M: So one's in a hurry to get in, and one's in a hurry to get out. And there's just the one skinny road.
+
+== Part three | One whistle, two whistles
+[pic sky:day:sea:hills | imo angry ; hayesp worried | ship .5 1190 .8 steam | 7:30 a.m.]
+H: So the gates open up, at seven thirty. And ships are supposed to drive like cars do. You stay on the right. And the Imo's late, and she's going too fast. And she passes one ship on the wrong side. And then there's a tugboat. And she moves over even farther. So now she's coming down the Narrows on the wrong side of the road.
+[full sky:day:sea:hills | | ship .28 1300 .8 steam ; ship .74 1300 .8 steam | The Narrows, 8:40 a.m.]
+H: And here comes the Mont-Blanc. She's on the correct side. She's going slow. And her pilot's Francis Mackey, and he's been doing this for twenty-four years, and he's never had an accident. And he sees this ship, coming right at him.
+H: So he blows his whistle. One time. And that means, this is my side.
+M: And the other ship moves over.
+H(worried): The other ship blows two. And that means, no. I'm staying right here.
+M(shock): What?!
+H: So he blows one again. And they blow two again. And people on the shore are starting to stop and look.
+[pic sky:day:sea:hills | mackey shock ; cap shock | ship .5 1190 .8 steam | Too late]
+H: And at the last second, Mackey swings the Mont-Blanc hard to the left. And it would've worked. They would've just slid right past each other. But the Imo threw her engines in reverse. And when you do that, it swings the front of the ship around. And it went straight into the side.
+[big 8:45 A.M. | contact]
+H: And it wasn't even that hard. It didn't hit the TNT. But it knocked over some of the barrels. And the benzol ran all over the deck, and it dripped down into the hole. And then the Imo pulled back out.
+M(worried): Metal on metal.
+H(hush): And there were sparks.
+
+== Part four | Twenty minutes
+[pic sky:day:sea:hills | cap shock ; sailor shock ; mackey shock | fire .5 1290 1.0 ; lifeboat .82 1310 .6 | Abandon ship]
+H: So the crew knows exactly what's under their feet. And there's no way to put it out. So the captain gives the order. And forty-one men get into two lifeboats. And they've never rowed so hard in their lives. And they get to the other side, and they run into the woods. And they're yelling at everybody they see.
+M: In French.
+H: Mostly in French. And one of them grabs a baby out of a woman's arms, and he just runs with it. Because he knows that she'll chase him.
+M(shock): Did she?
+H: She did. And it saved both of them.
+[pic sky:day:street:modern | kid happy point ; kid2 happy ; mom happy | smoke .5 1150 1.2 | Everyone's watching]
+H: And the empty ship's just floating. And it's burning. And it drifts across the harbor, and it bumps right up against Pier Six. And that's in the middle of Richmond. There are people in all the windows. Because it's a show! It's better than the movies.
+[pic sky:day:street:modern | fire determined ; sailor determined | car .5 1330 1.0 ; smoke .82 1150 1.0 | The Patricia]
+H: And the fire department's on its way. They've got this beautiful new fire engine. It's the first one with a motor in the whole country. And they call her the Patricia. And there's a tugboat out there, with her crew spraying water. And a boat from the Navy's trying to tie on to it, and pull it away.
+M(sad): They were trying to help.
+H: Every one of them was going toward it.
+[pic room:6a5a4a:floor:window | vince worried ; bur worried | clock .5 1330 .7 ; phone .82 1330 .6 | Vince Coleman, 45 years old]
+H: So now let's go to Vince. Vince Coleman. He's a train dispatcher. He's got a wife named Frances, and he's got four kids. And his office is only about seven hundred and fifty feet from that pier. And a sailor comes running in. And he says, get out of here. That ship's full of explosives.
+H: And Vince and his boss start running. And then he remembers the train. It's the overnight, from Saint John. It's got about three hundred people on it. And it's due in just a few minutes. And the track runs right along the water.
+[pic room:6a5a4a:floor:window | vince determined | phone .5 1330 1.0 | He goes back]
+H(hush): And he turned around. And he went back inside. And he sat down at his telegraph key.
+[quote Hold up the train. Ammunition ship afire in harbor making for Pier 6 and will explode. Guess this will be my last message. Good-bye boys. | Vince Coleman]
+M(sad beat): He knew.
+H(sad): He knew.
+
+== Part five | 9:04
+[full sky:day:sea:hills | | blast .5 1450 1.6 | 9:04 a.m.]
+H(hush): At nine oh four, and thirty-five seconds, the Mont-Blanc stopped existing.
+H(beat): The middle of it got almost as hot as the outside of the sun. And the ship wasn't sunk. It was gone. It turned into bits of hot metal, and they came down all over the city, like rain.
+[list What flew | The anchor, half a ton: over 2 miles | A cannon barrel: over 3 miles | Windows broken: 50 miles away | Heard: more than 200 miles away]
+H: They found part of her anchor more than two miles away. It weighed half a ton. The barrel off one of the guns landed more than three miles off, in the other direction. It broke windows in towns that were fifty miles away.
+[pic sky:storm:sea:hills | sailor shock ; sailor2 shock | wave .5 1360 1.6 ; ship .82 1190 .6 steam | And then the water]
+H: And for a second, you could see the floor of the harbor. All of the water had been pushed out of the way. And then it came back. The wave was as high as a six story building. It picked up the Imo, and it threw her onto the beach. And it went right over Turtle Grove. And there was nothing left of it.
+M(sad): All of it?
+H(sad): Nobody ever rebuilt it.
+[big 1,600 PEOPLE | in the first few seconds]
+H(sad): About sixteen hundred people died, right then. In the end, it was almost two thousand. In a city of about fifty thousand people. And every building for more than a square mile was just flat.
+[pic sky:storm:mud | sailor shock ; soldier shock | tree .82 1230 .7 ; smoke .5 1180 .9 | Blown a kilometer through the air]
+H: And there are stories from that morning that you wouldn't believe, if there weren't so many of them. There was a sailor named Charles Mayers. And the blast picked him up, and it carried him through the air, for more than half a mile. And he came down on top of a hill. And he was alive. And all that he had on was his boots.
+M(shock): Just his BOOTS?
+H: And there was the driver of the fire engine, Billy Wells. He was the only one on it who lived. He'd still got a piece of the steering wheel in his hand.
+M(sad): And Vince?
+H(sad beat): They found him a few days later.
+
+[pic sky:storm:street:modern | soldier shock point ; mom worried ; kid worried | smoke .5 1150 1.2 | "There's going to be another one!"]
+H: And then it got worse. Because people had just started to dig. And there's an army base right there, with its own room full of explosives. And there's smoke coming out of it. And somebody yells that it's going to blow, too. And the soldiers start telling everyone to run. Get up to the hill! Leave them!
+M(shock): And they had to leave the people who were stuck?
+H(sad): They had to leave them. And there were people who wouldn't do it. They just kept on digging, with their hands. And it turned out that it was only steam. Somebody had put water on the furnace, to make it safe. There was never going to be a second one. But it cost them more than an hour. And everything was on fire.
+M(sad): I don't think that I'd ever get over that.
+H: A lot of people didn't.
+
+== Part six | The windows
+[pic room:5a5a5a:floor:window | doc tired ; nurse sad ; kid sad | bottle .5 1330 .6 | The hospitals fill up]
+H(sad): And do you remember all of those people at the windows?
+M(worried): Yeah.
+H(sad hush): The light goes faster than the blast does. So they saw a flash. And then they leaned in closer. And then the glass came in.
+M(sad beat): Oh no.
+H: There were about nine thousand people hurt. And thousands of them had hurt their eyes. There weren't enough eye doctors in the whole province. One doctor came in from out of town. And he operated for almost two days, without lying down. And hundreds of people were left blind, or partly blind. It's one of the reasons that Canada got really good at helping blind people. There's still a big charity that grew up out of that time.
+[pic room:6a5a4a:floor:window | kid sad ; kid2 worried | | The kids of Richmond]
+H: And a lot of them were kids. School started late in the winter. So most of the kids weren't in class yet. They were outside. Or they were at home, up on a chair, with their nose on the glass. In some families there was only one left. There was one family, the Jacksons, and they lost forty-six people.
+M(shock): In one FAMILY?
+H(sad): Aunts, and uncles, and cousins. They'd all lived on the same few streets.
+[pic sky:storm:snow +snow | soldier worried ; mom sad ; doc tired | tent .5 1290 .8 | It gets worse]
+H: And as if that's not enough, there are fires everywhere. Because it was a cold morning, and everyone had their stove on, and the houses fell on top of them. And there were twenty-five thousand people with nowhere good to sleep. And the next day, there's a blizzard.
+M(angry): Come ON!
+H: Over a foot of snow. People were living in tents, and in train cars.
+[pic sky:storm:snow +snow | soldier shock ; annie happy | fire .82 1310 .5 | Ashpan Annie]
+H: But I'm going to give you a good one. The day after, there's a soldier, walking through what used to be somebody's kitchen. And he hears something. And he digs down. And there's a stove. And under the stove, there's the pan, where the ashes go. And there's a baby in there.
+M(shock): What?!
+H(happy): She's twenty-three months old! Her name's Annie. The blast had thrown her under the stove. And the ashes were still warm. They'd kept her alive, all night long, in a blizzard. For twenty-six hours.
+M(happy): And she was okay?
+H(happy): She lived to be ninety-five. And everybody called her Ashpan Annie.
+
+== Part seven | Who's coming to help?
+[pic sky:day:snow | bur shock ; soldier determined | train .5 1200 .9 | The message got out]
+H: And here's the thing about Vince's message. Historians argue about whether it's what stopped that train. It might've been running late, anyway. But it wasn't only one station that heard it. It went all the way up the line. And then there was silence. So everyone out there knew that something horrible had just happened in Halifax. And they knew before the smoke had even cleared.
+M: So they knew to come.
+H(happy): So they were already coming. There were six trains full of doctors, and firemen, and blankets, on their way in by that same afternoon.
+[pic room:6a5a5a:floor:columns | boston determined point ; nurse determined ; doc determined | phone .5 1330 .7 | Boston, that same day]
+H: And the news got to Boston, in Massachusetts. And the Governor sent a telegram. And he said, what do you need? And there was no answer. The wires were all down. So he sent another one. And there was still no answer.
+H: And he didn't wait. He got a train together, that same night. It was full of doctors, and nurses, and supplies. And it left at ten o'clock. And it went right into that blizzard. And it got stuck in the snow. And they got out, and they dug.
+H: And they got there at three o'clock in the morning, on December 8th. And one of the men in charge in Halifax came on the train, and met them. And he'd been up for two days. And he broke down, and he cried.
+M(sad): Now I'm going to.
+[list What Massachusetts sent | Doctors and nurses | A whole hospital | Trucks full of glass and wood | Furniture for new homes | About $750,000]
+H: And a lot of them were regular people. There were plumbers, and there were carpenters. And there were ladies who'd just gone home, and emptied out their closets.
+H: And they stayed. They stayed for months. They built apartments. And they put furniture in them. They even put pictures up on the walls.
+
+== Part eight | Whose fault is it?
+[pic room:6a4a3a:floor:columns | judge angry ; mackey sad ; cap angry | gavel .5 1330 .8 | The inquiry]
+H: So who do you blame? The first thing people said was that it was the Germans. They arrested anybody with a German name. And it wasn't them. So there was a trial. And everyone who'd been on the bridge of the Imo was dead. But the captain of the Mont-Blanc was alive. And so was Francis Mackey.
+M: So they're the ones who got yelled at.
+H: They got all of the blame. Mackey went to jail for a while. They charged him with manslaughter. And he'd been on the right side of the road. And the case fell apart. And then it went up to a higher court. And in the end, they said that it was both ships' fault, equally. And nobody was ever punished.
+M: So was it anybody's fault?
+H: I think that it was a hundred little faults. The coal was late. The gate closed early. Nobody told the harbor what was on that ship. Two captains were too proud to blink. If you take away any one of those, then it's just a Thursday.
+[pic sky:day:street:euro | mom happy ; soldier happy | house .5 1190 .8 | The Hydrostone]
+H: And they built it back. And they built it better. There's a whole neighborhood up there, made out of these heavy stone blocks. And there are wide streets, with grass down the middle. And nothing in it burns. People still live there. It's one of the nicest places in the city.
+M: So something good got to grow there.
+[pic sky:day:snow | mom happy ; kid happy ; boston happy | xmastree .5 1290 1.2 | The tree]
+H(happy): But I don't want to leave you there. Because a year later, in December of 1918, Halifax was still a mess. And they put a big Christmas tree on a ship. And they sent it to Boston. To say thank you.
+M(happy): Aw.
+H: And in 1971, they started up again. And they've done it every single year since. They go out into the woods in Nova Scotia, and they find the best tree in the whole province. And there's a ceremony. And they drive it all the way down. And if you're in Boston in December, and you walk by that huge tree on the Common, that's what it is.
+M(happy beat): It's a thank you card.
+H(happy): It's a thank you card, that's over a hundred years old, and forty-five feet tall.
+[two]
+M: I keep on thinking about Vince. He was out the door.
+H: He was out the door. He'd have had maybe ten minutes. He could have made it. And nobody would've ever known that he'd thought about that train.
+M: And he'd have known.
+H(sad): And he'd have known.
+[full sky:sunset:snow:hills | | xmastree .5 1290 1.2 ; tree .2 1230 .8 ; tree .82 1230 .8 | ]
+H: There's a memorial up on the hill in Halifax now, with a big set of bells. And every December 6th, just before nine o'clock, they all stop, and they stand there. And at nine oh four, it's quiet.
+[two]
+H: So here's what I want to ask you. Would you have gone back inside? You don't have to know the answer. I don't.
+M: And if you're ever watching a pretty fire, step back from the window.
+H: Please. Subscribe if you'd like to hear more stories like this. And if you're from Halifax, or Boston, tell us what your family remembers.
+M(wave): Take care of each other. See you next time.

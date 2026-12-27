@@ -1,0 +1,220 @@
+TITLE: What Happened After the Mutiny on the Bounty
+THUMB: THEY FOUND A SECRET ISLAND. THEN IT WENT | WRONG | him worried | christian worried | sky:day:jungle / / fire .6 1330 1.0
+LOOK: engraving
+ACCENT: #7ae0c8
+DARK: #10242a
+LITE: #88b8b8
+MUSIC: sneaky haunted ticking haunted sneaky
+DESC: Everybody knows about the mutiny on the Bounty. But the movies stop too early. The mutineers found a secret island, burned their ship, and disappeared for 18 years. When someone finally found them, only one of the men was still alive.
+TAGS: #history #mutinyonthebounty #pitcairn #truestory #tahiti
+SOURCE: Pitcairn Islands Study Center, Pacific Union College https://library.puc.edu/pitcairn/pitcairn/history.shtml
+SOURCE: "Jenny's Story," Sydney Gazette, 1819 https://mysite.du.edu/~ttyler/pitcairn/
+SOURCE: Wikipedia, "John Adams (mutineer)" https://en.wikipedia.org/wiki/John_Adams_(mutineer)
+CAST: bligh bulldog outfit=uniform oc=#22365c hat=bicorne hc=#1c1c2c
+CAST: christian fox outfit=uniform oc=#22365c
+CAST: xisle fox outfit=tunic oc=#c8b898 acc=beard
+CAST: adams bear outfit=tunic oc=#7a6a4a hat=bandana hc=#8a2f3a
+CAST: oldadams bear outfit=tunic oc=#5a6a5a hat=fieldhat hc=#c8a860 acc=beard
+CAST: young raccoon outfit=tunic oc=#4a5a6a hat=bandana hc=#3a4a5a
+CAST: mccoy boar outfit=tunic oc=#8a5a3a hat=cap hc=#3a3a44
+CAST: quintal hyena outfit=tunic oc=#6a3a3a hat=bandana hc=#3a3a34
+CAST: jenny otter outfit=dress oc=#c8583a lashes=yes hc=#e8c86a
+CAST: mai cat outfit=dress oc=#3a8a7a lashes=yes hc=#e85a7a
+CAST: teio deer outfit=dress oc=#a8783a lashes=yes hc=#c8503a
+CAST: tman panther outfit=tunic oc=#3a7a5a hat=bandana hc=#d8b83a
+CAST: tman2 tiger outfit=tunic oc=#a85a3a hat=bandana hc=#3a5a8a
+CAST: kid mouse outfit=tunic oc=#c8a86a
+CAST: kid2 rabbit outfit=dress oc=#7aa87a lashes=yes
+CAST: folger retriever outfit=coat oc=#3a4a6a hat=captain hc=#2a2a3a
+CAST: heywood terrier outfit=uniform oc=#22365c
+CAST: diver seal outfit=jacket oc=#22364a
+SAY: Pitcairn=Pit-karn
+SAY: Tahiti=Tuh-hee-tee
+SAY: Tahitian=Tuh-hee-shun
+SAY: Tahitians=Tuh-hee-shunz
+SAY: Tubuai=Too-boo-eye
+SAY: Bligh=Bligh
+SAY: Quintal=Kwin-tul
+SAY: Teio=Tay-oh
+SAY: Mauatua=Mah-wah-too-ah
+SAY: Teehuteatuaonoa=Tay-hoo-tay-ah-too-ah-oh-noh-ah
+SAY: Tararo=Tah-rah-roh
+SAY: Folger=Fole-jer
+
+[full sky:day:sea:hills | | ship .5 1420 1.4 #f0e6d4 | February 6, 1808]
+H: So it's 1808. And there's an American ship out in the middle of the Pacific Ocean, hunting for seals. And they come up on a tiny island, that's not supposed to have anybody on it. It's just a rock. It's two miles long. It's more than a thousand miles from anything.
+H: And there's smoke coming up from it.
+M: Uh oh.
+[pic sky:day:sea:hills | folger shock ; kid happy wave ; kid2 happy | boat .5 1280 .9 | "Who are you?"]
+H: And then a canoe comes out through the waves. And there's three teenage boys in it. They've got dark skin, and they've got flowers in their hats. And they paddle right up to the ship. And they call out hello. In perfect English.
+M(shock): In ENGLISH?
+H: The captain says, who are you? And they say, we're English. And he says, where were you born? And they point at the rock. And he says, how can you be English? And they say, because our father's an Englishman.
+H(smug): And he says, who's your father? And they say... Alec.
+M(laugh): ALEC?
+[big THE BOUNTY | the ship nobody could find]
+H(hush): And the captain climbs up to the top of that island. And he finds out that he's just solved the biggest mystery in the British Navy. It's the mutineers from the Bounty. They'd vanished off the face of the Earth, eighteen years before.
+[two]
+M: Okay, I know this one! There's a movie! There's a mean captain, and they take over the ship!
+H: There've been about five movies. And they all stop at the same place. They stop at the part where they sail off to paradise. Nobody ever tells you what happened next.
+M: What happened next?
+H(beat): There were fifteen men who got off that boat. And when they were found, there was one.
+
+== Part one | A quick recap, with fruit
+[pic sky:day:sea | bligh angry ; christian neutral | ship .5 1190 .8 #f0e6d4 ; flower .82 1330 .9 | HMS Bounty, 1787]
+H: Okay. So if you haven't seen it. In 1787, there's a captain named William Bligh. And the Navy gives him a little ship called the Bounty. And his job is to sail to Tahiti, and pick up a thousand baby plants. They're breadfruit trees. And he's supposed to bring them to Jamaica, so that the plantation owners there can use them as cheap food for enslaved people.
+M: So the whole trip's already for something awful.
+H: The whole thing. And nobody in the movie ever mentions that part.
+[pic sky:day:jungle:river | christian happy ; mai happy ; adams happy | hut .5 1230 .7 ; flower .82 1330 .8 | Five months in Tahiti]
+H: So they get to Tahiti, and it's the wrong season for the plants. So they've got to wait there. For five months. And there's food everywhere, and nobody's yelling at them. A lot of them have girlfriends. They get tattoos. Fletcher Christian's the second in command. He's twenty-four. And he falls for a woman named Mauatua.
+M: And then they've got to get back on the boat.
+H: And then they've got to get back on the boat. And Bligh starts yelling again. He calls Christian a thief, in front of everyone. Over some coconuts.
+M(shock): COCONUTS?
+[pic sky:gold:sea | christian angry ; bligh angry ; adams determined | lifeboat .5 1290 1.1 | April 28, 1789]
+H: He'd counted them! And some were missing! And three weeks out, right before the sun comes up, Christian and a few of the others walk into his cabin, and tie him up. And they put Bligh in a rowboat. With eighteen men. And they just leave him there.
+[quote I am in hell, I am in hell with you. | Fletcher Christian, to Captain Bligh]
+H: And Bligh said to him, Christian, you've bounced my kids on your knee. And he's a mess. And he says, "I am in hell. I am in hell with you."
+H: And everybody figures that they're all going to die. And Bligh sails that rowboat for more than three thousand six hundred miles. And he makes it. He lost one man.
+M: Wait. How do you even live, in a rowboat, for that long?
+H: An ounce of bread a day, and a quarter pint of water. He weighed it out on a little scale, that he'd made from two coconut shells. And he used a bullet for the weight. For forty-seven days.
+M: Okay, so he's a jerk, but he's REALLY good at boats.
+H(smug): That's the most accurate thing that anybody's ever said about William Bligh. But today, we're not going with him. We're going with the other boat.
+
+== Part two | Nowhere to hide
+[map -150,-18,55 | Tahiti,-149.4,-17.7 ; Tubuai,-149.5,-23.4 ; Pitcairn*,-130.1,-25.07 ; The mutiny,-174.8,-19.7 | -174.8,-19.7>-165,-23>-149.5,-23.4>-149.4,-17.7>-160,-21>-175,-20>-160,-28>-130.1,-25.07 | Looking for a place to disappear]
+H: And he gets all the way home to England, and he tells everybody. And the Navy sends out a warship to hunt them down. And it's called the Pandora. And they build a cage on the deck, to put them in.
+M: So the clock's ticking.
+H: So now Christian's got a ship. And he's got twenty-four men. And he's got the worst problem in the world. Because the punishment for mutiny is that they hang you. And the British Navy never, ever stops looking.
+M: So where do you go?
+H: They tried an island called Tubuai. And it went terribly. They got into a fight with the people who already lived there. And they killed more than sixty of them. And then they had to leave. So this wasn't some fun pirate adventure. Everywhere that they went, people got hurt.
+[pic sky:night:sea:hills | christian worried ; young neutral ; tman neutral | ship .5 1190 .7 #c8d0d8 | Tahiti, September 1789]
+H: So they go back to Tahiti. And sixteen of them say, we're done. We're staying here. And Christian knows that's the first place that anybody's going to look.
+H: And he was right about that. The Pandora showed up, about a year and a half later. And they caught fourteen of them. And they locked them up in that cage. And then the ship hit a reef, and it sank. And some of them drowned in there. And three of the others got hanged, back in England.
+M(sad): So don't stay in Tahiti.
+H(hush): So he has a party, on the ship. And he invites a bunch of people from the island. And that night, while everyone's down below, he cuts the rope.
+M(shock): He KIDNAPPED them?
+H(angry): He kidnapped them. One woman jumped off, and she swam back. And there were some older women, and he let them off at the next island. And he kept the rest. There's nine mutineers. And there's six Polynesian men. And there's twelve women, and a baby girl. A few of them had wanted to come. Most of them hadn't.
+M(angry): They definitely left that out of the movie.
+[pic room:4a3a34:floor:shelf | christian shock ; christian determined | paper .82 1330 .7 ; bigmap .5 1330 .5 | The wrong place on the map]
+H: So Christian's down in Bligh's cabin, and he's reading all of Bligh's books. And he finds this one page. It's about an island that somebody had seen, more than twenty years ago. It had water, and it had trees, and nobody lived there. And nobody had ever landed on it. It's called Pitcairn.
+H: So they sail to where it's supposed to be. And there's nothing there. It's just ocean.
+M: So the book was wrong?
+H: The book was off by about two hundred miles! And they went back and forth for weeks. And in January of 1790, they finally saw it. And Christian was SO happy.
+M: Why? You just said that the map was wrong!
+H(smug): BECAUSE the map was wrong.
+M(shock beat): Oh! Nobody else can find it, either!
+H(happy): It's the perfect place to hide. It's a real island, and it's in the wrong spot, on every map in the world.
+
+== Part three | Burn the ship
+[pic sky:day:sea:hills | christian happy ; young happy ; jenny neutral | boat .5 1290 .9 ; goat .82 1330 .6 | Pitcairn Island, January 1790]
+H: So they get everything off. The pigs, and the goats, and the chickens. The sails, and the nails, and every plank they can pull up. And they get it all up this cliff. They still call it the Hill of Difficulty.
+[full sky:night:sea:hills | | ship .5 1300 1.2 #e8a05a ; fire .5 1200 1.2 | January 23, 1790]
+H: And then they're all arguing about what to do with the ship. And one of the guys, Matthew Quintal, doesn't wait. He goes down there, and he sets it on fire.
+H(sad hush): And one of the women, who'd been taken from Tahiti, told the story later on. And she said that they all stood there on the shore, and they watched it burn. And they cried. Because that was it. They could never go home.
+M(sad): She must've been so scared.
+[pic sky:day:jungle | jenny determined | hut .5 1230 .8 | Teehuteatuaonoa]
+H(happy): Her name was Teehuteatuaonoa. The English guys called her Jenny. And she's the reason that we know the truth about this story. Because she got off that island, and she told it. And her version is very different from the men's version.
+[pic sky:day:jungle | christian neutral ; mccoy smug ; tman angry | paper .82 1330 .7 ; rock .5 1330 .7 | Nine pieces]
+H: So they divide up the island. And there's fifteen men. So how many pieces do you think they cut it into?
+M: Fifteen.
+H: Nine.
+M(angry beat): Oh, no. No no no.
+H: The English got all of it. The Polynesian men didn't get anything. And they'd helped to sail the ship. And they'd come as friends, some of them. And now they were being told to carry wood. And after a while, they were getting whipped.
+[list The math on Pitcairn | 9 English men: 9 women, all the land | 6 Polynesian men: 3 women, no land | One tiny island | No way off]
+H: And each of the English guys had a wife. And the six other men had three women, between them. And nobody'd asked any of the women.
+M(worried): That's a bomb. That's just a bomb, with a really long fuse.
+
+== Part four | The day everything broke
+[pic sky:day:jungle:river | mccoy angry point ; tman angry ; jenny worried | hut .5 1230 .7 | Two years later]
+H: And it held together for about two or three years. They grew yams. They had babies. Christian named his first son Thursday October.
+M: Thursday October CHRISTIAN?
+H(laugh): That was his name! They'd named him after the day he was born! And they got the day wrong, because of the time zones! So he had to change it to Friday!
+M(laugh): That poor kid!
+H(sad): And then one of the English guys, John Williams, lost his wife. She fell off of a cliff, while she was getting birds' eggs. And he said, I want another one. And he took one. She was the wife of one of the Polynesian men. His name was Tararo.
+M(angry): He just TOOK her?
+H(angry): And the other English guys let him. And so some of the men started to plan. And the women found out. And they warned the English. They did it with a song. They were working, and they sang, why does the Black man sharpen his axe? To kill the white man.
+M(shock): Oh, that's scary.
+H: And so two of the Polynesian men got killed. And that bought about two years.
+[pic sky:storm:jungle | tman determined ; tman2 determined | flower .82 1330 .7 | September 20, 1793]
+H(hush): And then there's this one morning, in September of 1793. The women have gone up the mountain, to get eggs. And the men are out working in their gardens. They're all by themselves. And you can hear gunshots all of the time there. Because people hunt pigs.
+H: And the four men who were left had borrowed some guns. And they went from one garden to the next.
+M(worried): And nobody would've noticed.
+H: Nobody noticed. One guy heard a shot, and he said, oh, good. We're having pork tonight.
+[pic sky:storm:jungle | xisle tired | tree .82 1230 .9 ; rock .2 1330 .6 | Fletcher Christian]
+H(sad): Fletcher Christian was digging in his yams. And he was shot from behind. He was twenty-eight. His wife was at home. She was having their third baby that day.
+[big 5 MEN | in one morning]
+H(sad): Five of the English men died, that one morning. And within a couple of weeks, all of the Polynesian men were dead, too. Some of them turned on each other. And some of them were killed by the women. And by the end of that, there's four men left. And ten women. And a bunch of babies.
+
+== Part five | The women's boat
+[pic sky:day:jungle | jenny determined point ; mai determined ; teio determined | hut .5 1230 .7 | 1794]
+H: So now I want you to think about what it's like to be Jenny. You were stolen. And you've been there for four years. And you've watched almost everybody get murdered. And now you're stuck with the four guys who are left.
+M: I'd want to go home.
+H(determined): She'd like to go home. So she tears down her own house, for the wood. And the women built a boat.
+M(shock): They built a BOAT?
+[pic sky:day:sea:hills | jenny determined ; mai worried ; teio worried | raft .5 1310 1.0 | "Let us go home"]
+H: Out of the boards from her house! And it took them months! And in August, they got it down to the water, and they got in it. And it flipped over.
+M(sad): No!
+H(sad): It wasn't good enough. And it's probably lucky. It's thirteen hundred miles. And one of the men wrote about it in his journal. And he said that it was sad, but at least now the women would settle down.
+M(angry): Oh, did they settle down?
+H(smug): They did not settle down.
+[pic sky:night:jungle | jenny angry fist ; mai angry ; young shock | hut .5 1230 .7 ; lantern .82 1330 .6 | November 1794]
+H: In November, the men found out that the women were planning to kill them in their sleep. And they all said sorry, and everyone made up. And then a few weeks later, the women took all of the guns, and they built themselves a fort. And they'd moved in there. And anytime a guy bothered one of them, they'd all come out together.
+M(cheer happy): YES! Go, Jenny!
+
+== Part six | The worst idea anybody ever had
+[pic sky:day:jungle | mccoy happy ; quintal laugh | still .5 1330 .9 | April 20, 1798]
+H: So things get kind of quiet. And there's four men. There's Ned Young. And there's a sailor who's calling himself Alexander Smith. And then there's Quintal. That's the one who burned the ship. And there's William McCoy.
+H: And back home in Scotland, McCoy used to work in a place that made whiskey.
+M(worried): Uh oh.
+H: So he's got a copper kettle, off the Bounty. And there's this plant all over the island, with a sweet root. And on April 20th, 1798, he figures it out. He makes a bottle of really, really strong alcohol.
+[pic sky:night:jungle | mccoy sad ; quintal angry | still .5 1330 .8 ; bottle .82 1330 .7 | It goes badly]
+H(sad): And he didn't stop. He was drunk for months. He was seeing things. And it ended with him going into the ocean, and he drowned. And the women got rid of the kettle.
+H: And Quintal got meaner, and meaner. And his wife had died. She fell off of a cliff, too.
+M: There are a LOT of people falling off of cliffs on this island.
+H: I know. People have wondered about that. And he said that he wanted another wife. And that if he didn't get Christian's widow, then he'd kill the kids.
+[pic room:4a3a34:floor | young determined ; adams sad | lantern .5 1330 .7 | 1799]
+H: And there were nineteen or twenty little kids on that island, by then. And he was the strongest one there. And everybody believed him.
+H(hush): So Ned Young and Alexander Smith asked him over to the house. And they had an axe.
+M(sad): And then there were two.
+H: And then a year later, Ned Young died. He had asthma. And he's the only one of all of those men who ever died of anything normal.
+
+== Part seven | One man, one book
+[pic sky:day:jungle | adams sad ; kid neutral ; kid2 neutral | hut .5 1230 .7 | Christmas, 1800]
+H: So it's Christmas of 1800. And there's one man left. He's about thirty-three. He's a sailor who can hardly read. And there's nine or ten women. And there's twenty-three kids.
+M(shock): Twenty-three kids.
+H: And they're all looking up at him.
+[big 1 MAN, 10 WOMEN, 23 KIDS | on a rock in the ocean]
+H: And he said that he had a dream. And there was an angel in it, and it scared him to death. And there was still a Bible, from the Bounty. And before Ned Young died, he'd started to teach him how to read it. So he got it out. And he started from page one.
+[pic room:6a5a4a:floor:window | oldadams happy ; kid happy ; kid2 happy | paper .82 1330 .6 | School]
+H(happy): And he taught the kids. How to read, and how to pray. And they had rules. And nobody drank. And they built this tidy little village, with a green in the middle, and chickens. And by the time that ship showed up, in 1808, these were just about the sweetest, politest teenagers that anybody had ever met.
+M: Did they know?
+H: They knew some of it. When the boys had dinner on the American ship, they stopped, and they said grace. And those tough old sailors all just stared at them.
+[pic sky:day:sea:hills | folger shock ; oldadams worried | boat .5 1290 .9 | "Alec"]
+H(smug): And that's who Alec was. It's Alexander Smith. And he'd changed his name again. His real name was John Adams.
+M(laugh): Like the president?
+H(laugh): Just like the president! And he told the story to the captain. And here's the thing. Every time that he told it, it was a bit different. In one, Christian went crazy, and he jumped off of a cliff. In another one, he got sick. And for years, that's all that anybody had.
+
+== Part eight | What Jenny said
+[pic sky:day:sea:hills | jenny happy wave ; folger neutral | ship .5 1190 .8 #f0e6d4 | She finally gets off]
+H(happy): Until Jenny. She'd never quit. And in 1817, a ship came by. And she was the first one to walk down there, and get on it. And she went home. It had been twenty-eight years.
+M(happy beat): She made it back!
+H(happy): She made it back to Tahiti! And two different people sat down with her, and they asked her what had really happened. And she told them all of it. It got printed in the newspaper, in Sydney. And hers is the one that most historians trust the most today.
+M: So it's another one of those. They had the person who knew. And they just didn't ask her.
+H: For ten years, they printed whatever John Adams said. Nobody asked any of the women who were standing right there next to him.
+[pic sky:day:grass:sea | oldadams happy ; kid happy ; kid2 happy | grave .82 1330 .7 ; hut .4 1230 .6 | Nobody had the heart]
+H: And so in 1814, two British Navy ships show up. And they're supposed to arrest him, and take him back, and hang him. And he says, okay. I'll come. And all of the women, and all of the kids, just start crying. And the captains looked at each other. And they said, you know what? We didn't see you.
+M(sad): Oh, man.
+H: He died in 1829. And he's the only mutineer with a grave.
+[pic sky:day:sea:hills | diver happy ; kid2 happy | wreck .5 1200 .6 #d8ccb8 | Pitcairn today]
+H: And people still live there. It's only about forty of them. And a lot of them have the last name Christian. You can see where the Bounty burned, from the top of the hill. And every January, they build a little model of it, and they set it on fire.
+M(shock): They have a holiday for it?
+H: It's called Bounty Day.
+[two]
+M: So they ran as far as anyone's ever run. To the one place in the world where nobody could get to them.
+H: And they brought the whole problem with them. That's what gets me. They got rid of Bligh, because he treated them like dirt. And they had a brand new island. They could've made any rules that they wanted to. And the first thing that they did was find somebody else to treat like dirt.
+M(sad): They cut it into nine.
+H: They cut it into nine. If they'd cut it into fifteen, I think that there might've been a lot more old men on that island.
+[two]
+H: So here's a good one for the comments. You've got a ship, and an island, and nobody's ever going to find you. What's your first rule?
+M: Nobody brings the guy who knows how to make whiskey.
+H(laugh): That's a good rule. Subscribe, and we'll see you in the next one.
+M(wave happy): And count your coconuts!

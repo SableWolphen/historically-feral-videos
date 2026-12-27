@@ -195,7 +195,7 @@ H(laugh): He made a buffet! He built a two-hundred-tree-per-acre buffet. The tre
 [map 20,5,110 | Brazil: blight*,-55,-4 ; Asia: no blight,102,4 | | Why it worked over there]
 H: And that's why it worked in Asia. When Wickham took the seeds, he left all the bugs behind. Over there, you could plant them as close as you wanted. The only place in the world where you couldn't have a big rubber farm was the place where rubber was from.
 M(beat): That is so good. And so painful.
-[pic room:6a6a5a:floor:shelf | weir sad ; ford neutral | paper .5 760 1.5 | "The land is unsuitable"]
+[pic room:6a6a5a:floor:shelf | weir sad ; ford neutral | letter .5 1330 1.0 | "The land is unsuitable"]
 H: In 1933, about five years in, they finally hired a real plant expert. He looked at the land, and told them it would never work. Not there.
 M: So they quit?
 H: You'd think so. But look at what they'd just done. After the riot, they rebuilt the whole town, and made it nicer. There were hundreds of houses now. They had shops, and swimming pools, and a movie theater. By then there were a lot of people living a real life there. So nobody wanted to be the one to go back to Michigan, and tell Henry Ford.
@@ -211,7 +211,7 @@ H: It's really clever! It's also really slow, when you've got to do it by hand, 
 H: And then the caterpillars showed up. So they paid people to pick them off of the leaves, one at a time.
 M(laugh): By hand?
 H: By hand.
-[pic sky:day:jungle | worker determined cheer ; worker3 happy cheer ; lady happy | paper .5 760 1.4 | The union, 1939]
+[pic sky:day:jungle | worker determined cheer ; worker3 happy cheer ; lady happy | letter .5 1330 1.0 | The union, 1939]
 H: And I love this part. In 1939, the workers down there formed a union. And you've got to understand, Henry Ford hated unions. Back in Detroit, his guards had beaten up people for handing out flyers about one.
 M: So did he shut it down?
 H: He couldn't. It was Brazil. So the workers in his jungle town got a union years before the workers in his own factory did.

@@ -100,3 +100,11 @@ S.prop = prop
 @pr
 def lantern(c, t, o):
     g = cairo.RadialGradient(0, -120, 10, 0, -120, 300); g.add_color_stop_rgba(0, 1, .85, .4, .8); g.add_color_stop_rgba(1, 1, .8, .4, 0); c.set_source(g); c.arc(0, -120, 300, 0, 7); c.fill(); curve(c, (-60, -210), (-60, -310), (60, -310), (60, -210), lw=9); box(c, -62, -200, 124, 170, '#ffe28a'); box(c, -80, -34, 160, 34, '#6a5a5a'); box(c, -74, -226, 148, 32, '#6a5a5a'); [line(c, [(x, -196), (x, -34)], lw=7) for x in (-24, 24)]
+@pr
+def mast(c, t, o):
+    for a, b in (((-90, 0), (-10, -760)), ((90, 0), (10, -760)), ((-150, 0), (-90, 0)), ((90, 0), (150, 0))): line(c, [a, b], lw=16)
+    for i in range(8): w0, w1 = 90 - i * 10, 80 - i * 10; y0, y1 = -i * 95, -(i + 1) * 95; line(c, [(-w0, y0), (w1, y1)], lw=8); line(c, [(w0, y0), (-w1, y1)], lw=8); line(c, [(-w1, y1), (w1, y1)], lw=8)
+    [curve(c, (0, -750), (d * 160, -500), (d * 300, -240), (d * 420, 0), lw=5) for d in (-1, 1)]
+    for r in (70, 130, 190):
+        for q in (0, math.pi): c.new_sub_path(); c.arc(0, -770, r + 8 * math.sin(t * 4), q - .55, q + .55); c.set_source_rgb(*R.col('#ffd23a')); c.set_line_width(13); c.stroke()
+    cel(c, ellipse_path(0, -770, 24, 24), '#e8443a', lw=7)

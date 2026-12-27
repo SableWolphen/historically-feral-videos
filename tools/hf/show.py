@@ -51,8 +51,10 @@ def anton(c, s, x, y, z, col='#ffffff', al='c', a=1., rot=0, font='Anton', w=.17
     c.save(); c.translate(x, y); c.rotate(rot); c.scale(a, a); c.move_to(-e.x_advance * {'l': 0, 'c': .5, 'r': 1}[al], 0); c.text_path(s); c.set_line_join(cairo.LINE_JOIN_ROUND); c.set_source_rgb(.05, .03, .07); c.set_line_width(z * w)
     if w: c.stroke_preserve()
     c.set_source_rgb(*[v / 255 for v in hx(col)]); c.fill(); c.restore()
-def plain(c, s, x, y, z, col, font, al='l', it=False):
-    c.select_font_face(font, cairo.FONT_SLANT_ITALIC if it else cairo.FONT_SLANT_NORMAL); c.set_font_size(z); e = c.text_extents(s); c.move_to(x - e.x_advance * {'l': 0, 'c': .5, 'r': 1}[al], y); c.set_source_rgb(*[v / 255 for v in hx(col)]); c.show_text(s); c.new_path(); return e.x_advance
+def plain(c, s, x, y, z, col, font, al='l', it=False, maxw=None):
+    c.select_font_face(font, cairo.FONT_SLANT_ITALIC if it else cairo.FONT_SLANT_NORMAL); c.set_font_size(z); e = c.text_extents(s)
+    if maxw and e.x_advance > maxw: c.set_font_size(z * maxw / e.x_advance); e = c.text_extents(s)
+    c.move_to(x - e.x_advance * {'l': 0, 'c': .5, 'r': 1}[al], y); c.set_source_rgb(*[v / 255 for v in hx(col)]); c.show_text(s); c.new_path(); return e.x_advance
 def wrap(c, s, z, font, w, it=False):
     c.select_font_face(font, cairo.FONT_SLANT_ITALIC if it else cairo.FONT_SLANT_NORMAL); c.set_font_size(z); o = ['']
     for q in s.split():
@@ -66,7 +68,7 @@ def capt(c, s, x, t, al='c', acc='#ffce3a', y=1010, maxw=1000):
 POS = {1: [(.5, 1380, 1.16, 1)], 2: [(.29, 1380, 1.04, 1), (.71, 1380, 1.04, -1)], 3: [(.20, 1390, .92, 1), (.5, 1400, .94, 1), (.80, 1390, .92, -1)], 4: [(.15, 1390, .84, 1), (.38, 1410, .86, 1), (.62, 1410, .86, -1), (.85, 1390, .84, -1)]}
 def scene(spec):
     """bg | char expr pose hold ; char ... | prop x y s opt ; ...      e.g. sky:dusk:sea | smalls determined point | ship .7 1200 1.1"""
-    q = [z.strip() for z in spec.split('|')] + ['', '', '']; bg = q[0]; fx = [f for f in ('rain', 'snow', 'dark') if ' +' + f in bg]; bg = bg.split(' +')[0].strip(); ch = [z.split() for z in q[1].split(';') if z.strip()]; pr = []
+    q = [z.strip() for z in spec.split('|')] + ['', '', '']; bg = q[0].replace(':dawn:', ':gold:'); fx = [f for f in ('rain', 'snow', 'dark') if ' +' + f in bg]; bg = bg.split(' +')[0].strip(); ch = [z.split() for z in q[1].split(';') if z.strip()]; pr = []
     for z in q[2].split(';'):
         z = z.split()
         if z: pr.append((z[0], float(z[1]) * W - X.DX, float(z[2]), float(z[3]) if len(z) > 3 else 1., *([z[4]] if len(z) > 4 else [])))
@@ -106,7 +108,7 @@ class View:
         elif s.k == 'split':
             a, b, *cp = s.a.split('//'); f1, _ = scene(a); f2, _ = scene(b); s.cap = cp[0].strip() if cp else ''; s.two = [surf(old(raw(f).resize((900, 506), Image.LANCZOS))) for f in (f1, f2)]; base = raw(f1)
         elif s.k == 'map':
-            lon, lat, deg = map(float, q[0].split(',')); labs = []
+            lon, lat, deg = [z if z == 'polar' else float(z) for z in q[0].split(',')]; labs = []
             for z in q[1].split(';'):
                 n, x, y = [w.strip() for w in z.split(',')]; labs.append((n.rstrip('*'), float(x), float(y), 1 if n.endswith('*') else 0))
             rt = [tuple(map(float, z.split(','))) for z in q[2].split('>')] if len(q) > 2 and q[2] else None; s.cap = q[3] if len(q) > 3 else ''; MP.YEAR = 0; s.map = MP.GeoMap((lon, lat, deg, labs, rt)); s.stills = {}
@@ -138,16 +140,16 @@ class View:
             if k not in s.stills:   # the map with its pin and red line, tinted like old paper
                 if len(s.stills) > 2: s.stills.clear()
                 im = np.asarray(raw(lambda q: s.map.paint(q, min(tv, 4.2), S.text, S.text_width)), float); g = im.mean(2, keepdims=True) / 255; red = ((im[..., 0] > 150) & (im[..., 1] < 95) & (im[..., 2] < 105))[..., None]; s.stills[k] = surf(Image.fromarray(np.where(red, np.array([190, 34, 32.]), np.clip(parch(1920, 1080) * (.36 + .78 * g), 0, 255)).astype('uint8')))
-            c.save(); c.translate(960, 540); c.scale(z, z); c.translate(-960, -540); c.set_source_surface(s.stills[k], 0, 0); c.paint(); c.restore(); right = 'left' not in s.q[0:1]; hxx = 1640 if s.hostright else 280; capt(c, s.cap, 960, tv - 1., 'c', acc, 1015, 1000); host(c, w, hxx, t, ex, po, a, s.hostright, .80, tin); return
+            c.save(); c.translate(960, 540); c.scale(z, z); c.translate(-960, -540); c.set_source_surface(s.stills[k], 0, 0); c.paint(); c.restore(); right = 'left' not in s.q[0:1]; hxx = 1640 if s.hostright else 280; capt(c, s.cap, 720 if s.hostright else 1200, tv - 1., 'c', acc, 1015, 1050); host(c, w, hxx, t, ex, po, a, s.hostright, .80, tin); return
         if s.k == 'list':
-            s.bgpaint(c, u); x = 690 if s.side else 1230; e = pop(tv, .3); c.save(); c.translate(x, 520); c.rotate(-.012); c.scale(e, e); c.rectangle(-540, -430, 1100, 900); c.set_source_rgba(0, 0, 0, .4); c.fill(); c.rectangle(-560, -450, 1100, 900); c.set_source_rgb(.96, .92, .82); c.fill(); plain(c, s.q[0].upper(), -10, -320, 84, '#8a1f1f', 'Anton', 'c'); c.rectangle(-470, -285, 920, 6); c.fill(); it = s.q[1:]; gap = min(150, 640 / max(1, len(it)))
+            s.bgpaint(c, u); x = 690 if s.side else 1230; e = pop(tv, .3); c.save(); c.translate(x, 520); c.rotate(-.012); c.scale(e, e); c.rectangle(-540, -430, 1100, 900); c.set_source_rgba(0, 0, 0, .4); c.fill(); c.rectangle(-560, -450, 1100, 900); c.set_source_rgb(.96, .92, .82); c.fill(); plain(c, s.q[0].upper(), -10, -320, 84, '#8a1f1f', 'Anton', 'c', maxw=960); c.rectangle(-470, -285, 920, 6); c.fill(); it = s.q[1:]; gap = min(150, 640 / max(1, len(it)))
             for i, z in enumerate(it):
                 if tv > .5 + i * min(2.2, s.dur * .7 / len(it)): plain(c, z, -470, -170 + i * gap, min(58, 58 * 30 / max(30, len(z))), '#2a1a18', 'Special Elite')
             c.restore(); host(c, w, hx_, t, ex, po, a, f, .95, tin); return
         if s.k == 'quote':
             s.bgpaint(c, u); c.set_source_rgba(0, 0, 0, .35); c.paint(); x0 = 130 if s.side else 640; z = 74 if len(s.q[0]) < 120 else 60; L = wrap(c, '“' + s.q[0] + '”', z, 'IM FELL English', 1130, True); y = 500 - len(L) * z * .62; e = min(1, tv / .5); c.push_group()
             for i, l in enumerate(L): plain(c, l, x0, y + i * z * 1.28, z, '#fff3dc', 'IM FELL English', it=True)
-            plain(c, s.q[1].upper() if len(s.q) > 1 else '', x0, y + len(L) * z * 1.28 + 40, 46, acc, 'Anton'); c.pop_group_to_source(); c.paint_with_alpha(e); host(c, w, hx_, t, ex, po, a, f, .95, tin); return
+            plain(c, s.q[1].upper() if len(s.q) > 1 else '', x0, y + len(L) * z * 1.28 + 40, 46, acc, 'Anton', maxw=1130); c.pop_group_to_source(); c.paint_with_alpha(e); host(c, w, hx_, t, ex, po, a, f, .95, tin); return
         if s.k == 'big':
             s.bgpaint(c, u); x = 700 if s.side else 1220; anton(c, s.q[0].upper(), x, 560, 330, acc, 'c', pop(tv, .28), -.02, maxw=1130)
             if len(s.q) > 1: anton(c, s.q[1].upper(), x, 730, 104, '#ffffff', 'c', pop(tv - .25, .28), maxw=1130)

@@ -1,0 +1,207 @@
+TITLE: When the Government Poisoned the Alcohol
+THUMB: THEY POISONED IT ON | PURPOSE | her shock | norris angry | room:2a3a34:floor:shelf / / bottle .6 1340 1.2 XXX
+LOOK: photo
+ACCENT: #a8f06a
+DARK: #14241a
+LITE: #98b89a
+MUSIC: haunted sneaky ticking haunted sneaky
+DESC: On Christmas Eve 1926, people started stumbling into a New York hospital, blind and seeing things. The alcohol they drank had been poisoned. And it was the United States government that ordered the poison. This is the true story, including the parts the internet gets wrong.
+TAGS: #history #prohibition #1920s #newyork #truestory
+SOURCE: Smithsonian Magazine (2026) https://www.smithsonianmag.com/history/during-prohibition-the-us-government-laced-industrial-alcohol-with-toxic-chemicals-around-10000-americans-died-from-drinking-the-poisoned-booze-180989991/
+SOURCE: Deborah Blum, via History News Network https://historynewsnetwork.org/article/123659
+SOURCE: Time, "Deadly Drinking" https://time.com/3665643/deadly-drinking/
+SOURCE: National Geographic https://www.nationalgeographic.com/history/article/government-poison-alcohol-prohibition
+SOURCE: Snopes fact check https://www.snopes.com/fact-check/government-poison-10000-americans/
+CAST: norris bear outfit=suit oc=#2a2a34 acc=beard
+CAST: gettler raccoon outfit=smock oc=#e8eef0 glasses=yes
+CAST: nurse sheep outfit=dress oc=#e8eef4 lashes=yes hat=bonnet hc=#ffffff
+CAST: doc owl outfit=smock oc=#f0f4f8 glasses=yes
+CAST: drunk fox outfit=suit oc=#5a4a5a hat=boater hc=#e8dcc0
+CAST: drunk2 basset outfit=tunic oc=#6a5a4a hat=cap hc=#4a4a3a
+CAST: flapper cat outfit=dress oc=#c89a3a lashes=yes hat=bandana hc=#e8c86a
+CAST: rich greyhound outfit=suit oc=#1c1c24 hat=tophat hc=#1c1c24
+CAST: wheeler weasel outfit=suit oc=#3a4a5a glasses=yes
+CAST: lady goat outfit=dress oc=#3a3a4a lashes=yes hat=bonnet hc=#2a2a34
+CAST: boot boar outfit=suit oc=#5a2a3a hat=fieldhat hc=#3a2a34
+CAST: chem weasel outfit=smock oc=#c8c8b8 acc=mustache
+CAST: agent bulldog outfit=uniform oc=#22365c hat=police hc=#22365c
+CAST: boss walrus outfit=suit oc=#4a4a54 acc=mustache
+CAST: sen1 lion outfit=suit oc=#3a2a4a
+CAST: laguardia terrier outfit=suit oc=#5a5a4a
+CAST: worker otter outfit=tunic oc=#5a6a7a hat=cap hc=#3a3a44
+CAST: wife deer outfit=dress oc=#6a5a7a lashes=yes
+SAY: Norris=Nor-iss
+SAY: Gettler=Get-ler
+SAY: methanol=meth-uh-nall
+SAY: Bellevue=Bell-view
+SAY: Laguardia=Luh-gwar-dee-uh
+SAY: La Guardia=Luh Gwar-dee-uh
+
+[pic room:c8d0c8:floor:window | drunk shock ; nurse worried ; doc worried | xmastree .82 1290 .6 | Christmas Eve, 1926]
+H: It's Christmas Eve, 1926, in New York City. And the doors bang open, at Bellevue Hospital. And there's a man there, and he's out of breath, and he's terrified. And he says that Santa Claus is chasing him down Fifth Avenue. With a baseball bat.
+M(laugh): What?!
+H: And the nurses think that it's kind of funny. It's the holidays. He's had too much to drink. They sit him down. And before they can even find out what's wrong with him, he dies.
+M(shock beat): Oh.
+[pic room:c8d0c8:floor:window | doc shock ; nurse shock ; drunk2 worried | bottle .5 1330 .7 | And then there were more]
+H(hush): And then somebody else comes in. And he's seeing things, too. And then there's one who's gone blind. And then another one. And by the end of the night, there are more than sixty of them. And in two days, there's twenty-three people dead.
+[big 60 IN ONE NIGHT | at one hospital]
+M(worried): So it was bad alcohol. Like, somebody made it wrong.
+H: That's what they thought, too. So they tested it. And there was a poison in it. And somebody'd put it there on purpose.
+M(shock): WHO?
+H(beat): The United States government.
+[two]
+M: No. That's one of those internet things.
+H: It IS one of those internet things! And the internet gets about half of it wrong. But the other half's true. And today I'm going to give you the whole thing. The true part, and the made up part. And you're going to meet a doctor who fought them on it.
+M(determined): Okay. I'm sitting down.
+
+== Part one | The day the bars closed
+[pic room:6a5a4a:floor:columns | lady determined fist ; wheeler smug | barrel .5 1330 .9 | How we got here]
+H: So let's back up a bit. In the 1800s, America drank a LOT. I mean, about three times as much as people do now. And it was wrecking families. A man would get paid on a Friday, and it'd be gone by Sunday. And his wife couldn't vote. She couldn't own much. She couldn't leave.
+M(sad): So they had a real reason to be mad.
+H: They had a really good reason. And it started with women, praying in front of bars. And then there was this group, called the Anti-Saloon League. And they were very, very good at politics. And they had a lawyer, named Wayne Wheeler. And he looked like a nice little accountant. And he could make senators cry.
+[pic sky:night:street:modern | agent smug ; drunk sad ; drunk2 sad | barrel .5 1330 .9 ; bottle .82 1330 .7 | January 17, 1920]
+H: And so they got the Constitution changed. And in January of 1920, it was against the law to make it, or to move it, or to sell it. All across the country. And the people who'd fought for it thought that it'd be the start of a perfect world. They thought that the jails would be empty.
+M(smug): And everyone just stopped.
+H(laugh): There was a run on the liquor stores the night before that looked like Christmas!
+H: And people got really creative. You could buy a brick of dried grapes, at the store. And there was a label on it. And it said, whatever you do, don't put this in a jug of water, and leave it in a dark place for twenty-one days. Because then it would turn into wine.
+M(laugh): Oh NO! I'd HATE for that to happen!
+[pic room:4a2a3a:floor:curtain | flapper happy ; drunk happy ; rich smug | bottle .35 1330 .7 ; bottle .66 1330 .7 ; notes .5 1080 .7 | The speakeasy]
+H: So the bars closed, and the secret bars opened up. In New York City, there were about thirty thousand of them, by the end of it. That's twice as many as there'd been when it was legal.
+M: So it made MORE bars.
+H(smug): It made more bars. And somebody's got to fill them up.
+
+== Part two | The drink that isn't for drinking
+[pic room:5a5a5a:floor:shelf | chem neutral ; boss neutral | barrel .35 1330 .8 ; barrel .66 1330 .8 | Industrial alcohol]
+H: So now we've got to talk about paint.
+M: Paint?
+H: Alcohol's in everything. It's in paint. It's in perfume. It's in medicine, and hair tonic, and ink. You can't run a country without it. So the factories were still making it. It was millions, and millions of gallons. And it's the same exact stuff that's in your drink.
+M(worried): So what stops people from just drinking that?
+[list Denatured alcohol | Started in 1906 | Add something nasty | No tax on it | It was only meant to make you gag]
+H: That's a question that they'd had to answer already. Back in 1906. Because there was a big tax on liquor. And the factories said, it's not fair for us to pay it, we're making paint! So the government said, all right. You don't have to pay. But you've got to put something in it, so that nobody can drink it.
+H: It's called "denaturing." And mostly it was something that made it taste terrible. And some of it was poison. And that's still done. If you've got rubbing alcohol under your sink, go and look at it. It still says so, on the bottle.
+M: Okay. So that part's normal.
+H(smug): So far, that part's normal.
+[pic room:4a4a3a:floor:shelf | boot smug point ; chem worried | cash .5 1330 .8 ; barrel .82 1330 .7 | Un-poisoning it]
+H: But now it's Prohibition. And the bootleggers need something to sell. And there it is. It's just sitting there, in a warehouse. So they stole it. It was about sixty million gallons, in a year.
+M(shock): SIXTY MILLION?
+M: Where'd they get it from?
+H: All over. They'd set up a fake perfume company. And they'd have all the right papers. And they'd order a train car full of it, to make perfume. And there wasn't any perfume. There was just a guy named Tony, and a truck.
+H: And they'd hire a chemist. And they'd pay him more than any college ever would. And it was his job to get the nasty stuff back out. They called it "renaturing." And they'd put in some color, and some flavor. And they'd slap on a label that said that it was Scotch. And it was mostly fine. Sort of.
+M: "Sort of."
+H: You'd live. Mostly.
+
+== Part three | The chemist's war
+[pic room:5a5a6a:floor:columns | boss angry ; wheeler smug ; agent tired | barrel .5 1330 .7 ; letter .82 1330 .7 | Washington, 1926]
+H: So by 1926, the government's losing. It's been six years. There's more drinking than ever. And Al Capone's getting rich. And they've only got a couple thousand agents, for the entire country. And half of them are taking bribes.
+H: And so somebody at the Treasury Department says, well, what if we make it harder to clean? What if we use something that the chemists can't get out?
+M(worried): Like what?
+[big METHANOL | wood alcohol]
+H: Methanol. It's called wood alcohol. And it looks the same. And it smells almost the same. You can't really tell. And it makes you drunk, just like the other one does. And then you go home, and you go to sleep.
+H(sad hush): And your body turns it into something else. It turns it into formaldehyde. That's what they use to keep dead things in jars. And then it goes after your eyes.
+M(sad): That's why they went blind.
+H(sad): That's why they went blind. It doesn't take much. It can be a few spoonfuls. And there isn't any warning. You feel okay, for almost a day.
+[list The new recipe, by 1927 | More methanol, up to 10% | Benzene | Kerosene | Mercury salts | Formaldehyde]
+M: So by the time that you know, it's already too late.
+H(sad): It's already too late. And the people who'd had the same bottle as you are all at home, asleep.
+H: So they told the factories to double it. And it wasn't a secret. It was in the New York Times. There was a headline that said, "Government to Double Alcohol Poison Content."
+M(shock): They ANNOUNCED it?
+H: They announced it!
+[two]
+H: So this is the part that you've got to get right. The government did not sneak into bars, and put poison in people's drinks. They didn't do that. They poisoned the stuff in the factory. And they put a skull and crossbones on it.
+M: But they knew that it was getting stolen.
+H: They knew that it was getting stolen. They knew that it was getting sold. And they knew who was drinking it. So was it a plan to kill people? Or was it a warning label, and they just didn't care who read it?
+M(worried): I don't love either of those.
+
+== Part four | The man with the morgue
+[pic room:c8d0c8:floor:shelf | norris angry ; norris determined | bottle .82 1330 .6 ; paper .5 1330 .8 | Doctor Charles Norris]
+H(happy): Okay. So here's our doctor. His name's Charles Norris. And he's enormous. He's got a big beard, and a big voice. He's from a rich family. And he took a job that nobody else wanted. He's the first medical examiner that New York City ever had.
+M: What's that?
+H: If somebody dies, and you don't know why, then he finds out. And before him, it was a mess. They'd just give that job to somebody's cousin. They'd hired undertakers, and house painters. One time, somebody wrote down that a man had died of "an act of God."
+M(laugh): That's not a cause of death!
+H(laugh): And you could pay them to write down whatever you wanted. And so Norris came in, and he cleaned it all up. And when the city wouldn't pay for his lab, he'd pay for it himself.
+[pic room:c8d0c8:floor:shelf | gettler determined ; norris neutral | jar .35 1330 .7 ; bottle .5 1330 .7 ; bulb .7 1290 .5 | Alexander Gettler]
+H: And his partner's Alexander Gettler. He's a chemist. And he's this quiet, stubborn little guy, who likes to bet on horses. And he basically invented how you find poison in a body. He'd go to the butcher shop, and he'd buy some liver. And he'd put poison in it. And then he'd try to find it again. Hundreds, and hundreds of times.
+M: That's so gross. And so good.
+H: And back in 1918, before any of this had even started, he'd warned everybody. He said that if you ban it, then people are going to drink wood alcohol. And it's going to kill them.
+M(tired): And nobody listened to him.
+H(smug): You could make a drinking game out of that, on this channel.
+[pic room:c8d0c8:floor:window | gettler sad ; norris angry fist | bottle .5 1330 .8 | New Year's Day, 1927]
+H(sad): So on New Year's Day, 1927, there are forty-one people in the morgue at Bellevue. From one holiday. And Gettler tests all of the bottles. Every one that the police can bring him. And there's wood alcohol in just about all of it.
+[quote The government knows it is not stopping drinking by putting poison in alcohol. | Dr. Charles Norris]
+H(angry): And Norris calls up all of the reporters. And he says, "The government knows that it's not stopping drinking by putting poison in alcohol. Yet it continues its poisoning processes, heedless of the fact that people determined to drink are daily absorbing that poison."
+M(determined): Get them, Norris.
+H: And he said that they had to be charged with the moral responsibility for the deaths. Even if you couldn't do it in a court.
+
+== Part five | "Deliberate suicide"
+[pic room:5a5a6a:floor:columns | wheeler smug | newspaper .5 1330 .9 POISON! | What the other side said]
+H: So what did they say back? Wayne Wheeler, the lawyer, he said that the government didn't owe it to anyone to make poison safe to drink. He said that anyone who drinks it is doing it to themselves.
+M(angry): Wow.
+H: And there was a man at the Treasury, whose whole job was running this. And he said that these people were "dying off fast from poison hooch." And if it gave us a sober America, then "a good job will have been done."
+M(shock beat): He SAID that? Out loud?
+H(angry): He said it to the newspapers.
+[pic room:5a5a6a:floor:columns | sen1 angry point ; wheeler worried | gavel .5 1330 .8 | The Senate argues]
+H: And it got really loud, in Congress. There was a senator from New Jersey, named Edwards. And he called it "legalized murder." And another one, from Missouri, said that only somebody with the instincts of a wild beast would want to kill a man for taking a drink.
+[split room:4a2a3a:floor|rich smug|bottle .5 1330 .7 // room:5a5a4a:floor|worker sad|bottle .5 1330 .7 // Rich: real whiskey from Canada | Poor: whatever's in the bottle]
+H: And here's the thing that made Norris the angriest. It wasn't everybody. If you were rich, then you had a guy. He'd bring you the real stuff, from Canada. Or your doctor would write you a prescription. That was legal! You could get whiskey at the drug store!
+M(shock): For WHAT?
+H(smug): For your "nerves."
+H(sad): But if you were poor, then you bought it in a paper cup, for a dime. Out of somebody's back room. So it was the guy who'd just got off work. It was the maid. And Norris said it, over and over. It's the poor who are dying of this. Because they can't afford anything else.
+[big 400, THEN 700 | deaths in New York City, 1926 and 1927]
+H: Four hundred people died from it in New York City, in 1926. And the next year, it was seven hundred.
+
+== Part six | Jake
+[pic sky:day:street:modern | worker tired ; drunk2 worried ; doc shock | bottle .5 1330 .7 JAKE | Oklahoma, 1930]
+H: And it wasn't only that one poison, either. In 1930, there's a doctor in Oklahoma City. And men start coming in to see him, and they can't feel their feet. They've got this strange walk. Their toes hit the ground first. Tap, click. Tap, click.
+M(worried): What is it?
+H: It's called Jamaica Ginger. People called it Jake. It was a medicine, for an upset stomach. And it was about eighty percent alcohol. And you could buy it anywhere. And the government said, okay, then you've got to put so much bitter ginger in it, that nobody could stand it.
+H: So two guys in Boston thought that they'd be clever. They'd find something else to put in there. Something that'd pass the test, but it wouldn't taste so bad. And they used a chemical for making plastic.
+M(shock): PLASTIC?
+H(sad): They thought it was safe. And it kills the nerves in your legs. There were at least fifty thousand people. And a lot of them never walked right again. And they were the poorest people in the whole country. And there are a dozen blues songs about it. That's one of the main ways that we even know.
+M(sad): What happened to the two guys?
+H(angry): They got two years. Suspended.
+
+== Part seven | How it ended
+[pic sky:day:street:modern | laguardia angry point ; agent worried | newspaper .5 1330 .9 A_JOKE | New York gives up]
+H: So by the end of the twenties, almost everyone knows that it isn't working. And some people had been saying it all along. There was a congressman from New York, named La Guardia. The airport's named after him. And he mixed up some beer, in front of a bunch of reporters, right in the middle of his office. And he dared somebody to arrest him.
+M(laugh): Did they?
+H(smug): A cop came by. And he said that he didn't really know anything about it.
+M: So nobody even WANTED to enforce it.
+H: The police in New York had pretty much stopped trying. And the juries wouldn't convict anyone. They'd ask to see the evidence, and then they'd drink it.
+M(shock): No they did not!
+H(laugh): That really happened! In Los Angeles! The jury drank the evidence! And then the judge had to let the guy go, because there wasn't any left!
+[pic sky:day:street:modern | worker sad ; wife sad ; boss worried | coins .5 1330 .5 ; paper .82 1330 .7 | 1929]
+H: And then the stock market crashed. And the government's broke. And do you know what used to pay for a big piece of the government? Before there was an income tax, it was as much as forty percent of it.
+M(smug): The tax on alcohol.
+H(smug): The tax on alcohol! So all of a sudden, a whole bunch of senators found out that they'd changed their minds.
+[big DECEMBER 5, 1933 | the end of Prohibition]
+H: And in December of 1933, it was over. It's still the only time that we've ever changed the Constitution, and then said, never mind.
+[pic room:4a2a3a:floor:curtain | drunk happy cheer ; flapper happy cheer ; rich happy | bottle .35 1330 .7 ; bottle .66 1330 .7 | "What America needs now is a drink"]
+H: And there wasn't a big announcement about the poison. Nobody said that they were sorry. It just stopped being in the news.
+H: And the factories still made the stuff, of course. For paint, and for perfume. It just wasn't worth it to steal it anymore. You could go and buy a real bottle, at a real store, and it wouldn't hurt you. Well, not like that.
+M(sad): And how many people was it? All together?
+
+== Part eight | The number
+[pic room:7a7a6a:floor:shelf | gettler neutral ; norris sad | letter .5 1330 .9 | About that number]
+H: So here's where you've got to be careful. You're going to see it all over the internet, that the government killed ten thousand people. And that number's an estimate. It comes from a really good science writer, named Deborah Blum. And she's careful with it. She says "by some estimates."
+M: So she's telling you that it's fuzzy.
+H: She's telling you that it's fuzzy. And then somebody makes a picture with big letters on it, and they leave that part out.
+H: And we can't really know. Because some people got it from the government's poison. And some people got it from a guy who'd made his own wood alcohol, in a barn. And nobody was keeping track.
+[list What's true, what's not | TRUE: the government ordered it | TRUE: they knew people were drinking it | TRUE: thousands died | FALSE: they put it in whiskey bottles | NOT SURE: exactly 10,000]
+M: So it's not "they tried to kill everybody."
+H: No. I think it's sadder than that. I think that they figured the only people who'd get hurt were people who'd broken the law. And so it was okay.
+M(sad beat): Oh. Yeah. That's worse.
+H: Norris had a name for it. They used to call Prohibition "the noble experiment." And he called it "our noble experiment, in extermination."
+[pic room:c8d0c8:floor:window | norris tired ; gettler sad | grave .82 1290 .6 | What happened to them]
+H(sad): He worked himself to death. He died in 1935. He was sixty-seven. And Gettler stayed on, for another twenty-something years. And he trained almost everyone who came after him. So every time that you watch one of those shows, with a crime lab? And there's somebody in a white coat, holding up a little tube?
+M(happy): That's them.
+H(happy): That's Norris, and Gettler. They started that. With their own money, and some liver.
+[two]
+M: So what do I do with this one? It just makes me mad.
+H: I think that you're supposed to be mad. But I'll tell you what I took from it. They'd decided that some people were the bad guys. And once you do that, you can stop counting them. And there was one man who just kept on counting. He wrote down every one. He'd say, this is a person. This is a person. This is a person.
+M(sad happy): I really like Norris.
+H(happy): I really like Norris.
+[two]
+H: So here's my question. Whose fault do you think it was? Was it the government, or the bootleggers, or the people who took a drink? There's a lot of room to argue in this one. Be nice to each other about it.
+M: And go read the label on your rubbing alcohol. And then put it back.
+H(laugh): Please put it back. Subscribe, and we'll see you in the next one.
+M(wave): I'm having a glass of water. I'm testing it first.

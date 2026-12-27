@@ -1,0 +1,214 @@
+TITLE: The Vikings Who Disappeared From Greenland
+THUMB: 500 YEARS. THEN | NOBODY | him worried | thor worried | sky:storm:grass:hills / / church .6 1290 .9
+LOOK: engraving
+ACCENT: #9ae8ff
+DARK: #12202c
+LITE: #90b4c4
+MUSIC: haunted sneaky ticking haunted haunted
+DESC: Vikings lived in Greenland for almost 500 years. They had farms, a cathedral, and the most valuable treasure in Europe. In 1408 there was a wedding. After that, not one more word was ever heard from them. So where did they go?
+TAGS: #history #vikings #greenland #mystery #truestory
+SOURCE: Smithsonian Magazine, "Why Did Greenland's Vikings Vanish?" https://www.smithsonianmag.com/history/why-greenland-vikings-vanished-180962119/
+SOURCE: World History Encyclopedia, "The Disappearance of Norse Greenland" https://www.worldhistory.org/article/2825/the-disappearance-of-norse-greenland/
+CAST: thor bear outfit=coat oc=#5a4a3a hat=cap hc=#4a3a2a acc=beard
+CAST: sigrid fox outfit=dress oc=#8a3a4a lashes=yes hat=bonnet hc=#e8e0d0
+CAST: erik lion outfit=coat oc=#7a3a2a hat=viking hc=#9a9aa8 acc=beard
+CAST: priest sheep outfit=robe oc=#3a3440 hat=hood hc=#3a3440
+CAST: bishop goat outfit=robe oc=#7a4a8a hat=popecap hc=#f0e8dc acc=beard
+CAST: farmer badger outfit=tunic oc=#6a5a4a hat=hood hc=#5a4a3a
+CAST: wife deer outfit=dress oc=#4a6a5a lashes=yes hat=bonnet hc=#d8ccb8
+CAST: hunter boar outfit=coat oc=#6a5a3a hat=hood hc=#5a4a34
+CAST: hunter2 wolf outfit=coat oc=#4a5a6a hat=hood hc=#3a4a5a
+CAST: inuit husky outfit=parka oc=#a87848 hat=furhat hc=#7a5a3a
+CAST: inuit2 lynx outfit=parka oc=#8a5a3a lashes=yes hat=furhat hc=#6a4a34
+CAST: ivar greyhound outfit=coat oc=#3a3a5a hat=cap hc=#2a2a3a
+CAST: king1 walrus outfit=robe oc=#8a2f3a hat=crown hc=#e8b83a
+CAST: hans terrier outfit=coat oc=#2a2a34 hat=puritan hc=#1c1c24
+CAST: sci raccoon outfit=jacket oc=#5a7a8a glasses=yes
+CAST: sci2 owl outfit=jacket oc=#6a5a7a glasses=yes
+SAY: Hvalsey=Kval-say
+SAY: Thorstein=Tor-stine
+SAY: Sigrid=Sig-rid
+SAY: Bjornsdottir=Byorns-dot-ir
+SAY: Bardarson=Bar-dar-son
+SAY: Ivar=Ee-var
+SAY: Inuit=In-yoo-it
+SAY: Disko=Dis-koh
+SAY: Gardar=Gar-dar
+SAY: Egede=Eh-geh-thuh
+SAY: Thule=Too-lee
+SAY: Lombok=Lom-bock
+
+[full sky:day:grass:hills | thor happy ; sigrid happy | church .5 1240 .9 | September 16, 1408]
+H: It's a Sunday, in September, in the year 1408. And there's a wedding. It's in a little stone church, at the edge of the water, with mountains behind it. The bride's named Sigrid. And the groom's named Thorstein. And it's a big party. People came from all over.
+M(happy): Aw. That's nice.
+H(hush): And that's the last thing that anybody ever heard from them.
+M(worried): From the couple?
+H: From anyone. From the entire country.
+[big 1408 | the last word from Viking Greenland]
+H: There'd been Vikings living in Greenland for more than four hundred years. They had farms. They had cows. They had a cathedral, with a bell, and with colored glass in the windows. And after that wedding, there's not one more letter. There's not one more ship. And when somebody finally went to look, there was nobody there.
+[pic sky:storm:grass:hills | hans worried | church .5 1240 .8 | Three hundred years later]
+M(shock): NOBODY?
+H: There were just the walls. And sheep trails. And no bodies lying around. No sign of a fight. In one house, it looked like somebody had closed the door behind them.
+[two]
+M: Okay, I just got chills. Was it aliens?
+H(laugh): It was not aliens. But it's a really good mystery. And for a long time, everybody thought that they had the answer. And it was kind of a mean one. The answer was that the Vikings were dumb.
+M: And they weren't?
+H(smug): They weren't.
+
+== Part one | The worst name in real estate
+[pic sky:day:sea:hills | erik angry ; farmer worried | ship .5 1190 .8 #c8323a | Erik the Red]
+H: So let's start with a murderer. His name's Erik the Red. And he'd been thrown out of Norway, because his family had killed somebody. So he moved to Iceland. And then HE killed somebody, and he got thrown out of there, too.
+M(laugh): He's running out of places!
+H(laugh): He is! So he gets in his boat, around the year 982, and he goes west. And he finds this enormous island. And it's almost all ice. But down at the bottom, there are these long, green valleys. And there's grass.
+H: And he needs people to come and live there with him. And he thinks about what to call it. And he goes, you know what? I'm going to call it Greenland. Because people will want to go, if it's got a good name.
+M(shock): So it's a LIE?
+H(smug): It's an ad.
+[map -40,64,30 | Eastern Settlement*,-46,60.9 ; Western Settlement,-51,64.3 ; Iceland,-19,65 ; Norway,5.5,61 | -21.9,64.1>-32,63>-42,59.6>-46,60.9 | The trip to Greenland, 985 AD]
+H: And it worked! In 985, twenty-five ships set out from Iceland. And only fourteen of them made it. And that's how it started. There were two main places. They called them the Eastern Settlement, and the Western Settlement. And they're both on the west coast.
+M: Of course they are.
+[pic sky:day:grass:hills | farmer happy ; wife happy | house .5 1190 .8 ; goat .82 1330 .6 | About 2,500 people]
+H: And think about what it's like. It's dark for most of the winter. There aren't any real trees. So if you want wood, you've got to wait for it to float in from Siberia. Your house is made of stone and dirt, with grass on the roof. And the cows stay in for so long, that by the spring they're too weak to walk. And you've got to carry them out to the field.
+M: You CARRY the COW?
+H(happy): You carry the cow!
+H: And there were never a lot of them. It was maybe two and a half thousand people. But they made a real place. They had about five hundred farms. And in fact, Erik's own son went out even farther. He's Leif Erikson. And he got to Canada. Five hundred years before Columbus.
+M: From GREENLAND?
+H: From Greenland! It was their next door neighbor!
+
+== Part two | The old answer
+[pic sky:day:grass:hills | bishop smug ; priest neutral ; farmer tired | church .5 1240 .9 | The cathedral at Gardar]
+H: So for a long time, here's how everybody told it. It was warm when they got there. It was called the Medieval Warm Period. And they had their cows, and their hay. And they built themselves a fancy church. And then it got cold.
+H: And the people of the north, the Inuit, are doing fine. They've got kayaks. They've got harpoons, and they've got warm fur clothes. And the Vikings looked at that. And they said, no, thank you. We're Europeans. We eat beef. And we wear wool. And they froze to death, being stubborn.
+[list The old story | They cut down all the trees | Their sheep ate all the grass | They wouldn't eat fish | They wouldn't learn from the Inuit | So they starved]
+M: I mean. We just did a whole video where that's exactly what happened. With the ships.
+H(happy): Right! It's a really good story! And there's a very famous book that says it. And it's got a nice lesson in it.
+H(smug): And then they went and they looked in the trash.
+[pic sky:day:mud | sci happy ; sci2 shock | bones .5 1330 1.2 | The garbage pile]
+M: The trash?
+H: If you want to know what somebody really eats, then don't ask them. Look in their garbage. And there are these huge piles of old bones, next to the farms. So a bunch of scientists have been out there, digging in the mud, for more than forty years. And they counted.
+H: And it's seals. About half of all of the bones are from seals. From the very beginning. From year one.
+M(shock): So they DID eat other stuff!
+[big 80% SEAFOOD | by the end]
+H: And they tested the skeletons, too. You can tell from the bones, if somebody ate from the land or from the sea. When they first got there, it was maybe a third seafood. And by the end, it's up to about eighty percent.
+M(happy): So they changed!
+H(happy): They changed! They were smart! They'd figured out the seals, and when they come by. They took care of their fields. They even watered them. One of those scientists had spent most of his life telling the old story. And he stood up, and he said, I was wrong.
+M(happy): I love it when they do that.
+H: It's the best thing that a scientist can do.
+
+== Part three | White gold
+[pic sky:day:ice | hunter determined ; hunter2 determined | boat .5 1300 1.0 ; floes .5 1340 1.0 | So why were they even there?]
+H: So then there's a new question. If it's so hard, why'd they go there to begin with? Nobody sails across the ocean, to the end of the world, to raise a cow.
+M: So what else have they got?
+H(smug): They've got walrus.
+M: ...To eat?
+[big TUSKS | the most expensive thing in Europe]
+H: For the ivory! In the Middle Ages, that's what everyone wanted. If you were a bishop, or if you were a king, then you had to have it. And all of the elephants were in Africa. And for a while, it was really hard to get any elephant ivory. So walrus was the best there was.
+[pic room:6a4a3a:floor:columns | king1 happy ; bishop happy | crowngold .5 1330 .7 ; chest .82 1330 .7 | Every king wanted some]
+H: And you've probably seen it. Do you know the Lewis chessmen? Those funny little chess pieces, with the worried faces? They're walrus.
+M(happy): The ones that look like they've all got a headache!
+H(laugh): Those are the ones! And there's a record, from the year 1327. It's one boat. It's got the tusks from about two hundred and sixty walruses on it. And that one load was worth more than all of the wool that almost four thousand farms in Iceland had made. In six years.
+M(shock): In ONE BOAT?
+H: In one boat! And it wasn't only the tusks. They'd cut the skin into ropes, in one long spiral. And it was the strongest rope that there was. If you were building a cathedral, or you were rigging up a ship, that's what you wanted. And once in a while, they'd catch a baby polar bear, and they'd bring it back alive. And you could trade one for a bishop.
+M(laugh): You could buy a BISHOP with a BEAR?
+H(laugh): That's how they got their first one! They sent the King of Norway a polar bear, and he sent them a bishop!
+[map -52,66,22 | Eastern Settlement,-46,60.9 ; Western Settlement,-51,64.3 ; Disko Bay*,-53,69.2 | -46,60.9>-49,61.5>-52,64>-54.5,66.5>-53,69.2 | The hunt: 600 miles north]
+H: So every summer, the men got into little open boats, and they rowed. It was six hundred miles, up past the Arctic Circle, to a place called Disko Bay. And the walruses weigh more than a car. And they'd have to do it with spears. And then they'd have to row it all home, before the ice came back.
+[pic sky:storm:sea | hunter worried ; hunter2 worried | wave .5 1360 1.3 ; boat .5 1290 .8 | Every summer, for 400 years]
+H: So there's this tiny little town, at the end of the world. And it's plugged straight into the richest people in Europe. And that's how they've got the money for a cathedral.
+M: So they aren't farmers who hunt. They're hunters who farm.
+H(happy): That's exactly it. It wasn't a farm that went wrong. It was a gold rush town.
+M(smug): That's a way better story than "they were too dumb to eat a fish."
+H: And it makes a lot more sense. You'd put up with a lot, for a house on top of a gold mine. You'd put up with the cold, and the dark, and carrying a cow.
+M(worried): And what happens to a gold rush town...
+H: When nobody wants the gold anymore.
+
+== Part four | Everything goes wrong at once
+[pic sky:red:sea:hills | farmer worried ; wife worried | smoke .5 1100 1.4 | 1257: a volcano on the other side of the world]
+H: So here's the first thing. In 1257, there's a volcano, on an island in Indonesia, called Lombok. And it blows up. And it's one of the biggest in the last seven thousand years. And it puts so much stuff in the sky, that the entire planet cools down.
+H: And they can see it, in the ice in Greenland. There's a little stripe of ash. And after that, there's more ice in the water. And there's more storms. And the summer gets shorter.
+M: So the boat trip gets harder.
+H: And it was already the hardest trip in the world.
+[pic room:6a4a3a:floor:columns | king1 smug ; bishop neutral | chest .5 1330 .8 ; statue .82 1260 .5 | The price of ivory falls]
+H: Second thing. The trade routes to Africa open up again. And now there's elephant ivory everywhere. And it's bigger. And it's whiter. And it's prettier. So nobody needs a walrus. It's gone out of style.
+M: They got out of style?
+H: They did! After three hundred years! Can you imagine? You've just rowed twelve hundred miles. And somebody tells you that nobody's wearing it anymore.
+[pic sky:dusk:street:euro | king1 sad ; priest sad | grave .3 1290 .8 ; grave .66 1290 .8 | 1349: the plague reaches Norway]
+H(sad): And then the third thing. It's 1349. And the Black Death gets to Norway. And it kills about half of the people there. And that's where all of the ships came from.
+M(sad): So there's nobody left to come.
+H: As far as we know, the plague never even got to Greenland. It didn't have to. There used to be a royal ship, that went out there. And in 1369, it sank. And nobody ever sent another one.
+[list What hit them, all together | A colder ocean | A dead market | A plague in Norway | No more ships]
+H: And one of the scientists said that they were the victims of globalization, and a pandemic.
+M(worried): Huh. That's... that sounds familiar.
+H: Yeah. It does, doesn't it?
+
+== Part five | The empty settlement
+[pic sky:day:sea:hills | ivar worried ; farmer worried | boat .5 1290 .9 | Ivar Bardarson goes to look]
+H: So the Western Settlement went first. It's farther north, and it's smaller. And around 1360, nobody had heard from them in a while. So a man from the church goes up there to check. His name's Ivar Bardarson.
+H(hush): And he gets there. And there's nobody. The doors are open. There's no people. And the cows, and the sheep, are just walking around in the grass.
+M(shock): The COWS were still there?
+H: That's what he said. And he thought that the Inuit must have attacked them. And he took all of the animals that he could fit in his boat. And he left.
+[pic sky:day:grass:hills | farmer smug ; wife smug ; ivar shock | house .5 1190 .7 ; rock .82 1330 .8 | One very funny theory]
+H(smug): But here's a thing. He only went to one farm. And he worked for the church. And do you know what the church was sending him to do?
+M: What?
+H: Collect the taxes.
+M(laugh): They HID from him!
+H(laugh): There's a historian who thinks so! They saw him coming, and they all went up in the hills! And we don't know. But there were still people living in that area, for years after that. We've dated the bones. So somebody was there.
+[pic sky:snow:snow:hills | sci sad ; sci2 worried | house .5 1190 .6 ; bones .82 1330 .7 | The last winter at one farm]
+H(sad): But there's one farm that wasn't a joke. In the last layer, on top of everything else, there are little bits of a dog. And the baby animals are gone, too. A farmer doesn't eat his dog. And he doesn't eat all of next year's cows. Not unless it's the last winter.
+M(sad): Oh no.
+[pic sky:day:grass:hills | sci happy ; sci2 neutral | house .5 1190 .7 ; goat .82 1330 .7 | The Farm Beneath the Sand]
+H: But at another one, it's the opposite. Everything valuable is just gone. It's been packed up. And there's one goat, who'd been left behind. And she'd wandered back in, and she'd died in the hallway. And on the way out, somebody had closed the door.
+M(sad): So one house starved, and one house moved.
+H: And that might be the whole answer, right there.
+
+== Part six | What about the Inuit?
+[pic sky:snow:ice | inuit neutral ; inuit2 neutral ; hunter neutral | sled .5 1300 .8 | The neighbors]
+H: So what about their neighbors? The people that we call the Thule. They're the ancestors of the Inuit today. And they'd come across from Canada, around the year 1200. And they were moving south. So for a couple hundred years, they were both there.
+M: Did they fight?
+H: Sometimes. There's a record from Iceland, from 1379. It says that eighteen Vikings were killed, and two boys were taken away. And there are some Inuit stories, too. In one of them, it starts over an insult. And in another one, they're friends. And they play games together.
+[pic sky:snow:ice | inuit happy ; hunter happy | chest .5 1330 .7 ; boat .82 1290 .5 | Trading]
+H: And there's Viking stuff that turns up in Inuit houses. There's chess pieces, and bits of chain mail. There's one little wooden doll that somebody carved, and it's wearing a long European dress. With a cross on it.
+M(happy): Somebody met one of them! And they went home, and they made one!
+H(happy): I love that thing. But what they didn't do, as far as we can tell, is learn to live like them. There's never been one Inuit harpoon found on a Viking farm. There aren't any kayaks. And nobody's found any sign that they had families together.
+M(sad): So close.
+H: And you know, they might've had their reasons. Hunting seals through a hole in the ice, in the winter, is a really hard thing to learn. You start when you're four. You can't just watch somebody do it, and then go and try.
+H: They were a few hours away from people who knew how to do it. And I really don't know if it was pride, or it was fear. Or if it was just that nobody ever wrote it down.
+
+== Part seven | The wedding
+[pic room:6a5a4a:floor:window | thor happy ; sigrid happy ; priest neutral | flower .5 1330 .8 | Back to Hvalsey, 1408]
+H(happy): So let's go back to our wedding. Because now you know what's going on around it. The ships have stopped. The ivory's worth nothing. The other settlement's already empty. And Thorstein and Sigrid weren't even from there. They were from Iceland. And their ship had gotten blown off course. And they were stuck in Greenland, for four years.
+M: And they fell in love!
+H: And they fell in love! And the only reason that we know about any of this is because when they got home, somebody asked them to prove that they were really married. So there are letters. From the people who were there.
+[pic sky:dusk:grass:hills | priest angry ; farmer sad ; wife worried | fire .5 1310 .9 | The year before the wedding]
+H: And here's what's so strange about it. Nobody in there says, oh, by the way, everyone's starving. Nobody says that it's dangerous. It's just normal. There was one bad thing. The year before the wedding, they burned a man at the stake, for witchcraft. His name was Kolgrim. They said that he'd used magic to get another man's wife.
+M(shock): That's NORMAL?
+H: For 1407? Kind of! But it tells you that they'd still got priests. And laws. And gossip. So it's a real town. And in 1410, the ship left, with Thorstein and Sigrid on it.
+[full sky:storm:sea:hills | | ship .5 1300 .9 #d8ccb8 | 1410]
+H(hush): And they looked back. And there were probably people on the shore, waving. And we don't know one single thing that happened to anybody on that beach, after that.
+
+== Part eight | So where did they go?
+[pic sky:day:grass:hills | hans shock ; inuit neutral | boat .5 1290 .7 ; church .82 1240 .4 | Hans Egede, 1721]
+H: And here's the saddest part of the story. In 1721, a priest named Hans Egede goes from Norway to Greenland. And he's going to look for them. He thinks that they're still there. He thinks that they've just been waiting, for three hundred years. And he's worried that nobody's told them that the church has changed.
+M(sad): Oh, buddy.
+H(sad): And he finds the Inuit. And he keeps asking them. Where are the others? And they took him, and they showed him the walls.
+[list The best guesses | Lost at sea, on one bad hunting trip | Slowly moved home to Iceland | Starved, a few at a time | Pirates | Probably a bit of all of it]
+M: What did they say? The Inuit?
+H: They had stories about them. In one of them, a bunch of strangers came in ships, from the sea. And they robbed everybody, and they burned down the farms. And some of the women and kids ran away, and the Inuit took them in. So it might've been pirates. And there's a letter from a Pope that says something like that, too.
+H: So what's the best guess? There's one that really gets me. There were maybe a thousand people left. And every summer, almost every grown man was out in those little boats, at the same time. So what if there was one storm?
+M(sad beat): Then it's just over. In one afternoon.
+H(sad): It happened in Scotland, in 1881. One storm took fifty-eight fishermen, in one day. And some of the little places that they'd come from never got over it.
+[pic sky:day:sea:hills | wife sad ; farmer neutral | boat .5 1290 .9 ; chest .82 1330 .5 | Or maybe just this]
+H: But some other scientists think that it was quieter. The young people left. It was one or two at a time. A ship comes by, and your daughter gets on it. And she never writes. And then one year, there aren't enough people to have a hunt. And there aren't enough people to have a wedding.
+M: And somebody closes the door.
+H: And somebody closes the door. They found a dress in the graveyard, and it's from around 1430. And that's just about the last trace of them that there is.
+[two]
+M: I came in here thinking that it was going to be a big scary thing. And it's just... a small town.
+H: That's what I think it is. It's every small town, where the mine closed. They didn't do anything dumb. They did almost everything right, for five hundred years. That's almost twice as long as the United States has been a country.
+M(shock): Oh, WOW. When you say it like that.
+H: And we walk around in the ruins, and we go, "Ha. What did they do wrong?"
+[full sky:sunset:grass:hills | | church .5 1240 1.0 | Hvalsey Church today]
+H: And that church is still there. You can go inside. It hasn't got a roof. But all four walls are standing up. And the window's still there, over where Sigrid would've stood.
+[two]
+H: So what do you think happened to them? Did they leave, or were they lost? And would you have gotten on that last ship? Tell us in the comments.
+M: I'd have gotten on it. But I'd have taken the goat.
+H(happy): You always take the goat. Subscribe, and we'll see you in the next one.
+M(wave): And call your parents! They live in a small town!

@@ -55,7 +55,7 @@ H: Give it a minute.
 [pic sky:day:grass | brinky happy point ; crook smug | bottle .5 1330 .9 tonic ; wagon .82 1230 .6 | The medicine show]
 H: When he was about twenty, he joined a traveling medicine show. So there's a wagon, and some singing, and then somebody comes out and sells you a bottle of colored water that cures everything. And that was his first real school.
 H: And then he tried an actual medical school, in Chicago. It wasn't a great one. And he ran out of money, and he left without finishing.
-[pic room:6a5a4a:floor:shelf | crook smug ; brinky happy | cash .5 1330 .8 ; paper .82 1180 1.0 | A diploma for $100]
+[pic room:6a5a4a:floor:shelf | crook smug ; brinky happy | cash .5 1330 .8 ; letter .82 1330 .8 | A diploma for $100]
 H: So he found a place in Kansas City that would sell him a diploma. It cost a hundred dollars.
 M: A hundred dollars! And that's legal?
 H: It was a "diploma mill." And a bunch of states just accepted it. So there he is. Doctor Brinkley.
@@ -135,7 +135,7 @@ H: Those are only the ones who died in the building. Nobody knows how many went 
 H: So Fishbein starts writing about him. And Brinkley gets on the radio, and he says, these big city doctors are only jealous. He says they don't care about regular people like you and me. He called the A.M.A. the "Amateur Meatcutters Association."
 M: Okay, that one's a little bit funny.
 H: He was funny! That was the trouble.
-[pic room:6a5a4a:floor:columns | judge angry ; brink worried ; gov determined | paper .5 760 1.4 | 1930]
+[pic room:6a5a4a:floor:columns | judge angry ; brink worried ; gov determined | letter .5 1330 1.0 | 1930]
 H: And in 1930, it finally all came down. The government took away his radio license. And the Kansas medical board went to watch him do an operation. And then they took away his medical license. In one summer, he'd lost everything.
 M: So that's the end.
 H(smug): That's the middle.
@@ -151,7 +151,7 @@ H: But he had an airplane. And he had a country band. And he flew all over the s
 [list Brinkley's promises | Free schoolbooks | Lower taxes | A lake in every county | Free doctors for the poor]
 H: He promised free schoolbooks. He promised a lake in every county. And it's the Great Depression, and it hadn't rained. And people were desperate, and here's this guy with a warm voice, telling them it's all going to be fine.
 M: And how close did he get?
-[pic room:7a6a5a:floor:window | gov worried ; officer neutral | ballot .5 1330 1.0 ; paper .8 1180 1.0 | "J. R. Brinkley" only]
+[pic room:7a6a5a:floor:window | gov worried ; officer neutral | ballot .5 1330 1.0 ; letter .8 1330 .8 | "J. R. Brinkley" only]
 H: So right before the vote, the attorney general comes out with a brand new rule. The only write-ins that'll count are the ones that say "J. R. Brinkley." Exactly like that. So if you wrote "Doc Brinkley," it was thrown out. If you wrote "John Brinkley," it was thrown out.
 M(angry): That's cheating!
 H: That IS cheating! That's the crazy part. They cheated to stop a cheater. He got more than a hundred and eighty thousand votes. And as many as fifty thousand more got tossed in the trash. And the man who won admitted later on that Brinkley had probably beaten him.
@@ -166,7 +166,7 @@ H: Welcome to history.
 H: So Kansas won't have him. And he looks at a map. And he goes to a little town in Texas called Del Rio, right on the border. And there's a river. And on the other side of that river, it's Mexico.
 H: And in Mexico, the American radio rules don't count.
 M(worried): Oh no.
-[full sky:night:sand | | tower .35 1250 1.1 ; tower .68 1250 1.1 | XER, Villa Acuna, Mexico]
+[full sky:night:sand | | mast .35 1290 1.0 ; mast .68 1290 1.0 | XER, Villa Acuna, Mexico]
 H: And he built two giant towers. And he turned it up. American stations could use up to fifty thousand watts. And he kept on going until he got to a million.
 [big 1,000,000 | watts]
 M: Why would you even need that?
@@ -214,7 +214,7 @@ H: And then real doctors came up, one after another, and said that it couldn't e
 H: So the jury came back. And they said that he "should be considered a charlatan and a quack, in the ordinary, well-understood meaning of those words."
 M(happy cheer): So now it's official!
 H(happy): It's legally official.
-[pic sky:day:street:modern | farmer angry point ; wife angry ; brink shock | paper .5 760 1.6 | Three million dollars of lawsuits]
+[pic sky:day:street:modern | farmer angry point ; wife angry ; brink shock | letter .5 1330 1.0 | Three million dollars of lawsuits]
 H: And that opened up the gates. Because now anybody who'd ever been hurt could walk into a court and say, look, it's been proven. There were more than three million dollars in lawsuits. And then the tax people came. And the post office came, for mail fraud. And in 1941, he went bankrupt. And the same year, Mexico switched off the station.
 [pic room:5a5a5a:floor:window | brink sad ; minnie sad | | San Antonio, 1942]
 H(sad): And he had three heart attacks, and he lost a leg. And he died in May of 1942, before the last trial. He was fifty-six, and he was broke.

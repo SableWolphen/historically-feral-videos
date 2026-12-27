@@ -1,0 +1,216 @@
+TITLE: The Pharaoh They Tried to Erase
+THUMB: THEY TRIED TO | ERASE HER | her determined | hat smug | sky:day:sand / / temple .6 1290 .9
+LOOK: engraving
+ACCENT: #ffcf4a
+DARK: #2a1c0e
+LITE: #d8b078
+MUSIC: haunted sneaky ticking haunted sneaky
+DESC: About 3,500 years ago, a woman became king of Egypt. She built temples, sent ships to a mystery land, and wore a fake beard. Then somebody took a chisel to her name. It took 3,000 years, a box with a tooth in it, and a lot of puzzle pieces to find her again.
+TAGS: #history #hatshepsut #ancientegypt #pharaoh #truestory
+SOURCE: Wikipedia, "Hatshepsut" https://en.wikipedia.org/wiki/Hatshepsut
+SOURCE: Antiquity (2025), "Reconstructing the shattered visage of Queen Hatshepsut" https://antiquity.ac.uk/news/2025/reconstructing-shattered-visage-queen-hatshepsut
+SOURCE: National Geographic, "The King Herself" https://www.nationalgeographic.com/magazine/article/hatshepsut-1
+CAST: hat cat outfit=toga oc=#f6f0e0 lashes=yes hat=crown hc=#e8b83a
+CAST: hatq cat outfit=dress oc=#f0e8d8 lashes=yes
+CAST: hatb cat outfit=toga oc=#f6f0e0 lashes=yes hat=crown hc=#e8b83a acc=beard
+CAST: dad lion outfit=toga oc=#e8d8b0 hat=crown hc=#e8b83a
+CAST: hubby hare outfit=toga oc=#f0e8d8 hat=crown hc=#e8b83a
+CAST: boy mouse outfit=toga oc=#f0e8d8
+CAST: thut tiger outfit=toga oc=#e8d8b0 hat=crown hc=#e8b83a
+CAST: sen fox outfit=toga oc=#e8dcc8
+CAST: priest sheep outfit=toga oc=#f6f0e8
+CAST: worker otter outfit=toga oc=#d8c8a0
+CAST: worker2 badger outfit=toga oc=#d8c8a0
+CAST: puntq elephant outfit=dress oc=#c85a4a lashes=yes hc=#e8b83a
+CAST: punt panther outfit=tunic oc=#c87a3a hat=bandana hc=#e8c84a
+CAST: champ greyhound outfit=suit oc=#5a5a6a
+CAST: win walrus outfit=suit oc=#c8b890 hat=fieldhat hc=#d8c8a0
+CAST: carter terrier outfit=suit oc=#d8ccb0 hat=fieldhat hc=#c8b890 acc=mustache
+CAST: zahi bear outfit=jacket oc=#7a6a4a hat=fieldhat hc=#8a6a3a
+CAST: doc owl outfit=smock oc=#e8f0f4 glasses=yes
+SAY: Hatshepsut=Hat-shep-soot
+SAY: Thutmose=Thoot-moh-zuh
+SAY: Senenmut=Sen-en-moot
+SAY: Neferure=Neh-feh-roo-ray
+SAY: Amun=Ah-moon
+SAY: Punt=Poont
+SAY: Karnak=Kar-nack
+SAY: Champollion=Shom-pole-yon
+SAY: Zahi=Zah-hee
+SAY: Hawass=Hah-wahss
+SAY: Deir=Dair
+SAY: obelisks=ob-uh-lisks
+SAY: Ty=Tie
+
+[pic sky:day:sand | worker worried ; worker2 determined | temple .5 1290 .5 ; statue .82 1260 .6 | Egypt, about 1430 BC]
+H: So we're in ancient Egypt. And there's a man up on a ladder, at a temple. And he's got a hammer, and a chisel. And there's a picture on the wall, of a pharaoh. And he's being really careful. He's cutting out just the face, and just the name. And he's leaving everything around it.
+H(hush): And when he's done, there's a hole in the wall that's shaped exactly like a person.
+M: Why would you do that?
+H: Because in Egypt, if nobody says your name, then you're gone. Not just dead. Gone. You don't get to have an afterlife. It's the worst thing that you can do to someone.
+M(worried): So who was it?
+[big SHE | that was the problem]
+H(smug): Well, that's what confused everybody. Because about three thousand years later, some scholars are looking at those walls. And they can read the writing now. And there's a king there, with a beard, and the crown. And all of the words say "she."
+M(shock): The king's a SHE?
+[pic sky:day:sand | hatb smug | temple .5 1290 .8 | Hatshepsut]
+H(happy): Her name was Hatshepsut. She ruled Egypt for about twenty years. And they were good ones. She was one of the best builders that they ever had. And somebody tried to scrub her out of history. And they almost got away with it.
+[two]
+H: So today there's two mysteries. Who was she? And who tried to erase her, and why? And I'll tell you right now, that the answer to that second one just changed. In 2025.
+M(happy): Ooh. Fresh gossip. From three thousand years ago.
+
+== Part one | The king's daughter
+[map 31,26,18 | Thebes*,32.65,25.7 ; Memphis,31.25,29.85 ; Red Sea,37,24 | | Egypt, 3,500 years ago]
+H: So it's around 1500 BC. And I want to put that in order for you. Because Egypt's so old, that it's hard to think about. The pyramids are already a thousand years old. King Tut won't be born for another hundred and fifty. And Cleopatra's closer to us than she is to Hatshepsut.
+M(shock): Wait, really?
+H: Really! Egypt went on for a really long time.
+[pic room:c8a870:floor:columns | dad smug ; hatq happy | crowngold .5 1330 .6 | Thutmose the First and his daughter]
+H: So her dad's the pharaoh. Thutmose the First. He's a big, tough soldier king. And she's his oldest daughter, with his main wife. And she's proud of it. She's got the best family tree in the entire country.
+H: And when he dies, there's no son with the main wife. But he's got a boy, with one of the other wives. So they do what royal families in Egypt did. They marry the two of them to each other.
+M(worried): Her... brother?
+H: Her half-brother. She was probably about twelve.
+M: I hate it.
+H: It's how they kept it all in the family. The gods did it, so the kings did it. So now she's the queen. And her husband's Thutmose the Second. And he's kind of sick, and he doesn't do very much. And they have one daughter, named Neferure.
+[pic room:c8a870:floor:columns | hubby tired ; hatq neutral ; boy neutral | | Thutmose the Second]
+H: And then he dies, too. He's young. And there's a son, but again, it's with somebody else. And he's a toddler. He's maybe two years old. And he's now Thutmose the Third, King of Egypt.
+M: And he's two.
+H: And he can't really run a country, when he's two. So somebody's got to do it for him. And that's normal. The queen steps in, until he's grown up. It'd happened lots of times.
+[big AGE 2 | the new king of Egypt]
+M(smug): But she didn't just do it until he grew up.
+H(smug): She did not.
+
+== Part two | How to become a king
+[pic room:c8a870:floor:columns | hatq determined ; priest neutral ; boy neutral | | The first few years]
+H: So for a few years, she does what she's supposed to. In the pictures, she's standing behind the little boy. She's in a dress. And then, a little bit at a time, it changes. She's standing in front. And she's making offerings to the gods. And only a king's allowed to do that.
+H: And then by about year seven, she's got the crown on. And she's King.
+M: King? Or Queen?
+H: There wasn't a word for it. In their language, "queen" just means "the king's wife." There's no word for a woman who's in charge. So she had to be the king.
+[pic room:c8a870:floor:columns | hatb smug ; priest shock | crowngold .82 1330 .5 | The beard]
+H: And a king's got a beard. It's a fake one. They ALL wore a fake one. It's tied on with a string. It's part of the outfit. Like a crown.
+M(happy): So she put on the beard!
+H(happy): She put on the beard! And in the statues, she's got the kilt, and the big shoulders. And everybody used to think that she was trying to trick people. But she's not. Because the words right next to it say "Daughter of the Sun." "Her Majesty, the King." She wants you to know. She's both.
+[list Her official names | Daughter of the Sun | Lady of the Two Lands | Female Falcon | His Majesty, Herself | Foremost of Noble Women]
+M(laugh): "His Majesty, Herself." I'm going to start using that.
+H: One of those is where we get the word "pharaoh." It means "big house." It used to be the palace. And right around her time, people started to use it for the person who lived in it.
+[pic room:c8a870:floor:columns | hat determined ; priest worried ; hat smug | sparkles .5 1100 .8 | "My father is a god"]
+H: So how do you get people to go along with it? She tells them a story. She has it carved all over her temple. And it says that the great god Amun came down to visit her mother. And he's her real father. And he said that he picked her, to be the king, before she was even born.
+M(smug): You can't argue with that. Who are you going to call? Amun?
+H(laugh): Exactly! And she's got the priests on her side. And she says that her other dad picked her, too.
+
+== Part three | The good years
+[pic sky:day:sand | hat happy ; worker happy ; worker2 happy | temple .5 1290 .6 | She builds everything]
+H: So what does she do with it? You've got to understand that kings before her mostly went out and conquered things. That was the job. And she did send out the army, a few times. But that's not what she wanted to be known for. She builds. She fixes temples that had been broken for a hundred years. She put up these giant stone needles, called obelisks, at Karnak. They were almost a hundred feet tall. And they're each cut out of just one piece of rock.
+[big 320 TONS | one single stone]
+H: One of them's still standing. And it weighs about three hundred and twenty tons. And she had the tops covered in gold. So when the sun came up, it'd light up like a match, and you could see it for miles.
+M: And that was so that everybody'd remember her.
+H: That's the whole point. In Egypt, a building's a machine, for making people say your name.
+M(worried): Oh, I've got a bad feeling about that.
+[full sky:day:sand | | temple .5 1300 1.4 | Her temple at Deir el-Bahari]
+H(happy): But this is the big one. It's her own temple. It's built right up against these gigantic cliffs. It's got three long floors, one on top of the other. And ramps, and gardens. And rows, and rows of white columns. It looks like it's modern. It looks like somebody built it last week.
+M(shock): That's three and a HALF thousand years old?
+H: And people still say that it's one of the most beautiful buildings in the world.
+[pic room:c8a870:floor:shelf | sen smug ; hat neutral | blueprint .5 1330 .8 | Senenmut]
+H: And the man who ran the job was named Senenmut. And he's interesting. He's a nobody. His parents weren't anybody. And he ends up with something like ninety different titles. He's in charge of all of her money. And he's her daughter's teacher. There are these lovely little statues, of him holding the girl in his lap.
+M: So were they... you know.
+H(smug): People have been asking that for three and a half thousand years! There's a cave, right above the temple, where the workers used to go on their lunch break. And somebody drew a really rude picture on the wall. And a lot of people think that it's supposed to be them.
+M(laugh): Ancient office gossip!
+H(laugh): On the wall of the break room! And we don't know. But he hid little pictures of himself in her temple. They're behind the doors. So when you'd open one up, you couldn't see it.
+
+== Part four | The land that nobody can find
+[map 40,18,34 | Thebes,32.65,25.7 ; Punt?*,41,14.5 ; Red Sea,37.8,21.5 | 32.65,25.7>34.2,26.2>36,24>38.5,20>41,14.5 | The trip to Punt]
+H: And here's my favorite thing that she did. There was this place, called Punt. The Egyptians called it God's Land. And it's where incense came from. And gold. And nobody had been there for hundreds of years. It was practically a fairy tale.
+H: And she said that Amun told her to go. So she sent five ships.
+[pic sky:day:sea | worker happy ; worker2 shock ; sen happy | ship .5 1190 .9 #f0e6d4 | Five ships]
+M: Why would she even want to go?
+H: Because it's a great story. If you're a king that some people aren't sure about, then you want to do something that no king's done in five hundred years. And you want to come home with a boat full of gold.
+M(smug): She's good at this.
+H: And they had to carry those ships across a desert, in pieces. And put them together, on the other side. And sail them down the Red Sea. And they found it.
+M(happy): They FOUND it?
+[pic sky:day:jungle | punt happy wave ; puntq happy ; worker shock | hut .5 1230 .8 | The king and queen of Punt]
+H(happy): And it's all carved on her walls, like a comic book! There are houses, up on stilts, with little ladders. There's giraffes. And there's fish that are so well drawn, that scientists can still tell you what kind they are. And there's the queen of Punt, and she's a big, big lady. And there's a tiny donkey. And the writing says, "This is the donkey that had to carry his wife."
+M(laugh): Oh my gosh! Rude!
+H(laugh): Three and a half thousand years ago! And somebody put a joke about it on a TEMPLE!
+[list What they brought home | 31 live trees, in baskets | Heaps of incense | Gold | Ebony and ivory | Baboons]
+H: And they brought back gold, and baboons. And they brought back thirty-one living trees. They had the roots in baskets. And she planted them out in front of her temple. You can still see one of the holes. And it's the first time that anybody that we know about ever moved a tree to another country.
+M: And where was it? Punt?
+H: Nobody knows! It's one of the great mysteries. But a few years ago, scientists tested some old baboon mummies. And they think it was around Eritrea, and Ethiopia, and Somalia. So it was the baboons that finally told us.
+
+== Part five | What about the kid?
+[pic sky:day:sand | thut determined ; thut angry | tent .5 1290 .8 | Thutmose the Third, grown up]
+H: So let's go back to that little boy. Because he's not little anymore. He's been King this entire time, technically. And he's in the pictures, standing behind her. And he's in charge of the army.
+M: So he's got an ARMY? And he didn't do anything?
+H: That's the big question! He had all of the soldiers. If he'd wanted to get rid of her, then he could have done it on any afternoon. And he didn't. For twenty years. So maybe they got along.
+[pic room:c8a870:floor:columns | thut sad ; priest sad | | January, 1458 BC]
+H(sad): And then she died. It's about 1458 BC. And he buried her like a king, in the Valley of the Kings, next to her father. And he went off, and he became one of the greatest generals in all of history. He won seventeen wars. They call him the Napoleon of Egypt.
+M: So he was fine with her.
+H: So it seems like he was fine with her. And then twenty years go by.
+[big 20 YEARS LATER | somebody picks up a chisel]
+H(hush): And then, when he's an old man, it starts. The pictures get scratched out. The name gets cut off, and they put her husband's name in there, or her father's. They built a wall around her obelisk, to hide it. And they pull all of her statues down from the temple. And they smash them. And they throw them in a pit.
+M(angry): Why would you wait twenty YEARS?
+
+== Part six | The puzzle
+[pic room:7a6a5a:floor:shelf | champ shock ; champ worried | scroll .5 1330 .9 | Champollion, 1829]
+H: So she's gone. And for three thousand years, nobody knows that she was ever there. She's not on the lists of kings. And then a Frenchman named Champollion figures out how to read the hieroglyphs. And he goes to that temple. And he's reading it. And he's so confused.
+H: He wrote that he was surprised to see here a king with a beard, and that everything about him was written as if he were a woman.
+M(happy): He found the "she."
+H: He found the "she"!
+[pic sky:day:sand | win happy ; worker shock | statue .5 1260 .7 ; stone .82 1330 .7 | The pits, 1920s]
+H: And then in the 1920s, there's an American team, from the big museum in New York. And they're digging right in front of the temple. And they find two huge pits. And they're full of broken faces. There's thousands of pieces. Some of them are as big as a car. And some of them fit in your hand.
+M: So whoever did it wanted to be really sure.
+H: That's what everyone thought, when they saw it. It looks like a crime scene.
+H: And they put her back together. It took them years. It was like doing a hundred jigsaw puzzles, all in the same box. And it's her face. It's a heart shape, and she's got a little bit of a smile. You can go and see her in New York. There's a whole room.
+[pic room:7a6a5a:floor:shelf | win angry point ; champ neutral | newspaper .5 1330 .8 VILLAIN! | The evil stepmother]
+H(smug): And then the experts decided what had happened. And I bet that you can guess.
+M(tired): She was a wicked stepmother.
+H: She was a wicked stepmother! She stole the crown from a sweet little boy! And one of them called her a "vain, ambitious, unscrupulous woman." And so when he finally got big, he smashed her face in. Out of rage. And everybody believed that, for about fifty years.
+H: And you'll notice that nobody ever said that about the men. There are plenty of kings who took a throne that wasn't theirs. And those guys get called "ambitious," too. But in a nice way.
+M: But he waited twenty years to be mad.
+H(smug): Nobody waits for twenty years to be mad.
+
+== Part seven | The new answer
+[pic room:7a6a5a:floor:shelf | doc determined ; doc happy | paper .82 1330 .7 ; stone .5 1330 .7 | June 2025]
+H: So here's the fresh gossip. In 2025, a researcher named Jun Yi Wong went back to the old boxes, in the museum. And he read all of the notes from the dig, a hundred years ago. And he looked at exactly how each statue was broken.
+H: And they weren't smashed up in the face. Most of the faces were in pretty good shape. They'd been broken in the same three places. The neck, and the waist, and the knees.
+M: That's weirdly... neat.
+H: It's really neat! And the Egyptians did that to a lot of old kings. Men, too. They thought that a statue had power in it. It was sort of alive. So when a king was gone, and you had to move the statue, you had to turn it off first.
+M(shock): They were UNPLUGGING her?
+[big DEACTIVATED | not destroyed]
+H(happy): They were unplugging her! And most of the rest of the damage happened later on. People were just using the pieces for building stuff.
+[pic room:c8a870:floor:columns | thut worried ; boy neutral ; priest neutral | crowngold .5 1330 .6 | The next king in line]
+H: But the names on the walls are another thing. That was on purpose. And only the king parts. They left the queen parts alone. So most people think now that it's about what came next. He was old. And he had a son. And there might've been somebody else in the family with a claim to it.
+M: So he had to make it look like it had always gone from dad, to dad, to dad.
+H: From one Thutmose, to the next one, to the next one. And she's a bump in the road. So it wasn't rage. It was paperwork.
+M(sad): I think that's worse, actually.
+H(sad): I do, too.
+
+== Part eight | The tooth in the box
+[pic sky:day:sand | carter neutral ; carter smug | chest .5 1330 .8 | Howard Carter, 1903]
+H: So there's one thing left. Where is she? Her tomb's there. And it was empty. And back in 1903, a man named Howard Carter opened up a tiny little tomb. And he's the guy who's going to find King Tut, later. And there's nothing fancy in there. There's two old ladies. And one's in a box, and she's a royal nurse. And the other one's just lying on the floor.
+H: And he says, well, that's not interesting. And he locks it back up.
+M(worried): No...
+[pic room:c8c8b8:floor | zahi determined ; doc shock | jar .5 1330 .8 ; screen .82 1330 .7 | Cairo, 2007]
+H: So in 2007, there's an archaeologist named Zahi Hawass. And he's looking for her. And there's this one little wooden box, with her name on it. It'd been found with some other royal mummies. And it's got her insides in it. And they put it through a scanner. And there's something else rattling around in there.
+M: What is it?
+H(hush): It's a tooth.
+M(shock): No WAY.
+[big 1 TOOTH | with part of the root missing]
+H: And it's a back tooth. And it's missing one of its roots. So they go and they scan all of the mummies that it could be. And there's this old lady, off of the floor. And she's got a gap, in the back of her jaw. And there's one root still in it.
+M(shock beat): And it fit.
+H(happy): They said it fit, within a fraction of a millimeter. The lady that Howard Carter left on the floor was the King of Egypt.
+[two]
+H: Now, I've got to say, not everybody's sold on it. There was supposed to be DNA, and they never really published it. So it's a really, really good guess.
+M: I'm choosing to believe it.
+H(laugh): Me too. And she'd had a hard time. She was around fifty. She had bad teeth, and she had cancer. And there was an old bottle, with her name on it, that they tested. And it was a skin cream. And there was something in it that causes cancer.
+M(sad): So she might've been putting it on every day.
+H(sad): She might've. She had itchy skin. It ran in the family.
+[full sky:sunset:sand | hat smug | temple .75 1290 .6 | ]
+H: And I want to go back to those obelisks. Because there's something that she had carved on the bottom of one. She was worried about it. She wondered what people were going to say.
+[quote Now my heart turns this way and that, as I think what the people will say. Those who see my monuments in years to come, and who shall speak of what I have done. | Hatshepsut]
+M(sad happy): Oh. She was thinking about us.
+H(happy): She was thinking about us. And they built a wall around that obelisk, to hide it. And do you know what a wall does, when it's in the desert for three thousand years?
+M: It keeps the wind off.
+H(happy): It kept the wind off. That's why it's still standing. It's one of the best ones that's left. They tried to hide her, and they saved her.
+[two]
+M: Say it. Say her name.
+H(happy): Hatshepsut.
+M(happy): Hatshepsut!
+H: And now you've said it, too. And in Egypt, that means she's alive. So go ahead, and put it in the comments. Her name. Let's undo some chiseling.
+M(wave happy): And subscribe! See you next time, Your Majesty Herself!

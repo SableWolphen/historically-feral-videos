@@ -51,7 +51,7 @@ H(smug): They had more food than they could finish.
 H: So this is a story about two men, and two plans. And at every single step, they make the opposite choice. And you're going to want to yell at the screen.
 
 == Part one | The last empty place
-[map 70,-62,120 | South Pole*,0,-89 ; Cape Town,18.4,-34 ; New Zealand,172,-43 | | The bottom of the world]
+[map polar,0,0 | South Pole*,0,-89.9 ; Cape Town,18.4,-34 ; New Zealand,172,-43 | | The bottom of the world]
 H: By 1910, people had been almost everywhere. And the last big prize was the South Pole. It's the coldest place on Earth. It's nine hundred miles from the coast, over ice. And nobody had ever stood there.
 [pic room:4a4a5a:floor:window | scottu determined | ship .8 1200 .6 #f0e6d4 | Robert Falcon Scott]
 H: So, meet Captain Robert Falcon Scott, of the Royal Navy. He's British, and he's handsome, and he's already famous. He'd been to Antarctica before. And he announces to the whole world that he's going back, to reach the Pole, and get the honor for the British Empire.
@@ -82,7 +82,7 @@ M: Okay. That's a pretty great scene.
 H: And Scott finds out from a telegram. It was waiting for him in Australia. It basically just says, I'm going to Antarctica. Signed, Amundsen. That was it.
 M(shock): That's the entire message?
 H: That's the entire message. And now it's a race.
-[map 178,-72,60 | Scott's base*,166.5,-77.6 ; Amundsen's base*,-164,-78.5 ; New Zealand,172,-43 | | January 1911]
+[map 190,-79,34 | Scott's base*,166.5,-77.6 ; Amundsen's base*,196,-78.5 | | January 1911]
 H: They both land in January of 1911. They're about four hundred miles apart, on the edge of the same giant shelf of ice. And Amundsen's spot is already sixty miles closer to the Pole.
 
 == Part three | Two plans

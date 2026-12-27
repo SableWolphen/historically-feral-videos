@@ -1,0 +1,237 @@
+TITLE: Why Kings Kept Trying to Ban Coffee
+THUMB: THEY MADE IT | ILLEGAL | him shock | sultan angry | room:5a3a2a:floor:shelf / / cup .6 1330 1.0
+LOOK: engraving
+ACCENT: #ffb45a
+DARK: #24160e
+LITE: #c89a70
+MUSIC: sneaky ticking sneaky ticking sneaky
+DESC: For almost 300 years, sultans, kings and governors tried to stop people from drinking coffee. One made it punishable by death. One hired men to sniff for it. They all lost. And the reason they were scared of it had nothing to do with the caffeine.
+TAGS: #history #coffee #foodhistory #ottomanempire #truestory
+SOURCE: Atlas Obscura, "In Istanbul, Drinking Coffee in Public Was Once Punishable by Death" https://www.atlasobscura.com/articles/was-coffee-ever-illegal
+SOURCE: Popular Science, "4 times drinking coffee was illegal" https://www.popsci.com/health/coffee-ban-history/
+SOURCE: The Public Domain Review, "The Lost World of the London Coffeehouse" https://publicdomainreview.org/essay/the-lost-world-of-the-london-coffeehouse/
+SOURCE: History.com, "How Coffee Houses Fueled Revolutions" https://www.history.com/articles/coffee-houses-revolutions
+CAST: sultan lion outfit=robe oc=#8a2f3a hat=turban hc=#f0e8dc acc=beard
+CAST: vizier weasel outfit=robe oc=#2f5a6a hat=turban hc=#e8dcc8 acc=mustache
+CAST: khair boar outfit=robe oc=#4a5a3a hat=turban hc=#f0e8dc acc=beard
+CAST: scholar owl outfit=robe oc=#5a4a7a hat=turban hc=#ffffff
+CAST: monk goat outfit=robe oc=#8a7a5a hat=hood hc=#8a7a5a acc=beard
+CAST: herder deer outfit=tunic oc=#c8904a hat=bandana hc=#8a3a3a
+CAST: drinker otter outfit=tunic oc=#7a9a7a hat=turban hc=#d8c8a8
+CAST: drinker2 fox outfit=tunic oc=#a86a5a hat=turban hc=#c8b8d0
+CAST: pasqua cat outfit=coat oc=#6a3a5a acc=mustache hat=turban hc=#e8c86a
+CAST: charles poodle outfit=coat oc=#7a2f5a hat=wig hc=#3a2a24
+CAST: gent greyhound outfit=coat oc=#3a4a6a hat=tricorn hc=#2a2a34
+CAST: gent2 bulldog outfit=coat oc=#5a4a3a hat=wig hc=#d8ccb8
+CAST: wife rabbit outfit=dress oc=#4a7a6a lashes=yes hat=bonnet hc=#f0e8dc
+CAST: wife2 sheep outfit=dress oc=#8a4a5a lashes=yes hat=bonnet hc=#f0e8dc
+CAST: fred terrier outfit=military oc=#2a4a8a hat=tricorn hc=#1c2a4a
+CAST: sniffer basset outfit=military oc=#3a5a4a hat=tricorn hc=#2a3a2a
+CAST: officer retriever outfit=military oc=#2a3f7a hat=tricorn hc=#1c1c2c
+CAST: camille dog outfit=coat oc=#4a5a4a hat=tricorn hc=#2a2a24
+CAST: pope walrus outfit=robe oc=#f0e8e0 hat=popecap hc=#f6f0e8
+SAY: Khair=Kair
+SAY: Kaldi=Kahl-dee
+SAY: Sufi=Soo-fee
+SAY: Sufis=Soo-feez
+SAY: Murad=Moo-rahd
+SAY: Pasqua=Pass-kwah
+SAY: Rosee=Roh-zay
+SAY: Procope=Proh-cope
+SAY: Camille=Kah-meel
+SAY: Desmoulins=Day-moo-lan
+SAY: Clieu=Clyuh
+SAY: Pepys=Peeps
+SAY: qahwa=kah-wah
+
+[pic sky:night:street:asia | sultan angry ; drinker worried | cup .5 1330 .7 ; lantern .82 1330 .6 | Constantinople, 1633]
+H: It's the middle of the night, in Constantinople. And there's a man walking down the street, dressed up like a nobody. But he's got two bodyguards, and there's a really big sword under his coat. And he's sniffing.
+M: What's he sniffing for?
+H: Coffee.
+M(smug): I mean, same.
+H(hush): And if he finds you drinking it, he'll cut off your head.
+M(shock beat): Not same. Not same!
+[big DEATH | the punishment for a cup of coffee]
+H: That's the Sultan. That's the actual ruler of the Ottoman Empire, one of the most powerful men alive. And that's a real law that he made. Or so the stories go, and we'll get to how true that is.
+H: And he wasn't the only one. For almost three hundred years, people in charge kept trying to stop coffee. There was a governor in Mecca. There was a King of England. There was a King of Prussia, and he hired men to walk around and smell people's houses.
+M: What did they all have against COFFEE?
+[pic room:5a3a2a:floor:shelf | gent happy ; gent2 smug ; drinker happy | cup .35 1330 .5 ; cup .65 1330 .5 | The real problem]
+H(smug): That's the question. Because it wasn't the drink. It was what happened when you put a bunch of people in a room, and none of them were drunk.
+[two]
+M: I've got my mug. I'm ready.
+H: Then let's go and commit some crimes.
+
+== Part one | The dancing goats
+[pic sky:day:grass:mountains | herder shock | goat .3 1330 .8 ; goat .7 1330 .8 | Ethiopia, a long time ago]
+H: Okay, so every good drink's got a legend. And for coffee, it's a kid named Kaldi. He's a goat herder, in Ethiopia. And one day, his goats won't come home. And he goes and he finds them, and they're dancing.
+M(happy): Dancing goats!
+H: They're up on their back legs. They're bleating. They're having the best night of their lives. And they've been eating these little red berries off of a bush. So Kaldi eats some. And then he's dancing, too.
+M(laugh): Please tell me that this is real.
+H(laugh): Nobody wrote it down until about eight hundred years later. So, no. But the plant's really from Ethiopia. That part's true.
+[map 45,20,40 | Ethiopia,38,8.5 ; Yemen,44.2,14 ; Mecca*,39.8,21.4 ; Cairo,31.2,30 ; Constantinople,28.9,41 | 38,8.5>42,12>44.2,14>41,18>39.8,21.4>35,27>31.2,30>30,35>28.9,41 | The road that coffee took]
+H: And the first people that we're sure were making a hot drink out of it lived in Yemen, right across the water. It was in the 1400s. And they were Sufis. They were Muslim mystics. And they'd stay up all night, praying, and chanting. And it's really hard to stay up all night.
+[pic room:6a5a4a:floor | monk happy ; scholar happy | cup .5 1330 .8 | The all-night prayer]
+H: So they'd pass around a big red bowl of it. And it worked. And they called it qahwa. That was an old poet's word, for wine.
+M: So the first people who ever used coffee were just... pulling an all-nighter.
+H(smug): It was study fuel from day one.
+H: And then it got out. People who weren't praying wanted some, too. And somebody had an idea that nobody had ever really had before. They opened up a place where you just sat down, and drank it. With strangers.
+[two]
+M: Wait, that was new?
+H: Think about it. Where do you go at night, if you're a Muslim in the year 1500? You don't drink, so there's no bar. You could be at home, or you could be at the mosque. Those were the options. And suddenly there's a third place. And there's music, and there's chess, and there's people telling jokes about the governor.
+M(worried): Oh. And the governor heard the jokes.
+
+== Part two | Coffee on trial
+[pic room:7a5a3a:floor:columns | khair angry ; scholar worried ; drinker worried | cup .5 1330 .9 | Mecca, 1511]
+H: So we're in Mecca. It's 1511. And there's a new guy in charge, named Khair Beg. And one night he's walking home, and he sees some men sitting in a corner, with a lantern, passing a cup around. And they see him, and they put out the light.
+M: That does look bad.
+H: It looks SO bad. So he asks what they were drinking. And it's coffee. And he finds out that there's coffeehouses all over the place. And he hears that people in them have been making up funny poems about him.
+M(laugh): So it's personal.
+[pic room:7a5a3a:floor:columns | khair angry point ; scholar shock ; monk worried | cup .5 1330 1.2 | The defendant]
+H: So he calls together all of the judges, and the scholars, and the doctors. And he has a big pot of it carried in, and set down in front of everyone. And he puts coffee on trial.
+M(shock): The POT?
+H: The pot was in the room! And a couple of doctors say that it's bad for your body. And one guy gets up, and says that he's tried it, and it feels just like wine.
+M: Wait. Isn't that guy admitting that he's had wine?
+H(laugh beat): Yes! And somebody pointed that out! And he got punished for it!
+[pic sky:night:street:asia | khair smug ; drinker sad ; drinker2 sad | fire .5 1310 .9 ; sack .82 1330 .7 coffee | Guilty]
+H: So coffee lost. They closed down the coffeehouses. And they burned the beans, in the street. And they beat people who'd been selling it.
+M(sad): Imagine how good that must've smelled.
+H(sad): I know. It's a tragedy.
+H: So Khair Beg writes to his boss, the Sultan, in Cairo. And he's really proud of himself. And you know what the Sultan was drinking when he got that letter?
+M(smug): Coffee?
+H(smug): Everyone in Cairo drank coffee. So the Sultan says no. You can stop them from being rowdy in public. But you leave the drink alone. And about a year later, Khair Beg was out of a job.
+[big COFFEE 1, GOVERNOR 0 | the score so far]
+
+== Part three | The Sultan with the sword
+[pic room:5a3a2a:floor:shelf | drinker happy ; drinker2 laugh ; scholar smug | cup .5 1330 .7 | Constantinople, 1550s]
+H: So coffee goes north. And it gets to Constantinople, the capital of the Ottoman Empire. And two men from Syria opened up the first coffeehouse there, in the 1550s. And it exploded. In a few years, there were hundreds. The palace had an official coffee maker.
+H: And they called them "schools of the wise." You'd go in, and it'd cost you almost nothing. And you could sit there for hours. And there'd be a poet next to a soldier next to a judge.
+M: That's just... the internet.
+H(happy): It's exactly the internet! It's where the news was!
+[pic room:6a3a3a:floor:columns | sultan worried ; vizier smug | | Murad the Fourth]
+H: And now, meet Murad the Fourth. He became Sultan when he was eleven years old. And not long before that, his older brother had been Sultan. And the army didn't like him. So they'd dragged him off of the throne, and they killed him.
+M(sad): When he was a little kid?
+H: Murad was about ten. And do you know where the soldiers used to hang out, and complain about their bosses, and make plans?
+M(worried): In the coffeehouses.
+H: In the coffeehouses. So when he grew up, and took over for real, that's what he saw in there. He didn't see a drink. He saw the people that killed his brother.
+[pic sky:night:street:asia | sultan angry fist ; drinker shock ; drinker2 shock | fire .5 1300 .9 | September 1633]
+H(angry): So in 1633, a giant fire burns down a huge chunk of the city. And people are angry, and they're talking. And Murad shuts down every coffeehouse. He bans tobacco. And he shuts the bars. And if you got caught, it could be death.
+H: And the story goes that he'd put on a disguise, and go out at night, and do it himself. One version says that he carried a hundred pound sword.
+M(smug): Nobody's carrying around a hundred pound sword.
+H(laugh): Nobody is carrying that around! So those stories probably grew a little bit. But the ban was real, and people really did die for it. And here's the ugliest part. A lot of people say that he liked a drink himself. He drank wine. He drank a lot of it.
+M(angry): Oh, of COURSE he did.
+[list The new rules, after Murad | First cup: you get beaten | Second cup: sewn into a leather bag | And thrown in the sea]
+H: And when he died, the next people in charge went easier on it. So the first time they caught you, it was only a beating. And the second time, they sewed you up into a leather bag. And they threw you in the ocean.
+M(shock): That's the EASY version?!
+H: And here's my favorite thing in the whole story. It didn't work. People just hid it. The stories say that you'd go into a barber shop, like you were getting a haircut. And you'd keep on walking, into the back room. And there'd be coffee.
+M(happy): People would rather get thrown in the sea in a BAG.
+H(smug): Than give up their coffee. Yeah.
+
+== Part four | The Pope takes a sip
+[pic room:7a3a4a:floor:columns | pope neutral ; gent2 worried | cup .5 1330 .9 | Rome, around 1600]
+H: And meanwhile, it's getting into Europe. And there's a famous story about that. Some priests go to Pope Clement the Eighth. And they say, Holy Father, this is the devil's drink. It's what Muslims have, because they aren't allowed to have wine. You need to ban it.
+H: And the Pope says, well, I'd better try it first.
+M(happy): Good man.
+H: And he takes a sip. And he says, why, this devil's drink is so delicious, that it'd be a shame to let the infidels keep it all for themselves.
+M(laugh): He just wanted a cup!
+H(laugh): Now, there's no proof that it ever happened. It showed up much later. But it's a great story, and the coffee people have been telling it ever since.
+[pic sky:day:street:euro | pasqua happy wave ; gent neutral | cup .5 1330 1.0 ; tent .82 1290 .6 | London, 1652]
+H: But this part's real. In 1652, there's a man named Pasqua Rosee. He was a servant to a merchant who traded with Turkey. And his boss was tired of his friends always coming over, to drink up his coffee. So Pasqua set up a little shed, by a churchyard in London. It's the first coffee stand in the city.
+[quote Syrup of soot and the essence of old shoes. | one Londoner, on the taste]
+H: And everybody said that it tasted awful. Somebody called it a "syrup of soot, and the essence of old shoes."
+M: Did they drink it anyway?
+H: He was selling six hundred cups a day.
+[pic room:6a4a3a:floor:shelf | gent2 tired ; gent happy | cup .35 1330 .6 ; barrel .68 1330 .8 | Before and after]
+H: Because you've got to remember what people had for breakfast back then. The water could make you sick. So they drank beer. All day. Men, and women, and kids. It was weak beer, but still. So basically, the entire country had been a little bit tipsy, for about five hundred years.
+M(shock): And then somebody hands them a COFFEE.
+H(smug): And they sobered up. And they looked around. And within about fifty years, they'd invented the stock market.
+M(laugh): That's not real.
+H: I'm serious! I'm simplifying it a lot. But think about what you'd do with your whole day, if you'd been a little drunk since you were six. And then one morning, you weren't. And there's a room full of other people who aren't, either. And they've all got ideas.
+M: And nobody can sleep.
+H(laugh): And nobody can sleep!
+
+== Part five | The penny university
+[list What started in a London coffeehouse | The London Stock Exchange | Lloyd's, the insurance company | Some of the first magazines | Christie's-style auctions | A LOT of science]
+H: There was a coffeehouse called Jonathan's. That's where people met to sell shares. And it turned into the Stock Exchange. There was one called Lloyd's, by the docks, where the ship captains went. And people there started betting on which ships would sink. And that turned into Lloyd's of London. It's still one of the biggest insurance markets in the world.
+[pic room:6a4a3a:floor:shelf | gent determined ; gent2 smug ; officer happy | cup .35 1330 .5 ; newspaper .65 1330 .7 NEWS | One penny]
+H: And it cost a penny to get in. And with that, you'd get your coffee, and the newspapers, and a seat at a big long table. And there was just one rule. You take the next empty seat. It didn't matter who you were. You could be a lord, and you'd be next to a guy who sold fish.
+M: So for a penny you could hear a scientist and a poet have an argument.
+H: That's what they called it! The "penny university." And one time, Isaac Newton and his friends cut up a dolphin on the table. In the coffee shop.
+M(shock): On the TABLE? Where people were EATING?
+H(laugh): For science!
+[pic sky:day:street:euro | wife angry fist ; wife2 angry ; gent worried | letter .5 1330 1.0 | The Women's Petition, 1674]
+H: But not everyone's happy. Because women mostly weren't allowed to sit there. So in 1674, there's a pamphlet that comes out. And it's called "The Women's Petition Against Coffee."
+H: And it says that this "newfangled, abominable, heathenish liquor" has ruined their husbands. They're never at home. They won't stop talking. And they're, uh, not much use when they do get home.
+M(shock laugh): Not much use for WHAT?
+H(smug): You know what.
+M: Oh my GOSH.
+H(laugh): And then the men wrote one back! And it's even ruder! And honestly, a lot of historians think that it was all just a big joke. Or that it was the bar owners who paid for it.
+M: Because nobody's drinking beer anymore.
+H: Follow the money. Every time.
+
+== Part six | The king who lasted eleven days
+[pic room:6a3a4a:floor:columns | charles angry point ; gent2 worried | letter .5 1330 .8 | King Charles the Second]
+H: But there's one person who's got a much better reason to be scared of coffeehouses. And it's the King. Because back in 1649, the English people had a big argument about politics. And they cut off his father's head.
+M(worried): So he's like the Sultan.
+H: He's just like the Sultan. It's the same exact story! So King Charles the Second's got spies in the coffeehouses. And they're coming back and telling him that people are in there, talking about his taxes. And his girlfriends. And whether they even need a king.
+[big DECEMBER 29, 1675 | the day coffee became a problem]
+H: So on December 29th, 1675, right after Christmas, he puts out an order. He says that all the coffeehouses are full of lazy people, spreading lies about the government. And they all have to shut down, by January 10th.
+M: And how'd that go?
+[pic sky:day:street:euro | gent angry fist ; gent2 angry fist ; pasqua angry | cup .5 1330 1.2 | Everybody freaks out]
+H: It went about as well as you'd think. There's a thousand of them. The owners are mad, and the customers are mad. His own ministers are mad, because they went there, too! There was almost a riot.
+H: And on January 8th, two days before it even started, he took it back. He said that he was doing it out of his "royal compassion."
+[big 11 DAYS | that's how long the ban lasted]
+M(laugh): He didn't even make it to the START of the ban!
+H(laugh): He lost to a hot drink! In eleven days!
+
+== Part seven | The coffee sniffers
+[pic room:4a4a6a:floor:columns | fred angry ; officer worried | barrel .5 1330 .9 | Prussia, 1777]
+H: Now, a hundred years later, there's a king who's got a whole other problem with it. It's Frederick the Great, of Prussia. That's part of Germany now. And he isn't scared of talking. He's scared of the bill.
+H: Because coffee doesn't grow in Prussia. It comes from other countries. So every time somebody buys a cup, that's Prussian money, going to France, or to Holland. And it drives him crazy.
+[quote It is disgusting to notice the increase in the quantity of coffee used by my subjects. | Frederick the Great, 1777]
+H: So in 1777, he puts out this letter. And he says that it's disgusting. And he says, my people must drink beer. I was brought up on beer. My ancestors were. We've won battles on beer. And he doesn't think you can trust a coffee-drinking soldier to win a war.
+M(smug): So his plan's a drunk army.
+H: That's his plan! And you want to know what's really bad? He loved coffee. He drank it all the time. And he had it made with champagne instead of water. And he'd put mustard in it.
+M(shock): MUSTARD?
+H: Mustard!
+M(angry): HE'S the one who should've been arrested.
+[pic sky:day:street:euro | sniffer determined ; wife worried ; officer neutral | cup .82 1330 .6 | Kaffeeschnuffler]
+H(laugh): So people don't stop. So in 1781, he says that nobody's allowed to roast their own beans. Only the government can roast them. And it's way too expensive. So everybody's doing it in secret, at home. But there's one problem with roasting coffee in secret.
+M: You can smell it.
+H(smug): You can smell it for a block. So he hired about four hundred old soldiers. And he gave them uniforms. And it was their job to walk up and down the street, all day long, and sniff.
+M(laugh): They were COFFEE SNIFFERS!
+H: That's what they were called! The coffee sniffers! And they got to keep a quarter of the fine, if they caught you.
+[pic sky:day:street:euro | sniffer smug ; wife angry ; wife2 angry | smoke .8 1180 .7 ; house .82 1190 .6 | Everybody hated them]
+H: And everybody hated it. People burned things on purpose, to throw them off. And then Frederick died, and the next king got rid of it all, in about a year.
+M: How about Sweden? I heard there was one about Sweden.
+H: Oh, you mean the twins! So the story goes that the King of Sweden wanted to prove that coffee was poison. So he took two murderers, who were twins. And he made one drink coffee every day, and the other one drink tea. And he waited for them to die. And both of the doctors died first. And then somebody killed the King. And the coffee twin outlived everyone.
+M(happy): That's amazing!
+H(sad): It's fake.
+M(sad): Nooo.
+H: I know. Researchers have looked, and there's nothing in the records. But Sweden really did ban coffee. They banned it five different times! And now they drink more of it than almost anybody.
+
+== Part eight | What they were really afraid of
+[pic sky:day:street:euro | camille determined fist ; gent determined ; wife determined | cup .82 1330 .6 | Paris, July 12, 1789]
+H: So were they right to be scared? The sultans, and the kings?
+M: Of a coffee shop? No.
+H(smug): It's July 12th, 1789. We're in Paris. And there's a young guy sitting at the Cafe de Foy. His name's Camille Desmoulins. And he's got a stutter, and he's never been good at speeches. And he hears that the King just fired the one minister that people liked. And he gets up on top of a table. At the cafe. And he yells, "To arms!"
+M(shock): And two days later...
+H: Two days later, they took the Bastille. The French Revolution came out of a coffee shop.
+M(beat): Okay. So they were a LITTLE bit right to be scared.
+[pic room:6a4a3a:floor:shelf | gent determined ; officer determined ; gent2 smug | cup .5 1330 .8 ; newspaper .82 1330 .7 TEA? | Boston and Philadelphia]
+H: And over in America, it was the same thing. After they dumped all of that tea into Boston Harbor, it was sort of your duty to drink coffee. John Adams wrote home to his wife, that he had to give up his tea, and he'd just have to get used to it.
+[list Coffee's record | Governor of Mecca: lost | Sultan Murad: lost | Charles the Second: lost in 11 days | Frederick the Great: lost | Sweden: lost five times]
+H: So every one of them lost. And I think it's because they thought they were fighting a drink. You can ban a drink. But what they really wanted to ban was people sitting down together, wide awake, and asking, "Hey. Does this seem right to you?"
+M(happy beat): And you can't put that in a bag, and throw it in the ocean.
+H(happy): They tried.
+[two]
+H: But there's a dark side in here, too, and I'm not going to skip it. All of those cups in London and Paris had to come from somewhere. And by the 1700s, a lot of it was grown by enslaved people. Half of the coffee in the world came from one colony. It was Saint-Domingue. Haiti. So the people sitting there, talking about freedom, were drinking it.
+M(sad): Did any of them notice?
+H: Some of them did. And in 1791, the people who grew it had a revolution of their own. And they won.
+[full sky:gold:street:euro | | cup .5 1330 1.6 | ]
+H: So tomorrow morning, when you've got your coffee, just take a second. People got beaten for that. People got thrown into the sea. And you're just going to leave half of it on your desk, until it's cold.
+M(worried): I feel very seen.
+[two]
+H: So here's the question. If they banned it tomorrow, are you going through the barber shop?
+M(smug): I'm already in the barber shop.
+H(laugh): Tell us how you take it, in the comments. If it's got mustard in it, I'm calling the sniffers.
+M(wave happy): And subscribe, for more history they tried to ban. See you next time!

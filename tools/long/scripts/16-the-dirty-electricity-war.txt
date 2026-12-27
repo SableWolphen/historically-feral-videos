@@ -1,0 +1,208 @@
+TITLE: The Dirty War Over Electricity
+THUMB: EDISON'S DIRTIEST | TRICK | him shock | edison smug | room:3a3a4a:floor:shelf / / bulb .6 1330 1.0
+LOOK: photo
+ACCENT: #ffe04a
+DARK: #181828
+LITE: #a0a0c8
+MUSIC: ticking sneaky ticking haunted sneaky
+DESC: In the 1880s, two rich inventors fought over which kind of electricity would go in your house. It should have been a boring argument. Instead there were lies, spies, dead dogs, and the invention of the electric chair. And it started with a man who said he was against killing.
+TAGS: #history #edison #tesla #westinghouse #electricity
+SOURCE: Smithsonian Magazine, "Edison vs. Westinghouse: A Shocking Rivalry" https://www.smithsonianmag.com/history/edison-vs-westinghouse-a-shocking-rivalry-102146036/
+SOURCE: Wikipedia, "War of the currents" https://en.wikipedia.org/wiki/War_of_the_currents
+SOURCE: Physics World, "Tesla versus Edison" https://physicsworld.com/a/tesla-versus-edison-lessons-from-the-ac-dc-war/
+SOURCE: Rutgers, Edison Papers, "Myth Buster: Topsy the Elephant" https://edison.rutgers.edu/life-of-edison/essaying-edison/essay/myth-buster-topsy-the-elephant
+CAST: edison badger outfit=suit oc=#3a3a44
+CAST: west walrus outfit=suit oc=#5a4a3a acc=mustache
+CAST: tesla greyhound outfit=suit oc=#2a2a34 acc=mustache
+CAST: morgan boar outfit=suit oc=#1c1c24 hat=tophat hc=#1c1c24 acc=mustache
+CAST: brown weasel outfit=suit oc=#6a4a5a acc=mustache
+CAST: dentist sheep outfit=smock oc=#e8eef4 glasses=yes
+CAST: reporter fox outfit=suit oc=#8a7a5a hat=boater hc=#e8dcc0
+CAST: lady cat outfit=dress oc=#7a3a6a lashes=yes hat=bonnet hc=#e8d8c8
+CAST: kid mouse outfit=tunic oc=#7a5a4a hat=cap hc=#5a4a3a
+CAST: worker otter outfit=tunic oc=#5a6a7a hat=cap hc=#3a3a44
+CAST: lineman raccoon outfit=tunic oc=#7a6a4a hat=cap hc=#4a4a3a
+CAST: judge goat outfit=robe oc=#1c1c24 hat=wig hc=#f0ece4
+CAST: warden bulldog outfit=uniform oc=#22365c hat=police hc=#22365c
+CAST: farmer basset outfit=tunic oc=#7a6a4a hat=fieldhat hc=#c8a860
+SAY: Tesla=Tess-luh
+SAY: Nikola=Nih-koh-luh
+SAY: Westinghouse=West-ing-house
+SAY: Kemmler=Kem-ler
+SAY: Feeks=Feeks
+SAY: Niagara=Nigh-ag-ruh
+
+[pic room:4a4a5a:floor:shelf | brown smug point ; reporter worried ; lady worried | wire .5 1330 .9 | New York, July 1888]
+H: It's a hot summer night, in New York. And there's a room full of reporters and engineers, at a college. And there's a man on the stage, named Harold Brown. And he's got a cage up there. And in the cage, there's a big black dog.
+M(worried): I don't like this.
+H: And there's wires on the dog. And he's about to prove something about electricity. And I'm going to stop right there. Because you don't need to see it. But people in the audience were yelling at him to stop. And some of them got up and walked out.
+M(angry): Why would anybody DO that?
+[big TO SELL LIGHT BULBS | that's the actual reason]
+H: To sell light bulbs.
+M(shock): What?
+H: That's the real reason. There were two companies, fighting over what kind of electricity was going to go into your house. And one of them had decided to win, by scaring everybody to death. And do you want to know whose company it was?
+[pic room:4a4a5a:floor:shelf | edison smug | bulb .5 1290 1.1 | America's favorite inventor]
+H: It was Thomas Edison's.
+M(shock): EDISON? Light bulb Edison?
+H(smug): Light bulb Edison. This is the nastiest business fight in American history. It's got spies, and secret payments, and it's got the invention of the electric chair. And it all happened because one really, really smart man couldn't stand being wrong.
+[two]
+M: And there's Tesla in this one, right? Please tell me there's Tesla.
+H: There's so much Tesla.
+
+== Part one | Let there be light
+[pic sky:night:street:modern | kid happy ; lady happy ; worker shock | bulb .5 1290 .8 | New York, September 4, 1882]
+H: Okay. So picture what it's like before this. When the sun goes down, it's dark. You've got candles, and you've got gas lamps. And they smell, and they flicker, and every so often one burns your house down.
+H: And then in 1879, Edison gets a light bulb to work. He wasn't the first one who'd ever tried it. But his was the first one that lasted, and that you could really sell. And he figures out something that nobody else had. Nobody's going to buy a light bulb, if there's nothing to plug it in to.
+M: Oh. So he's got to sell the whole thing.
+H: He's got to invent the power company! So he digs up the streets in New York. And he puts in the wires. And he builds a big power station, on Pearl Street. And on September 4th, 1882, he's standing in his banker's office. And somebody throws the switch.
+[big 82 CUSTOMERS | 400 light bulbs]
+M: Whose office was it?
+H: J.P. Morgan's. He was about the richest banker in America. And his was one of the first houses with electric lights, and it kept on catching fire. The neighbors hated it. And we'll see him again.
+H: And it works. There are eighty-two customers. And they've got four hundred light bulbs.
+[pic room:5a4a3a:floor:window | edison worried ; worker tired | wire .5 1330 .8 | The one-mile problem]
+H: But there's a problem. It's how he does it. His electricity's called DC. Direct current. That means that it all goes in one direction, like water through a hose. And it's safe, and it's steady. But after about a mile, it's gone. It just gets used up, heating the wires.
+M: So everyone's got to live within a mile of a power station?
+H: Everyone! So you'd need one in every single neighborhood in America. And you'd need copper wires as thick as your arm. And for a farmer way out in the country, forget it.
+
+== Part two | The man with four cents
+[pic sky:day:street:modern | tesla happy ; reporter neutral | letter .5 1330 .8 | New York, 1884]
+H: And then this tall, skinny guy gets off of a boat, from Europe. He's twenty-eight. He's from what's Croatia now, and he's Serbian. And he says that he's got four cents, and some poems. And a letter for Thomas Edison. And his name is Nikola Tesla.
+M(happy): TESLA!
+H(laugh): Tesla! And you've got to picture it. Edison's messy. He sleeps on the floor, in his clothes. And he figures stuff out by trying it a thousand different ways. And Tesla shows up in white gloves. And he does the entire machine in his head.
+[split room:5a4a3a:floor|edison tired|bulb .5 1290 .7 // room:4a4a5a:floor|tesla smug|wire .5 1330 .7 // Edison: try everything | Tesla: think it first]
+M: They're going to hate each other.
+H: You'd think so! But Edison was impressed. After one all-nighter, he said, that's a damn good man.
+H: So Tesla goes to work for him. And he fixes everything. And he tells Edison that there's a better way to do this. It's called AC. Alternating current. The electricity goes back, and forth, and back, and forth, really fast.
+M: And why's that better?
+H: Because with AC, you can use a thing called a transformer. And it can push the power up to a really high pressure. And then it'll go for hundreds of miles, down a skinny little wire. And then on the other end, you bring it back down again, for your house.
+M: So you'd only need ONE power station.
+H: You'd only need one, for an entire city! And Edison said that it was a splendid idea. And that it was completely impractical.
+[pic room:5a4a3a:floor:window | tesla angry ; edison laugh | cash .5 1330 .7 | "You don't understand our American humor"]
+H: And there's a story Tesla told. One of the managers said that there'd be fifty thousand dollars in it for him, if he could make their machines better. And he worked on it for months. And he did it. And he went to get his money. And they told him that it'd been a joke.
+M(angry): A JOKE?
+[quote Tesla, you don't understand our American humor. | what Tesla says he was told]
+H: So he quit. And for a while, he was digging ditches. For two dollars a day. The guy who's about to light up the entire world.
+
+== Part three | The other rich guy
+[pic room:5a4a4a:floor:columns | west happy ; worker happy | train .5 1200 .6 | George Westinghouse]
+H: So now we need our third guy. George Westinghouse. He's in Pittsburgh. And he's huge. He's got a gigantic mustache. And he's already rich, because he invented the brakes that they use on trains. They saved thousands of lives.
+H: And everybody liked him. He gave people half of the day off on Saturdays, and nobody did that. And he sees this AC thing, over in Europe. And he goes, oh. That's it. That's the one.
+M: And he's got the money.
+H: So he buys the parts. And in 1886, he lights up a little town. And by 1887, after just one year, he's got more than half as many power stations as Edison's got.
+M(smug): Edison's not going to like that.
+[pic room:5a4a3a:floor:shelf | edison angry fist | letter .5 1330 .8 | "He'll kill a customer"]
+H: Edison did not like that. And he writes to somebody at his company. And he says, "Just as certain as death, Westinghouse will kill a customer within six months."
+[quote Just as certain as death, Westinghouse will kill a customer within six months. | Thomas Edison]
+[pic room:5a4a4a:floor:columns | tesla happy ; west happy | cash .5 1330 .9 | July 1888]
+H: And meanwhile, Tesla's stopped digging ditches. Because he's invented a motor. It runs on AC. And nobody else in the world can make one that works. And Westinghouse goes to see it. And he buys the whole thing. And he promises to pay Tesla two dollars and fifty cents, for every single horsepower that he ever sells.
+M: Is that a lot?
+H(smug): Remember that number.
+[two]
+H: And I want to be fair to Edison for a second. He wasn't making it all up. AC really was dangerous, back then. Everybody's wires were just hanging over the street, in these big, messy tangles. There were dozens of them on one pole. And they'd snap, and they'd fall down on people. People really died.
+M: So he had a point.
+H: He had a point. And then he ruined it.
+
+== Part four | Twenty-five cents a dog
+[pic room:c8c8b8:floor | dentist worried ; edison neutral | letter .5 1330 .9 | A letter from a dentist, 1887]
+H: So there's this dentist, in Buffalo. And he's on a committee, for the State of New York. And they're looking for a better way to execute people. Because hanging was awful, and it went wrong all the time. And he'd heard about a man who'd touched a generator, and he died right away.
+H: So he writes to Thomas Edison. And he says, could you kill a man with electricity?
+M: What did he say?
+H: At first, Edison says no. He says that he's against the death penalty. He'd like to see it gone. And then the dentist writes him again.
+M(worried): Oh no.
+H(hush): And Edison thinks about it. And he writes back. And he says that the best machine for the job would be alternating current. And they're made mostly by Mister George Westinghouse.
+M(shock beat): Oh, that's EVIL.
+H(smug): Isn't it? He's not just going to say that it's dangerous. He's going to make it the thing that they use for killing people. He wanted it so that every time you turned on a light, you'd think about it.
+[pic sky:day:grass | brown smug ; kid worried | cash .5 1330 .6 | West Orange, New Jersey]
+H(sad): So a bunch of dogs started to go missing, around his lab in New Jersey. Because he was paying the neighborhood kids twenty-five cents for each one.
+M(sad): No. No, Thomas.
+H(sad): And that's where that man Harold Brown comes in. He'd written a letter to the newspaper, about how AC was going to murder everyone. And Edison let him use his lab, and he gave him a helper. And they did it to dogs. And then they did it to some calves. And a horse. And they always used AC. And they always invited the reporters.
+[pic room:4a4a5a:floor:shelf | reporter shock ; brown smug | newspaper .5 1330 .9 DEADLY! | It worked]
+H: And Brown's telling everyone that he's just a regular citizen. And nobody's paying him. And then somebody broke into his desk. And they stole his letters, and they gave them to a newspaper. And it turned out that he'd been working with Edison's company the entire time.
+M(happy): GOT him!
+H: And one time, he challenged Westinghouse to a duel.
+M: With pistols?
+H(laugh): With electricity! He'd take DC, and Westinghouse would take AC! And they'd each get a bigger shock, every time, until somebody quit!
+M(laugh): Did he do it?
+H(smug): Westinghouse didn't write back.
+M: Honestly? Smart.
+H: He just kept on writing really calm letters to the newspapers. He'd say, look, here's how many of my stations we've got. Here's how many fires there've been. And nobody wants to read a calm letter, when there's a guy on a stage, yelling about death.
+
+== Part five | "Westinghoused"
+[pic room:5a5a5a:floor:columns | judge neutral ; west angry ; brown smug | gavel .5 1330 .7 | New York picks a winner]
+H: So New York State says, okay. We'll do it. We're going to use an electric chair. And Brown needs a Westinghouse machine for it. And Westinghouse says, absolutely not. I'm not selling you one. So Brown buys three of them, used. And he had them shipped around in secret, so that nobody'd know.
+[big "WESTINGHOUSED" | the word they wanted people to use]
+H: And they even tried to come up with a new word for it. One of Edison's lawyers said that they should say that a man had been "Westinghoused."
+M(shock): They wanted to make his NAME mean that!
+H: They really did.
+[pic room:5a5a5a:floor | warden neutral ; judge sad | | August 6, 1890]
+H(sad): And the first person was a man named William Kemmler. He'd killed somebody. And Westinghouse secretly paid for his lawyers. It cost him about a hundred thousand dollars. And it went all the way up to the Supreme Court. And he lost.
+H(sad hush): And in August of 1890, they did it. And it went horribly wrong. They thought it was over, and it wasn't. And I'm not going to describe it. There were people in that room who fainted.
+[quote They would have done better using an axe. | George Westinghouse]
+
+H: And do you want to hear the strangest thing? It didn't even work. People were horrified. But they didn't stop buying Westinghouse's lights. That same year, he sold more than ever. Because it was cheaper, and it reached their house.
+M(sad): So all of that was so that people would buy a different kind of light bulb.
+H(sad): Yeah.
+[pic sky:day:street:modern | lineman worried ; worker shock ; lady shock | powerpole .5 1330 .9 | October 11, 1889]
+H(sad): And then there was a man up on a pole. Right in the middle of Manhattan, at lunchtime. His name was John Feeks. And he was a lineman. And he touched the wrong wire. And thousands of people were standing there, and there was nothing that anybody could do.
+H: And after that, the city went out there with axes. And they chopped down all of the poles. And they made everybody bury the wires. And that's why there still aren't any in Manhattan.
+
+== Part six | The man who tore up a fortune
+[pic room:5a4a3a:floor:window | morgan smug ; edison shock | newspaper .5 1330 .8 SOLD! | 1892]
+H: So who won? Well, here's a twist for you. Edison's own company was sick of it. They all knew that AC was better. And they couldn't tell him. And the big banker, J.P. Morgan, was behind all of the money. And in 1892, he put together two companies into one giant one.
+H: And it used to be called Edison General Electric. And they took his name off of it.
+M(shock): They took EDISON off of it?
+H: He found out about it practically the day that it happened. And it's just called General Electric now. G.E. And the first thing that they did was start selling AC.
+M(beat): Wow. I almost feel bad for him.
+[pic room:5a4a4a:floor:columns | west sad ; tesla neutral | letter .5 1330 .9 | Two dollars and fifty cents]
+H: But that fight had almost killed Westinghouse, too. He was broke. And his bankers told him that he had to get rid of that deal with Tesla. Two fifty for every horsepower. Because it was going to be worth millions. Maybe a lot more than that.
+H: So he goes to see him. And he's really honest about it. He says, your decision determines the fate of my company.
+M(worried): What did Tesla do?
+H: And Tesla says, you were my friend. You believed in me, when nobody else did. And he picked up the contract. And he tore it up.
+M(shock beat): He tore it UP?
+[big $0 | what Tesla kept]
+H: That's how the story's told. And we know for sure that he let him out of the deal, for one payment. He gave up what might've been one of the biggest fortunes on the planet. So that everybody could have his electricity.
+M(sad happy): That's the best and the worst thing that I've ever heard.
+
+== Part seven | The White City
+[full sky:night:street:euro | | bulb .2 1290 .8 ; bulb .5 1290 1.0 ; bulb .8 1290 .8 | Chicago, May 1, 1893]
+H(happy): So it's 1893. And there's going to be a World's Fair, in Chicago. It's the biggest one ever. And they need somebody to light it up. And General Electric says that it'll cost about half a million dollars. And Westinghouse comes in way under that. And he gets it.
+M(smug): I bet that Edison took it well.
+H(laugh): He was so mad, that he wouldn't sell him any light bulbs! Edison's side had the patent! So Westinghouse had to invent his own kind of bulb. And he had to make a quarter of a million of them. In just a few months.
+[pic sky:night:street:euro | kid happy ; farmer shock ; lady happy | bulb .35 1290 .7 ; bulb .66 1290 .7 | 100,000 lights at once]
+H: And on May 1st, the President pushes a button. And a hundred thousand lights come on, all at the same time. And you've got to remember, most of those people had never seen a light bulb. Not even one. There were people crying. They called it the White City.
+[big 27 MILLION | people came to see it]
+H: And twenty-seven million people came. That's more than a third of the whole country, if they'd all been American. And Tesla's there, in white tie, with thick cork shoes on. And he's letting a couple hundred thousand volts of AC run over his body. And there's lightning coming out of his fingers.
+M: Doesn't that kill you?
+H: Not the way he did it. It was so fast that it mostly just ran along the outside of him. He'd worked it all out. Please don't try it.
+M(happy): So THAT'S how you answer the dogs.
+H(happy): That's how you answer the dogs! He's going, look! It's fine! I'm FINE!
+[pic sky:day:sea:hills | west happy ; tesla happy | wave .5 1360 1.0 ; powerpole .85 1330 .6 | Niagara Falls, 1895]
+H: And right after that, they needed somebody to put a power plant on Niagara Falls. And they gave it to Westinghouse. And when he was a kid, Tesla had seen a picture of the falls. And he'd told his uncle that one day he'd go to America, and he'd put a big wheel under there.
+M(happy): And he DID it!
+H(happy): He did it. And in 1896, they threw the switch. And there were street cars running in Buffalo, more than twenty miles away. Off of a waterfall.
+
+== Part eight | Who really won?
+[list How it ended | Westinghouse: lost his company in 1907 | Tesla: died broke in a hotel, 1943 | Edison: a national hero | Your wall: AC]
+H: So AC won. It's what's in your wall right now. But the people are a different story. Westinghouse lost control of his company, in a big crash. And Tesla lived in hotels, and he didn't pay the bill. And he fell in love with a pigeon.
+M: A PIGEON?
+H(sad): She was white. She used to come to his window. He said that he loved her, the way that a man loves a woman. He died all alone in his room, in 1943.
+M(sad): I need everyone to stop dying alone in this channel.
+[pic sky:day:grass | reporter neutral ; reporter shock | bigmap .5 1330 .5 ; newspaper .82 1330 .7 MYTH | About the elephant]
+H: And I've got to clear something up. Because somebody's going to put it in the comments. There's this story that Edison killed an elephant, to win this war. Her name was Topsy.
+M(sad): I HAVE heard that.
+H: There was an elephant. And it was horrible, and it really did happen. But it was in 1903. The war had been over for ten years. And the circus did it. And it was a film company with Edison's name on it that showed up with a camera. He wasn't there. There isn't any proof that he even knew about it.
+M: So he did the dogs. But he didn't do the elephant.
+H(smug): Be mad at him for the right things.
+[pic sky:night:grass | farmer happy ; kid happy | house .5 1190 .8 ; powerpole .82 1330 .7 | The last mile]
+H: And it still took a really long time to get to everybody. In 1930, about nine out of ten farms in America still didn't have any power at all. And then the government put up the lines. And there are people who remember the night that it came. They'd sit there in the kitchen, just flipping the switch. On, and off. On, and off.
+M(happy): I'd do that, too.
+[pic room:4a4a5a:floor:window | edison sad | bulb .5 1290 .8 | An old man looks back]
+H: And when he was old, Edison said that the biggest mistake he'd ever made was not listening to Tesla about AC.
+[two]
+M: You know what bugs me? He didn't need to do any of it. He was already Thomas Edison.
+H: That's it, isn't it? He'd already won. He'd given people light. And he couldn't stand it that somebody had a better way to carry it down the street.
+H: And here's a funny little ending. It took New York City until 2007 to turn off the very last one of Edison's DC lines. And now your phone's DC. Your laptop's DC. Solar panels are DC. So he's kind of making a comeback.
+M(laugh): He'd be SO annoying about that.
+H(laugh): He'd be unbearable. So whose side are you on? Team Edison, Team Tesla, or Team Westinghouse? Tell us in the comments.
+M(happy): Team Pigeon.
+H(wave happy): Team Pigeon. Subscribe, and we'll see you in the next one!

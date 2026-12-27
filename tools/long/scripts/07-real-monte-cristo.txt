@@ -46,7 +46,7 @@ SAY: D'Artagnan=Dar-tan-yan
 H: There's a man in a dungeon, in the south of Italy. He's been in there for months. Nobody's told him what he did wrong. Nobody's told his family where he is. And every time that he eats, he gets sicker. And he's starting to think it's the food.
 M(worried): Somebody's poisoning him?
 H: And he's six feet tall, he's one of the strongest men in Europe. He used to have fifty thousand soldiers. The Austrians were so scared of him that they called him the Black Devil. And now he's trying to remember every single meal, so that someday he can write it all down.
-[pic room:5a4634:floor:shelf | writer happy ; old sad | paper .5 760 1.6 | Forty years later]
+[pic room:5a4634:floor:shelf | writer happy ; old sad | letter .5 1330 1.0 | Forty years later]
 H: And about forty years later, his son's going to write a book, about a man who's locked up in a dungeon for something he didn't do. And it's going to be one of the most famous books in the world.
 M(shock): The Count of Monte Cristo!
 [big TRUE STORY | mostly]
@@ -205,7 +205,7 @@ M(sad beat): I'm not okay.
 H(sad): Me neither. He told that story his entire life.
 
 == Part eight | The son's revenge
-[pic room:5a4634:floor:shelf | writer determined ; writer happy | paper .5 760 1.6 | Alexandre Dumas, writer]
+[pic room:5a4634:floor:shelf | writer determined ; writer happy | letter .5 1330 1.0 | Alexandre Dumas, writer]
 H: So they were really poor. The widow never got a cent. And the boy grew up, and he moved to Paris, and he started writing plays. And then he wrote a story, in the newspapers, a piece at a time. And there's a young sailor in it, named Edmond Dantes. And he's got a girl, and he's about to be a captain. And some jealous men have him locked up, in a dungeon by the sea. And he doesn't know why.
 M: Because he brought a letter from Napoleon.
 H(smug): Because of Napoleon. And in the book, he gets out.

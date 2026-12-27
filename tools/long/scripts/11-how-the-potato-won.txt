@@ -1,0 +1,222 @@
+TITLE: How the Potato Conquered Europe
+THUMB: EUROPE WAS SCARED OF | POTATOES | her smug | parm determined | sky:day:field / / potatoes .6 1350 .9
+LOOK: engraving
+ACCENT: #ffd27a
+DARK: #241c10
+LITE: #c0a878
+MUSIC: sneaky ticking sneaky haunted sneaky
+DESC: People said it caused leprosy. People said it was the devil's apple. France made it illegal to grow. Then one stubborn pharmacist, who had been fed nothing else in prison, decided to change everyone's mind. What happened next changed the whole world, for better and for worse.
+TAGS: #history #potato #foodhistory #france #ireland
+SOURCE: National Geographic, "How the potato went from banned to beloved" https://www.nationalgeographic.com/history/article/potato-history-france-western-europe
+SOURCE: Damn Interesting, "Cry Havoc and Let Slip the Spuds of War" https://www.damninteresting.com/cry-havoc-and-let-slip-the-spuds-of-war/
+SOURCE: Wikipedia, "Kindred Spirits (sculpture)" https://en.wikipedia.org/wiki/Kindred_Spirits_(sculpture)
+SOURCE: Rebecca Earle, "Feeding the People: The Politics of the Potato" (Cambridge) https://www.cambridge.org/core/product/2469660530148990247DA2DA543F8989/core-reader
+CAST: parm raccoon outfit=coat oc=#4a3a5a hat=wig hc=#f0ece4 glasses=yes
+CAST: parmu raccoon outfit=military oc=#3a5a8a hat=tricorn hc=#1c1c2c glasses=yes
+CAST: king walrus outfit=coat oc=#c8a040 hat=wig hc=#f6f2ec
+CAST: queen cat outfit=dress oc=#d88aa8 lashes=yes hat=wig hc=#f6f2ec
+CAST: fred terrier outfit=military oc=#2a4a8a hat=tricorn hc=#1c2a4a
+CAST: inca fox outfit=tunic oc=#c8503a hat=bandana hc=#e8b83a
+CAST: inca2 deer outfit=tunic oc=#3a7a8a lashes=yes hat=bandana hc=#c8503a
+CAST: spain boar outfit=armor oc=#a8a8b4 hat=helmet hc=#a8a8b4 acc=beard
+CAST: farmer basset outfit=tunic oc=#7a6a4a hat=fieldhat hc=#a88850
+CAST: farmer2 goat outfit=tunic oc=#5a6a4a hat=cap hc=#4a4a3a
+CAST: wife rabbit outfit=dress oc=#8a5a4a lashes=yes hat=bonnet hc=#f0e8dc
+CAST: guard bulldog outfit=military oc=#2a3f7a hat=tricorn hc=#1c1c2c
+CAST: ben otter outfit=coat oc=#6a4a34 glasses=yes
+CAST: irish retriever outfit=tunic oc=#4a6a4a hat=cap hc=#5a4a3a
+CAST: irishw mouse outfit=dress oc=#6a4a5a lashes=yes hat=bonnet hc=#c8b8a0
+CAST: lord greyhound outfit=suit oc=#2a2a3a hat=tophat hc=#1c1c24
+CAST: choctaw wolf outfit=tunic oc=#a8604a hat=bandana hc=#3a5a8a
+CAST: cook dog outfit=apron oc=#ffffff hat=chef hc=#ffffff
+SAY: Parmentier=Par-mon-tyay
+SAY: Antoine=An-twahn
+SAY: Augustin=Oh-goo-stan
+SAY: Louis=Loo-ee
+SAY: Inca=Ink-uh
+SAY: Incas=Ink-uhz
+SAY: chuno=choo-nyo
+SAY: Choctaw=Chock-taw
+SAY: Lavoisier=Lah-vwah-zyay
+SAY: Sablons=Sah-blon
+
+[pic sky:night:field | farmer smug ; farmer2 worried | sack .5 1330 .8 ; lantern .82 1330 .6 | Outside Paris, 1780s]
+H: It's nighttime, just outside of Paris. And there are people crawling through a field, on their hands and knees, in the dark. They're digging stuff up. They're stuffing it into bags. And they think they're getting away with the crime of the century.
+M: What are they stealing?
+H: Potatoes.
+M: Okay...
+H(smug): And over behind the fence, there's a man in a wig, watching them do it. And he is so, so happy. Because it's his field. And he left it unlocked on purpose.
+M(shock): He WANTED them to steal his potatoes?
+[big THE PLAN | or so the story goes]
+H: He'd been trying to get people to eat them for years. And nobody would touch them. They thought that potatoes would give you leprosy.
+M: Leprosy. Like, your fingers fall off.
+[pic sky:day:field | farmer shock ; wife shock | potatoes .5 1330 .7 | "Get that thing away from me"]
+H: Like your fingers fall off. There were people who called it the devil's apple. In part of France, it was against the law to grow one.
+H: And now, it's french fries. It's on every table, all over the world. And that didn't just happen. It took about two hundred years, and a prison, and a king, and some flowers, and the best publicity stunt in the history of vegetables.
+[two]
+M: I would like you to know that I'm eating chips right now.
+H(laugh): Good. You're going to feel really grateful. And then, near the end, it's going to get really sad. So finish them first.
+
+== Part one | Eight thousand years of practice
+[map -72,-14,40 | Lake Titicaca*,-69.3,-15.8 ; Cusco,-72,-13.5 ; Lima,-77,-12 | | The Andes Mountains]
+H: So let's start where it starts. It's way up in the mountains, in Peru and Bolivia, about eight thousand years ago. It's twelve thousand feet up. It's freezing at night, and it's burning hot in the day. Corn won't grow there. Wheat won't grow there.
+H: And there's this scrubby little plant, with purple flowers. And wild potatoes are poisonous.
+M(worried): Wait, they ARE?
+H: The wild ones are! They're full of a bitter toxin. And people there noticed that the llamas would lick a certain kind of clay before they ate them. And the clay soaks up the poison. So people tried dipping their potatoes in clay. And you can still buy it there, at the market, to dip them in. It's like gravy. But it's dirt.
+[pic sky:day:mountains | inca happy ; inca2 happy | potatoes .5 1330 .9 | Thousands of kinds]
+H: And then they spent thousands of years growing better ones. There's purple ones, and red ones, and ones that look like a pinecone. There were thousands of kinds. And they'd plant a whole bunch of them in one field, all mixed up. So if a bug or a disease got one kind, then the others would be fine.
+H: And I need you to remember that. Because Europe's going to forget it. And it's going to cost a million lives.
+M(worried): Okay. Remembering.
+[pic sky:night:mountains | inca tired ; inca2 happy | potatoes .5 1330 .7 ; moon .82 700 .6 | Freeze-dried, 1,000 years early]
+H: And they'd leave them outside at night, and let them freeze. And then in the day, they'd stomp on them, with their bare feet, to squeeze out all the water. And they'd do that for days. And you'd get this little dry white rock, called chuno. And it'd last for ten years.
+M: They invented freeze-dried potatoes?
+H: They did! With their FEET! And the Incas had warehouses full of it, all over the empire. That's how they fed their army.
+
+== Part two | The ugly thing in the boat
+[pic sky:day:sea:hills | spain smug ; inca worried | chest .35 1330 .8 ; potatoes .66 1330 .6 | The 1500s]
+H: And then the Spanish show up. And they want the gold, and they want the silver. And they're mining it with forced labor, in the mountains. And they're feeding those workers on chuno. And some of the potatoes end up on the ships, going home, as snacks for the sailors.
+M: What was it like, working in those mines?
+H(sad): It was a nightmare. People went in and they didn't come out. And all of that silver went to Spain, and it paid for wars, and palaces. And the potatoes were just what you fed to the people that you were working to death. Nobody even wrote down when the first one got on a boat.
+M: So they carried home the most valuable thing in the entire place...
+H(smug): And they thought that it was packing material. Over the next couple hundred years, the potato was worth more to Europe than all the gold was.
+[pic room:6a5a4a:floor:shelf | spain neutral ; wife worried | potatoes .5 1330 .6 ; flower .82 1330 .8 | "What IS it?"]
+H: So it gets to Europe, by about 1570. And people look at it, and they don't know what to do with it. It's lumpy. It's got eyes. It comes from under the ground. And you don't plant a seed. You plant a piece of itself.
+M: When you say it like that, it IS kind of creepy.
+H: It's so creepy! And it's not in the Bible. And they looked at the leaves, and they looked like deadly nightshade. And that's a famous poison. And they were right! It's the same family. The leaves really will make you sick.
+[list What people said about potatoes | They cause leprosy | They're for pigs | They're the devil's apples | They give you gas | They make you... romantic]
+H: And back then, there was this idea that a plant looked like the thing that it did to you. So a walnut's good for your brain. And a lumpy, spotty potato gives you...
+M: Lumpy spots. Oh no. That's leprosy.
+H: That's leprosy. And they also said that it gave you gas, and that it, uh, put people in the mood.
+M(laugh): Gas AND romance?
+H(laugh): At the same time!
+[two]
+H: But I've got to stop here for a second. Because that's how everyone always tells it. That the peasants were too scared and silly to eat a potato, until some smart man in a wig came along. And historians have been checking on that. And it's not really true.
+M: How come?
+H: Because regular people were growing them the whole time. In their gardens. Out in the back. In Ireland, and in the Netherlands, and in the mountains in Italy. For a really good reason, too. If you grow wheat, everyone can see it. The army can see it. The tax man can see it. And they'll take it. And a potato's under the dirt.
+M(smug): You can't tax what you can't find.
+H: You just leave it down there, until the soldiers go away. And then you go out with a shovel, and you've got dinner. There were entire villages that got through wars like that.
+H(smug): They just weren't telling the guys who write the books.
+
+== Part three | The pharmacist in prison
+[pic room:4a4a4a:floor | parmu tired ; guard neutral | bars .5 1290 1.0 | Prussia, the 1750s and 60s]
+H: So now it's the Seven Years' War. And there's a young French army pharmacist. And his name's Antoine-Augustin Parmentier. And he's not a very lucky soldier. He gets captured by the Prussians five times.
+M(laugh): FIVE?
+H: Five times! And one of those times, he's stuck in a prison for a while. And every day, they give him the same thing. It's potatoes. It's boiled potatoes. In France, that's what you'd feed to a pig.
+M: So it's an insult.
+H: It's supposed to be! And he's sitting there, and he's a scientist. And he's looking at himself. And he goes, I feel... fine?
+[pic room:4a4a4a:floor | parmu shock ; parmu happy | potatoes .5 1330 .8 | "I feel GREAT"]
+H: He doesn't have leprosy. He's not sick. He's actually kind of healthy. And he starts to wonder what everybody back home's so afraid of.
+[big 1748 | the year Paris banned the potato]
+H: Because in 1748, the high court in Paris had said that you couldn't grow them for people to eat. Because of the leprosy.
+[pic sky:day:field | fred determined point ; farmer worried | potatoes .5 1330 .8 | Meanwhile, in Prussia]
+H: And why were there so many potatoes in Prussia? Because of Frederick the Great. If you saw our coffee video, he's the one with the sniffers.
+M(happy): The mustard guy!
+H(laugh): The mustard guy! He'd figured out that potatoes could keep people alive when the wheat died. So he sent out free ones. And he sent out instructions. And there's a story that one town wrote back to him, and said that the things have no smell, and no taste, and not even the dogs will eat them.
+M: So what did he do?
+H: He ordered them to do it anyway. That was sort of his whole style. People still leave potatoes on his grave.
+M(happy): No, they don't.
+H(happy): They do! You can go and look! They leave him real potatoes!
+
+== Part four | The hungry years
+[pic sky:day:street:euro | farmer sad ; wife angry ; farmer2 angry | sack .5 1330 .7 flour | France, 1770]
+H: So Parmentier gets home. And a few years later, there's a terrible harvest. And you've got to understand that in France, it's all about bread. A regular worker might eat two or three pounds of it in a day. They spent half of their money on it. And if the wheat fails, there's no plan B. People just starve.
+H: So one of the big science academies holds a contest. What can people eat, if there's no wheat? And he writes an essay. And he wins. And it's about, guess what.
+M(smug): Potatoes.
+[pic room:6a5a6a:floor:columns | parm determined ; lord neutral | letter .5 1330 .8 ; potatoes .82 1330 .5 | Paris, 1772]
+H: And so in 1772, the doctors at the big medical school in Paris finally look into it. And they say, okay. It's safe. You can eat it. And it's not illegal anymore.
+M(happy): So he won!
+H: So nobody cared.
+M(sad): Oh.
+H: You can't just tell people that something's safe. Think about it. If I told you that scientists say that crickets are a great snack, are you going to go and have a bowl of them?
+M: ...I see your point.
+[two]
+H: And there were still people telling them that it was pig food. And bakers were trying to make bread out of it, and it came out like glue. So everyone who'd been brave enough to try it was going, "See? I told you."
+M: They tried to make it be bread.
+H: They tried to make it be bread. When it's perfectly happy just being a potato.
+H: So he loses his job at the hospital. Because the nuns who ran it owned the garden, and they did not want his weird vegetables in there. And he figures out something really important. He doesn't have a science problem. He's got a marketing problem.
+M(happy): Oh, I love this guy.
+
+== Part five | The greatest publicity stunt in vegetable history
+[pic room:7a5a7a:floor:curtain | parm happy ; ben happy ; lord shock | potatoes .5 1330 .6 ; bottle .82 1330 .7 | The all-potato dinner]
+H: Step one is that he gets the cool people. He throws these fancy dinner parties, for the most famous people in Paris. And there are about twenty dishes. And they're all made out of potatoes.
+M: All of them?
+H: The soup. The bread. The dessert. Even the liquor. And Benjamin Franklin came to one! And so did Lavoisier, the famous chemist. So now everyone who wasn't invited wants to know what a potato tastes like.
+[pic room:8a6a4a:floor:columns | parm happy ; king happy ; queen happy | flower .5 1330 1.1 | August 1786]
+H: Step two. He needs the King. So on the King's birthday, he shows up at the palace, with a bouquet. And it's potato flowers. They're really pretty. They're purple and white. And King Louis the Sixteenth puts one in his buttonhole. And Marie Antoinette puts them in her hair.
+M(shock): She wore POTATO flowers?
+H: And by the next week, every rich person in France needed potato flowers. They were buying fake ones. They didn't even know what it was!
+[quote France will thank you someday for having found bread for the poor. | what the King is said to have told him]
+H: And the King said that France would thank him someday, for finding the bread of the poor.
+[pic sky:day:field | guard determined ; guard angry | potatoes .5 1340 .6 ; fort .5 1190 .3 | The field at Sablons]
+H: But step three's the best one. The King lends him a piece of land, right outside of the city. It's terrible land. It's all sand. Nobody could grow anything on it. And he plants about fifty acres of potatoes. And he puts soldiers all around it.
+M: To guard some potatoes.
+H: With guns! All day long! So everyone's walking by. And they're thinking, wow. What's in there? It must be worth a fortune.
+[pic sky:night:field | farmer smug ; wife smug | sack .5 1330 .7 ; moon .82 700 .6 | And at night...]
+H(smug): And then at night, he sends the soldiers home.
+M(laugh): He did NOT!
+H(laugh): And he told them that if anybody tried to bribe them, they should take the money! And people came in the dark, and they stole them. And they planted them in their own gardens. And they felt so smart about it.
+M: He made potatoes COOL by making them ILLEGAL!
+[two]
+H: So here's my honest historian moment.
+M(sad): No. Don't you take this from me.
+H: The field was real. The guards were probably real. But the "secret plan" part was written down after he died, by a friend of his. And people tell the exact same story about Frederick the Great. And about a guy in Greece.
+M: So maybe it was one of them. Or none of them.
+H: Or maybe it's just so good, that everybody wanted it to be about them. But I'll tell you what we do know. He did the dinners. He did the flowers. And he wrote about potatoes for forty years. So he earned it.
+
+== Part six | Boom
+[pic sky:day:street:euro | wife determined fist ; farmer angry fist ; farmer2 determined | potatoes .5 1330 .7 | 1789]
+H: And then the French Revolution came. And it was because of bread, mostly. And they cut off the heads of the King and the Queen. But the potato made it through. They dug up the royal flower beds, at the palace in the middle of Paris. And they planted potatoes in there.
+M: So it changed sides.
+H(smug): It changed sides! It used to be the King's flower. And now it's the people's vegetable.
+[list Why potatoes win | One acre can feed a whole family | Twice the food of wheat, or more | Almost every vitamin you need | Armies can't burn it | It grows in bad dirt]
+H: And here's why it matters. A field of potatoes gives you two or three times more food than the same field full of wheat. And it's got vitamin C, and potassium. You can live on potatoes and some milk, for years. You really can. And it grows in dirt that wheat won't even look at.
+[big +25% | of the world's new growth in people]
+H: So all of a sudden, there's enough food. And people have more babies, and the babies live. A couple of economists looked at it, and they figured that the potato might be the reason for about a quarter of all of the population growth in the Old World, from 1700 to 1900.
+M(shock): A QUARTER? From a potato?
+H: Now, that's an estimate. It's hard to measure a thing like that. But almost everybody agrees that it was huge.
+H: And all of those extra people moved to the cities, and they got jobs in the factories. So you could say that the potato ran the Industrial Revolution. One historian calls it the petrol of the poor.
+M: That's the best thing that anybody's ever said about a potato.
+
+== Part seven | The year the fields turned black
+[pic sky:day:field:hills | irish happy ; irishw happy | hut .3 1230 .5 ; potatoes .65 1330 .7 | Ireland, 1840s]
+H(sad): So. This is the part that I warned you about. Nobody in the world loved the potato more than Ireland. And it wasn't really a choice. The good land mostly belonged to English landlords. And the families who worked on it got a tiny little patch for themselves. And only one thing could feed a family off of a patch that small.
+H: By the 1840s, about three million people there ate basically nothing else. A grown man might eat ten pounds or more in a day. And most of them were the same kind. It was called the Lumper.
+M(worried): Just one kind.
+H: Just one kind. And do you remember what they used to do, in the Andes?
+M(sad): They'd mix them. So that if one of them got sick, it wouldn't get them all.
+[pic sky:storm:field:hills | irish shock ; irishw shock | potatoes .5 1330 .7 ; smoke .82 1200 .6 | September 1845]
+H(sad hush): In the fall of 1845, a disease came over on a ship. It was like a mold. And people went to bed, and the fields were green. And they got up in the morning, and there was this smell. And the leaves were black. And when they dug them up, the potatoes turned to slime, right in their hands.
+M(sad beat): Overnight?
+H: Overnight. And then it came back the next year. And the year after that.
+[pic sky:storm:sea:hills | lord neutral ; irish sad ; irishw sad | ship .5 1200 .7 #d8ccb8 ; sack .82 1330 .6 oats | The food left anyway]
+H(angry): And here's what people still can't forgive. There was other food in Ireland. There was wheat, and oats, and beef, and butter. And it was being loaded onto ships, and it was being sold to England. With soldiers guarding it. Because it belonged to the landlords.
+M(angry): While people were starving?
+H: While they were starving to death on the side of the road. And there were men in the government in London who thought that they shouldn't help too much. They said that it'd make people lazy.
+[big 1 MILLION | people died]
+H(sad): About a million people died. And more than a million got on ships, and left. A quarter of the country was just gone. And it's never come back. There are fewer people living on that island today than there were before the potatoes died.
+M(sad): Still?
+H(sad): Still. To this day.
+H: And it wasn't really the potato's fault. The same disease hit Belgium, and Holland, and Germany, and Scotland. And people were hungry there, too. But nowhere else had three million people with one single thing to eat, and no land of their own, and nobody in charge who was in a hurry.
+[pic sky:day:grass | choctaw neutral ; choctaw sad | coins .5 1330 .6 | Oklahoma, 1847]
+H: But there's one thing I want you to have. In 1847, on the other side of the ocean, there were some Choctaw people in Oklahoma. And only sixteen years before that, they'd been forced off of their own land, and made to walk there. And thousands of them had died. They had nothing. And they heard about people starving in Ireland. And they passed a hat.
+M(sad beat): They didn't.
+H: They sent a hundred and seventy dollars. It'd be thousands now. And Ireland never forgot it. There's a big silver sculpture of feathers, in a little town in County Cork, to say thank you. And in 2020, when Native families were hit hard by the pandemic, people in Ireland sent them millions of dollars.
+M(sad): I wasn't ready for that one.
+
+== Part eight | One potato, two potato
+[pic room:8a6a4a:floor:window | cook happy ; wife happy | potatoes .5 1330 .8 | Hachis Parmentier]
+H(happy): So where's Parmentier? He lived to be seventy-six. And he ended up in charge of the army's medicine, under Napoleon. And if you go to France today, and there's a dish on the menu with his name on it, then you know that it's got potatoes in it.
+M: That's the best way to be remembered.
+H: And he's buried in Paris. And there's a little garden around his grave. And do you know what people leave on it?
+M(happy): They leave him potatoes.
+H(happy): They leave him potatoes!
+[pic sky:day:mountains | inca happy ; inca2 happy | potatoes .5 1330 .9 ; hut .82 1230 .5 | Back in Peru]
+H: And up in Peru, they've got a place called the Potato Park. And the farmers there still grow hundreds and hundreds of different kinds, all mixed up together, like they always did. And there's a seed bank, that's keeping thousands more of them safe, in case something like that blight ever comes back.
+[two]
+M: So they had it right eight thousand years ago.
+H: They had it right the entire time. We took their food, and we left behind the instructions.
+M: Man. That could go on a T-shirt.
+H(smug): So. Do you still want those chips?
+M: I want them MORE. But, like, respectfully.
+H(laugh): That's all that I ask. So here's the big question. What's the best way to eat a potato? Fries, mashed, baked, or chips? And there IS a wrong answer. Tell us in the comments.
+M(wave happy): It's mashed. I'll fight anyone. Subscribe, and we'll see you next time!

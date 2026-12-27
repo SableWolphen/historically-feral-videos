@@ -1,0 +1,204 @@
+TITLE: The Day Constantinople Fell
+THUMB: THE WALLS HAD HELD FOR | 1,000 YEARS | her shock | mehmed determined | sky:dusk:grass / / cannon .6 1340 1.1
+LOOK: engraving
+ACCENT: #ff7a5a
+DARK: #24121c
+LITE: #b88a98
+MUSIC: ticking haunted ticking sneaky haunted
+DESC: For a thousand years, nobody could get through the walls of Constantinople. Then a 21-year-old sultan showed up with the biggest cannon anyone had ever seen, and an idea so crazy that it involved dragging a fleet of ships over a mountain.
+TAGS: #history #constantinople #ottomanempire #byzantine #1453
+SOURCE: World History Encyclopedia, "1453: The Fall of Constantinople" https://www.worldhistory.org/article/1180/1453-the-fall-of-constantinople/
+SOURCE: Wikipedia, "Fall of Constantinople" https://en.wikipedia.org/wiki/Fall_of_Constantinople
+SOURCE: EBSCO Research Starters, "Siege of Constantinople (1453)" https://www.ebsco.com/research-starters/history/siege-constantinople-1453
+CAST: mehmed lion outfit=robe oc=#8a2f3a hat=turban hc=#f0e8dc
+CAST: halil goat outfit=robe oc=#4a6a5a hat=turban hc=#e8dcc8 acc=beard
+CAST: zag boar outfit=robe oc=#6a4a2a hat=turban hc=#d8c8a8 acc=mustache
+CAST: const greyhound outfit=armor oc=#a88a4a hat=crown hc=#e8b83a acc=beard
+CAST: gius bulldog outfit=armor oc=#8a8a98 hat=helmet hc=#8a8a98 acc=mustache
+CAST: orban bear outfit=apron oc=#6a4a34 acc=beard
+CAST: janis hyena outfit=robe oc=#3a5a8a hat=turban hc=#ffffff
+CAST: janis2 jackal outfit=robe oc=#3a5a8a hat=turban hc=#ffffff
+CAST: guard terrier outfit=armor oc=#8a8a98 hat=helmet hc=#8a8a98
+CAST: guard2 badger outfit=armor oc=#8a8a98 hat=helmet hc=#8a8a98
+CAST: monk sheep outfit=robe oc=#3a3038 hat=hood hc=#3a3038 acc=beard
+CAST: lady deer outfit=dress oc=#6a4a7a lashes=yes hat=bandana hc=#8a6a9a
+CAST: kid mouse outfit=tunic oc=#8a7a5a
+CAST: sailor otter outfit=tunic oc=#5a7a8a hat=bandana hc=#c8503a
+CAST: grant fox outfit=coat oc=#4a5a3a hat=cap hc=#5a4a3a acc=beard
+CAST: venice cat outfit=coat oc=#7a2f4a hat=cap hc=#5a1f34
+SAY: Constantinople=Con-stan-tih-noh-pull
+SAY: Mehmed=Meh-med
+SAY: Orban=Or-bahn
+SAY: Giustiniani=Joo-stin-yah-nee
+SAY: Byzantine=Biz-un-teen
+SAY: Byzantines=Biz-un-teenz
+SAY: Theodosian=Thee-uh-doh-shun
+SAY: Janissaries=Jan-ih-sair-eez
+SAY: Kerkoporta=Kair-koh-por-tuh
+SAY: Hagia=Eye-yah
+SAY: Halil=Hah-leel
+SAY: Zaganos=Zah-gah-nohs
+SAY: Bosporus=Bos-por-us
+SAY: Istanbul=Iss-tahn-bool
+
+[full sky:night:grass +dark | | walls .5 1300 1.0 ; fire .2 1330 .8 ; fire .8 1330 .8 | May 28, 1453]
+H: It's a Monday night, in the spring of 1453. And there's a city with a wall around it. And that wall's never been broken. Not in a thousand years. And on the inside of it, everyone's in church. All of them. The Emperor's there. And they're crying, and they're hugging each other, and they're saying sorry.
+H(hush): And on the other side of the wall, it's gone totally silent. And there are about eighty thousand men out there. And for the last seven weeks, it's been drums, and guns, and shouting. And tonight, there's nothing.
+M(worried): I don't like it when it goes quiet.
+H: They're resting. Because tomorrow's the day.
+[pic sky:night:grass | mehmed determined ; const sad | walls .5 1300 .4 | 21 years old, and 48 years old]
+H: And there's two men who can't sleep. One's the Sultan. He's twenty-one. He's wanted this one thing since he was a little boy. And the other one's the Emperor. He's forty-eight. And he's the very last Roman Emperor that there's ever going to be.
+M(shock): ROMAN? In 1453?
+[big THE LAST ROMANS | that's what they called themselves]
+H(smug): Roman! With Julius Caesar, and the togas, and everything! It's the end of the Roman Empire. And it happened about forty years before Columbus.
+[two]
+M: Okay, my brain just broke.
+H: Good! So this is one city, and fifty-three days. And there's a giant gun, and there's secret tunnels. And there's a fleet of ships that goes over a hill.
+M: OVER a hill?
+H(smug): Over a hill.
+
+== Part one | The city nobody could take
+[map 28,41,16 | Constantinople*,28.97,41.01 ; Adrianople,26.56,41.68 ; Black Sea,33,43 ; Athens,23.7,38 | | Where Europe meets Asia]
+H: So let's back up. The Roman Empire got so big that they split it in half. And you've probably heard that Rome fell, in the year 476. And that was only the west half. The east half just kept on going. For a thousand more years.
+H: And its capital was Constantinople. It's Istanbul today. And it's right on the spot where Europe touches Asia. All of the ships have to go past it. All of the roads go through it. It was the richest city in the world. They had streetlights. They had hospitals.
+[pic sky:day:grass | guard smug ; guard2 smug | walls .5 1300 .5 | The Theodosian Walls]
+H: And they had The Wall. And when I say a wall, I want you to picture three of them. First there's a ditch. And it's sixty feet wide. And then there's a wall. And if you get over that, there's another wall. And if you get over that one, there's the big one. It's forty feet high, and it's fifteen feet thick, and it's got ninety-six towers.
+[list Who tried to get in | The Huns: no | The Persians: no | The Arabs, twice: no | The Bulgarians: no | The Vikings from Russia: no]
+H: And everyone tried it. The Persians. The Arabs, two different times. The Vikings came down from Russia. And they'd all look up at it, and they'd go home. It had been about a thousand years, and nobody had ever gotten through the big walls by force.
+M: So nobody EVER got in?
+H: One time. In 1204. It was the Crusaders. They were on their own side! They were supposed to be going to Jerusalem. And they got in from the sea side. And they robbed the place for three days. And the city never really got better.
+M(angry): They got robbed by their own FRIENDS?
+H: They sure did. They took the gold off of the church doors. There are four big bronze horses, in Venice, that everybody takes pictures of. Those came from here. And it's a big part of why nobody was really in a hurry to help each other out, two hundred years later.
+[pic sky:day:street:euro | lady sad ; monk sad ; kid neutral | ruins .5 1290 .8 | Constantinople, 1450]
+H(sad): So by 1450, it's a ghost of itself. It used to have half a million people. And now it's down to about fifty thousand. There are farms inside of the walls. There are sheep walking around in the ruins of the palace. And the entire Roman Empire is basically this one city, and a bit of Greece.
+
+== Part two | The boy sultan
+[pic room:6a3a3a:floor:columns | mehmed angry ; halil smug | | Mehmed the Second]
+H: And all around it, there's the Ottomans. They're Turkish, and they're Muslim, and they've been growing and growing. They've got land on both sides. So this city's just sitting there, like a little crumb, in the middle of their empire.
+H: And in 1451, there's a brand new sultan. Mehmed the Second. He's nineteen. And everybody thinks that he's a joke.
+M: Why?
+H: Because he'd had the job before! His dad retired, when he was twelve! And he made him Sultan! And it went so badly that they had to go and get his dad back.
+M(laugh): He got FIRED?
+H(laugh): At fourteen! Can you even imagine? And the kings in Europe heard that he's back, and they said, oh, good. It's the kid.
+[pic room:6a3a3a:floor:shelf | mehmed determined ; zag neutral | bigmap .5 1330 .6 ; lantern .82 1330 .6 | He doesn't sleep]
+H: But he's not a joke. He speaks about five languages. He's reading about Alexander the Great. And he's up all night, drawing maps of those walls. And there's a story that one night, he sends for his head advisor. An old man named Halil. And it's the middle of the night, and Halil's sure that he's about to be killed. So he brings a big dish of gold coins.
+H: And Mehmed pushes it away. And he says, I only want one thing from you. Give me Constantinople.
+M(happy): Okay. That gave me goosebumps.
+[full sky:day:sea:hills | | fort .5 1290 1.0 | The Throat Cutter, 1452]
+H: So he starts with the water. There's a skinny little channel there, called the Bosporus. And he builds a huge castle on it, on the city's side. And it only takes four and a half months. And it's called the Throat Cutter. And anybody who sails by without stopping gets a cannonball.
+H: And a ship from Venice tried it. And they sank it, with one shot. And the message was pretty clear. Nobody's bringing you any bread.
+
+== Part three | The man who sold the future
+[pic room:6a4a4a:floor:columns | orban happy point ; const sad | cannon .5 1330 .9 | Orban the gun maker]
+H: So now there's this guy, named Orban. He's from Hungary. And he makes cannons. And he comes to the Emperor. Constantine the Eleventh. And he says, I can build you the biggest gun in the world. And the Emperor wants it. And he hasn't got any money.
+M(worried): Oh no. Where does he go?
+H(smug): Where do you think?
+[pic room:6a3a3a:floor:columns | orban happy ; mehmed shock | cash .5 1330 .8 | "Can it break the walls?"]
+H: So he goes to Mehmed. And Mehmed asks him, could you build one that'd break those walls? And Orban says that he could build one that'd break the walls of Babylon. And Mehmed says, how much do you want? And then he pays him four times that much.
+M(shock): So the Emperor lost his empire because he couldn't afford the guy.
+H: That's one way to say it!
+[big 27 FEET LONG | and it shot half-ton rocks]
+H: And it took three months to build. It was about twenty-seven feet long. A man could crawl inside of it. And it fired a stone ball that weighed more than a thousand pounds. And it could go a mile. And they tested it out. And they had to warn everyone in the town first, so that nobody would drop dead from the noise.
+[pic sky:day:grass | janis tired ; orban determined ; janis2 tired | cannon .5 1330 1.0 | 140 miles at 2 miles a day]
+H: And then they've got to get it there. It's a hundred and forty miles. It took sixty oxen to pull it, and four hundred men. And they only went about two miles in a day.
+H: And the thing with those old walls is that they'd been built to stop ladders. And arrows. And guys with a big log. Nobody back then had ever imagined this.
+
+== Part four | Seven thousand against eighty thousand
+[pic room:6a4a4a:floor:columns | const shock ; monk worried | letter .5 1330 .9 | The secret number]
+H: So in the city, the Emperor has everybody counted. Everybody who can hold a sword, including the monks. And his friend brings him the number. And he says, never tell anyone this. It's fewer than five thousand.
+M(shock): For the whole WALL?
+H: For twelve miles of it! And there's about two thousand more, from Italy, who'd come over to help. So it's about seven thousand. And outside, there's about eighty thousand.
+[pic sky:day:sea:hills | gius determined wave ; const happy | ship .5 1190 .8 #f0e6d4 | Giovanni Giustiniani]
+H(happy): But there's one good thing. In January, two ships had come in from Genoa. And there's a man on them named Giovanni Giustiniani. And he'd brought seven hundred men, and he'd paid for it himself. And he's the best in the world at one thing. He knows how to defend a wall.
+M: He just showed up?
+H: It's like if you're moving a couch, and it's going really badly, and a professional mover just happens to walk by.
+H: He just showed up! Nobody sent him! And the Emperor put him in charge of everything. And I want you to remember him, because this whole thing's going to come down to one minute of his life.
+[pic sky:night:grass | gius determined point ; guard tired ; lady determined | barrel .3 1330 .7 ; walls .5 1300 .4 | Every single night]
+H: On April 6th, the big gun starts up. And it takes three hours to load it. So it can only shoot seven times a day. But every time that it does, a piece of that wall comes down.
+H: And every night, the entire city comes out. The women, and the kids, and the nuns. And they fill up the holes with dirt, and barrels, and trees. And it turned out that it worked even better than stone. Because the cannonballs just went thump, and they sank in.
+M(happy): They built it back with GARBAGE!
+H(happy): Every single night, for seven weeks!
+
+== Part five | The ships that went over the hill
+[pic sky:day:sea:hills | sailor determined ; mehmed angry fist | ship .5 1190 .8 #f0e6d4 | April 20]
+H: So on April 20th, four big ships come up from the south. And they're bringing food. And Mehmed sends out about a hundred little ones to stop them. And everyone in the city's up on the walls, watching. And the big ships are so tall, that they're just dropping rocks down on everybody. And they get through.
+H: And Mehmed's so angry that he rides his horse right into the ocean. He's yelling at his boats.
+M(laugh): Into the WATER?
+[map 28.965,41.028,.17 | The city*,28.955,41.013 ; Golden Horn,28.957,41.031 ; Over the hill,28.982,41.036 | 28.995,41.04>28.982,41.037>28.968,41.034 | The Golden Horn]
+H(laugh): Up to his chest! So here's his problem. There's this harbor along one side of the city, called the Golden Horn. And the walls over there are kind of weak. But the city had a giant iron chain, across the mouth of it. Floating on logs. And nobody could get past.
+M: So he can't get his ships in there.
+H: Not by water.
+[pic sky:night:grass:hills | janis tired ; janis2 tired ; sailor shock | ship .5 1190 1.0 #e8dcc8 | April 22, before dawn]
+H(smug): So he built a road. Out of logs. And they covered it with grease. And they put his ships on wheels, and they had teams of oxen, and thousands of men. And they pulled them up out of the sea. Up over a hill that's two hundred feet high. And down the other side.
+M(shock): He drove the BOATS?
+H(happy): And they had their sails up! And people were beating on drums, and they had the oars moving, in the AIR! Because he thought it'd be funny!
+[big 70 SHIPS | rolling down a hill]
+H: And the people in the city got up on Sunday morning. And they looked out at their nice, safe harbor. And there were seventy ships in it.
+M(beat): I'd have just gone back to bed.
+[pic room:4a3a34:floor | grant determined ; guard worried | fire .5 1320 .5 ; lantern .82 1330 .6 | The war under the ground]
+H: And meanwhile, there's a war going on under their feet. Mehmed had silver miners, digging tunnels in under the walls. And in the city, there's this one engineer named Grant. And he may have been Scottish. And he'd put buckets of water on the ground. And he'd watch for ripples.
+M(happy): Oh, that's clever!
+H: And then he'd dig down, and he'd find them. And they'd fight it out, in the dark, with fire, and with knives. He got every single tunnel.
+
+== Part six | Bad signs
+[pic sky:day:sea | sailor sad ; sailor tired | boat .5 1280 .9 | Twelve men in a boat]
+H: So by the middle of May, everybody's worn out. And they've been waiting for help, from Venice. There's supposed to be a big fleet on the way. So twelve men get dressed up as Turks. And they sneak out in a little boat, at night, to go and look for it. And they look for almost three weeks. And there's nobody coming.
+M(sad): Nobody at all?
+H: And so they've got to choose. They're out. They're free. They could just sail home. And one of them says, that's crazy, let's go. And the rest of them voted. And they went back, to tell the Emperor.
+M(shock): They went BACK? Into that?
+H(sad): They said that it was their job to tell him. And he thanked every one of them, by name. And he cried.
+[full sky:night:street:euro +dark | | moon .5 900 1.2 | The moon goes dark]
+H(hush): And there was an old prophecy, that the city would never fall while the moon was getting bigger. And on the night of the full moon, there's an eclipse. It lasted for three hours. And the next day, they're carrying their holiest picture through the streets. And it falls. And they can't pick it up. It's like it's made out of lead. And then there's a storm, with hail. And then there's a fog, so thick that you can't see. And in May, they never got fog.
+M(worried): I'd be packing.
+H: And there was this strange red light, glowing on the dome of the biggest church. And some scientists think it might have been from a volcano, on the other side of the world. It'd just blown up, and it had filled the sky with ash.
+[pic sky:day:grass | mehmed worried ; halil determined ; zag angry | tent .5 1290 .8 | The Sultan nearly quits]
+H: And here's the thing. It was almost over for Mehmed, too! His army was sick of it! Halil, the old man, he tells him, let's go home. And he's losing. And there's a younger general who says, no. One more time. With everything. And Mehmed picks Tuesday.
+[quote God forbid that I should live as an Emperor without an Empire. As my city falls, I will fall with it. | words tradition gives to Constantine XI]
+H: And he'd offered Constantine a deal. Just give me the city, and you can go. You can keep your life. And he said no.
+
+== Part seven | Tuesday
+[pic sky:night:grass +dark | janis angry ; janis2 angry ; guard determined | walls .5 1300 .4 ; fire .85 1320 .6 | May 29, 1:30 a.m.]
+H: So at one thirty in the morning, all of the drums start at the same time. And they come. First it's the soldiers who aren't very good. It's thousands of them. And they fight for two hours. And they're not meant to win. They're just there to make everyone tired.
+H: And then the second wave comes in. And they're good. And they get in, for a minute. And the Emperor himself goes running over, with his men. And they push them out.
+H: And then it's just before sunrise. And here come the Janissaries. They're the best soldiers in the world. And the men on that wall have been fighting for four hours. And they still hold.
+M(shock): They're HOLDING?
+[pic sky:dawn:grass | gius sad ; const shock ; guard worried | walls .5 1300 .4 | The one minute]
+H(hush): And then Giustiniani gets hit. It's a bullet, or maybe it's an arrow. And it goes right through his armor. And he's hurt really badly. And he asks them to carry him down to his ship. And the Emperor's begging him. He says, please, stay. Just stay where they can see you.
+H(sad): And he can't. And they open up a gate in the inside wall, to let him out. And his own men see him leaving. And they think that it's over. And they run for the gate.
+M(sad): Oh, no.
+[pic sky:dawn:grass | janis happy cheer ; janis2 happy cheer | walls .5 1300 .4 ; fort .82 1220 .3 | Someone left a door open]
+H: And there's one more thing. It's a story that everybody tells, and we don't know for sure. There was a little door, on the north side, called the Kerkoporta. They used it to sneak out at night. And that night, somebody had forgotten to lock it. And about fifty Janissaries just walked in. And they went up a tower, and they put up their flag.
+M(shock): A thousand years of walls. And somebody left the DOOR open?
+M(worried): You'd think that somebody would've checked.
+H: They'd been up for fifty-three days. They were fixing the walls all night, and they were fighting all day. Honestly, I'm amazed that only one person forgot something.
+H: And so everyone looks up. And there's the Sultan's flag. And somebody yells, the city's lost.
+[pic sky:dawn:grass | const determined fist ; guard2 determined ; guard determined | crowngold .82 1330 .6 | The last Emperor]
+H(sad hush): And Constantine's standing there. And he takes off everything that shows that he's the Emperor. The purple cloak, and the gold. And he pulls out his sword. And he runs straight into the crowd. And nobody ever saw him again.
+M(sad beat): They never found him?
+H(sad): They never found him. And that's the end of the Roman Empire. It had been about two thousand, two hundred years.
+
+== Part eight | The morning after
+[pic sky:day:street:euro | lady sad ; kid sad ; janis neutral | church .5 1290 .8 | The Hagia Sophia]
+H(sad): So by the rules back then, if a city didn't give up, then the soldiers got three days to take whatever they wanted. And it was awful. About four thousand people were killed. And tens of thousands were tied up, and sold. There were people who'd run to the big church, and they'd locked the doors, and they were praying for an angel. And no one came.
+[pic sky:day:street:euro | mehmed sad ; zag neutral | church .5 1290 .8 | Mehmed the Conqueror]
+H: And that afternoon, Mehmed rode in, on a white horse. And he stopped the looting early. And he got down off of the horse, at the door of that church. And he picked up some dirt, and he sprinkled it on his own turban. Because even he's nothing, next to God. And he turned it into a mosque.
+H: And then he went, and he walked around in the ruins of the old palace. All by himself. And he said a line from an old poem.
+[quote The spider weaves the curtains in the palace of the Caesars. | a Persian poem Mehmed is said to have spoken]
+M(beat): So he'd gotten everything that he ever wanted. And he's sad.
+H: He's twenty-one. And he's standing in an empty house.
+[list What happened next | The city became his capital | He invited people of all faiths to move back in | Greek scholars took their books to Italy | Traders looked for a new way to Asia | Halil lost his head, three days later]
+H: And he built it back up. He brought in Christians, and Jews, and Muslims. And in fifty years, it was the biggest city in Europe again. And a lot of Greek scholars had packed up their books, and they'd gone to Italy. And it helped to feed the Renaissance.
+H: And it got a lot more expensive to buy spices from the East. So sailors in Portugal, and in Spain, got more and more interested in finding another way around.
+M: Wait. Is that why Columbus...
+H(smug): It's a part of why. They were already looking. But this gave them a big push.
+[pic sky:day:street:modern | lady happy ; kid happy | walls .5 1300 .3 ; tree .82 1230 .7 | Istanbul today]
+H: And the walls are still there. Most of them. There's a highway that goes right through. And people grow vegetables in the old ditch. They've been doing it for hundreds of years. You can go and buy a head of lettuce, from the ditch that stopped the Huns.
+M(happy): That's the best ending that a wall could have.
+[two]
+M: So who's the bad guy, in this one?
+H: I go back and forth. If you're Greek, it's one of the saddest days there is. Some people still think that Tuesdays are unlucky. And if you're Turkish, it's one of the proudest. And they've got a big party. And it's the exact same day.
+M: It just depends on which side of the wall you're on.
+H: It just depends on which side of the wall you're on.
+H(happy): So which side would you be on? And would you have been one of the guys in the little boat, who went back? Tell us in the comments.
+M(happy): I'd be the guy who checks the door. Every night. Twice.
+H(laugh wave): Somebody needed you. Subscribe, and we'll see you in the next one!

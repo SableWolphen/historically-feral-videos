@@ -1,0 +1,221 @@
+TITLE: The Real Ponzi Behind the Ponzi Scheme
+THUMB: THE MAN BEHIND THE | SCAM | her shock | ponzi smug | sky:day:street:modern / / cash .6 1350 1.2
+LOOK: photo
+ACCENT: #8ae06a
+DARK: #14241c
+LITE: #98c0a0
+MUSIC: sneaky ticking sneaky ticking sneaky
+DESC: Charles Ponzi landed in America with $2.50. In 1920 he was making a million dollars a week, and all of Boston was in love with him. He had one tiny problem: there was no business. This is how the most famous scam in the world really worked.
+TAGS: #history #ponzi #conman #boston #truestory
+SOURCE: Smithsonian Magazine, "In Ponzi We Trust" https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/
+SOURCE: Wikipedia, "Charles Ponzi" https://en.wikipedia.org/wiki/Charles_Ponzi
+SOURCE: All That's Interesting, "Charles Ponzi" https://allthatsinteresting.com/charles-ponzi
+CAST: ponzi fox outfit=suit oc=#d8c8a0 hat=boater hc=#f0e6d0
+CAST: poor fox outfit=tunic oc=#6a5a4a hat=cap hc=#4a4a3a
+CAST: jail fox outfit=prison oc=#d8d4cc
+CAST: old fox outfit=suit oc=#8a8a8a acc=glasses glasses=yes
+CAST: rose cat outfit=dress oc=#c85a7a lashes=yes
+CAST: miller goat outfit=suit oc=#6a4a5a hat=boater hc=#e8dcc0
+CAST: mama badger outfit=dress oc=#4a4a5a lashes=yes hat=bonnet hc=#e8dcc8
+CAST: boss boar outfit=suit oc=#4a3a4a hat=tophat hc=#2a2a34 acc=mustache
+CAST: nurse sheep outfit=dress oc=#e8eef4 lashes=yes hat=bonnet hc=#ffffff
+CAST: cop bulldog outfit=uniform oc=#22365c hat=police hc=#22365c
+CAST: worker retriever outfit=tunic oc=#7a6a5a hat=cap hc=#5a4a3a
+CAST: lady rabbit outfit=dress oc=#5a8a7a lashes=yes hat=bonnet hc=#d8c8b0
+CAST: copcust akita outfit=uniform oc=#22365c hat=police hc=#22365c
+CAST: editor greyhound outfit=suit oc=#5a5a6a glasses=yes
+CAST: barron walrus outfit=suit oc=#2a2a34 hat=tophat hc=#1c1c24
+CAST: mcm terrier outfit=suit oc=#8a5a3a hat=boater hc=#e8dcc0
+CAST: pride owl outfit=suit oc=#3a4a5a glasses=yes
+CAST: banker poodle outfit=suit oc=#3a3a4a
+SAY: Ponzi=Pon-zee
+SAY: Gnecco=Neck-oh
+SAY: Zarossi=Zah-ross-ee
+SAY: Lugo=Loo-goh
+SAY: Rio=Ree-oh
+
+[pic sky:day:street:modern | ponzi smug wave ; worker happy ; lady happy | cash .5 1330 1.0 | Boston, July 1920]
+H: It's the summer of 1920, in Boston. And there's a line of people going down the street. It goes around the corner, and up the stairs, and through the hall. There's policemen in it. There's nuns in it. They're all holding cash.
+H: And at the front, there's this little man with a gold cane, and a huge smile. And he's making them a promise. You give me a hundred dollars. And in ninety days, I'll give you back a hundred and fifty.
+M: Every time?
+H: Every time. Guaranteed.
+M(worried): That's not a real thing.
+[big $1,000,000 | a week]
+H: Nope! But they were bringing him a million dollars a week. They ran out of room for it. It was in the drawers. It was in the trash cans. They were stacking it up in the closets.
+[pic room:6a5a4a:floor:window | ponzi laugh cheer ; rose happy | cash .3 1330 .8 ; cash .7 1330 .8 | Charles Ponzi]
+H: And a year before that, he couldn't pay his rent. And his name was Charles Ponzi.
+M(shock): As in PONZI scheme? That was a GUY?
+H(smug): That was a guy! And most people know the name. But almost nobody knows what he actually did. And it's so much weirder than you think. It starts with a stamp.
+[two]
+M: A stamp.
+H: And the best part is that he wasn't even the first one to do it. We'll get there.
+
+== Part one | Two dollars and fifty cents
+[map -38,45,80 | Lugo,11.9,44.4 ; Boston*,-71.05,42.36 ; Montreal,-73.6,45.5 ; Atlanta,-84.4,33.7 | 11.9,44.4>8.9,44>0,38>-6,36>-20,40>-45,42>-71.05,42.36 | Italy to America, 1903]
+H: So he's born in Italy, in 1882. His family used to have money. And they sent him off to college in Rome. And his friends there were all rich. So he acted like he was rich, too. He was out every night. He ran out of money, and he didn't finish.
+H: And his family says, okay. Go to America. That's where people go to get rich. And they give him some money for the trip. And he lost almost all of it, on the ship. Gambling.
+M(laugh): On the way THERE?
+[quote I landed in this country with $2.50 in cash and $1 million in hopes. | Charles Ponzi]
+H: And he said later, "I landed in this country with two dollars and fifty cents in cash, and a million dollars in hopes. And those hopes never left me."
+M: Okay. I'll give it to him. That's a good line.
+[pic room:7a6a5a:floor:window | poor tired ; boss angry point | bottle .5 1330 .6 | Fired from everywhere]
+H: And for years, he just bounces around. He washes dishes. He sleeps on the floor of the restaurant. And they make him a waiter. And then they fire him, for giving people the wrong change.
+M: On purpose?
+H(smug): On purpose.
+[pic room:6a5a4a:floor:columns | boss smug ; poor happy | cash .5 1330 .8 | Montreal, 1907]
+H: And so in 1907, he goes up to Montreal. And he gets a job in a bank. It's run by a man named Zarossi. And it's for people who'd just come from Italy. And everyone loves that bank. Because the other banks are paying two or three percent. And Zarossi's paying six.
+M(worried): How?
+H: And Ponzi gets a look at the books. And he finds out how. Zarossi's losing money on everything. So he's paying the old customers with the money that the new customers just put in.
+M(shock): So he LEARNED it!
+H(smug): He learned it! That's the first time that he ever saw one. And then he watched what happens at the end. Zarossi packed up a suitcase full of money, and he ran away to Mexico.
+
+== Part two | A very helpful criminal
+[pic room:5a5a5a:floor | jail tired | bars .5 1290 1.0 | "Dear Mother, I have a new job..."]
+H: So now Ponzi's broke again. And he goes to visit one of the bank's old customers. And there's nobody in the office. And there's a checkbook. So he writes himself a check.
+M: Oh, buddy.
+H: And the police notice right away, because he's suddenly bought a bunch of new clothes. And he gets three years in a Canadian prison. And he doesn't want his mom to know. So he writes her a letter. And he says that he's got a great new job. He's a special assistant to the warden.
+M(laugh): That's technically the right building!
+[pic sky:day:street:modern | cop angry ; poor worried ; worker worried | train .5 1200 .6 | And then Atlanta]
+H(laugh): So he gets out. And ten days later, he gets arrested again, for bringing people over the border. That's two more years. In Atlanta.
+[pic room:c8c8b8:floor | poor determined ; nurse sad | | The strange part]
+H: But there's this one story about him, that doesn't fit. After prison, he's got a job in a mining camp, down in Alabama. And there's a nurse there. And there's been an accident with a stove, and she's burned really badly. And the doctors say that she needs new skin. And nobody'll do it.
+H: And Ponzi barely knew her. And he said, take it from me. And they took it off his back, and off his legs. And he was in the hospital for three months.
+M(shock): He gave a stranger his SKIN?
+H: He had the scars. And it cost him the job.
+M: So... was he a bad guy, or not?
+H: I think that's why this story's so good. I don't think that he knew.
+[pic sky:day:street:modern | ponzi happy ; rose happy | flower .5 1330 .9 | Rose, 1917]
+H(happy): And then he comes back to Boston. And he gets on a streetcar, and he meets Rose Gnecco. She's tiny, and she's smart, and he's completely gone. And before they got married, his mother wrote to Rose. And she told her everything. The prison, all of it. And Rose married him anyway.
+M: She knew?
+H: She knew. She just liked him.
+
+== Part three | The magic stamp
+[pic room:6a5a4a:floor:window | ponzi neutral ; ponzi happy | letter .5 1330 .9 | August 1919]
+H: So it's 1919. He's got a little office, with some rented desks. And he keeps on starting businesses, and they keep failing. And then one day he opens up a letter, from a man in Spain. And there's a little piece of paper in it that he's never seen before.
+H: It's called an International Reply Coupon. So let's say that you live in Spain. And you want me to write you back. But I'm in Boston, and you can't send me American stamps. So you'd buy one of these. And I take it to my post office. And they'll give me a stamp for it.
+M: Oh, that's nice.
+H: It's really nice! It was a deal between the countries. And they'd set all of the prices back in 1906. And then there was a gigantic war.
+[pic room:6a5a4a:floor:window | ponzi shock ; ponzi smug | bulb .5 1290 1.0 | The idea]
+H: So now money in Italy's worth almost nothing. But the coupon still costs the same as it used to. So if you take one American dollar to Rome, you can buy sixty-six of these coupons. And in Boston, that same dollar would only get you twenty stamps.
+M(happy): So you buy them in Italy, and you trade them in over here. And you've tripled your money!
+H(smug): And it's totally legal! It really was! And he wasn't even wrong about it!
+M: So he had a REAL idea?
+[list The tiny problems with the idea | The post office won't give you cash, only stamps | You'd have to sell all of the stamps | You'd need MILLIONS of coupons | There were about 27,000 of them in the whole world]
+H: He had a real idea. And it couldn't ever work. The coupons were only worth pennies. To make a million dollars, he'd have to fill up entire ships with them. And there were only about twenty-seven thousand of them going around in the whole world.
+M: So how many did he ever buy?
+H: When they checked, at the end of it all, he had sixty-one dollars' worth.
+M(laugh): SIXTY-ONE DOLLARS!
+
+== Part four | Fifty percent
+[pic room:6a5a4a:floor:window | ponzi smug point ; worker happy | cash .5 1330 .8 | The Securities Exchange Company]
+H: So he can't make the real thing work. But he's got a really good story. So he starts a company. And he calls it the Securities Exchange Company.
+M(smug): S.E.C. That's funny.
+H(laugh): It is! Because the real one, the one that catches guys like him, didn't exist for another fourteen years!
+H: And he goes to a few of his friends. And he tells them all about the coupons. And he says that he'll give them fifty percent, in ninety days. And eighteen people sign up. That's all. It's about eighteen hundred dollars.
+[pic room:6a5a4a:floor:window | ponzi happy ; worker shock ; lady happy | cash .5 1330 1.0 | And he pays]
+H: And here comes the magic trick. In February, he pays them. Every penny. With all of the interest.
+M: But he didn't have any coupons!
+H: He had some new people.
+M(beat): Ohhhh.
+[split room:6a5a4a:floor|ponzi smug|coins .5 1330 .7 // room:6a5a4a:floor|worker happy|cash .5 1330 .8 // Month 1: takes $100 from Bob | Month 3: pays Al with Bob's $100]
+H: So he takes money from Bob, and he uses it to pay Al. And Al's thrilled. And Al tells everyone at work. And ten more people come in. And that pays for Bob. And it feels like it's working. The money's real! You can hold it in your hand!
+H: And most of them didn't even take it. They looked at it. And they said, keep it! Put it back in! Give me fifty percent on THAT!
+M: So he doesn't even have to pay them.
+[list Ponzi's money, 1920 | February: $5,000 | March: $30,000 | May: $420,000 | July: $1,000,000 a WEEK]
+[pic sky:day:street:modern | lady happy ; worker happy ; copcust happy | cash .5 1330 1.0 | Everybody's in]
+M: And who were these people? Were they rich?
+H: No. That's the sad thing. They were bakers, and they were maids. They were people who'd just come over from Italy, like him. A lot of them couldn't even get a regular bank to talk to them. And here's a guy with the same accent as them, and he's doing great. And he remembers your name.
+H: He hired people to go out and find more. And they got ten percent. And look at that. In February, he took in about five thousand dollars. In March, it was thirty thousand. In May it was more than four hundred thousand. And by July, it was a million dollars a week.
+[pic sky:day:street:modern | cop happy ; copcust happy | cash .5 1330 1.0 | About three quarters of the Boston police force]
+H: And people sold their houses. They took out their life savings. And do you want to know who his biggest fans were? About three out of every four policemen in the city of Boston had put money in.
+M(laugh): So who's going to ARREST him?
+
+== Part five | King of Boston
+[pic sky:day:street:modern | ponzi smug ; rose happy | house .3 1190 1.0 ; car .72 1330 .9 | Lexington, Massachusetts]
+H: So he buys a mansion. It's got twelve rooms. And it's got air conditioning, in 1920. And a heated pool. And he said that he was going to jump in it with a million dollars.
+M(laugh): Mood.
+H(laugh): He got a car, and it was painted cream. He got a chauffeur. And he brought his mother over from Italy, in the fanciest room on the ship. So now she finally got to see him be what he'd always told her that he was.
+M(sad): Oh. That one got me a little.
+[pic room:6a5a4a:floor:columns | ponzi smug ; banker angry | cash .5 1330 .9 | The Hanover Trust]
+H: And you remember those banks? There was one that wouldn't give him a loan, the year before. It was the Hanover Trust. So he put so much money in it, that if he ever took it out, they'd go under. And then he went to a meeting. And he told them that he owned the place now.
+M(happy): Okay, that's REALLY satisfying.
+H: See, he does that to you! You're doing it right now! You like him!
+M(worried): Oh no. I do.
+H: And that's how he got forty thousand people.
+[pic room:7a6a5a:floor:shelf | editor worried ; barron angry | newspaper .5 1330 .9 PONZI? | The Boston Post]
+H: But there's a newspaper, called the Boston Post. And at the end of July, they put him on the front page. And it's a nice story! It's about how he's making everyone rich! And the next morning, there are thousands of people outside his office.
+H: And the man who ran the paper has a bad feeling. So he calls up Clarence Barron. And he's the guy that Barron's magazine's named after. And Barron does the math. And he says, okay. For this to be real, there'd have to be a hundred and sixty million coupons out there.
+M: And there's twenty-seven thousand.
+H(smug): And he says, and also, if it's so great, then why does Mr. Ponzi keep all of HIS money in a regular bank, for five percent?
+M(laugh beat): OH. That's so good.
+
+== Part six | Coffee and doughnuts
+[pic sky:day:street:modern | worker angry ; lady angry ; ponzi happy | cup .5 1330 .7 | The run, July 26]
+H: So people start to panic. And there's a crowd out there. And they want their money back. And this is where everyone would normally run. And do you know what Charles Ponzi did?
+M: What?
+H: He walked right out into the crowd. And he smiled at everyone. And he had coffee and doughnuts brought out. And he said, sure! Anybody who wants their money, step right up! And he paid them.
+M(shock): He PAID them?
+H: Over a million dollars, in one day! And they looked at the money. And they looked at him. And a lot of them got out of line. Somebody yelled that he was the greatest Italian who ever lived. And he said, no, there's Columbus, who discovered America. And they yelled back, "But you discovered money!"
+M(laugh): He's SO good at this!
+[pic room:6a5a4a:floor:shelf | miller smug ; editor shock | newspaper .5 1330 .8 520% | William "520 Percent" Miller]
+H: And there was one more person who wasn't fooled. The papers went and found an old man in New York, who ran a grocery store. And his name was William Miller. And back in 1899, everybody had called him "520 Percent" Miller. Because that's what he'd promised people. Ten percent a week.
+M(shock): He'd done the SAME thing?
+H: The same exact thing! In Brooklyn! And he went to prison for it. And they asked him about Ponzi. And he said that he might be a little dense, but he didn't understand how a man could make that much money, in so little time.
+M(laugh): He knew EXACTLY how!
+H(laugh): Takes one to know one! So we could've been calling it a Miller Scheme this whole time.
+[pic room:6a5a4a:floor:window | mcm worried ; ponzi happy | letter .5 1330 .8 | The publicity man]
+H: So he hires himself a publicity man. His name's William McMasters. And it's his job to make Ponzi look good. So McMasters is sitting there in the office, and he's reading through all of the papers. And he starts to feel sick.
+M: He figured it out.
+H: He figured it out in about a week. And he said that Ponzi couldn't even add. And he went to the Post. And he sold them the story.
+[big "HOPELESSLY INSOLVENT" | The Boston Post, August 2, 1920]
+H: And on August 2nd, it's on the front page. It says that Ponzi's millions of dollars in the hole.
+[pic room:6a5a4a:floor:columns | pride determined ; ponzi worried | paper .82 1330 .8 ; coins .5 1330 .6 | The auditor]
+H: And there's an auditor in his office now, from the government. And his name, and I swear that I'm not making this up, is Edwin Pride. And he's going through it all. And there's nothing to go through. It's just index cards, with people's names on them.
+M: No coupons.
+H: No coupons.
+
+== Part seven | The mug shot
+[pic room:7a6a5a:floor:shelf | editor shock point ; editor smug | newspaper .5 1330 1.0 JAIL! | August 11, 1920]
+H: And then a tip comes in, from Montreal. So the Post sends a reporter up there, with a photograph. And he shows it to the police. And they say, oh, sure. We know him. And they pull out his mug shot, from 1908.
+M(shock): The check!
+H: The check! And it was the same smile. They just had to draw the mustache on it. And they printed them right next to each other.
+[pic room:6a5a4a:floor:window | cop neutral ; ponzi tired ; rose sad | | August 12, 1920]
+H: And the next day, he turned himself in. He owed about seven million dollars. And he had about four. And the whole thing, from the first day to the last one, took eight months.
+[list Who got hurt | About 40,000 people | They got back less than 30 cents on the dollar | It took 8 years | Six banks went down | $20 million lost]
+H(sad): Six banks went under. And people lost their houses. And it took eight years to get anybody anything. They got back less than thirty cents, for each dollar.
+M(sad): And the skin guy did that.
+H(sad): The skin guy did that. And here's the part that I can't get over. When he was on trial, there were still people waiting outside, to shake his hand. They thought that the government had ruined it. They thought that if everyone had just left him alone, he'd have paid them all.
+[two]
+M: Would he have?
+H: It can't ever work. That's just math. You need more new people every month than you had the last one. So pretty soon you need everybody in Boston. And then you need everybody in America. And then you run out of planet.
+
+== Part eight | The best show in town
+[pic sky:day:grass | ponzi smug point ; worker happy | rock .5 1330 .8 ; tree .82 1230 .8 | Florida, 1925]
+H: So he does three and a half years. And he gets out. And there's another trial. And while he's waiting, he goes down to Florida. And do you know what he does there?
+M(tired): He starts another one.
+H(laugh): He sells land! And it's underwater! It's a SWAMP! And he promises everybody two hundred percent, in sixty days!
+M(laugh): He gave himself a RAISE!
+[pic sky:day:sea | poor worried ; cop smug | ship .5 1190 .7 steam | New Orleans, 1926]
+H: So they come after him. And he shaves his head. And he grows a mustache. And he gets on a ship, dressed as a sailor. And he's getting away with it! He's going home! And then he tells one of the crew who he really is.
+M(shock): WHY?
+H: He couldn't help it! He wanted somebody to know!
+[pic room:6a5a4a:floor:window | old sad ; rose sad | letter .5 1330 .8 | 1934]
+H(sad): So he does seven more years. And then they send him back to Italy. And Rose stays in Boston. She'd waited for him, that whole time. She had a job, and she'd paid people back. And after a while, she got a divorce. And they wrote each other letters, for the rest of his life.
+[pic room:8a8a8a:floor:window | old tired | | Rio de Janeiro, January 1949]
+H: And he tried a couple of things in Italy, and none of them worked. And his cousin got him a job, with an airline, in South America. And then the war came, and the airline shut down.
+H: And he ended up in Brazil. And he was half blind, and he'd had a stroke. And he died in a charity hospital, in Rio. He had seventy-five dollars. And it was just enough to bury him.
+M: So he had seventy-two dollars and fifty cents more than when he started.
+H(laugh sad): Oh my gosh. He did.
+[quote I had given them the best show that was ever staged in their territory since the landing of the Pilgrims. | Charles Ponzi]
+H: And right near the end, a reporter came to see him. And he told him, "I had given them the best show that was ever staged in their territory, since the landing of the Pilgrims." And he said that it was easily worth fifteen million bucks to watch him put it over.
+M: He never said that he was sorry?
+H: He said that he'd meant to pay everyone back. He always said that.
+[two]
+M: So how do you spot one?
+H: It's the same three things. One, it's guaranteed. Nothing's guaranteed. Two, when you ask how it works, it's a secret, or it's really complicated. And three, everybody who tells you about it is so, so happy. Because they are. They just haven't been the last one yet.
+M(worried): So the happy people are the warning sign.
+H: The happy people are the warning sign. In 2008, a man named Bernie Madoff got caught doing the exact same thing. And it was sixty-five billion dollars. It was the same trick. He just had a nicer suit.
+H(smug): So tell me the truth. If your best friend showed up with an extra fifty dollars, and a really good story, would you have gotten in line?
+M: I'd have been in line for the doughnuts.
+H(laugh): Tell us in the comments. And subscribe! I promise you a fifty percent return on it, in ninety days.
+M(shock): You can't SAY that!

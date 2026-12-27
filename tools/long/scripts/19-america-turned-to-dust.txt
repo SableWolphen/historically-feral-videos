@@ -1,0 +1,214 @@
+TITLE: How America Turned to Dust
+THUMB: THE DAY THE SKY TURNED | BLACK | him shock | farmer worried | sky:red:field / / dustwall .5 1300 1.2
+LOOK: photo
+ACCENT: #ffb03a
+DARK: #2a1a0c
+LITE: #c8a070
+MUSIC: ticking haunted sneaky haunted ticking
+DESC: On April 14, 1935, a wall of black dirt rolled over the middle of America and turned day into night. People thought the world was ending. But it wasn't the weather's fault. This is the story of how one of the richest grasslands on Earth got up and blew away, and the man who stopped it.
+TAGS: #history #dustbowl #greatdepression #blacksunday #truestory
+SOURCE: History.com, "Remembering Black Sunday" https://www.history.com/articles/remembering-black-sunday
+SOURCE: PBS American Experience, "Surviving the Dust Bowl" https://www.pbs.org/wgbh/americanexperience/features/dust-bowl-black-sunday
+SOURCE: History.com, "10 Things You May Not Know About the Dust Bowl" https://www.history.com/articles/10-things-you-may-not-know-about-the-dust-bowl
+SOURCE: WETA Boundary Stones, "Hugh Bennett and the Perfect Storm" https://boundarystones.weta.org/node/75
+CAST: farmer basset outfit=tunic oc=#5a7a9a hat=fieldhat hc=#c8a860
+CAST: farmer2 boar outfit=tunic oc=#8a6a4a hat=fieldhat hc=#a88850
+CAST: wife deer outfit=dress oc=#8a5a5a lashes=yes hat=bonnet hc=#e8dcc8
+CAST: kid mouse outfit=tunic oc=#7a8a6a hat=cap hc=#5a4a3a
+CAST: kid2 rabbit outfit=dress oc=#c89a6a lashes=yes
+CAST: native wolf outfit=buckskin oc=#b88a5a
+CAST: cowboy retriever outfit=jacket oc=#7a5a3a hat=fieldhat hc=#d8b870
+CAST: seller fox outfit=suit oc=#8a4a4a hat=boater hc=#e8dcc0 acc=mustache
+CAST: woody coyote outfit=tunic oc=#6a7a5a
+CAST: reporter terrier outfit=suit oc=#5a5a4a hat=boater hc=#d8c8a0
+CAST: bennett bear outfit=suit oc=#6a5a4a
+CAST: sen1 walrus outfit=suit oc=#2a2a34 acc=mustache
+CAST: sen2 greyhound outfit=suit oc=#3a3a44 glasses=yes
+CAST: fdr lion outfit=suit oc=#2c3444
+CAST: rain weasel outfit=suit oc=#4a5a4a hat=boater hc=#e8d8b0
+CAST: doc sheep outfit=smock oc=#e8eef4 glasses=yes
+CAST: ccc otter outfit=tunic oc=#7a7a4a hat=cap hc=#6a6a3a
+CAST: mccarty bulldog outfit=suit oc=#5a4a6a
+SAY: Geiger=Guy-ger
+SAY: Boise=Boyce
+SAY: Ogallala=Oh-guh-lah-luh
+SAY: Dalhart=Dal-hart
+SAY: Guthrie=Guth-ree
+SAY: Comanche=Kuh-man-chee
+
+[pic sky:day:field | farmer happy ; wife happy ; kid happy | house .5 1190 .8 | April 14, 1935: a perfect Sunday]
+H: So it's Palm Sunday, in 1935, in Oklahoma. And it's beautiful. The sky's blue. And that's a big deal, because it hasn't been blue for weeks. So people open up their windows. They hang out the laundry. They go on picnics.
+H(hush): And then in the middle of the afternoon, it gets cold. It drops about thirty degrees. And there are birds. There's thousands of them, all flying the same way, and they're screaming. And people look up, to see what they're flying away from.
+[full sky:red:field | | dustwall .5 1420 1.5 | 4:00 p.m.]
+H: And there's a wall. It's black. It's thousands of feet high. And it goes from one side of the world to the other. It's moving at sixty miles an hour. And it's not making any sound.
+M(shock): What IS it?
+H(beat): It's dirt.
+[big 300,000 TONS | of dirt, in the sky, in one day]
+H: It's three hundred thousand tons of dirt. It used to be somebody's field. It used to be a lot of people's fields. And when it hit, the sun went out. You couldn't see your own hand in front of your face. People got down on their knees, in the road. Because they thought that it was the end of the world.
+[two]
+M(worried): And it was just... a storm?
+H: That's the thing. It wasn't a storm. Not really. We did it. It took us about twenty years. And it was one of the biggest mistakes that people have ever made, to the ground that they were standing on.
+H(happy): But it's also a story about how somebody fixed it. And he did it with the best timing in the history of the United States government.
+
+== Part one | The biggest lawn in the world
+[map -101,37.5,24 | Boise City*,-102.5,36.73 ; Dodge City,-100,37.75 ; Dalhart,-102.5,36.06 ; Denver,-105,39.7 ; Amarillo,-101.8,35.2 | | The southern Plains]
+H: So this is right in the middle of the country. It's where Kansas, and Oklahoma, and Texas, and Colorado all come together. And it's flat. And it's windy. And for thousands of years, it was grass. It was one of the biggest grasslands on the planet.
+[pic sky:day:grass | native neutral ; native happy | tent .5 1290 .9 | The grass]
+H: And that grass was a miracle. It's called buffalo grass. It's only a few inches tall. But the roots go down, and down, and down. And they'd hold that dirt, like a net. It didn't matter if it didn't rain for five years. It didn't matter how hard the wind blew. It stayed put.
+H: And millions of buffalo lived on it. And the Comanche, and other nations, lived on the buffalo. And it worked. And then the government sent in the army. And they pushed the people out. And hunters killed almost every single buffalo, in about ten years.
+M(sad): So that's the first thing that went wrong.
+H: That's the first thing.
+[pic sky:day:grass | cowboy neutral ; seller smug point | paper .82 1330 .7 ; train .5 1200 .6 | Free land!]
+H: And then the cowboys came. And even they looked at it, and they said, this is good for cows. But don't you ever plow it. There's not enough water. And then the train companies and the land sellers wanted to make some money. So they printed up these beautiful pictures. And there were rivers in them. And trees.
+M(worried): Were there rivers?
+H: Nope! And there were these men who'd tell you, with a straight face, that "rain follows the plow." So if you dig up the ground, it'll make it rain more.
+M(shock): That's not how anything WORKS!
+H: And there was a real college professor who'd said it. So it sounded like science. And if you were a poor family, back east, and you'd never owned one single thing, and somebody tells you that there's a free farm, with your name on it...
+M(sad): You'd want it to be true.
+[quote Rain follows the plow. | an actual thing that people were told]
+
+== Part two | The great plow-up
+[pic sky:day:field | farmer happy ; wife happy ; farmer2 happy | house .5 1190 .7 ; train .82 1200 .4 | 1914 to 1929]
+H: So people came. A lot of them were poor. And they'd never owned anything. And the government would give you the land for free, if you'd just farm it. And you'd build yourself a house out of dirt.
+H: And then the First World War starts. And Europe can't grow any food. And the price of wheat goes from about eighty cents, to two dollars. And the government's telling everyone that wheat will win the war.
+M: So everybody plants wheat.
+[pic sky:day:field | farmer happy ; farmer2 smug | car .5 1330 1.0 ; coins .82 1330 .7 | The tractor]
+H: Everybody plants wheat. And right then, along comes the tractor. It used to take you a whole day to plow three acres, with a horse. And now you can do fifty. And you can put headlights on it. So they plowed all night.
+H: And there were people who didn't even live there. They called them "suitcase farmers." There'd be a banker, or a teacher, from the city. And he'd come out on the train, and he'd plow up a thousand acres. And then he'd go home, and he'd come back when it was time to get paid.
+[big 5 MILLION ACRES | of grass, torn up in about five years]
+H: In just the last half of the twenties, they tore up more than five million acres of that grass. It'd taken thousands of years to grow. And it rained that whole time. It was the wettest that anybody'd ever seen.
+M(worried): So it LOOKED like it was working.
+H: It looked like it was working. That's what's so cruel about it.
+[pic sky:day:field | farmer sad ; farmer2 worried | sack .35 1330 .9 wheat ; sack .66 1330 .9 wheat | 1929 to 1931]
+H: And then it's 1929, and the stock market crashes. And now there's so much wheat, that nobody wants it. And it's worth less than it cost you to grow it. There were piles of it just rotting, next to the train tracks. And so what do you do, if you've got a loan on your tractor, and the price goes down by half?
+M(sad): You plant twice as much.
+H: You plant twice as much. And then a lot of them just gave up, and they walked away. And they left the ground open. With nothing on it.
+H(hush): And in 1931, it stopped raining.
+
+== Part three | Black blizzards
+[pic sky:red:field | farmer worried ; wife worried ; kid worried | dustwall .5 1300 .9 | 1932]
+H: So the wind blows, like it always has. But now there's nothing holding on. And the first big one came in 1932. And the weather people didn't even know what to call it. It looked like a mountain range that was moving.
+[list Big dust storms | 1932: 14 | 1933: 38 | 1934: the driest year in 1,000 years]
+H: They counted fourteen of them, that year. And the next year, it was thirty-eight. And they came in colors. If it was black, then it was from Kansas. And if it was red, it was Oklahoma. And the yellow ones were from Texas.
+M: You could tell where the DIRT was from?
+H: By the color of the sky.
+[pic room:7a6a4a:floor:window | wife tired ; kid tired | | Inside the house]
+H(sad): And it got into everything. They'd put wet sheets up over the windows. And they'd stuff rags under the doors. And in the morning, you'd wake up, and there'd be a clean white spot on your pillow, in the shape of your head. And everything else was brown.
+H: You had to set the table with the plates upside down. And you'd turn them over right when the food was ready. And you still ate dirt.
+[pic sky:red:field | farmer shock ; farmer2 shock | car .5 1330 1.0 | Don't touch anything]
+H: And there's so much dust, rubbing together, that it makes electricity. So there were blue sparks on the barbed wire. If you shook somebody's hand, it could knock you both down. Your car would just die. So people drove around with a chain, dragging behind them on the road.
+M(shock): To let the electricity OUT?
+H: To let it out!
+[pic sky:red:field | kid shock ; farmer worried | bunnies .5 1330 1.0 | And then came the rabbits]
+H: And then it's like something out of the Bible. There were hundreds of thousands of jackrabbits, coming down out of the hills, because they were starving. And they ate whatever was left. And then there were grasshoppers. They'd come down in a cloud. And they'd eat the garden. And then they'd eat the handles off of your shovel.
+M(shock): They ate the SHOVEL?
+H: For the salt! From your hands! And they'd eat the wash, right off of the line.
+
+== Part four | Dust in the lungs
+[pic room:c8c8b8:floor | doc sad ; wife sad ; kid2 tired | | Dust pneumonia]
+H(sad): And I've got to tell you about the hard part. If you breathe that, every day, then it fills up your lungs. They called it dust pneumonia. And there wasn't anything that anybody could do. The Red Cross set up hospitals in gyms, and in churches. They handed out thousands of masks. And they'd be black, in an hour.
+H(sad): It was mostly the babies, and the old people. We don't know exactly how many. It was hundreds, at least. And it might've been thousands.
+H(sad): And there was one more thing that it did. It got into your head. You couldn't ever get away from the sound of it. Some of the women wrote letters, about how they'd just sit there on the floor and cry. Because they'd cleaned the whole house. And an hour later, you could write your name on the table.
+M(sad beat): They just wanted a farm.
+H(sad): They just wanted a farm.
+[pic sky:day:field | rain smug point ; farmer happy ; farmer2 neutral | blast .5 760 .6 ; tent .82 1290 .5 | The rainmaker]
+H: And people'll try anything. There was a man who came to a town in Texas. And he said that he could make it rain. He'd do it with dynamite. He was going to blow up the sky.
+M(laugh): Sure! Why not!
+H: And they paid him five hundred dollars. And people drove in for miles, to watch. And it turned out to be a day with a dust storm. And he set off his bombs anyway. Right in the middle of it.
+M(laugh): So he made it DUSTIER?
+H(laugh): He made it dustier!
+H: And it did snow, a tiny bit, a few days later. And he took the credit.
+[pic sky:day:street:modern | mccarty determined fist ; farmer determined | newspaper .5 1330 .9 HOLD_ON | The Last Man's Club]
+H: And in Dalhart, Texas, there's this newspaper guy, John McCarty. And he hated that people were leaving. So he started the Last Man's Club. And you'd sign a card. And you'd promise to be the last man to leave.
+M: That's kind of cool.
+H: He wrote that the storms were beautiful! He said that people ought to come and look at them, like a show!
+[quote In the absence of an act of God, serious family injury, or some other emergency, I pledge to stay here as the last man. | the Last Man's Club card]
+M: Did he stay?
+H(smug): He moved to Amarillo.
+M(laugh): Oh, come ON!
+
+== Part five | Black Sunday
+[pic sky:day:field | kid happy ; wife happy ; farmer happy | car .5 1330 .8 | The morning of April 14]
+H: So now you know what it felt like, on that beautiful morning. It'd been three years. And finally there's a day, when you can breathe.
+[full sky:red:field +dark | | dustwall .5 1420 1.6 | Black Sunday]
+H(hush): And it came down out of the north. And it covered everything, from Nebraska to Texas.
+[pic sky:night:field +dark | kid shock ; farmer shock | car .5 1330 .9 | "I couldn't see anything at all"]
+H: There was a thirteen year old boy in Dodge City, named Harley Holladay. And he was outside. And he had to crawl along the ground, to find his own front door. He could hear his dad calling to him.
+H: There was a family who got out of their car, and they found an empty hut. And there were already ten people in there. And they all sat together in the pitch dark, for four hours. And nobody could see anybody else's face. And there was a woman whose car had died. And she tried to walk home. It wasn't even a mile. And her husband drove back and forth, and back and forth, with his lights on. Until she finally saw them.
+M(sad): But she made it?
+H(happy): She made it.
+[pic room:6a5a4a:floor:window | woody sad ; farmer sad | notes .5 1100 .8 ; lantern .82 1330 .5 | Pampa, Texas]
+H: And in a little house in Pampa, Texas, there were a bunch of people in one room. And they had the light bulb on. And it looked like the end of a cigarette. And they were saying goodbye to each other. And there's a twenty-two year old in there, with a guitar. And he's thinking, well, that'd make a song. And it was Woody Guthrie.
+M(shock): THE Woody Guthrie?
+H: "So long, it's been good to know you." He got that from what everybody was saying in that room.
+H: And he wrote a whole album about it. It's called Dust Bowl Ballads. And it's one of the reasons that Bob Dylan picked up a guitar.
+M(sad happy): I sang that at summer camp! I thought that it was a HAPPY song!
+[pic room:7a6a5a:floor:window | reporter determined | newspaper .5 1330 1.0 DUST_BOWL | The next day]
+H: And there was a reporter in Oklahoma, named Robert Geiger. And the next day, he's typing up his story. And he writes about life in "the dust bowl of the continent." And it was just a phrase. He never even used it again, in quite the same way. And that's what we've called it, ever since.
+
+== Part six | The man who talked slow
+[pic room:6a5a5a:floor:columns | bennett determined | paper .82 1330 .8 ; sack .5 1330 .7 dirt | Hugh Bennett]
+H(happy): Okay. So here's our guy. His name's Hugh Hammond Bennett. He's a big farm kid, from North Carolina. And he's a scientist, and what he's a scientist of is dirt.
+M: Dirt.
+H: He loved it. He'd been saying for thirty years that we were killing it. And nobody would listen. The government had put out this little book. And it said that the soil's the one thing we've got that can never be used up.
+H: And Bennett said that he'd never known so much bad information to be packed into one short sentence.
+M(laugh): I like Hugh.
+[pic room:6a5a5a:floor:columns | sen1 tired ; sen2 smug ; bennett determined | clock .5 1330 .7 | Washington, D.C., March 21, 1935]
+H: So let's go back a few weeks, to right before Black Sunday. And he's in Washington, in front of a committee in Congress. And he's asking them to start a whole new office, just to save the soil. And it's his second day of talking. And they're bored. They're yawning. Because it's happening way out in Oklahoma. And they're in Washington.
+H(smug): And Bennett knows something that they don't. He's been getting telegrams, all morning. And there's a storm on the way.
+M(shock beat): No. To WASHINGTON?
+H: It started in New Mexico! And it's been blowing across the entire country, for days! And he knows exactly what time it's going to get there. So he slows down.
+[big HE STALLED | on purpose]
+H(laugh): He talks slower. He goes back over his charts. He asks if there are any more questions. And one of the congressmen looks up. And he says, it's getting dark. Perhaps a rainstorm is brewing. And another one says, perhaps it's dust. And they all get up, and they go over to the window.
+[full sky:red:street:modern +dark | | dustwall .5 1300 .8 | Out the window]
+H: And the sky over the Capitol's turning the color of copper. And the sun goes out. And that's a farm. That's somebody's farm. It's come two thousand miles, to land on their desks.
+[quote It does look like dust. | Hugh Bennett]
+H(smug): And Hugh Bennett walks up next to them. And he looks out, too. And he says, "You know, I think you're right. It does look like dust."
+M(happy cheer): OH MY GOSH!
+H(happy): It's the greatest mic drop in the history of dirt!
+M(laugh): Did it work?
+[big 0 VOTES AGAINST | the Soil Conservation Act, April 1935]
+H: Nobody voted no. Not one person. And then came Black Sunday. And the President signed it, on April 27th. And it was the first law of its kind, anywhere in the world.
+
+== Part seven | How to hold on to the ground
+[pic sky:day:field | bennett happy point ; farmer neutral ; ccc happy | tree .5 1230 .6 ; tree .82 1230 .6 | The fix]
+H: So how do you fix it? Bennett says that you've got to stop plowing in straight lines. If you've got a hill, then you plow around it, like a bathtub ring. So the water stays put. And you plant different things, in strips. And you leave the old stalks in the ground, to hold on.
+H: And you let part of your land rest. You don't plant it at all. You just let the grass come back, and hold everything still.
+H: And the farmers said, my granddad plowed it straight. And so the government paid them. It was a dollar an acre, to try it a new way.
+M(smug): That'll do it.
+[pic sky:day:field | ccc happy ; ccc determined ; fdr happy | tree .3 1230 .7 ; tree .5 1230 .7 ; tree .7 1230 .7 | 220 million trees]
+H(happy): And President Roosevelt had an idea. And everyone laughed at it. He wanted to plant a wall of trees. From Canada, all of the way down to Texas. And they did it. It was regular guys, who needed a job. And they planted two hundred and twenty million trees.
+M(shock): MILLION?
+H(happy): In about seven years! And some of them are still there. You'll be driving through Kansas, and there's a long, straight row of old trees. And you'll know who put them there.
+[pic sky:day:street:modern | farmer sad ; wife sad ; kid sad | car .5 1330 1.1 | Leaving]
+H(sad): But for a lot of people, it was too late. About two and a half million people left the Plains, in those years. And a lot of them headed for California. And people out there called them "Okies." And they didn't mean it nicely. There were police at the state line, telling them to turn around.
+H: But here's something that you don't hear very often. Most of the people in the Dust Bowl stayed. It was about three out of every four. They just hung on.
+M: Through all of that?
+H: Through all of that. They'd shovel out the house in the morning, like it was snow. And then the kids went to school, with a mask on. There were dances. There were weddings. One lady said that they just kept thinking that next year would be better. They called it next year country.
+M(sad): Next year country. Wow.
+[pic sky:storm:field +rain | farmer happy cheer ; kid happy cheer ; wife happy | | The fall of 1939]
+H(happy): And then in the fall of 1939, it rained.
+M(happy): Finally!
+H(happy): And it kept on raining. And people stood outside in it, and they cried.
+
+== Part eight | The ground under your feet
+[big 65% | less soil blowing away, by 1938]
+H: And you know what? It'd already started to work. By 1938, there was sixty-five percent less dirt blowing away. And that was BEFORE it rained. So it wasn't only luck. It was the strips, and the trees, and the grass.
+[pic sky:day:grass | bennett happy ; farmer happy | sack .5 1330 .7 seeds ; tree .82 1230 .8 | Putting it back]
+H: And the government bought up a bunch of the worst land. And they put the grass back. By hand. One seed at a time. And you can go and visit it now. It's called the National Grasslands. There's nearly four million acres of it. And there are buffalo on some of it.
+M(happy): They put the buffalo back.
+H(happy): They put some of the buffalo back.
+[two]
+M: So it's a happy ending.
+H: It's a "be careful" ending. Because we didn't really stop farming out there. We found out that there's a giant lake, under the ground. It's called the Ogallala. And we've been pumping it up. And it's going down. And in some places, it's got maybe fifty years left.
+M(worried): And then what?
+H: And then I hope that we remember this.
+[quote The nation that destroys its soil destroys itself. | President Franklin D. Roosevelt, 1937]
+H: There's a line from Roosevelt, that I think about a lot. "The nation that destroys its soil destroys itself."
+[two]
+M: You know who I keep thinking about? The people who had it right at the start. They said, just leave the grass alone.
+H: And the cowboys said it. And the Comanche knew it. And nobody asked them.
+M(tired): Nobody ever asks them. That's going to be on my gravestone. "Nobody Asked."
+H(laugh): So here's my question for you. Did your family live through this? Because there's a lot of people out there with a grandma who still sets the table with the plates upside down. Tell us about her.
+M(happy wave): And subscribe! And go outside, and say thank you to some grass.
+H(wave happy): We'll see you next time.

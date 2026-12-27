@@ -18,9 +18,9 @@ CAST: farmer elephant outfit=tunic oc=#f0e8d8 hat=turban hc=#f6f0e4
 CAST: marcher tiger outfit=tunic oc=#f6f0e4 hat=turban hc=#ffffff
 CAST: marcher2 deer outfit=tunic oc=#f0e8dc hat=cap hc=#ffffff
 CAST: marcher3 dog outfit=tunic oc=#f6f0e4 hat=cap hc=#ffffff
-CAST: woman cat outfit=dress oc=#c85a7a lashes=yes hat=hood hc=#e88a4a
-CAST: woman2 rabbit outfit=dress oc=#4a8a7a lashes=yes hat=hood hc=#5aa88a
-CAST: naidu lynx outfit=dress oc=#7a3a8a lashes=yes hat=hood hc=#9a5aaa
+CAST: woman cat outfit=dress oc=#c85a7a lashes=yes hat=bandana hc=#e88a4a
+CAST: woman2 rabbit outfit=dress oc=#4a8a7a lashes=yes hat=bandana hc=#5aa88a
+CAST: naidu lynx outfit=dress oc=#7a3a8a lashes=yes hat=bandana hc=#9a5aaa
 CAST: nehru fox outfit=jacket oc=#e8dcc8 hat=cap hc=#ffffff
 CAST: miller husky outfit=suit oc=#c8b890 hat=fieldhat hc=#d8c8a0
 CAST: ansel boar outfit=suit oc=#5a3a4a hat=boater hc=#e8dcc0
@@ -69,7 +69,7 @@ M(angry): They RUINED it?
 H: They ruined it on purpose. So you'd have to go and buy the taxed one.
 M: That's so petty.
 H: And the tax wasn't a huge number. But if you hardly had any money, you felt it, every single time you ate. It didn't matter if you were a Hindu, or a Muslim, or a farmer, or a queen. Everybody ate salt.
-[pic sky:day:grass | brit neutral ; farmer worried | wire .5 1330 .9 ; tree .85 1230 .8 | The Great Hedge]
+[pic sky:day:grass | brit neutral ; farmer worried | tree .42 1260 .7 ; tree .5 1260 .8 ; tree .58 1260 .7 | The Great Hedge]
 H: And here's one of the weirdest things in the entire British Empire. Back in the 1800s, they'd wanted to stop people from sneaking cheap salt from one part of India to another. So they built a wall across the country. And they made it out of plants.
 M: A hedge?
 H: A hedge! It was thorn bushes. It was about ten or twelve feet tall. And it went on for more than a thousand miles. And they had thousands and thousands of men guarding it.
@@ -77,7 +77,7 @@ M(laugh): They put a FENCE around the salt!
 H(laugh): A pokey one! And they gave it up in 1879. But they kept the tax.
 
 == Part two | The man in the homemade clothes
-[pic room:7a6a4a:floor:window | gandhi neutral | paper .5 760 1.5 | Mohandas Gandhi]
+[pic room:7a6a4a:floor:window | gandhi neutral | letter .5 1330 1.0 | Mohandas Gandhi]
 H: And so then there's Gandhi. And you've seen pictures of him. But I think people forget that he was a lawyer. He'd gone to school in London. He'd had a top hat, and he took violin lessons.
 M(laugh): Gandhi had a top hat?
 H: He sure did! And then he moved to South Africa, and he got thrown off of a train, for sitting in first class. And he spent the whole night in a freezing cold station, thinking. And he came out of it as somebody else.
@@ -120,6 +120,10 @@ H: On March 12th, at six thirty in the morning, he walks out of the gate. He's g
 M: And he's sixty.
 H: He's sixty. And he'd told everybody that he wasn't coming home until India was free. He said that he'd rather die like a dog on the road. And thousands of people had stayed up all night outside the gate, just to watch him leave. They all figured he'd be in jail by lunch.
 H: And he walked so fast that the younger guys couldn't keep up. Some of them had to get rides in the carts. He'd do about ten miles in a day. And then he'd spin thread for an hour, and give speeches, and write letters. One day a week, he wouldn't talk at all.
+M: You know what I'd be thinking the whole time? My feet.
+H: He'd tell the younger ones that. If anyone had blisters, he'd have them soak their feet in salt water.
+M(smug): Illegal salt water?
+H(smug): I really hope so.
 [pic sky:day:grass | gandhi happy ; woman happy ; farmer happy wave | flower .5 1330 .7 | Every village on the way]
 H: And here's why he walked. He could've taken a train. It would've been over in a day. But if you walk, then it's twenty-four days. And that's twenty-four days of newspapers.
 M(smug): It's a series.
@@ -167,7 +171,7 @@ H: And so he's in jail. And the next leader gets arrested, too. So it's up to Sa
 H(sad hush): And they walked up to the fence, in rows. In complete silence. And there were about four hundred policemen there, with these long clubs, with steel on the tips. And they hit them. And they went down. And then the next row stepped up. And the next one.
 M(sad): And nobody ran?
 H: Nobody ran. And nobody put up their arms.
-[pic sky:day:sand | miller shock ; woman sad | paper .5 760 1.4 | Webb Miller, reporter]
+[pic sky:day:sand | miller shock ; woman sad | letter .5 1330 1.0 | Webb Miller, reporter]
 H: And there was exactly one foreign reporter there. He was an American, named Webb Miller. And he'd been in wars. And he said that he had to turn away. He counted three hundred and twenty people hurt, in one little shed that they were using for a hospital.
 [quote Not one of the marchers even raised an arm to fend off the blows. | Webb Miller, United Press]
 H: And he went to send his story, and the British stopped it. And he said that he'd fly out of the country and send it from there, and tell everyone that they'd tried to hide it. So they let it through.
@@ -189,15 +193,19 @@ H: So they made a deal. Most of the prisoners got out. And people who lived near
 M: And that was it? They won?
 H: No. And I want to be honest about that. They didn't get independence. Lots of people were mad at him, and they said that he'd settled. The talks in London didn't go anywhere. And the tax stayed on the books until 1947.
 M(sad): So it didn't work?
+H: Not that year. And I think it's okay to say so. We like it when the good guys do one brave thing, and then the credits roll. And it's hardly ever like that. It's one brave thing, and then it's a whole lot of meetings.
 [pic sky:day:street:asia | farmer happy ; woman happy ; marcher happy | | August 15, 1947]
 H: It took seventeen more years. There was a lot more jail, and there was a world war. And when it finally came, the country was split in two, and that was its own horrible story. But everybody who was there said the same thing. Nehru, who became the first prime minister, he said that something changed that spring. People stopped being afraid.
+H: He said that they'd stood up straight. That's how he put it, that they'd straightened their backs.
 H: Because you can only run three hundred million people with a hundred and sixty thousand if they believe that you can.
 
 == Part eight | The longest walk
 [pic sky:day:street:modern | king1 determined ; marcher3 determined | | Alabama, 25 years later]
 H(happy): And one more thing. In the 1950s, there was a young preacher in America, who was reading about all of this. And he said that he was especially moved by the Salt March. And his name was Martin Luther King, Junior.
 M(happy beat): Oh. So it kept walking.
-H(happy): It kept on walking.
+H(happy): It kept on walking. King went to India, in 1959. And he said that he went to other countries as a tourist, but he came to India as a pilgrim. And he'd read all about what they did. How you train for it. How you sit there, and you practice not hitting back. And then they did it at lunch counters, in Nashville, and in Greensboro.
+M: With cameras.
+H(smug): With cameras.
 [two]
 M: What I keep thinking about is how small it was. He could've picked anything. He could've gone to the palace.
 H: And they'd have been ready for it. They had an army for that. They didn't have one single plan for a grandpa, picking up a rock.
