@@ -182,9 +182,16 @@
         "instagram": "set Dec 27 12PM",
         "facebook": "set Dec 27 12PM"
       },
-      "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "status": "partially_verified",
+      "verified_platform_ids": {
+        "youtube": "feDsvvwT0kQ"
+      },
+      "verified_actual_timestamps": {
+        "youtube": "2027-01-05T17:30:00-06:00"
+      },
+      "original_observed_timestamps": {
+        "youtube": "2027-01-31T20:00:00-06:00"
+      }
     },
     {
       "story_id": "202",
@@ -379,9 +386,16 @@
         "instagram": "plan Jan 17 12PM",
         "facebook": "plan Jan 17 12PM"
       },
-      "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "status": "partially_verified",
+      "verified_platform_ids": {
+        "youtube": "7PbMffCf7s4"
+      },
+      "verified_actual_timestamps": {
+        "youtube": "2027-01-18T18:00:00-06:00"
+      },
+      "original_observed_timestamps": {
+        "youtube": "2027-02-01T11:00:00-06:00"
+      }
     },
     {
       "story_id": "191",
