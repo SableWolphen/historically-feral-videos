@@ -987,8 +987,16 @@
         "facebook": "plan Jan 5 3PM"
       },
       "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_platform_ids": {
+        "youtube": "FMhlVBK-L3k"
+      },
+      "verified_actual_timestamps": {},
+      "youtube_url": "https://youtu.be/FMhlVBK-L3k",
+      "original_observed_timestamps": {
+        "youtube": "2027-01-26T11:00:00-06:00"
+      },
+      "youtube_migration_status": "original verified",
+      "source_path": "comic/200-headless-chicken.mp4"
     },
     {
       "story_id": "07",
@@ -1050,8 +1058,16 @@
         "facebook": "set Jan 6 6PM"
       },
       "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_platform_ids": {
+        "youtube": "sjX3vijDNF4"
+      },
+      "verified_actual_timestamps": {},
+      "youtube_url": "https://youtu.be/sjX3vijDNF4",
+      "original_observed_timestamps": {
+        "youtube": "2027-01-26T19:00:00-06:00"
+      },
+      "youtube_migration_status": "original verified",
+      "source_path": "comic/203-berlin-wall-note.mp4"
     },
     {
       "story_id": "16",
@@ -1742,8 +1758,15 @@
         "facebook": "plan Feb 1"
       },
       "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_platform_ids": {
+        "youtube": "_-Hdi0_l3UY"
+      },
+      "verified_actual_timestamps": {},
+      "youtube_url": "https://youtu.be/_-Hdi0_l3UY",
+      "original_observed_timestamps": {
+        "youtube": "2027-02-02T19:00:00-06:00"
+      },
+      "youtube_migration_status": "original verified"
     },
     {
       "story_id": "218",
@@ -1763,8 +1786,15 @@
         "facebook": "plan Feb 1"
       },
       "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_platform_ids": {
+        "youtube": "XrbN8K6LJzE"
+      },
+      "verified_actual_timestamps": {},
+      "youtube_url": "https://youtu.be/XrbN8K6LJzE",
+      "original_observed_timestamps": {
+        "youtube": "2027-02-02T11:00:00-06:00"
+      },
+      "youtube_migration_status": "original verified"
     },
     {
       "story_id": "209",
