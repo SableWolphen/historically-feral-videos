@@ -29,3 +29,24 @@ Ideas for new videos: Rasputin, Haiti, India.
 | GameVideos | 2K | doesn't fit |
 
 Only the funny one fits these videos. The best fit so far is still history trivia (258K).
+
+**Dec 27, 2026, late evening** (Creator Search Insights on the web, five searches)
+
+| Topic | Searches | Change |
+|---|---|---|
+| personal storytime video content | 2.64M | up 41% |
+| storytime 2 parts | 2.59M | steady |
+| horror storytimes | 1.86M | steady |
+| fun time storytime | 1.10M | up 273% |
+| storytimes videos | 421K | up 59% |
+| art history | 227K | up 67% |
+| unexplained mysteries | 188K | up 85% |
+| funny animal videos for kids | 188K | up 70% |
+| unsolved mysteries and cases | 173K | steady |
+| dark history | 169K | steady |
+| historical stories | 142K | steady |
+| random fun facts | 131K | steady |
+| viking history | 123K | steady |
+| food history | 117K | steady |
+
+**Picked: #storytime.** It is the biggest one that truly fits every video. YouTube shows 10M videos using it.

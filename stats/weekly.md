@@ -105,3 +105,7 @@ Rules read Dec 27, 2026: https://www.tiktok.com/creator-academy/article/creator-
 
 - TikTok: 48 waiting, last one Jan 20 (24 days).
 - YouTube Shorts: last one Feb 15 (50 days). Long videos: 4 waiting (Jan 3, Jan 10, Feb 7, Feb 28).
+
+### Hashtag change, late evening Dec 27 (owner approved)
+
+All 99 scheduled YouTube Shorts now have #storytime in place of #furrytok; watch whether views change. The 48 scheduled TikTok posts still have #furrytok because TikTok says "Scheduled posts cannot be edited." Newer TikTok posts in the queue have #storytime.
