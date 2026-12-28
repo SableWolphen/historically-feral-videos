@@ -551,8 +551,16 @@
         "facebook": "plan Dec 30 3PM"
       },
       "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_platform_ids": {
+        "youtube": "eS4ge83pGvM"
+      },
+      "verified_actual_timestamps": {},
+      "source_path": "ready/46-eiffel-tower-con.mp4",
+      "youtube_url": "https://youtu.be/eS4ge83pGvM",
+      "original_observed_timestamps": {
+        "youtube": "2027-01-11T19:00:00-06:00"
+      },
+      "youtube_migration_status": "pending move"
     },
     {
       "story_id": "55",
@@ -656,8 +664,16 @@
         "facebook": "plan Jan 28 7PM"
       },
       "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_platform_ids": {
+        "youtube": "edCBqJdy8Vs"
+      },
+      "verified_actual_timestamps": {},
+      "source_path": "ready/11-endurance.mp4",
+      "youtube_url": "https://youtu.be/edCBqJdy8Vs",
+      "original_observed_timestamps": {
+        "youtube": "2027-01-12T19:00:00-06:00"
+      },
+      "youtube_migration_status": "pending move"
     },
     {
       "story_id": "12",
