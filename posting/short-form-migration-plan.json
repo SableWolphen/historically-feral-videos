@@ -1327,17 +1327,19 @@
         "instagram": "plan Jan 29 9PM",
         "facebook": "plan Jan 29 9PM"
       },
-      "status": "requires_live_reconciliation",
+      "status": "partially_verified",
       "verified_platform_ids": {
         "youtube": "o8rbr-w2pBk"
       },
-      "verified_actual_timestamps": {},
+      "verified_actual_timestamps": {
+        "youtube": "2027-03-18T17:00:00-05:00"
+      },
       "source_path": "ready/25-tulip-mania.mp4",
       "youtube_url": "https://youtu.be/o8rbr-w2pBk",
       "original_observed_timestamps": {
         "youtube": "2027-01-11T11:00:00-06:00"
       },
-      "youtube_migration_status": "original verified, pending move"
+      "youtube_migration_status": "Public schedule reopened and verified Dec 28, same ID"
     },
     {
       "story_id": "196",
@@ -1377,17 +1379,19 @@
         "instagram": "plan Jan 29 12PM",
         "facebook": "plan Jan 29 12PM"
       },
-      "status": "requires_live_reconciliation",
+      "status": "partially_verified",
       "verified_platform_ids": {
         "youtube": "fIa8JedOLSc"
       },
-      "verified_actual_timestamps": {},
+      "verified_actual_timestamps": {
+        "youtube": "2027-03-22T18:00:00-05:00"
+      },
       "source_path": "ready/29-greenland-name.mp4",
       "youtube_url": "https://youtu.be/fIa8JedOLSc",
       "original_observed_timestamps": {
         "youtube": "2027-01-12T11:00:00-06:00"
       },
-      "youtube_migration_status": "original verified, pending move"
+      "youtube_migration_status": "Public schedule reopened and verified Dec 28, same ID"
     },
     {
       "story_id": "50",
