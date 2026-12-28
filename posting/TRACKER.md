@@ -206,6 +206,8 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 | 14 | What the Movies Leave Out About the Mutiny on the Bounty | plan Apr 25 9AM | not yet |  |
 | 12 | The Ship That Flattened a City in Seconds | plan May 2 9AM | not yet |  |
 | 15 | The Day the Roman Empire Finally Ended | plan May 9 9AM | not yet |  |
+| 21 | Something in These Woods Killed 100 People | plan May 16 9AM | yes |  |
+| 22 | They Said a Dead Man Was Knocking in Their Cellar | plan May 23 9AM | yes |  |
 
 ## Notes
 

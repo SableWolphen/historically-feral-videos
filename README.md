@@ -49,6 +49,8 @@ One every Sunday at 10 AM Central, on YouTube only. If it says 📅 or ✅ it is
 | 14 | What the Movies Leave Out About the Mutiny on the Bounty | 🛠️ Being made, planned for Apr 25 9AM |  |
 | 12 | The Ship That Flattened a City in Seconds | 🛠️ Being made, planned for May 2 9AM |  |
 | 15 | The Day the Roman Empire Finally Ended | 🛠️ Being made, planned for May 9 9AM |  |
+| 21 | Something in These Woods Killed 100 People | ⏳ Not uploaded yet, planned for May 16 9AM |  |
+| 22 | They Said a Dead Man Was Knocking in Their Cellar | ⏳ Not uploaded yet, planned for May 23 9AM |  |
 
 ## Every Short
 

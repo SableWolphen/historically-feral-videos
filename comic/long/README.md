@@ -30,3 +30,5 @@ Each video has four files with the same name: `.mp4` (the video), `.jpg` (the th
 | 18 | <img src="18-the-vikings-who-vanished.jpg" width="240"> | **The Vikings Who Vanished From Greenland** | `18-the-vikings-who-vanished.mp4` | 15:03 | Old style, being remade |
 | 19 | <img src="19-america-turned-to-dust.jpg" width="240"> | **The Day the Sky Turned to Dust** | `19-america-turned-to-dust.mp4` | 14:58 | Old style, being remade |
 | 20 | <img src="20-the-poisoned-alcohol.jpg" width="240"> | **When the Government Poisoned Alcohol on Purpose** | `20-the-poisoned-alcohol.mp4` | 15:13 | 📅 Uploaded, scheduled Jan 3 9AM. Do not upload again |
+| 21 | <img src="21-the-beast.jpg" width="240"> | **Something in These Woods Killed 100 People** | `21-the-beast.mp4` | 15:30 | ⏳ Finished, not uploaded. Creepy one, no day picked by the owner yet |
+| 22 | <img src="22-the-knocking.jpg" width="240"> | **They Said a Dead Man Was Knocking in Their Cellar** | `22-the-knocking.mp4` | 15:11 | ⏳ Finished, not uploaded. Creepy one, no day picked by the owner yet |
