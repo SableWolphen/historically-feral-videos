@@ -1,5 +1,5 @@
 TITLE: They Said a Dead Man Was Knocking in Their Cellar
-THUMB: IT KNOCKED BACK | WHO'S THERE? | her worried | kate shock | room:4a4048:floor:window / / ghost .5 1330 1
+THUMB: IT KNOCKED BACK | WHO'S THERE? | her worried | kate shock | sky:night:grass:trees:moon / / ghost .5 1330 1
 LOOK: engraving
 ACCENT: #7ae0ff
 DARK: #0e1020
