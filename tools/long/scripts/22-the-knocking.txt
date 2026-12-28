@@ -1,0 +1,275 @@
+TITLE: They Said a Dead Man Was Knocking in Their Cellar
+THUMB: IT KNOCKED BACK | WHO'S THERE? | her worried | kate shock | room:4a4048:floor:window / / ghost .5 1330 1
+LOOK: engraving
+ACCENT: #7ae0ff
+DARK: #0e1020
+LITE: #8a98b8
+CREEPY: yes
+MUSIC: creepy haunted creepy ticking haunted creepy haunted
+DESC: In 1848, two girls in New York asked the thing in their walls to knock back. It did. Then it said it was dead, and buried in the cellar. This is the true story of the Fox sisters, and the secret they kept for forty years.
+TAGS: #history #storytime #foxsisters #creepy #ghoststory
+SOURCE: Smithsonian Magazine https://www.smithsonianmag.com/history/the-fox-sisters-and-the-rap-on-spiritualism-99663697/
+SOURCE: HISTORY https://www.history.com/articles/ghost-hoax-spiritualism-fox-sisters
+SOURCE: HistoryNet https://historynet.com/teenage-mediums-out-foxed-the-public/
+SOURCE: McGill University https://www.mcgill.ca/oss/node/12149
+SOURCE: Wikipedia, "Fox sisters" https://en.wikipedia.org/wiki/Fox_sisters
+CAST: maggie fox outfit=dress oc=#5a4a7a lashes=yes hairstyle=long hair=#7a3a24
+CAST: kate fox outfit=dress oc=#4a6a6a lashes=yes hairstyle=long hair=#4a2a1a
+CAST: maggie2 fox outfit=dress oc=#1c1a24 lashes=yes hat=bonnet hc=#1c1a24
+CAST: kate2 fox outfit=dress oc=#3a2a34 lashes=yes hat=bonnet hc=#2a2028
+CAST: leah fox outfit=dress oc=#8a2f4a lashes=yes hairstyle=long hair=#1c1418
+CAST: mom fox outfit=dress oc=#7a6a5a lashes=yes hat=bonnet hc=#e8dcc8
+CAST: dad fox outfit=coat oc=#4a4a3a hat=cap hc=#3a3a30 acc=beard
+CAST: nei goat outfit=coat oc=#5a5a4a hat=fieldhat hc=#4a3e30
+CAST: nei2 sheep outfit=dress oc=#6a5a7a lashes=yes hat=bonnet hc=#d8ccb8
+CAST: doc owl outfit=suit oc=#2c3440 glasses=yes
+CAST: doc2 badger outfit=suit oc=#3a3a30 glasses=yes
+CAST: gre lion outfit=suit oc=#4a4a52 glasses=yes
+CAST: coop bear outfit=suit oc=#5a4632 hat=tophat hc=#2a2024
+CAST: kane husky outfit=coat oc=#2c4a6a hat=furhat hc=#5a4a3a
+CAST: mary cat outfit=dress oc=#2a2430 lashes=yes hat=bonnet hc=#2a2430
+CAST: abe greyhound outfit=suit oc=#22202a hat=tophat hc=#1a1820 acc=beard
+CAST: rep weasel outfit=suit oc=#5a5030 hat=boater hc=#c8b070
+CAST: wid sheep outfit=dress oc=#201c28 lashes=yes hat=bonnet hc=#201c28
+CAST: wid2 dog outfit=suit oc=#22202a
+CAST: kid raccoon outfit=tunic oc=#6a5a4a hat=cap hc=#4a3e34
+SAY: Hydesville=Hides-vill
+SAY: Rosna=Roz-nuh
+SAY: Leah=Lee-uh
+SAY: Kane=Kayn
+SAY: Splitfoot=Split-foot
+
+[full room:4a4048:floor:window +night | | ghost .5 1330 1.1 | New York, 1848]
+H(hush): It's the middle of the night. You're in bed. And something's knocking, inside the wall.
+M(worried): It's the pipes.
+H: It's 1848. You don't have pipes.
+M(shock): Oh no.
+H(hush): So a little girl sits up. And she snaps her fingers. And something knocks back. The same number of times.
+M(shock): Nope. We're moving.
+[big EIGHT MILLION | people who ended up believing]
+H: That's a real thing that somebody really reported, in a real house. And it turned into a religion. Millions of people. Séances at the White House. And it all goes back to two girls, in one bedroom.
+M: And were they really talking to a ghost?
+H(smug): One of them finally told everybody. In front of two thousand people. She took off her shoe.
+M: Her shoe?
+H(smug beat): We'll get there.
+
+== Part one | The house in Hydesville
+[map -76,42.6,8 | Hydesville*,-77.05,43.08 ; Rochester,-77.6,43.15 ; New York City,-74,40.7 ; Buffalo,-78.87,42.88 | | A tiny place in New York]
+H: So there's this tiny little place called Hydesville, in the state of New York. And in the winter, a family named Fox moves in to a rented house. They're regular people. They go to church. And they've got two girls at home. Maggie's fourteen. And Kate's eleven.
+M: Wait. Their name's Fox?
+H(laugh): Their name is Fox. We didn't even have to do anything.
+[pic sky:night:grass:trees:moon | | house .5 1330 1.1 ; eyes .5 1230 .3 | People said the house was strange]
+H: And that March, they start hearing things. At night. Knocking. Thumps. It sounded like somebody moving the furniture around. And the dad gets up, and he checks every door, and every window. And there's nobody there.
+M(worried): I'd rather there was somebody there. Actually, no. I wouldn't.
+H(hush): And people said that the house already had a story. That the last family who lived there moved out, because they'd heard it, too.
+M(shock): And nobody mentioned that before they signed the lease?
+H: Nobody mentioned that.
+H: And it goes on for days. And nobody's sleeping. And then it's March 31st. It's a Friday. And they're so tired that they all go to bed early, before it's even dark.
+[pic room:4a4048:floor:window +night | kate happy ; maggie happy ; mom worried | bed .5 1370 .8 | Everybody in one room]
+H: And they're all in one room, because everyone's scared. And it starts up again. And Kate, who's eleven, talks to it. She calls it Mr. Splitfoot.
+M: Who's Mr. Splitfoot?
+H(beat): That's a nickname for the devil.
+M(shock): KATE.
+H: And she snaps her fingers. And it knocks back, the same number. And then Maggie claps, four times. And it knocks four times.
+
+== Part two | Count fifteen
+[pic room:4a4048:floor:window +night | mom determined point ; kate neutral | | The mom starts asking questions]
+H: And now the mom gets involved. And she wants to test it. So she asks it something that a stranger wouldn't know. She says, how old are my kids? And it knocks out their ages. One at a time. All of them. In order.
+M(shock): What?
+H(hush): And then it stops. And then it knocks three more times. And that's the baby who died.
+M(worried): I've got goosebumps. I've got actual goosebumps.
+H: So she says, are you a spirit? If you are, knock twice. Knock, knock.
+[pic room:4a4048:floor:window +night | nei shock ; nei2 shock ; mom worried | | They get the neighbors]
+H: So they run and get the neighbors. In the middle of the night. And the whole street's packed into this bedroom. And the neighbor says, okay, how old am I? And it knocks thirty-three times. And she's thirty-three.
+M: Okay. But neighbors know how old you are.
+H(smug): Hold on to that.
+[full room:3a3438:floor:stone +dark | | shadow .5 1420 1.2 | "Were you murdered?"]
+H(hush): And then they start asking who it is. One knock at a time. And it says that it's a man. And he used to be a peddler. He went from house to house, selling things out of a box. And he came to this house. And somebody killed him, for his money. And he's buried in the cellar.
+M(shock): In THAT cellar? The one they're standing on?
+H: The one that they're standing on.
+[pic room:3a3438:floor:stone | nei determined ; dad determined | pit .5 1450 1 | So they start digging]
+H: So the men go down there with shovels. And they dig. And at first, the hole keeps filling up with water. But later, people said they found some hair, and some little bits of bone.
+M(worried): Human bone?
+H: They said so. Nobody could really prove it. And there was a name, too. Charles Rosna. And people looked for him, and they never found out if anybody with that name ever existed.
+M: So nobody was missing.
+H: Nobody was missing.
+
+== Part three | Leah
+[pic sky:dusk:street:euro | leah smug ; kate worried ; maggie worried | | The big sister]
+H: So hundreds of people start showing up at this house, just to listen. And the family can't take it. And they send the girls away. And they end up in Rochester. With their big sister, Leah. She's in her thirties, and her husband left her. And she teaches piano to pay the rent.
+M: And does the knocking stop?
+H(hush): The knocking goes with them.
+M(worried): So it's not the house.
+H: It's not the house. It's the girls.
+[pic room:4a3a52:floor:curtain | leah smug point ; kate neutral ; maggie neutral | seance .5 1450 .8 | Leah has an idea]
+H: And Leah looks at her two little sisters. And she looks at her rent. And she figures out that people would pay for this.
+M(smug): There it is.
+H: And they come up with a whole alphabet. You say the letters out loud, and it knocks when you get to the right one. So now it can spell. So you can sit down at a table, in the dark, and you can talk to somebody that you lost.
+M(sad): Oh. I see why that worked.
+H(sad): This was a time when so many families had lost a kid. And they'd say, are you there? And it'd knock.
+[pic room:5a2a34:floor:curtain | leah smug wave ; maggie neutral ; kate neutral | | Corinthian Hall, November 14, 1849]
+H: And in November of 1849, Leah rents the biggest hall in Rochester. And four hundred people buy tickets. And the girls just stand there, on the stage. And the knocks come out of the floor. Out of the walls. People said that they could feel them, through their shoes.
+M: Did anybody check them?
+H: Oh, yes. There was a whole committee. And they put the girls in a private room, and some women checked under their clothes, to see if they were hiding anything. And they couldn't find a thing.
+M(worried): So there's nothing up their sleeves.
+H(smug): Nothing up their sleeves.
+
+[pic sky:dusk:street:euro | nei angry point ; leah determined | | Not everybody clapped]
+M: And did everyone just believe it?
+H: No. Some people were furious. They thought it was the devil. At one of those shows, a bunch of people rushed the stage, and set off firecrackers. And somebody had to get the girls out of there.
+M(worried): They're kids.
+H: They're kids. And think about being them. You've got this secret. And the whole city's yelling about it. And your big sister's selling tickets. When do you say, just kidding?
+M(sad): You don't. You can't.
+H: And every night, it gets a little harder to stop.
+
+== Part four | Everybody wants to talk to the dead
+[pic room:4a3a52:floor:curtain | gre neutral ; coop neutral ; maggie smug | seance .5 1450 .8 | New York City, 1850]
+H: So then they go to New York City. They get a suite in a big hotel on Broadway. And it's a dollar a person, three times a day. And the famous people come. Horace Greeley, who runs one of the biggest newspapers in the country. James Fenimore Cooper, who wrote The Last of the Mohicans.
+M: So these aren't silly people.
+H: Not at all. They're some of the smartest people in America. And a lot of them walked out of there not knowing what to think.
+[list Who came knocking | Benjamin Franklin | Dead senators | Lost husbands and wives | Lost children]
+H: And the spirits get fancier. Now they're not just knocking. Benjamin Franklin shows up.
+M(laugh): Of course he does.
+H(laugh): He was very supportive. And Kate can write a message from one spirit, while she's saying a different message, out loud, from another one. And sometimes the writing comes out backwards. So you've got to hold it up to a mirror.
+M(worried): Okay, that's creepy. I don't care how she's doing it. That's creepy.
+[pic sky:dusk:street:euro | wid happy ; wid2 happy ; nei2 happy | | Copycats]
+H: And then other people start hearing knocks. Suddenly there's a medium in every town. Tables are floating. Trumpets are playing by themselves, in the dark. And it's got a name now. It's called Spiritualism.
+M: Because two kids couldn't sleep.
+H: Because two kids couldn't sleep.
+[pic room:4a3a52:floor:curtain | wid sad ; kate neutral | seance .5 1450 .8 | What a séance was like]
+H: And picture what it's like. The curtains are closed. The lamp's turned way down. And there's thirty people, all squeezed around one big table. And everybody's holding hands. And nobody's allowed to let go.
+M: So nobody can check anything.
+H(hush): And it's quiet for a really long time. And then something touches your shoulder.
+M(worried): I would leave. I'd leave through the wall.
+
+[pic room:4a4038:floor:shelf | doc determined ; doc2 determined | | Buffalo, 1851]
+H: And some doctors in Buffalo aren't buying it. And they go and watch. Really closely. And they notice something. So they ask the sisters to sit with their feet up, on cushions.
+M: And?
+H(hush beat): And the ghost goes quiet.
+M(smug): Oh, does he now.
+H: They sat there, and sat there. Nothing. And they wrote it up. They said, it's their joints. They're cracking them, like you crack your knuckles.
+M: So it's over. They got caught.
+H: And they weren't the only ones who figured it out. A few years later, a newspaper in Boston offered five hundred dollars to anybody who could prove it was real. And the sisters tried. And they didn't get the money.
+M(smug): So now it's really over.
+H: You'd think so. And nobody cared.
+M(shock): What do you mean, nobody cared?
+H(sad): Because if the doctors are right, then that wasn't your little boy.
+M(sad): Oh.
+
+== Part five | The explorer
+[pic sky:snow:snow | kane smug | | Elisha Kent Kane]
+H: So Maggie grows up. And when she's about nineteen, she meets a guy. And he's a big deal. He's an Arctic explorer, named Elisha Kane. And he comes to a séance, and he falls for her.
+M(happy): Aw.
+H: And he doesn't believe any of it. He writes her these letters, and he begs her to quit. He calls it a life of dreary sameness, and suspected deceit.
+M: That's the most polite way anyone's ever said, I know you're faking it.
+H: And she wants to quit. She does. She stops. He pays for her to go to school. And they get married, in secret, because his family's too fancy for her.
+M(worried): Why do I feel like this doesn't end well?
+H(sad): Because he died. In 1857. He was thirty-seven. And his family wouldn't accept that they'd ever been married.
+M(angry): Oh, come on.
+H(sad): And she started drinking. And she'd quit all of it, for him. But she was broke. And it's the only thing that she'd ever been taught to do.
+M(sad): So she goes back.
+H: So she goes back.
+
+== Part six | The banker's wife
+[pic room:4a3a52:floor:curtain | wid2 sad ; kate2 neutral | seance .5 1450 .9 | Charles Livermore, New York banker]
+H: And meanwhile, there's Kate. And Kate's the scary one. She always was. And in the 1860s, there's a rich banker in New York, named Charles Livermore. And his wife just died.
+M(sad): Oh no.
+H: And he pays Kate to bring her back.
+M(worried): To send a message.
+H(hush beat): No. To bring her back.
+M(shock): What?
+H(hush): So they'd sit in the dark, in a locked room. And after a while, there'd be this glow. And a woman would be standing there. And he'd swear that it was her. And he went back, over and over.
+M(worried): But who was it?
+H: Nobody ever caught anybody. But you've got a dark room. And you've got a guy who wants it to be true, more than he's ever wanted anything.
+M(sad): I don't think I'd have turned the lights on, either.
+H: And one time, Benjamin Franklin showed up, and signed his name on a card.
+M(laugh): He is SO busy.
+H(laugh): He's got a full schedule. And later on, a banker even paid for Kate to go to England. And she met a lawyer there, and she got married, and she had two little boys.
+M: So for a minute there, she's okay.
+H(sad): For a minute. And then he died, too.
+
+== Part seven | The White House
+[pic sky:night:grass:trees:moon | | grave .2 1330 .7 ; grave .4 1330 .7 ; grave .6 1330 .7 ; grave .8 1330 .7 | 1861 to 1865]
+H(sad): And while all of that's going on, there's a war. The Civil War. Around seven hundred thousand people die. And most of them died far away from home. A lot of families never got a body back. They never got to say goodbye.
+M(sad): And somebody's telling them that they can.
+H: And somebody's telling them that they can. Even at the White House. Mary Todd Lincoln had lost her little boy, Willie. He was eleven. And she held séances in there, to try and find him.
+M: And what did Abe think?
+H: He didn't believe in it. But he loved her. And he let her.
+[pic room:4a3a52:floor:curtain | kate2 neutral ; wid sad | ghost .5 1290 .9 | The movement explodes]
+H: And it wasn't only here. Over in England, when Queen Victoria's husband died, she held them, too, at the palace. So by the 1880s, people guessed that there were eight million believers, in America and in Europe. There were newspapers for it. There were churches for it.
+M: And the girls must be rich.
+H: Leah was. Leah married a wealthy insurance man. And Maggie and Kate were a mess. They were both drinking. They were both widows. And in 1888, Leah and her friends started saying that Kate was a bad mother. And that she couldn't take care of her kids.
+M(angry): Her own sister?
+H(angry): Her own sister. And that's when Maggie decided that she was done.
+
+== Part eight | The shoe
+[full room:5a2a34:floor:curtain | maggie2 determined | | October 21, 1888]
+H: October 21st, 1888. It's a Sunday night. It's a huge theater in New York City. And two thousand people are packed in there. And half of them are cheering, and half of them are hissing. And Kate's sitting there, watching.
+M(worried): I'm so nervous for her.
+H: And Maggie walks out. She's all in black. And she tells them. It was a trick. All of it. Since she was a kid.
+[quote When I began this deception, I was too young to know right from wrong. | Maggie Fox, 1888]
+H: She said, "When I began this deception, I was too young to know right from wrong."
+M(sad): She was fourteen.
+H: And they say, prove it. So some doctors come up on the stage. And she takes off her shoe. And she puts her foot up on a little wooden stool.
+M(worried): No way.
+H(hush): And it gets really, really quiet. You can hear people breathing.
+[full room:5a2a34:floor:curtain +dark | maggie2 neutral | | ...]
+H(hush beat): Knock.
+M(shock): No.
+H: Knock, knock, knock. And it's in the floor. It's in the ceiling. It's up in the balcony. Everywhere in that whole giant theater.
+M(shock): It's her TOE?
+H(laugh): It's her big toe!
+M(laugh): Forty years! The White House! It's a TOE!
+[pic room:4a4048:floor:window +night | kate happy ; maggie happy | | How it really started]
+H: So here's how it started. They were bored, and they wanted to scare their mom. So they tied an apple to a string. And they'd bounce it on the floor, in the dark. And it'd go thump, thump, thump. And they'd yank it back into the bed.
+M(laugh): That's so good. That's such a good prank.
+H: And then Kate figured out that she could crack her toes. And if your foot's touching a wooden floor, the sound goes everywhere. And do you remember what day it was? The night that they called the neighbors?
+M: March 31st.
+H(smug): The night before April Fools'.
+M(shock): No!
+H: And their mom never even thought of that. And then the whole neighborhood's in the bedroom. And the men are digging up the floor. And two little girls are too scared to say anything. And then it's too late. And then it's forty years.
+
+== Part nine | But
+[two]
+M: Okay. So that's it. It was fake. Case closed.
+H: Well.
+M(worried): What do you mean, "well"?
+[pic sky:dusk:street:euro | wid angry ; nei2 angry | newspaper .5 1330 1 FRAUD! | The next morning]
+H: So it's in all the papers. They called it a death blow. You'd think that every single person in the country would go, oh. Okay. It was a toe. And the believers just said that she was lying.
+M: She showed them the toe!
+H: They said that she needed the money. They said that bad spirits made her do it. And one medium asked a ghost about it. And the ghost said that it was fine, and to ignore her.
+M(laugh): Well, if the ghost says so.
+
+[pic room:4a4048:floor:window +night | maggie2 tired | newspaper .75 1330 1 | One year later]
+H: So a year later, she took it back.
+M(shock): She what?
+H: She said that she'd been lying about lying. She said that she only did it for the money. And a reporter had offered her fifteen hundred dollars. That's true. And that's a lot of money in 1888.
+M: So was she lying the first time, or the second time?
+H: I mean. Two thousand people heard the toe. But she was broke again. And séances were the only thing that ever paid. So she went back to the table.
+[pic sky:night:grass:trees:moon | | grave .3 1330 .9 ; grave .5 1330 .9 ; grave .7 1330 .9 | 1890, 1892, 1893]
+H(sad): And within five years, all three of them were gone. Leah died in 1890. Kate died two years later. And then Maggie, the next spring. She was living in somebody else's house, on charity.
+M(sad): They were just kids playing a joke.
+H(sad): They were just kids playing a joke. And nobody ever let them stop.
+[full room:3a3438:floor:stone +dark | | shadow .5 1420 1.1 | One last thing]
+H(hush beat): And there's one more thing.
+M(worried): Why are you whispering?
+H(hush): Because in 1904, the old house was empty. People called it the spook house. And some kids were playing down in the cellar. And part of a wall fell down.
+M(worried): Don't.
+H(hush): And there were bones behind it.
+M(shock): No. NO. Are you telling me there was a guy?!
+H: And it was in all of the papers. They found him. The peddler. He was real. And then, a few years later, another doctor finally went and took a good look at them.
+M: And?
+H(beat): There were a few ribs. And some of them were chicken.
+M(laugh): CHICKEN?
+H(laugh): It looks like somebody put them there as a joke. Maybe a neighbor.
+M(laugh): So it started with a prank, and it ended with a prank.
+H: It did. But I'll tell you the part that I can't shake. It's that first night. It knocked out every kid's age. And then it stopped. And then it did three more, for the baby.
+M(sad): Kate and Maggie knew about the baby.
+H(hush): Of course they did. That was their family, too.
+[two]
+M: So if you'd been in that room, would you have believed it?
+H: In the dark? With my whole family crying? Honestly? Yeah. I think so.
+M: So what about you? If something knocked back, would you ask it another question? Or would you leave?
+H: Tell us in the comments. And subscribe, if you like it when we scare you with things that are true.
+M(worried): Was that you?
+H(hush beat): No.

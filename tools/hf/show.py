@@ -80,7 +80,7 @@ def parse(name):
     for ln in open(f'/home/claude/hf/tools/long/scripts/{name}.txt', encoding='utf8'):
         ln = ln.strip()
         if not ln or ln.startswith('#'): continue
-        m = re.match(r'(TITLE|THUMB|LOOK|ACCENT|DARK|LITE|MUSIC|DESC|TAGS|SOURCE|CAST|YEAR|SAY): *(.*)', ln)
+        m = re.match(r'(TITLE|THUMB|LOOK|ACCENT|DARK|LITE|MUSIC|DESC|TAGS|SOURCE|CAST|YEAR|SAY|CREEPY): *(.*)', ln)
         if m:
             k, v = m[1].lower(), m[2]
             if k == 'cast':

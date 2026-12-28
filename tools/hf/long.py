@@ -20,6 +20,7 @@ RR.draw_bg = draw_bg
 def load(n):
     for m in sorted(glob.glob('gags*.py')): importlib.import_module(m[:-3])
     sc = glob.glob(f'{ROOT}comic/scripts/{n}-*.md')[0]; meta, rows = RR.parse_script(sc); st = RR.load_story(f'{ROOT}tools/stories/{n}.py'); return rows, st, RR.make_cast(st.CAST), dict(OP.GAGS[n])
+GRADE = [None]   # creepy.grade when a script says CREEPY: yes
 def paint_row(ctx, n, row, rd, sh, cast, gm, ri, t, tr, ts, u, cache, mood):
     bg = row.get('bg', ''); k = sh['kind']; close = k in 'cxt'; low = (90 if rd['bubble'] or rd['big'] else 0) if not close else 40
     if ri in gm: gm[ri].paint(ctx, tr, S.text, S.text_width)
@@ -61,6 +62,7 @@ def paint_row(ctx, n, row, rd, sh, cast, gm, ri, t, tr, ts, u, cache, mood):
         ctx.restore(); md = RR.mood_of(row)
         if bg.startswith(('sky', 'burst')): RR.motes(ctx, md, t)
         ctx.set_source_surface(RR.overlay(md), 0, 0); ctx.paint()
+        if GRADE[0]: GRADE[0](ctx, t, W, H)
         if rd['bubble'] and heads and tr > .4:
             who = row.get('bubble_char'); h = next((h for h in heads if h[4] == who), heads[0] if not who else None)
             if h: S.bubble(ctx, rd['bubble'], h[0] + (330 if h[0] < W / 2 + 1 else -330), 560, h[0], h[1] + 40, scale=pop(tr - .4))

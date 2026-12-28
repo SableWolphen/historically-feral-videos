@@ -1,6 +1,6 @@
 # Historically Feral: which video is where
 
-Last updated December 27, 2026. It is updated every time something is uploaded or scheduled.
+Last updated December 28, 2026. It is updated every time something is uploaded or scheduled.
 
 ✅ posted  ·  📅 scheduled in the app  ·  ⏳ planned, not loaded into the app yet  ·  🔎 its day has passed, not checked yet  ·  ➖ not going there on purpose  ·  ❌ missing
 
@@ -15,13 +15,13 @@ Last updated December 27, 2026. It is updated every time something is uploaded o
 
 | Day | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|
-| **Sun Dec 27** | ✅ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 Army Cadets Rioted Over Eggnog on Christmas 🥛 | ⏳ Christmas Was Illegal in Boston 🚫🎄<br>📅 The Plague That Made People Dance for Days 💃<br>📅 He Told His Kidnappers to Charge MORE 💀 | ⏳ Christmas Was Illegal in Boston 🚫🎄<br>📅 The Plague That Made People Dance for Days 💃<br>📅 He Told His Kidnappers to Charge MORE 💀 |
 | **Mon Dec 28** | 📅 They Threw Three Officials Out a Castle Window 🪟<br>📅 He Walked Out of the Louvre With the Mona Lisa 🖼️ | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>📅 The Army Went to War With Birds. The Birds Won. 🪶 | ⏳ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 He Won Olympic Gold on Rat Poison 🏅<br>📅 When Cleveland Released 1.5 Million Balloons 🎈 | ⏳ Army Cadets Rioted Over Eggnog on Christmas 🥛<br>📅 He Won Olympic Gold on Rat Poison 🏅<br>📅 When Cleveland Released 1.5 Million Balloons 🎈 |
 | **Tue Dec 29** | 📅 Russia Made Men Pay to Keep Their Beards 🧔<br>📅 The Girls Who Glowed in the Dark ☢️ | 📅 Russia Made Men Pay to Keep Their Beards 🧔<br>📅 This War Lasted 38 Minutes ⏱️ | 📅 The Part of Pompeii Nobody Tells You 🌋<br>📅 They Put a Dead Pope on Trial 💀<br>⏳ Why Japan Eats KFC on Christmas 🍗🎄 | 📅 The Part of Pompeii Nobody Tells You 🌋<br>📅 They Put a Dead Pope on Trial 💀<br>⏳ Why Japan Eats KFC on Christmas 🍗🎄 |
 | **Wed Dec 30** | 📅 This Horse Had a Marble House and Servants 🐎<br>📅 This Dog Waited at a Train Station for 10 Years 🐕 | 📅 This Dog Waited at a Train Station for 10 Years 🐕<br>📅 They Won a War and Took a Bucket 🪣 | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>📅 Napoleon Got Chased Off by Bunnies 🐰<br>⏳ Enemies Stopped a War to Sing 🎄 | 📅 The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗<br>⏳ He Sold the Eiffel Tower. It Wasn't His. 🗼<br>📅 Napoleon Got Chased Off by Bunnies 🐰<br>⏳ Enemies Stopped a War to Sing 🎄 |
 | **Thu Dec 31** | 📅 Why We Drop a Giant Ball on New Year's Eve 🎆<br>📅 Why Spain Eats 12 Grapes at Midnight 🍇 | 📅 Why We Drop a Giant Ball on New Year's Eve 🎆<br>📅 Why Spain Eats 12 Grapes at Midnight 🍇 | 📅 The Pony Express Only Lasted a Year and a Half 🐎<br>⏳ Why We Drop a Giant Ball on New Year's Eve 🎆<br>📅 Why Spain Eats 12 Grapes at Midnight 🍇 | 📅 The Pony Express Only Lasted a Year and a Half 🐎<br>⏳ Why We Drop a Giant Ball on New Year's Eve 🎆<br>📅 Why Spain Eats 12 Grapes at Midnight 🍇 |
 | **Fri Jan 1** | 📅 The King Who Got Slapped Every New Year 👋<br>📅 The Year That Lasted 445 Days 📅 | 📅 The King Who Got Slapped Every New Year 👋<br>📅 The Year That Lasted 445 Days 📅 | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 The King Who Got Slapped Every New Year 👋<br>⏳ Astronauts Reported Santa as a UFO 🛸🎅 | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 The King Who Got Slapped Every New Year 👋<br>⏳ Astronauts Reported Santa as a UFO 🛸🎅 |
 | **Sat Jan 2** | 📅 Their Ship Sank in Antarctica. Nobody Was Coming. 🧊<br>📅 A Newspaper Said There Were Bat-People on the Moon 🌙 | 📅 A Newspaper Said There Were Bat-People on the Moon 🌙<br>📅 This King Gave Away So Much Gold It Crashed a City 💰 | 📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️<br>📅 He Survived Hiroshima. Then He Went Home to Nagasaki.<br>⏳ The First Christmas Card Caused a Scandal 💌🍷 | 📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️<br>📅 He Survived Hiroshima. Then He Went Home to Nagasaki.<br>⏳ The First Christmas Card Caused a Scandal 💌🍷 |
+| **Sun Jan 3** | 📅 A Dog Beat Two Humans to Become Mayor 🐕<br>📅 Two Green Children Appeared Out of Nowhere 🌿 | 📅 One Pigeon Saved 194 Soldiers 🕊️<br>📅 Napoleon Got Chased Off by Bunnies 🐰 | 📅 He Sold Poison Candy to a Whole Town 🍬<br>📅 The Army Went to War With Birds. The Birds Won. 🪶<br>⏳ Washington Attacked on Christmas Night 🎄⚔️ | 📅 He Sold Poison Candy to a Whole Town 🍬<br>📅 The Army Went to War With Birds. The Birds Won. 🪶<br>⏳ Washington Attacked on Christmas Night 🎄⚔️ |
 
 ## Long YouTube videos
 
@@ -69,12 +69,12 @@ One every Sunday at 10 AM Central, on YouTube only. If it says 📅 or ✅ it is
 | 09 | A Stray Dog Snuck Into the Army and Became a Sergeant 🐶 | ✅ Dec 26 | 📅 Jan 31 | ⏳ Jan 10 | ⏳ Jan 10 |
 | 45 | The Pony Express Only Lasted a Year and a Half 🐎 | ⏳ Jan 25 | ✅ Dec 26 | 📅 Dec 31 | 📅 Dec 31 |
 | 59 | Christmas Was Illegal in Boston 🚫🎄 | ✅ Dec 26 | ✅ Dec 26 | ⏳ Dec 27 | ⏳ Dec 27 |
-| 194 | They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | 📅 Dec 27 | ✅ Dec 26 | 📅 Jan 2 | 📅 Jan 2 |
+| 194 | They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | 🔎 Dec 27 | ✅ Dec 26 | 📅 Jan 2 | 📅 Jan 2 |
 | 197 | New York Rioted for 8 Days Over Hats 🎩 | ⏳ Jan 27 | 📅 Jan 28 | ✅ Dec 26 | ✅ Dec 26 |
-| 44 | The Leaning Tower Started Leaning Before It Was Finished 🗼 | ⏳ Jan 28 | 📅 Dec 27 | 📅 Jan 1 | 📅 Jan 1 |
-| 58 | Army Cadets Rioted Over Eggnog on Christmas 🥛 | ✅ Dec 27 | 📅 Dec 27 | ⏳ Dec 28 | ⏳ Dec 28 |
-| 198 | The Plague That Made People Dance for Days 💃 | ⏳ Jan 31 | 📅 Jan 31 | 📅 Dec 27 | 📅 Dec 27 |
-| 202 | He Told His Kidnappers to Charge MORE 💀 | ⏳ Jan 28 | 📅 Jan 28 | 📅 Dec 27 | 📅 Dec 27 |
+| 44 | The Leaning Tower Started Leaning Before It Was Finished 🗼 | ⏳ Jan 28 | 🔎 Dec 27 | 📅 Jan 1 | 📅 Jan 1 |
+| 58 | Army Cadets Rioted Over Eggnog on Christmas 🥛 | ✅ Dec 27 | 🔎 Dec 27 | ⏳ Dec 28 | ⏳ Dec 28 |
+| 198 | The Plague That Made People Dance for Days 💃 | ⏳ Jan 31 | 📅 Jan 31 | 🔎 Dec 27 | 🔎 Dec 27 |
+| 202 | He Told His Kidnappers to Charge MORE 💀 | ⏳ Jan 28 | 📅 Jan 28 | 🔎 Dec 27 | 🔎 Dec 27 |
 | 08 | They Threw Three Officials Out a Castle Window 🪟 | 📅 Dec 28 | 📅 Jan 4 | ⏳ Jan 16 | ⏳ Jan 16 |
 | 15 | He Walked Out of the Louvre With the Mona Lisa 🖼️ | 📅 Dec 28 | 📅 Jan 4 | 📅 Jan 5 | 📅 Jan 5 |
 | 43 | The Speed Limit Was 2 MPH. He Got Charged for Going Faster. 🚗 | ⏳ Jan 26 | 📅 Dec 28 | 📅 Dec 30 | 📅 Dec 30 |
@@ -211,5 +211,9 @@ One every Sunday at 10 AM Central, on YouTube only. If it says 📅 or ✅ it is
 | 284 | Her Elevator Fell 75 Floors 🛗 | ❌ | ❌ | ❌ | ❌ |
 | 285 | Jail Saved His Life 🌋 | ❌ | ❌ | ❌ | ❌ |
 | 286 | The Wind Took the Roof Off Her School ❄️ | ❌ | ❌ | ❌ | ❌ |
+| 287 | The Funhouse Dummy Was a Real Body 🎪 | ❌ | ❌ | ❌ | ❌ |
+| 288 | Someone Was Living in Her Attic 👣 | ❌ | ❌ | ❌ | ❌ |
+| 289 | They Found 17 Tiny Coffins Hidden on a Hill ⚰️ | ❌ | ❌ | ❌ | ❌ |
+| 290 | Why They Put Bells on Graves 🔔 | ❌ | ❌ | ❌ | ❌ |
 
 Exact times and rules: [posting/TRACKER.md](posting/TRACKER.md). This page is made by `tools/hf/tracker.py` from `posting/tracker.json`, so change that file and not this one.

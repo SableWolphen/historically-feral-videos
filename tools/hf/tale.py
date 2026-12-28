@@ -4,10 +4,10 @@ A scene line:  {background | id:face:pose:hold id2:... | prop x y size opt ; pro
    x goes from 0 (left) to 1 (right). flags: run, dark, red, flash, snow, rain, stink, night, shots=wcx
 {two} shows both hosts. {title | words} is the title card. H: and M: lines are what the hosts say."""
 import os, sys, re, math, subprocess, numpy as np, cairo, soundfile as sf
-import show as SH, doc as X, long as LG, props_long
+import show as SH, doc as X, long as LG, props_long, creepy
 from doc import S, V, K, M, RR, MP, W, H
 from PIL import Image
-FPS = 24; POP = {}
+FPS = 24; POP = {}; DARK = (('#5a1c2a', '#40121e'), ('#2a3a5a', '#1c2842'), ('#2c4a40', '#1c342c'), ('#4a3060', '#342046'))   # burst colours for creepy stories
 BG = dict(hospital='room:cfe0dc:floor:window', lab='room:a8c0b8:floor', saloon='room:8a5432:floor', home='room:c8a078:floor:window', office='room:b0906a:floor:shelf', hall='room:c8b898:floor:columns', club='room:7a2a3a:floor:curtain', jail='room:8a8e98:floor:stone,bars', city='sky:day:street:modern', ncity='sky:night:street:modern:moon', dusk='sky:dusk:street:modern', field='sky:day:grass:hills', grave='sky:storm:grass:hills', study='room:5a3f78:floor:shelf', factory='room:9a8a78:floor:stone', court='room:a87a4a:floor:columns', church='room:b8a890:floor:stone,columns', palace='room:c89a5a:floor:columns,curtain', cave='room:5a5048:floor:stone', cabin='room:8a5a34:floor:cabin', deck='sky:day:sea', sea='sky:day:sea', nsea='sky:night:sea:moon', egypt='room:c8a870:floor:columns', ndesert='sky:night:sand:moon', ndeck='sky:night:sea:moon', storm='sky:storm:sea', snow='sky:snow:snow', nsnow='sky:night:snow:mountains', desert='sky:day:sand:mountains', forest='sky:day:grass:pines', nforest='sky:night:grass:pines:moon', jungle='sky:day:jungle', town='sky:day:street:euro', ntown='sky:night:street:euro:moon', beach='sky:day:sand:palms', nfield='sky:night:grass:hills:moon', stormfield='sky:storm:grass:hills')
 RUN = [0.]; _dc = RR.draw_chars
 def draw_chars(ctx, cast, chars, shot, t, tshot, enter, low, painted=None): return _dc(ctx, cast, chars, shot, t + (t * 1.2 if RUN[0] else 0), tshot, enter, low - (abs(math.sin(t * 9)) * 70 if RUN[0] else 0), painted)
@@ -156,6 +156,8 @@ def build(name, out, sheet, a0=0, a1=1e9):
     full = not os.path.exists(name)
     if full: ep, sc, L = load(name); cast = ep['cast']; music = ep['music']
     else: meta, cast, sc, L = parse(name); music = (meta.get('music') or ['sneaky'])[0].split()
+    CR = None
+    if full and ep.get('creepy'): import creepy as CR; LG.GRADE[0] = lambda c, t, w, h: CR.grade(c, t, w, h, 1., False)
     cast = RR.make_cast(cast); a, sp = X.speak(L); total = len(a) / V.SR; caps = caps_of(L, sp); nfr = int(total * FPS); hop = V.SR // FPS; gm = {}
     for j, s in enumerate(sc): i = [i for i, l in enumerate(L) if l['sc'] == j]; s['t0'] = 0 if j == 0 else sp[i[0]][0] - .1
     for s, q in zip(sc, sc[1:] + [None]): s['t1'] = q['t0'] if q else total
@@ -174,9 +176,9 @@ def build(name, out, sheet, a0=0, a1=1e9):
     def pop_him(c, l, i, t, f):
         if l['who'] == 'him' and t < sp[i][1] + .25: c.save(); c.translate(0, LG.Y0); c.scale(1.25, 1.25); SH.host(c, 'him', 1660, t, l['ex'], l['pose'], float(amp['him'][f]), True, .66, t - sp[i][0] + .1); c.restore()
     def draw(c, t):
-        s = shots[max(0, bisect.bisect_right(starts, t + 1e-6) - 1)]; j = s['sc']; S_ = sc[j]; tr = t - S_['t0']; ts = t - s['t0']; i = max(0, bisect.bisect_right(lst, t) - 1); l = L[i]; f = min(nfr, int(t * FPS)); c.identity_matrix(); k = S_['kind']; cap = True; pal = (('#ffd75e', '#f6bc3c'), ('#9ad4ea', '#6fb8d8'), ('#aedda4', '#86c480'), ('#f7a08a', '#ec7c68'))[j % 4]
+        s = shots[max(0, bisect.bisect_right(starts, t + 1e-6) - 1)]; j = s['sc']; S_ = sc[j]; tr = t - S_['t0']; ts = t - s['t0']; i = max(0, bisect.bisect_right(lst, t) - 1); l = L[i]; f = min(nfr, int(t * FPS)); c.identity_matrix(); k = S_['kind']; cap = True; pal = (DARK if LG.GRADE[0] else (('#ffd75e', '#f6bc3c'), ('#9ad4ea', '#6fb8d8'), ('#aedda4', '#86c480'), ('#f7a08a', '#ec7c68')))[j % 4]
         if k == 'title':
-            S.sunburst(c, '#ffd75e', '#f6bc3c', rot=t * .15); c.set_source_surface(RR.overlay('gold'), 0, 0); c.paint(); z = [w.strip() for w in S_['text'].split('/')]; big = z[-1]; ls = S.wrap(c, big.upper(), 250, W * .74) if len(big) > 13 else [big.upper()]
+            S.sunburst(c, *(DARK[0] if LG.GRADE[0] else ('#ffd75e', '#f6bc3c')), rot=t * .15); c.set_source_surface(RR.overlay('gold'), 0, 0); c.paint(); LG.GRADE[0] and LG.GRADE[0](c, t, W, H); z = [w.strip() for w in S_['text'].split('/')]; big = z[-1]; ls = S.wrap(c, big.upper(), 250, W * .74) if len(big) > 13 else [big.upper()]
             if len(z) > 1: S.tag(c, z[0], W / 2, 560 if len(ls) > 1 else 640, size=130, scale=1.3 * RR.pop(tr - .05), rot=-.03, fill='#ffffff')
             for q, w in enumerate(ls): S.bigtext(c, w, 960 + (q - (len(ls) - 1) / 2) * 270, size=300 if len(ls) == 1 else 230, scale=RR.pop(tr - .25 - q * .15), rot=-.03)
             return
@@ -221,6 +223,9 @@ def build(name, out, sheet, a0=0, a1=1e9):
     for s in shots[1:]: put(M.cue('whoosh' if s['first'] else 'tick', r2) * (.4 if s['first'] else .55), s['t0'] - .08)
     for s in sc:
         if s['kind'] == 'scene' and any(s['rd'].values()): put(M.cue('pop', r2), s['t0'] + .25)
+    if CR:   # knocks, growls and creaks go with the sound words on screen
+        KEY = (('KNOCK', 'knock'), ('RAP', 'knock'), ('GRR', 'growl'), ('GROWL', 'growl'), ('CREAK', 'creak'), ('CRACK', 'snap'), ('SNAP', 'snap'), ('GASP', 'sting'), ('AAH', 'sting'), ('BANG', 'snap'), ('THUMP', 'heart'), ('STEP', 'steps'), ('PSST', 'whisper'))
+        CR.lay(fx, V.SR, [(s['t0'] + .2, next((v for k_, v in KEY if k_ in s['rd']['sfx'].upper()), None)) for s in sc if s['kind'] == 'scene' and any(k_ in s['rd']['sfx'].upper() for k_, _ in KEY)])
     cut = sorted({0, len(L)} | {i for i, l in enumerate(L) if l.get('part')}); tmp = out + '.part'; wav = out + '.wav'; W_ = sf.SoundFile(wav, 'w', K.SR, 2, subtype='PCM_16')
     for q, (i0, i1) in enumerate(zip(cut, cut[1:])):   # new music for each part
         s0 = 0 if i0 == 0 else int(sp[i0][0] * V.SR); s1 = len(a) if i1 == len(L) else int(sp[i1][0] * V.SR); y = K.under(a[s0:s1], V.SR, music[q % len(music)], fx[s0:s1], level=.10, bass=.06); need = int(s1 / V.SR * K.SR) - int(s0 / V.SR * K.SR); y = y[:need] if len(y) >= need else np.pad(y, ((0, need - len(y)), (0, 0))); W_.write(np.clip(y * .9, -1, 1))

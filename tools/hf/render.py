@@ -252,6 +252,8 @@ def camera(ctx, mode, u, k=1.0, focus=None):
 def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
     meta, rows = parse_script(script_md); story = load_story(story_py); num = re.match(r'\d*', os.path.basename(story_py)).group()
     if num.isdigit() and int(num) >= 277: import props_long
+    CR = None
+    if getattr(story, 'CREEPY', False): import creepy as CR
     assert len(story.ROWS) == len(rows), (len(story.ROWS), len(rows))
     P_ = getattr(story, 'STYLE', '') == 'painted'; cast = story.CAST if P_ else make_cast(story.CAST); os.makedirs(workdir, exist_ok=True); mood = getattr(story, 'MOOD', 'playful')
     hook = meta.get('hook'); qrow = rows[-1].get('question'); outro = None
@@ -275,7 +277,9 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
         cues = [(s['t0'], 'whoosh' if s['first'] else 'tick') for s in shots[1:]] + [(max(.05, spans[i][0] + .12), 'pop') for i, r in enumerate(rows) if r['tag'] or r['sfx'] or r['big'] or r['bubble']]
         for ri, vol in getattr(story, 'JINGLE', ()):   # "Jingle Bells" (1857, public domain) on a harmonica, under the voice
             tune = M.harmonica_jingle(V.SR); a0 = int((spans[ri][0] + .1) * V.SR); m_ = tune[:max(0, len(audio) - a0)]; audio[a0:a0 + len(m_)] += m_ * vol
-        M.mixdown(audio, mood, total, cues, spans, wav, seed=int(num) if num.isdigit() else 0)
+        if CR:   # creepy mode: no pops, its own sounds, and the music box version of the channel song
+            import tracks; fx_ = np.zeros(len(audio), np.float32); CR.lay(fx_, V.SR, [(spans[ri][0] + dt, k_) for ri, L_ in getattr(story, 'SND', {}).items() for dt, k_ in L_]); np.savez_compressed(os.path.join(workdir, 'parts.npz'), voice=audio, fx=fx_, mood=mood); sf.write(wav, tracks.under(audio, V.SR, 'creepy', fx_, level=.34, bass=.5), tracks.SR)
+        else: M.mixdown(audio, mood, total, cues, spans, wav, seed=int(num) if num.isdigit() else 0)
         proc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', wav, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out_mp4 + '.part.mp4'], stdin=subprocess.PIPE)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cache = [None, None]; out = []; si = 0
     cv = cover.load(num) if P_ and not preview or P_ and preview else None; tc = min(cover.T_COVER, shots[0]['t1'] if False else 99) if cv else 0
@@ -337,6 +341,7 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
             md = mood_of(row)
             if bg.startswith(('sky', 'burst')): motes(ctx, md, t)
             ctx.set_source_surface(overlay(md), 0, 0); ctx.paint()
+        if CR: CR.grade(ctx, t, W, H, .55 if ri in gmaps else 1.)
         flip = 1 if ri % 2 else -1; ty = 250
         hk = hook and t < HOOK_T and not cv
         if hk: S.bigtext(ctx, hook, 330, size=getattr(story, 'HOOK_SIZE', 176), scale=1 + .05 * math.exp(-t * 7) if t < HOOK_T - .15 else max(0, (HOOK_T - t) / .15))

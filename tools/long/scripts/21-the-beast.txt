@@ -1,0 +1,282 @@
+TITLE: Something in These Woods Killed 100 People
+THUMB: WHAT WAS IT? | THE BEAST | her worried | jea shock | sky:night:grass:pines:moon / / beast .5 1400 .9
+LOOK: engraving
+ACCENT: #ff5a3a
+DARK: #0c1018
+LITE: #8a98a8
+CREEPY: yes
+MUSIC: creepy haunted ticking creepy haunted ticking creepy
+DESC: In 1764, something started killing people in the mountains of France. The king sent soldiers. He sent his own gunman. And it kept coming back. This is the true story of the Beast of Gévaudan.
+TAGS: #history #storytime #beastofgevaudan #creepy #truestory
+SOURCE: Smithsonian Magazine https://www.smithsonianmag.com/history/beast-gevaudan-terrorized-france-countryside-180963820/
+SOURCE: National Geographic https://www.nationalgeographic.com/history/history-magazine/article/did-a-werewolf-really-terrorize-france-in-the-1700s
+SOURCE: The Public Domain Review https://publicdomainreview.org/collection/the-beast-of-gevaudan-1764-1767/
+SOURCE: Outdoor Life https://www.outdoorlife.com/hunting/man-eating-beast-of-gevaudan/
+SOURCE: The London Magazine, 1765 report https://thelondonmagazine.org/archive-article-ravages-of-the-wild-beast-in-france/
+SOURCE: Wikipedia, "Beast of Gévaudan" https://en.wikipedia.org/wiki/Beast_of_G%C3%A9vaudan
+CAST: jea sheep outfit=dress oc=#6a7a9a lashes=yes hat=bonnet hc=#d8ccb8
+CAST: herd goat outfit=dress oc=#7a5a4a lashes=yes hat=bonnet hc=#c8b8a0
+CAST: duh bulldog outfit=military oc=#2c4a7a oc2=#e0b040 hat=tricorn hc=#1c2030
+CAST: sol akita outfit=military oc=#2c4a7a oc2=#e0b040 hat=tricorn hc=#1c2030
+CAST: sold akita outfit=dress oc=#a85a6a hat=bonnet hc=#e8dcc8
+CAST: bis owl outfit=robe oc=#5a2a5a hat=puritan hc=#3a1a3a
+CAST: king lion outfit=coat oc=#7a2a3a hat=crown hc=#e8b838
+CAST: mor weasel outfit=coat oc=#3a4a3a hat=tricorn hc=#2a2a28
+CAST: jac fox outfit=tunic oc=#6a7a4a hat=cap hc=#5a4a3a
+CAST: k1 squirrel outfit=tunic oc=#7a5a4a
+CAST: k2 hamster outfit=dress oc=#8a6a8a lashes=yes hat=bonnet hc=#d8ccb8
+CAST: k3 mouse outfit=tunic oc=#4a6a7a hat=cap hc=#3a4a5a
+CAST: mar cat outfit=dress oc=#4a6a5a lashes=yes hat=bonnet hc=#e0d4c0
+CAST: enn greyhound outfit=coat oc=#4a3a5a hat=tricorn hc=#2a2234
+CAST: enn2 greyhound outfit=coat oc=#5a4a3a hat=tricorn hc=#34291f
+CAST: ant badger outfit=uniform oc=#2a3a6a oc2=#e0b040 hat=tricorn hc=#1a2040
+CAST: cha bear outfit=coat oc=#5a4632 hat=fieldhat hc=#3a2c20 acc=beard
+CAST: vil dog outfit=tunic oc=#7a6a4a hat=fieldhat hc=#5a4a34
+CAST: vil2 beaver outfit=tunic oc=#5a5a6a hat=cap hc=#4a3a3a
+CAST: marq deer outfit=coat oc=#6a2a3a hat=tricorn hc=#3a1a24
+CAST: sci raccoon outfit=suit oc=#3a4a5a glasses=yes
+SAY: Gévaudan=Zhay-voh-dahn
+SAY: Boulet=Boo-lay
+SAY: Duhamel=Doo-ah-mel
+SAY: Morénas=Moh-ray-nahss
+SAY: Portefaix=Port-feh
+SAY: Vallet=Vah-lay
+SAY: d'Enneval=den-vahl
+SAY: Chastel=Shah-stell
+SAY: Antoine=Ahn-twahn
+SAY: Versailles=Vair-sigh
+SAY: livres=leev-ruh
+SAY: Jeanne=Zhahn
+SAY: Jacques=Zhahk
+SAY: Louis=Loo-ee
+
+[full sky:night:grass:pines:moon | | beast .5 1420 1 | France, 1764]
+H: You're fourteen. You're alone, out on a hillside, watching the sheep. And the sheep all stop eating. They're all looking at the trees behind you.
+M(worried): I don't want to look at the trees.
+H(hush): Nobody ever wanted to look at the trees.
+[big 1764 to 1767 | three years]
+H: This is a true story. For three years, something came out of the woods in the south of France, and killed people. Around a hundred of them. Most of them were women and kids. The king sent soldiers. He sent his own personal gunman. And it kept coming back.
+M: And what was it?
+H: Well. That's the thing. We've got letters, and reports, and we've even got the paperwork from when they cut one open. And people are still arguing about it.
+M(worried): Cut one open. As in, there was more than one?
+H(smug beat): I need you to hold on to that question.
+
+== Part one | The girl and the bulls
+[map 3.5,46.3,14 | Paris,2.35,48.85 ; Versailles,2.1,48.8 ; Gévaudan*,3.6,44.7 ; Marseille,5.4,43.3 | | The south of France]
+H: So the place is called Gévaudan. It's in the mountains, in the south. It's a long way from Paris, and it's poor. And if you're poor, everybody works. Even the kids. So the kids and the women take the animals out, up in the hills, all day. A lot of the time, they're alone.
+[pic sky:day:grass:hills | herd neutral | cow .7 1330 1 | Early summer, 1764]
+H: And early that summer, there's a young woman out with her cattle, near a town called Langogne. And something comes out of the forest, straight at her.
+M: A wolf?
+H: She said it was like a wolf. But not a wolf.
+M(shock): Okay. No thank you.
+H: And the only reason that she lived is her bulls. They charged it. They put their horns down, and they drove it off. And it came back around, and tried again. And they drove it off again.
+M(happy): I love those bulls.
+H: Best employees in France.
+[pic sky:dusk:grass:pines | jea neutral | | Jeanne Boulet, fourteen]
+H: But not everyone had bulls. On June 30th, a girl named Jeanne Boulet was out with her animals. She was fourteen. And she's the first one that got written down.
+M(sad): What do you mean, written down?
+H(sad): The church kept a record when somebody was buried. And next to her name, it says that she was killed by the ferocious beast.
+M: "The" beast.
+H: Right. Not "a" beast. The beast. Like everybody already knew which one. So people think there may have been others before her. And nobody wrote them down.
+[pic sky:storm:grass:pines | vil shock ; vil2 worried | | And then another. And another.]
+H: In August, there's another one. She's fourteen, too. And through that fall, they just keep coming. People stop going out alone. Except they've got to. The cows don't take the day off.
+M: Because if you don't go out, you don't eat.
+H: So they went.
+
+== Part two | It has a black stripe
+[list What people said they saw | Bigger than a wolf | A chest as wide as a horse | Red fur, with a black stripe | A snout like a calf]
+H: So what are they seeing? Because everybody who lived gave a description. And they kind of match. It's bigger than a wolf. It's got reddish fur, and a dark stripe all the way down its back. One officer said that its chest was as wide as a horse.
+M: So it's a giant wolf with a racing stripe.
+H: And then the stories start growing. They'd shoot it, and it'd fall down. And then it'd get back up, and run away.
+M(worried): I hate that.
+H: So now people say that it can't be killed. They say it's a werewolf. They say that it's a man, inside a wolf's skin. They say that a witch sent it.
+[pic room:4a4038:floor:shelf | mor smug point | newspaper .75 1330 1 LA_BÊTE | François Morénas, newspaper man]
+H: And there was one person in France who was thrilled about all this.
+M: Who could be thrilled?
+H: A newspaper editor. His name was François Morénas. France had just lost a giant war, the Seven Years' War. And when the war ended, there wasn't any news. And people quit buying newspapers.
+M: And then, a monster.
+H: And then a monster. He printed every single attack. And the Paris papers copied him. And then the papers in Germany, and in England. It was one of the first news stories that ever went, like, viral. All over Europe.
+M(smug): So in 1764, people were already refreshing the monster page.
+H(laugh): Every single day.
+[pic room:b8a890:floor:stone,columns | bis angry point ; vil worried | | December 31, 1764]
+H: And then the bishop weighs in. On New Year's Eve, he has a letter read in every church. And he tells these people, who are terrified, whose kids are dying, that it's their fault. That God sent the beast because of their sins.
+M(angry): He did not.
+H: He did. He quoted the Bible at them. The line was, "I will arm the teeth of wild beasts against them."
+M: Wow. Happy New Year.
+
+[pic sky:dusk:grass:pines | jea worried ; herd worried | cow .8 1330 .8 | It picked people, not animals]
+M: Can I ask a dumb question? If it's a hungry wolf, why isn't it eating the sheep?
+H: That's not dumb. Everybody asked that. It'd walk right past a cow, and go for the person. It'd go for the head and the neck.
+M(worried): So it liked people.
+H(hush): That's what kept them up at night.
+
+== Part three | The soldiers in dresses
+[pic sky:day:grass:hills | duh determined point ; sol neutral | | Captain Duhamel]
+H: So they send in the army. There's a captain named Jean-Baptiste Duhamel. And he's got something to prove. Because of that war.
+M: The one that they lost.
+H: The one that they lost. So he wants a win. He really, really wants this thing. And he starts running these huge hunts, like it's a battle. At the peak, there were as many as thirty thousand people out there.
+M(shock): Thirty thousand? For one animal?
+H: Thirty thousand. They'd walk across the hills in lines, banging on things, and yelling. And the beast just wouldn't be there.
+[pic sky:day:grass:hills | sol neutral ; sold worried | | The plan]
+H: So he tries poison. He has them leave out poisoned bait. That doesn't work. And then he thinks, okay. It goes after women. So he takes some of his soldiers.
+M: Don't say it.
+H: And he puts them in dresses.
+M(laugh): He did it. He really did it.
+H(laugh): Big army guys, walking along with the kids and the cows. Trying to look delicious.
+M: And did it work?
+H(beat): It did not work. It never came anywhere near them.
+M(worried): So it knew.
+H(hush): That's what people said. They said that it knew.
+[big 2,700 LIVRES | a whole year's pay. and it kept going up.]
+H: So then there's a reward. At one point, a poster offered twenty-seven hundred livres. That's about what most men made in a year. And it kept on climbing. So now every hunter in France is packing a bag.
+
+== Part four | Seven kids and some sticks
+[pic sky:snow:snow:pines | jac neutral ; k1 happy ; k2 happy ; k3 neutral | cow .85 1290 .6 | January 12, 1765]
+H: Okay. So this is my favorite part. It's January. It's freezing. And there's a boy named Jacques Portefaix, up on a mountain, watching the cattle. He's eleven or twelve. And he's with six other kids. Five boys and two girls. The little ones are around eight.
+M: And they're out there because...
+H: Because the cows don't take the day off. And the beast comes out of the trees.
+M(shock): No.
+H: And they've got these sticks, with a little iron blade on the end. The blade's as long as four fingers are wide. That's it. And the three big ones go to the front.
+M: The big ones. Who are eleven.
+H: The big ones, who are eleven. And it gets around them, and it goes for one of the little boys, and it bites his cheek. They fight it, and it lets go. And then it grabs the smallest kid by the arm.
+[full sky:snow:snow:pines +snow | k3 shock cheer | beast .75 1400 .75 | It took the smallest one]
+H: And it runs off with him.
+M(shock): Oh my gosh.
+H: And one of the kids is so scared that he says, let's run. While it's busy. We can get away.
+M(sad): I mean. I get it.
+H(determined): And Jacques says no. We're going to save him. Or we'll die with him.
+M(shock): He's eleven!
+H: And we know that he said it, because a priest wrote it down. So they all chase it. Even the one with the bitten cheek. And they chase it right into a swamp. And it sinks, up to its belly.
+M(happy): Oh, that's smart.
+H: And now it's stuck. And they go right for its face. They're stabbing at its eyes. And it's got the little boy under its paw, and it keeps trying to bite. And they won't stop.
+M(worried): Come on. Come on.
+H(happy): And it lets go. A man hears the yelling, and he comes running. And it takes off. And every one of those seven kids went home.
+M(cheer happy): YES!
+H: The littlest one had a hurt arm, and a scratch on his face. That was it.
+[pic room:c89a5a:floor:columns,curtain | king happy point ; jac shock | chest .75 1330 .9 | King Louis the Fifteenth]
+H: And the king heard about it. And he sent them all money. It was hundreds of livres. And he paid for Jacques to go to school. A peasant kid, in 1765. And he grew up, and he became an officer in the army.
+M(happy): Thirty thousand men couldn't do it. And a bunch of kids with sticks said, give him back.
+H: Give him back. That's it. That's the whole story.
+
+[pic sky:dusk:grass:pines | herd determined ; k3 worried ; k2 worried | | March, 1765]
+H: And he wasn't the only one. That March, a mom named Jeanne Jouve is outside with her kids. And it comes over the wall, at her children.
+M(worried): No. Not the kids.
+H(determined): And she's got nothing. She doesn't even have a stick. So she jumps on its back.
+M(shock): She what?
+H: She got on its back, and she hung on. She fought it with her bare hands, over and over. And she lost her little boy. He was six. But the other two lived, because of her.
+M(sad): I don't know what to say to that.
+H(hush): Yeah. I don't either.
+
+== Part five | The maid and the spear
+[pic room:c89a5a:floor:columns,curtain | king angry ; enn smug | | The king steps in]
+H: So now it's the king's problem. Because all of Europe is reading about it. And the English papers are making fun of him.
+M: The king of France can't catch a dog.
+H: Exactly. So he sends in the pros. In February, there's a father and son, the d'Ennevals. And the father says that he's killed twelve hundred wolves.
+M(smug): Did he count them?
+H: He sure told everybody that he did. And he's there for months. And he gets nothing. And people keep dying. So by June, he's fired.
+[pic sky:day:grass:hills | ant determined | | François Antoine, the king's gun-bearer]
+H: So then the king sends his own guy. François Antoine. He carries the king's gun. He's basically his bodyguard. And he shows up with men, and dogs, and orders from the king himself.
+M: Okay. So now it's serious.
+[pic sky:day:grass:hills | mar neutral | | August 11, 1765]
+H: And while he's getting set up, there's a young woman walking to a farm with her sister. Her name's Marie-Jeanne Vallet. She's around twenty. She works for the local priest. And they're crossing a little footbridge over a stream.
+M(worried): And I'm guessing that she doesn't have bulls.
+H: She doesn't have bulls. She's got a spear. It's a long stick, with a blade on it. And it jumps at her.
+M(shock): And?
+H(determined): And she puts the spear right in its chest.
+M(cheer happy): YES. Marie-Jeanne!
+H: It screams, and it falls in the water. And it gets out, and it runs. And Antoine comes to see it, and there's blood all over the spear. And he writes about her, and he calls her the Maid of Gévaudan. Like Joan of Arc.
+M: There'd better be a statue.
+H(happy): There's a statue. It's in a little village called Auvers. It's her, with the spear, and the beast.
+
+== Part six | They got it
+[full sky:dusk:grass:pines | ant determined point | | September, 1765]
+H: So it's September. And Antoine's been out there for three months. And his men find a really, really big wolf. And he waits until it's close. And he fires.
+M(shock): Did he get it?
+H: He hits it. And it goes down. And he's yelling, we got it, we got it. And it gets back up.
+M(worried): Stop.
+H: And it comes at him. And another shot finally finishes it. And it's dead. It's a hundred and thirty pounds. It's enormous, for a wolf.
+[pic sky:dusk:street:euro | mar neutral ; ant happy ; vil shock | | "That's it. That's the one."]
+H: And they bring in the people who'd survived it. And they bring in Marie-Jeanne. And they look it over, and they find scars. And they say, yeah. That's it.
+M(happy): So she marked it.
+H: That's what they said at the time. So it gets stuffed, and it goes to Versailles, and the king shows it off to everyone. And Antoine gets a pile of money. He even goes back and gets its mate, and a pup. And the papers say, it's over. The beast is dead.
+M(happy): Good. The end.
+H(hush beat): And for two months, it's quiet.
+M(worried): No.
+[full sky:night:grass:pines:moon +dark | | eyes .5 1330 1.6 | December 2, 1765]
+H(hush): And then, on December 2nd, two boys are out with the animals. They're six and twelve. And something comes out of the trees.
+
+== Part seven | Nobody's coming
+[two]
+M(shock): So they got the wrong one.
+H: Or there was always more than one.
+M(worried): That's what I was holding on to.
+H: I told you to hold on to it.
+[pic room:c89a5a:floor:columns,curtain | king angry ; marq worried | | "The beast is dead."]
+H: And here's the part that makes me so mad. They write to the king. They say, it's back. It's killing people again. And the king says, no it isn't. I've got it right here. It's stuffed.
+M(angry): You're kidding me.
+H(angry): He'd already won. It was in all the papers. If it's still out there, then he didn't win. So he won't hear about it. And the newspapers stop, too. All of them. And these people are just on their own.
+M(sad): And they know that nobody's coming.
+[pic sky:dusk:grass:pines | vil sad ; vil2 sad | grave .2 1330 .7 ; grave .5 1330 .7 ; grave .8 1330 .7 | Eighteen more months]
+H(sad): It goes on for eighteen more months. Around thirty more people. And in the spring of 1767, it gets really bad. Thirteen people, in about three months.
+M: And there's no army. No reward. No reporters.
+H: Nope. Just farmers.
+[pic sky:storm:grass:pines | marq determined ; cha neutral | | The Marquis and the farmer]
+H: So finally, a local nobleman, the Marquis d'Apcher, says fine. We'll do it ourselves. And he gets together some locals. And one of them's named Jean Chastel.
+M: Is he a hunter?
+H: He's a farmer. He's about sixty. And he's kind of a troublemaker. He'd actually already been in jail over all of this.
+M: For what?
+H(smug): When Antoine's guys were in town, they asked Chastel if the ground up ahead was safe to ride on. And he said, oh yeah, sure. And they rode their horses straight into a bog.
+M(laugh): He did not.
+H(laugh): So the king's own men threw him in jail. And that's the guy. That's who we've got now.
+
+== Part eight | June 19
+[full sky:storm:grass:pines | cha determined | | Mont Mouchet, June 19, 1767]
+H(hush): So it's June. The day before, a nineteen-year-old named Jeanne Bastide was killed. She's the last one. And Chastel is standing on the side of a mountain, with his gun, and he's waiting.
+M(worried): By himself?
+H: So the legend goes like this. He's sitting there, and he's reading his prayers. And the beast walks out of the woods. And it stops. And it looks at him.
+M: And he runs.
+H: And he finishes his prayer. And he takes off his glasses. And he folds them up, and he puts them in his pocket. And the beast just waits.
+M(shock): That's so scary. Why's it waiting?
+H(hush beat): And he picks up the gun, and he shoots it. And the dogs run in. And it doesn't get back up.
+[pic sky:dusk:grass:pines | cha tired ; vil shock | bones .75 1370 .8 | It was over]
+M: Did that really happen?
+H: He really shot it. That part's true. The prayer part shows up about a hundred years later. And you've probably heard that he used a silver bullet.
+M: I have heard that. That's the werewolf thing.
+H: A writer made that up. A long time later. It was a regular bullet, and a regular guy.
+[big NO MORE | after June 19, 1767, the killing stopped]
+H: But after that day, it stopped. For real, this time. There weren't any more attacks. It was over.
+M(happy): So the farmer who got thrown in jail did what the king couldn't do.
+H: And you want to know what they paid him? Seventy-two livres. Antoine got more than nine thousand.
+M(angry): That's a crime. That's the actual crime.
+
+== Part nine | So what was it?
+[pic room:5a6a7a:floor:stone | sci determined ; cha neutral | bones .5 1330 1.1 | The doctor's report]
+H: So they cut it open. The day after. There was a surgeon there, and a notary, and he wrote down everything. He counted the teeth. There were forty-two of them. Which is how many a wolf has. Or a dog.
+M: So it was a wolf.
+H: But he also wrote that it was extraordinary, and really different from the wolves around there. It had a huge head. And its fur was red, and gray, and white.
+M(worried): So it was a weird wolf.
+H: And we can't check. Because it was summer.
+M: What does summer have to do with it?
+H: They carried it around, and showed it to people, for almost two weeks. In June. With no fridge.
+M(sad): Oh no.
+H: So it rotted. And it got buried somewhere, and nobody knows where. And the stuffed one's gone, too. So there's nothing to test.
+[list What people think it was | A pack of wolves | A wolf mixed with a dog | A hyena that escaped | A young lion that escaped | A person]
+H: So we've got guesses. Some people say a hyena, that got loose from somebody's private zoo. One scientist thinks that it was a young lion. Because a young male doesn't have his mane yet, and he can have a dark stripe. And nobody in those hills had ever seen a lion.
+M: Okay, that's a good one.
+H: And some people think there was a person behind it. But most experts think that one's a stretch.
+[pic sky:dusk:grass:pines | sci neutral ; sci determined | | What historians say]
+H: But most historians say it's wolves. Not one. A bunch of them. There was a serious wolf problem in those mountains. And there were a lot of kids, out by themselves, all day long. One historian counted up the records, and wolves may have killed as many as nine thousand people in France over about three hundred years.
+M(shock): Nine thousand?
+H: So this wasn't even the only time. It's just the one with a name. Because a pack of wolves is sad. But a beast? A beast sells newspapers.
+[two]
+M(worried): You know what gets me? "It got shot, and it got back up."
+H: Right.
+M: It didn't get back up. That was a different wolf.
+H(hush): Maybe that was always a different wolf. Every time they said that it couldn't be killed. Every time that it was in two places at once. They were looking for a monster. And they never thought to count.
+M(worried): I liked it better when it was one.
+H: I know. But I'll tell you who I think about. It's not the king. It's a kid with a stick who said, no, we're getting him back. And a girl on a bridge, with a spear. And a troublemaker with a gun, when nobody else was coming.
+M(happy): And the bulls.
+H(laugh): And the bulls.
+H: So what do you think? Was it wolves? A lion? Or something else? Tell us in the comments.
+M: And if you like a story that makes you want to sleep with the light on, subscribe.
+H(wave): We'll see you in the next one. Don't look at the trees.

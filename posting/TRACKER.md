@@ -11,10 +11,10 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 
 | App | Live | Scheduled | Planned | Skip | Missing, no day yet |
 |---|---|---|---|---|---|
-| Tiktok | 15 | 49 | 83 | 0 | 10 |
-| Youtube | 11 | 101 | 35 | 0 | 10 |
-| Instagram | 2 | 25 | 120 | 0 | 10 |
-| Facebook | 1 | 25 | 121 | 0 | 10 |
+| Tiktok | 15 | 49 | 83 | 0 | 14 |
+| Youtube | 11 | 101 | 35 | 0 | 14 |
+| Instagram | 2 | 25 | 120 | 0 | 14 |
+| Facebook | 1 | 25 | 121 | 0 | 14 |
 
 | # | Video | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|---|
@@ -175,6 +175,10 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 | 284 | elevator fell 75 floors (TEST) | missing | missing | missing | missing |
 | 285 | saved by jail (TEST) | missing | missing | missing | missing |
 | 286 | teacher in the blizzard (TEST) | missing | missing | missing | missing |
+| 287 | funhouse body (CREEPY, not scheduled) | missing | missing | missing | missing |
+| 288 | man in the attic (CREEPY, not scheduled) | missing | missing | missing | missing |
+| 289 | tiny coffins (CREEPY, not scheduled) | missing | missing | missing | missing |
+| 290 | grave bells (CREEPY, not scheduled) | missing | missing | missing | missing |
 
 ## Long YouTube videos (YouTube only)
 
