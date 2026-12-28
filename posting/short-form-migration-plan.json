@@ -281,17 +281,19 @@
         "instagram": "set Dec 30 11:10AM",
         "facebook": "set Dec 30 7:15AM"
       },
-      "status": "requires_live_reconciliation",
+      "status": "partially_verified",
       "verified_platform_ids": {
         "youtube": "VhQKFX9V8nQ"
       },
-      "verified_actual_timestamps": {},
+      "verified_actual_timestamps": {
+        "youtube": "2027-01-11T18:00:00-06:00"
+      },
       "source_path": "ready/43-first-speeding-ticket.mp4",
       "youtube_url": "https://youtu.be/VhQKFX9V8nQ",
       "original_observed_timestamps": {
         "youtube": "2026-12-28T19:00:00-06:00"
       },
-      "youtube_migration_status": "original verified, pending move"
+      "youtube_migration_status": "Public schedule reopened and verified Dec 28, same ID"
     },
     {
       "story_id": "189",
@@ -310,16 +312,19 @@
         "instagram": "set Jan 3 9:10PM",
         "facebook": "set Jan 3 9:15AM"
       },
-      "status": "requires_live_reconciliation",
+      "status": "partially_verified",
       "verified_platform_ids": {
         "youtube": "XEniJu9RpdI"
       },
-      "verified_actual_timestamps": {},
+      "verified_actual_timestamps": {
+        "youtube": "2027-01-12T17:30:00-06:00"
+      },
       "source_path": "comic/189-emu-war.mp4",
       "youtube_url": "https://youtu.be/XEniJu9RpdI",
       "original_observed_timestamps": {
         "youtube": "2026-12-28T11:00:00-06:00"
-      }
+      },
+      "youtube_migration_status": "Public schedule reopened and verified Dec 28, same ID"
     },
     {
       "story_id": "192",
@@ -550,17 +555,19 @@
         "instagram": "live Dec 26",
         "facebook": "plan Dec 30 3PM"
       },
-      "status": "requires_live_reconciliation",
+      "status": "partially_verified",
       "verified_platform_ids": {
         "youtube": "eS4ge83pGvM"
       },
-      "verified_actual_timestamps": {},
+      "verified_actual_timestamps": {
+        "youtube": "2027-01-26T17:30:00-06:00"
+      },
       "source_path": "ready/46-eiffel-tower-con.mp4",
       "youtube_url": "https://youtu.be/eS4ge83pGvM",
       "original_observed_timestamps": {
         "youtube": "2027-01-11T19:00:00-06:00"
       },
-      "youtube_migration_status": "pending move"
+      "youtube_migration_status": "Public schedule reopened and verified Dec 28, same ID"
     },
     {
       "story_id": "55",
@@ -663,17 +670,19 @@
         "instagram": "plan Jan 28 7PM",
         "facebook": "plan Jan 28 7PM"
       },
-      "status": "requires_live_reconciliation",
+      "status": "partially_verified",
       "verified_platform_ids": {
         "youtube": "edCBqJdy8Vs"
       },
-      "verified_actual_timestamps": {},
+      "verified_actual_timestamps": {
+        "youtube": "2027-02-02T17:30:00-06:00"
+      },
       "source_path": "ready/11-endurance.mp4",
       "youtube_url": "https://youtu.be/edCBqJdy8Vs",
       "original_observed_timestamps": {
         "youtube": "2027-01-12T19:00:00-06:00"
       },
-      "youtube_migration_status": "pending move"
+      "youtube_migration_status": "Public schedule reopened and verified Dec 28, same ID"
     },
     {
       "story_id": "12",
@@ -986,16 +995,18 @@
         "instagram": "plan Jan 5 3PM",
         "facebook": "plan Jan 5 3PM"
       },
-      "status": "requires_live_reconciliation",
+      "status": "partially_verified",
       "verified_platform_ids": {
         "youtube": "FMhlVBK-L3k"
       },
-      "verified_actual_timestamps": {},
+      "verified_actual_timestamps": {
+        "youtube": "2027-02-23T17:30:00-06:00"
+      },
       "youtube_url": "https://youtu.be/FMhlVBK-L3k",
       "original_observed_timestamps": {
         "youtube": "2027-01-26T11:00:00-06:00"
       },
-      "youtube_migration_status": "original verified",
+      "youtube_migration_status": "Public schedule reopened and verified Dec 28, same ID",
       "source_path": "comic/200-headless-chicken.mp4"
     },
     {
@@ -1057,16 +1068,18 @@
         "instagram": "set Jan 6 6PM",
         "facebook": "set Jan 6 6PM"
       },
-      "status": "requires_live_reconciliation",
+      "status": "partially_verified",
       "verified_platform_ids": {
         "youtube": "sjX3vijDNF4"
       },
-      "verified_actual_timestamps": {},
+      "verified_actual_timestamps": {
+        "youtube": "2027-02-26T15:00:00-06:00"
+      },
       "youtube_url": "https://youtu.be/sjX3vijDNF4",
       "original_observed_timestamps": {
         "youtube": "2027-01-26T19:00:00-06:00"
       },
-      "youtube_migration_status": "original verified",
+      "youtube_migration_status": "Public schedule reopened and verified Dec 28, same ID",
       "source_path": "comic/203-berlin-wall-note.mp4"
     },
     {
@@ -1757,16 +1770,18 @@
         "instagram": "plan Feb 1",
         "facebook": "plan Feb 1"
       },
-      "status": "requires_live_reconciliation",
+      "status": "partially_verified",
       "verified_platform_ids": {
         "youtube": "_-Hdi0_l3UY"
       },
-      "verified_actual_timestamps": {},
+      "verified_actual_timestamps": {
+        "youtube": "2027-04-13T17:30:00-05:00"
+      },
       "youtube_url": "https://youtu.be/_-Hdi0_l3UY",
       "original_observed_timestamps": {
         "youtube": "2027-02-02T19:00:00-06:00"
       },
-      "youtube_migration_status": "original verified"
+      "youtube_migration_status": "Public schedule reopened and verified Dec 28, same ID"
     },
     {
       "story_id": "218",
@@ -1785,16 +1800,18 @@
         "instagram": "plan Feb 1",
         "facebook": "plan Feb 1"
       },
-      "status": "requires_live_reconciliation",
+      "status": "partially_verified",
       "verified_platform_ids": {
         "youtube": "XrbN8K6LJzE"
       },
-      "verified_actual_timestamps": {},
+      "verified_actual_timestamps": {
+        "youtube": "2027-04-14T18:00:00-05:00"
+      },
       "youtube_url": "https://youtu.be/XrbN8K6LJzE",
       "original_observed_timestamps": {
         "youtube": "2027-02-02T11:00:00-06:00"
       },
-      "youtube_migration_status": "original verified"
+      "youtube_migration_status": "Public schedule reopened and verified Dec 28, same ID"
     },
     {
       "story_id": "209",
@@ -3286,13 +3303,26 @@
     "meta_scheduled": 46,
     "issues": [
       "Leaning tower Meta rows show Jan 1, recheck previous moves. Grapes YouTube list shows Dec 31, verify editor time.",
-      "Jan 11 and 12 occupied on YouTube. Move blockers first."
+      "Jan 11 and 12 cleared and filled. Dec 28 YouTube Leaning Tower already published Dec 27. Do not repost."
     ],
     "long_form_sundays": [
       "2027-01-03",
       "2027-01-10",
       "2027-02-07",
       "2027-02-28"
-    ]
+    ],
+    "verified_moves": [
+      25,
+      29,
+      216,
+      218,
+      203,
+      200,
+      11,
+      46,
+      189,
+      43
+    ],
+    "meta": "Copy reel ID returned no usable ID for Cleveland. Resolve before moving. Check Dec 27 captionless Facebook Reel 122106329613591404 before new uploads."
   }
 }
