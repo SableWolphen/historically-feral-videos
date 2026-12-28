@@ -80,7 +80,7 @@ def parse(name):
     for ln in open(f'/home/claude/hf/tools/long/scripts/{name}.txt', encoding='utf8'):
         ln = ln.strip()
         if not ln or ln.startswith('#'): continue
-        m = re.match(r'(TITLE|THUMB|LOOK|ACCENT|DARK|LITE|MUSIC|DESC|TAGS|SOURCE|CAST|YEAR|SAY|CREEPY): *(.*)', ln)
+        m = re.match(r'(TITLE|THUMB|LOOK|ACCENT|DARK|LITE|MUSIC|DESC|TAGS|SOURCE|CAST|YEAR|SAY|CREEPY|CREDIT): *(.*)', ln)
         if m:
             k, v = m[1].lower(), m[2]
             if k == 'cast':
@@ -216,7 +216,7 @@ def describe(ep, L, sp, fn):
     o = [ep.get('title', ''), '', ep['desc'], '', '0:00 ' + 'The story']
     for l, (s0, _) in zip(L, sp):
         if l.get('part'): o.append(f'{int(s0 // 60)}:{int(s0 % 60):02d} ' + l['view'][1].split('|')[-1].strip())
-    open(fn, 'w', encoding='utf8').write('\n'.join(o + ['', 'Where the facts come from:'] + ep['sources'] + ['', ep['tags']]) + '\n')
+    open(fn, 'w', encoding='utf8').write('\n'.join(o + ['', 'Where the facts come from:'] + ep['sources'] + (['', ep['credit']] if ep.get('credit') else []) + ['', ep['tags']]) + '\n')
 def cover(ep, fn):
     """THUMB: small line | BIG LINE | host expr | character expr | background scene"""
     l1, l2, h, ch, bg = [z.strip() for z in ep['thumb'].split('|', 4)]; im0 = raw(scene(bg.replace('/', '|'))[0]); bgi = im0.filter(ImageFilter.GaussianBlur(3)) if ep['look'] == 'story' else tint(im0, ep['dark'], ep['lite'], 4, 1.0); s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 1920, 1080); c = cairo.Context(s); c.set_source_surface(surf(bgi), 0, 0); c.paint()

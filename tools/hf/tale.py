@@ -223,9 +223,18 @@ def build(name, out, sheet, a0=0, a1=1e9):
     for s in shots[1:]: put(M.cue('whoosh' if s['first'] else 'tick', r2) * (.4 if s['first'] else .55), s['t0'] - .08)
     for s in sc:
         if s['kind'] == 'scene' and any(s['rd'].values()): put(M.cue('pop', r2), s['t0'] + .25)
+    sn = f'/home/claude/hf/tools/long/tales/{name}.snd'
+    if CR and os.path.exists(sn):   # the monster: one line per sound, quieter while somebody is talking
+        import monsters as MO; from scipy.signal import resample_poly; mv = {f.__name__: resample_poly(MO.make(f), 1, 2) for _, f in MO.VOICES}; mon = np.zeros(len(a) + V.SR * 9); p0 = 0; k_ = int(.15 * V.SR)
+        for ln in open(sn, encoding='utf8'):
+            if ln.strip() and ln[0] != '#':
+                key, w = ln.split('::'); nm, lv, wait = w.split(); i = next((i for i in range(p0, len(L)) if norm(L[i]['say'])[:len(norm(key))] == norm(key)), None)
+                if i is None: print('   ! no such sentence:', key); continue
+                p0 = i + 1; x = mv[nm]; x = np.tanh(x / np.sqrt((x[np.abs(x) > .05] ** 2).mean()) * .14) * float(lv); q = int((sp[i][0] + float(wait)) * V.SR); mon[q:q + len(x)] += x
+        talk = np.convolve((np.abs(a) > .02).astype(float), np.ones(k_) / k_, 'same').clip(0, 1); fx += (mon[:len(a)] * (1 - .45 * talk)).astype(np.float32)
     if CR:   # knocks, growls and creaks go with the sound words on screen
         KEY = (('KNOCK', 'knock'), ('RAP', 'knock'), ('GRR', 'growl'), ('GROWL', 'growl'), ('CREAK', 'creak'), ('CRACK', 'snap'), ('SNAP', 'snap'), ('GASP', 'sting'), ('AAH', 'sting'), ('BANG', 'snap'), ('THUMP', 'heart'), ('STEP', 'steps'), ('PSST', 'whisper'))
-        CR.lay(fx, V.SR, [(s['t0'] + .2, next((v for k_, v in KEY if k_ in s['rd']['sfx'].upper()), None)) for s in sc if s['kind'] == 'scene' and any(k_ in s['rd']['sfx'].upper() for k_, _ in KEY)])
+        CR.lay(fx, V.SR, [(s['t0'] + .2, next((v for k_, v in KEY if k_ in s['rd']['sfx'].upper()), None)) for s in sc if s['kind'] == 'scene' and any(k_ in s['rd']['sfx'].upper() for k_, v in KEY if v != 'growl' or not os.path.exists(sn))])
     cut = sorted({0, len(L)} | {i for i, l in enumerate(L) if l.get('part')}); tmp = out + '.part'; wav = out + '.wav'; W_ = sf.SoundFile(wav, 'w', K.SR, 2, subtype='PCM_16')
     for q, (i0, i1) in enumerate(zip(cut, cut[1:])):   # new music for each part
         s0 = 0 if i0 == 0 else int(sp[i0][0] * V.SR); s1 = len(a) if i1 == len(L) else int(sp[i1][0] * V.SR); y = K.under(a[s0:s1], V.SR, music[q % len(music)], fx[s0:s1], level=.10, bass=.06); need = int(s1 / V.SR * K.SR) - int(s0 / V.SR * K.SR); y = y[:need] if len(y) >= need else np.pad(y, ((0, need - len(y)), (0, 0))); W_.write(np.clip(y * .9, -1, 1))

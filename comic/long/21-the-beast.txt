@@ -21,4 +21,6 @@ Outdoor Life https://www.outdoorlife.com/hunting/man-eating-beast-of-gevaudan/
 The London Magazine, 1765 report https://thelondonmagazine.org/archive-article-ravages-of-the-wild-beast-in-france/
 Wikipedia, "Beast of Gévaudan" https://en.wikipedia.org/wiki/Beast_of_G%C3%A9vaudan
 
+Some creature sounds: Freedoom project, copyright 2001-2024 its contributors, BSD license https://github.com/freedoom/freedoom/blob/master/COPYING.adoc
+
 #history #storytime #beastofgevaudan #creepy #truestory
