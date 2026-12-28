@@ -287,7 +287,11 @@
       },
       "verified_actual_timestamps": {},
       "source_path": "ready/43-first-speeding-ticket.mp4",
-      "youtube_url": "https://youtu.be/VhQKFX9V8nQ"
+      "youtube_url": "https://youtu.be/VhQKFX9V8nQ",
+      "original_observed_timestamps": {
+        "youtube": "2026-12-28T19:00:00-06:00"
+      },
+      "youtube_migration_status": "original verified, pending move"
     },
     {
       "story_id": "189",
@@ -1329,7 +1333,11 @@
       },
       "verified_actual_timestamps": {},
       "source_path": "ready/25-tulip-mania.mp4",
-      "youtube_url": "https://youtu.be/o8rbr-w2pBk"
+      "youtube_url": "https://youtu.be/o8rbr-w2pBk",
+      "original_observed_timestamps": {
+        "youtube": "2027-01-11T11:00:00-06:00"
+      },
+      "youtube_migration_status": "original verified, pending move"
     },
     {
       "story_id": "196",
@@ -1375,7 +1383,11 @@
       },
       "verified_actual_timestamps": {},
       "source_path": "ready/29-greenland-name.mp4",
-      "youtube_url": "https://youtu.be/fIa8JedOLSc"
+      "youtube_url": "https://youtu.be/fIa8JedOLSc",
+      "original_observed_timestamps": {
+        "youtube": "2027-01-12T11:00:00-06:00"
+      },
+      "youtube_migration_status": "original verified, pending move"
     },
     {
       "story_id": "50",
