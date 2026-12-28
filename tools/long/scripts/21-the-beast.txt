@@ -5,7 +5,7 @@ ACCENT: #ff5a3a
 DARK: #0c1018
 LITE: #8a98a8
 CREEPY: yes
-MUSIC: creepy haunted ticking creepy haunted ticking creepy
+MUSIC: feralsong haunted ticking feralsong haunted ticking feralsong
 DESC: In 1764, something started killing people in the mountains of France. The king sent soldiers. He sent his own gunman. And it kept coming back. This is the true story of the Beast of Gévaudan.
 TAGS: #history #storytime #beastofgevaudan #creepy #truestory
 SOURCE: Smithsonian Magazine https://www.smithsonianmag.com/history/beast-gevaudan-terrorized-france-countryside-180963820/

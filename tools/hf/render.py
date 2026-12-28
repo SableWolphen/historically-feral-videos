@@ -277,8 +277,8 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
         cues = [(s['t0'], 'whoosh' if s['first'] else 'tick') for s in shots[1:]] + [(max(.05, spans[i][0] + .12), 'pop') for i, r in enumerate(rows) if r['tag'] or r['sfx'] or r['big'] or r['bubble']]
         for ri, vol in getattr(story, 'JINGLE', ()):   # "Jingle Bells" (1857, public domain) on a harmonica, under the voice
             tune = M.harmonica_jingle(V.SR); a0 = int((spans[ri][0] + .1) * V.SR); m_ = tune[:max(0, len(audio) - a0)]; audio[a0:a0 + len(m_)] += m_ * vol
-        if CR:   # creepy mode: no pops, its own sounds, and the music box version of the channel song
-            import tracks; fx_ = np.zeros(len(audio), np.float32); CR.lay(fx_, V.SR, [(spans[ri][0] + dt, k_) for ri, L_ in getattr(story, 'SND', {}).items() for dt, k_ in L_]); np.savez_compressed(os.path.join(workdir, 'parts.npz'), voice=audio, fx=fx_, mood=mood); sf.write(wav, tracks.under(audio, V.SR, 'creepy', fx_, level=.34, bass=.5), tracks.SR)
+        if CR:   # creepy mode: no pops, creaks and heartbeats under the normal channel song (owner, Dec 28)
+            import tracks, songs; fx_ = np.zeros(len(audio), np.float32); CR.lay(fx_, V.SR, [(spans[ri][0] + dt, k_) for ri, L_ in getattr(story, 'SND', {}).items() for dt, k_ in L_]); np.savez_compressed(os.path.join(workdir, 'parts.npz'), voice=audio, fx=fx_, mood=mood); sf.write(wav, tracks.under(audio, V.SR, 'feralsong', fx_, level=.23, bass=.15), tracks.SR)
         else: M.mixdown(audio, mood, total, cues, spans, wav, seed=int(num) if num.isdigit() else 0)
         proc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', wav, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out_mp4 + '.part.mp4'], stdin=subprocess.PIPE)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cache = [None, None]; out = []; si = 0

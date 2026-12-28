@@ -5,7 +5,7 @@ ACCENT: #7ae0ff
 DARK: #0e1020
 LITE: #8a98b8
 CREEPY: yes
-MUSIC: creepy haunted creepy ticking haunted creepy haunted
+MUSIC: feralsong haunted feralsong ticking haunted feralsong haunted
 DESC: In 1848, two girls in New York asked the thing in their walls to knock back. It did. Then it said it was dead, and buried in the cellar. This is the true story of the Fox sisters, and the secret they kept for forty years.
 TAGS: #history #storytime #foxsisters #creepy #ghoststory
 SOURCE: Smithsonian Magazine https://www.smithsonianmag.com/history/the-fox-sisters-and-the-rap-on-spiritualism-99663697/
