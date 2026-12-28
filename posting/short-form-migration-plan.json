@@ -282,8 +282,12 @@
         "facebook": "set Dec 30 7:15AM"
       },
       "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_platform_ids": {
+        "youtube": "VhQKFX9V8nQ"
+      },
+      "verified_actual_timestamps": {},
+      "source_path": "ready/43-first-speeding-ticket.mp4",
+      "youtube_url": "https://youtu.be/VhQKFX9V8nQ"
     },
     {
       "story_id": "189",
@@ -303,8 +307,15 @@
         "facebook": "set Jan 3 9:15AM"
       },
       "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_platform_ids": {
+        "youtube": "XEniJu9RpdI"
+      },
+      "verified_actual_timestamps": {},
+      "source_path": "comic/189-emu-war.mp4",
+      "youtube_url": "https://youtu.be/XEniJu9RpdI",
+      "original_observed_timestamps": {
+        "youtube": "2026-12-28T11:00:00-06:00"
+      }
     },
     {
       "story_id": "192",
@@ -324,8 +335,16 @@
         "facebook": "set Dec 28 9:15PM"
       },
       "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_platform_ids": {
+        "youtube": "qekNNa8qJSo"
+      },
+      "verified_actual_timestamps": {},
+      "source_path": "comic/192-1904-marathon.mp4",
+      "youtube_url": "https://youtu.be/qekNNa8qJSo",
+      "original_observed_timestamps": {
+        "facebook": "2026-12-28T21:15:00-06:00",
+        "instagram": "2026-12-28T19:10:00-06:00"
+      }
     },
     {
       "story_id": "199",
@@ -345,8 +364,16 @@
         "facebook": "set Dec 28 6:15PM"
       },
       "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_platform_ids": {
+        "youtube": "M4Gl1CR7IWA"
+      },
+      "verified_actual_timestamps": {},
+      "source_path": "comic/199-balloonfest.mp4",
+      "youtube_url": "https://youtu.be/M4Gl1CR7IWA",
+      "original_observed_timestamps": {
+        "facebook": "2026-12-28T18:15:00-06:00",
+        "instagram": "2026-12-28T17:10:00-06:00"
+      }
     },
     {
       "story_id": "18",
@@ -1297,8 +1324,12 @@
         "facebook": "plan Jan 29 9PM"
       },
       "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_platform_ids": {
+        "youtube": "o8rbr-w2pBk"
+      },
+      "verified_actual_timestamps": {},
+      "source_path": "ready/25-tulip-mania.mp4",
+      "youtube_url": "https://youtu.be/o8rbr-w2pBk"
     },
     {
       "story_id": "196",
@@ -1339,8 +1370,12 @@
         "facebook": "plan Jan 29 12PM"
       },
       "status": "requires_live_reconciliation",
-      "verified_platform_ids": {},
-      "verified_actual_timestamps": {}
+      "verified_platform_ids": {
+        "youtube": "fIa8JedOLSc"
+      },
+      "verified_actual_timestamps": {},
+      "source_path": "ready/29-greenland-name.mp4",
+      "youtube_url": "https://youtu.be/fIa8JedOLSc"
     },
     {
       "story_id": "50",
@@ -3183,5 +3218,19 @@
       "date": "2026-12-27",
       "note": "Reschedule dialog January 2027 calendar Next month button disabled. Leave target dates outside selectable range intact; verify actual date availability on future runs."
     }
+  },
+  "audit_20261228": {
+    "shorts_scheduled": 99,
+    "meta_scheduled": 46,
+    "issues": [
+      "Leaning tower Meta rows show Jan 1, recheck previous moves. Grapes YouTube list shows Dec 31, verify editor time.",
+      "Jan 11 and 12 occupied on YouTube. Move blockers first."
+    ],
+    "long_form_sundays": [
+      "2027-01-03",
+      "2027-01-10",
+      "2027-02-07",
+      "2027-02-28"
+    ]
   }
 }
