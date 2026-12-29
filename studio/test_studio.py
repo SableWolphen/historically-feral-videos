@@ -68,6 +68,24 @@ class StudioTests(unittest.TestCase):
             h.draw(c,'him','shock',.7)
             surface.flush()
             self.assertNotEqual(original,bytes(surface.get_data()))
+    @unittest.skipUnless(__import__('importlib').util.find_spec('cv2') and __import__('importlib').util.find_spec('PIL'),'OpenCV/Pillow unavailable')
+    def test_illustrated_motion_is_continuous(self):
+        sys.path.insert(0,str(s.ROOT/'tools/hf'))
+        import numpy as np
+        from host_icons import morph
+        from artwork_motion import STEPS,reaction_amount
+        for who in ('her','him'):
+            m=morph(who)
+            frames=[m.frame(i,0).astype(np.float32) for i in range(0,STEPS+1,4)]
+            snap=float(np.mean(np.abs(frames[0]-frames[-1])))
+            self.assertGreater(snap,.05)
+            self.assertTrue(all(float(np.mean(np.abs(b-a)))<snap for a,b in zip(frames,frames[1:])))
+            self.assertTrue(np.array_equal(frames[0][-64:],frames[-1][-64:]))
+            self.assertFalse(np.array_equal(m.at(.4,0),m.at(.4,.7)))
+        self.assertEqual(reaction_amount('shock',0),0)
+        self.assertAlmostEqual(reaction_amount('shock',.675),1)
+        self.assertAlmostEqual(reaction_amount('shock',1.35),0)
+        self.assertEqual(reaction_amount('neutral',.675),0)
     def test_live_host_motion(self):
         sys.path.insert(0,str(s.ROOT/'tools/hf'))
         from host_motion import performance
@@ -103,6 +121,7 @@ class StudioTests(unittest.TestCase):
         a=np.r_[np.ones(24000)*.1,np.zeros(24000),np.ones(24000)*.1]
         env=speaker_envelopes(a,[(0,1),(1,2),(2,3)],['her',None,'him'],30,24000)
         self.assertGreater(env['her'][15],.3);self.assertEqual(env['him'][15],0)
+        self.assertLess(env['her'][29],.01)
         self.assertEqual(env['her'][45],0);self.assertEqual(env['him'][45],0)
         self.assertGreater(env['him'][75],.3);self.assertEqual(env['her'][75],0)
     @unittest.skipUnless(__import__('importlib').util.find_spec('numpy') and __import__('importlib').util.find_spec('soundfile'),'voice dependencies unavailable')

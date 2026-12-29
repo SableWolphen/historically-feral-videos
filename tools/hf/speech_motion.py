@@ -17,6 +17,11 @@ def speaker_envelopes(audio, spans, speakers, fps, sample_rate):
             rms=float(np.sqrt(np.mean(np.square(x)))) if len(x) else 0.0
             target=0 if rms<.018 or not math.isfinite(rms) else min(1,rms/.15)
             # Quick opening and gently damped closure, isolated to the current turn.
-            prev=prev*.25+target*.75 if target>prev else prev*.55+target*.45
-            tracks[who][f]=max(0,min(1,prev))
+            # Time constants keep mouth movement consistent at 24 or 30 fps.
+            k=1-math.exp(-1/(fps*(.035 if target>prev else .075)))
+            prev+=k*(target-prev)
+            # Close the mouth during the last 80 ms of a turn, avoiding a hard jump.
+            remaining=max(0.,end-(f+1)/fps)
+            release=min(1.,remaining/.08)
+            tracks[who][f]=max(0,min(1,prev*release))
     return tracks

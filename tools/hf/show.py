@@ -10,7 +10,7 @@ from speech_motion import speaker_envelopes
 from paths import ROOT, WORK, directory
 OUT = directory('HF_OUT', WORK / 'show'); SPR = OUT + 'sprites/'; os.makedirs(SPR, exist_ok=True)
 TINTS = [None, ('#2a1a14', '#c8a07a'), ('#10282a', '#7ab0a8'), ('#281434', '#a987c8'), ('#2c1420', '#c88a94'), ('#1a2414', '#a0b080')]
-FPS = 24; rng = np.random.default_rng(3)
+FPS = 30 if os.getenv('HF_HOST_STYLE')=='artwork' else 24; rng = np.random.default_rng(3)
 def hx(h): h = h.lstrip('#'); return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 def noise(a, w, h): return np.asarray(Image.fromarray((rng.random((h // a + 2, w // a + 2)) * 255).astype('uint8')).resize((w, h), Image.BICUBIC), float) / 255
 def vign(w, h, k=.55): y, x = np.mgrid[0:h, 0:w]; return np.clip(1 - (((x - w / 2) / (w * .65)) ** 2 + ((y - h / 2) / (h * .70)) ** 2) * k, 0, 1)
@@ -46,7 +46,7 @@ def sprite(who, ex, pose, mouth, blink):
     _sp[k] = surf(Image.open(fn)); return _sp[k]
 def host(c, who, x, t, ex='neutral', pose='down', amp=0, flip=False, scale=1., tin=9, y=1080):
     if os.getenv('HF_HOST_STYLE','live')=='artwork':
-        host_icons.artwork_host(c,who,x,y,t,ex,amp,scale); return
+        host_icons.artwork_host(c,who,x,y,t,ex,amp,scale,tin); return
     if os.getenv('HF_HOST_STYLE','live')=='legacy':
         m = 0 if amp < .12 else 1 if amp < .36 else 2 if amp < .66 else 3; sd = 0 if who == 'her' else 1.6; s = sprite(who, ex, pose, m, (t + sd) % 3.9 < .12)
         e = 1 - (1 - min(1, tin / .3)) ** 3; c.save(); c.translate(x, y + (1 - e) * 260 + math.sin(t * 1.9 + sd) * 3); c.rotate((math.sin(t * 1.1 + sd) * .007 + amp * .010) * (1 if flip else -1)); c.scale(-scale if flip else scale, scale * (1 + math.sin(t * 2.2 + sd) * .003)); c.set_source_surface(s, -505, -1012); c.get_source().set_filter(cairo.FILTER_BILINEAR); c.paint(); c.restore()
@@ -132,12 +132,12 @@ class View:
     def picfull(s, c, u, li): z = 1.0 + .055 * u; dx = (-1) ** li * 26 * (u - .5); c.save(); c.translate(960 + dx, 540); c.scale(z, z); c.set_source_surface(s.full, -1040, -585); c.get_source().set_filter(cairo.FILTER_BILINEAR); c.paint(); c.restore()
     def draw(s, c, t, tv, u, ln, li, tl, ul, amp):
         """tv, u: time and progress in this view. li, tl, ul: which line in the view, time and progress in it."""
-        acc = s.ep['accent']; w = ln.get('who') or 'her'; ex, po = ln.get('ex', 'neutral'), ln.get('pose', 'down'); a = amp.get(w, 0); hx_ = 1590 if s.side else 330; f = bool(s.side); tin = tl if li and ln.get('sw') else tv
+        acc = s.ep['accent']; w = ln.get('who') or 'her'; ex, po = ln.get('ex', 'neutral'), ln.get('pose', 'down'); a = amp.get(w, 0); hx_ = 1590 if s.side else 330; f = bool(s.side); tin = tl if os.getenv('HF_HOST_STYLE')=='artwork' or (li and ln.get('sw')) else tv
         if s.k == 'part':
             c.set_source_rgb(*[v / 255 for v in hx(s.ep['dark'])]); c.paint(); s.bgpaint(c, u); c.set_source_rgba(0, 0, 0, .45); c.paint(); n, ti = (s.a.split('|') + [''])[:2]; e = min(1, tv / .5); plain(c, n.strip().upper(), 960, 430, 64, acc, 'Anton', 'c'); c.rectangle(960 - 300 * e, 470, 600 * e, 7); c.fill(); anton(c, ti.strip().upper(), 960, 660, 170, '#ffffff', 'c', pop(tv - .12, .3), maxw=1700); return
         if s.k == 'two':
             s.bgpaint(c, u); o = 'him' if w == 'her' else 'her'; rx = dict(laugh='happy', shock='shock', worried='worried', sad='sad', angry='worried').get(ex, 'happy' if w=='her' else 'smug')
-            for k, x, fl in (('her', 500, False), ('him', 1420, True)): host(c, k, x, t, ex if k == w else rx, po if k == w else 'down', amp.get(k, 0), fl, .98, tv)
+            for k, x, fl in (('her', 500, False), ('him', 1420, True)): host(c, k, x, t, ex if k == w else rx, po if k == w else 'down', amp.get(k, 0), fl, .98, tl if os.getenv('HF_HOST_STYLE')=='artwork' else tv)
             return
         if s.k == 'full' or (s.k == 'pic' and li % 3 == 1 and not ln.get('sw')):
             s.picfull(c, ul if s.k == 'pic' else u, li); capt(c, s.cap, 960, tv - .5, 'c', acc, 1005, 1700); return
@@ -194,7 +194,7 @@ def build(name, sheet=False, thumb=False):
         draw.j = j; v = views[j]; i = v['i']
         while i + 1 < len(L) and L[i + 1]['vi'] == j and sp[i + 1][0] - .1 <= t: i += 1
         ln = L[i]; t0 = max(v['t0'], sp[i][0] - .1); t1 = sp[i + 1][0] - .1 if i + 1 < len(L) else n_; f = min(nfr, int(t * FPS)); view(j).draw(c, t, t - v['t0'], min(1, (t - v['t0']) / max(.1, v['t1'] - v['t0'])), ln, ln['li'], t - t0, min(1, (t - t0) / max(.1, t1 - t0)), {k: float(x[f]) for k, x in amp.items()})
-        c.identity_matrix(); host_icons.draw(c, ln['who'], ln.get('ex','neutral'), float(amp[ln['who']][f]) if ln['who'] else 0)
+        c.identity_matrix(); host_icons.draw(c, ln['who'], ln.get('ex','neutral'), float(amp[ln['who']][f]) if ln['who'] else 0,t-t0)
     if sheet:
         th = []
         for j, v in enumerate(views):
@@ -212,7 +212,7 @@ def build(name, sheet=False, thumb=False):
             if L[i].get('hush'): keep[max(0, int((sp[i][0] - .1) * K.SR) - int(s0 / V.SR * K.SR)):int((sp[i][1] + 1.6) * K.SR) - int(s0 / V.SR * K.SR)] = 0
         keep = np.convolve(keep, np.ones(6000) / 6000, 'same'); y = vo[:n] + (bed[:n] - vo[:n]) * keep[:, None]; need = int(s1 / V.SR * K.SR) - int(s0 / V.SR * K.SR); y = y[:need] if len(y) >= need else np.pad(y, ((0, need - len(y)), (0, 0))); wav.write(np.clip(y * .9, -1, 1))
     wav.close(); srt(L, sp, nm + '.srt'); describe(ep, L, sp, nm + '.txt')
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', '1920x1080', '-r', str(FPS), '-i', '-', '-i', nm + '.wav', '-t', f'{nfr / FPS:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '25', '-maxrate', '580k', '-bufsize', '3M', '-tune', 'animation', '-pix_fmt', 'yuv420p', '-g', '240', '-c:a', 'aac', '-b:a', '112k', '-ar', '48000', '-af', 'loudnorm=I=-14:TP=-1.5', '-movflags', '+faststart', '-f', 'mp4', nm + '.part'], stdin=subprocess.PIPE)
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', '1920x1080', '-r', str(FPS), '-i', '-', '-i', nm + '.wav', '-t', f'{nfr / FPS:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', *(['-crf','18'] if os.getenv('HF_HOST_STYLE')=='artwork' and os.getenv('HF_LONG_COMPACT')!='1' else ['-crf','25','-maxrate','580k','-bufsize','3M']), '-tune', 'animation', '-pix_fmt', 'yuv420p', '-g', '240', '-c:a', 'aac', '-b:a', '112k', '-ar', '48000', '-af', 'loudnorm=I=-14:TP=-1.5', '-movflags', '+faststart', '-f', 'mp4', nm + '.part'], stdin=subprocess.PIPE)
     if hasattr(draw, 'j'): del draw.j
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 1920, 1080)
     for i in range(nfr): c = cairo.Context(s); draw(c, i / FPS); s.flush(); p.stdin.write(bytes(s.get_data()))

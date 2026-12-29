@@ -1,4 +1,4 @@
-"""Create a private, 24fps VTuber visual audition from supplied speech-only WAVs."""
+"""Create a private, 30fps full-HD VTuber visual audition from supplied speech-only WAVs."""
 import argparse,os,sys,subprocess,tempfile
 from pathlib import Path
 import numpy as np
@@ -16,17 +16,20 @@ def preview(her,him,out,style):
     if sa!=24000 or sb!=24000 or a.ndim!=1 or b.ndim!=1: raise ValueError('Use mono 24kHz WAV files')
     gap=np.zeros(9600,dtype=np.float32); audio=np.concatenate([a,gap,b]); start=(len(a)+len(gap))/sa
     spans=[(0,len(a)/sa),(start,len(audio)/sa)]
-    fps=24; env=speaker_envelopes(audio,spans,['her','him'],fps,sa)
+    fps=30; env=speaker_envelopes(audio,spans,['her','him'],fps,sa)
     with tempfile.TemporaryDirectory() as d:
         wav=Path(d)/'audition.wav';sf.write(wav,audio,sa)
-        cmd=['ffmpeg','-v','error','-f','rawvideo','-pixel_format','bgra','-video_size','960x540','-framerate',str(fps),'-i','pipe:0','-i',str(wav),'-c:v','libx264','-preset','fast','-pix_fmt','yuv420p','-c:a','aac','-shortest','-n',str(out)]
+        cmd=['ffmpeg','-v','error','-f','rawvideo','-pixel_format','bgra','-video_size','1920x1080','-framerate',str(fps),'-i','pipe:0','-i',str(wav),'-c:v','libx264','-preset','fast','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-shortest','-n',str(out)]
         with subprocess.Popen(cmd,stdin=subprocess.PIPE) as proc:
             for i in range(int(len(audio)/sa*fps)):
                 t=i/fps; active='her' if t<start else 'him'
-                canvas=cairo.ImageSurface(cairo.FORMAT_ARGB32,960,540);c=cairo.Context(canvas);c.scale(.5,.5)
-                c.set_source_rgb(.095,.045,.13);c.paint()
+                canvas=cairo.ImageSurface(cairo.FORMAT_ARGB32,1920,1080);c=cairo.Context(canvas)
+                c.set_source_rgb(.145,.025,.19);c.paint()
                 for who,x,flip in [('her',500,False),('him',1420,True)]:
-                    show.host(c,who,x,t,'neutral' if who==active else 'smug', 'down',float(env[who][i]),flip,.92,1)
+                    local=t if active=='her' else t-start
+                    reaction=who!=active and .8<=local<=2.15
+                    show.host(c,who,x,t,'shock' if reaction else 'neutral', 'down',
+                              float(env[who][i]),flip,1.12,local-.8 if reaction else 9.)
                 show.host_icons.draw(c,active,'neutral',float(env[active][i]));canvas.flush();proc.stdin.write(bytes(canvas.get_data()))
             proc.stdin.close()
             if proc.wait()!=0: raise RuntimeError('FFmpeg preview failed')

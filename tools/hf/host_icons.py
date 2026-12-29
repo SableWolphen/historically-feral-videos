@@ -6,6 +6,8 @@ from pathlib import Path
 import math
 import os
 from PIL import Image
+import numpy as np
+from artwork_motion import PoseMorph, reaction_amount, STEPS, clamp
 try:
     import cairo
 except ImportError:
@@ -39,7 +41,7 @@ def portrait(who, expression, speaking=False):
     data=bytearray(im.tobytes('raw','BGRA'))
     return cairo.ImageSurface.create_for_data(data,cairo.FORMAT_ARGB32,160,160)
 
-def draw(c, speaker, expression='neutral', amplitude=0):
+def draw(c, speaker, expression='neutral', amplitude=0, elapsed=.45):
     if speaker not in ('her','him') or os.getenv('HF_HOST_ICONS','1')=='0': return
     for who,x in (('her',1735),('him',1849)):
         y=79; r=48; active=who==speaker
@@ -47,25 +49,40 @@ def draw(c, speaker, expression='neutral', amplitude=0):
         c.arc(x,y,r+5,0,math.tau)
         c.set_source_rgba(.08,.05,.12,.8); c.fill()
         c.arc(x,y,r,0,math.tau); c.clip()
-        c.translate(x-r,y-r); c.scale(2*r/160,2*r/160)
-        c.set_source_surface(portrait(who,expression if active else 'neutral',active and amplitude>.16),0,0); c.paint()
+        surface=smooth_surface(who,round(clamp(amplitude)*STEPS) if active else 0,
+                               round(reaction_amount(expression,elapsed)*STEPS) if active else 0)
+        w,h=surface.get_width(),surface.get_height(); side=.57*h
+        c.translate(x,y); c.scale(2*r/side,2*r/side)
+        c.set_source_surface(surface,-.53*w,-.39*h)
+        c.get_source().set_filter(cairo.FILTER_BEST); c.paint()
         c.restore()
         c.save(); c.arc(x,y,r+2,0,math.tau)
         c.set_line_width(5+max(0,min(1,amplitude))*3 if active else 2)
         c.set_source_rgb(*( (1,.79,.24) if active else (.6,.52,.65) )); c.stroke(); c.restore()
 
-@lru_cache(maxsize=12)
-def tile_surface(who, expression, speaking):
-    im=expression_tile(who,expression,speaking)
+@lru_cache(maxsize=2)
+def morph(who):
+    return PoseMorph([np.asarray(expression_tile(who,expression,speaking).convert('RGB'))
+                      for expression,speaking in [('neutral',False),('neutral',True),('shock',False)]], who)
+
+@lru_cache(maxsize=96)
+def smooth_surface(who, speech_step, reaction_step):
+    im=Image.fromarray(morph(who).frame(speech_step,reaction_step)).convert('RGBA')
     data=bytearray(im.tobytes('raw','BGRA'))
     return cairo.ImageSurface.create_for_data(data,cairo.FORMAT_ARGB32,im.width,im.height)
 
-def artwork_host(c, who, x, y, t, expression, amplitude, scale=1.):
-    """Illustrated PNGtuber mode: matching art poses with speech-driven expression changes."""
-    amp=max(0,min(1,amplitude))
-    mode=expression if expression in ('laugh','shock','shout','gag') else 'neutral'
-    sf=tile_surface(who,mode,amp>.17)
+def artwork_host(c, who, x, y, t, expression, amplitude, scale=1., elapsed=9.):
+    """Motion-compensated faces, continuous mouth opening, breathing and head sway."""
+    amp=clamp(amplitude)
+    react=reaction_amount(expression,elapsed)
+    sf=smooth_surface(who,round(amp*STEPS),round(react*STEPS))
+    phase=0. if who=='her' else 1.4
     width=750*scale; height=width*sf.get_height()/sf.get_width()
-    top=y-height+math.sin(t*2+(0 if who=='her' else 1.4))*5-amp*8
-    c.save();c.translate(x-width/2,top);c.scale(width/sf.get_width(),height/sf.get_height())
-    c.set_source_surface(sf,0,0);c.paint();c.restore()
+    breathe=1.+.006*math.sin(t*2.+phase)
+    bob=3.*math.sin(t*1.8+phase)+3.*react
+    tilt=.008*math.sin(t*1.1+phase)+(.008 if who=='her' else -.008)*react
+    c.save(); c.translate(x,y+bob); c.rotate(tilt)
+    c.scale(width/sf.get_width(),height/sf.get_height()*breathe)
+    c.set_source_surface(sf,-sf.get_width()/2,-sf.get_height())
+    c.get_source().set_filter(cairo.FILTER_BEST)
+    c.paint();c.restore()
