@@ -15,7 +15,7 @@ Open the generated HTML in a browser. It includes all tracked Shorts, including 
 - `qa VIDEO.mp4 short|long`: duration, dimensions, FPS, codecs, size (Shorts), audio peak and silence checks. Human review of story, visuals, captions and narration remains necessary.
 - `export INPUT OUTPUT short|long`: high-quality, padded delivery copy without cropping important art. QA may reject an oversized Short; no automatic destructive compression.
 - `clip INPUT OUTPUT short START_SECONDS DURATION_SECONDS`: extracts a candidate clip, never posts it. Review its hook, context, captions, duration and duplicate status.
-- `thumbnails INPUT DIRECTORY`: extracts three candidates, not finished designed thumbnails.
+- `thumbnails INPUT DIRECTORY`: extracts three frame candidates. Add `--title "Truthful hook" --font /path/to/Bangers-Regular.ttf` for three different branded thumbnail layouts. Visually review each design; default font is DejaVu Sans Bold.
 - `inventory [DIRECTORY]`: ranks local media assets by size without moving them.
 - `metrics CSV`: compares imported results by platform and age in days. CSV headers: platform,age_days,views,retention_pct. No fabricated analytics.
 - `recommend CANDIDATES.json`: rank supplied ideas by novelty, evidence readiness and seasonal relevance; not a live trend feed or predicted views. Array items contain title, optional seasonal_relevance and evidence (same structure as research).
@@ -28,7 +28,7 @@ Evidence format: `{"story_id":"short:ID","reviewed_by":"reviewer","reviewed_at":
 
 Use existing free dependencies from tools/README.md. Set HF_MODEL_DIR to the folder containing the approved Kokoro model and voices; HF_KOKORO and HF_VOICES override individual files. HF_ROOT defaults to the repository containing the tools. HF_WORK_ROOT defaults to an OS temporary directory; HF_DOC_WORK, HF_OUT, HF_TMP and HF_LEGACY_WORK override specific workspaces. HF_OPEN_INVENTORY points to the existing-opening input manifest. Opening splice jobs that require old renders/cache still require those original assets. Do not fabricate them.
 
-For new Shorts, set HF_STRICT_SHORTS=1 to fail on insufficient narration instead of padding to length. Use the existing comic renderer, never a new visual style. Long-form narration uses explicit per-speaker voice selection: her af_heart at .97, him am_puck at 1.0, as documented. Host sprite caches include cast configuration so stale art is not reused. New host portraits are integrated as long-form speaker badges (see [host art](host-art/README.md)); the moving rigs remain intact. Voice test MP3s are reference audio, not voice models. Full episode visual/audio verification is still required.
+For new Shorts, set HF_STRICT_SHORTS=1 to fail on insufficient narration instead of padding to length. Use the existing comic renderer, never a new visual style. Long-form narration uses explicit per-speaker voice selection: her af_heart at .97, him am_puck at 1.0, as documented. Host sprite caches include cast configuration so stale art is not reused. New host portraits are integrated as long-form speaker badges (see [host art](host-art/README.md)); the moving rigs remain intact. Voice test MP3s are reference audio, not voice models. Full episode visual/audio verification is still required. Long renderers smooth separate voice amplitude tracks for mouth movement; this is not phoneme-level lip-sync.
 
 ## Safety and limitations
 

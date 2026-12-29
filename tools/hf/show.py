@@ -6,6 +6,7 @@ import doc as X
 from doc import S, V, K, M, RR, MP, W
 import props_long
 import host_icons
+from speech_motion import speaker_envelopes
 from paths import ROOT, WORK, directory
 OUT = directory('HF_OUT', WORK / 'show'); SPR = OUT + 'sprites/'; os.makedirs(SPR, exist_ok=True)
 TINTS = [None, ('#2a1a14', '#c8a07a'), ('#10282a', '#7ab0a8'), ('#281434', '#a987c8'), ('#2c1420', '#c88a94'), ('#1a2414', '#a0b080')]
@@ -168,10 +169,7 @@ def build(name, sheet=False, thumb=False):
         ln['vi'] = len(views) - 1; ln['li'] = i - views[-1]['i']; ln['sw'] = bool(ln['li'] and L[i - 1]['who'] != ln['who'])
     for p, q in zip(views, views[1:] + [None]): p['t1'] = q['t0'] if q else n_
     print(name, f'{n_ / 60:.1f} min', len(views), 'views', sum(len((l["say"] or "").split()) for l in L), 'words', 'longest view', round(max(v['t1'] - v['t0'] for v in views)), flush=True)
-    amp = {k: np.zeros(nfr + 3) for k in ('her', 'him')}
-    for ln, (s0, s1) in zip(L, sp):
-        if ln['who']:
-            for f in range(int(s0 * FPS), min(nfr, int(s1 * FPS) + 1)): x = a[f * hop:(f + 1) * hop]; amp[ln['who']][f] = min(1, math.sqrt(float((x ** 2).mean()) if len(x) else 0) / .15)
+    amp = speaker_envelopes(a, sp, [line['who'] for line in L], FPS, V.SR)
     obj = {}
     def view(j):
         if j not in obj:

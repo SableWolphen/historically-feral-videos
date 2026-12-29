@@ -52,6 +52,8 @@ class StudioTests(unittest.TestCase):
             with self.assertRaises(ValueError): s.export(p,o,'long')
             s.thumbnails(p,Path(d)/'thumbs')
             self.assertEqual(len(list((Path(d)/'thumbs').glob('*.jpg'))),3)
+            s.design_thumbnails(p,Path(d)/'designs','Unbelievable true history')
+            self.assertEqual(len(list((Path(d)/'designs').glob('*.jpg'))),3)
     @unittest.skipUnless(__import__('importlib').util.find_spec('PIL') and (__import__('importlib').util.find_spec('cairo') or __import__('importlib').util.find_spec('cairocffi')), 'Cairo/Pillow unavailable')
     def test_new_host_icons(self):
         sys.path.insert(0,str(s.ROOT/'tools/hf'))
@@ -66,6 +68,16 @@ class StudioTests(unittest.TestCase):
             h.draw(c,'him','shock',.7)
             surface.flush()
             self.assertNotEqual(original,bytes(surface.get_data()))
+    @unittest.skipUnless(__import__('importlib').util.find_spec('numpy'),'numpy unavailable')
+    def test_mouth_motion_isolated(self):
+        sys.path.insert(0,str(s.ROOT/'tools/hf'))
+        import numpy as np
+        from speech_motion import speaker_envelopes
+        a=np.r_[np.ones(24000)*.1,np.zeros(24000),np.ones(24000)*.1]
+        env=speaker_envelopes(a,[(0,1),(1,2),(2,3)],['her',None,'him'],30,24000)
+        self.assertGreater(env['her'][15],.3);self.assertEqual(env['him'][15],0)
+        self.assertEqual(env['her'][45],0);self.assertEqual(env['him'][45],0)
+        self.assertGreater(env['him'][75],.3);self.assertEqual(env['her'][75],0)
     @unittest.skipUnless(__import__('importlib').util.find_spec('numpy') and __import__('importlib').util.find_spec('soundfile'),'voice dependencies unavailable')
     def test_voice_selection_and_cache(self):
         sys.path.insert(0,str(s.ROOT/'tools/hf'))

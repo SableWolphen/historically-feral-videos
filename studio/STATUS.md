@@ -3,7 +3,7 @@
 Verified locally:
 - Short comic renderer visual preview generated (18 stills in the repeatable original comic rig smoke test, mock narration, fallback fonts) and a 1920x1080 long-host preview rendered and visually inspected. These are private fixture renders, not production episodes.
 - Python compilation of retrieved renderer modules and Studio scripts.
-- Nine passing tests: tracker audit, duplicates, research evidence, escaped dashboard, metrics, FFmpeg export/QA/thumbnails, voice isolation/cache, new portrait overlay, recommendations/monetization.
+- Ten passing tests: tracker audit, duplicates, research evidence, escaped dashboard, metrics, FFmpeg export/QA/thumbnails, voice isolation/cache, new portrait overlay, recommendations/monetization, isolated mouth motion and three branded thumbnail layouts.
 - The host artwork drawn into a 1920x1080 test canvas with distinct reaction frames and active speaker rings. No Shorts artwork replaced.
 - 161 tracked Short records (147 with platform entries and 14 without), 22 long-form records; no exact ID/title duplicates in the current tracker.
 - Voice reference samples saved; exact synthesizer configuration for those samples is not known. Existing Kokoro IDs retained and made independent.
@@ -12,5 +12,5 @@ Verified locally:
 Remaining:
 - A full Short and a full long-form render with actual model weights, original fonts and soundfont: blocked locally by missing assets and PyCairo/FluidSynth. Cairo-compatible badge smoke test is not an episode render.
 - Confirm exact new voice IDs/model or reproducible synthesis recipe. Reference MP3s alone cannot produce arbitrary new speech.
-- Full animated rig redesign, phoneme-level lip synchronization, historically sourced editorial review, finished thumbnail design alternatives, live analytics and full media inventory/migration. Currently the tools implement screening, extraction, local import, and storage inventory—not historical truth verification or live metrics.
+- Full animated rig redesign, phoneme-level lip synchronization, historically sourced editorial review, editorial approval of thumbnail designs, live analytics and full media inventory/migration. Currently the tools implement screening, extraction, local import, and storage inventory—not historical truth verification or live metrics.
 - Existing publishing queues are frozen. No upload, deletion, rescheduling or replacement.

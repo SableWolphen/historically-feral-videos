@@ -5,6 +5,7 @@ import long as LG
 from long import *
 import rig as R, draw as D, hosts
 from paths import WORK as WORK_ROOT, directory
+from speech_motion import speaker_envelopes
 WORK = directory('HF_DOC_WORK', WORK_ROOT / 'doc'); os.makedirs(WORK + '/tts', exist_ok=True)
 INK = '#1c1518'; TOP, BOT = 230, 1580
 VOICES = V.long_voices()   # approved defaults; explicit per-speaker overrides
@@ -135,13 +136,7 @@ def build(name, out, prev, part):
     ep = RR.load_story(f'{ROOT}tools/long/{name}.py'); lines = ep.script(sys.modules[__name__] if __name__ != '__main__' else sys.modules['__main__'])
     if part: lines = lines[part[0]:part[1]]
     a, sp = speak(lines); total = len(a) / V.SR; nfr = int(total * 30)
-    env = {}; hop = V.SR // 30
-    for k in VOICES:
-        e = np.zeros(nfr + 2)
-        for ln, (s0, s1) in zip(lines, sp):
-            if ln['who'] == k:
-                for f in range(int(s0 * 30), min(nfr, int(s1 * 30) + 1)): x = a[f * hop:(f + 1) * hop]; e[f] = min(1, math.sqrt(float((x ** 2).mean()) if len(x) else 0) / .15)
-        env[k] = np.convolve(e, [.25, .5, .25], 'same')
+    env = speaker_envelopes(a, sp, [ln['who'] for ln in lines], 30, V.SR)
     shots = []
     for i, ln in enumerate(lines):
         if ln.get('view'): shots.append(dict(v=ln['view'], t0=max(0, sp[i][0] - (.12 if i else .25)), i=i))

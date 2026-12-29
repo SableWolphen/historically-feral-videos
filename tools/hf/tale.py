@@ -9,6 +9,7 @@ from doc import S, V, K, M, RR, MP, W, H
 from PIL import Image
 from paths import root_string
 import host_icons
+from speech_motion import speaker_envelopes
 FPS = 24; POP = {}; DARK = (('#5a1c2a', '#40121e'), ('#2a3a5a', '#1c2842'), ('#2c4a40', '#1c342c'), ('#4a3060', '#342046'))   # burst colours for creepy stories
 BG = dict(hospital='room:cfe0dc:floor:window', lab='room:a8c0b8:floor', saloon='room:8a5432:floor', home='room:c8a078:floor:window', office='room:b0906a:floor:shelf', hall='room:c8b898:floor:columns', club='room:7a2a3a:floor:curtain', jail='room:8a8e98:floor:stone,bars', city='sky:day:street:modern', ncity='sky:night:street:modern:moon', dusk='sky:dusk:street:modern', field='sky:day:grass:hills', grave='sky:storm:grass:hills', study='room:5a3f78:floor:shelf', factory='room:9a8a78:floor:stone', court='room:a87a4a:floor:columns', church='room:b8a890:floor:stone,columns', palace='room:c89a5a:floor:columns,curtain', cave='room:5a5048:floor:stone', cabin='room:8a5a34:floor:cabin', deck='sky:day:sea', sea='sky:day:sea', nsea='sky:night:sea:moon', egypt='room:c8a870:floor:columns', ndesert='sky:night:sand:moon', ndeck='sky:night:sea:moon', storm='sky:storm:sea', snow='sky:snow:snow', nsnow='sky:night:snow:mountains', desert='sky:day:sand:mountains', forest='sky:day:grass:pines', nforest='sky:night:grass:pines:moon', jungle='sky:day:jungle', town='sky:day:street:euro', ntown='sky:night:street:euro:moon', beach='sky:day:sand:palms', nfield='sky:night:grass:hills:moon', stormfield='sky:storm:grass:hills')
 RUN = [0.]; _dc = RR.draw_chars
@@ -170,10 +171,7 @@ def build(name, out, sheet, a0=0, a1=1e9):
         while len(pat) > 1 and d / len(pat) < 1.3: pat = pat[:-1]
         for k, z in enumerate(pat): shots.append(dict(sc=j, kind=z, t0=s['t0'] + d * k / len(pat), t1=s['t0'] + d * (k + 1) / len(pat), chars=ch, first=k == 0 and j > 0, cam=('in', 'out', 'l', 'in', 'r')[(j + k) % 5]))
     print(os.path.basename(name), f'{total / 60:.2f} min', len(sc), 'scenes', len(shots), 'shots', sum(len(l['say'].split()) for l in L), 'words', 'longest', round(max(s['t1'] - s['t0'] for s in sc), 1), flush=True)
-    amp = {k: np.zeros(nfr + 3) for k in ('her', 'him')}
-    for l, (s0, s1) in zip(L, sp):
-        if l['who']:
-            for f in range(int(s0 * FPS), min(nfr, int(s1 * FPS) + 1)): x = a[f * hop:(f + 1) * hop]; amp[l['who']][f] = min(1, math.sqrt(float((x ** 2).mean()) if len(x) else 0) / .15)
+    amp = speaker_envelopes(a, sp, [line['who'] for line in L], FPS, V.SR)
     cache = {}; starts = [s['t0'] for s in shots]; lst = [x[0] - .1 for x in sp]; import bisect
     def pop_him(c, l, i, t, f):
         if l['who'] == 'him' and t < sp[i][1] + .25: c.save(); c.translate(0, LG.Y0); c.scale(1.25, 1.25); SH.host(c, 'him', 1660, t, l['ex'], l['pose'], float(amp['him'][f]), True, .66, t - sp[i][0] + .1); c.restore()

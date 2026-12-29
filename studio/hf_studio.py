@@ -107,6 +107,45 @@ def thumbnails(input_, folder):
     for i,pct in enumerate((.12,.4,.72),1):
         subprocess.run(['ffmpeg','-v','error','-n','-ss',str(duration*pct),'-i',str(input_),'-frames:v','1','-vf','scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2',str(folder/f'candidate-{i}.jpg')],check=True)
 
+def design_thumbnails(input_, folder, title, font_path=None):
+    """Create three editable-title graphic concepts from original video frames."""
+    import tempfile
+    from PIL import Image, ImageFont, ImageDraw, ImageOps
+    folder=Path(folder);folder.mkdir(parents=True,exist_ok=True)
+    if not title.strip(): raise ValueError('Title required')
+    font_path=font_path or 'DejaVuSans-Bold.ttf'
+    def text_layout(draw, maxw, maxh):
+        words=title.upper().split()
+        for size in range(92,23,-2):
+            font=ImageFont.truetype(font_path,size);lines=[];line=''
+            for word in words:
+                trial=(line+' '+word).strip()
+                if line and draw.textlength(trial,font=font)>maxw: lines.append(line);line=word
+                else: line=trial
+            if line: lines.append(line)
+            if len(lines)*(size+9)<=maxh and all(draw.textlength(x,font=font)<=maxw for x in lines): return font,lines,size+9
+        raise ValueError('Title too long; provide a shorter truthful hook')
+    with tempfile.TemporaryDirectory() as tmp:
+        thumbnails(input_,tmp)
+        for i in (1,2,3):
+            out=folder/f'design-{i}.jpg'
+            if out.exists(): raise FileExistsError(out)
+            frame=Image.open(Path(tmp)/f'candidate-{i}.jpg').convert('RGB')
+            canvas=Image.new('RGB',(1280,720),'#211725')
+            if i==2:
+                canvas.paste(ImageOps.fit(frame,(740,720)),(540,0))
+                d=ImageDraw.Draw(canvas); d.rectangle((0,0,555,720),fill='#211725');d.rectangle((0,0,12,720),fill='#ffcd3a')
+                area=(40,68,470,540)
+            else:
+                canvas.paste(frame,(0,0));d=ImageDraw.Draw(canvas)
+                if i==1: d.rectangle((0,470,1280,720),fill='#211725');area=(40,490,1200,204)
+                else: d.rectangle((0,0,1280,230),fill='#211725');area=(40,25,1200,190)
+            x,y,maxw,maxh=area; font,lines,gap=text_layout(d,maxw,maxh)
+            y+=(maxh-gap*len(lines))//2
+            for j,line in enumerate(lines):
+                d.text((x,y+j*gap),line,font=font,fill='#ffcd3a' if j==len(lines)-1 else '#ffffff',stroke_width=1,stroke_fill='#211725')
+            canvas.save(out,quality=93)
+
 def inventory(root):
     out=[]
     for p in Path(root).rglob('*'):
@@ -170,7 +209,7 @@ def main():
     for name in ('export','clip'):
         a=c.add_parser(name); a.add_argument('input'); a.add_argument('output'); a.add_argument('preset',choices=PRESETS)
         if name=='clip': a.add_argument('start',type=float); a.add_argument('duration',type=float)
-    a=c.add_parser('thumbnails'); a.add_argument('video'); a.add_argument('folder')
+    a=c.add_parser('thumbnails'); a.add_argument('video'); a.add_argument('folder'); a.add_argument('--title'); a.add_argument('--font')
     a=c.add_parser('inventory'); a.add_argument('root',type=Path,nargs='?',default=ROOT)
     a=c.add_parser('metrics'); a.add_argument('csv')
     a=c.add_parser('monetization'); a.add_argument('csv')
@@ -185,7 +224,10 @@ def main():
         errors=research_gate(json.loads(Path(args.record).read_text())); result={'errors':errors,'pass':not errors}
     elif args.cmd=='qa': result=media_gate(args.video,args.preset)
     elif args.cmd in ('export','clip'): export(args.input,args.output,args.preset,getattr(args,'start',None),getattr(args,'duration',None)); result={'output':args.output,'review_required':True}
-    elif args.cmd=='thumbnails': thumbnails(args.video,args.folder); result={'folder':args.folder,'review_required':True}
+    elif args.cmd=='thumbnails':
+        if args.title: design_thumbnails(args.video,args.folder,args.title,args.font)
+        else: thumbnails(args.video,args.folder)
+        result={'folder':args.folder,'review_required':True}
     elif args.cmd=='inventory': result=inventory(args.root)
     elif args.cmd=='metrics': result=metrics(args.csv)
     elif args.cmd=='monetization': result=monetization(args.csv)
