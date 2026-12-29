@@ -27,7 +27,7 @@ Last updated December 28, 2026. It is updated every time something is uploaded o
 
 ## Long YouTube videos
 
-One every Sunday at 10 AM Central, on YouTube only. If it says 📅 or ✅ it is already on YouTube, so **never upload it again**.
+The documented default is Sunday at 9 AM Central (10 AM Eastern, 7 AM Pacific), on YouTube only; individual existing times are not changed. If it says 📅 or ✅ it is already on YouTube, so **never upload it again**.
 
 | # | Video | Where it is | Link |
 |---|---|---|---|

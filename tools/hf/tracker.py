@@ -58,7 +58,7 @@ o+=["","## Coming up in the next 7 days","","| Day | "+" | ".join(NAME[a] for a 
 for i in range(7):
     q=TODAY+D.timedelta(days=i); o.append(f"| **{q:%a %b} {q.day}** | "+" | ".join("<br>".join(('📅 ' if v[a].startswith('set') else '✅ ' if v[a].startswith('live') else '⏳ ')+title(v) for v in d['videos'] if when(v.get(a))==q) or 'nothing' for a in APPS)+" |")
 lc=lambda v: ('✅ Posted ' if v['youtube'].startswith('live') else '📅 Uploaded and scheduled for ' if v['youtube'].startswith('set') else '⏳ Not uploaded yet, planned for ' if remade(v['n']) else '🛠️ Being made, planned for ')+re.sub(r'^\w+ ','',v['youtube'])
-o+=["","## Long YouTube videos","","One every Sunday at 10 AM Central, on YouTube only. If it says 📅 or ✅ it is already on YouTube, so **never upload it again**.","","| # | Video | Where it is | Link |","|---|---|---|---|"]
+o+=["","## Long YouTube videos","","The documented default is Sunday at 9 AM Central (10 AM Eastern, 7 AM Pacific), on YouTube only; individual existing times are not changed. If it says 📅 or ✅ it is already on YouTube, so **never upload it again**.","","| # | Video | Where it is | Link |","|---|---|---|---|"]
 o+=[f"| {v['n']} | {ltitle(v['n'])[0]} | {lc(v)} | {v.get('link','')} |" for v in d.get('long',[])]
 o+=["","## Every Short","","| # | Video | TikTok | YouTube | Instagram | Facebook |","|---|---|---|---|---|---|"]
 o+=[f"| {v['n']} | {title(v)} | "+" | ".join(nice(v.get(a)) for a in APPS)+" |" for v in vs]

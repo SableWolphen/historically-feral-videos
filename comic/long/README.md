@@ -1,6 +1,6 @@
 # Long YouTube videos
 
-**When they post:** one a week, Sundays at 10 AM Central. See `posting/LONG-SCHEDULE.md`.
+**When they post:** one a week, default Sundays at 9 AM Central (10 AM Eastern). Individual legacy listings below may differ; do not reschedule based on this page. See `posting/LONG-SCHEDULE.md`.
 
 **First, every time: do [CHECK-TRENDS-FIRST.md](../../posting/CHECK-TRENDS-FIRST.md), then pick the hashtags.**
 

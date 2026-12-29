@@ -25,6 +25,12 @@ class StudioTests(unittest.TestCase):
         self.assertEqual(s.research_gate(r),[])
         r['claims'][0]['status']='disputed'
         self.assertTrue(s.research_gate(r))
+    def test_recommend_and_monetization(self):
+        rec=s.recommend([{'title':'Existing tale'},{'title':'Completely different'}],{'videos':[{'title':'Existing tale'}]})
+        self.assertTrue(rec[-1]['possible_duplicate'])
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/'revenue.csv';p.write_text('platform,eligibility,revenue,currency,as_of\nyoutube,unknown,,USD,2026-12-29\n')
+            self.assertIsNone(s.monetization(p)[0]['revenue'])
     def test_dashboard_escapes(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/'a.html'

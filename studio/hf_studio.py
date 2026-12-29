@@ -125,13 +125,42 @@ def metrics(file):
             groups[(platform,age)].append((views,retention))
     return [{'platform':p,'age_days':age,'videos':len(v),'views':sum(x[0] for x in v),'average_retention_pct':round(sum(x[1] for x in v)/len(v),2)} for (p,age),v in sorted(groups.items())]
 
+def recommend(candidates, tracker):
+    """Score supplied ideas for editorial review, not predicted views."""
+    known=[normalized(r['title']) for r in tracker['videos']]
+    out=[]
+    for row in candidates:
+        title=normalized(row['title'])
+        if not title: raise ValueError('Empty candidate title')
+        novelty=1-max((SequenceMatcher(None,title,x).ratio() for x in known),default=0)
+        errors=research_gate(row.get('evidence',{}))
+        seasonal=bool(row.get('seasonal_relevance'))
+        score=round(50*novelty+40*(not errors)+10*seasonal,1)
+        out.append({'title':row['title'],'score':score,'possible_duplicate':novelty<.18,'evidence_errors':errors,'seasonal':seasonal})
+    return sorted(out,key=lambda r:(r['possible_duplicate'], -r['score']))
+
+def monetization(file):
+    """Summarize user-imported platform eligibility and revenue; no inferred eligibility."""
+    result=[]
+    with open(file,newline='',encoding='utf-8-sig') as f:
+        for row in csv.DictReader(f):
+            platform=row['platform'].lower(); status=row['eligibility'].lower()
+            if platform not in PLATFORMS or status not in ('eligible','ineligible','pending','unknown'): raise ValueError('Invalid platform or eligibility')
+            revenue=float(row['revenue']) if row.get('revenue','').strip() else None
+            if revenue is not None and not math.isfinite(revenue): raise ValueError('Invalid revenue')
+            currency=row.get('currency','').upper()
+            if revenue is not None and not re.fullmatch('[A-Z]{3}',currency): raise ValueError('Currency required')
+            if not row.get('as_of'): raise ValueError('Date required')
+            result.append({'platform':platform,'eligibility':status,'revenue':revenue,'currency':currency or None,'as_of':row['as_of']})
+    return result
+
 def dashboard(data,out):
     report=audit(data); esc=html.escape
     tiles=''.join(f'<div class="tile"><b>{esc(p.title())}</b><strong>{counts["published"]+counts["scheduled"]}/{report["shorts"]}</strong><small>{counts["published"]} published · {counts["scheduled"]} scheduled · {counts["planned"]} planned · {counts["unknown"]} unknown</small></div>' for p,counts in report['coverage'].items())
     rows=''.join('<tr><td>'+esc(str(r['n']))+'</td><td>'+esc(r['title'])+'</td>'+''.join('<td>'+esc(r.get(p,'Not verified'))+'</td>' for p in PLATFORMS)+'</tr>' for r in data['videos'])
     longs=''.join('<tr><td>'+esc(str(r['n']))+'</td><td>'+esc(r.get('youtube','Not verified'))+'</td></tr>' for r in data.get('long',[]))
     Path(out).write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Historically Feral Studio</title><style>
-*{{box-sizing:border-box}} body{{background:#211725;color:#fff3df;font:16px system-ui;margin:0}}main{{max-width:1340px;margin:auto;padding:24px}}h1{{font-size:clamp(28px,5vw,46px);margin:0;color:#ffcc58}}p,small{{color:#cbbdce}} .tiles{{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}}.tile{{border:1px solid #59445d;background:#322438;padding:16px;border-radius:12px;display:grid;gap:9px}}strong{{font-size:30px}}input{{width:100%;padding:12px;border-radius:8px;border:1px solid #8d7393;background:#322438;color:white}}section{{margin:24px 0}}.scroll{{overflow:auto}}table{{border-collapse:collapse;width:100%;font-size:14px}}td,th{{text-align:left;padding:12px;border-bottom:1px solid #59445d;white-space:nowrap}}th{{color:#ffcc58}}details{{padding:16px 0}}a{{color:#ffcc58}}</style><main><h1>Historically Feral Studio</h1><p>Read-only repository snapshot · checked {esc(str(report['checked']))} · live publishing disabled</p><div class="tiles">{tiles}</div><section><h2>Shorts · {report['shorts']}</h2><p>{len(report['duplicates'])} exact duplicate flags · {len(report['possible_duplicates'])} possible title matches (review required)</p><label for="search">Search stories</label><input id="search" type="search" placeholder="Title or story ID"><div class="scroll"><table id="stories"><thead><tr><th>ID</th><th>Story</th>{''.join('<th>'+p.title()+'</th>' for p in PLATFORMS)}</tr></thead><tbody>{rows}</tbody></table></div></section><details><summary>Long-form calendar · {report['longs']}</summary><table><thead><tr><th>ID</th><th>YouTube record</th></tr></thead><tbody>{longs}</tbody></table></details><section><h2>Production QA</h2><p>Use the CLI for claim evidence, exports, media validation, thumbnail candidates, asset inventory and analytics imports. No live metrics are connected.</p></section></main><script>document.getElementById('search').addEventListener('input',e=>{{const q=e.target.value.toLowerCase();document.querySelectorAll('#stories tbody tr').forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(q))}})</script></html>''',encoding='utf8')
+*{{box-sizing:border-box}} body{{background:#211725;color:#fff3df;font:16px system-ui;margin:0}}main{{max-width:1340px;margin:auto;padding:24px}}h1{{font-size:clamp(28px,5vw,46px);margin:0;color:#ffcc58}}p,small{{color:#cbbdce}} .tiles{{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}}.tile{{border:1px solid #59445d;background:#322438;padding:16px;border-radius:12px;display:grid;gap:9px}}strong{{font-size:30px}}input{{width:100%;padding:12px;border-radius:8px;border:1px solid #8d7393;background:#322438;color:white}}section{{margin:24px 0}}.scroll{{overflow:auto}}table{{border-collapse:collapse;width:100%;font-size:14px}}td,th{{text-align:left;padding:12px;border-bottom:1px solid #59445d;white-space:nowrap}}th{{color:#ffcc58}}details{{padding:16px 0}}a{{color:#ffcc58}}</style><main><h1>Historically Feral Studio</h1><p>Read-only repository snapshot · checked {esc(str(report['checked']))} · live publishing disabled</p><div class="tiles">{tiles}</div><section><h2>Shorts · {report['shorts']}</h2><p>{len(report['duplicates'])} exact duplicate flags · {len(report['possible_duplicates'])} possible title matches (review required)</p><label for="search">Search stories</label><input id="search" type="search" placeholder="Title or story ID"><div class="scroll"><table id="stories"><thead><tr><th>ID</th><th>Story</th>{''.join('<th>'+p.title()+'</th>' for p in PLATFORMS)}</tr></thead><tbody>{rows}</tbody></table></div></section><details><summary>Long-form calendar · {report['longs']}</summary><table><thead><tr><th>ID</th><th>YouTube record</th></tr></thead><tbody>{longs}</tbody></table></details><section><h2>Production QA</h2><p>Use the CLI for claim evidence, exports, media validation, thumbnail candidates, asset inventory, analytics imports, story recommendations and monetization imports. No live metrics are connected.</p></section></main><script>document.getElementById('search').addEventListener('input',e=>{{const q=e.target.value.toLowerCase();document.querySelectorAll('#stories tbody tr').forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(q))}})</script></html>''',encoding='utf8')
 
 def main():
     p=argparse.ArgumentParser(description=__doc__); c=p.add_subparsers(dest='cmd',required=True)
@@ -144,6 +173,8 @@ def main():
     a=c.add_parser('thumbnails'); a.add_argument('video'); a.add_argument('folder')
     a=c.add_parser('inventory'); a.add_argument('root',type=Path,nargs='?',default=ROOT)
     a=c.add_parser('metrics'); a.add_argument('csv')
+    a=c.add_parser('monetization'); a.add_argument('csv')
+    a=c.add_parser('recommend'); a.add_argument('candidates',type=Path); a.add_argument('--tracker',type=Path,default=ROOT/'posting/tracker.json')
     a=c.add_parser('doctor')
     args=p.parse_args(); result=None
     if args.cmd in ('audit','dashboard'):
@@ -157,6 +188,8 @@ def main():
     elif args.cmd=='thumbnails': thumbnails(args.video,args.folder); result={'folder':args.folder,'review_required':True}
     elif args.cmd=='inventory': result=inventory(args.root)
     elif args.cmd=='metrics': result=metrics(args.csv)
+    elif args.cmd=='monetization': result=monetization(args.csv)
+    elif args.cmd=='recommend': result=recommend(json.loads(args.candidates.read_text()),json.loads(args.tracker.read_text()))
     elif args.cmd=='doctor':
         result={'commands':{x:bool(shutil.which(x)) for x in ('ffmpeg','ffprobe','fluidsynth','fc-match')},'modules':{x:importlib.util.find_spec(x) is not None for x in ('cairo','numpy','soundfile','PIL','scipy','mido','kokoro_onnx')}}
     print(json.dumps(result,indent=2,ensure_ascii=False))

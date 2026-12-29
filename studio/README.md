@@ -18,6 +18,8 @@ Open the generated HTML in a browser. It includes all tracked Shorts, including 
 - `thumbnails INPUT DIRECTORY`: extracts three candidates, not finished designed thumbnails.
 - `inventory [DIRECTORY]`: ranks local media assets by size without moving them.
 - `metrics CSV`: compares imported results by platform and age in days. CSV headers: platform,age_days,views,retention_pct. No fabricated analytics.
+- `recommend CANDIDATES.json`: rank supplied ideas by novelty, evidence readiness and seasonal relevance; not a live trend feed or predicted views. Array items contain title, optional seasonal_relevance and evidence (same structure as research).
+- `monetization CSV`: import actual platform eligibility and revenue. CSV headers: platform,eligibility,revenue,currency,as_of. Missing revenue stays unknown; no inferred eligibility.
 - `audit`: identifies exact duplicate IDs/titles and possible similar titles; semantic duplicates still require human review.
 
 Evidence format: `{"story_id":"short:ID","reviewed_by":"reviewer","reviewed_at":"YYYY-MM-DD","claims":[{"claim":"claim text","status":"supported","sources":[{"url":"https://source.example/item","publisher":"publisher","excerpt":"relevant evidence"}]}]}`. Add a second independent source; this example intentionally fails review.
@@ -31,3 +33,5 @@ For new Shorts, set HF_STRICT_SHORTS=1 to fail on insufficient narration instead
 ## Safety and limitations
 
 No credentials, live uploads, schedule edits, deletes or reposts. Dashboard metrics are repository-derived, not live. No automatic fact verification or monetization eligibility claims. Full render smoke tests require installed Cairo, fonts, Kokoro model assets, map data and the original soundfont/FluidSynth. Unit tests use a mocked TTS synthesizer and local silent video fixture, not a production video.
+
+The Studio QA workflow runs the offline tests, syntax checks and dashboard generation on relevant changes. It does not render or publish production videos. Full production media and model weights are intentionally not required for CI.
