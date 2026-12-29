@@ -1,10 +1,11 @@
 """Long widescreen countdown videos for YouTube, drawn fresh at 1920x1080 from the comic stories.
 usage: HF_WIDE=1 python3 long.py part KEY out.mp4 [--preview]     (settings in ../long/NAME.py, HF_LONG=NAME)"""
 import os, sys, re, glob, math, json, importlib, subprocess, numpy as np, cairo, soundfile as sf
+from paths import root_string
 assert os.environ.get('HF_WIDE')
 import render as RR, scene as S, opens as OP, maps as MP, tracks as K, voice as V, music as M
 from render import W, H, FPS, pop, Image, ImageFilter
-Y0, VH = 230, 1350; k_ = 1080 / VH; DX = (W - 1080) / 2; ROOT = '/home/claude/hf/'
+Y0, VH = 230, 1350; k_ = 1080 / VH; DX = (W - 1080) / 2; ROOT = root_string()
 def surface():
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 1920, 1080); s.set_device_scale(k_, k_); s.set_device_offset(0, -Y0 * k_); return s
 def layout(n, shot):
@@ -18,7 +19,7 @@ def draw_bg(ctx, row, t, layer='all'):
         ctx.save(); ctx.rectangle(W / 2, -H, W * 2, H * 3); ctx.clip(); ctx.translate(W, 0); ctx.scale(-1, 1); _bg(ctx, row, t); ctx.restore()
 RR.draw_bg = draw_bg
 def load(n):
-    for m in sorted(glob.glob('gags*.py')): importlib.import_module(m[:-3])
+    for m in sorted(glob.glob(os.path.join(os.path.dirname(__file__), 'gags*.py'))): importlib.import_module(os.path.basename(m)[:-3])
     sc = glob.glob(f'{ROOT}comic/scripts/{n}-*.md')[0]; meta, rows = RR.parse_script(sc); st = RR.load_story(f'{ROOT}tools/stories/{n}.py'); return rows, st, RR.make_cast(st.CAST), dict(OP.GAGS[n])
 GRADE = [None]   # creepy.grade when a script says CREEPY: yes
 def paint_row(ctx, n, row, rd, sh, cast, gm, ri, t, tr, ts, u, cache, mood):

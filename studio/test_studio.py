@@ -1,0 +1,60 @@
+import json
+import tempfile
+import unittest
+import subprocess
+import shutil
+import sys
+from pathlib import Path
+from unittest.mock import patch
+import hf_studio as s
+
+class StudioTests(unittest.TestCase):
+    def test_tracker(self):
+        data=json.loads((s.ROOT/'posting/tracker.json').read_text())
+        r=s.audit(data)
+        self.assertEqual(r['shorts'],len(data['videos']))
+        self.assertEqual(sum(r['coverage']['youtube'].values()),r['shorts'])
+        self.assertEqual(r['duplicates'],[])
+    def test_duplicate(self):
+        a={'n':'1','title':'The Story'}; b={'n':'1','title':'the story!'}
+        self.assertEqual(len(s.audit({'videos':[a,b]})['duplicates']),2)
+    def test_evidence(self):
+        self.assertTrue(s.research_gate({'story_id':'1','claims':[]}))
+        sources=[{'url':f'https://{x}.org/a','publisher':x,'excerpt':'test fixture'} for x in ('one','two')]
+        r={'story_id':'1','reviewed_by':'reviewer','reviewed_at':'2026-01-01','claims':[{'claim':'fixture','status':'supported','sources':sources}]}
+        self.assertEqual(s.research_gate(r),[])
+        r['claims'][0]['status']='disputed'
+        self.assertTrue(s.research_gate(r))
+    def test_dashboard_escapes(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/'a.html'
+            s.dashboard({'videos':[{'n':'1','title':'<script>evil</script>'}]},p)
+            self.assertIn('&lt;script&gt;evil',p.read_text())
+    def test_metrics(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/'m.csv';p.write_text('platform,age_days,views,retention_pct\nyoutube,1,20,40\nyoutube,1,30,60\n')
+            self.assertEqual(s.metrics(p)[0]['average_retention_pct'],50)
+    @unittest.skipUnless(shutil.which('ffmpeg') and shutil.which('ffprobe'),'ffmpeg unavailable')
+    def test_media_fixture(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/'input.mp4';o=Path(d)/'out.mp4'
+            subprocess.run(['ffmpeg','-v','error','-f','lavfi','-i','color=c=blue:s=320x240:r=24','-f','lavfi','-i','anullsrc=r=48000:cl=stereo','-t','1','-c:v','libx264','-c:a','aac','-pix_fmt','yuv420p',str(p)],check=True)
+            s.export(p,o,'long')
+            result=s.media_gate(o,'long')
+            self.assertEqual(result['dimensions'],[1920,1080])
+            self.assertFalse(result['pass'],'silent fixture must fail')
+            with self.assertRaises(ValueError): s.export(p,o,'long')
+            s.thumbnails(p,Path(d)/'thumbs')
+            self.assertEqual(len(list((Path(d)/'thumbs').glob('*.jpg'))),3)
+    @unittest.skipUnless(__import__('importlib').util.find_spec('numpy') and __import__('importlib').util.find_spec('soundfile'),'voice dependencies unavailable')
+    def test_voice_selection_and_cache(self):
+        sys.path.insert(0,str(s.ROOT/'tools/hf'))
+        import voice as v
+        import numpy as np
+        with tempfile.TemporaryDirectory() as d, patch.object(v,'synth',return_value=np.ones(2400,dtype=np.float32)*.1) as synth:
+            v.narrate(['Test sentence.'],d,voice='af_heart')
+            v.narrate(['Test sentence.'],d,voice='am_puck')
+            v.narrate(['Test sentence.'],d,voice='af_heart')
+            self.assertEqual([x.kwargs['voice'] for x in synth.call_args_list],['af_heart','am_puck'])
+            self.assertEqual(len(list(Path(d).glob('*.npy'))),2)
+if __name__=='__main__': unittest.main()

@@ -3,7 +3,8 @@ and a story file (tools/stories/NN.py).
 
 usage: python3 render.py <script.md> <story.py> <out.mp4> [--preview]
 """
-import sys, os, re, math, random, subprocess, importlib.util
+import sys, os, re, math, random, subprocess, importlib.util, tempfile
+from paths import WORK
 import numpy as np
 import cairo
 import soundfile as sf
@@ -249,7 +250,10 @@ def camera(ctx, mode, u, k=1.0, focus=None):
     z = {'in': 1.02 + .07 * u * k, 'out': 1.09 - .06 * u * k}.get(mode, 1.07); dx = {'l': 34 - 68 * u, 'r': -34 + 68 * u}.get(mode, 0) * k
     ctx.translate(W / 2 + dx, H * .48); ctx.scale(z, z); ctx.translate(-W / 2, -H * .48)
 
-def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
+def render(script_md, story_py, out_mp4, preview=False, workdir=None):
+    if workdir is None:
+        WORK.mkdir(parents=True, exist_ok=True)
+        workdir = tempfile.mkdtemp(prefix='render-', dir=WORK)
     meta, rows = parse_script(script_md); story = load_story(story_py); num = re.match(r'\d*', os.path.basename(story_py)).group()
     if num.isdigit() and int(num) >= 277: import props_long
     CR = None
@@ -269,6 +273,9 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
     else:
         audio, spans, words = V.narrate([r['narr'] for r in rows], os.path.join(workdir, 'tts'), serious=mood == 'serious')
         hold = max(2.8, 62.5 - len(audio) / V.SR)
+    if os.environ.get('HF_STRICT_SHORTS') == '1' and meta.get('cut') != 'short':
+        if len(audio) / V.SR <= 60: raise ValueError('Narration is under 60 seconds; add verified story content, not silence')
+        hold = min(hold, .8)
     audio = np.concatenate([audio, np.zeros(int(hold * V.SR), np.float32)]); total = len(audio) / V.SR
     quick = meta.get('ending') == 'story'; shots = timeline(story, rows, spans, total, 2.0 if quick else 2.5 if hook else 3.4); caps = chunk_words(words); nframes = int(total * FPS)
     _y = re.search(r'\d+', (cover.load(num) or {}).get('year', '')) if P_ else None; MP.YEAR = -1 if P_ and _y and 'BC' in cover.load(num)['year'] else int(_y.group()) if _y else 0
@@ -376,5 +383,8 @@ def render(script_md, story_py, out_mp4, preview=False, workdir='/tmp/hfwork'):
 
 if __name__ == '__main__':
     a = sys.argv[1:]; pv = '--preview' in a; a = [x for x in a if x != '--preview']
-    wd = os.environ.get('HF_WORK', '/tmp/hfwork_' + os.path.basename(a[2]).split('.')[0])
+    wd = os.environ.get('HF_WORK')
+    if wd is None:
+        WORK.mkdir(parents=True, exist_ok=True); wd = tempfile.mkdtemp(prefix='render-', dir=WORK)
+    print('work directory:', wd)
     tot, pvs = render(a[0], a[1], a[2], preview=pv, workdir=wd); print('seconds', round(tot, 1), 'stills', len(pvs))

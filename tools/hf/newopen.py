@@ -1,10 +1,11 @@
 """Swap only the first seconds of a finished video: new line, big claim on screen, the strongest picture first.
 The rest of the finished video (picture and sound) is kept. python3 newopen.py NUM|tNUM out [--test]"""
 import sys, os, re, glob, json, math, subprocess, importlib, numpy as np, cairo, soundfile as sf
-P = os.environ.get('HF_TMP', '/tmp/w/work/'); os.makedirs(P + 'tts', exist_ok=True)
+from paths import WORK, directory, root_string
+P = directory('HF_TMP', WORK / 'opening'); os.makedirs(P + 'tts', exist_ok=True)
 import opens as O; O.P_ = P
 from opens import *
-R_ = '/home/claude/hf/'; H_ = {}
+R_ = root_string(); H_ = {}
 for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'newopen.txt'), encoding='utf-8'):
     n, v, h, c = l.rstrip('\n').split('|'); H_[n] = h
 for m in sorted(glob.glob(os.path.dirname(os.path.abspath(__file__)) + '/gags*.py')): importlib.import_module(os.path.basename(m)[:-3])
@@ -28,9 +29,9 @@ def claim(ctx, t, text):
     for i, l in enumerate(ls): S.text(ctx, l, W / 2, y0 + i * h, z, '#ffcd3a' if i == len(ls) - 1 else '#ffffff', 'Bangers', stroke=max(16, z * .16), shadow=True)
     ctx.restore()
 def info(key):
-    tight = key.startswith('t'); n = key.lstrip('t'); use = [f for f in json.load(open('/tmp/w/use.json')) if re.search(rf'/{n}-', f) and ('/tight/' in f) == tight][0]
+    tight = key.startswith('t'); n = key.lstrip('t'); use = [f for f in json.load(open(os.environ.get('HF_OPEN_INVENTORY', str(WORK / 'use.json')))) if re.search(rf'/{n}-', f) and ('/tight/' in f) == tight][0]
     script = glob.glob(f'{R_}comic/scripts/{"tight/" if tight else ""}{n}-*.md')[0]; p = f'{R_}tools/stories/{n}p.py'; pt = os.path.exists(p); sp = p if pt else f'{R_}tools/stories/{n}{"t" if tight else ""}.py'
-    return n, R_ + use, script, sp, pt
+    return n, os.path.join(R_, use), script, sp, pt
 def scenes(key, n, L):
     ov = OV.get(key) or OV.get(n)
     if callable(ov): ov = ov(L)

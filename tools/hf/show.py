@@ -5,7 +5,8 @@ from PIL import Image, ImageFilter
 import doc as X
 from doc import S, V, K, M, RR, MP, W
 import props_long
-OUT = os.environ.get('HF_OUT', '/tmp/claude-0/s/372052600955/scratchpad/show/'); SPR = OUT + 'sprites/'; os.makedirs(SPR, exist_ok=True)
+from paths import ROOT, WORK, directory
+OUT = directory('HF_OUT', WORK / 'show'); SPR = OUT + 'sprites/'; os.makedirs(SPR, exist_ok=True)
 TINTS = [None, ('#2a1a14', '#c8a07a'), ('#10282a', '#7ab0a8'), ('#281434', '#a987c8'), ('#2c1420', '#c88a94'), ('#1a2414', '#a0b080')]
 FPS = 24; rng = np.random.default_rng(3)
 def hx(h): h = h.lstrip('#'); return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
@@ -30,7 +31,7 @@ def tint(im, dark, lite, blur, k=.9):
 # ------------------------------------------------------------------ hosts, drawn once per face and reused
 _sp = {}
 def sprite(who, ex, pose, mouth, blink):
-    k = f'{who}_{ex}_{pose}_{mouth}_{int(blink)}'
+    k = hashlib.sha256(repr((who, ex, pose, mouth, blink, X.CAST[who])).encode()).hexdigest()
     if k in _sp: return _sp[k]
     fn = SPR + k + '.png'
     if not os.path.exists(fn):
@@ -77,7 +78,7 @@ def scene(spec):
     return (lambda c: X.scene(c, 3., .25, row, 3., soft=0, ch=cs)), q[3]
 def parse(name):
     ep = dict(cast={}, lines=[], name=name, look='engraving', accent='#ffce3a', dark='#1d1230', lite='#a58cc8', music=['sneaky', 'haunted', 'ticking', 'sneaky', 'haunted'], sources=[], tags='', desc=''); cur = None; view = None
-    for ln in open(f'/home/claude/hf/tools/long/scripts/{name}.txt', encoding='utf8'):
+    for ln in open(ROOT / 'tools' / 'long' / 'scripts' / f'{name}.txt', encoding='utf8'):
         ln = ln.strip()
         if not ln or ln.startswith('#'): continue
         m = re.match(r'(TITLE|THUMB|LOOK|ACCENT|DARK|LITE|MUSIC|DESC|TAGS|SOURCE|CAST|YEAR|SAY|CREEPY|CREDIT): *(.*)', ln)

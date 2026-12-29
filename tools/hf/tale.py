@@ -7,6 +7,7 @@ import os, sys, re, math, subprocess, numpy as np, cairo, soundfile as sf
 import show as SH, doc as X, long as LG, props_long, creepy
 from doc import S, V, K, M, RR, MP, W, H
 from PIL import Image
+from paths import root_string
 FPS = 24; POP = {}; DARK = (('#5a1c2a', '#40121e'), ('#2a3a5a', '#1c2842'), ('#2c4a40', '#1c342c'), ('#4a3060', '#342046'))   # burst colours for creepy stories
 BG = dict(hospital='room:cfe0dc:floor:window', lab='room:a8c0b8:floor', saloon='room:8a5432:floor', home='room:c8a078:floor:window', office='room:b0906a:floor:shelf', hall='room:c8b898:floor:columns', club='room:7a2a3a:floor:curtain', jail='room:8a8e98:floor:stone,bars', city='sky:day:street:modern', ncity='sky:night:street:modern:moon', dusk='sky:dusk:street:modern', field='sky:day:grass:hills', grave='sky:storm:grass:hills', study='room:5a3f78:floor:shelf', factory='room:9a8a78:floor:stone', court='room:a87a4a:floor:columns', church='room:b8a890:floor:stone,columns', palace='room:c89a5a:floor:columns,curtain', cave='room:5a5048:floor:stone', cabin='room:8a5a34:floor:cabin', deck='sky:day:sea', sea='sky:day:sea', nsea='sky:night:sea:moon', egypt='room:c8a870:floor:columns', ndesert='sky:night:sand:moon', ndeck='sky:night:sea:moon', storm='sky:storm:sea', snow='sky:snow:snow', nsnow='sky:night:snow:mountains', desert='sky:day:sand:mountains', forest='sky:day:grass:pines', nforest='sky:night:grass:pines:moon', jungle='sky:day:jungle', town='sky:day:street:euro', ntown='sky:night:street:euro:moon', beach='sky:day:sand:palms', nfield='sky:night:grass:hills:moon', stormfield='sky:storm:grass:hills')
 RUN = [0.]; _dc = RR.draw_chars
@@ -89,7 +90,7 @@ def pic(a, cap=1):
     return scene(q[0], ch, q[2].split(';'), 'T:' + q[3] if q[3] and cap and len(q[3]) < 34 else '', '')
 def load(name):
     """the checked long script (tools/long/scripts) plus its board of extra scenes (tools/long/tales/NAME.board): START OF A SENTENCE :: scene"""
-    global HUT; HUT = name[:2] in ('06', '07', '08', '11', '17', '18', '19'); ep = SH.parse(name); T = '/home/claude/hf/tools/long/'; bd = []
+    global HUT; HUT = name[:2] in ('06', '07', '08', '11', '17', '18', '19'); ep = SH.parse(name); T = root_string() + 'tools/long/'; bd = []
     for ln in open(f'{T}tales/{name}.board', encoding='utf8'):
         ln = ln.strip()
         if ln.startswith('CAST:'):
@@ -223,7 +224,7 @@ def build(name, out, sheet, a0=0, a1=1e9):
     for s in shots[1:]: put(M.cue('whoosh' if s['first'] else 'tick', r2) * (.4 if s['first'] else .55), s['t0'] - .08)
     for s in sc:
         if s['kind'] == 'scene' and any(s['rd'].values()): put(M.cue('pop', r2), s['t0'] + .25)
-    sn = f'/home/claude/hf/tools/long/tales/{name}.snd'
+    sn = f'{root_string()}tools/long/tales/{name}.snd'
     if CR and os.path.exists(sn):   # the monster: one line per sound, quieter while somebody is talking
         import monsters as MO; from scipy.signal import resample_poly; mv = {f.__name__: resample_poly(MO.make(f), 1, 2) for _, f in MO.VOICES}; mon = np.zeros(len(a) + V.SR * 9); p0 = 0; k_ = int(.15 * V.SR)
         for ln in open(sn, encoding='utf8'):

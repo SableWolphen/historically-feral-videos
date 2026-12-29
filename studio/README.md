@@ -1,0 +1,33 @@
+# Historically Feral Studio
+
+Offline, read-only development tools. Keeps original comic rendering and existing publishing queues unchanged. Requires Python 3.10+; FFmpeg with ffprobe for media commands. Run from the repository root.
+
+```sh
+python3 studio/hf_studio.py doctor
+python3 studio/hf_studio.py audit
+python3 studio/hf_studio.py dashboard --output studio-dashboard.html
+python3 -m unittest discover -s studio -v
+```
+
+Open the generated HTML in a browser. It includes all tracked Shorts, including unscheduled entries, and the long-form calendar. It is a snapshot, **not** live social data. Never use it as sole proof of a posting status.
+
+- `research EVIDENCE.json`: checks evidence completeness, not whether a historical claim is actually true. Each claim requires two source excerpts from separate domains and human review; disputed claims require a qualification.
+- `qa VIDEO.mp4 short|long`: duration, dimensions, FPS, codecs, size (Shorts), audio peak and silence checks. Human review of story, visuals, captions and narration remains necessary.
+- `export INPUT OUTPUT short|long`: high-quality, padded delivery copy without cropping important art. QA may reject an oversized Short; no automatic destructive compression.
+- `clip INPUT OUTPUT short START_SECONDS DURATION_SECONDS`: extracts a candidate clip, never posts it. Review its hook, context, captions, duration and duplicate status.
+- `thumbnails INPUT DIRECTORY`: extracts three candidates, not finished designed thumbnails.
+- `inventory [DIRECTORY]`: ranks local media assets by size without moving them.
+- `metrics CSV`: compares imported results by platform and age in days. CSV headers: platform,age_days,views,retention_pct. No fabricated analytics.
+- `audit`: identifies exact duplicate IDs/titles and possible similar titles; semantic duplicates still require human review.
+
+Evidence format: `{"story_id":"short:ID","reviewed_by":"reviewer","reviewed_at":"YYYY-MM-DD","claims":[{"claim":"claim text","status":"supported","sources":[{"url":"https://source.example/item","publisher":"publisher","excerpt":"relevant evidence"}]}]}`. Add a second independent source; this example intentionally fails review.
+
+## Portable rendering
+
+Use existing free dependencies from tools/README.md. Set HF_MODEL_DIR to the folder containing the approved Kokoro model and voices; HF_KOKORO and HF_VOICES override individual files. HF_ROOT defaults to the repository containing the tools. HF_WORK_ROOT defaults to an OS temporary directory; HF_DOC_WORK, HF_OUT, HF_TMP and HF_LEGACY_WORK override specific workspaces. HF_OPEN_INVENTORY points to the existing-opening input manifest. Opening splice jobs that require old renders/cache still require those original assets. Do not fabricate them.
+
+For new Shorts, set HF_STRICT_SHORTS=1 to fail on insufficient narration instead of padding to length. Use the existing comic renderer, never a new visual style. Long-form narration uses explicit per-speaker voice selection: her af_heart at .97, him am_puck at 1.0, as documented. Host sprite caches include cast configuration so stale art is not reused. New host art/voice samples require explicit integration and visual/audio verification before release; current approved renderer art remains unchanged.
+
+## Safety and limitations
+
+No credentials, live uploads, schedule edits, deletes or reposts. Dashboard metrics are repository-derived, not live. No automatic fact verification or monetization eligibility claims. Full render smoke tests require installed Cairo, fonts, Kokoro model assets, map data and the original soundfont/FluidSynth. Unit tests use a mocked TTS synthesizer and local silent video fixture, not a production video.

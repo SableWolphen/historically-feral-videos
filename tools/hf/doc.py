@@ -4,7 +4,8 @@ import os, sys, math, subprocess, numpy as np, cairo, soundfile as sf
 import long as LG
 from long import *
 import rig as R, draw as D, hosts
-WORK = '/tmp/claude-0/s/372052600955/scratchpad/doc'; os.makedirs(WORK + '/tts', exist_ok=True)
+from paths import WORK as WORK_ROOT, directory
+WORK = directory('HF_DOC_WORK', WORK_ROOT / 'doc'); os.makedirs(WORK + '/tts', exist_ok=True)
 INK = '#1c1518'; TOP, BOT = 230, 1580
 VOICES = dict(her=('af_heart', .97), him=('am_puck', 1.0))   # the original voices, picked by the owner Dec 27 2026
 CAST = RR.make_cast({
@@ -118,13 +119,16 @@ def speak(lines):
         gap = ln.get('pause', .22)
         if ln['who'] is None: a = np.zeros(int(ln['len'] * V.SR), np.float32); gap = 0
         else:
-            V.VOICE, sp = VOICES[ln['who']]; segs = []
+            voice, sp = VOICES[ln['who']]; segs = []
             for i, s in enumerate(V.sentences(ln['say'])):
-                fn = f"{WORK}/tts/{V.VOICE}_{__import__('hashlib').md5((V.spoken(s) + str(sp)).encode()).hexdigest()}.npy"
-                if not os.path.exists(fn): np.save(fn, V.synth(s, sp))
+                fn = f"{WORK}/tts/{V.cache_key(s, sp, voice)}.npy"
+                if not os.path.exists(fn): np.save(fn, V.synth(s, sp, voice=voice))
                 if i: segs.append(np.zeros(int(.24 * V.SR), np.float32))
                 segs.append(np.load(fn))
-            a = np.concatenate(segs); a = a * (.115 / max(1e-4, np.sqrt((a[np.abs(a) > .02] ** 2).mean())))
+            if not segs: raise ValueError('Empty dialogue for ' + ln['who'])
+            a = np.concatenate(segs); active = a[np.abs(a) > .02]
+            if not len(active) or not np.isfinite(a).all(): raise ValueError('Silent or invalid dialogue for ' + ln['who'])
+            a = a * (.115 / max(1e-4, np.sqrt((active ** 2).mean())))
         t0 = t; t += len(a) / V.SR; spans.append((t0, t)); out += [a, np.zeros(int(gap * V.SR), np.float32)]; t += gap
     out.append(np.zeros(int(.5 * V.SR), np.float32)); return np.concatenate(out), spans
 def build(name, out, prev, part):

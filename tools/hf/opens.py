@@ -4,7 +4,8 @@ usage: python3 opens.py NUM out.mp4 [--test]      gags live in gags*.py
 import sys, os, re, math, random, subprocess, glob, json, importlib, numpy as np, cairo, soundfile as sf
 import render as RR, scene as S, rig as R, draw as D, tracks as K, songs, paint as PT, paint12, voice as V
 from render import W, H, FPS, pop, ease, make_cast, load_story, light_chars, overlay, Image, ImageFilter
-P_ = '/tmp/claude-0/s/372052600955/scratchpad/'; ROOT = '/home/claude/hf/'
+from paths import WORK, directory, root_string
+P_ = directory('HF_LEGACY_WORK', WORK / 'legacy'); ROOT = root_string()
 # ---- a tiny language for gags. A key (t, dict) says "at time t start moving to this"; numbers glide, faces and poses switch.
 class A:
     def __init__(s, cid, *keys, hop=0, amp=60, wob=0, z=1): s.id = cid; s.keys = keys; s.hop = hop; s.amp = amp; s.wob = wob; s.z = z
