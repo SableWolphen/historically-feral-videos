@@ -37,3 +37,6 @@ No credentials, live uploads, schedule edits, deletes or reposts. Dashboard metr
 The Studio QA workflow runs the offline tests, syntax checks and dashboard generation on relevant changes. It does not render or publish production videos. Full production media and model weights are intentionally not required for CI.
 
 For a visual smoke test (not a full episode), run `python3 studio/smoke_visuals.py short /tmp/hf-short.png` and `python3 studio/smoke_visuals.py long /tmp/hf-long.png`. These exercise the real art renderer without TTS or music. Set HF_HER_VOICE and HF_HIM_VOICE only to explicitly approved compatible voice IDs. The female ID is shared by Shorts and long form; HF_VOICE remains a legacy Shorts-only override.
+
+### VTuber-style host audition
+See [the host art and audition instructions](host-art/README.md). The default long-form show/tale path now draws the existing rigs continuously; choose `HF_HOST_STYLE=artwork` for an alternate illustrated pose-swap presentation, or `HF_HOST_STYLE=legacy` for the old cached rig. Test the styles with `preview_hosts.py` before rendering an episode. The optional voice style remains opt-in.

@@ -45,8 +45,19 @@ def sprite(who, ex, pose, mouth, blink):
         o = Image.alpha_composite(o, im).crop((460, 60, 1500, 1080)); o.save(fn + '.tmp.png'); os.replace(fn + '.tmp.png', fn)
     _sp[k] = surf(Image.open(fn)); return _sp[k]
 def host(c, who, x, t, ex='neutral', pose='down', amp=0, flip=False, scale=1., tin=9, y=1080):
-    m = 0 if amp < .12 else 1 if amp < .36 else 2 if amp < .66 else 3; sd = 0 if who == 'her' else 1.6; s = sprite(who, ex, pose, m, (t + sd) % 3.9 < .12)
-    e = 1 - (1 - min(1, tin / .3)) ** 3; c.save(); c.translate(x, y + (1 - e) * 260 + math.sin(t * 1.9 + sd) * 3); c.rotate((math.sin(t * 1.1 + sd) * .007 + amp * .010) * (1 if flip else -1)); c.scale(-scale if flip else scale, scale * (1 + math.sin(t * 2.2 + sd) * .003)); c.set_source_surface(s, -505, -1012); c.get_source().set_filter(cairo.FILTER_BILINEAR); c.paint(); c.restore()
+    if os.getenv('HF_HOST_STYLE','live')=='artwork':
+        host_icons.artwork_host(c,who,x,y,t,ex,amp,scale); return
+    if os.getenv('HF_HOST_STYLE','live')=='legacy':
+        m = 0 if amp < .12 else 1 if amp < .36 else 2 if amp < .66 else 3; sd = 0 if who == 'her' else 1.6; s = sprite(who, ex, pose, m, (t + sd) % 3.9 < .12)
+        e = 1 - (1 - min(1, tin / .3)) ** 3; c.save(); c.translate(x, y + (1 - e) * 260 + math.sin(t * 1.9 + sd) * 3); c.rotate((math.sin(t * 1.1 + sd) * .007 + amp * .010) * (1 if flip else -1)); c.scale(-scale if flip else scale, scale * (1 + math.sin(t * 2.2 + sd) * .003)); c.set_source_surface(s, -505, -1012); c.get_source().set_filter(cairo.FILTER_BILINEAR); c.paint(); c.restore()
+        return
+    from host_motion import performance
+    a=performance(who,t,ex,pose,amp,tin)
+    sp,kw=X.CAST[who]; sp={**sp,'host':who}; kw={**kw,'hold':None}
+    c.save(); c.translate(x,y+a['entry']+a['bob']); c.scale(-scale if flip else scale,scale)
+    c.translate(0,-155); c.scale(1.22,1.22)
+    X.R.character(c, sp,t=t,blink=a['blink'],look=a['look'],seed=0 if who=='her' else 3,expr=a['expression'],pose=a['pose'],talk=a['mouth'],lean=a['lean'],**kw)
+    c.restore()
 # ------------------------------------------------------------------ words
 def anton(c, s, x, y, z, col='#ffffff', al='c', a=1., rot=0, font='Anton', w=.17, maxw=None):
     c.select_font_face(font); c.set_font_size(z); e = c.text_extents(s)
@@ -125,7 +136,7 @@ class View:
         if s.k == 'part':
             c.set_source_rgb(*[v / 255 for v in hx(s.ep['dark'])]); c.paint(); s.bgpaint(c, u); c.set_source_rgba(0, 0, 0, .45); c.paint(); n, ti = (s.a.split('|') + [''])[:2]; e = min(1, tv / .5); plain(c, n.strip().upper(), 960, 430, 64, acc, 'Anton', 'c'); c.rectangle(960 - 300 * e, 470, 600 * e, 7); c.fill(); anton(c, ti.strip().upper(), 960, 660, 170, '#ffffff', 'c', pop(tv - .12, .3), maxw=1700); return
         if s.k == 'two':
-            s.bgpaint(c, u); o = 'him' if w == 'her' else 'her'; rx = dict(laugh='happy', shock='worried', worried='worried', sad='sad', angry='worried').get(ex, 'neutral')
+            s.bgpaint(c, u); o = 'him' if w == 'her' else 'her'; rx = dict(laugh='happy', shock='shock', worried='worried', sad='sad', angry='worried').get(ex, 'happy' if w=='her' else 'smug')
             for k, x, fl in (('her', 500, False), ('him', 1420, True)): host(c, k, x, t, ex if k == w else rx, po if k == w else 'down', amp.get(k, 0), fl, .98, tv)
             return
         if s.k == 'full' or (s.k == 'pic' and li % 3 == 1 and not ln.get('sw')):

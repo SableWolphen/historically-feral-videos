@@ -68,6 +68,23 @@ class StudioTests(unittest.TestCase):
             h.draw(c,'him','shock',.7)
             surface.flush()
             self.assertNotEqual(original,bytes(surface.get_data()))
+    def test_live_host_motion(self):
+        sys.path.insert(0,str(s.ROOT/'tools/hf'))
+        from host_motion import performance
+        a=performance('her',.10,amplitude=.8)
+        b=performance('him',.10,amplitude=0)
+        self.assertEqual(a['mouth'],.8);self.assertEqual(b['mouth'],0)
+        self.assertGreater(a['blink'],b['blink'])
+        self.assertNotEqual(a['look'],performance('her',1.0)['look'])
+    @unittest.skipUnless(shutil.which('ffmpeg') and __import__('importlib').util.find_spec('soundfile'),'audio dependencies unavailable')
+    def test_voice_audition_is_opt_in(self):
+        sys.path.insert(0,str(s.ROOT/'tools/hf'))
+        import voice as v
+        with patch.dict(__import__('os').environ,{'HF_VOICE_STYLE':'approved'}):
+            original=v.cache_key('test',1,'af_heart'); self.assertEqual(v.performance_pitch('af_heart'),1)
+        with patch.dict(__import__('os').environ,{'HF_VOICE_STYLE':'audition'}):
+            self.assertNotEqual(v.cache_key('test',1,'af_heart'),original)
+            self.assertLess(v.performance_pitch('af_heart'),1); self.assertGreater(v.performance_pitch('am_puck'),1)
     @unittest.skipUnless(__import__('importlib').util.find_spec('numpy'),'numpy unavailable')
     def test_mouth_motion_isolated(self):
         sys.path.insert(0,str(s.ROOT/'tools/hf'))

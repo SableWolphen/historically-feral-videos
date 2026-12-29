@@ -1,5 +1,5 @@
 """Narration with a free, local voice (Kokoro, af_heart) plus caption timing."""
-import re, os, hashlib, json
+import re, os, hashlib, json, subprocess
 from paths import MODEL_DIR
 import numpy as np
 import soundfile as sf
@@ -53,6 +53,20 @@ SAY = {'Dyatlov': 'Dee-aht-lov', 'Buffon': 'Boo-fohn', 'Nyos': 'Nee-ohs', 'Féli
        'Croatoan': 'Kroh-uh-toh-an', 'CROATOAN': 'Kroh-uh-toh-an', 'CRO ': 'C R O ', 'Pisa': 'Pee-zah', 'Tambora': 'Tam-bor-uh', 'Polidori': 'Polly-dor-ee', 'Vampyre': 'Vampire', 'Vespertilio-homo': 'Vesper-tilly-oh hoh-moh', 'Mansa Musa': 'Mahn-sah Moo-sah', 'defenestration': 'dee-fen-uh-stray-shun',
        'Ming': 'Ming', 'Iditarod': 'Eye-dit-uh-rod', 'Stanislav': 'Stan-iss-lahv', 'Sophia': 'So-fee-uh'}
 
+def performance_pitch(voice):
+    if os.getenv('HF_VOICE_STYLE','approved')!='audition': return 1.0
+    if voice==os.getenv('HF_HIM_VOICE','am_puck'): return 1.055
+    return .955
+
+def pitch_audio(audio, pitch):
+    if pitch==1.0: return audio
+    # Independent pitch transform, keeping duration and sample rate for captions/lip sync.
+    a=np.asarray(audio,dtype='<f4')
+    out=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(SR),'-ac','1','-i','pipe:0',
+        '-af',f'rubberband=pitch={pitch}:formant=preserved','-f','f32le','pipe:1'],
+        input=a.tobytes(),stdout=subprocess.PIPE,check=True).stdout
+    return np.frombuffer(out,dtype='<f4').copy()
+
 def cache_key(text, speed, voice):
     # Include model identity, voice and processed text so cached voices cannot leak across profiles.
     model = []
@@ -60,7 +74,7 @@ def cache_key(text, speed, voice):
         try:
             st = os.stat(p); model.append([os.path.abspath(p), st.st_size, st.st_mtime_ns])
         except FileNotFoundError: model.append([p, None, None])
-    return hashlib.sha256(json.dumps([voice, speed, spoken(text), model], ensure_ascii=False).encode()).hexdigest()
+    return hashlib.sha256(json.dumps([voice, speed, spoken(text), model, performance_pitch(voice)], ensure_ascii=False).encode()).hexdigest()
 
 def kokoro():
     global _k
@@ -87,7 +101,7 @@ def synth(text, speed=None, voice=None):
         import natural; a, sr = natural.synth(text, voice, speed or 1.0); n = int(len(a) * SR / sr); return trim(np.interp(np.arange(n) * sr / SR, np.arange(len(a)), a).astype(np.float32) if sr != SR else a)
     k = kokoro()
     a, sr = k.create(spoken(text), voice=voice, speed=speed or SPEED, lang='en-us')
-    return trim(np.asarray(a, dtype=np.float32))
+    return trim(pitch_audio(np.asarray(a, dtype=np.float32), performance_pitch(voice)))
 
 def narrate(rows, cache_dir, serious=False, speed=None, tight=1.0, voice=None):
     """rows: list of narration strings. Returns (audio, row_spans, words) where

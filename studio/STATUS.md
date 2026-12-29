@@ -14,3 +14,8 @@ Remaining:
 - Confirm exact new voice IDs/model or reproducible synthesis recipe. Reference MP3s alone cannot produce arbitrary new speech.
 - Full animated rig redesign, phoneme-level lip synchronization, historically sourced editorial review, editorial approval of thumbnail designs, live analytics and full media inventory/migration. Currently the tools implement screening, extraction, local import, and storage inventory—not historical truth verification or live metrics.
 - Existing publishing queues are frozen. No upload, deletion, rescheduling or replacement.
+
+## VTuber-style follow-up
+- Added six new expression portraits for speaking and reaction badges and optional illustrated host mode, and continuous host acting for show/tale with independent gaze, blinks, listening nods, gestures and mouth opening. Existing comic Shorts are unchanged.
+- 12 local unit tests passed; a 24fps private illustration-mode preview was rendered with two processed original voice reference clips. This is not a full episode, a motion-capture rig, or newly synthesized dialogue.
+- Voice style candidate uses the existing Kokoro identities and optional pitch transformation. It is not the production default until the owner approves. The original model weights are still missing locally.

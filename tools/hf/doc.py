@@ -23,6 +23,9 @@ CAST = RR.make_cast({
     'mou': ('mouse', dict(outfit='coat', oc='#4a6a5a')), 'ham': ('hamster', dict(outfit='dress', oc='#a85a4a')),
 })
 CAST['her'][0].update(mz=.70, blush=1, _paw='#4a3a50'); CAST['him'][0].update(blush=1)
+# Enable the already-authored expressive faces only for the long-form hosts.
+if os.getenv('HF_HOST_STYLE','live')=='live':
+    CAST['her'][0].update(host='her'); CAST['him'][0].update(host='him')
 ease = lambda x: (lambda q: 1 - (1 - q) ** 3)(max(0, min(1, x)))
 def rr(c, x, y, w, h, r):
     c.new_sub_path(); c.arc(x + w - r, y + r, r, -math.pi / 2, 0); c.arc(x + w - r, y + h - r, r, 0, math.pi / 2); c.arc(x + r, y + h - r, r, math.pi / 2, math.pi); c.arc(x + r, y + r, r, math.pi, 1.5 * math.pi); c.close_path()
