@@ -8,8 +8,13 @@ SR = 24000
 _k = None
 MODEL = os.environ.get('HF_KOKORO', str(MODEL_DIR / 'kokoro-v1.0.onnx'))
 VOICES = os.environ.get('HF_VOICES', str(MODEL_DIR / 'voices-v1.0.bin'))
-VOICE = os.environ.get('HF_VOICE', 'af_heart')
+VOICE = os.environ.get('HF_VOICE', os.environ.get('HF_HER_VOICE', 'af_heart'))
 SPEED = float(os.environ.get('HF_SPEED', '0.96'))
+
+def long_voices():
+    # Explicit owner-approved override only; saved MP3 samples are not synthesis models.
+    return {'her':(os.getenv('HF_HER_VOICE','af_heart'),float(os.getenv('HF_HER_LONG_SPEED','.97'))),
+            'him':(os.getenv('HF_HIM_VOICE','am_puck'),float(os.getenv('HF_HIM_LONG_SPEED','1.0')))}
 
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'zero ten twenty thirty forty fifty sixty seventy eighty ninety'.split()

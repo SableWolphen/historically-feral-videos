@@ -35,7 +35,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg libcairo2
-          python -m pip install numpy soundfile pillow cairocffi
+          python -m pip install numpy soundfile pillow cairocffi scipy mido
       - name: Compile production modules
         run: python -m compileall -q tools/hf studio
       - name: Run offline quality tests
@@ -44,3 +44,7 @@ jobs:
         run: |
           python studio/hf_studio.py audit
           python studio/hf_studio.py dashboard --output /tmp/studio-dashboard.html
+      - name: Test real comic and host artwork render paths
+        run: |
+          python studio/smoke_visuals.py short /tmp/hf-short.png
+          python studio/smoke_visuals.py long /tmp/hf-long.png

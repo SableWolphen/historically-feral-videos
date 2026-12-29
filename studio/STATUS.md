@@ -1,6 +1,7 @@
 # Implementation status — 2026-12-29
 
 Verified locally:
+- Short comic renderer visual preview generated (18 stills in the repeatable original comic rig smoke test, mock narration, fallback fonts) and a 1920x1080 long-host preview rendered and visually inspected. These are private fixture renders, not production episodes.
 - Python compilation of retrieved renderer modules and Studio scripts.
 - Nine passing tests: tracker audit, duplicates, research evidence, escaped dashboard, metrics, FFmpeg export/QA/thumbnails, voice isolation/cache, new portrait overlay, recommendations/monetization.
 - The host artwork drawn into a 1920x1080 test canvas with distinct reaction frames and active speaker rings. No Shorts artwork replaced.
