@@ -1,0 +1,46 @@
+name: Studio QA
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'studio/**'
+      - 'tools/hf/**'
+      - 'posting/tracker.json'
+      - '.github/workflows/studio-qa.yml'
+  pull_request:
+    paths:
+      - 'studio/**'
+      - 'tools/hf/**'
+      - 'posting/tracker.json'
+      - '.github/workflows/studio-qa.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            studio
+            tools/hf
+            posting/tracker.json
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install test dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libcairo2
+          python -m pip install numpy soundfile pillow cairocffi
+      - name: Compile production modules
+        run: python -m compileall -q tools/hf studio
+      - name: Run offline quality tests
+        run: python -m unittest discover -s studio -v
+      - name: Verify tracker dashboard builds
+        run: |
+          python studio/hf_studio.py audit
+          python studio/hf_studio.py dashboard --output /tmp/studio-dashboard.html
