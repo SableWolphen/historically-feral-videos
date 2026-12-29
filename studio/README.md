@@ -26,7 +26,7 @@ Evidence format: `{"story_id":"short:ID","reviewed_by":"reviewer","reviewed_at":
 
 Use existing free dependencies from tools/README.md. Set HF_MODEL_DIR to the folder containing the approved Kokoro model and voices; HF_KOKORO and HF_VOICES override individual files. HF_ROOT defaults to the repository containing the tools. HF_WORK_ROOT defaults to an OS temporary directory; HF_DOC_WORK, HF_OUT, HF_TMP and HF_LEGACY_WORK override specific workspaces. HF_OPEN_INVENTORY points to the existing-opening input manifest. Opening splice jobs that require old renders/cache still require those original assets. Do not fabricate them.
 
-For new Shorts, set HF_STRICT_SHORTS=1 to fail on insufficient narration instead of padding to length. Use the existing comic renderer, never a new visual style. Long-form narration uses explicit per-speaker voice selection: her af_heart at .97, him am_puck at 1.0, as documented. Host sprite caches include cast configuration so stale art is not reused. New host art/voice samples require explicit integration and visual/audio verification before release; current approved renderer art remains unchanged.
+For new Shorts, set HF_STRICT_SHORTS=1 to fail on insufficient narration instead of padding to length. Use the existing comic renderer, never a new visual style. Long-form narration uses explicit per-speaker voice selection: her af_heart at .97, him am_puck at 1.0, as documented. Host sprite caches include cast configuration so stale art is not reused. New host portraits are integrated as long-form speaker badges (see [host art](host-art/README.md)); the moving rigs remain intact. Voice test MP3s are reference audio, not voice models. Full episode visual/audio verification is still required.
 
 ## Safety and limitations
 

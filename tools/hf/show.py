@@ -5,6 +5,7 @@ from PIL import Image, ImageFilter
 import doc as X
 from doc import S, V, K, M, RR, MP, W
 import props_long
+import host_icons
 from paths import ROOT, WORK, directory
 OUT = directory('HF_OUT', WORK / 'show'); SPR = OUT + 'sprites/'; os.makedirs(SPR, exist_ok=True)
 TINTS = [None, ('#2a1a14', '#c8a07a'), ('#10282a', '#7ab0a8'), ('#281434', '#a987c8'), ('#2c1420', '#c88a94'), ('#1a2414', '#a0b080')]
@@ -184,6 +185,7 @@ def build(name, sheet=False, thumb=False):
         draw.j = j; v = views[j]; i = v['i']
         while i + 1 < len(L) and L[i + 1]['vi'] == j and sp[i + 1][0] - .1 <= t: i += 1
         ln = L[i]; t0 = max(v['t0'], sp[i][0] - .1); t1 = sp[i + 1][0] - .1 if i + 1 < len(L) else n_; f = min(nfr, int(t * FPS)); view(j).draw(c, t, t - v['t0'], min(1, (t - v['t0']) / max(.1, v['t1'] - v['t0'])), ln, ln['li'], t - t0, min(1, (t - t0) / max(.1, t1 - t0)), {k: float(x[f]) for k, x in amp.items()})
+        c.identity_matrix(); host_icons.draw(c, ln['who'], ln.get('ex','neutral'), float(amp[ln['who']][f]) if ln['who'] else 0)
     if sheet:
         th = []
         for j, v in enumerate(views):

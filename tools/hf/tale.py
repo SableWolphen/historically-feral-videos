@@ -8,6 +8,7 @@ import show as SH, doc as X, long as LG, props_long, creepy
 from doc import S, V, K, M, RR, MP, W, H
 from PIL import Image
 from paths import root_string
+import host_icons
 FPS = 24; POP = {}; DARK = (('#5a1c2a', '#40121e'), ('#2a3a5a', '#1c2842'), ('#2c4a40', '#1c342c'), ('#4a3060', '#342046'))   # burst colours for creepy stories
 BG = dict(hospital='room:cfe0dc:floor:window', lab='room:a8c0b8:floor', saloon='room:8a5432:floor', home='room:c8a078:floor:window', office='room:b0906a:floor:shelf', hall='room:c8b898:floor:columns', club='room:7a2a3a:floor:curtain', jail='room:8a8e98:floor:stone,bars', city='sky:day:street:modern', ncity='sky:night:street:modern:moon', dusk='sky:dusk:street:modern', field='sky:day:grass:hills', grave='sky:storm:grass:hills', study='room:5a3f78:floor:shelf', factory='room:9a8a78:floor:stone', court='room:a87a4a:floor:columns', church='room:b8a890:floor:stone,columns', palace='room:c89a5a:floor:columns,curtain', cave='room:5a5048:floor:stone', cabin='room:8a5a34:floor:cabin', deck='sky:day:sea', sea='sky:day:sea', nsea='sky:night:sea:moon', egypt='room:c8a870:floor:columns', ndesert='sky:night:sand:moon', ndeck='sky:night:sea:moon', storm='sky:storm:sea', snow='sky:snow:snow', nsnow='sky:night:snow:mountains', desert='sky:day:sand:mountains', forest='sky:day:grass:pines', nforest='sky:night:grass:pines:moon', jungle='sky:day:jungle', town='sky:day:street:euro', ntown='sky:night:street:euro:moon', beach='sky:day:sand:palms', nfield='sky:night:grass:hills:moon', stormfield='sky:storm:grass:hills')
 RUN = [0.]; _dc = RR.draw_chars
@@ -215,6 +216,7 @@ def build(name, out, sheet, a0=0, a1=1e9):
             if bc and .4 < tr < 3: cast[bc][1]['talk'] = abs(math.sin(t * 11)) * .8
             LG.paint_row(c, 'x', row, S_['rd'], s, cast, {}, j, t, tr, ts, min(1, ts / max(.1, s['t1'] - s['t0'])), cache, 'day'); c.identity_matrix(); pop_him(c, l, i, t, f)
         if cap: LG.capt(c, caps, t)
+        c.save(); c.translate(0, LG.Y0); c.scale(1.25, 1.25); host_icons.draw(c, l['who'], l.get('ex','neutral'), float(amp[l['who']][f]) if l['who'] else 0); c.restore()
     if sheet:
         ts = [s['t0'] + min(1.6, (s['t1'] - s['t0']) * .75) if s['kind'] == 'scene' else s['t0'] + (s['t1'] - s['t0']) * .85 for s in sc]; surf = LG.surface(); th = []
         for t in ts: c = cairo.Context(surf); draw(c, t); surf.flush(); th.append(Image.frombuffer('RGBA', (1920, 1080), bytes(surf.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB').resize((256, 144)))

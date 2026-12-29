@@ -46,6 +46,20 @@ class StudioTests(unittest.TestCase):
             with self.assertRaises(ValueError): s.export(p,o,'long')
             s.thumbnails(p,Path(d)/'thumbs')
             self.assertEqual(len(list((Path(d)/'thumbs').glob('*.jpg'))),3)
+    @unittest.skipUnless(__import__('importlib').util.find_spec('PIL') and (__import__('importlib').util.find_spec('cairo') or __import__('importlib').util.find_spec('cairocffi')), 'Cairo/Pillow unavailable')
+    def test_new_host_icons(self):
+        sys.path.insert(0,str(s.ROOT/'tools/hf'))
+        import host_icons as h
+        surface=h.cairo.ImageSurface(h.cairo.FORMAT_ARGB32,1920,1080)
+        c=h.cairo.Context(surface)
+        with patch.dict(__import__('os').environ,{'HF_HOST_ICONS':'1'}):
+            h.draw(c,'her','laugh',.8)
+            surface.flush()
+            self.assertTrue(any(bytes(surface.get_data())))
+            original=bytes(surface.get_data())
+            h.draw(c,'him','shock',.7)
+            surface.flush()
+            self.assertNotEqual(original,bytes(surface.get_data()))
     @unittest.skipUnless(__import__('importlib').util.find_spec('numpy') and __import__('importlib').util.find_spec('soundfile'),'voice dependencies unavailable')
     def test_voice_selection_and_cache(self):
         sys.path.insert(0,str(s.ROOT/'tools/hf'))
