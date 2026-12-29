@@ -68,19 +68,20 @@ def hits(key, n, L):
         out += [(a + max(0, t - z) + .02, k) for t, k in q if t - z < L / len(pick) - .15]
     return out
 def build(key, out):
-    PL(key); n, vid, script, sp, pt = info(key); story = load_story(sp); cast = story.CAST if pt else make_cast(story.CAST); a, le, mood = line(key); b = boundary(key); assert b['match'] > .8 and b['jump'] > 8 and -.05 < b['voice'] - b['cut'] < .45, (key, b); b0 = b['cut']; body = b['dur'] - b0
+    PL(key); n, vid, script, sp, pt = info(key); story = load_story(sp); cast = story.CAST if pt else make_cast(story.CAST); a, le, mood = line(key); b = boundary(key); assert b['match'] > .6 and b['jump'] > 8 and -.15 < b['voice'] - b['cut'] < .45, (key, b); b0 = max(b['cut'], math.ceil((b['voice'] + .01) * 30) / 30); body = b['dur'] - b0   # start exactly on her first word, so no old caption is left on screen
     L = le + .3 if b['dur'] < 60 else max(le + .3, 60.6 - body); L = round(min(L, b0) * FPS) / FPS; g = dict(scenes=scenes(key, n, L), L=L); SR = V.SR
     head = np.zeros(int(L * SR), np.float32); q = a[:len(head)]; head[:len(q)] = q; off = np.zeros(int((b0 - L) * SR), np.float32); y = K.under(np.concatenate([off, head, np.zeros(int(1.3 * SR), np.float32)]), SR, 'feralsong', None, level=.23, bass=.15)
     y = y[int(len(off) * K.SR / SR):][:round(L * K.SR)]; y = np.pad(y, ((0, max(0, round(L * K.SR) - len(y))), (0, 0)))
     for t, kd in hits(key, n, L): x = sound(kd); i = int(t * K.SR); m = min(len(x), len(y) - i); y[i:i + m] += x[:m, None] * (.9 if mood in ('playful', 'funny', 'adventure') else .6)
     from scipy.signal import resample_poly
     G = math.gcd(48000, K.SR); y = resample_poly(y, 48000 // G, K.SR // G, axis=0)[:round(L * 48000)]
-    z = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', vid, '-f', 'f32le', '-ac', '2', '-ar', '48000', '-'], capture_output=True).stdout, np.float32).reshape(-1, 2)[round(b0 * 48000):]
+    z = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', vid, '-f', 'f32le', '-ac', '2', '-ar', '48000', '-'], capture_output=True).stdout, np.float32).reshape(-1, 2)[round((b['voice'] - .015) * 48000):]
     lev = lambda x: float(np.percentile(np.sqrt(np.convolve((x ** 2).mean(1), np.ones(4800) / 4800, 'same'))[::480], 80)); y = y * lev(z[:48000 * 15]) / lev(y); y = np.clip(y, -.93, .93)
-    w = 480; y[-w:] *= np.linspace(1, .3, w)[:, None]; full = np.concatenate([y, z]).astype(np.float32); tmp = f'{P}n{key}'; sf.write(tmp + '.wav', full, 48000); total = L + body; br = min(2400, int(9.3e6 * 8 / total / 1000 - 135))
+    w = 480; y[-w:] *= np.linspace(1, .3, w)[:, None]; full = np.concatenate([y, z]).astype(np.float32); tmp = f'{P}n{key}'; sf.write(tmp + '.wav', full, 48000); total = L + body; br = min(2400, int(9.0e6 * 8 / total / 1000 - 135))
     enc = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', '30', '-i', '-', '-ss', f'{b0 + .002:.3f}', '-i', vid, '-i', tmp + '.wav', '-filter_complex', '[0:v]format=yuv420p,setsar=1[a];[1:v]fps=30,format=yuv420p,setsar=1[b];[a][b]concat=n=2:v=1[v]', '-map', '[v]', '-map', '2:a', '-c:v', 'libx264', '-preset', os.environ.get('HF_PRESET', 'fast'), '-b:v', f'{br}k', '-maxrate', '3200k', '-bufsize', '5000k', '-c:a', 'aac', '-b:a', '128k', '-t', f'{total:.2f}', '-movflags', '+faststart', '-f', 'mp4', out + '.part']
     p = subprocess.Popen(enc, stdin=subprocess.PIPE); surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
-    for i in range(round(L * FPS)): draw(cairo.Context(surf), g, story, cast, pt, i / FPS, H_[n]); surf.flush(); p.stdin.write(bytes(surf.get_data()))
+    ex = round((b0 - b['voice'] + .015) * FPS); ex = ex if ex > 2 else 0   # her voice starts before the picture cut: hold the opening until the cut
+    for i in range(round(L * FPS) + ex): draw(cairo.Context(surf), g, story, cast, pt, min(i / FPS, L - .01), H_[n]); surf.flush(); p.stdin.write(bytes(surf.get_data()))
     p.stdin.close(); assert p.wait() == 0; os.replace(out + '.part', out); os.remove(tmp + '.wav'); print(key, 'line', round(le, 2), 'opening', round(L, 2), 'was', round(b0, 2), 'total', round(total, 1), 'MB', round(os.path.getsize(out) / 1e6, 1), flush=True)
 def sheet(key, k=3):
     PL(key)

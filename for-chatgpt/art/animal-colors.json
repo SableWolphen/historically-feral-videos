@@ -1,0 +1,461 @@
+{
+ "baboon": {
+  "ears": "round",
+  "snout": "long",
+  "fur": "#9a8452",
+  "light": "#e8b8a8",
+  "hair": "#7a6438",
+  "nose": "#4a2a34",
+  "cheek": true
+ },
+ "fox": {
+  "ears": "pointy",
+  "snout": "long",
+  "fur": "#e2702e",
+  "light": "#fbe3c4",
+  "hair": "#b8441c",
+  "nose": "#1c1518",
+  "cheek": true
+ },
+ "wolf": {
+  "ears": "pointy",
+  "snout": "long",
+  "fur": "#8f98a8",
+  "light": "#eef0f4",
+  "hair": "#5d6577",
+  "cheek": true
+ },
+ "husky": {
+  "ears": "pointy",
+  "snout": "long",
+  "fur": "#6e7f9a",
+  "light": "#f4f4f6",
+  "hair": "#4a5670",
+  "cheek": true
+ },
+ "shiba": {
+  "ears": "pointy",
+  "snout": "med",
+  "fur": "#d98a3d",
+  "light": "#fbead2",
+  "hair": "#a85f22",
+  "cheek": true
+ },
+ "coyote": {
+  "ears": "pointy",
+  "snout": "long",
+  "fur": "#b9926a",
+  "light": "#f1e2cc",
+  "hair": "#7c5b3f",
+  "cheek": true
+ },
+ "jackal": {
+  "ears": "tall",
+  "snout": "long",
+  "fur": "#c9a16a",
+  "light": "#f2e3c8",
+  "hair": "#3e2f28",
+  "cheek": true
+ },
+ "dog": {
+  "ears": "floppy",
+  "snout": "med",
+  "fur": "#c58d55",
+  "light": "#f6e6cf",
+  "hair": "#8b5a2b",
+  "cheek": true
+ },
+ "retriever": {
+  "ears": "floppy",
+  "snout": "med",
+  "fur": "#e0b26a",
+  "light": "#fbefd8",
+  "hair": "#c08a3e",
+  "cheek": true
+ },
+ "bulldog": {
+  "ears": "small",
+  "snout": "flat",
+  "fur": "#d9b48c",
+  "light": "#f8efe2",
+  "hair": "#a07a52",
+  "cheek": true,
+  "jowls": true
+ },
+ "greyhound": {
+  "ears": "floppy",
+  "snout": "long",
+  "fur": "#a7a2a8",
+  "light": "#ecebee",
+  "hair": "#76717a",
+  "cheek": false
+ },
+ "basset": {
+  "ears": "longfloppy",
+  "snout": "med",
+  "fur": "#b97a45",
+  "light": "#f8ecdc",
+  "hair": "#7a4b26",
+  "cheek": true
+ },
+ "poodle": {
+  "ears": "floppy",
+  "snout": "med",
+  "fur": "#f0ebe4",
+  "light": "#ffffff",
+  "hair": "#d8cfc4",
+  "cheek": true,
+  "curly": true
+ },
+ "terrier": {
+  "ears": "pointy",
+  "snout": "med",
+  "fur": "#7a5a44",
+  "light": "#e8d4c0",
+  "hair": "#4f3a2b",
+  "cheek": true,
+  "brindle": true
+ },
+ "akita": {
+  "ears": "pointy",
+  "snout": "med",
+  "fur": "#efe1c8",
+  "light": "#fffaf0",
+  "hair": "#d6c2a0",
+  "cheek": true
+ },
+ "lab": {
+  "ears": "floppy",
+  "snout": "med",
+  "fur": "#2f2a2e",
+  "light": "#5a5257",
+  "hair": "#1f1b1e",
+  "cheek": true,
+  "eye": "#8a5a2b"
+ },
+ "hyena": {
+  "ears": "round",
+  "snout": "med",
+  "fur": "#c9ad7a",
+  "light": "#efe3c6",
+  "hair": "#5b4632",
+  "cheek": true,
+  "spots": true
+ },
+ "cat": {
+  "ears": "cat",
+  "snout": "short",
+  "fur": "#9a8f9f",
+  "light": "#f2ecf2",
+  "hair": "#5c5466",
+  "cheek": true,
+  "whiskers": true
+ },
+ "lynx": {
+  "ears": "cat",
+  "snout": "short",
+  "fur": "#c8a27a",
+  "light": "#f5e9da",
+  "hair": "#8a6a4a",
+  "cheek": true,
+  "whiskers": true,
+  "tufts": true
+ },
+ "panther": {
+  "ears": "cat",
+  "snout": "short",
+  "fur": "#2b2730",
+  "light": "#4a4452",
+  "hair": "#1b181f",
+  "cheek": true,
+  "whiskers": true,
+  "eye": "#e8b923"
+ },
+ "lion": {
+  "ears": "round",
+  "snout": "med",
+  "fur": "#dba75c",
+  "light": "#f7e4c0",
+  "hair": "#a85d24",
+  "cheek": false,
+  "mane": true
+ },
+ "tiger": {
+  "ears": "round",
+  "snout": "med",
+  "fur": "#e8842e",
+  "light": "#fbf1e4",
+  "hair": "#3b2a22",
+  "cheek": true,
+  "stripes": true
+ },
+ "cheetah": {
+  "ears": "round",
+  "snout": "short",
+  "fur": "#e8c070",
+  "light": "#fbf3df",
+  "hair": "#9a7438",
+  "cheek": true,
+  "spots": true
+ },
+ "jag": {
+  "ears": "cat",
+  "snout": "short",
+  "fur": "#cdbfa8",
+  "light": "#f5efe5",
+  "hair": "#8c7f6c",
+  "cheek": true,
+  "whiskers": true
+ },
+ "bear": {
+  "ears": "round",
+  "snout": "med",
+  "fur": "#8b5a3c",
+  "light": "#e0b98e",
+  "hair": "#5e3a24",
+  "cheek": true
+ },
+ "polarbear": {
+  "ears": "round",
+  "snout": "med",
+  "fur": "#f1f0ea",
+  "light": "#ffffff",
+  "hair": "#d9d6cc",
+  "cheek": true
+ },
+ "panda": {
+  "ears": "round",
+  "snout": "short",
+  "fur": "#f4f1ea",
+  "light": "#ffffff",
+  "hair": "#2b2730",
+  "cheek": true,
+  "panda": true
+ },
+ "badger": {
+  "ears": "small",
+  "snout": "med",
+  "fur": "#6f6e76",
+  "light": "#f2f0ec",
+  "hair": "#3a383f",
+  "cheek": true,
+  "badger": true
+ },
+ "raccoon": {
+  "ears": "cat",
+  "snout": "med",
+  "fur": "#8d8a92",
+  "light": "#ecebef",
+  "hair": "#4f4c55",
+  "cheek": true,
+  "mask": true
+ },
+ "tanuki": {
+  "ears": "round",
+  "snout": "med",
+  "fur": "#a8865e",
+  "light": "#efe0c8",
+  "hair": "#5a4430",
+  "cheek": true,
+  "mask": true
+ },
+ "ferret": {
+  "ears": "small",
+  "snout": "med",
+  "fur": "#d8c3a2",
+  "light": "#fbf3e4",
+  "hair": "#7b6248",
+  "cheek": true,
+  "mask": true
+ },
+ "weasel": {
+  "ears": "small",
+  "snout": "med",
+  "fur": "#a8693c",
+  "light": "#f6e7d2",
+  "hair": "#6e3f1e",
+  "cheek": true
+ },
+ "otter": {
+  "ears": "small",
+  "snout": "short",
+  "fur": "#7a5a44",
+  "light": "#d9c2a8",
+  "hair": "#523b2b",
+  "cheek": true,
+  "whiskers": true
+ },
+ "beaver": {
+  "ears": "small",
+  "snout": "short",
+  "fur": "#8b5a3c",
+  "light": "#d9b38a",
+  "hair": "#5c3a24",
+  "cheek": true,
+  "teeth": true,
+  "whiskers": true
+ },
+ "mouse": {
+  "ears": "biground",
+  "snout": "short",
+  "fur": "#b8aaa4",
+  "light": "#f4ece8",
+  "hair": "#7d706b",
+  "cheek": true,
+  "whiskers": true,
+  "nose": "#e88a95"
+ },
+ "rat": {
+  "ears": "biground",
+  "snout": "med",
+  "fur": "#8e8a8c",
+  "light": "#e6e2e2",
+  "hair": "#5a5658",
+  "cheek": true,
+  "whiskers": true,
+  "nose": "#e88a95"
+ },
+ "hamster": {
+  "ears": "round",
+  "snout": "short",
+  "fur": "#e2a868",
+  "light": "#fbf0dc",
+  "hair": "#b67b3c",
+  "cheek": true,
+  "nose": "#e88a95",
+  "puff": true
+ },
+ "squirrel": {
+  "ears": "tufted",
+  "snout": "short",
+  "fur": "#c25a2a",
+  "light": "#f6e2c8",
+  "hair": "#8a3a18",
+  "cheek": true
+ },
+ "rabbit": {
+  "ears": "long",
+  "snout": "short",
+  "fur": "#c9b49c",
+  "light": "#f6efe6",
+  "hair": "#8a735c",
+  "cheek": true,
+  "nose": "#e88a95"
+ },
+ "hare": {
+  "ears": "long",
+  "snout": "short",
+  "fur": "#b08e6a",
+  "light": "#f1e5d4",
+  "hair": "#7a5e42",
+  "cheek": true,
+  "nose": "#2b2224"
+ },
+ "goat": {
+  "ears": "side",
+  "snout": "long",
+  "fur": "#e9e2d6",
+  "light": "#ffffff",
+  "hair": "#c9bfae",
+  "cheek": false,
+  "horns": true,
+  "beard": true
+ },
+ "sheep": {
+  "ears": "side",
+  "snout": "med",
+  "fur": "#f3ede2",
+  "light": "#ffffff",
+  "hair": "#ece4d4",
+  "cheek": false,
+  "wool": true,
+  "face": "#4a3f3a"
+ },
+ "deer": {
+  "ears": "side",
+  "snout": "long",
+  "fur": "#b27a48",
+  "light": "#f3e2c8",
+  "hair": "#7a4e2a",
+  "cheek": false
+ },
+ "moose": {
+  "ears": "side",
+  "snout": "long",
+  "fur": "#6b4a33",
+  "light": "#c9a983",
+  "hair": "#3f2a1c",
+  "cheek": true,
+  "antlers": true
+ },
+ "boar": {
+  "ears": "pointy",
+  "snout": "pig",
+  "fur": "#6e5444",
+  "light": "#b49a85",
+  "hair": "#3e2e25",
+  "cheek": true,
+  "tusks": true
+ },
+ "seal": {
+  "ears": "none",
+  "snout": "short",
+  "fur": "#7f8a96",
+  "light": "#c9d1d9",
+  "hair": "#56606b",
+  "cheek": false,
+  "whiskers": true
+ },
+ "walrus": {
+  "ears": "none",
+  "snout": "flat",
+  "fur": "#a8775a",
+  "light": "#d9b49a",
+  "hair": "#6e4a36",
+  "cheek": false,
+  "tusks": true,
+  "whiskers": true
+ },
+ "tortoise": {
+  "ears": "none",
+  "snout": "short",
+  "fur": "#8da15a",
+  "light": "#c9d69a",
+  "hair": "#5f6e38",
+  "cheek": false
+ },
+ "owl": {
+  "ears": "bird",
+  "snout": "beak",
+  "fur": "#9c7a58",
+  "light": "#efe0c8",
+  "hair": "#6a4e36",
+  "cheek": false,
+  "eye": "#f2b632",
+  "owl": true
+ },
+ "crane": {
+  "ears": "bird",
+  "snout": "longbeak",
+  "fur": "#f4f2ee",
+  "light": "#ffffff",
+  "hair": "#c62828",
+  "cheek": false
+ },
+ "pheasant": {
+  "ears": "bird",
+  "snout": "beak",
+  "fur": "#c9772e",
+  "light": "#f2d08a",
+  "hair": "#2c6e49",
+  "cheek": false
+ },
+ "elephant": {
+  "ears": "elephant",
+  "snout": "trunk",
+  "fur": "#9aa0a8",
+  "light": "#c9ced5",
+  "hair": "#6f757d",
+  "cheek": false
+ }
+}

@@ -1,5 +1,7 @@
 # Historically Feral: which video is where
 
+**Making videos or picking up the work (ChatGPT, start here):** [voices, art style and rules](for-chatgpt/README.md)
+
 Last updated December 28, 2026. It is updated every time something is uploaded or scheduled.
 
 ✅ posted  ·  📅 scheduled in the app  ·  ⏳ planned, not loaded into the app yet  ·  🔎 its day has passed, not checked yet  ·  ➖ not going there on purpose  ·  ❌ missing

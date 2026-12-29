@@ -1,0 +1,97 @@
+# Historically Feral: how to make our videos
+
+For ChatGPT, or anyone picking up the work. Read this whole page first. Last updated December 28, 2026.
+
+**What it is:** true, weird history told as short cartoons. Every person is a dressed-up animal. One narrator, one theme song, big words on screen.
+
+## 1. Voices
+
+| Who | Voice | Speed | Used for | Listen |
+|---|---|---|---|---|
+| **Narrator (her)** | Kokoro `af_heart` | 1.0 (0.94 to 1.08 to fit the length) | Every Short | [playful](voices/narrator-her-af_heart-playful.mp3), [serious](voices/narrator-her-af_heart-serious.mp3) |
+| **Second host (him)** | Kokoro `am_puck` | 1.0 | Long YouTube videos only, with her at 0.97 | [listen](voices/second-host-him-am_puck-long-videos-only.mp3) |
+
+- Kokoro is free and runs on a normal computer. Setup is in [tools/README.md](../tools/README.md).
+- **Do not swap in another voice.** The owner turned down the others. ElevenLabs is only being thought about for long videos, and nothing is decided.
+- Hard names are spelled out by sound in the `SAY` list in [tools/hf/voice.py](../tools/hf/voice.py). Add new ones there.
+- She talks like a friend telling a story: short sentences, a little sarcastic, calm on sad ones.
+
+**Song:** always our own theme, [listen here](voices/theme-song-30-seconds.mp3). It gets quieter while she talks: [voice and song together](voices/how-the-voice-and-song-sound-together.mp3). In the code it is called `feralsong`.
+
+## 2. How the artwork looks
+
+![Real frames](art/00-real-frames-from-our-videos.jpg)
+
+- **Style:** clean 2D comic cartoon. Thick, dark, nearly black outlines (`#1c1518`, about 8 px on a 1080 px wide video), flat color with one soft shadow, a few fur marks on the cheeks, small jagged fur tufts.
+- **Characters:** animal heads on human-shaped bodies, seen from the waist up and big in the frame. Head turned a little to the side, big round eyes, long snout, clothes from the right time and place.
+- **Backgrounds:** simple flat scenes, or sunburst rays in red, gold or blue for shocks and jokes.
+- **Always moving:** breathing, blinking, waving, slow camera pushes. Never a slideshow.
+- **No comic panels, borders or frames.** One full-screen picture.
+- **Everyone is clearly an adult** unless the true story is about a child. Nothing gory. It is for everyone.
+
+| Sheet | What it shows |
+|---|---|
+| [Every animal](art/01-every-animal.png) | All 52, with exact colors in [animal-colors.json](art/animal-colors.json) |
+| [Faces](art/02-faces.png) and [poses](art/03-poses.png) | The names used in the scene files |
+| [Outfits](art/04-outfits.png) and [hats](art/05-hats.png) | The names used in the scene files |
+| [Backgrounds](art/06-backgrounds.png) | The code for each one is on its label |
+| [Long video hosts](art/07-long-video-hosts.png) | Blue husky (him), dark one (her). They have no names. Never in Shorts |
+| [Words on screen](art/08-words-on-screen.png) | Opening claim, date tag, captions, sound words, bubbles |
+
+A few older holiday videos use a softer painted look (`STYLE = 'painted'`). Leave those as they are.
+
+**If you can only make still images,** describe the style like this, and attach the frames and sheets above:
+
+> Clean 2D cartoon, full-screen vertical 9:16. A [animal] with a human-shaped body, wearing [clothes from the time], shown from the waist up and large in the frame. Thick near-black outlines, flat colors with one soft shadow, big round eyes, small jagged fur tufts, a few fur marks on the cheek. Simple flat background of [place]. Bold, funny, easy to read on a phone. No panels, no borders, no text.
+
+Drawing with the code in `tools/hf/` is always better, because it matches exactly.
+
+## 3. Words on screen
+
+- **Fonts:** Bangers for big words, Comic Relief Bold for captions. Both are free on Google Fonts.
+- **Colors:** white with a thick near-black outline. The last line of the opening claim is yellow `#ffcd3a`. In captions, the key word is yellow `#ffd03c`.
+- **Opening claim:** top of the screen, from 160 px down to about 650 px on a 1080x1920 video.
+- **Captions:** two to four words at a time, centered, about 80% of the way down.
+- **Keep words clear of** the top 130 px (search bar), the right 150 px from halfway down (buttons) and the bottom 260 px (TikTok caption).
+
+## 4. How every Short is built
+
+1. **0 to 3 seconds:** the wildest true claim in one short sentence, with the same words huge on screen from the first frame, over the strongest picture. No "In the year", no map, no setup.
+2. **The story:** start right after the claim. No silent wait. New picture every 2 to 3 seconds.
+3. **The end:** ask one question on screen and out loud, then ask people to follow.
+4. **Length:** more than 60 seconds. **If it comes out short, add more true story. Never add silence.**
+5. **Size:** 1080x1920, 30 frames a second, under 10 MB.
+
+**Scripts** are tables, one row per scene. Copy the format of [any script here](../new-openings/scripts/210-spy-cat.md).
+
+**Captions:** one punchy line, then a question.
+**Hashtags:** `#historytok #weirdhistory #funnyhistory #storytime`. On sad or dark stories use `#darkhistory` instead of `#funnyhistory`. Never `#furrytok`.
+
+## 5. Rules that never change
+
+- **Everything must be true.** Check at least two good sources and list them in the script. If historians argue about it, say so in the story.
+- **Never post the same story twice on one app.** Check [TRACKER.md](../posting/TRACKER.md) first and update it after.
+- **Never delete, repost or edit** anything already posted.
+- **Never put anything about the owner** in a video, caption, reply or file here. This repo is public.
+- Comments: follow [HOW-TO-REPLY.md](../posting/HOW-TO-REPLY.md). Posting: follow [HOW-TO-POST.md](../posting/HOW-TO-POST.md).
+- Only free tools, unless the owner says yes first.
+
+## 6. Making a video with our code
+
+```
+cd tools/hf
+python3 render.py ../../comic/scripts/210-spy-cat.md ../stories/210.py out.mp4
+python3 newopen.py 210 out-with-new-opening.mp4
+```
+
+- `render.py` makes a whole video from a script and a scene file.
+- `newopen.py` swaps only the first seconds of a finished one. Its lines are in `newopen.txt`, and its scene picks are in `newopen_scenes.py`. It uses `/tmp/w/use.json`, a list of the finished video paths, so make that first.
+- The code expects this repo at `/home/claude/hf`.
+- Setup, fonts and voice files: [tools/README.md](../tools/README.md). You also need `fluidsynth` with the `fluid-soundfont-gm` sounds for the song, plus `scipy` and `mido`.
+
+## 7. Where things stand
+
+- **New openings:** all 149 were made on December 28, 2026. Scripts are in [new-openings/scripts](../new-openings/scripts). Only three test videos are in this repo so far, and those three are early copies that should be replaced, **so don't post them**. The owner hasn't decided when to switch the schedule over.
+- **Being fixed:** 23 of them had a silent wait after the claim to reach 60 seconds. Each needs one more true line of story instead: 166, 167, 186, 187, 190, 193, 202, 206, 224, 226, 233, 235, 236, 237, 238, 245, 249, 259, 267, 268, 269, 277, 280.
+- **The schedules in the apps still use the old versions.** Don't change them without asking the owner.
+- **Long videos:** see [the list](../comic/long/README.md) and [the schedule](../posting/LONG-SCHEDULE.md).

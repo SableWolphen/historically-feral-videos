@@ -13,3 +13,4 @@ OFF = {}; DOWN = {'195': -.4, '10': -.3}
 OV.update({k: '10' for k in '224 232 240 248 249 252 256 257 259 260 269'.split()}); OV['209'] = '01'; OV['230'] = '0'; OFF['13'] = .7
 OV['221'] = lambda L: (Sc(0, 'sky:day:clouds', p('lawnchair', .5, 1560, 1.15, None, (0, D(y=1330, d=2.2)), z=1), shake=[.03]), Sc(1, 'burst:blue', a('pil', .5, 1250, 1.12, 1, 'shock', 'cheer'), shake=[.05]))
 OFF['232'] = 1.2
+OFF.pop('232', None); OV['232'] = lambda L: (Sc(0, 'burst:red', p('nickel', .5, 1130, 1.35, {'open': 1, 'at': .45}), shake=[.5]), Sc(1, 'sky:day:street:euro', p('nickel', .5, 1180, 1.15, {'open': 1, 'at': -1}), shake=[.03]))
