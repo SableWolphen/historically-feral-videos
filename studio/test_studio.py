@@ -77,14 +77,24 @@ class StudioTests(unittest.TestCase):
         self.assertGreater(a['blink'],b['blink'])
         self.assertNotEqual(a['look'],performance('her',1.0)['look'])
     @unittest.skipUnless(shutil.which('ffmpeg') and __import__('importlib').util.find_spec('soundfile'),'audio dependencies unavailable')
-    def test_voice_audition_is_opt_in(self):
+    def test_approved_voice_references(self):
         sys.path.insert(0,str(s.ROOT/'tools/hf'))
         import voice as v
-        with patch.dict(__import__('os').environ,{'HF_VOICE_STYLE':'approved'}):
-            original=v.cache_key('test',1,'af_heart'); self.assertEqual(v.performance_pitch('af_heart'),1)
-        with patch.dict(__import__('os').environ,{'HF_VOICE_STYLE':'audition'}):
-            self.assertNotEqual(v.cache_key('test',1,'af_heart'),original)
-            self.assertLess(v.performance_pitch('af_heart'),1); self.assertGreater(v.performance_pitch('am_puck'),1)
+        import soundfile as sf
+        self.assertEqual(v.VOICE,'her')
+        self.assertEqual(set(v.long_voices()),{'her','him'})
+        self.assertEqual(v.long_voices()['him'][0],'him')
+        for role in ('her','him'):
+            a,sr=sf.read(v.REFERENCES/(role+'.wav'))
+            self.assertEqual(sr,24000)
+            self.assertEqual(a.ndim,1)
+            self.assertGreater(len(a),sr*3)
+        self.assertNotEqual(v.cache_key('test',1,'her'),v.cache_key('test',1,'him'))
+        with self.assertRaises(ValueError): v.synth('test',voice='retired')
+        import numpy as np, natural
+        with patch.object(natural,'synth',return_value=(np.ones(2400,dtype=np.float32)*.1,24000)) as synth:
+            v.synth('test',voice='her');v.synth('test',voice='him')
+            self.assertEqual([x.args[1] for x in synth.call_args_list],['her','him'])
     @unittest.skipUnless(__import__('importlib').util.find_spec('numpy'),'numpy unavailable')
     def test_mouth_motion_isolated(self):
         sys.path.insert(0,str(s.ROOT/'tools/hf'))
@@ -101,9 +111,9 @@ class StudioTests(unittest.TestCase):
         import voice as v
         import numpy as np
         with tempfile.TemporaryDirectory() as d, patch.object(v,'synth',return_value=np.ones(2400,dtype=np.float32)*.1) as synth:
-            v.narrate(['Test sentence.'],d,voice='af_heart')
-            v.narrate(['Test sentence.'],d,voice='am_puck')
-            v.narrate(['Test sentence.'],d,voice='af_heart')
-            self.assertEqual([x.kwargs['voice'] for x in synth.call_args_list],['af_heart','am_puck'])
+            v.narrate(['Test sentence.'],d,voice='her')
+            v.narrate(['Test sentence.'],d,voice='him')
+            v.narrate(['Test sentence.'],d,voice='her')
+            self.assertEqual([x.kwargs['voice'] for x in synth.call_args_list],['her','him'])
             self.assertEqual(len(list(Path(d).glob('*.npy'))),2)
 if __name__=='__main__': unittest.main()

@@ -1,20 +1,24 @@
-"""Narration with a free, local voice (Kokoro, af_heart) plus caption timing."""
-import re, os, hashlib, json, subprocess
+"""Approved two-host speech with free local Pocket TTS and caption timing."""
+import re, os, hashlib, json
+from pathlib import Path
+from functools import lru_cache
 from paths import MODEL_DIR
 import numpy as np
 import soundfile as sf
 
 SR = 24000
-_k = None
-MODEL = os.environ.get('HF_KOKORO', str(MODEL_DIR / 'kokoro-v1.0.onnx'))
-VOICES = os.environ.get('HF_VOICES', str(MODEL_DIR / 'voices-v1.0.bin'))
-VOICE = os.environ.get('HF_VOICE', os.environ.get('HF_HER_VOICE', 'af_heart'))
+VOICE = 'her'
 SPEED = float(os.environ.get('HF_SPEED', '0.96'))
+REFERENCES = Path(__file__).resolve().parent / 'voices'
+
+def check_voice(voice):
+    if voice not in ('her','him'):
+        raise ValueError(f'Voice {voice!r} is retired. Use her or him only.')
+    return voice
 
 def long_voices():
-    # Explicit owner-approved override only; saved MP3 samples are not synthesis models.
-    return {'her':(os.getenv('HF_HER_VOICE','af_heart'),float(os.getenv('HF_HER_LONG_SPEED','.97'))),
-            'him':(os.getenv('HF_HIM_VOICE','am_puck'),float(os.getenv('HF_HIM_LONG_SPEED','1.0')))}
+    return {'her':('her',float(os.getenv('HF_HER_LONG_SPEED','.97'))),
+            'him':('him',float(os.getenv('HF_HIM_LONG_SPEED','1.0')))}
 
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'zero ten twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -53,37 +57,15 @@ SAY = {'Dyatlov': 'Dee-aht-lov', 'Buffon': 'Boo-fohn', 'Nyos': 'Nee-ohs', 'Féli
        'Croatoan': 'Kroh-uh-toh-an', 'CROATOAN': 'Kroh-uh-toh-an', 'CRO ': 'C R O ', 'Pisa': 'Pee-zah', 'Tambora': 'Tam-bor-uh', 'Polidori': 'Polly-dor-ee', 'Vampyre': 'Vampire', 'Vespertilio-homo': 'Vesper-tilly-oh hoh-moh', 'Mansa Musa': 'Mahn-sah Moo-sah', 'defenestration': 'dee-fen-uh-stray-shun',
        'Ming': 'Ming', 'Iditarod': 'Eye-dit-uh-rod', 'Stanislav': 'Stan-iss-lahv', 'Sophia': 'So-fee-uh'}
 
-def performance_pitch(voice):
-    if os.getenv('HF_VOICE_STYLE','approved')!='audition': return 1.0
-    if voice==os.getenv('HF_HIM_VOICE','am_puck'): return 1.055
-    return .955
-
-def pitch_audio(audio, pitch):
-    if pitch==1.0: return audio
-    # Independent pitch transform, keeping duration and sample rate for captions/lip sync.
-    a=np.asarray(audio,dtype='<f4')
-    out=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(SR),'-ac','1','-i','pipe:0',
-        '-af',f'rubberband=pitch={pitch}:formant=preserved','-f','f32le','pipe:1'],
-        input=a.tobytes(),stdout=subprocess.PIPE,check=True).stdout
-    return np.frombuffer(out,dtype='<f4').copy()
+@lru_cache(maxsize=16)
+def _reference_hash(path, mtime, size):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 def cache_key(text, speed, voice):
-    # Include model identity, voice and processed text so cached voices cannot leak across profiles.
-    model = []
-    for p in (MODEL, VOICES):
-        try:
-            st = os.stat(p); model.append([os.path.abspath(p), st.st_size, st.st_mtime_ns])
-        except FileNotFoundError: model.append([p, None, None])
-    return hashlib.sha256(json.dumps([voice, speed, spoken(text), model, performance_pitch(voice)], ensure_ascii=False).encode()).hexdigest()
-
-def kokoro():
-    global _k
-    if _k is None:
-        from kokoro_onnx import Kokoro
-        for p in (MODEL, VOICES):
-            if not os.path.isfile(p): raise FileNotFoundError(f'Kokoro model asset missing: {p}. Set HF_MODEL_DIR or HF_KOKORO/HF_VOICES.')
-        _k = Kokoro(MODEL, VOICES)
-    return _k
+    path = REFERENCES / (check_voice(voice)+'.wav')
+    st = path.stat()
+    model = [(p.name,p.stat().st_size,p.stat().st_mtime_ns) for p in sorted((MODEL_DIR/'pocket').glob('*')) if p.is_file()]
+    return hashlib.sha256(json.dumps(['pocket-approved-v1',voice,speed,spoken(text),_reference_hash(str(path),st.st_mtime_ns,st.st_size),model],ensure_ascii=False).encode()).hexdigest()
 
 def trim(a, thr=0.012):
     idx = np.where(np.abs(a) > thr)[0]
@@ -96,17 +78,22 @@ def sentences(text):
     return [p for p in parts if p.strip()]
 
 def synth(text, speed=None, voice=None):
-    voice = voice or VOICE
-    if re.fullmatch(r'n\d', voice):   # the more natural voices
-        import natural; a, sr = natural.synth(text, voice, speed or 1.0); n = int(len(a) * SR / sr); return trim(np.interp(np.arange(n) * sr / SR, np.arange(len(a)), a).astype(np.float32) if sr != SR else a)
-    k = kokoro()
-    a, sr = k.create(spoken(text), voice=voice, speed=speed or SPEED, lang='en-us')
-    return trim(pitch_audio(np.asarray(a, dtype=np.float32), performance_pitch(voice)))
+    voice=check_voice(voice or VOICE)
+    import natural
+    a,sr=natural.synth(spoken(text),voice,speed or SPEED)
+    a=np.asarray(a,dtype=np.float32)
+    if sr!=SR:
+        from scipy.signal import resample_poly
+        from math import gcd
+        g=gcd(sr,SR); a=resample_poly(a,SR//g,sr//g)
+    if not len(a) or not np.isfinite(a).all() or np.max(np.abs(a))<.001:
+        raise RuntimeError(f'Empty or invalid synthesis for {voice}')
+    return trim(a)
 
 def narrate(rows, cache_dir, serious=False, speed=None, tight=1.0, voice=None):
     """rows: list of narration strings. Returns (audio, row_spans, words) where
     row_spans = [(start, end)] seconds and words = [(word, start, end, row)]."""
-    os.makedirs(cache_dir, exist_ok=True); voice = voice or VOICE; speed = speed or SPEED; lead = 0.25 if tight >= 1 else 0.06
+    os.makedirs(cache_dir, exist_ok=True); voice = check_voice(voice or VOICE); speed = speed or SPEED; lead = 0.25 if tight >= 1 else 0.06
     out = [np.zeros(int(lead * SR), np.float32)]
     t = lead; spans = []; words = []
     for ri, row in enumerate(rows):

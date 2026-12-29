@@ -12,20 +12,37 @@ A scene file with `STYLE = 'painted'` uses `hf/paint.py` instead: airbrushed sha
 - **Animals:** `hf/animals.py` draws horses, elephants, giraffes and birds.
 - **Scenes:** `hf/scene.py` draws backgrounds, props, captions, date tags, sound words and speech bubbles. `hf/draw.py` has the shape helpers and held items.
 - **Maps:** `hf/maps.py` draws real coastlines from Natural Earth (public domain) stored in `data/`.
-- **Voice:** `hf/voice.py` reads the narration with Kokoro, a free voice model that runs on your own computer (voice `af_heart`), with a list of how to say hard names.
+- **Voice:** `hf/voice.py` reads narration with free local Pocket TTS using the two approved speech reference files, with a list of how to say hard names.
 - **Sound:** `hf/music.py` makes the music and sound effects from scratch, so there's nothing to license.
 - **Video:** `hf/render.py` puts it together: 1080x1920, 30 fps, at least 62 seconds.
 
 ## Set up once
 
-```
-python3 -m pip install pycairo kokoro-onnx soundfile numpy
-mkdir -p ~/tts && cd ~/tts
-curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
-curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+Reuse existing Pocket and Whisper models if present. Otherwise install the official free model packages:
+
+```bash
+python3 -m pip install pycairo sherpa-onnx soundfile numpy scipy pillow mido
+mkdir -p "$HOME/tts/whisper"
+cd "$HOME/tts"
+curl -fL -o pocket-model.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-pocket-tts-int8-2026-01-26.tar.bz2
+tar -xjf pocket-model.tar.bz2
+# Only if pocket does not already exist:
+mv sherpa-onnx-pocket-tts-int8-2026-01-26 pocket
+cd whisper
+curl -fL -o whisper-model.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-tiny.en.tar.bz2
+tar -xjf whisper-model.tar.bz2
 ```
 
-Install the fonts Bangers and Comic Relief (both free from Google Fonts). Set `HF_KOKORO` and `HF_VOICES` to the two files' paths if they aren't in `/home/claude/tts`. You also need `ffmpeg`.
+See the [official Pocket TTS model instructions](https://k2-fsa.github.io/sherpa/onnx/tts/pocket.html) and [Whisper instructions](https://k2-fsa.github.io/sherpa/onnx/pretrained_models/whisper/tiny.en.html). Set `HF_MODEL_DIR` if models are elsewhere. The pocket directory contains lm_flow, lm_main, encoder, decoder, text_conditioner (ONNX, including int8 variants), vocab.json and token_scores.json. The Whisper subdirectory supplies the transcript checker. Install FFmpeg and the Bangers and Comic Relief fonts.
+
+From the repo root, generate new speech and a two-host private test before producing an episode:
+
+```bash
+python studio/check_approved_cast.py /tmp/hf-approved-cast
+python studio/preview_hosts.py /tmp/hf-approved-cast/her.wav /tmp/hf-approved-cast/him.wav /tmp/hf-approved-cast/hosts.mp4 --style artwork
+```
+
+Compare the newly synthesized lines against the original her.wav and him.wav references. If voices sound wrong or the check fails, stop and report; no alternate voice is permitted. Existing finished episodes and publishing queues remain intact. Use the illustrated host mode with `HF_HOST_STYLE=artwork` for long show/tale, or `live` for continuous rig animation. Shorts retain their original comic look.
 
 ## Make a video
 
@@ -43,3 +60,4 @@ Add a `- **Hook:** short headline` line under the title in a script. The video t
 ## Scene files
 
 Each file in `tools/stories/` has a `CAST` (who the characters are) and one `ROWS` entry per table row in the script: the background, the characters with their faces and poses, and any props. The narration, date tags, sound words, speech bubbles, big text and the closing question all come from the script itself.
+

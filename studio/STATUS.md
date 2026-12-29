@@ -19,3 +19,6 @@ Remaining:
 - Added six new expression portraits for speaking and reaction badges and optional illustrated host mode, and continuous host acting for show/tale with independent gaze, blinks, listening nods, gestures and mouth opening. Existing comic Shorts are unchanged.
 - 12 local unit tests passed; a 24fps private illustration-mode preview was rendered with two processed original voice reference clips. This is not a full episode, a motion-capture rig, or newly synthesized dialogue.
 - Voice style candidate uses the existing Kokoro identities and optional pitch transformation. It is not the production default until the owner approves. The original model weights are still missing locally.
+
+## Approved cast replacement — December 29, 2026
+Owner approved the new One Star audition. Separate reference WAVs are installed, retired voice samples are removed from the active tree, and the renderer accepts only her/him. Twelve local unit tests passed including mocked synthesis routing and reference validation. The Pocket model and Whisper assets are not available in this execution environment, so actual new speech and voice matching remain to be verified on Claude’s machine using check_approved_cast.py. No existing episode or publishing record changed.

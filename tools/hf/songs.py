@@ -193,10 +193,9 @@ _hey = {}
 def hey(word='Hey!'):
     """A little crowd shouting, made from the narrator model's other voices."""
     if word not in _hey:
-        import voice as V; k = V.kokoro(); out = np.zeros(int(.75 * SR)); r = np.random.default_rng(2)
-        for i, vo in enumerate(('am_michael', 'am_fenrir', 'af_bella', 'am_puck', 'af_nicole', 'am_adam', 'af_sarah', 'bm_george')):
-            try: x, sr = k.create(word, voice=vo, speed=1.15, lang='en-us')
-            except Exception as e: continue
+        import voice as V; out = np.zeros(int(.75 * SR)); r = np.random.default_rng(2)
+        for i, vo in enumerate(('her', 'him', 'her', 'him')):
+            x, sr = V.synth(word, voice=vo, speed=1.15), V.SR
             x = V.trim(np.asarray(x, float)); q = r.uniform(.97, 1.06) * sr / SR; x = np.interp(np.arange(0, len(x) - 1, q), np.arange(len(x)), x)[:int(.5 * SR)]; f = min(len(x), int(.08 * SR)); x[-f:] *= np.linspace(1, 0, f); j = int(r.uniform(0, .018) * SR); out[j:j + len(x)] += x / (np.abs(x).max() + 1e-6)
         out = filt(filt(out, 300, 'high'), 6000); _hey[word] = np.tanh(out / np.abs(out).max() * 2.2) * .8
     return _hey[word]

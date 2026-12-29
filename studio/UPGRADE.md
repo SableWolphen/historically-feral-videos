@@ -7,7 +7,7 @@ Status: planned unless independently tested. Existing publishing queues are froz
 | Research | Claim-level citations, two independent reliable sources, disputed claims labeled, human review |
 | Story catalog | Stable IDs, normalized titles, semantic duplicate review, asset hashes |
 | Animation | Preserve approved art; blinking, mouth shapes, poses, camera motion and reactions; visual review |
-| Voices | Keep af_heart and am_puck; pronunciation dictionary, timing and loudness checks |
+| Voices | Use only the approved her/him Pocket TTS reference voices; pronunciation dictionary, timing and loudness checks |
 | Long form | Two distinct hosts, chapter structure, historically accurate reenactments, no fabricated dialogue presented as fact |
 | Thumbnails | Three distinct concepts, readable at phone size, no misleading claims |
 | Exports | Platform-specific presets, ffprobe checks, captions safe zones, no silence padding |
@@ -29,3 +29,4 @@ Status: planned unless independently tested. Existing publishing queues are froz
 5. Owner publishing approval.
 
 The 149 revised openings must remain unpublished until approved. Existing scheduled versions stay unchanged. Keep secrets and personal information out of this public repository. Use free tooling by default.
+

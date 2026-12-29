@@ -4,19 +4,18 @@ For ChatGPT, or anyone picking up the work. Read this whole page first. Last upd
 
 **What it is:** true, weird history told as short cartoons. Every person is a dressed-up animal. One narrator, one theme song, big words on screen.
 
-## 1. Voices
+## 1. Voices (owner-approved December 29, 2026)
 
-| Who | Voice | Speed | Used for | Listen |
-|---|---|---|---|---|
-| **Narrator (her)** | Kokoro `af_heart` | 1.0 (0.94 to 1.08 to fit the length) | Every Short | [playful](voices/narrator-her-af_heart-playful.mp3), [serious](voices/narrator-her-af_heart-serious.mp3) |
-| **Second host (him)** | Kokoro `am_puck` | 1.0 | Long YouTube videos only, with her at 0.97 | [listen](voices/second-host-him-am_puck-long-videos-only.mp3) |
+Only the two fictional voices from the approved One Star comedy audition are authorized for future videos.
 
-- Kokoro is free and runs on a normal computer. Setup is in [tools/README.md](../tools/README.md).
-- **Do not swap in another voice.** The owner turned down the others. ElevenLabs is only being thought about for long videos, and nothing is decided.
-- Hard names are spelled out by sound in the `SAY` list in [tools/hf/voice.py](../tools/hf/voice.py). Add new ones there.
-- She talks like a friend telling a story: short sentences, a little sarcastic, calm on sad ones.
+| Role | Render ID | Reference | Direction |
+|---|---|---|---|
+| Female narrator and long host | her | [her.wav](../tools/hf/voices/her.wav) | mature, feminine, confident, warm, teasing; leads the story |
+| Male long host | him | [him.wav](../tools/hf/voices/him.wav) | gentle, expressive, attentive; reacts with dry humor |
 
-**Song:** always our own theme, [listen here](voices/theme-song-30-seconds.mp3). It gets quieter while she talks: [voice and song together](voices/how-the-voice-and-song-sound-together.mp3). In the code it is called `feralsong`.
+The reference WAVs are isolated excerpts from the actual approved recording. Use the existing free Pocket TTS renderer with these references. It reproduces voices from audio, so its sound must be compared with the references on a new private test. The original Sound voices are private to the owner's ChatGPT workspace, and Claude does not automatically have their service access. Follow [setup and test](../tools/README.md). Never substitute an older voice if setup or synthesis fails. Female-only narration and original comic art remain mandatory for Shorts. For long form, use the approved wolf/husky art and expressive hosts in [the host pack](../studio/host-art/README.md).
+
+**Song:** retain our own theme ([listen](voices/theme-song-30-seconds.mp3)). Hard-name pronunciations remain in [voice.py](../tools/hf/voice.py).
 
 ## 2. How the artwork looks
 
@@ -96,3 +95,4 @@ python3 newopen.py 210 out-with-new-opening.mp4
 - **Extra story lines:** 23 of them needed one more line to stay over a minute. Those are done, and the scripts include them. The lines and scenes are in `tools/hf/newlines.py`, a good example of adding a scene to a finished video.
 - **The schedules in the apps still use the old versions.** Don't change them without asking the owner.
 - **Long videos:** see [the list](../comic/long/README.md) and [the schedule](../posting/LONG-SCHEDULE.md).
+
