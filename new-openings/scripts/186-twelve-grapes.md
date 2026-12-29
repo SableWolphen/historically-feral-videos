@@ -18,4 +18,5 @@
 | 6 | Scene: clocksquare. Tag: **WE'RE SO FANCY**. | "And they brought grapes. To make fun of the rich people." |
 | 7 | Scene: sunny. Tag: **THE OTHER STORY**. | "You may have heard that grape farmers made it up in 1909, because they had too many grapes. They did help make it huge. But newspapers were already writing about it in the eighteen nineties." |
 | 8 | Scene: clocksquare. Tag: **1 RING = 1 GRAPE**. | "Now it's on live T V every year. Twelve rings, twelve grapes, and twelve months of good luck." |
-| 9 | Scene: gold. On screen: **How many could you eat?**. | "If you can keep up." |
+| 9 | Two people rushing to eat their grapes. Tag: **KEEP UP!** | "One grape for every single ring. And that clock doesn't wait for anybody." |
+| 10 | Scene: gold. On screen: **How many could you eat?**. | "If you can keep up." |

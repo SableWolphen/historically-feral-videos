@@ -18,8 +18,9 @@
 | 3 | Tag: **7 MILES OUT** | "He builds a platform on steel legs, about seven miles out. That's just past where Italy ends." |
 | 4 | Tag: **SMALL BUT NICE** | "It has a restaurant, a bar, a souvenir shop, and a post office. With its own stamps." |
 | 5 | Speech bubble: **I AM THE PRESIDENT** | "Then he makes it official. He declares independence, and names himself president." |
-| 6 | Tag: **ITALY WAS NOT AMUSED** | "And Italy loses it. They say it is a trick, to make money without paying taxes. Follow, because they send the police." |
-| 7 | Tag: **55 DAYS LATER** | "Less than two months later, some police boats show up. And they take over the entire country. It doesn't take long." |
-| 8 | SFX: **KABOOM!** | "Then the navy covers it in explosives. Boom. And it is still standing. So they do it again. Boom. Still there." |
-| 9 | Tag: **THE WINNER: A STORM** | "In the end, it took a storm to finally knock it over." |
-| 10 | On screen: **Would you move there?** | "And then, Italy sent him the bill." |
+| 6 | The president and a curious visitor. Tag: **ESPERANTO** | "It even has an official language. Esperanto, which was invented by one guy." |
+| 7 | Tag: **ITALY WAS NOT AMUSED** | "And Italy loses it. They say it is a trick, to make money without paying taxes. Follow, because they send the police." |
+| 8 | Tag: **55 DAYS LATER** | "Less than two months later, some police boats show up. And they take over the entire country. It doesn't take long." |
+| 9 | SFX: **KABOOM!** | "Then the navy covers it in explosives. Boom. And it is still standing. So they do it again. Boom. Still there." |
+| 10 | Tag: **THE WINNER: A STORM** | "In the end, it took a storm to finally knock it over." |
+| 11 | On screen: **Would you move there?** | "And then, Italy sent him the bill." |

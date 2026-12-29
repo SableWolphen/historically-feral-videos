@@ -18,8 +18,9 @@
 | 3 | Speech bubble: **WE HAVE CATS** | "And the French? They decide to send a cat." |
 | 4 | Tag: **CAT SCHOOL** | "They train fourteen cats, for two months. Loud noises. Tiny spaces. A big machine that spins them around." |
 | 5 | Tag: **ONE GOT PICKED** | "And they pick one. A small black and white cat, who stays calm through everything. Follow if your cat would never." |
-| 6 | SFX: **WHOOSH!** | "They launch her from the Sahara Desert, early in the morning. Almost a hundred miles, straight up." |
-| 7 | Tag: **FLOATING** | "For about five minutes, she is floating. Higher than any cat had ever been." |
-| 8 | Tag: **13 MINUTES LATER** | "Then a parachute opens, and her capsule drifts down. A helicopter picks her up. And she is alive." |
-| 9 | Tag: **THE SAD PART** | "It didn't end the way you'd want. About two months later, the scientists put her down, to study her. And then, she was forgotten." |
-| 10 | On screen: **Did you know her name?** | "Her name was Félicette. And in twenty nineteen, she finally got a statue. Sitting on top of the Earth, looking up." |
+| 6 | A sad scientist and the cat. Tag: **NO NAMES** | "But the scientists didn't give the cats any names. They didn't want to get attached." |
+| 7 | SFX: **WHOOSH!** | "They launch her from the Sahara Desert, early in the morning. Almost a hundred miles, straight up." |
+| 8 | Tag: **FLOATING** | "For about five minutes, she is floating. Higher than any cat had ever been." |
+| 9 | Tag: **13 MINUTES LATER** | "Then a parachute opens, and her capsule drifts down. A helicopter picks her up. And she is alive." |
+| 10 | Tag: **THE SAD PART** | "It didn't end the way you'd want. About two months later, the scientists put her down, to study her. And then, she was forgotten." |
+| 11 | On screen: **Did you know her name?** | "Her name was Félicette. And in twenty nineteen, she finally got a statue. Sitting on top of the Earth, looking up." |

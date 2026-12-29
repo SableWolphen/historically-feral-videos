@@ -18,8 +18,9 @@
 | 3 | Speech bubble: **WE SAW FAIRIES** | "Why? They say they go there to see the fairies. Nobody believes them. So they borrow a camera." |
 | 4 | SFX: **CLICK!** | "And they come back with this. Fairies, dancing right in front of Frances." |
 | 5 | Speech bubble: **VERY FUNNY** | "Her dad thinks it's a prank. But her mom shows people. And they show people." |
-| 6 | Tag: **ARTHUR CONAN DOYLE** | "Then the pictures get to the man who created the smartest detective ever. And he says, they are real." |
-| 7 | Tag: **HE WROTE A BOOK** | "He puts them in a magazine. He writes a whole book. Follow if you would be hiding under your bed right now." |
-| 8 | Tag: **THEY KEPT QUIET** | "How do you tell Sherlock Holmes that he got fooled by kids? You don't. So they said nothing, for more than sixty years." |
-| 9 | Tag: **PAPER AND HATPINS** | "Finally, they admitted it. Elsie copied the fairies out of a book, cut them out, and stood them up with hatpins." |
-| 10 | On screen: **Would you have believed it?** | "But Frances always said that the very last photo was real." |
+| 6 | The photo expert holding a picture. Tag: **THE EXPERT** | "So they show a photography expert. And he says the pictures are not fake." |
+| 7 | Tag: **ARTHUR CONAN DOYLE** | "Then the pictures get to the man who created the smartest detective ever. And he says, they are real." |
+| 8 | Tag: **HE WROTE A BOOK** | "He puts them in a magazine. He writes a whole book. Follow if you would be hiding under your bed right now." |
+| 9 | Tag: **THEY KEPT QUIET** | "How do you tell Sherlock Holmes that he got fooled by kids? You don't. So they said nothing, for more than sixty years." |
+| 10 | Tag: **PAPER AND HATPINS** | "Finally, they admitted it. Elsie copied the fairies out of a book, cut them out, and stood them up with hatpins." |
+| 11 | On screen: **Would you have believed it?** | "But Frances always said that the very last photo was real." |

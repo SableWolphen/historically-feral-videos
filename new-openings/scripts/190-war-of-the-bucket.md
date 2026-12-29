@@ -18,5 +18,6 @@
 | 5 | The lion running. SFX: **CHAAARGE!** | "The battle starts near sunset. And in just a couple of hours, the giant army falls apart, and runs." |
 | 6 | The fox laughing outside the city gates. Tag: **OUTSIDE THE GATES** | "Modena chases them all the way home to Bologna. Then they throw a party right outside the gates, and hold a race, just to make fun of them." |
 | 7 | A well with a bucket. SFX: **YOINK** | "And on the way out, somebody takes the wooden bucket from a city well." |
-| 8 | A fox shaking his head. Big text: **MYTH** | "People love to say the bucket started the war. It didn't. The bucket came after. That was just to be rude." |
-| 9 | The bucket on a stand. On screen: **Petty, or iconic?** | "That was seven hundred years ago. And Modena still has a bucket on display." |
+| 8 | A soldier cheering next to the bucket. Tag: **THE PRIZE** | "They could have taken anything. And they went with the bucket." |
+| 9 | A fox shaking his head. Big text: **MYTH** | "People love to say the bucket started the war. It didn't. The bucket came after. That was just to be rude." |
+| 10 | The bucket on a stand. On screen: **Petty, or iconic?** | "That was seven hundred years ago. And Modena still has a bucket on display." |

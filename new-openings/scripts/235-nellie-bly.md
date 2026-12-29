@@ -21,5 +21,6 @@
 | 6 | Tag: **FRANCE** | "In France, she stops to meet the man who wrote the book. In Singapore, she buys a monkey." |
 | 7 | Speech bubble: **YOU ARE GOING TO LOSE** | "Then she gets to Hong Kong. And a man tells her, you are going to lose. Follow, because she has no idea what he means." |
 | 8 | Tag: **THE OTHER WOMAN** | "A magazine sent another reporter, Elizabeth Bisland. The same day. Going the other way." |
-| 9 | SFX: **CHOO CHOO!** | "Storms slow Nellie down. So her paper rents a special train, and it flies across America." |
-| 10 | On screen: **Could you pack that light?** | "She made it in seventy two days. She won by more than four days. And yes, she still had the monkey." |
+| 9 | Nellie in shock. Tag: **SURPRISE!** | "So Nellie has been in a race this whole time. And nobody told her." |
+| 10 | SFX: **CHOO CHOO!** | "Storms slow Nellie down. So her paper rents a special train, and it flies across America." |
+| 11 | On screen: **Could you pack that light?** | "She made it in seventy two days. She won by more than four days. And yes, she still had the monkey." |

@@ -16,6 +16,7 @@
 | 4 | Scene: home. Speech bubble: **"IT'S IN THE ATTIC..."**. | "One day he ran out, and sent for more. But the druggist was sick in bed. So his assistant went up to the attic to get it." |
 | 5 | Scene: cavern. Tag: **TWO BARRELS**. | "There were two barrels up there, and they looked exactly the same. One was the powder. The other one was arsenic. And the only label was on the bottom." |
 | 6 | Scene: kitchen. Tag: **12 POUNDS OF POISON**. | "He grabbed twelve pounds of the wrong one. It went straight into the candy. And there was enough in just one piece to kill you." |
-| 7 | Scene: ward. Tag: **OVER 200 PEOPLE SICK**. | "By the time they figured it out, he'd sold about a thousand. More than two hundred people got sick, and about twenty died." |
-| 8 | Scene: court. Tag: **NOT GUILTY**. | "Three men got arrested. And all three of them walked free." |
-| 9 | Scene: gold. On screen: **Do you check your candy?**. | "But people were so angry that England had to make new laws, about what can go in your food, and who can sell poison." |
+| 7 | The seller squinting at a piece of candy. Tag: **HE GOT A DISCOUNT** | "The seller even noticed that the candy looked a little off. So he asked for a discount. And he got one." |
+| 8 | Scene: ward. Tag: **OVER 200 PEOPLE SICK**. | "By the time they figured it out, he'd sold about a thousand. More than two hundred people got sick, and about twenty died." |
+| 9 | Scene: court. Tag: **NOT GUILTY**. | "Three men got arrested. And all three of them walked free." |
+| 10 | Scene: gold. On screen: **Do you check your candy?**. | "But people were so angry that England had to make new laws, about what can go in your food, and who can sell poison." |

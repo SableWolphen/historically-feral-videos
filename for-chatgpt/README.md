@@ -86,12 +86,13 @@ python3 newopen.py 210 out-with-new-opening.mp4
 
 - `render.py` makes a whole video from a script and a scene file.
 - `newopen.py` swaps only the first seconds of a finished one. Its lines are in `newopen.txt`, and its scene picks are in `newopen_scenes.py`. It uses `/tmp/w/use.json`, a list of the finished video paths, so make that first.
+- `newlines.py` adds one more scene to a finished video, with the voice, captions and song lined up.
 - The code expects this repo at `/home/claude/hf`.
 - Setup, fonts and voice files: [tools/README.md](../tools/README.md). You also need `fluidsynth` with the `fluid-soundfont-gm` sounds for the song, plus `scipy` and `mido`.
 
 ## 7. Where things stand
 
 - **New openings:** all 149 were made on December 28, 2026. Scripts are in [new-openings/scripts](../new-openings/scripts). Only three test videos are in this repo so far, and those three are early copies that should be replaced, **so don't post them**. The owner hasn't decided when to switch the schedule over.
-- **Being fixed:** 23 of them had a silent wait after the claim to reach 60 seconds. Each needs one more true line of story instead: 166, 167, 186, 187, 190, 193, 202, 206, 224, 226, 233, 235, 236, 237, 238, 245, 249, 259, 267, 268, 269, 277, 280.
+- **Extra story lines:** 23 of them needed one more line to stay over a minute. Those are done, and the scripts include them. The lines and scenes are in `tools/hf/newlines.py`, a good example of adding a scene to a finished video.
 - **The schedules in the apps still use the old versions.** Don't change them without asking the owner.
 - **Long videos:** see [the list](../comic/long/README.md) and [the schedule](../posting/LONG-SCHEDULE.md).

@@ -23,6 +23,7 @@
 | 7 | SFX: **SNAP!** | "The floor goes. They land on the floor below. And that one breaks too." |
 | 8 | Tag: **AND UNDER THAT...** | "Because under the building is a giant pit. And it is where all the toilets go." |
 | 9 | Tag: **ABOUT 60 PEOPLE DIE** | "Some die from the fall. And some drown down there. About sixty people, and a lot of them were nobles." |
-| 10 | Speech bubble: **DO NOT MOVE** | "And where are you? Sitting in a stone window. The one part of the room that did not fall." |
-| 11 | Tag: **SAVED BY A LADDER** | "You and the archbishop just hold on. Until somebody finally brings a ladder." |
-| 12 | Tag: **HE JUST LEFT** | "So what does the king do? He leaves town, right away. And that fight about the land? He never fixed it." |
+| 10 | A nobleman shrugging. Tag: **THE REAL NAME** | "Today, it's known as the Erfurt latrine disaster. And yes, latrine means toilet." |
+| 11 | Speech bubble: **DO NOT MOVE** | "And where are you? Sitting in a stone window. The one part of the room that did not fall." |
+| 12 | Tag: **SAVED BY A LADDER** | "You and the archbishop just hold on. Until somebody finally brings a ladder." |
+| 13 | Tag: **HE JUST LEFT** | "So what does the king do? He leaves town, right away. And that fight about the land? He never fixed it." |

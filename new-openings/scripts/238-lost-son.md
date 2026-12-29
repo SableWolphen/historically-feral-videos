@@ -21,5 +21,6 @@
 | 6 | Speech bubble: **THAT IS MY SON!** | "They meet in Paris. She looks at him in a dark room. And she says, that's my son. Follow if you have questions." |
 | 7 | Speech bubble: **ARE YOU SERIOUS?!** | "The rest of the family is furious. But she gives him a thousand pounds a year." |
 | 8 | Tag: **188 DAYS IN COURT** | "Then she dies. And he goes to court for the whole fortune. He loses. So they put him on trial for lying." |
-| 9 | Tag: **ARTHUR ORTON** | "They decide he's really Arthur Orton, a butcher's son from London. And he gets fourteen years." |
-| 10 | On screen: **Was he really her son?** | "He died with no money. But the family let them put Roger's name on his coffin. And some people still wonder." |
+| 9 | A tired judge and a tired family member. Tag: **IT DRAGGED ON** | "It was one of the longest cases an English court had ever heard." |
+| 10 | Tag: **ARTHUR ORTON** | "They decide he's really Arthur Orton, a butcher's son from London. And he gets fourteen years." |
+| 11 | On screen: **Was he really her son?** | "He died with no money. But the family let them put Roger's name on his coffin. And some people still wonder." |

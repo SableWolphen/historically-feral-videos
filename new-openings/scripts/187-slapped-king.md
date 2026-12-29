@@ -17,5 +17,6 @@
 | 5 | Scene: babylon. Tag: **STEP 2: THE SLAP**. | "Then he slapped him across the face. Dragged him in by his ears. And made him get down on his knees." |
 | 6 | Scene: babylon. Speech bubble: **"I DIDN'T DO ANYTHING!"**. | "The king had to swear to their god that he hadn't done anything wrong. He'd been good to the city, and he'd been good to its people." |
 | 7 | Scene: babylon. Tag: **STEP 3: ONE MORE**. | "If that went okay, he got his crown back. And then he got slapped again." |
-| 8 | Scene: babylon. Tag: **PLEASE CRY**. | "And this one really mattered. If he cried, the god was happy, and it was going to be a good year. If he didn't, it meant that an enemy was coming to take him down." |
-| 9 | Scene: gold. On screen: **Who would you nominate?**. | "We know all of this because they wrote the instructions down, on clay tablets." |
+| 8 | The king in shock. Tag: **2 SLAPS. 1 KING.** | "So that's two slaps in one day. And he was the most powerful man in the city." |
+| 9 | Scene: babylon. Tag: **PLEASE CRY**. | "And this one really mattered. If he cried, the god was happy, and it was going to be a good year. If he didn't, it meant that an enemy was coming to take him down." |
+| 10 | Scene: gold. On screen: **Who would you nominate?**. | "We know all of this because they wrote the instructions down, on clay tablets." |

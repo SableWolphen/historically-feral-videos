@@ -20,6 +20,7 @@
 | 5 | Tag: **H-DAY** | "They call it Dagen H. They put the logo on milk cartons. They put it on underwear." |
 | 6 | Tag: **THERE WAS A SONG** | "They even hold a contest, for a song about it. The winner is called, Keep to the right, Svensson. Follow if you would dance to that." |
 | 7 | Tag: **350,000 SIGNS** | "And every road sign in the country has to change. So in one night, workers go out, and move all of them." |
-| 8 | Speech bubble: **EVERYBODY STOP** | "September third. Ten minutes to five in the morning. Every car stops. They slowly roll over to the other side. And they wait." |
-| 9 | Speech bubble: **NOW GO!** | "And at five o'clock, they go. And everybody waits for the disaster." |
-| 10 | On screen: **Would you have driven that day?** | "And it never came. There were fewer crashes than normal. Because for once, everybody was paying attention." |
+| 8 | A tired worker and a bossy official. Tag: **1,000 NEW BUSES** | "Even the buses were wrong. They had to buy more than a thousand new ones, with doors on the other side." |
+| 9 | Speech bubble: **EVERYBODY STOP** | "September third. Ten minutes to five in the morning. Every car stops. They slowly roll over to the other side. And they wait." |
+| 10 | Speech bubble: **NOW GO!** | "And at five o'clock, they go. And everybody waits for the disaster." |
+| 11 | On screen: **Would you have driven that day?** | "And it never came. There were fewer crashes than normal. Because for once, everybody was paying attention." |

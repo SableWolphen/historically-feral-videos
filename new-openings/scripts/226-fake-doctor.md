@@ -17,9 +17,10 @@
 | 2 | Tag: **THE GREAT IMPOSTOR** | "His name is Ferdinand Demara. And pretending is his whole life. He borrows real names and papers, and just shows up for work." |
 | 3 | Tag: **HIS OTHER JOBS** | "He's already been a monk, a psychology professor, and a sheriff's deputy. All of it fake." |
 | 4 | Tag: **1951** | "Now he joins the Canadian navy, using a real doctor's name. Joseph Cyr. And they send him to the Korean War." |
-| 5 | Speech bubble: **DOCTOR! HELP!** | "Then, badly wounded men are carried on board. They need surgery right now. And everybody turns, and looks at him." |
-| 6 | Tag: **PAGE 1...** | "The story goes that he runs to his cabin, and opens a medical book. Follow, because he is about to operate on real people." |
-| 7 | Tag: **IT WORKED** | "And it works. The men live. The whole ship thinks he is a genius." |
-| 8 | SFX: **EXTRA! EXTRA!** | "The Navy is so proud, they give the story to the newspapers. And that's a huge mistake." |
-| 9 | Speech bubble: **THAT IS MY NAME!** | "Because the real Doctor Cyr is at home in Canada. Reading the paper." |
-| 10 | On screen: **Hero or criminal?** | "They sent him home, and never charged him. So of course, he did it again. Next time, at a prison." |
+| 5 | The fake surgeon shrugging on the ship. Tag: **UH OH** | "There's just one small problem. He never went to medical school." |
+| 6 | Speech bubble: **DOCTOR! HELP!** | "Then, badly wounded men are carried on board. They need surgery right now. And everybody turns, and looks at him." |
+| 7 | Tag: **PAGE 1...** | "The story goes that he runs to his cabin, and opens a medical book. Follow, because he is about to operate on real people." |
+| 8 | Tag: **IT WORKED** | "And it works. The men live. The whole ship thinks he is a genius." |
+| 9 | SFX: **EXTRA! EXTRA!** | "The Navy is so proud, they give the story to the newspapers. And that's a huge mistake." |
+| 10 | Speech bubble: **THAT IS MY NAME!** | "Because the real Doctor Cyr is at home in Canada. Reading the paper." |
+| 11 | On screen: **Hero or criminal?** | "They sent him home, and never charged him. So of course, he did it again. Next time, at a prison." |
