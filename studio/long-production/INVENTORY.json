@@ -79,7 +79,37 @@
       },
       "ownerPreview": null,
       "postingAuthorized": false,
-      "descriptionStatus": "draft"
+      "descriptionStatus": "draft",
+      "visualDrafts": [
+        {
+          "path": "studio/long-production/episodes/HF-L023/visuals/london-1831-draft.jpg",
+          "blob": "034fea71937057159ecf372a072e08bf491831b7",
+          "sha256": "357a58cf8f707ac8499a92f0322d4a641779ab604439e048d10dbfb284afbdc0",
+          "width": 1280,
+          "height": 720,
+          "caption": "London, 1831. Illustrated reconstruction.",
+          "status": "draft_owner_review_pending"
+        },
+        {
+          "path": "studio/long-production/episodes/HF-L023/visuals/arizona-construction-draft.jpg",
+          "blob": "fd2ceb0d4454878de24194821daa1da67557f112",
+          "sha256": "1a945fe6eed7272e92abac4ef0e884eee5c67c39530507654cc3020e17897afb",
+          "width": 1280,
+          "height": 720,
+          "caption": "Arizona construction, late 1960s–1971. Illustrated reconstruction.",
+          "status": "draft_owner_review_pending"
+        }
+      ],
+      "silentVisualPreview": {
+        "durationSeconds": 28,
+        "dimensions": "1280x720",
+        "sha256": "ac786d37a8b90ac323d0e0785a66099cca2151c5992420a493a933ecaef8bf09",
+        "privateDelivery": true,
+        "hasAudio": false,
+        "decodedSuccessfully": true,
+        "ownerApproval": null,
+        "note": "Separate private storyboard review; no full render or narration."
+      }
     },
     {
       "id": "HF-L024",
