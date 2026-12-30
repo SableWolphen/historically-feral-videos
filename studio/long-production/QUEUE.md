@@ -30,9 +30,9 @@ Unpublished production queue, started December 30, 2026. These are **new** episo
 | HF-L042 | She Circled the World While Disguised as a Man | Jeanne Baret and the Bougainville expedition | Researched script and visual plan drafted; voice production pending |
 | HF-L043 | The Victorian Machine That Could Have Been a Computer | Babbage analytical engine and Ada Lovelace | Researched script and visual plan drafted; voice production pending |
 | HF-L044 | The Planet Discovered With a Pencil | Neptune prediction, Adams and Le Verrier | Researched script and visual plan drafted; voice production pending |
-| HF-L045 | The Woman Who Taught Astronomers to Measure the Universe | Henrietta Swan Leavitt and Cepheids | Research pending |
-| HF-L046 | The Comet That Made People Buy Anti-Comet Pills | 1910 Halley's comet and public fears | Research pending |
-| HF-L047 | The Island Europe Fought Over That Then Disappeared | Ferdinandea/Graham Island emergence and submergence | Research pending |
+| HF-L045 | The Woman Who Taught Astronomers to Measure the Universe | Henrietta Swan Leavitt and Cepheids | Researched script and visual plan drafted; voice production pending |
+| HF-L046 | The Comet That Made People Buy Anti-Comet Pills | 1910 Halley's comet and public fears | Researched script and visual plan drafted; voice production pending |
+| HF-L047 | The Island Europe Fought Over That Then Disappeared | Ferdinandea/Graham Island emergence and submergence | Researched script and visual plan drafted; voice production pending |
 | HF-L048 | A New Island Appeared and Scientists Kept People Off It | Surtsey formation and ecological observation | Research pending |
 | HF-L049 | How the Dutch Turned a Sea Into a Freshwater Lake | Afsluitdijk and Zuiderzee Works | Research pending |
 | HF-L050 | The Nevada Town That Vanished Under a Reservoir | St. Thomas and Lake Mead | Research pending |
