@@ -39,9 +39,9 @@ Unpublished production queue, started December 30, 2026. These are **new** episo
 | HF-L051 | How Lisbon Rebuilt Itself After an Earthquake | 1755 natural disaster, planning and rebuilding | Researched script and visual plan drafted; voice production pending |
 | HF-L052 | The Deal That Bought Alaska | Alaska Purchase, political and Indigenous context | Researched script and visual plan drafted; voice production pending |
 | HF-L053 | The Spice Island and the Island That Became New York | Treaty of Breda; distinguish popular trade myth from actual treaty | Researched script and visual plan drafted; voice production pending |
-| HF-L054 | Japan Built an Island to Control Foreign Trade | Dejima and Tokugawa-era trade restrictions | Research pending |
-| HF-L055 | The Palace a Postman Built From Pebbles | Ferdinand Cheval and the Palais Idéal | Research pending |
-| HF-L056 | The Fax Machine Was Invented Before the Telephone | Alexander Bain and early facsimile technology | Research pending |
+| HF-L054 | Japan Built an Island to Control Foreign Trade | Dejima and Tokugawa-era trade restrictions | Researched script and visual plan drafted; voice production pending |
+| HF-L055 | The Palace a Postman Built From Pebbles | Ferdinand Cheval and the Palais Idéal | Researched script and visual plan drafted; voice production pending |
+| HF-L056 | The Fax Machine Was Invented Before the Telephone | Alexander Bain and early facsimile technology | Researched script and visual plan drafted; voice production pending |
 | HF-L057 | The Man Who Filmed Motion—and Then Vanished | Louis Le Prince, documented disappearance, disputed claims | Research pending |
 | HF-L058 | The World's Fair That Invented the Giant Ferris Wheel | 1893 Chicago World's Columbian Exposition | Research pending |
 | HF-L059 | The Lost Underground City Beneath Cappadocia | Derinkuyu's archaeology and uncertainty | Research pending |
