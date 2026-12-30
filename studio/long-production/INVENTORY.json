@@ -68,7 +68,15 @@
       "status": "script_prepared_voice_blocked",
       "captions": "not_timed",
       "render": null,
-      "thumbnailAsset": null,
+      "thumbnailAsset": {
+        "path": "studio/long-production/episodes/HF-L023/thumbnail-draft.jpg",
+        "blob": "034539aa7944df4b99e72f8dc373934dbf4e995f",
+        "status": "draft_owner_review_pending",
+        "width": 1280,
+        "height": 720,
+        "sha256": "77e6f213f6a9b5e076fb0b0ed09c312e693ecd37adffbdb2ec604a111cde3c85",
+        "note": "Original generated historical comic illustration; not a photograph. No host redraw."
+      },
       "ownerPreview": null,
       "postingAuthorized": false,
       "descriptionStatus": "draft"
@@ -2298,5 +2306,6 @@
       "postingAuthorized": false,
       "descriptionStatus": "draft"
     }
-  ]
+  ],
+  "thumbnailDrafts": 1
 }
