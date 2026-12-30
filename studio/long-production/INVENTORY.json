@@ -1,0 +1,2302 @@
+{
+  "schemaVersion": 1,
+  "checkedCommit": "45e3c056cffa67338bd01cb3db59b85ade830161",
+  "totalEpisodes": 40,
+  "scriptsPrepared": 40,
+  "privateFullVideosRendered": 0,
+  "ownerApprovedFullVideos": 0,
+  "voiceStatus": "blocked",
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "note": "Manifest verifies draft files and source URL presence, not narration identity or completed media. All chapter timings are estimates, not measured audio timestamps. Do not publish.",
+  "episodes": [
+    {
+      "id": "HF-L023",
+      "title": "The Man Who Bought London Bridge and Moved It to Arizona",
+      "subject": "Robert McCulloch, 1831 bridge, 1968 sale and reconstruction",
+      "script": "studio/long-production/episodes/HF-L023/SCRIPT.md",
+      "scriptBlob": "2d2f090d4fb335be22d8f651286e15636e07045c",
+      "researchPath": null,
+      "sources": [
+        "https://tile.loc.gov/storage-services/master/pnp/habshaer/az/az0400/az0474/data/az0474data.pdf",
+        "https://lakehavasu.s3.amazonaws.com/images/files/LB50LondonBridgeFactSheetAug2021v4.pdf?v=1731431659",
+        "https://www.citybridgefoundation.org.uk/news-and-blog/london-bridge-buyers-grandson-quashes-wrong-bridge-myth",
+        "https://www.citybridgefoundation.org.uk/assets/documents/Bridge-House-Estates-Annual-Report-2016-2017.pdf"
+      ],
+      "wordCount": 1273,
+      "femaleWords": 1169,
+      "maleWords": 104,
+      "approxNarrationMinutesAt140Wpm": 9.1,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "Cold open: a bridge in the desert"
+        },
+        {
+          "estimatedStart": "0:45",
+          "title": "A name, not one bridge"
+        },
+        {
+          "estimatedStart": "2:05",
+          "title": "A bridge outgrows its job"
+        },
+        {
+          "estimatedStart": "3:20",
+          "title": "A buyer with a problem of his own"
+        },
+        {
+          "estimatedStart": "4:45",
+          "title": "The world's least convenient souvenir"
+        },
+        {
+          "estimatedStart": "6:10",
+          "title": "A bridge before a river"
+        },
+        {
+          "estimatedStart": "7:25",
+          "title": "Did he buy the wrong bridge?"
+        },
+        {
+          "estimatedStart": "8:35",
+          "title": "The payoff"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail concept: distinct historic five-arch stone bridge spanning a blue channel amid red desert, London silhouette at left, approved husky's surprised face at one lower corner, no unauthorized art replacement. Text: **HE BOUGHT A BRIDGE?!**",
+      "description": "Historically Feral explores the Man Who Bought London Bridge and Moved It to Arizona. Historical topic: Robert McCulloch, 1831 bridge, 1968 sale and reconstruction.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L024",
+      "title": "The Cable That Connected Two Continents—Then Went Silent",
+      "subject": "1858 transatlantic telegraph and 1866 durable connection",
+      "script": "studio/long-production/episodes/HF-L024/SCRIPT.md",
+      "scriptBlob": "3cb748af901f477282dc78458f22065b2f11c69a",
+      "researchPath": null,
+      "sources": [
+        "https://library.si.edu/exhibition/fantastic-worlds/sea-change",
+        "https://guides.loc.gov/this-month-in-business-history/august/first-transatlantic-telegraph-cable",
+        "https://www.sil.si.edu/Exhibitions/Underwater-Web/uw-bold-and-cautious-02.htm",
+        "https://www.americanhistory.si.edu/explore/stories/thoughts-provoked-150th-anniversary-trans-atlantic-telegraph-cable"
+      ],
+      "wordCount": 1217,
+      "femaleWords": 1102,
+      "maleWords": 115,
+      "approxNarrationMinutesAt140Wpm": 8.7,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "The launch that failed"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "News before the cable"
+        },
+        {
+          "estimatedStart": "2:05",
+          "title": "A business plan with a very large obstacle"
+        },
+        {
+          "estimatedStart": "3:25",
+          "title": "The ocean doesn't care about your schedule"
+        },
+        {
+          "estimatedStart": "4:45",
+          "title": "The party was a little premature"
+        },
+        {
+          "estimatedStart": "6:00",
+          "title": "A giant ship and another chance"
+        },
+        {
+          "estimatedStart": "7:25",
+          "title": "Why it mattered"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: two period ships divided by an electric-blue line that disappears under a dark ocean, husky's small astonished reaction; text “IT WENT SILENT”. Original historically grounded comic illustration. Description: from the first transatlantic telegraph messages to the problem-solving that enabled reliable communication. Chapter markers are estimates until rendered.",
+      "description": "Historically Feral explores the Cable That Connected Two Continents—Then Went Silent. Historical topic: 1858 transatlantic telegraph and 1866 durable connection.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L025",
+      "title": "London Built a Railway Just for the Dead",
+      "subject": "London Necropolis Railway and cemetery logistics",
+      "script": "studio/long-production/episodes/HF-L025/SCRIPT.md",
+      "scriptBlob": "377efae07aab975f085a52c12b5c5d8f97f87186",
+      "researchPath": null,
+      "sources": [
+        "https://www.nationaltransporttrust.org.uk/heritage-sites/heritage-detail/london-necropolis-railway",
+        "https://www.demorgan.org.uk/brookwood-cemetery-and-the-london-necropolis-train/"
+      ],
+      "wordCount": 1185,
+      "femaleWords": 1098,
+      "maleWords": 87,
+      "approxNarrationMinutesAt140Wpm": 8.5,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "A very different railway ticket"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "When a city runs out of burial space"
+        },
+        {
+          "estimatedStart": "2:05",
+          "title": "A cemetery in the countryside"
+        },
+        {
+          "estimatedStart": "3:15",
+          "title": "The station designed for grief"
+        },
+        {
+          "estimatedStart": "4:35",
+          "title": "Even the Victorian dead had class distinctions"
+        },
+        {
+          "estimatedStart": "6:00",
+          "title": "A new terminus, and then the end of the line"
+        },
+        {
+          "estimatedStart": "7:25",
+          "title": "A strange solution, for a human problem"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: calm Victorian-era train approaching woodland cemetery, station sign “BROOKWOOD”, husky's small puzzled face; text “A FUNERAL TRAIN?” No bodies or gore. Description: Victorian London's burial-space crisis created an unusual railway that carried funeral parties to Brookwood. Chapters are estimated until final render.",
+      "description": "Historically Feral explores london Built a Railway Just for the Dead. Historical topic: London Necropolis Railway and cemetery logistics.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L026",
+      "title": "The Ships That Raced Across the World for Tea",
+      "subject": "Great Tea Race of 1866 and clipper commerce",
+      "script": "studio/long-production/episodes/HF-L026/SCRIPT.md",
+      "scriptBlob": "a568957d5d9f057a37c6770d11fd520a7393c2f2",
+      "researchPath": null,
+      "sources": [
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-148519",
+        "https://www.evergreenmuseum.org.tw/en/collection/61",
+        "https://tea.co.uk/tea-clippers/1000"
+      ],
+      "wordCount": 1310,
+      "femaleWords": 1192,
+      "maleWords": 118,
+      "approxNarrationMinutesAt140Wpm": 9.4,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "Ninety-nine days for a cup of tea"
+        },
+        {
+          "estimatedStart": "0:50",
+          "title": "The first tea of the season"
+        },
+        {
+          "estimatedStart": "2:10",
+          "title": "Build a ship for speed"
+        },
+        {
+          "estimatedStart": "3:25",
+          "title": "The race of eighteen sixty-six"
+        },
+        {
+          "estimatedStart": "4:45",
+          "title": "The finish line was complicated"
+        },
+        {
+          "estimatedStart": "6:15",
+          "title": "The unseen work behind the race"
+        },
+        {
+          "estimatedStart": "7:20",
+          "title": "The technology that ended the age of spectacle"
+        },
+        {
+          "estimatedStart": "8:35",
+          "title": "The last race, in a teacup"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: two equally matched sleek sailing ships, tea chest in foreground, original husky's surprised expression; text “99 DAYS FOR TEA”. Description: new-season tea, commerce, clipper crews, an extraordinarily tight finish and the Suez-era transition. Use actual chapter timecodes after render.",
+      "description": "Historically Feral explores the Ships That Raced Across the World for Tea. Historical topic: Great Tea Race of 1866 and clipper commerce.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L027",
+      "title": "The Glass Palace That Was Bigger Than Anyone Expected",
+      "subject": "Crystal Palace and Great Exhibition of 1851",
+      "script": "studio/long-production/episodes/HF-L027/SCRIPT.md",
+      "scriptBlob": "a3d62c42f7e2074a91c5c2015bd1877624e14a2b",
+      "researchPath": null,
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-great-exhibition-of-1851",
+        "https://www.royalparks.org.uk/visit/parks/hyde-park/things-to-do/great-exhibition-augmented-reality-experience",
+        "https://historicengland.org.uk/listing/the-list/list-entry/1000373",
+        "https://historicengland.org.uk/listing/the-list/list-entry/1385457",
+        "https://www.vam.ac.uk/articles/building-the-museum"
+      ],
+      "wordCount": 1392,
+      "femaleWords": 1333,
+      "maleWords": 59,
+      "approxNarrationMinutesAt140Wpm": 9.9,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "A building with trees inside"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "The invitation"
+        },
+        {
+          "estimatedStart": "2:15",
+          "title": "A gardener's idea"
+        },
+        {
+          "estimatedStart": "3:55",
+          "title": "Keep the trees"
+        },
+        {
+          "estimatedStart": "5:15",
+          "title": "What was actually inside?"
+        },
+        {
+          "estimatedStart": "6:55",
+          "title": "How do you move a palace?"
+        },
+        {
+          "estimatedStart": "8:20",
+          "title": "The idea that outlived it"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: original wide glass vault with tree under roof and husky looking tiny beside it; text “TREES INSIDE?!”.",
+      "description": "Historically Feral explores the Glass Palace That Was Bigger Than Anyone Expected. Historical topic: Crystal Palace and Great Exhibition of 1851.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L028",
+      "title": "The City That Made Its River Flow Backward",
+      "subject": "Chicago River reversal and sanitation",
+      "script": "studio/long-production/episodes/HF-L028/SCRIPT.md",
+      "scriptBlob": "a74e9d542cb57f773b562deb6757c8271778b5c1",
+      "researchPath": null,
+      "sources": [
+        "https://www.encyclopedia.chicagohistory.org/pages/1684.html",
+        "https://www.encyclopedia.chicagohistory.org/pages/1324.html",
+        "https://mwrd.org/news/chicago-rivers-reversal-1900-was-engineering-triumph-transformed-our-city-chicago-sun-times",
+        "https://mwrd.org/what-we-do/history-protecting-our-water-environment"
+      ],
+      "wordCount": 1417,
+      "femaleWords": 1349,
+      "maleWords": 68,
+      "approxNarrationMinutesAt140Wpm": 10.1,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "The river that changed direction"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "A city built beside fresh water"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "Before the big canal"
+        },
+        {
+          "estimatedStart": "4:00",
+          "title": "Digging a new connection"
+        },
+        {
+          "estimatedStart": "5:50",
+          "title": "The problem didn't disappear"
+        },
+        {
+          "estimatedStart": "7:20",
+          "title": "Why it still matters"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: original schematic lake and river, contrasting blue two-way arrows; text “THE RIVER WENT BACKWARD”. No misleading wave or disaster illustration.",
+      "description": "Historically Feral explores the City That Made Its River Flow Backward. Historical topic: Chicago River reversal and sanitation.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L029",
+      "title": "New York's Forgotten Air-Powered Subway",
+      "subject": "Alfred Ely Beach's demonstration tunnel",
+      "script": "studio/long-production/episodes/HF-L029/SCRIPT.md",
+      "scriptBlob": "707e54d8afb7d76b8d6c6c2bcc2c6f37e8a78492",
+      "researchPath": null,
+      "sources": [
+        "https://www.nytransitmuseum.org/wp-content/uploads/2019/12/Journey-to-the-Past-PreandPost_COMBINED.pdf",
+        "https://www.mcny.org/story/beach-pneumatic-transit-company-just-bunch-hot-air",
+        "https://www.americanhistory.si.edu/collections/object/nmah_850125"
+      ],
+      "wordCount": 1393,
+      "femaleWords": 1335,
+      "maleWords": 58,
+      "approxNarrationMinutesAt140Wpm": 9.9,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "An underground train driven by air"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "The crowded street above"
+        },
+        {
+          "estimatedStart": "2:10",
+          "title": "An inventor with a big fan"
+        },
+        {
+          "estimatedStart": "3:35",
+          "title": "Building beneath Broadway"
+        },
+        {
+          "estimatedStart": "5:05",
+          "title": "The fancy waiting room"
+        },
+        {
+          "estimatedStart": "6:20",
+          "title": "The expansion that never happened"
+        },
+        {
+          "estimatedStart": "7:45",
+          "title": "An early glimpse of another future"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: original wooden carriage riding into round brick tunnel; huge blue airflow arrows; text “A TRAIN POWERED BY AIR?” No fake modern subway photography.",
+      "description": "Historically Feral explores new York's Forgotten Air-Powered Subway. Historical topic: Alfred Ely Beach's demonstration tunnel.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L030",
+      "title": "When Paris Sent Letters Through Underground Tubes",
+      "subject": "Paris pneumatic post",
+      "script": "studio/long-production/episodes/HF-L030/SCRIPT.md",
+      "scriptBlob": "82ff0978af507abfed33856e6dd0179cf6d48689",
+      "researchPath": null,
+      "sources": [
+        "https://comitehistoire.laposte.fr/publication/il-y-a-140-ans-la-naissance-de-la-poste-pneumatique/",
+        "https://comitehistoire.laposte.fr/publication/le-reseau-avant-lheure-la-poste-pneumatique-a-paris-1866-1984/",
+        "https://multimedia-ext.bnf.fr/lettres/conservation/pdf/lettre_cons_35_art5.pdf",
+        "https://www.museeboiteauxlettres.fr/courrier-pneumatique"
+      ],
+      "wordCount": 1322,
+      "femaleWords": 1272,
+      "maleWords": 50,
+      "approxNarrationMinutesAt140Wpm": 9.4,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "A letter that disappeared underground"
+        },
+        {
+          "estimatedStart": "1:00",
+          "title": "The bottleneck nobody could photograph"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "The pneumatic network"
+        },
+        {
+          "estimatedStart": "3:40",
+          "title": "The public gets access"
+        },
+        {
+          "estimatedStart": "5:15",
+          "title": "Hundreds of kilometers below the city"
+        },
+        {
+          "estimatedStart": "6:55",
+          "title": "When the idea became old-fashioned"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "The internet made out of pipes"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: illustrated capsule zooming under Paris, envelope visible in cutaway; text “MAIL UNDER PARIS?” No actual museum image reused. Approximate chapters depend on approved speech. No posting.",
+      "description": "Historically Feral explores when Paris Sent Letters Through Underground Tubes. Historical topic: Paris pneumatic post.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L031",
+      "title": "Why Australia Had Trains That Couldn't Cross State Lines",
+      "subject": "Railway gauge fragmentation and standardization",
+      "script": "studio/long-production/episodes/HF-L031/SCRIPT.md",
+      "scriptBlob": "7cb8e10ecd285d62776d1f907cbaee1a563d7bc0",
+      "researchPath": null,
+      "sources": [
+        "https://www.artc.com.au/library/agreement_railwayrise.pdf",
+        "https://www.austehc.unimelb.edu.au/tia/380.html",
+        "https://portal.engineersaustralia.org.au/system/files/engineering-heritage-australia/nomination-title/HRP.WA%20Standard%20Gauge%20Railway%20Kalgoorlie%20to%20Perth.Nomination.Dec%202012.pdf",
+        "https://www.comrails.com/print/%24NRMExhibitsGuide.pdf",
+        "https://www.rtsa.com.au/wp-content/uploads/2022/08/RTSA-The-First-Ten-Years.pdf"
+      ],
+      "wordCount": 1331,
+      "femaleWords": 1261,
+      "maleWords": 70,
+      "approxNarrationMinutesAt140Wpm": 9.5,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "All aboard. Now get off."
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "The measurement that matters"
+        },
+        {
+          "estimatedStart": "2:25",
+          "title": "Building for separate colonies"
+        },
+        {
+          "estimatedStart": "3:55",
+          "title": "Welcome to Albury"
+        },
+        {
+          "estimatedStart": "5:15",
+          "title": "Why didn't they just change the tracks?"
+        },
+        {
+          "estimatedStart": "6:50",
+          "title": "One train across the connection"
+        },
+        {
+          "estimatedStart": "8:00",
+          "title": "The lesson in two steel rails"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: two tracks fail to line up in foreground, original expressive husky with ticket; text “WRONG TRACK SIZE”. Use precise labels on comparison diagram. Final caption times pending approved speech. No posting.",
+      "description": "Historically Feral explores why Australia Had Trains That Couldn't Cross State Lines. Historical topic: Railway gauge fragmentation and standardization.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L032",
+      "title": "The Day Railroads Decided What Time It Was",
+      "subject": "Standard time and railway coordination",
+      "script": "studio/long-production/episodes/HF-L032/SCRIPT.md",
+      "scriptBlob": "790c2191e5355031b9c55d5e3f81aa64dc32f6ab",
+      "researchPath": null,
+      "sources": [
+        "https://www.americanhistory.si.edu/ontime/synchronizing/zones.html",
+        "https://www.loc.gov/item/today-in-history/november-18/",
+        "https://guides.loc.gov/this-month-in-business-history/november/day-of-two-noons",
+        "https://americanhistory.si.edu/collections/object/nmah_856667"
+      ],
+      "wordCount": 1354,
+      "femaleWords": 1304,
+      "maleWords": 50,
+      "approxNarrationMinutesAt140Wpm": 9.7,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "Two noons on the same day"
+        },
+        {
+          "estimatedStart": "0:50",
+          "title": "Time before the railway"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "The timetable problem"
+        },
+        {
+          "estimatedStart": "3:45",
+          "title": "Time in blocks"
+        },
+        {
+          "estimatedStart": "5:15",
+          "title": "The day the clocks changed"
+        },
+        {
+          "estimatedStart": "6:50",
+          "title": "Not a law yet"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "What a clock actually means"
+        }
+      ],
+      "thumbnailPlan": "Do not describe boundaries as fixed meridians or claim all cities adopted instantly. Illustrate invented example using clearly generic labels. Thumbnail: two clock faces both reading noon, rail silhouette; text “NOON TWICE?!”.",
+      "description": "Historically Feral explores the Day Railroads Decided What Time It Was. Historical topic: Standard time and railway coordination.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L033",
+      "title": "The Country That Skipped an Entire Friday",
+      "subject": "Samoa's 2011 international date line change",
+      "script": "studio/long-production/episodes/HF-L033/SCRIPT.md",
+      "scriptBlob": "364566a28eb3e093d522d759dd1e2b95c78380a0",
+      "researchPath": "studio/long-production/episodes/HF-L033/RESEARCH.md",
+      "sources": [
+        "https://www.ag.gov.ws/wp-content/uploads/2024/02/International-Date-Line-Act-2011.pdf",
+        "https://www.abc.net.au/news/2011-06-29/samoa-approves-dateline-switch/2776870",
+        "https://www.abc.net.au/news/2011-12-29/samoa-time-zone-jump/3751254",
+        "https://www.timeanddate.com/news/time/samoa-dateline.html",
+        "https://abcnews.com/blogs/technology/2011/12/time-travel-samoa-and-tokelau-to-move-a-day-ahead/"
+      ],
+      "wordCount": 1188,
+      "femaleWords": 1124,
+      "maleWords": 64,
+      "approxNarrationMinutesAt140Wpm": 8.5,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "Thursday, then Saturday"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "Why dates need a boundary"
+        },
+        {
+          "estimatedStart": "2:10",
+          "title": "Why Samoa had chosen the earlier date"
+        },
+        {
+          "estimatedStart": "3:40",
+          "title": "The date becomes a legal question"
+        },
+        {
+          "estimatedStart": "5:05",
+          "title": "The missing Friday"
+        },
+        {
+          "estimatedStart": "6:30",
+          "title": "The business reason"
+        },
+        {
+          "estimatedStart": "7:50",
+          "title": "The date is an agreement"
+        }
+      ],
+      "thumbnailPlan": "Orange date card, calendar skipping Friday. Text: FRIDAY DELETED.",
+      "description": "Historically Feral explores the Country That Skipped an Entire Friday. Historical topic: Samoa's 2011 international date line change.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L034",
+      "title": "Why the French Tried to Give the Day Ten Hours",
+      "subject": "French revolutionary decimal time",
+      "script": "studio/long-production/episodes/HF-L034/SCRIPT.md",
+      "scriptBlob": "e8c5f2279d9e34eb6f75ba5510caf14af3b87162",
+      "researchPath": "studio/long-production/episodes/HF-L034/RESEARCH.md",
+      "sources": [
+        "https://www.hautehorlogerie.org/en/watches-and-culture/watchmaking-knowledge/encyclopedia/revolutionary",
+        "https://parismusees.paris.fr/en/parcours-thematiques/focus-on-paris-during-the-revolution"
+      ],
+      "wordCount": 1240,
+      "femaleWords": 1173,
+      "maleWords": 67,
+      "approxNarrationMinutesAt140Wpm": 8.9,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "Five o'clock at noon"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "The problem with old units"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "A longer hour, a shorter second"
+        },
+        {
+          "estimatedStart": "4:00",
+          "title": "A calendar for a new political order"
+        },
+        {
+          "estimatedStart": "5:25",
+          "title": "The clockmakers' dilemma"
+        },
+        {
+          "estimatedStart": "6:55",
+          "title": "A short-lived reform"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "The same day, different numbers"
+        }
+      ],
+      "thumbnailPlan": "See RESEARCH.md: Fondation Haute Horlogerie and Paris Musées. Conversions independently calculated from 86,400 conventional seconds per day and 100,000 decimal seconds. No invented quotes. Thumbnail “A 10-HOUR DAY?” Actual chapter timings and captions await approved narration. No posting.",
+      "description": "Historically Feral explores why the French Tried to Give the Day Ten Hours. Historical topic: French revolutionary decimal time.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L035",
+      "title": "The Moving Sidewalk That Amazed Paris in 1900",
+      "subject": "1900 Exposition moving walkway",
+      "script": "studio/long-production/episodes/HF-L035/SCRIPT.md",
+      "scriptBlob": "c5bbd390a2db2721921d1f7c49ce501e940cc909",
+      "researchPath": "studio/long-production/episodes/HF-L035/RESEARCH.md",
+      "sources": [
+        "https://unframed.lacma.org/node/3266",
+        "https://catalog.afi.com/Film/30770-PANORAMA-OF-THE-MOVING-BOARDWALK"
+      ],
+      "wordCount": 1250,
+      "femaleWords": 1195,
+      "maleWords": 55,
+      "approxNarrationMinutesAt140Wpm": 8.9,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "The street that moved"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "A fair about the future"
+        },
+        {
+          "estimatedStart": "2:15",
+          "title": "Why there were three platforms"
+        },
+        {
+          "estimatedStart": "3:45",
+          "title": "A different way to see the exhibition"
+        },
+        {
+          "estimatedStart": "5:15",
+          "title": "What would a moving city look like?"
+        },
+        {
+          "estimatedStart": "6:40",
+          "title": "A familiar idea today"
+        },
+        {
+          "estimatedStart": "7:50",
+          "title": "Looking into the future through the past"
+        }
+      ],
+      "thumbnailPlan": "See RESEARCH.md: LACMA, “The Street of the Future,” and AFI Catalog, “Panorama of the Moving Boardwalk.” Do not claim world's first moving walkway or exact universal speed. Original historical illustrations rather than museum assets. Thumbnail: “THE MOVING STREET”. Timed captions and final render await approved speech. No platform actions.",
+      "description": "Historically Feral explores the Moving Sidewalk That Amazed Paris in 1900. Historical topic: 1900 Exposition moving walkway.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L036",
+      "title": "The Box That Quietly Changed the Whole World",
+      "subject": "Malcolm McLean and intermodal containerization",
+      "script": "studio/long-production/episodes/HF-L036/SCRIPT.md",
+      "scriptBlob": "1326b168c6cd3ce0d31f5722e77d089b539f27b9",
+      "researchPath": null,
+      "sources": [
+        "https://americanhistory.si.edu/ru/node/30202",
+        "https://www.panynj.gov/port/en/our-port/history.html",
+        "https://www.fda.gov/international-programs/global-perspective/beauty-box",
+        "https://ctr.utexas.edu/wp-content/uploads/pubs/1833_1.pdf"
+      ],
+      "wordCount": 1268,
+      "femaleWords": 1213,
+      "maleWords": 55,
+      "approxNarrationMinutesAt140Wpm": 9.1,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "A strangely important rectangle"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "Before the box"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "The trucking entrepreneur"
+        },
+        {
+          "estimatedStart": "3:50",
+          "title": "The voyage of the Ideal-X"
+        },
+        {
+          "estimatedStart": "5:20",
+          "title": "A system, not just a box"
+        },
+        {
+          "estimatedStart": "6:55",
+          "title": "The hidden consequences"
+        },
+        {
+          "estimatedStart": "8:10",
+          "title": "The best kind of boring"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: original enormous container lifted over a truck and ship, text “THIS BOX CHANGED EVERYTHING”. Final captions await approved speech. No posting.",
+      "description": "Historically Feral explores the Box That Quietly Changed the Whole World. Historical topic: Malcolm McLean and intermodal containerization.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L037",
+      "title": "Why a Tire Company Started Reviewing Restaurants",
+      "subject": "Origins and evolution of the Michelin Guide",
+      "script": "studio/long-production/episodes/HF-L037/SCRIPT.md",
+      "scriptBlob": "c868d2641d865b079a574a903687dc0ea41bdc2e",
+      "researchPath": null,
+      "sources": [
+        "https://guide.michelin.com/en/about-us",
+        "https://www.hbs.edu/ris/download.aspx?name=Sucher+Michelin+Research+Report++2021+2.11.21.pdf",
+        "https://artsandculture.google.com/asset/michelin-guide-michelin-tire-guide/6wF7st_v4b-KHw?hl=en",
+        "https://priceonomics.com/why-does-a-tire-company-publish-the-michelin-guide/"
+      ],
+      "wordCount": 1271,
+      "femaleWords": 1198,
+      "maleWords": 73,
+      "approxNarrationMinutesAt140Wpm": 9.1,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "Tires and dinner"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "A business with a market that hardly existed"
+        },
+        {
+          "estimatedStart": "2:15",
+          "title": "A guide for the road"
+        },
+        {
+          "estimatedStart": "3:45",
+          "title": "The guide changes"
+        },
+        {
+          "estimatedStart": "5:05",
+          "title": "The stars appear"
+        },
+        {
+          "estimatedStart": "6:40",
+          "title": "Why the two businesses fit together"
+        },
+        {
+          "estimatedStart": "8:00",
+          "title": "Enjoy the journey"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: tire next to plated meal with original stars, “WHY TIRES RATE FOOD”. No official mascot or guide reproduction. Final caption timing awaits approved speech. No publishing.",
+      "description": "Historically Feral explores why a Tire Company Started Reviewing Restaurants. Historical topic: Origins and evolution of the Michelin Guide.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L038",
+      "title": "The Woman Who Helped Build the Brooklyn Bridge",
+      "subject": "Emily Warren Roebling and the Brooklyn Bridge",
+      "script": "studio/long-production/episodes/HF-L038/SCRIPT.md",
+      "scriptBlob": "0ef7736d216a0d378e88e034320b900590dd4bf2",
+      "researchPath": null,
+      "sources": [
+        "https://wams.nyhistory.org/life-story/emily-warren-roebling/",
+        "https://www.asce.org/about-civil-engineering/history-and-heritage/notable-civil-engineers/emily-warren-roebling",
+        "https://www.fhwa.dot.gov/wit/bridgec.htm",
+        "https://guides.archives.rpi.edu/agents/people/146",
+        "https://www.nps.gov/upde/learn/historyculture/john-roebling.htm"
+      ],
+      "wordCount": 1212,
+      "femaleWords": 1148,
+      "maleWords": 64,
+      "approxNarrationMinutesAt140Wpm": 8.7,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "The unexpected engineer"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "An ambitious crossing"
+        },
+        {
+          "estimatedStart": "2:15",
+          "title": "The cost of building beneath the water"
+        },
+        {
+          "estimatedStart": "3:40",
+          "title": "Learning to lead"
+        },
+        {
+          "estimatedStart": "5:15",
+          "title": "The leadership problem"
+        },
+        {
+          "estimatedStart": "6:45",
+          "title": "The bridge opens"
+        },
+        {
+          "estimatedStart": "8:00",
+          "title": "Who gets credit?"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: original illustrated Emily holding engineering drawings with bridge behind; text “SHE KEPT IT GOING”. Avoid title implying she designed the bridge alone. Final chapter timing and captions await approved speech. No platform actions.",
+      "description": "Historically Feral explores the Woman Who Helped Build the Brooklyn Bridge. Historical topic: Emily Warren Roebling and the Brooklyn Bridge.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L039",
+      "title": "The Ancient Machine That Calculated the Sky",
+      "subject": "Antikythera mechanism's discovery and interpretation",
+      "script": "studio/long-production/episodes/HF-L039/SCRIPT.md",
+      "scriptBlob": "f81945689b6842070c937b2c148efa8dd01f89b3",
+      "researchPath": null,
+      "sources": [
+        "https://www.namuseum.gr/en/temporary_exhibition/to-nayagio-ton-antikythiron-to-ploio-oi-thisayroi-o-michanismos/",
+        "https://antikythera-mechanism.namuseum.gr/en/what-is-the-mechanism-and-what-does-it-consist-of/",
+        "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+        "https://discovery.ucl.ac.uk/id/eprint/10124374/"
+      ],
+      "wordCount": 1247,
+      "femaleWords": 1179,
+      "maleWords": 68,
+      "approxNarrationMinutesAt140Wpm": 8.9,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "A machine in a shipwreck"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "The wreck off Antikythera"
+        },
+        {
+          "estimatedStart": "2:15",
+          "title": "The mathematics of a gear"
+        },
+        {
+          "estimatedStart": "3:40",
+          "title": "The sky in a box"
+        },
+        {
+          "estimatedStart": "5:10",
+          "title": "Seeing through the metal"
+        },
+        {
+          "estimatedStart": "6:50",
+          "title": "Not magic, not modern electronics"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "The pieces still missing"
+        }
+      ],
+      "thumbnailPlan": "No exact origin, builder, complete arrangement, supernatural interpretation or unsupported claim of two thousand years of technological superiority. Thumbnail original cutaway with “AN ANCIENT COMPUTER?” Final timings require approved speech. No posting.",
+      "description": "Historically Feral explores the Ancient Machine That Calculated the Sky. Historical topic: Antikythera mechanism's discovery and interpretation.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L040",
+      "title": "The Book Nobody Can Read",
+      "subject": "Voynich manuscript, dating and competing hypotheses",
+      "script": "studio/long-production/episodes/HF-L040/SCRIPT.md",
+      "scriptBlob": "5ae99fcdc6880576f67fc080f7b9422047f97481",
+      "researchPath": null,
+      "sources": [
+        "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript",
+        "https://www.smithsonianmag.com/smart-news/6-things-know-about-mysterious-voynich-manuscript-180964847/",
+        "https://www.sciencedaily.com/releases/2011/02/110210153016.htm",
+        "https://www.smithsonianmag.com/smart-news/this-mysterious-medieval-manuscript-has-stumped-scholars-for-well-over-a-century-could-its-pages-have-been-bound-out-of-order-this-whole-time-180989737/"
+      ],
+      "wordCount": 1179,
+      "femaleWords": 1114,
+      "maleWords": 65,
+      "approxNarrationMinutesAt140Wpm": 8.4,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "The impossible-looking book"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "The manuscript comes to attention"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "What's in there?"
+        },
+        {
+          "estimatedStart": "3:45",
+          "title": "The difference between a script and a language"
+        },
+        {
+          "estimatedStart": "5:20",
+          "title": "Why claimed solutions keep appearing"
+        },
+        {
+          "estimatedStart": "6:50",
+          "title": "What we actually know"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "A real unanswered question"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: open stylized book, magnifying glass and original symbols; text “NOBODY CAN READ IT?” Caption timing awaits approved speech. No posting.",
+      "description": "Historically Feral explores the Book Nobody Can Read. Historical topic: Voynich manuscript, dating and competing hypotheses.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L041",
+      "title": "The Stone That Unlocked a Lost Writing System",
+      "subject": "Rosetta Stone and decipherment",
+      "script": "studio/long-production/episodes/HF-L041/SCRIPT.md",
+      "scriptBlob": "dca260a671478d06d840facbb3e2d6a81e072765",
+      "researchPath": null,
+      "sources": [
+        "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf",
+        "https://www.khanacademy.org/humanities/ancient-art-civilizations/egypt-art/x7e914f5b%3Alate-period-ptolemaic-and-roman-periods/a/the-rosetta-stone",
+        "https://www.smithsonianmag.com/history/rosetta-stone-hieroglyphs-champollion-decipherment-egypt-180980834/",
+        "https://echoesofegypt.peabody.yale.edu/hieroglyphs/pr-cis-du-syst-me-hi-roglyphique-des-anciens",
+        "https://rammuseum.org.uk/wp-content/uploads/2022/05/Create-your-own-Rosetta-Stone.pdf"
+      ],
+      "wordCount": 1233,
+      "femaleWords": 1178,
+      "maleWords": 55,
+      "approxNarrationMinutesAt140Wpm": 8.8,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "Three kinds of writing on one stone"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "The decree"
+        },
+        {
+          "estimatedStart": "2:15",
+          "title": "Discovery and distribution"
+        },
+        {
+          "estimatedStart": "3:45",
+          "title": "Comparing what you know with what you don't"
+        },
+        {
+          "estimatedStart": "5:15",
+          "title": "Champollion and the language behind the signs"
+        },
+        {
+          "estimatedStart": "6:50",
+          "title": "Why the breakthrough mattered"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "The power of comparison"
+        }
+      ],
+      "thumbnailPlan": "No claim that all three scripts are distinct languages, no assertion that one individual solved every aspect alone. Thumbnail: original three-script slab silhouette and magnifying glass, “THE KEY TO EGYPT”. Timing and captions await approved speech. No posting.",
+      "description": "Historically Feral explores the Stone That Unlocked a Lost Writing System. Historical topic: Rosetta Stone and decipherment.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L042",
+      "title": "She Circled the World While Disguised as a Man",
+      "subject": "Jeanne Baret and the Bougainville expedition",
+      "script": "studio/long-production/episodes/HF-L042/SCRIPT.md",
+      "scriptBlob": "0e43d263fd03028ada9bb32550870d0d40282449",
+      "researchPath": null,
+      "sources": [
+        "https://guides.loc.gov/feminism-french-women-history/famous/famous/jeanne-baret",
+        "https://exploration.marinersmuseum.org/subject/jeanne-baret/",
+        "https://museum.wa.gov.au/exhibitions/journeys/The_Explorers/Jeanne_Baret.html",
+        "https://sweetgum.nybg.org/science/the-hand-lens/explore/narratives-details/?irn=6978"
+      ],
+      "wordCount": 1212,
+      "femaleWords": 1156,
+      "maleWords": 56,
+      "approxNarrationMinutesAt140Wpm": 8.7,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "A journey nobody was supposed to make"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "The world of botanical collecting"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "A place aboard the ship"
+        },
+        {
+          "estimatedStart": "3:45",
+          "title": "The plants, and the people collecting them"
+        },
+        {
+          "estimatedStart": "5:15",
+          "title": "When the disguise became known"
+        },
+        {
+          "estimatedStart": "6:50",
+          "title": "Completing the journey"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "More than a disguise"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: original botanist portrait, globe and ship; “HER SECRET VOYAGE”. Avoid sensationalized unmasking, gender identity speculation, or direct credit for every specimen. Timings await approved speech. No posting.",
+      "description": "Historically Feral explores she Circled the World While Disguised as a Man. Historical topic: Jeanne Baret and the Bougainville expedition.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L043",
+      "title": "The Victorian Machine That Could Have Been a Computer",
+      "subject": "Babbage analytical engine and Ada Lovelace",
+      "script": "studio/long-production/episodes/HF-L043/SCRIPT.md",
+      "scriptBlob": "07a2d923a1e081f942e74df334371e3a37afd312",
+      "researchPath": null,
+      "sources": [
+        "https://www.computerhistory.org/babbage/adalovelace/",
+        "https://www.computerhistory.org/tdih/december/26/",
+        "https://blog.sciencemuseum.org.uk/iconic-babbage-drawings-to-go-on-display/",
+        "https://computerhistory.org/blog/ada-lovelace-day/",
+        "https://blog.scienceandindustrymuseum.org.uk/jacquard-loom/"
+      ],
+      "wordCount": 1203,
+      "femaleWords": 1131,
+      "maleWords": 72,
+      "approxNarrationMinutesAt140Wpm": 8.6,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "A computer built from gears"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "Why calculations needed machinery"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "From specific calculations to instructions"
+        },
+        {
+          "estimatedStart": "3:45",
+          "title": "Ada Lovelace encounters the design"
+        },
+        {
+          "estimatedStart": "5:15",
+          "title": "What could a machine process?"
+        },
+        {
+          "estimatedStart": "6:50",
+          "title": "The machine that was never completed"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "The machine on paper"
+        }
+      ],
+      "thumbnailPlan": "Do not claim modern software was executed on a working Analytical Engine or a definitive sole “first programmer” title. Thumbnail: gears and punched cards, original Ada silhouette, “THE UNBUILT COMPUTER”. No posting; actual captions pending.",
+      "description": "Historically Feral explores the Victorian Machine That Could Have Been a Computer. Historical topic: Babbage analytical engine and Ada Lovelace.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L044",
+      "title": "The Planet Discovered With a Pencil",
+      "subject": "Neptune prediction, Adams and Le Verrier",
+      "script": "studio/long-production/episodes/HF-L044/SCRIPT.md",
+      "scriptBlob": "6e83ade9a6650a18ad67cb41b1d4e97434bd1646",
+      "researchPath": null,
+      "sources": [
+        "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/",
+        "https://ssd.jpl.nasa.gov/planets/discovery.html",
+        "https://www.aps.org/apsnews/2020/08/neptunes-existence-confirmed",
+        "https://aas.org/posts/story/2017/09/month-astronomical-history-discovery-neptune",
+        "https://physicstoday.aip.org/features/the-curious-aftermath-of-neptunes-discovery"
+      ],
+      "wordCount": 1184,
+      "femaleWords": 1119,
+      "maleWords": 65,
+      "approxNarrationMinutesAt140Wpm": 8.5,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "A planet someone predicted"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "An unexpected orbit"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "Working backward from an effect"
+        },
+        {
+          "estimatedStart": "3:45",
+          "title": "Two independent investigations"
+        },
+        {
+          "estimatedStart": "5:15",
+          "title": "An unexpected point of light"
+        },
+        {
+          "estimatedStart": "6:50",
+          "title": "Who deserves the discovery?"
+        },
+        {
+          "estimatedStart": "8:00",
+          "title": "Seeing what gravity reveals"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: original orbit diagram, pencil pointing toward Neptune; “THE PLANET PREDICTED”. Use “discovered with a pencil” as metaphor, not literal exclusive means. Timings await approved speech. No posting.",
+      "description": "Historically Feral explores the Planet Discovered With a Pencil. Historical topic: Neptune prediction, Adams and Le Verrier.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L045",
+      "title": "The Woman Who Taught Astronomers to Measure the Universe",
+      "subject": "Henrietta Swan Leavitt and Cepheids",
+      "script": "studio/long-production/episodes/HF-L045/SCRIPT.md",
+      "scriptBlob": "165f09faaeda11f0f3b0f814f58613e2cb23c478",
+      "researchPath": null,
+      "sources": [
+        "https://platestacks.cfa.harvard.edu/women-at-hco/henrietta-swan-leavitt",
+        "https://articles.adsabs.harvard.edu/pdf/1912HarCi.173....1L",
+        "https://platestacks.cfa.harvard.edu/henrietta-swan-leavitt/variable-stars",
+        "https://science.nasa.gov/wp-content/uploads/2023/07/hubble-litho-cepheid-rs-puppis.pdf",
+        "https://www.cfa.harvard.edu/index.php/research/topic/variable-stars-and-binaries"
+      ],
+      "wordCount": 1221,
+      "femaleWords": 1135,
+      "maleWords": 86,
+      "approxNarrationMinutesAt140Wpm": 8.7,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "How far away is that star?"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "Before we knew the scale of the universe"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "The photographic plates"
+        },
+        {
+          "estimatedStart": "3:55",
+          "title": "The stars that pulse"
+        },
+        {
+          "estimatedStart": "5:20",
+          "title": "A standard candle"
+        },
+        {
+          "estimatedStart": "6:55",
+          "title": "A universe bigger than expected"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "Give the observer her credit"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: illustrated Leavitt, stars with light curves, “SHE MEASURED THE UNIVERSE”. Final timing awaits approved speech. No posting.",
+      "description": "Historically Feral explores the Woman Who Taught Astronomers to Measure the Universe. Historical topic: Henrietta Swan Leavitt and Cepheids.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L046",
+      "title": "The Comet That Made People Buy Anti-Comet Pills",
+      "subject": "1910 Halley's comet and public fears",
+      "script": "studio/long-production/episodes/HF-L046/SCRIPT.md",
+      "scriptBlob": "da35ad278884f6225c583f180f23e60eb056922a",
+      "researchPath": null,
+      "sources": [
+        "https://guides.loc.gov/chronicling-america-halleys-comet",
+        "https://science.nasa.gov/image-article/apod-1997-march-20-springtime-comet-fever/",
+        "https://ac.nau.edu/omeka-s/s/Comets-in-Medieval-Art/page/1910-passage",
+        "https://www.lib.rochester.edu/IN/RBSCP/Databases/Attachments/Reviews/1985/48-1/1985_Fall.pdf"
+      ],
+      "wordCount": 1152,
+      "femaleWords": 1081,
+      "maleWords": 71,
+      "approxNarrationMinutesAt140Wpm": 8.2,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "The end of the world, for sale"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "A famous returning visitor"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "What the astronomers detected"
+        },
+        {
+          "estimatedStart": "3:45",
+          "title": "The newspapers"
+        },
+        {
+          "estimatedStart": "5:15",
+          "title": "Products for a nonexistent danger"
+        },
+        {
+          "estimatedStart": "6:50",
+          "title": "The night Earth passed through the tail"
+        },
+        {
+          "estimatedStart": "8:00",
+          "title": "What a headline leaves out"
+        }
+      ],
+      "thumbnailPlan": "Original comet and historical scam bottle; text: COMET PILLS?!",
+      "description": "Historically Feral explores the Comet That Made People Buy Anti-Comet Pills. Historical topic: 1910 Halley's comet and public fears.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L047",
+      "title": "The Island Europe Fought Over That Then Disappeared",
+      "subject": "Ferdinandea/Graham Island emergence and submergence",
+      "script": "studio/long-production/episodes/HF-L047/SCRIPT.md",
+      "scriptBlob": "ff23b1c3489f7fe4392e3b3cc08f0ed00f8f03e9",
+      "researchPath": null,
+      "sources": [
+        "https://naturalhistorymuseum.blog/2017/12/20/the-island-that-disappeared-the-fascinating-story-behind-our-specimens-from-graham-island-curator-of-petrology/",
+        "https://www.ingv.it/en/ricerca-articoli/ricerca/temi-di-ricerca/dipartimento-vulcani/vulcani-italiani/vulcani-attivi",
+        "https://volcano.si.edu/volcano.cfm?vn=211070&vtab=Photos",
+        "https://blog.geolsoc.org.uk/2016/12/20/door-20-corrao-hotham-graham-ferdinandea-julia-nerita-sciacca-island-december/"
+      ],
+      "wordCount": 1151,
+      "femaleWords": 1083,
+      "maleWords": 68,
+      "approxNarrationMinutesAt140Wpm": 8.2,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "A new piece of land"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "What was happening underwater?"
+        },
+        {
+          "estimatedStart": "2:25",
+          "title": "Watching an island form"
+        },
+        {
+          "estimatedStart": "3:55",
+          "title": "Several names for one island"
+        },
+        {
+          "estimatedStart": "5:25",
+          "title": "The sea wins"
+        },
+        {
+          "estimatedStart": "6:50",
+          "title": "The island beneath the water"
+        },
+        {
+          "estimatedStart": "8:00",
+          "title": "Territory without territory"
+        }
+      ],
+      "thumbnailPlan": "Size and exact disappearance dates vary; avoid exact claims. No current hazard/travel advice or unsupported forecast. Thumbnail original small volcano with three different name tags, “THE VANISHING ISLAND”. Actual timing awaits approved speech. No posting.",
+      "description": "Historically Feral explores the Island Europe Fought Over That Then Disappeared. Historical topic: Ferdinandea/Graham Island emergence and submergence.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L048",
+      "title": "A New Island Appeared and Scientists Kept People Off It",
+      "subject": "Surtsey formation and ecological observation",
+      "script": "studio/long-production/episodes/HF-L048/SCRIPT.md",
+      "scriptBlob": "c81fa715dcf30a07feb15e5f75e1c8f5ca2b5e98",
+      "researchPath": null,
+      "sources": [
+        "https://whc.unesco.org/en/list/1267/",
+        "https://volcano.si.edu/volcano.cfm?vn=372010",
+        "https://bg.copernicus.org/articles/11/5521/2014/",
+        "https://ecologyandsociety.org/vol27/iss1/art35/"
+      ],
+      "wordCount": 1185,
+      "femaleWords": 1117,
+      "maleWords": 68,
+      "approxNarrationMinutesAt140Wpm": 8.5,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "A laboratory the Earth built"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "Land from the ocean"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "The rules of the experiment"
+        },
+        {
+          "estimatedStart": "3:50",
+          "title": "The first arrivals"
+        },
+        {
+          "estimatedStart": "5:25",
+          "title": "The seabirds arrive"
+        },
+        {
+          "estimatedStart": "6:55",
+          "title": "A changing island"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "The experiment continues"
+        }
+      ],
+      "thumbnailPlan": "Do not claim pristine means absence of every human effect. No current access directions or precise organism counts. Thumbnail: original island half barren/half growing, “NATURE'S EXPERIMENT”. Final timing awaits approved speech. No posting.",
+      "description": "Historically Feral explores a New Island Appeared and Scientists Kept People Off It. Historical topic: Surtsey formation and ecological observation.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L049",
+      "title": "How the Dutch Turned a Sea Into a Freshwater Lake",
+      "subject": "Afsluitdijk and Zuiderzee Works",
+      "script": "studio/long-production/episodes/HF-L049/SCRIPT.md",
+      "scriptBlob": "9cf1024ffde76a8e49f5bd8b1fa80728de5c563f",
+      "researchPath": null,
+      "sources": [
+        "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/the-afsluitdijk",
+        "https://deafsluitdijk.nl/historie/",
+        "https://www.rijkswaterstaat.nl/water/waterbeheer/bescherming-tegen-het-water/100-jaar-zuiderzeewet",
+        "https://www.cultureelerfgoed.nl/site/binaries/site-content/collections/documents/2018/01/01/het-ijsselmeergebied-nederland-land-van-betekenis/het_ijsselmeergebied_nederland_land_van_betekenis_05.pdf",
+        "https://www.zuiderzeewerken.nl/en/the-story"
+      ],
+      "wordCount": 1143,
+      "femaleWords": 1071,
+      "maleWords": 72,
+      "approxNarrationMinutesAt140Wpm": 8.2,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "A sea becomes a lake"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "The Zuiderzee"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "The engineer with a plan"
+        },
+        {
+          "estimatedStart": "3:55",
+          "title": "The Afsluitdijk"
+        },
+        {
+          "estimatedStart": "5:20",
+          "title": "New water, new land"
+        },
+        {
+          "estimatedStart": "6:55",
+          "title": "The people who lost the sea"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "An ongoing relationship with water"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail original before/after schematic map “THE SEA BECAME A LAKE”. Avoid claiming instant desalination or all water was drained. Final timing awaits approved speech. No posting.",
+      "description": "Historically Feral explores how the Dutch Turned a Sea Into a Freshwater Lake. Historical topic: Afsluitdijk and Zuiderzee Works.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L050",
+      "title": "The Nevada Town That Vanished Under a Reservoir",
+      "subject": "St. Thomas and Lake Mead",
+      "script": "studio/long-production/episodes/HF-L050/SCRIPT.md",
+      "scriptBlob": "2ec7adf82966fe623476fc8dcffdb2067adf3888",
+      "researchPath": null,
+      "sources": [
+        "https://www.nps.gov/lake/learn/nature/st-thomas-nevada.htm",
+        "https://www.nps.gov/lake/learn/historyculture/stthomas.htm",
+        "https://webfiles.clarkcountynv.gov/Parks%20%26%20Recreation/Museum/Clark%20County%20Museum/Centennial/history/history-centennialmoments.pdf",
+        "https://special.library.unlv.edu/node/734415",
+        "https://special.library.unlv.edu/sites/default/files/finding-aids/PH-00214.pdf"
+      ],
+      "wordCount": 1212,
+      "femaleWords": 1160,
+      "maleWords": 52,
+      "approxNarrationMinutesAt140Wpm": 8.7,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "The town beneath the water"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "A community in the desert"
+        },
+        {
+          "estimatedStart": "2:25",
+          "title": "A dam on the Colorado River"
+        },
+        {
+          "estimatedStart": "3:55",
+          "title": "Preparing to leave"
+        },
+        {
+          "estimatedStart": "5:25",
+          "title": "The final departure"
+        },
+        {
+          "estimatedStart": "6:55",
+          "title": "When the water recedes"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "The town in the landscape"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: original house silhouette above fading foundation outline, “THE TOWN UNDER THE LAKE”. No assertion current visibility/access. Final timing awaits approved speech. No posting.",
+      "description": "Historically Feral explores the Nevada Town That Vanished Under a Reservoir. Historical topic: St. Thomas and Lake Mead.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L051",
+      "title": "How Lisbon Rebuilt Itself After an Earthquake",
+      "subject": "1755 natural disaster, planning and rebuilding",
+      "script": "studio/long-production/episodes/HF-L051/SCRIPT.md",
+      "scriptBlob": "f4558e2d75140798b0d8b49a2eee29afb9ebdb1f",
+      "researchPath": null,
+      "sources": [
+        "https://whc.unesco.org/en/tentativelists/6226/",
+        "https://journals.open.tudelft.nl/iphs/article/view/1273",
+        "https://www.sciencedirect.com/science/article/pii/S1877705818301425",
+        "https://www.sciencedirect.com/science/article/pii/S0141029604001269"
+      ],
+      "wordCount": 1165,
+      "femaleWords": 1096,
+      "maleWords": 69,
+      "approxNarrationMinutesAt140Wpm": 8.3,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "A city redesigned"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "A capital on the Tagus"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "More than a single earthquake"
+        },
+        {
+          "estimatedStart": "3:55",
+          "title": "The plan for a new downtown"
+        },
+        {
+          "estimatedStart": "5:20",
+          "title": "Designing with the next disaster in mind"
+        },
+        {
+          "estimatedStart": "6:55",
+          "title": "What the city still shows"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "Rebuilding after loss"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail original historic street grid and timber-frame cutaway, “LISBON REBUILT”. Do not describe historical features as earthquake-proof; no graphic content. Timing pending approved speech. No posting.",
+      "description": "Historically Feral explores how Lisbon Rebuilt Itself After an Earthquake. Historical topic: 1755 natural disaster, planning and rebuilding.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L052",
+      "title": "The Deal That Bought Alaska",
+      "subject": "Alaska Purchase, political and Indigenous context",
+      "script": "studio/long-production/episodes/HF-L052/SCRIPT.md",
+      "scriptBlob": "41f7a671623bf316f90c8e2e3402a43f04149995",
+      "researchPath": null,
+      "sources": [
+        "https://history.state.gov/milestones/1866-1898/alaska-purchase",
+        "https://guides.loc.gov/alaska-treaty",
+        "https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska",
+        "https://www.nlm.nih.gov/nativevoices/timeline/340.html",
+        "https://alaskahistoricalsociety.org/about-ahs/special-projects/150treaty/150th-resource-library/new-articles/the-purchase-of-alaska-1867-or-1971/",
+        "https://www.loc.gov/collections/meeting-of-frontiers/articles-and-essays/alaska/the-alaska-purchase/"
+      ],
+      "wordCount": 1155,
+      "femaleWords": 1096,
+      "maleWords": 59,
+      "approxNarrationMinutesAt140Wpm": 8.3,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "A very large international purchase"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "Russian America"
+        },
+        {
+          "estimatedStart": "2:20",
+          "title": "Why Russia considered selling"
+        },
+        {
+          "estimatedStart": "3:55",
+          "title": "The treaty"
+        },
+        {
+          "estimatedStart": "5:20",
+          "title": "The people excluded from the deal"
+        },
+        {
+          "estimatedStart": "6:55",
+          "title": "How the purchase was reassessed"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "More than a price tag"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail original 1867 map and price, “$7.2 MILLION FOR ALASKA?”. No current legal advice, land rights assessment or modern-value estimate. Final timing awaits approved speech. No posting.",
+      "description": "Historically Feral explores the Deal That Bought Alaska. Historical topic: Alaska Purchase, political and Indigenous context.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L053",
+      "title": "The Spice Island and the Island That Became New York",
+      "subject": "Treaty of Breda; distinguish popular trade myth from actual treaty",
+      "script": "studio/long-production/episodes/HF-L053/SCRIPT.md",
+      "scriptBlob": "82ce8a1c1fb2416dfd175a7b5ab4f2377b2eee6f",
+      "researchPath": null,
+      "sources": [
+        "https://www.historymuseum.ca/virtual-museum-of-new-france/colonies-and-empires/other-colonial-powers/",
+        "https://english.cultureelerfgoed.nl/site/binaries/site-content/collections/documents/2017/01/01/shared-cultural-heritage-of-the-united-states-and-the-netherlands/shared_cultural_heritage_of_the_united_stated_and_the_netherlands_1.pdf",
+        "https://newnetherlandmuseum.org/history/",
+        "https://pala.westfriesmuseum.nl/1621-2/1621-article/?lang=en",
+        "https://digital.lib.washington.edu/researchworks/bitstreams/4e192f41-ee98-43f6-bb8e-24a486288bad/download"
+      ],
+      "wordCount": 1205,
+      "femaleWords": 1151,
+      "maleWords": 54,
+      "approxNarrationMinutesAt140Wpm": 8.6,
+      "chapters": [
+        {
+          "estimatedStart": "0:00",
+          "title": "New York versus nutmeg"
+        },
+        {
+          "estimatedStart": "0:55",
+          "title": "The islands that grew nutmeg"
+        },
+        {
+          "estimatedStart": "2:25",
+          "title": "Why Run mattered"
+        },
+        {
+          "estimatedStart": "3:50",
+          "title": "New Netherland"
+        },
+        {
+          "estimatedStart": "5:20",
+          "title": "The Treaty of Breda"
+        },
+        {
+          "estimatedStart": "6:55",
+          "title": "What happened next?"
+        },
+        {
+          "estimatedStart": "8:05",
+          "title": "The story behind the shortcut"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail original map silhouette comparison with nutmeg, “NEW YORK FOR NUTMEG?” Clearly qualify myth. Final caption timing awaits approved speech. No posting.",
+      "description": "Historically Feral explores the Spice Island and the Island That Became New York. Historical topic: Treaty of Breda; distinguish popular trade myth from actual treaty.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L054",
+      "title": "Japan Built an Island to Control Foreign Trade",
+      "subject": "Dejima and Tokugawa-era trade restrictions",
+      "script": "studio/long-production/episodes/HF-L054/SCRIPT.md",
+      "scriptBlob": "28b0a076070d98f21d0c9c22c42fbce13a155868",
+      "researchPath": null,
+      "sources": [
+        "https://www.ndl.go.jp/nichiran/e/s1/s1_2.html",
+        "https://nagasakidejima.jp/english/history/",
+        "https://link.springer.com/chapter/10.1007/978-981-97-4375-9_2",
+        "https://leiden.wereldmuseum.nl/en/our-collection/look-behind-scenes-keiga-folding-screen/blogpost-005-deshima-dutch-trading-post"
+      ],
+      "wordCount": 1275,
+      "femaleWords": 1256,
+      "maleWords": 19,
+      "approxNarrationMinutesAt140Wpm": 9.1,
+      "chapters": [
+        {
+          "estimatedStart": "00:00",
+          "title": "A deliberately narrow doorway"
+        },
+        {
+          "estimatedStart": "01:10",
+          "title": "Why Nagasaki mattered"
+        },
+        {
+          "estimatedStart": "02:23",
+          "title": "The island takes shape"
+        },
+        {
+          "estimatedStart": "03:38",
+          "title": "A controlled market, not an empty prison"
+        },
+        {
+          "estimatedStart": "05:00",
+          "title": "Information was also cargo"
+        },
+        {
+          "estimatedStart": "06:22",
+          "title": "Four gateways, not a sealed country"
+        },
+        {
+          "estimatedStart": "07:48",
+          "title": "The disappearing island"
+        }
+      ],
+      "thumbnailPlan": "Original purple/blue studio, expressive hosts at chapter transitions; cutaways clearly marked reconstructions. Thumbnail: fan-shaped island in navy water, bright narrow bridge; text \"JAPAN'S TINY DOOR\". Caption titles: Dejima; Rangaku; four gateways. Sources:",
+      "description": "Historically Feral explores japan Built an Island to Control Foreign Trade. Historical topic: Dejima and Tokugawa-era trade restrictions.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L055",
+      "title": "The Palace a Postman Built From Pebbles",
+      "subject": "Ferdinand Cheval and the Palais Idéal",
+      "script": "studio/long-production/episodes/HF-L055/SCRIPT.md",
+      "scriptBlob": "5c63c53b99f4c44f4f1112d6c64dbdfb433f7e5b",
+      "researchPath": null,
+      "sources": [
+        "https://www.facteurcheval.com/en/history/",
+        "https://pop.culture.gouv.fr/notice/merimee/PA00116966",
+        "https://pop.culture.gouv.fr/notice/merimee/MDI152",
+        "https://pop.culture.gouv.fr/notice/merimee/PA00116967"
+      ],
+      "wordCount": 1323,
+      "femaleWords": 1296,
+      "maleWords": 27,
+      "approxNarrationMinutesAt140Wpm": 9.4,
+      "chapters": [
+        {
+          "estimatedStart": "00:00",
+          "title": "The palace without a king"
+        },
+        {
+          "estimatedStart": "01:09",
+          "title": "A working life in the countryside"
+        },
+        {
+          "estimatedStart": "02:25",
+          "title": "The stone that became a story"
+        },
+        {
+          "estimatedStart": "03:40",
+          "title": "Building an imaginary world"
+        },
+        {
+          "estimatedStart": "05:02",
+          "title": "Thirty-three years of repetition"
+        },
+        {
+          "estimatedStart": "06:20",
+          "title": "When art refuses categories"
+        },
+        {
+          "estimatedStart": "07:42",
+          "title": "An ordinary job and an extraordinary legacy"
+        }
+      ],
+      "thumbnailPlan": "Use established purple/blue studio; distinguish historic photographs from stylized art; use original illustration, not copyrighted photo assets without clearance. Thumbnail: enormous stone fantasy façade towering behind postal worker; text \"ONE POSTMAN. 33 YEARS.\" ",
+      "description": "Historically Feral explores the Palace a Postman Built From Pebbles. Historical topic: Ferdinand Cheval and the Palais Idéal.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L056",
+      "title": "The Fax Machine Was Invented Before the Telephone",
+      "subject": "Alexander Bain and early facsimile technology",
+      "script": "studio/long-production/episodes/HF-L056/SCRIPT.md",
+      "scriptBlob": "c3ef324671383e4cbc1c7adede8bbb4a346ddc5f",
+      "researchPath": null,
+      "sources": [
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579504363",
+        "https://www.itu.int/itunews/manager/display.asp?ext=html&ipage=pioneers&issue=04&lang=en&year=2007",
+        "https://www.fvap.gov/uploads/FVAP/Policies/OVI_Fax_History_July2022.pdf",
+        "https://www.slhf.org/sites/default/files/publications/slhf12_alexanderbain.pdf"
+      ],
+      "wordCount": 1328,
+      "femaleWords": 1302,
+      "maleWords": 26,
+      "approxNarrationMinutesAt140Wpm": 9.5,
+      "chapters": [
+        {
+          "estimatedStart": "00:00",
+          "title": "Your ancestors could send pictures"
+        },
+        {
+          "estimatedStart": "01:08",
+          "title": "A clockmaker's advantage"
+        },
+        {
+          "estimatedStart": "02:23",
+          "title": "How can a wire carry a picture?"
+        },
+        {
+          "estimatedStart": "03:48",
+          "title": "Why clocks matter so much"
+        },
+        {
+          "estimatedStart": "05:03",
+          "title": "From concept to practical systems"
+        },
+        {
+          "estimatedStart": "06:20",
+          "title": "Why the office fax looks different"
+        },
+        {
+          "estimatedStart": "07:43",
+          "title": "Invention rarely follows a straight line"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: Victorian clock and a drawn page emerging from a telegraph; text \"BEFORE THE PHONE?\" Use simplified conceptual animation; label modern comparisons; do not invent working original apparatus footage. ",
+      "description": "Historically Feral explores the Fax Machine Was Invented Before the Telephone. Historical topic: Alexander Bain and early facsimile technology.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L057",
+      "title": "The Man Who Filmed Motion—and Then Vanished",
+      "subject": "Louis Le Prince, documented disappearance, disputed claims",
+      "script": "studio/long-production/episodes/HF-L057/SCRIPT.md",
+      "scriptBlob": "f4f904fbc07f031b13286f33f564a7d3a1913272",
+      "researchPath": null,
+      "sources": [
+        "https://blog.scienceandmediamuseum.org.uk/louis-le-prince-created-the-first-ever-moving-pictures/",
+        "https://collection.sciencemuseumgroup.org.uk/objects/co18634/le-prince-single-lens-cine-camera-cine-camera-cinematograph",
+        "https://www.leedsbeckett.ac.uk/blogs/leeds-school-of-arts/2019/10/louis-le-prince-leeds-film/"
+      ],
+      "wordCount": 1276,
+      "femaleWords": 1259,
+      "maleWords": 17,
+      "approxNarrationMinutesAt140Wpm": 9.1,
+      "chapters": [
+        {
+          "estimatedStart": "00:00",
+          "title": "A few seconds that changed history"
+        },
+        {
+          "estimatedStart": "01:10",
+          "title": "How photographs became sequences"
+        },
+        {
+          "estimatedStart": "02:25",
+          "title": "From France to Leeds"
+        },
+        {
+          "estimatedStart": "03:42",
+          "title": "The garden and the bridge"
+        },
+        {
+          "estimatedStart": "05:00",
+          "title": "The missing demonstration"
+        },
+        {
+          "estimatedStart": "06:20",
+          "title": "Why the popular history went elsewhere"
+        },
+        {
+          "estimatedStart": "07:43",
+          "title": "The images stayed"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: antique camera, broken film strip, \"HE FILMED IT FIRST?\" Avoid sensational conspiracy claims. Use period-style original art; only include archival frames after checking reproduction rights. ",
+      "description": "Historically Feral explores the Man Who Filmed Motion—and Then Vanished. Historical topic: Louis Le Prince, documented disappearance, disputed claims.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L058",
+      "title": "The World's Fair That Invented the Giant Ferris Wheel",
+      "subject": "1893 Chicago World's Columbian Exposition",
+      "script": "studio/long-production/episodes/HF-L058/SCRIPT.md",
+      "scriptBlob": "a46321cf5d690bc63a6732b90f00ee016decec2d",
+      "researchPath": null,
+      "sources": [
+        "https://americanhistory.si.edu/collections/object/nmah_1125308",
+        "https://www.chicagohistory.org/app/uploads/2016/10/chm-historylab-ferriswheel-02.pdf",
+        "https://exhibits.library.illinois.edu/s/idhh/page/worlds-columbian-exposition-the-white-city-midway-plaisance-and-ferris-wheel",
+        "https://www.architecture.org/online-resources/stories-of-chicago/chicagos-ferris-wheel-story"
+      ],
+      "wordCount": 1249,
+      "femaleWords": 1222,
+      "maleWords": 27,
+      "approxNarrationMinutesAt140Wpm": 8.9,
+      "chapters": [
+        {
+          "estimatedStart": "00:00",
+          "title": "An amusement ride the size of a building"
+        },
+        {
+          "estimatedStart": "01:09",
+          "title": "Chicago wants something unforgettable"
+        },
+        {
+          "estimatedStart": "02:25",
+          "title": "What Ferris proposed"
+        },
+        {
+          "estimatedStart": "03:45",
+          "title": "A machine takes shape"
+        },
+        {
+          "estimatedStart": "05:02",
+          "title": "A ride into the sky"
+        },
+        {
+          "estimatedStart": "06:24",
+          "title": "A machine with another life"
+        },
+        {
+          "estimatedStart": "07:48",
+          "title": "A different kind of monument"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: period skyline with giant rotating wheel and miniature silhouettes; \"THE FIRST GIANT WHEEL\". Historical art original; use 264-ft source-labelled height, keep varying measurements distinct. ",
+      "description": "Historically Feral explores the World's Fair That Invented the Giant Ferris Wheel. Historical topic: 1893 Chicago World's Columbian Exposition.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L059",
+      "title": "The Lost Underground City Beneath Cappadocia",
+      "subject": "Derinkuyu's archaeology and uncertainty",
+      "script": "studio/long-production/episodes/HF-L059/SCRIPT.md",
+      "scriptBlob": "36a47ba10cc3eaacd20691deecef44834814202e",
+      "researchPath": null,
+      "sources": [
+        "https://whc.unesco.org/en/list/0357/",
+        "https://www.sciencedirect.com/science/article/pii/S1877705816330594",
+        "https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/x/2203/1"
+      ],
+      "wordCount": 1280,
+      "femaleWords": 1260,
+      "maleWords": 20,
+      "approxNarrationMinutesAt140Wpm": 9.1,
+      "chapters": [
+        {
+          "estimatedStart": "00:00",
+          "title": "An invisible city"
+        },
+        {
+          "estimatedStart": "01:10",
+          "title": "The landscape makes it possible"
+        },
+        {
+          "estimatedStart": "02:26",
+          "title": "More than a hole in the ground"
+        },
+        {
+          "estimatedStart": "03:41",
+          "title": "A place to withdraw"
+        },
+        {
+          "estimatedStart": "05:00",
+          "title": "What the numbers cannot tell you"
+        },
+        {
+          "estimatedStart": "06:23",
+          "title": "Why the origin remains complicated"
+        },
+        {
+          "estimatedStart": "07:47",
+          "title": "Hidden, but not separate from the world"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: dramatic conceptual cutaway under Cappadocian settlement, text \"A CITY UNDERGROUND\". All room arrangements labeled schematic. No exact date of first excavation, population census claim or unverified discovery legend. ",
+      "description": "Historically Feral explores the Lost Underground City Beneath Cappadocia. Historical topic: Derinkuyu's archaeology and uncertainty.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L060",
+      "title": "The Woman Who Cycled Around the World (Sort Of)",
+      "subject": "Annie Londonderry and her 1890s journey; reported wager unverified",
+      "script": "studio/long-production/episodes/HF-L060/SCRIPT.md",
+      "scriptBlob": "fd7c15a265709b2c54b3b9568e44a5484b68d79c",
+      "researchPath": null,
+      "sources": [
+        "https://thewestendmuseum.org/history/era/immigrant-neighborhood/annie-londonderry/",
+        "https://newenglandhistoricalsociety.com/annie-londonderry-cyclist-for-hire/",
+        "https://annielondonderry.com/about-annie-londonderry/",
+        "https://www.bostonglobe.com/arts/movies/2013/05/19/documentary-about-boston-woman-legendary-bicycle-trip-around-world-wins-and-kicks-off-bike-themed-film-festival/dItZtz0pynWKRqf40xkFsO/story.html"
+      ],
+      "wordCount": 1277,
+      "femaleWords": 1260,
+      "maleWords": 17,
+      "approxNarrationMinutesAt140Wpm": 9.1,
+      "chapters": [
+        {
+          "estimatedStart": "00:00",
+          "title": "Travel influencer, eighteen ninety-four"
+        },
+        {
+          "estimatedStart": "01:10",
+          "title": "The bicycle becomes a symbol"
+        },
+        {
+          "estimatedStart": "02:26",
+          "title": "The mysterious wager"
+        },
+        {
+          "estimatedStart": "03:43",
+          "title": "Selling space on a moving billboard"
+        },
+        {
+          "estimatedStart": "05:01",
+          "title": "What traveling around the world meant"
+        },
+        {
+          "estimatedStart": "06:23",
+          "title": "Clothing, identity and attention"
+        },
+        {
+          "estimatedStart": "07:46",
+          "title": "Back from the world"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: cyclist and globe, \"SHE TOOK HER BIKE AROUND THE WORLD\". Avoid invented bet or claiming bike-only route; source-label modern map. ",
+      "description": "Historically Feral explores the Woman Who Cycled Around the World (Sort Of). Historical topic: Annie Londonderry and her 1890s journey; reported wager unverified.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L061",
+      "title": "The Ancient City Buried in Volcanic Ash Before Rome",
+      "subject": "Akrotiri on Thera and archaeological evidence",
+      "script": "studio/long-production/episodes/HF-L061/SCRIPT.md",
+      "scriptBlob": "623822cbbb279ac6dd904cda66cbb2cca78bce38",
+      "researchPath": null,
+      "sources": [
+        "https://allofgreeceone.culture.gov.gr/en/venues/archaelogical-site-of-akrotiri-of-thera/",
+        "https://www.hh.gr/en/destinations/akrotiri-thera/",
+        "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/arch_sites_medit_eng.pdf",
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0274835"
+      ],
+      "wordCount": 1256,
+      "femaleWords": 1235,
+      "maleWords": 21,
+      "approxNarrationMinutesAt140Wpm": 9,
+      "chapters": [
+        {
+          "estimatedStart": "00:00",
+          "title": "A city older than Pompeii"
+        },
+        {
+          "estimatedStart": "01:09",
+          "title": "A settlement in the Aegean"
+        },
+        {
+          "estimatedStart": "02:24",
+          "title": "Look inside the town"
+        },
+        {
+          "estimatedStart": "03:39",
+          "title": "A terrible transformation"
+        },
+        {
+          "estimatedStart": "05:01",
+          "title": "Finding a buried world"
+        },
+        {
+          "estimatedStart": "06:23",
+          "title": "The date that matters"
+        },
+        {
+          "estimatedStart": "07:45",
+          "title": "More than a lost civilization"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: ash layers over brightly painted Bronze Age room, \"BEFORE POMPEII\". Distinguish Thera volcano from Akrotiri settlement; use schematic coastal geography. Do not claim exact date or Atlantis identity.",
+      "description": "Historically Feral explores the Ancient City Buried in Volcanic Ash Before Rome. Historical topic: Akrotiri on Thera and archaeological evidence.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    },
+    {
+      "id": "HF-L062",
+      "title": "The Canal That Lifts Boats Over a Hill",
+      "subject": "Falkirk Wheel, Scotland, canal reconnection",
+      "script": "studio/long-production/episodes/HF-L062/SCRIPT.md",
+      "scriptBlob": "020692125976f48351ac2454785e31029ec14cac",
+      "researchPath": null,
+      "sources": [
+        "https://prod.ice.org.uk/what-is-civil-engineering/infrastructure-projects/falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel",
+        "https://uceb.eu/DATA/Books/ECCE_CEHE_book.pdf"
+      ],
+      "wordCount": 1332,
+      "femaleWords": 1301,
+      "maleWords": 31,
+      "approxNarrationMinutesAt140Wpm": 9.5,
+      "chapters": [
+        {
+          "estimatedStart": "00:00",
+          "title": "A Ferris wheel for boats"
+        },
+        {
+          "estimatedStart": "01:10",
+          "title": "When canals stopped connecting"
+        },
+        {
+          "estimatedStart": "02:26",
+          "title": "How a conventional lock works"
+        },
+        {
+          "estimatedStart": "03:40",
+          "title": "The trick is balance"
+        },
+        {
+          "estimatedStart": "05:04",
+          "title": "The containers must stay level"
+        },
+        {
+          "estimatedStart": "06:24",
+          "title": "Part of a larger reconnection"
+        },
+        {
+          "estimatedStart": "07:46",
+          "title": "Ancient principle, modern machine"
+        }
+      ],
+      "thumbnailPlan": "Thumbnail: real geometry inspired original illustration of rotating wheel and boat, \"IT LIFTS BOATS\". Conceptual animations must show level gondolas, paired masses, further locks. Avoid quoting unsupported precise energy consumption.",
+      "description": "Historically Feral explores the Canal That Lifts Boats Over a Hill. Historical topic: Falkirk Wheel, Scotland, canal reconnection.",
+      "status": "script_prepared_voice_blocked",
+      "captions": "not_timed",
+      "render": null,
+      "thumbnailAsset": null,
+      "ownerPreview": null,
+      "postingAuthorized": false,
+      "descriptionStatus": "draft"
+    }
+  ]
+}
