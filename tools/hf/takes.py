@@ -1,4 +1,6 @@
-"""Closest-match narration for the approved female voice (her.wav, which is never changed).
+"""NOT USED FOR SHORTS: the owner chose the original narrator instead (December 30, 2026). Kept only as an experiment.
+
+Closest-match narration for the approved female voice (her.wav, which is never changed).
 
 Why: the voice tool only listens to the first seconds of a reference, and the start of her.wav is not typical of her.
 So this uses the middle of the recording, speaks each script row in one go (no drift between sentences), makes many takes,

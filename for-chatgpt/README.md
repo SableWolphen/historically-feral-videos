@@ -2,20 +2,23 @@
 
 For ChatGPT, or anyone picking up the work. Read this whole page first. Last updated December 30, 2026.
 
-**Production split:** Claude creates Shorts with the existing original female narrator and comic style. ChatGPT creates long-form episodes with both approved hosts in their original purple-and-blue studio. Every long-form video and any voice or animation change requires a playable owner preview. No changes to existing posts or schedules without explicit authorization.
+**Production split:** Claude creates Shorts with the original Shorts narrator (`shorts`) and comic style. ChatGPT creates long-form episodes with both approved hosts in their original purple-and-blue studio. Every long-form video and any voice or animation change requires a playable owner preview. No changes to existing posts or schedules without explicit authorization.
 
 **What it is:** true, weird history told as short cartoons. Every person is a dressed-up animal. One narrator, one theme song, big words on screen.
 
 ## 1. Voices (owner-approved December 30, 2026)
 
-Only the approved original female voice and the male voice from the approved Male Consistency Test (December 30) are authorized for future videos. The female remains the original One Star recording; the latest male reference supersedes the earlier male take.
+Listen to the Shorts narrator: [sample](voices/shorts-narrator.mp3). **Shorts narrator (owner decision, December 30, 2026, replaces every earlier note about Shorts):** every Short uses the original narrator from our finished Shorts, render ID `shorts` (Kokoro `af_heart`). Do not use `her` or `him` in Shorts; the owner listened to copies of `her` and turned them down for Shorts. Long videos are unchanged: `her` and `him` only.
+
+For long videos, only the approved original female voice and the male voice from the approved Male Consistency Test (December 30) are authorized. The female remains the original One Star recording; the latest male reference supersedes the earlier male take.
 
 | Role | Render ID | Reference | Direction |
 |---|---|---|---|
-| Female narrator and long host | her | [her.wav](../tools/hf/voices/her.wav) | mature, feminine, confident, warm, teasing; leads the story |
+| **Narrator of every Short** | shorts | [sample](voices/shorts-narrator.mp3) | clear, warm, steady; the same voice as all our finished Shorts |
+| Female long host | her | [her.wav](../tools/hf/voices/her.wav) | mature, feminine, confident, warm, teasing; leads the story |
 | Male long host | him | [him.wav](../tools/hf/voices/him.wav) | restrained conversational register, dry humor and natural pauses; no exaggerated pitch or character voicing |
 
-The reference WAVs are isolated excerpts from the actual approved recordings. Keep her.wav unchanged; him.wav is an 8.28-second mono excerpt of the approved Male Consistency Test, without pitch modification. Long videos begin with her and use him only for brief comedic reactions, not alternating narration. For Shorts, use her alone. Write as a conversation, not an announcer read; avoid uniform timing and exaggerated inflections. Use the existing free Pocket TTS renderer with these references. It reproduces voices from audio, so its sound must be compared with the references on a new private test. The original Sound voices are private to the owner's ChatGPT workspace, and Claude does not automatically have their service access. Follow [setup and test](../tools/README.md). Never substitute an older voice if setup or synthesis fails. Female-only narration and original comic art remain mandatory for Shorts. For long form, use the approved wolf/husky art and fixed-camera expressive mode (`HF_HOST_STYLE=expressive`, now the show/tale default) in [the host pack](../studio/host-art/README.md). Retain the original purple-and-blue studio background (no replacement art). Generate a private multi-turn two-host audition first and obtain owner approval for each long-form video. The historical picture and map cutaways may still change scenes intentionally.
+The reference WAVs are isolated excerpts from the actual approved recordings. Keep her.wav unchanged; him.wav is an 8.28-second mono excerpt of the approved Male Consistency Test, without pitch modification. Long videos begin with her and use him only for brief comedic reactions, not alternating narration. For Shorts, use `shorts` alone. Write as a conversation, not an announcer read; avoid uniform timing and exaggerated inflections. For long videos, use the existing free Pocket TTS renderer with these references. It reproduces voices from audio, so its sound must be compared with the references on a new private test. The original Sound voices are private to the owner's ChatGPT workspace, and Claude does not automatically have their service access. Follow [setup and test](../tools/README.md). Never substitute an older voice if setup or synthesis fails. Female-only narration and original comic art remain mandatory for Shorts. For long form, use the approved wolf/husky art and fixed-camera expressive mode (`HF_HOST_STYLE=expressive`, now the show/tale default) in [the host pack](../studio/host-art/README.md). Retain the original purple-and-blue studio background (no replacement art). Generate a private multi-turn two-host audition first and obtain owner approval for each long-form video. The historical picture and map cutaways may still change scenes intentionally.
 
 **Song:** retain our own theme ([listen](voices/theme-song-30-seconds.mp3)). Hard-name pronunciations remain in [voice.py](../tools/hf/voice.py).
 
@@ -93,7 +96,7 @@ python3 newopen.py 210 out-with-new-opening.mp4
 
 ## 7. Where things stand
 
-- **New openings:** all 149 were made on December 28, 2026. Scripts are in [new-openings/scripts](../new-openings/scripts). Only three test videos are in this repo so far, and those three are early copies that should be replaced, **so don't post them**. The owner hasn't decided when to switch the schedule over.
+- **New openings:** all 149 were made on December 28, 2026. Scripts are in [new-openings/scripts](../new-openings/scripts). All 149 finished videos are in [new-openings](../new-openings) (four short versions are in `tight/`), with the approved Shorts narrator. They are not posted or scheduled. The owner hasn't decided when to switch the schedule over.
 - **Extra story lines:** 23 of them needed one more line to stay over a minute. Those are done, and the scripts include them. The lines and scenes are in `tools/hf/newlines.py`, a good example of adding a scene to a finished video.
 - **The schedules in the apps still use the old versions.** Don't change them without asking the owner.
 - **Long videos:** see [the list](../comic/long/README.md) and [the schedule](../posting/LONG-SCHEDULE.md).

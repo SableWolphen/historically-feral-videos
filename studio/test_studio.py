@@ -100,7 +100,7 @@ class StudioTests(unittest.TestCase):
         sys.path.insert(0,str(s.ROOT/'tools/hf'))
         import voice as v
         import soundfile as sf
-        self.assertEqual(v.VOICE,'her')
+        self.assertEqual(v.VOICE,'shorts')
         self.assertEqual(set(v.long_voices()),{'her','him'})
         self.assertEqual(v.long_voices()['him'][0],'him')
         for role in ('her','him'):
@@ -110,6 +110,9 @@ class StudioTests(unittest.TestCase):
             self.assertGreater(len(a),sr*3)
         self.assertNotEqual(v.cache_key('test',1,'her'),v.cache_key('test',1,'him'))
         with self.assertRaises(ValueError): v.synth('test',voice='retired')
+        with patch.object(v,'kokoro') as k:
+            k.return_value.create.return_value=(__import__('numpy').ones(2400,dtype='float32')*.1,24000)
+            v.synth('test'); self.assertEqual(k.return_value.create.call_args.kwargs['voice'],'af_heart')
         import numpy as np, natural
         with patch.object(natural,'synth',return_value=(np.ones(2400,dtype=np.float32)*.1,24000)) as synth:
             v.synth('test',voice='her');v.synth('test',voice='him')

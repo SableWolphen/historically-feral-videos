@@ -1,4 +1,6 @@
-"""Approved two-host speech with free local Pocket TTS and caption timing."""
+"""Speech and caption timing, all free and local.
+Shorts: 'shorts' = the original narrator (Kokoro, af_heart), owner-approved December 30, 2026. This is the default.
+Long videos: 'her' and 'him' = the two approved hosts (Pocket TTS). Always pass these by name."""
 import re, os, hashlib, json
 from pathlib import Path
 from functools import lru_cache
@@ -7,13 +9,14 @@ import numpy as np
 import soundfile as sf
 
 SR = 24000
-VOICE = 'her'
+VOICE = 'shorts'
+KOKORO = Path(os.environ.get('HF_KOKORO', '/home/claude/tts/kokoro-v1.0.onnx')); KOKORO_VOICES = Path(os.environ.get('HF_VOICES', '/home/claude/tts/voices-v1.0.bin'))
 SPEED = float(os.environ.get('HF_SPEED', '0.96'))
 REFERENCES = Path(__file__).resolve().parent / 'voices'
 
 def check_voice(voice):
-    if voice not in ('her','him'):
-        raise ValueError(f'Voice {voice!r} is retired. Use her or him only.')
+    if voice not in ('shorts','her','him'):
+        raise ValueError(f'Voice {voice!r} is retired. Use shorts for Shorts, her or him for long videos.')
     return voice
 
 def long_voices():
@@ -62,7 +65,8 @@ def _reference_hash(path, mtime, size):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 def cache_key(text, speed, voice):
-    path = REFERENCES / (check_voice(voice)+'.wav')
+    if check_voice(voice) == 'shorts': return hashlib.sha256(json.dumps(['kokoro-af_heart-v1', speed, spoken(text)]).encode()).hexdigest()
+    path = REFERENCES / (voice+'.wav')
     st = path.stat()
     model = [(p.name,p.stat().st_size,p.stat().st_mtime_ns) for p in sorted((MODEL_DIR/'pocket').glob('*')) if p.is_file()]
     return hashlib.sha256(json.dumps(['pocket-approved-v1',voice,speed,spoken(text),_reference_hash(str(path),st.st_mtime_ns,st.st_size),model],ensure_ascii=False).encode()).hexdigest()
@@ -77,8 +81,17 @@ def sentences(text):
     parts = re.split(r'(?<=[.!?])\s+(?=[A-Z"\'])', text.strip())
     return [p for p in parts if p.strip()]
 
+@lru_cache(maxsize=1)
+def kokoro():
+    for p in (KOKORO, KOKORO_VOICES):
+        if not p.is_file(): raise FileNotFoundError(f'Missing {p}, the Shorts narrator; see tools/README.md. Do not swap in another voice.')
+    from kokoro_onnx import Kokoro
+    return Kokoro(str(KOKORO), str(KOKORO_VOICES))
+
 def synth(text, speed=None, voice=None):
     voice=check_voice(voice or VOICE)
+    if voice == 'shorts':
+        a, _ = kokoro().create(spoken(text), voice='af_heart', speed=speed or SPEED, lang='en-us'); return trim(np.asarray(a, dtype=np.float32))
     import natural
     a,sr=natural.synth(spoken(text),voice,speed or SPEED)
     a=np.asarray(a,dtype=np.float32)
