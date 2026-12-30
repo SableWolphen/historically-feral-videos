@@ -12,9 +12,9 @@ Unpublished production queue, started December 30, 2026. These are **new** episo
 | HF-L024 | The Cable That Connected Two Continents—Then Went Silent | 1858 transatlantic telegraph and 1866 durable connection | Researched script and visual plan drafted; voice production pending |
 | HF-L025 | London Built a Railway Just for the Dead | London Necropolis Railway and cemetery logistics | Researched script and visual plan drafted; voice production pending |
 | HF-L026 | The Ships That Raced Across the World for Tea | Great Tea Race of 1866 and clipper commerce | Researched script and visual plan drafted; voice production pending |
-| HF-L027 | The Glass Palace That Was Bigger Than Anyone Expected | Crystal Palace and Great Exhibition of 1851 | Research pending |
-| HF-L028 | The City That Made Its River Flow Backward | Chicago River reversal and sanitation | Research pending |
-| HF-L029 | New York's Secret Pneumatic Subway | Alfred Ely Beach's demonstration tunnel | Research pending |
+| HF-L027 | The Glass Palace That Was Bigger Than Anyone Expected | Crystal Palace and Great Exhibition of 1851 | Researched script and visual plan drafted; voice production pending |
+| HF-L028 | The City That Made Its River Flow Backward | Chicago River reversal and sanitation | Researched script and visual plan drafted; voice production pending |
+| HF-L029 | New York's Forgotten Air-Powered Subway | Alfred Ely Beach's demonstration tunnel | Researched script and visual plan drafted; voice production pending |
 | HF-L030 | When Paris Sent Letters Through Underground Tubes | Paris pneumatic post | Research pending |
 | HF-L031 | Why Australia Had Trains That Couldn't Cross State Lines | Railway gauge fragmentation and standardization | Research pending |
 | HF-L032 | The Day Railroads Decided What Time It Was | Standard time and railway coordination | Research pending |
