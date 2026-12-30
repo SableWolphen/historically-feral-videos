@@ -47,9 +47,9 @@ Unpublished production queue, started December 30, 2026. These are **new** episo
 | HF-L057 | The Man Who Filmed Motion—and Then Vanished | Louis Le Prince, documented disappearance, disputed claims | Researched script and visual plan drafted; voice production pending |
 | HF-L058 | The World's Fair That Invented the Giant Ferris Wheel | 1893 Chicago World's Columbian Exposition | Researched script and visual plan drafted; voice production pending |
 | HF-L059 | The Lost Underground City Beneath Cappadocia | Derinkuyu's archaeology and uncertainty | Researched script and visual plan drafted; voice production pending |
-| HF-L060 | She Bet She Could Cycle Around the World | Annie Londonderry and her 1890s journey | Research pending |
-| HF-L061 | The Ancient City Buried in Volcanic Ash Before Rome | Akrotiri on Thera and archaeological evidence | Research pending |
-| HF-L062 | The Canal That Lifts Boats Over a Hill | Falkirk Wheel, Scotland, canal reconnection | Research pending |
+| HF-L060 | The Woman Who Cycled Around the World (Sort Of) | Annie Londonderry and her 1890s journey; reported wager unverified | Researched script and visual plan drafted; voice production pending |
+| HF-L061 | The Ancient City Buried in Volcanic Ash Before Rome | Akrotiri on Thera and archaeological evidence | Researched script and visual plan drafted; voice production pending |
+| HF-L062 | The Canal That Lifts Boats Over a Hill | Falkirk Wheel, Scotland, canal reconnection | Researched script and visual plan drafted; voice production pending |
 
 ## Definition of done per video
 1. Recheck long and Short inventory, two independent reliable sources per factual storyline, claim notes and uncertainty labels.
