@@ -42,9 +42,9 @@ Unpublished production queue, started December 30, 2026. These are **new** episo
 | HF-L054 | Japan Built an Island to Control Foreign Trade | Dejima and Tokugawa-era trade restrictions | Researched script and visual plan drafted; voice production pending |
 | HF-L055 | The Palace a Postman Built From Pebbles | Ferdinand Cheval and the Palais Idéal | Researched script and visual plan drafted; voice production pending |
 | HF-L056 | The Fax Machine Was Invented Before the Telephone | Alexander Bain and early facsimile technology | Researched script and visual plan drafted; voice production pending |
-| HF-L057 | The Man Who Filmed Motion—and Then Vanished | Louis Le Prince, documented disappearance, disputed claims | Research pending |
-| HF-L058 | The World's Fair That Invented the Giant Ferris Wheel | 1893 Chicago World's Columbian Exposition | Research pending |
-| HF-L059 | The Lost Underground City Beneath Cappadocia | Derinkuyu's archaeology and uncertainty | Research pending |
+| HF-L057 | The Man Who Filmed Motion—and Then Vanished | Louis Le Prince, documented disappearance, disputed claims | Researched script and visual plan drafted; voice production pending |
+| HF-L058 | The World's Fair That Invented the Giant Ferris Wheel | 1893 Chicago World's Columbian Exposition | Researched script and visual plan drafted; voice production pending |
+| HF-L059 | The Lost Underground City Beneath Cappadocia | Derinkuyu's archaeology and uncertainty | Researched script and visual plan drafted; voice production pending |
 | HF-L060 | She Bet She Could Cycle Around the World | Annie Londonderry and her 1890s journey | Research pending |
 | HF-L061 | The Ancient City Buried in Volcanic Ash Before Rome | Akrotiri on Thera and archaeological evidence | Research pending |
 | HF-L062 | The Canal That Lifts Boats Over a Hill | Falkirk Wheel, Scotland, canal reconnection | Research pending |
