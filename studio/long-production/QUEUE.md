@@ -15,9 +15,9 @@ Unpublished production queue, started December 30, 2026. These are **new** episo
 | HF-L027 | The Glass Palace That Was Bigger Than Anyone Expected | Crystal Palace and Great Exhibition of 1851 | Researched script and visual plan drafted; voice production pending |
 | HF-L028 | The City That Made Its River Flow Backward | Chicago River reversal and sanitation | Researched script and visual plan drafted; voice production pending |
 | HF-L029 | New York's Forgotten Air-Powered Subway | Alfred Ely Beach's demonstration tunnel | Researched script and visual plan drafted; voice production pending |
-| HF-L030 | When Paris Sent Letters Through Underground Tubes | Paris pneumatic post | Research pending |
-| HF-L031 | Why Australia Had Trains That Couldn't Cross State Lines | Railway gauge fragmentation and standardization | Research pending |
-| HF-L032 | The Day Railroads Decided What Time It Was | Standard time and railway coordination | Research pending |
+| HF-L030 | When Paris Sent Letters Through Underground Tubes | Paris pneumatic post | Researched script and visual plan drafted; voice production pending |
+| HF-L031 | Why Australia Had Trains That Couldn't Cross State Lines | Railway gauge fragmentation and standardization | Researched script and visual plan drafted; voice production pending |
+| HF-L032 | The Day Railroads Decided What Time It Was | Standard time and railway coordination | Researched script and visual plan drafted; voice production pending |
 | HF-L033 | The Country That Skipped an Entire Friday | Samoa's 2011 international date line change | Research pending |
 | HF-L034 | Why the French Tried to Give the Day Ten Hours | French revolutionary decimal time | Research pending |
 | HF-L035 | The Moving Sidewalk That Amazed Paris in 1900 | 1900 Exposition moving walkway | Research pending |
