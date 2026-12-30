@@ -1,0 +1,40 @@
+023|bridge:Five arches in the desert;bridge:London Bridge and Tower Bridge;town:train,car;desert:blueprint;map:London,-0.09,51.5/Panama Canal,-79.7,9/Long Beach,-118.2,33.75/Lake Havasu,-114.33,34.48;bridgewater:A channel underneath;bridge:Two different bridges;two
+024|map:Newfoundland,-52.7,47.6/Ireland,-10.3,51.8;travel:Ship and rail;office:blueprint;sea:ship,ship;room:wire,paper;sea:ship@steam,ship;two
+025|town:train;town:house,grave;map:London,-0.13,51.5/Brookwood,-0.64,51.3;hall:train,desk;room:paper,paper,paper;town:train,house;two
+026|sea:ship,ship;tea:Tea chests;sea:ship@steam,ship;map:Fuzhou,119.3,26.1/Cape of Good Hope,18.5,-34.35/London,-0.13,51.5;sea:boat,ship;tea:Dockworker tea chests;map:Fuzhou,119.3,26.1/Cape of Good Hope,18.5,-34.35/Suez,32.55,29.97/London,-0.13,51.5;two
+027|glass:Crystal Palace;town:house,paper;office:blueprint,tree;glass:Trees inside the hall;hall:jar,painting,train;map:Hyde Park,-0.16,51.51/Sydenham,-0.07,51.42;two
+028|river:Before and after;town:house,house;river:Watershed;field:pit,barrel;map:Chicago,-87.63,41.88/Lockport,-88.06,41.59/Illinois River,-89.1,40.9/Mississippi,-90.2,38.6;two
+029|tunnel:Air-powered carriage;town:house,paper;office:blueprint;town:pit,train;hall:desk,painting;map:City Hall,-74.006,40.713/Broadway,-73.99,40.73;two
+030|tunnel:Pneumatic post;office:paper,desk;tunnel:Carrier inside a tube;room:paper,coins;map:Paris,2.35,48.86;room:phone,radio,paper;two
+031|rail:Break of gauge;rail:Three different gauges;map:Sydney,151.21,-33.87/Melbourne,144.96,-37.81/Brisbane,153.03,-27.47;town:train,train;room:blueprint,ruler;map:Perth,115.86,-31.95/Adelaide,138.6,-34.93/Melbourne,144.96,-37.81/Sydney,151.21,-33.87;two
+032|clock:Two noons;clock:Solar noon;office:clock,train;orbit:Longitude and time;clock:Four railway time zones;room:paper,clock;two
+033|calendar:29 DEC → 31 DEC 2011;globe:Date boundary;map:Samoa,-172,-13.8/American Samoa,-170.7,-14.3/New Zealand,174.8,-41.3/Australia,151.2,-33.9;hall:paper,gavel;calendar:Thursday → Saturday;clock:Weekday overlap;two
+034|clock:12:00 = 5 decimal hours;room:ruler,coins;clock:24 ordinary hours / 10 decimal hours;calendar:12 months × 30 days;room:clock,blueprint;calendar:1795 / 1806;two
+035|rail:Stationary / slow / fast;town:eiffel,house;rail:Three platforms;town:house,rail;town:car,house;hall:rail,house;two
+036|port:Containers move between modes;port:Break-bulk cargo;office:car,paper;map:Newark,-74.17,40.73/Houston,-95.37,29.76;port:Truck → ship → rail;port:Changing waterfront;two
+037|room:car,coins;town:car,bicycle;room:paper,car;calendar:1900 / 1920;stars:1926 / 1931 / 1936;town:car,house;two
+038|bridge:Brooklyn Bridge;map:Manhattan,-73.99,40.73/Brooklyn,-73.96,40.69;river:Caisson foundation — schematic;office:blueprint,paper;hall:desk,paper;bridge:1883 opening;two
+039|gear:Corroded bronze mechanism;map:Greece,23.7,38/Antikythera,23.3,35.86/Crete,24.9,35.2;gear:Different rotation rates;gear:Calendar and eclipse cycles;gear:Modern analysis;room:tablet,screen;two
+040|book:Unread manuscript;office:chest,paper;book:Plants / stars / diagrams;book:Script versus language;room:paper,paper,paper;book:Known versus unknown;two
+041|tablet:Three scripts on one stone;hall:stone,scroll;map:Rashid,30.42,31.4/Nile Delta,31.1,30.9;tablet:Compare text bands;office:scroll,tablet;hall:scroll,stone;two
+042|sea:ship,flower;field:flower,flower;sea:ship,ship;forest:flower,tree;room:paper,flower;map:France,2.35,48.86/Mauritius,57.5,-20.2;two
+043|gear:Proposed Analytical Engine;office:paper,clock;gear:Specialized versus general;office:blueprint,paper;gear:Input — processing — output;room:blueprint,gear;two
+044|orbit:Uranus and Neptune;orbit:Known orbits;orbit:Exaggerated orbital deviation;office:paper,telescope;night:telescope;room:paper,telescope;two
+045|starfield:Brightness and distance;starfield:Nearby stars and distant galaxies;office:paper,telescope;wave:Cepheid brightness cycle;wave:Two standard candles;starfield:Cosmic distance ladder;two
+046|night:paper,bottle;comet:Comet orbit;wave:Spectral bands — illustration;room:paper,paper;room:bottle,paper;comet:Earth and diffuse comet tail;two
+047|volcano:Island emerges;map:Sicily,13.5,37.5/Sciacca,13.09,37.51/Pantelleria,11.95,36.8;volcano:Ash and rock build up;sea:island,flagpole;volcano:Wave erosion;sea:island,boat;two
+048|volcano:New island;map:Iceland,-19,65/Surtsey,-20.6,63.3;sea:ship,island;field:flower,tree;field:pigeon,flower;volcano:Changing coastline;two
+049|river:Sea to lake;map:Zuiderzee,5.35,52.7/North Sea,3.5,53.8;office:blueprint,paper;river:Afsluitdijk;river:Freshwater and polder;town:boat,house;two
+050|flood:Town beneath the reservoir;map:St Thomas,-114.35,36.47/Hoover Dam,-114.74,36.02;river:Dam and upstream reservoir;town:chest,house;flood:June 1938;flood:Foundations reappear;two
+051|town:house,house;map:Lisbon,-9.14,38.72/Tagus,-9.03,38.8;town:ruins,cracks;grid:Before and after street plan;grid:Timber frame concept;town:house,house;two
+052|map:Alaska,-151,64/United States,-98,39;map:Bering Strait,-169,66/Alaska,-151,64;map:St Petersburg,30.3,59.9/Alaska,-151,64;hall:paper,coins;field:house,tree;calendar:1867 / 1959;two
+053|map:Manhattan,-73.98,40.75/Run,129.68,-4.55;map:Banda Islands,129.9,-4.5/Run,129.68,-4.55;sea:island,ship;map:Manhattan,-73.98,40.75;room:scroll,paper;calendar:1664 / 1667 / 1673 / 1674;two
+054|sea:island,bridge;map:Nagasaki,129.87,32.75/Hirado,129.55,33.37;river:Fan-shaped reclaimed island;port:Cargo and interpreters;room:scroll,telescope;map:Nagasaki,129.87,32.75/Tsushima,129.3,34.4/Satsuma,130.5,31.6/Matsumae,140.1,41.4;two
+055|palace:Palais Idéal;map:Hauterives,5.03,45.26;field:rock,paper;palace:Stone and mortar;calendar:1879 → 1912;palace:Art outside categories;two
+056|wave:Picture carried by wire;room:clock,wire;fax:Scanning a picture;fax:Synchronized timing;calendar:1843 / 1860s;room:paper,screen;two
+057|field:tree,paper;film:Drawn frames in sequence;map:Metz,6.18,49.12/Leeds,-1.55,53.8;field:tree,house;room:blueprint,paper;calendar:1888 and later cinema;two
+058|wheel:Chicago 1893;town:eiffel,wheel;office:blueprint,wheel;wheel:Supporting towers and cars;wheel:Hanging cars remain upright;map:Chicago,-87.63,41.88/St Louis,-90.2,38.63;two
+059|cave:Underground chambers;map:Nevşehir,34.71,38.62/Derinkuyu,34.73,38.38;cave:Chamber examples;cave:Interpretive reconstruction;cave:Capacity remains uncertain;calendar:Multiple historical phases;two
+060|town:bicycle,paper;town:bicycle,car;room:paper,coins;town:bicycle,poster;map:Boston,-71.06,42.36/Europe,2.35,48.86/Asia,103.8,1.35;town:bicycle,paper;two
+061|volcano:Bronze Age Thera;map:Thera,25.44,36.4/Crete,24.9,35.2/Cyclades,25,37.1;town:jar,painting;volcano:Ash layers;field:jar,ruins;calendar:1609–1560 BCE study range;two
+062|wheel:Falkirk Wheel;map:Glasgow,-4.25,55.86/Falkirk,-3.78,56/Edinburgh,-3.19,55.95;river:Conventional lock;wheel:Displaced water balances mass;wheel:Level gondolas;river:Lower basin to aqueduct;two
