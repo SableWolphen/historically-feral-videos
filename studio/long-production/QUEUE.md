@@ -1,0 +1,55 @@
+# Historically Feral — 40 new long-form episodes
+
+Unpublished production queue, started December 30, 2026. These are **new** episodes, not replacements for the existing 22 long entries. The 161-item Shorts tracker and 22-item long catalog were checked for story-level overlap. Working titles are editorial pitches, not verified claims until research passes. Check current inventory again before scripting each episode, because Claude continues to make Shorts.
+
+**Ownership:** ChatGPT produces long form. Claude continues Shorts only. No uploading, scheduling, deletion, or changes to existing posts. The owner must receive a playable preview for every completed episode before any publishing action. Target 8–12 minutes, longer only when the story warrants it. Female lead, male brief dry comic relief. Keep the original purple/blue studio and approved rig; historical cutaways must follow the established comic art direction. No new voice substitution. The approved WAVs remain authoritative; freshly synthesized speech needs multi-turn listening approval.
+
+| ID | Working title | Research subject | Status |
+|---|---|---|---|
+| HF-L023 | The Man Who Bought London Bridge and Moved It to Arizona | Robert McCulloch, 1831 bridge, 1968 sale and reconstruction | Researched script drafted; 42.71 s private opening audition rendered, awaiting voice approval |
+| HF-L024 | The Cable That Connected Two Continents—Then Went Silent | 1858 transatlantic telegraph and 1866 durable connection | Research pending |
+| HF-L025 | London Built a Railway Just for the Dead | London Necropolis Railway and cemetery logistics | Research pending |
+| HF-L026 | The Ships That Raced Across the World for Tea | Great Tea Race of 1866 and clipper commerce | Research pending |
+| HF-L027 | The Glass Palace That Was Bigger Than Anyone Expected | Crystal Palace and Great Exhibition of 1851 | Research pending |
+| HF-L028 | The City That Made Its River Flow Backward | Chicago River reversal and sanitation | Research pending |
+| HF-L029 | New York's Secret Pneumatic Subway | Alfred Ely Beach's demonstration tunnel | Research pending |
+| HF-L030 | When Paris Sent Letters Through Underground Tubes | Paris pneumatic post | Research pending |
+| HF-L031 | Why Australia Had Trains That Couldn't Cross State Lines | Railway gauge fragmentation and standardization | Research pending |
+| HF-L032 | The Day Railroads Decided What Time It Was | Standard time and railway coordination | Research pending |
+| HF-L033 | The Country That Skipped an Entire Friday | Samoa's 2011 international date line change | Research pending |
+| HF-L034 | Why the French Tried to Give the Day Ten Hours | French revolutionary decimal time | Research pending |
+| HF-L035 | The Moving Sidewalk That Amazed Paris in 1900 | 1900 Exposition moving walkway | Research pending |
+| HF-L036 | The Box That Quietly Changed the Whole World | Malcolm McLean and intermodal containerization | Research pending |
+| HF-L037 | Why a Tire Company Started Reviewing Restaurants | Origins and evolution of the Michelin Guide | Research pending |
+| HF-L038 | The Bridge Built by a Woman Who Wasn't Supposed to Be the Engineer | Emily Warren Roebling and the Brooklyn Bridge | Research pending |
+| HF-L039 | The Machine That Was Two Thousand Years Ahead of Its Time | Antikythera mechanism's discovery and interpretation | Research pending |
+| HF-L040 | The Book Nobody Can Read | Voynich manuscript, dating and competing hypotheses | Research pending |
+| HF-L041 | The Stone That Unlocked a Lost Writing System | Rosetta Stone and decipherment | Research pending |
+| HF-L042 | She Circled the World While Disguised as a Man | Jeanne Baret and the Bougainville expedition | Research pending |
+| HF-L043 | The Victorian Machine That Could Have Been a Computer | Babbage analytical engine and Ada Lovelace | Research pending |
+| HF-L044 | The Planet Discovered With a Pencil | Neptune prediction, Adams and Le Verrier | Research pending |
+| HF-L045 | The Woman Who Taught Astronomers to Measure the Universe | Henrietta Swan Leavitt and Cepheids | Research pending |
+| HF-L046 | The Comet That Made People Buy Anti-Comet Pills | 1910 Halley's comet and public fears | Research pending |
+| HF-L047 | The Island Europe Fought Over That Then Disappeared | Ferdinandea/Graham Island emergence and submergence | Research pending |
+| HF-L048 | A New Island Appeared and Scientists Kept People Off It | Surtsey formation and ecological observation | Research pending |
+| HF-L049 | How the Dutch Turned a Sea Into a Freshwater Lake | Afsluitdijk and Zuiderzee Works | Research pending |
+| HF-L050 | The Nevada Town That Vanished Under a Reservoir | St. Thomas and Lake Mead | Research pending |
+| HF-L051 | How Lisbon Rebuilt Itself After an Earthquake | 1755 natural disaster, planning and rebuilding | Research pending |
+| HF-L052 | The Deal That Bought Alaska | Alaska Purchase, political and Indigenous context | Research pending |
+| HF-L053 | The Spice Island and the Island That Became New York | Treaty of Breda; distinguish popular trade myth from actual treaty | Research pending |
+| HF-L054 | Japan Built an Island to Control Foreign Trade | Dejima and Tokugawa-era trade restrictions | Research pending |
+| HF-L055 | The Palace a Postman Built From Pebbles | Ferdinand Cheval and the Palais Idéal | Research pending |
+| HF-L056 | The Fax Machine Was Invented Before the Telephone | Alexander Bain and early facsimile technology | Research pending |
+| HF-L057 | The Man Who Filmed Motion—and Then Vanished | Louis Le Prince, documented disappearance, disputed claims | Research pending |
+| HF-L058 | The World's Fair That Invented the Giant Ferris Wheel | 1893 Chicago World's Columbian Exposition | Research pending |
+| HF-L059 | The Lost Underground City Beneath Cappadocia | Derinkuyu's archaeology and uncertainty | Research pending |
+| HF-L060 | She Bet She Could Cycle Around the World | Annie Londonderry and her 1890s journey | Research pending |
+| HF-L061 | The Ancient City Buried in Volcanic Ash Before Rome | Akrotiri on Thera and archaeological evidence | Research pending |
+| HF-L062 | The Canal That Lifts Boats Over a Hill | Falkirk Wheel, Scotland, canal reconnection | Research pending |
+
+## Definition of done per video
+1. Recheck long and Short inventory, two independent reliable sources per factual storyline, claim notes and uncertainty labels.
+2. Narration script, original studio/approved art and storyboard, chapter plan, thumbnail concept.
+3. Multi-turn voice comparison; original female lead, same male timbre throughout. Do not substitute any voice. Stop on audible drift.
+4. Render complete 16:9 MP4 with timed captions, verify audio, source callouts and motion; inspect the whole cut.
+5. Provide private playable video, thumbnail, metadata, captions and sources. Record duration and QA/approval status. Only explicit owner authorization permits a later publishing action.
