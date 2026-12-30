@@ -32,7 +32,7 @@ class ExpressiveDuoTests(unittest.TestCase):
     def test_approved_voice_asset_integrity(self):
         folder=ROOT/'tools/hf/voices'
         expected={'her':'7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3',
-                  'him':'3a1ff1979311d745ff0bc9288b042ce79d1f7fedb5a30864bbd1538a5aca69e5'}
+                  'him':'b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6'}
         self.assertEqual({q.stem for q in folder.glob('*.wav')},set(expected))
         for role,sha in expected.items():
             path=folder/(role+'.wav')

@@ -36,3 +36,7 @@ The original female reference is unchanged by Git blob identity. The male refere
 - Compiled the changed Python modules and rendered/decoded a 4.62-second 1920×1080 30 fps H.264/AAC private proof using excerpts of the two approved voice reference WAVs. Inspected a frame. This does not test fresh Pocket TTS dialogue or full-episode show/tale rendering; run the installed-model audition and full visual/audio QA before producing a new episode. Studio QA also exercises the actual show two-host route when dependencies are present.
 - No video file, platform upload or scheduled post was changed.
 
+
+## Production split and voice reference update — December 30, 2026
+Owner approved the restrained Male Consistency Test. The active male reference is an 8.28-second excerpt converted to mono 24 kHz PCM with fixed level adjustment, no pitch modification; the original female reference is byte-identical. Claude owns Shorts (female only, established comic style); ChatGPT owns long form (both hosts, original purple-and-blue studio). Multi-turn voice consistency and a playable owner preview are required before long-form release. Reference identity and audio format are verified; fresh Pocket TTS speaker parity remains unverified because the model dependencies are unavailable here. No finished episodes, publishing records or schedules changed.
+Local staged studio tests: 13 passed, 4 skipped (optional Cairo/OpenCV/audio dependencies unavailable), including all four expressive-duo tests and the fixed voice-hash check.
