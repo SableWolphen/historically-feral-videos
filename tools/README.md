@@ -42,7 +42,7 @@ python studio/check_approved_cast.py /tmp/hf-approved-cast
 python studio/preview_hosts.py /tmp/hf-approved-cast/her.wav /tmp/hf-approved-cast/him.wav /tmp/hf-approved-cast/hosts.mp4 --style artwork
 ```
 
-Compare the newly synthesized lines against the original her.wav and him.wav references. If voices sound wrong or the check fails, stop and report; no alternate voice is permitted. Existing finished episodes and publishing queues remain intact. Use the illustrated host mode with `HF_HOST_STYLE=artwork` for long show/tale, or `live` for continuous rig animation. Shorts retain their original comic look. Illustrated long-form mode now uses optical-flow facial interpolation, independent speech envelopes with eased closure, and 30 fps 1080p CRF 18 masters. Use the high-quality master locally; explicitly set HF_LONG_COMPACT=1 only when a smaller file is required (it can reduce detail).
+Compare the newly synthesized lines against the approved her.wav (original female) and him.wav (latest male natural-delivery audition) references. The male role is a responsive comedic co-host, not a second narrator; keep Shorts female-only. If voices sound wrong or the check fails, stop and report; no alternate voice is permitted. Existing finished episodes and publishing queues remain intact. Use the illustrated host mode with `HF_HOST_STYLE=artwork` for long show/tale, or `live` for continuous rig animation. Shorts retain their original comic look. Illustrated long-form mode now uses optical-flow facial interpolation, independent speech envelopes with eased closure, and 30 fps 1080p CRF 18 masters. Use the high-quality master locally; explicitly set HF_LONG_COMPACT=1 only when a smaller file is required (it can reduce detail).
 
 ## Make a video
 

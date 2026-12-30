@@ -2,7 +2,7 @@
 
 These are the three new host illustrations from the saved creative session, resized/encoded as JPEG for repository delivery. Neutral and reaction artwork supply circular speaker badges in show.py and tale.py. Calm is an additional visual reference. The original moving character rigs remain in the videos; the icons overlay only long-form scenes. Set HF_HOST_ICONS=0 to disable the badges during a comparison. Shorts are unchanged.
 
-The approved voice references are [her.wav](../../tools/hf/voices/her.wav) and [him.wav](../../tools/hf/voices/him.wav), extracted separately from the owner's approved One Star audition. Use Pocket TTS via the renderer (see [setup](../../tools/README.md)). The original Sound profiles are private to ChatGPT; the local engine uses reference audio and requires a listening comparison. Retired voice files are removed from the active tree.
+The approved voice references are [her.wav](../../tools/hf/voices/her.wav) and [him.wav](../../tools/hf/voices/him.wav), extracted from the owner's approved original One Star female audition and latest Natural Voice Test male audition, respectively. The original female reference is unchanged; the old male take is superseded. Use Pocket TTS via the renderer (see [setup](../../tools/README.md)). The original Sound profiles are private to ChatGPT; the local engine uses reference audio and requires a listening comparison. Retired voice files are removed from the active tree.
 
 No finished video or posting record was modified.
 

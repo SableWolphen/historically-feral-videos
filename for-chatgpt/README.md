@@ -1,19 +1,19 @@
 # Historically Feral: how to make our videos
 
-For ChatGPT, or anyone picking up the work. Read this whole page first. Last updated December 28, 2026.
+For ChatGPT, or anyone picking up the work. Read this whole page first. Last updated December 29, 2026.
 
 **What it is:** true, weird history told as short cartoons. Every person is a dressed-up animal. One narrator, one theme song, big words on screen.
 
 ## 1. Voices (owner-approved December 29, 2026)
 
-Only the two fictional voices from the approved One Star comedy audition are authorized for future videos.
+Only the approved original female voice and the male voice from the latest Natural Voice Test are authorized for future videos. The female remains the original One Star recording; the latest male reference supersedes the earlier male take.
 
 | Role | Render ID | Reference | Direction |
 |---|---|---|---|
 | Female narrator and long host | her | [her.wav](../tools/hf/voices/her.wav) | mature, feminine, confident, warm, teasing; leads the story |
-| Male long host | him | [him.wav](../tools/hf/voices/him.wav) | gentle, expressive, attentive; reacts with dry humor |
+| Male long host | him | [him.wav](../tools/hf/voices/him.wav) | conversational, warm, attentive; genuine surprise, spontaneous dry humor and natural pauses |
 
-The reference WAVs are isolated excerpts from the actual approved recording. Use the existing free Pocket TTS renderer with these references. It reproduces voices from audio, so its sound must be compared with the references on a new private test. The original Sound voices are private to the owner's ChatGPT workspace, and Claude does not automatically have their service access. Follow [setup and test](../tools/README.md). Never substitute an older voice if setup or synthesis fails. Female-only narration and original comic art remain mandatory for Shorts. For long form, use the approved wolf/husky art and expressive hosts in [the host pack](../studio/host-art/README.md).
+The reference WAVs are isolated excerpts from the actual approved recordings. Keep her.wav unchanged; him.wav is from the newer audition. Long videos begin with her and use him only for brief comedic reactions, not alternating narration. For Shorts, use her alone. Write as a conversation, not an announcer read; avoid uniform timing and exaggerated inflections. Use the existing free Pocket TTS renderer with these references. It reproduces voices from audio, so its sound must be compared with the references on a new private test. The original Sound voices are private to the owner's ChatGPT workspace, and Claude does not automatically have their service access. Follow [setup and test](../tools/README.md). Never substitute an older voice if setup or synthesis fails. Female-only narration and original comic art remain mandatory for Shorts. For long form, use the approved wolf/husky art and expressive hosts in [the host pack](../studio/host-art/README.md).
 
 **Song:** retain our own theme ([listen](voices/theme-song-30-seconds.mp3)). Hard-name pronunciations remain in [voice.py](../tools/hf/voice.py).
 
