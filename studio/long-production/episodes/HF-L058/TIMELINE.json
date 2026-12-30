@@ -1,0 +1,188 @@
+{
+  "id": "HF-L058",
+  "title": "The World's Fair That Invented the Giant Ferris Wheel",
+  "script": "studio/long-production/episodes/HF-L058/SCRIPT.md",
+  "scriptBlob": "a46321cf5d690bc63a6732b90f00ee016decec2d",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "00:00",
+      "title": "An amusement ride the size of a building",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: silhouette of original Ferris wheel against Chicago fair; height label 264 ft including structure as Smithsonian reports.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L058-001",
+          "speaker": "her",
+          "text": "The first famous Ferris wheel was nothing like the modest amusement ride you may remember from a local fair. The structure built in Chicago in eighteen ninety-three rose about two hundred and sixty-four feet, according to the Smithsonian's National Museum of American History. Its thirty-six passenger cars were large enough to accommodate groups of people rather than just a handful of riders. The idea was to take enormous quantities of steel, arrange them into a rotating structure, and then sell tickets to people willing to trust the engineering. The wheel was created for an international exhibition that wanted to announce American technical and cultural achievement to the world. It also had a particular architectural competitor in mind: the immense tower that Paris had unveiled at its own exhibition four years earlier. Instead of building a taller version of that tower, Chicago produced a monument that actually moved.",
+          "captionText": "The first famous Ferris wheel was nothing like the modest amusement ride you may remember from a local fair. The structure built in Chicago in eighteen ninety-three rose about two hundred and sixty-four feet, according to the Smithsonian's National Museum of American History. Its thirty-six passenger cars were large enough to accommodate groups of people rather than just a handful of riders. The idea was to take enormous quantities of steel, arrange them into a rotating structure, and then sell tickets to people willing to trust the engineering. The wheel was created for an international exhibition that wanted to announce American technical and cultural achievement to the world. It also had a particular architectural competitor in mind: the immense tower that Paris had unveiled at its own exhibition four years earlier. Instead of building a taller version of that tower, Chicago produced a monument that actually moved.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L058-002",
+          "speaker": "him",
+          "text": "You can look down from a building without asking the building to rotate.",
+          "captionText": "You can look down from a building without asking the building to rotate.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L058-003",
+          "speaker": "her",
+          "text": "Exactly, and that difference made the proposal both exciting and unnerving.",
+          "captionText": "Exactly, and that difference made the proposal both exciting and unnerving.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "01:09",
+      "title": "Chicago wants something unforgettable",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: schematic map of Jackson Park and Midway Plaisance; side-by-side silhouette Eiffel Tower and wheel, heights not to scale unless verified.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L058-004",
+          "speaker": "her",
+          "text": "The World's Columbian Exposition took place in Chicago in eighteen ninety-three. Its planners were trying to create a major international spectacle, with impressive architecture, industrial exhibits and attractions intended to bring people from far beyond the city. The fair's name referred to the four hundredth anniversary of Columbus's voyage. The celebration reflected the ambitions and assumptions of its organizers, rather than representing a neutral account of the history of the Americas. The exposition included contrasting spaces. The monumental buildings associated with the White City projected a carefully designed image of order and achievement. The Midway offered a wide variety of entertainment and displays. Some of those displays presented people from other cultures in ways shaped by racial hierarchies and exoticism. That context is important to the story because a world's fair was never only about new machines. It was an argument about how its organizers wanted audiences to understand the world. The Ferris wheel would be one of the most recognizable physical objects in that argument.",
+          "captionText": "The World's Columbian Exposition took place in Chicago in eighteen ninety-three. Its planners were trying to create a major international spectacle, with impressive architecture, industrial exhibits and attractions intended to bring people from far beyond the city. The fair's name referred to the four hundredth anniversary of Columbus's voyage. The celebration reflected the ambitions and assumptions of its organizers, rather than representing a neutral account of the history of the Americas. The exposition included contrasting spaces. The monumental buildings associated with the White City projected a carefully designed image of order and achievement. The Midway offered a wide variety of entertainment and displays. Some of those displays presented people from other cultures in ways shaped by racial hierarchies and exoticism. That context is important to the story because a world's fair was never only about new machines. It was an argument about how its organizers wanted audiences to understand the world. The Ferris wheel would be one of the most recognizable physical objects in that argument.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "02:25",
+      "title": "What Ferris proposed",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: original portrait-like illustration of George Ferris based on historical context; wheel conceptual sketch with broad engineering labels.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L058-005",
+          "speaker": "her",
+          "text": "George Washington Gale Ferris Junior was a structural engineer with experience in metal structures. He proposed constructing an enormous rotating wheel that would carry passengers high above the exhibition grounds. The name of the ride has become so ordinary that it is easy to forget how unexpected the scale of the original design was. Engineers were accustomed to dealing with significant structural forces in buildings and bridges. A ride on this scale added the complications of controlled movement and changing loads. The designers needed to support the mass of the wheel itself, manage forces as it turned, and provide a system for carrying passengers through an enormous vertical circle. Smaller rotating amusement contraptions already existed, so the important achievement was not the discovery that people could enjoy being carried around a circle. It was the realization of the concept as a gigantic engineered attraction. Imagine describing that proposal to an exhibition official who was responsible for the safety of visitors, the reputation of the fair and a complicated budget. A spectacular idea would still have to become a practical machine before anyone could ride it.",
+          "captionText": "George Washington Gale Ferris Junior was a structural engineer with experience in metal structures. He proposed constructing an enormous rotating wheel that would carry passengers high above the exhibition grounds. The name of the ride has become so ordinary that it is easy to forget how unexpected the scale of the original design was. Engineers were accustomed to dealing with significant structural forces in buildings and bridges. A ride on this scale added the complications of controlled movement and changing loads. The designers needed to support the mass of the wheel itself, manage forces as it turned, and provide a system for carrying passengers through an enormous vertical circle. Smaller rotating amusement contraptions already existed, so the important achievement was not the discovery that people could enjoy being carried around a circle. It was the realization of the concept as a gigantic engineered attraction. Imagine describing that proposal to an exhibition official who was responsible for the safety of visitors, the reputation of the fair and a complicated budget. A spectacular idea would still have to become a practical machine before anyone could ride it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "03:45",
+      "title": "A machine takes shape",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: stylized construction sequence; supporting towers, large axle, wheel perimeter and hanging cars. Label conceptual not engineering drawing.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L058-006",
+          "speaker": "her",
+          "text": "Building the wheel required the work of people beyond the man whose name eventually became attached to it. The engineer Luther V. Rice oversaw construction in Chicago, coordinating with Ferris through correspondence while dealing with the demands of work on the site. Historical records preserved in Chicago help illustrate the practical difficulty of getting the machine assembled. Winter conditions complicated progress, and the exhibition opened before the wheel began carrying passengers. Instead of imagining the finished ride as a single ingenious object that appeared overnight, consider it as a complicated construction project. Individual steel elements had to be supplied, positioned and joined into a structure that could support very substantial loads. The enormous wheel had to turn, while its passenger compartments had to remain suitable for the people riding inside. Any attraction's design must account for the people operating it as well as the people riding it. The start of service in June eighteen ninety-three was therefore a milestone for a whole organization of workers, not simply a moment of personal triumph for an inventor.",
+          "captionText": "Building the wheel required the work of people beyond the man whose name eventually became attached to it. The engineer Luther V. Rice oversaw construction in Chicago, coordinating with Ferris through correspondence while dealing with the demands of work on the site. Historical records preserved in Chicago help illustrate the practical difficulty of getting the machine assembled. Winter conditions complicated progress, and the exhibition opened before the wheel began carrying passengers. Instead of imagining the finished ride as a single ingenious object that appeared overnight, consider it as a complicated construction project. Individual steel elements had to be supplied, positioned and joined into a structure that could support very substantial loads. The enormous wheel had to turn, while its passenger compartments had to remain suitable for the people riding inside. Any attraction's design must account for the people operating it as well as the people riding it. The start of service in June eighteen ninety-three was therefore a milestone for a whole organization of workers, not simply a moment of personal triumph for an inventor.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L058-007",
+          "speaker": "him",
+          "text": "I'll give the team credit. I still want the seat closest to the ground.",
+          "captionText": "I'll give the team credit. I still want the seat closest to the ground.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "05:02",
+      "title": "A ride into the sky",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: original scale illustration of one car, compare ordinary fair ride; angle changes around wheel with horizon.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L058-008",
+          "speaker": "her",
+          "text": "A distinctive feature of the Chicago wheel was the size of its thirty-six cars. Museum records put the maximum capacity at sixty people per car. Multiply those figures together and you get a theoretical total of two thousand one hundred and sixty people if every compartment carried that maximum load at once. That calculation describes capacity, not the actual passenger count on any particular rotation. The exhibit gave people a chance to see the exposition from a remarkable new viewpoint. From above the grounds, the organization of the fair and its surroundings could be experienced in a way that was impossible for visitors standing on the paths below. A ticket cost fifty cents. That was significant money for many people in the eighteen nineties, and the attraction's popularity speaks to the appeal of something genuinely unfamiliar. Surviving souvenirs are another clue. Visitors could buy objects decorated with the image of the wheel and keep a physical reminder of the sight. The giant circle became a recognizable symbol that could be reduced to a tiny illustration without losing its identity.",
+          "captionText": "A distinctive feature of the Chicago wheel was the size of its thirty-six cars. Museum records put the maximum capacity at sixty people per car. Multiply those figures together and you get a theoretical total of two thousand one hundred and sixty people if every compartment carried that maximum load at once. That calculation describes capacity, not the actual passenger count on any particular rotation. The exhibit gave people a chance to see the exposition from a remarkable new viewpoint. From above the grounds, the organization of the fair and its surroundings could be experienced in a way that was impossible for visitors standing on the paths below. A ticket cost fifty cents. That was significant money for many people in the eighteen nineties, and the attraction's popularity speaks to the appeal of something genuinely unfamiliar. Surviving souvenirs are another clue. Visitors could buy objects decorated with the image of the wheel and keep a physical reminder of the sight. The giant circle became a recognizable symbol that could be reduced to a tiny illustration without losing its identity.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "06:24",
+      "title": "A machine with another life",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: timeline Chicago 1893, reassembled in Chicago, St. Louis 1904, eventual dismantling; geographic map.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L058-009",
+          "speaker": "her",
+          "text": "When the exhibition ended, the city did not keep the original arrangement of its special buildings and attractions intact forever. The wheel itself could be dismantled, which made it different from many of the great permanent monuments associated with international exhibitions. It was reassembled for another period in Chicago, and then moved to the Louisiana Purchase Exposition in St. Louis in nineteen oh four. The machine that had once illustrated one exhibition's ambitions could be used as a major attraction at another. Its eventual destruction meant that the original enormous structure would not survive as a permanent historic landmark. Its influence survived in a different way. The general design became identifiable with the inventor's surname, and later amusement parks and cities constructed many versions of large observation wheels. Some emphasize fun, some provide an impressive view of a skyline, and some have become recognizable landmarks in their own right. The particular Chicago machine was not immortal. The central visual idea was reproducible, and that turned out to be a much more enduring form of influence.",
+          "captionText": "When the exhibition ended, the city did not keep the original arrangement of its special buildings and attractions intact forever. The wheel itself could be dismantled, which made it different from many of the great permanent monuments associated with international exhibitions. It was reassembled for another period in Chicago, and then moved to the Louisiana Purchase Exposition in St. Louis in nineteen oh four. The machine that had once illustrated one exhibition's ambitions could be used as a major attraction at another. Its eventual destruction meant that the original enormous structure would not survive as a permanent historic landmark. Its influence survived in a different way. The general design became identifiable with the inventor's surname, and later amusement parks and cities constructed many versions of large observation wheels. Some emphasize fun, some provide an impressive view of a skyline, and some have become recognizable landmarks in their own right. The particular Chicago machine was not immortal. The central visual idea was reproducible, and that turned out to be a much more enduring form of influence.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "07:48",
+      "title": "A different kind of monument",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: transition from original wheel to generic wheel silhouettes across decades; return to studio.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L058-010",
+          "speaker": "her",
+          "text": "What was special about the first great Ferris wheel was that it offered an active physical experience of engineering. Many exhibition displays required visitors to stand at a distance and look at something impressive. Ferris and the people who made his machine offered those visitors the chance to trust a large moving structure with their own bodies. As the attraction carried them upward, its extraordinary size became an experience rather than a number on a page. The wheel also demonstrates the interesting tension between temporary exhibitions and enduring ideas. A world's fair might last only for a limited time. The structures built for it may be removed, and the ideas expressed by its organizers may later deserve serious criticism. Yet one design can become so well known that people continue to encounter versions of it without thinking about the original event. The Ferris wheel is exactly that kind of legacy. It began as a remarkable project for a specific exhibition in a specific city, and now it is so ordinary that we may see one without noticing what an astonishing proposal it once was.",
+          "captionText": "What was special about the first great Ferris wheel was that it offered an active physical experience of engineering. Many exhibition displays required visitors to stand at a distance and look at something impressive. Ferris and the people who made his machine offered those visitors the chance to trust a large moving structure with their own bodies. As the attraction carried them upward, its extraordinary size became an experience rather than a number on a page. The wheel also demonstrates the interesting tension between temporary exhibitions and enduring ideas. A world's fair might last only for a limited time. The structures built for it may be removed, and the ideas expressed by its organizers may later deserve serious criticism. Yet one design can become so well known that people continue to encounter versions of it without thinking about the original event. The Ferris wheel is exactly that kind of legacy. It began as a remarkable project for a specific exhibition in a specific city, and now it is so ordinary that we may see one without noticing what an astonishing proposal it once was.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

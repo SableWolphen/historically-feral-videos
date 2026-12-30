@@ -1,0 +1,418 @@
+{
+  "id": "HF-L032",
+  "title": "The Day Railroads Decided What Time It Was",
+  "script": "studio/long-production/episodes/HF-L032/SCRIPT.md",
+  "scriptBlob": "790c2191e5355031b9c55d5e3f81aa64dc32f6ab",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "Two noons on the same day",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original studio, then animated street clock reaches noon, clock hands reset, second noon marker. Date card November 18, 1883."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-001",
+          "speaker": "her",
+          "text": "In eighteen eighty-three, railroad companies changed the way time was organized across North America. In some places, the change meant that the clocks had already indicated noon before being adjusted to a new standard, and noon arrived again. The episode became known as the Day of Two Noons. It was not a mistake in the calendar. It was an attempt to make the clocks of a rapidly connecting society agree with each other.",
+          "captionText": "In eighteen eighty-three, railroad companies changed the way time was organized across North America. In some places, the change meant that the clocks had already indicated noon before being adjusted to a new standard, and noon arrived again. The episode became known as the Day of Two Noons. It was not a mistake in the calendar. It was an attempt to make the clocks of a rapidly connecting society agree with each other.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-002",
+          "speaker": "him",
+          "text": "So for one day they managed to schedule lunch twice.",
+          "captionText": "So for one day they managed to schedule lunch twice.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-003",
+          "speaker": "her",
+          "text": "I suspect you would have enjoyed that. But the reason behind this change reveals how an ordinary technology — the clock — became part of a much larger problem as railroads connected distant cities.",
+          "captionText": "I suspect you would have enjoyed that. But the reason behind this change reveals how an ordinary technology — the clock — became part of a much larger problem as railroads connected distant cities.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:50",
+      "title": "Time before the railway",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: sun diagram over two towns at different longitudes; arrows show east-west separation. Distinguish solar noon from standardized clock readings."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-004",
+          "speaker": "her",
+          "text": "If you live in a town without fast transportation or instant communication with distant places, the local position of the sun can be a convenient guide to time. Solar noon occurs when the sun reaches its highest point in the local sky. Move east or west and the relationship between the local position and the time changes.",
+          "captionText": "If you live in a town without fast transportation or instant communication with distant places, the local position of the sun can be a convenient guide to time. Solar noon occurs when the sun reaches its highest point in the local sky. Move east or west and the relationship between the local position and the time changes.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-005",
+          "speaker": "her",
+          "text": "People used clocks to keep mean time rather than following every seasonal variation in the apparent movement of the sun. Nevertheless, time could still be based on the longitude of the place where it was measured. A town might have its own standard for setting its clocks. A neighboring town farther east or west could have a slightly different one.",
+          "captionText": "People used clocks to keep mean time rather than following every seasonal variation in the apparent movement of the sun. Nevertheless, time could still be based on the longitude of the place where it was measured. A town might have its own standard for setting its clocks. A neighboring town farther east or west could have a slightly different one.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-006",
+          "speaker": "her",
+          "text": "That doesn't create much difficulty if you are spending your day in the same town. Your workplace, neighbors and shops can agree on the local clock. The fact that a community somewhere farther away observes noon a few minutes earlier or later doesn't necessarily affect what you do.",
+          "captionText": "That doesn't create much difficulty if you are spending your day in the same town. Your workplace, neighbors and shops can agree on the local clock. The fact that a community somewhere farther away observes noon a few minutes earlier or later doesn't necessarily affect what you do.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-007",
+          "speaker": "her",
+          "text": "But this was a world that was becoming more connected. Railways allowed passengers to travel relatively quickly between locations that had once seemed quite far apart. A journey that might previously have demanded an extended trip could now be organized around a published timetable.",
+          "captionText": "But this was a world that was becoming more connected. Railways allowed passengers to travel relatively quickly between locations that had once seemed quite far apart. A journey that might previously have demanded an extended trip could now be organized around a published timetable.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-008",
+          "speaker": "her",
+          "text": "The clock was no longer just a tool for organizing activities in one community. It was becoming an essential part of how distant communities interacted.",
+          "captionText": "The clock was no longer just a tool for organizing activities in one community. It was becoming an essential part of how distant communities interacted.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:20",
+      "title": "The timetable problem",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: comic railway office with distinct station and company clocks; train schedule connecting towns at different times; illustrative fictional example “Town A” and “Town B.”"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-009",
+          "speaker": "her",
+          "text": "Imagine trying to publish a timetable for a railway that connects many communities, each with its own local time. A company could make its employees and trains use one standard time across the system. That's helpful for the operation of that particular railway, but what happens at a station served by a different company using a different standard?",
+          "captionText": "Imagine trying to publish a timetable for a railway that connects many communities, each with its own local time. A company could make its employees and trains use one standard time across the system. That's helpful for the operation of that particular railway, but what happens at a station served by a different company using a different standard?",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-010",
+          "speaker": "her",
+          "text": "The problem is not that the hands of the clock refuse to keep moving. It is that the clock reading needs to mean the same thing to the people relying on it. If one timetable tells you the train leaves at two and a second system uses a different definition of two, you need to know which clock you're being asked to follow.",
+          "captionText": "The problem is not that the hands of the clock refuse to keep moving. It is that the clock reading needs to mean the same thing to the people relying on it. If one timetable tells you the train leaves at two and a second system uses a different definition of two, you need to know which clock you're being asked to follow.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-011",
+          "speaker": "her",
+          "text": "Differences between railway standards could become confusing at points where trains, staff, and passengers needed to coordinate. And this wasn't merely a matter of inconvenience. Railway operations depended on workers making properly coordinated decisions, for which a shared understanding of the schedule was important.",
+          "captionText": "Differences between railway standards could become confusing at points where trains, staff, and passengers needed to coordinate. And this wasn't merely a matter of inconvenience. Railway operations depended on workers making properly coordinated decisions, for which a shared understanding of the schedule was important.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-012",
+          "speaker": "her",
+          "text": "The Smithsonian describes railways using about fifty regional times in the middle of the nineteenth century. That is already a form of standardization within regions, but it leaves a very complicated set of arrangements across the country as a whole.",
+          "captionText": "The Smithsonian describes railways using about fifty regional times in the middle of the nineteenth century. That is already a form of standardization within regions, but it leaves a very complicated set of arrangements across the country as a whole.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-013",
+          "speaker": "him",
+          "text": "One of those travel days where you spend more time converting the schedule than actually traveling.",
+          "captionText": "One of those travel days where you spend more time converting the schedule than actually traveling.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-014",
+          "speaker": "her",
+          "text": "That's why the people operating the railways started working toward a much simpler system.",
+          "captionText": "That's why the people operating the railways started working toward a much simpler system.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:45",
+      "title": "Time in blocks",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: schematic longitude grid and sun icon; globe rotates; wide stripes separated by approximate 15° increments. Label “principle, not actual boundaries.”"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-015",
+          "speaker": "her",
+          "text": "One way to address the problem is to group places into zones that share a common standard time. Instead of every community maintaining its own time in relation to its longitude, a whole region uses the same clock standard. The time can be determined in relation to a chosen reference meridian.",
+          "captionText": "One way to address the problem is to group places into zones that share a common standard time. Instead of every community maintaining its own time in relation to its longitude, a whole region uses the same clock standard. The time can be determined in relation to a chosen reference meridian.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-016",
+          "speaker": "her",
+          "text": "The Earth's rotation provides a natural basis for this arrangement. A full circle is three hundred and sixty degrees. Divide that by twenty-four hours and you get fifteen degrees of longitude per hour, on average. That doesn't mean every actual boundary has to follow a straight meridian. People live in communities with political boundaries and transportation connections that may be more practical to follow.",
+          "captionText": "The Earth's rotation provides a natural basis for this arrangement. A full circle is three hundred and sixty degrees. Divide that by twenty-four hours and you get fifteen degrees of longitude per hour, on average. That doesn't mean every actual boundary has to follow a straight meridian. People live in communities with political boundaries and transportation connections that may be more practical to follow.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-017",
+          "speaker": "her",
+          "text": "But the basic concept allows a large number of communities to use a small number of standards. Within a zone, a particular time on the clock means the same thing from one location to another. When you travel between zones, you account for the defined difference instead of calculating a slightly different time for every individual town.",
+          "captionText": "But the basic concept allows a large number of communities to use a small number of standards. Within a zone, a particular time on the clock means the same thing from one location to another. When you travel between zones, you account for the defined difference instead of calculating a slightly different time for every individual town.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-018",
+          "speaker": "her",
+          "text": "In eighteen eighty-one railway managers commissioned William Frederick Allen to develop a simpler arrangement. The plan proposed five zones across North America; four became the principal zones adopted across the contiguous United States: Eastern, Central, Mountain and Pacific.",
+          "captionText": "In eighteen eighty-one railway managers commissioned William Frederick Allen to develop a simpler arrangement. The plan proposed five zones across North America; four became the principal zones adopted across the contiguous United States: Eastern, Central, Mountain and Pacific.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-019",
+          "speaker": "her",
+          "text": "This was primarily an effort to make the railways work as a network. It did not require every person to have exactly the same relationship between the position of the sun and the reading on their clock.",
+          "captionText": "This was primarily an effort to make the railways work as a network. It did not require every person to have exactly the same relationship between the position of the sun and the reading on their clock.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:15",
+      "title": "The day the clocks changed",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: four US zone cards, railway station clock dials adjusting. Use schematic modern-outline map without representing exact historical boundaries."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-020",
+          "speaker": "her",
+          "text": "On November eighteenth, eighteen eighty-three, the new Standard Railway Time went into effect. As the transition reached the relevant standard noon, railways adjusted their clocks to the new arrangement. In some locations the change in clock readings meant that noon was observed twice.",
+          "captionText": "On November eighteenth, eighteen eighty-three, the new Standard Railway Time went into effect. As the transition reached the relevant standard noon, railways adjusted their clocks to the new arrangement. In some locations the change in clock readings meant that noon was observed twice.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-021",
+          "speaker": "her",
+          "text": "The scale of that event is remarkable because time feels like something natural and permanent. In fact, the particular clock reading a community agrees to use is also a social arrangement. The sun didn't change its motion on that day; the people running the railways changed the way their clocks described the passage of time.",
+          "captionText": "The scale of that event is remarkable because time feels like something natural and permanent. In fact, the particular clock reading a community agrees to use is also a social arrangement. The sun didn't change its motion on that day; the people running the railways changed the way their clocks described the passage of time.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-022",
+          "speaker": "her",
+          "text": "Not everyone welcomed the change immediately. Some people preferred local time, whether because of tradition, convenience or a belief that a distant organization should not be the authority over the local clock.",
+          "captionText": "Not everyone welcomed the change immediately. Some people preferred local time, whether because of tradition, convenience or a belief that a distant organization should not be the authority over the local clock.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-023",
+          "speaker": "her",
+          "text": "A city using a railway's time could gain practical benefits. Visitors arriving by rail could interpret the local clocks more easily, and businesses coordinating activity across a region didn't have to contend with as many standards. But those advantages came with the trade-off of letting go of something that had previously been determined locally.",
+          "captionText": "A city using a railway's time could gain practical benefits. Visitors arriving by rail could interpret the local clocks more easily, and businesses coordinating activity across a region didn't have to contend with as many standards. But those advantages came with the trade-off of letting go of something that had previously been determined locally.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-024",
+          "speaker": "him",
+          "text": "I'm still waiting for my extra lunch break.",
+          "captionText": "I'm still waiting for my extra lunch break.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-025",
+          "speaker": "her",
+          "text": "In practice, the railway system had given many Americans a reason to adopt a shared convention that was increasingly useful in ordinary life.",
+          "captionText": "In practice, the railway system had given many Americans a reason to adopt a shared convention that was increasingly useful in ordinary life.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:50",
+      "title": "Not a law yet",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: 1883 railway timetable transitions to 1918 statute illustration; distinguish industry convention from law. No copied document artwork."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-026",
+          "speaker": "her",
+          "text": "Here's something easy to overlook. The changes in eighteen eighty-three were led by the railways, not originally by a nationwide federal law regulating civil time. The new system became widely adopted, but the companies' immediate goal had been to coordinate rail operations.",
+          "captionText": "Here's something easy to overlook. The changes in eighteen eighty-three were led by the railways, not originally by a nationwide federal law regulating civil time. The new system became widely adopted, but the companies' immediate goal had been to coordinate rail operations.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-027",
+          "speaker": "her",
+          "text": "In the United States the federal Standard Time Act of nineteen eighteen established a legal framework for standard time and introduced daylight saving time. Those are related parts of timekeeping history, but they're not the same event. Standard zones define the shared reference for a region. Daylight saving time changes the clock readings seasonally in places where it is observed.",
+          "captionText": "In the United States the federal Standard Time Act of nineteen eighteen established a legal framework for standard time and introduced daylight saving time. Those are related parts of timekeeping history, but they're not the same event. Standard zones define the shared reference for a region. Daylight saving time changes the clock readings seasonally in places where it is observed.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-028",
+          "speaker": "her",
+          "text": "Today, if your train schedule or computer calendar displays a time, the shared standards that make it intelligible generally work behind the scenes. You can arrange a conversation with someone far away, and both of you can understand which moment you intended, even if your clocks display different numbers.",
+          "captionText": "Today, if your train schedule or computer calendar displays a time, the shared standards that make it intelligible generally work behind the scenes. You can arrange a conversation with someone far away, and both of you can understand which moment you intended, even if your clocks display different numbers.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-029",
+          "speaker": "her",
+          "text": "That is the value of having a shared definition. The system isn't valuable because everybody's clock says exactly the same thing. It is valuable because the difference between the clocks follows a convention that people can agree on.",
+          "captionText": "That is the value of having a shared definition. The system isn't valuable because everybody's clock says exactly the same thing. It is valuable because the difference between the clocks follows a convention that people can agree on.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:05",
+      "title": "What a clock actually means",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio two-shot, local sun clock transforms into four zone clocks; subtle tick animation."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-030",
+          "speaker": "her",
+          "text": "The next time you look at your clock, remember that a particular reading is both a measurement and an agreement. We can compare times across enormous distances because people spent generations developing the systems that allow those comparisons to work.",
+          "captionText": "The next time you look at your clock, remember that a particular reading is both a measurement and an agreement. We can compare times across enormous distances because people spent generations developing the systems that allow those comparisons to work.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-031",
+          "speaker": "her",
+          "text": "Nineteenth-century railway operators faced a very concrete version of that challenge. Changing the time on their clocks helped connect a network of places that had previously been accustomed to following much more local standards.",
+          "captionText": "Nineteenth-century railway operators faced a very concrete version of that challenge. Changing the time on their clocks helped connect a network of places that had previously been accustomed to following much more local standards.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-032",
+          "speaker": "him",
+          "text": "It turns out time zones are just what happens when nobody wants to miss the train.",
+          "captionText": "It turns out time zones are just what happens when nobody wants to miss the train.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L032-033",
+          "speaker": "her",
+          "text": "That is one of the reasons they became so useful. What other everyday convention has a surprisingly complicated history? Tell us which one we should investigate next.",
+          "captionText": "That is one of the reasons they became so useful. What other everyday convention has a surprisingly complicated history? Tell us which one we should investigate next.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

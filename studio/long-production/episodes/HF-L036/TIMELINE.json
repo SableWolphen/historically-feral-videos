@@ -1,0 +1,408 @@
+{
+  "id": "HF-L036",
+  "title": "The Box That Quietly Changed the Whole World",
+  "script": "studio/long-production/episodes/HF-L036/SCRIPT.md",
+  "scriptBlob": "1326b168c6cd3ce0d31f5722e77d089b539f27b9",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "A strangely important rectangle",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio hosts; ordinary rectangular steel container lifted from truck onto vessel by crane."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-001",
+          "speaker": "her",
+          "text": "One of the most important technologies of the twentieth century looks like a giant boring box. It has no jet engine, no display screen, and most of the time nobody even wants to know what's inside it. Yet the shipping container transformed the way goods could move between trucks, ships, railways and warehouses. A major turning point came in nineteen fifty-six when a converted ship carried fifty-eight containers from New Jersey to Texas.",
+          "captionText": "One of the most important technologies of the twentieth century looks like a giant boring box. It has no jet engine, no display screen, and most of the time nobody even wants to know what's inside it. Yet the shipping container transformed the way goods could move between trucks, ships, railways and warehouses. A major turning point came in nineteen fifty-six when a converted ship carried fifty-eight containers from New Jersey to Texas.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-002",
+          "speaker": "him",
+          "text": "This is the historical documentary where we review a rectangle.",
+          "captionText": "This is the historical documentary where we review a rectangle.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-003",
+          "speaker": "her",
+          "text": "Yes. And after hearing about what docks looked like before boxes like this were common, you might find that rectangle a lot more impressive.",
+          "captionText": "Yes. And after hearing about what docks looked like before boxes like this were common, you might find that rectangle a lot more impressive.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "Before the box",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: historical break-bulk dockworkers with bags, crates and barrels; convey goods through warehouse, dock, ship. Respect human labor."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-004",
+          "speaker": "her",
+          "text": "Until container shipping became widespread, many goods traveled on conventional cargo vessels as individual packages. Cargo could include sacks of material, wooden boxes, barrels or bundles. The people handling it had to manage enormous varieties of shapes, weights and contents.",
+          "captionText": "Until container shipping became widespread, many goods traveled on conventional cargo vessels as individual packages. Cargo could include sacks of material, wooden boxes, barrels or bundles. The people handling it had to manage enormous varieties of shapes, weights and contents.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-005",
+          "speaker": "her",
+          "text": "That cargo had to reach a dock, be loaded onto the ship, be arranged inside the vessel and eventually be unloaded again somewhere else. Depending on the journey, there could be several other transfers between warehouses, trains and trucks.",
+          "captionText": "That cargo had to reach a dock, be loaded onto the ship, be arranged inside the vessel and eventually be unloaded again somewhere else. Depending on the journey, there could be several other transfers between warehouses, trains and trucks.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-006",
+          "speaker": "her",
+          "text": "Each of those handling steps required labor and time. The people doing the work had to know how to lift and stow a mixture of objects, and the conditions could be difficult. Packages could be damaged, goods might be misplaced, and the ship itself could spend considerable time in port while loading and unloading proceeded.",
+          "captionText": "Each of those handling steps required labor and time. The people doing the work had to know how to lift and stow a mixture of objects, and the conditions could be difficult. Packages could be damaged, goods might be misplaced, and the ship itself could spend considerable time in port while loading and unloading proceeded.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-007",
+          "speaker": "her",
+          "text": "Now imagine being the company responsible for obtaining goods from one region and delivering them to another. It is not enough to own a fast ship. The total journey includes all of the time spent getting things onto the ship and all the time spent getting them off. A vessel that spends a substantial part of its working life at a dock is not producing useful travel time during that period.",
+          "captionText": "Now imagine being the company responsible for obtaining goods from one region and delivering them to another. It is not enough to own a fast ship. The total journey includes all of the time spent getting things onto the ship and all the time spent getting them off. A vessel that spends a substantial part of its working life at a dock is not producing useful travel time during that period.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-008",
+          "speaker": "her",
+          "text": "The underlying problem was that all those packages were being handled as separate items by the different parts of the transport system. What would happen if a large group of them could instead travel as one compatible unit?",
+          "captionText": "The underlying problem was that all those packages were being handled as separate items by the different parts of the transport system. What would happen if a large group of them could instead travel as one compatible unit?",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:20",
+      "title": "The trucking entrepreneur",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original comic period truck, Malcolm McLean as historical illustrated character at waterfront. No fabricated dialogue."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-009",
+          "speaker": "her",
+          "text": "Malcolm McLean developed his career through the trucking business. His experience exposed him to the difficulties of transferring cargo between different forms of transportation. A story frequently repeated in histories of containerization describes his frustration at waiting while cargo was handled at the port of Hoboken in the nineteen thirties.",
+          "captionText": "Malcolm McLean developed his career through the trucking business. His experience exposed him to the difficulties of transferring cargo between different forms of transportation. A story frequently repeated in histories of containerization describes his frustration at waiting while cargo was handled at the port of Hoboken in the nineteen thirties.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-010",
+          "speaker": "her",
+          "text": "Whether we picture that moment as a sudden revelation or as one part of a much longer business experience, the basic insight makes sense. The truck was already carrying goods in a container-like trailer. Instead of removing the goods from the trailer and loading every package onto a vessel individually, why not find a way to move the larger unit between the two modes of transportation?",
+          "captionText": "Whether we picture that moment as a sudden revelation or as one part of a much longer business experience, the basic insight makes sense. The truck was already carrying goods in a container-like trailer. Instead of removing the goods from the trailer and loading every package onto a vessel individually, why not find a way to move the larger unit between the two modes of transportation?",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-011",
+          "speaker": "her",
+          "text": "The trick was not merely making a large box. Various forms of cargo containers had existed before McLean's experience. The challenge was arranging a maritime and land-transport operation that could use compatible containers as a regular part of its business.",
+          "captionText": "The trick was not merely making a large box. Various forms of cargo containers had existed before McLean's experience. The challenge was arranging a maritime and land-transport operation that could use compatible containers as a regular part of its business.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-012",
+          "speaker": "her",
+          "text": "McLean eventually acquired a shipping operation and invested in the equipment necessary to put that idea into practice. The arrangement meant that a filled container could be separated from its truck chassis and carried aboard a ship.",
+          "captionText": "McLean eventually acquired a shipping operation and invested in the equipment necessary to put that idea into practice. The arrangement meant that a filled container could be separated from its truck chassis and carried aboard a ship.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-013",
+          "speaker": "him",
+          "text": "The box isn't the innovation. Getting the truck, ship and box to agree with each other is.",
+          "captionText": "The box isn't the innovation. Getting the truck, ship and box to agree with each other is.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-014",
+          "speaker": "her",
+          "text": "That's a big part of it. Compatibility is absolutely crucial to the story.",
+          "captionText": "That's a big part of it. Compatibility is absolutely crucial to the story.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:50",
+      "title": "The voyage of the Ideal-X",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: map Newark to Houston, schematic Atlantic/Gulf route; deck of converted tanker carrying containers. Label 1956."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-015",
+          "speaker": "her",
+          "text": "In April of nineteen fifty-six, the converted tanker Ideal-X left Port Newark with fifty-eight containers bound for Houston. This is widely recognized as a landmark in the development of modern maritime container shipping.",
+          "captionText": "In April of nineteen fifty-six, the converted tanker Ideal-X left Port Newark with fifty-eight containers bound for Houston. This is widely recognized as a landmark in the development of modern maritime container shipping.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-016",
+          "speaker": "her",
+          "text": "Consider the difference between that arrangement and conventional break-bulk cargo handling. The individual goods were placed inside a transport unit that could be lifted aboard the ship. At the destination, the container could be transferred to a compatible truck chassis for its next journey.",
+          "captionText": "Consider the difference between that arrangement and conventional break-bulk cargo handling. The individual goods were placed inside a transport unit that could be lifted aboard the ship. At the destination, the container could be transferred to a compatible truck chassis for its next journey.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-017",
+          "speaker": "her",
+          "text": "The contents did not have to be unloaded and reloaded individually simply because the mode of transportation had changed. That meant the people organizing the transportation could manage quantities of goods in larger standardized groups.",
+          "captionText": "The contents did not have to be unloaded and reloaded individually simply because the mode of transportation had changed. That meant the people organizing the transportation could manage quantities of goods in larger standardized groups.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-018",
+          "speaker": "her",
+          "text": "The experiment was the beginning of an expanding commercial operation, eventually known as Sea-Land. Containerization did not sweep across every port simultaneously. It needed firms willing to invest and demonstrate the financial advantages, alongside other organizations that would agree to handle the containers.",
+          "captionText": "The experiment was the beginning of an expanding commercial operation, eventually known as Sea-Land. Containerization did not sweep across every port simultaneously. It needed firms willing to invest and demonstrate the financial advantages, alongside other organizations that would agree to handle the containers.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-019",
+          "speaker": "her",
+          "text": "Ports themselves also had to change. A waterfront that had been organized around warehouses and the manual handling of individual packages was not necessarily arranged for moving large containers around efficiently. Cranes, space for storing containers, suitable road and rail connections, and compatible carrying equipment all became increasingly important.",
+          "captionText": "Ports themselves also had to change. A waterfront that had been organized around warehouses and the manual handling of individual packages was not necessarily arranged for moving large containers around efficiently. Cranes, space for storing containers, suitable road and rail connections, and compatible carrying equipment all became increasingly important.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:20",
+      "title": "A system, not just a box",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: animated original icons show a single container passing warehouse → tractor-trailer → port crane → ship → rail/truck → destination. No seals or identification details beyond labels."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-020",
+          "speaker": "her",
+          "text": "One of the striking things about containerization is that the container has to interact with many different systems before the advantage can be realized. The truck has to carry it, the crane has to lift it, the ship has to accommodate it, and the facilities on land have to handle and store it.",
+          "captionText": "One of the striking things about containerization is that the container has to interact with many different systems before the advantage can be realized. The truck has to carry it, the crane has to lift it, the ship has to accommodate it, and the facilities on land have to handle and store it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-021",
+          "speaker": "her",
+          "text": "Standardization made it much more practical for different organizations to invest in compatible equipment. When companies agree about the main interfaces of a shipping unit, the unit can continue through a network of transport modes without a complete change of packaging at every stage.",
+          "captionText": "Standardization made it much more practical for different organizations to invest in compatible equipment. When companies agree about the main interfaces of a shipping unit, the unit can continue through a network of transport modes without a complete change of packaging at every stage.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-022",
+          "speaker": "her",
+          "text": "That is what people mean when they talk about intermodal transportation. Different modes of transportation cooperate to complete a journey. The shipment can move through a succession of vehicles, even when the contents remain grouped in the same protected unit.",
+          "captionText": "That is what people mean when they talk about intermodal transportation. Different modes of transportation cooperate to complete a journey. The shipment can move through a succession of vehicles, even when the contents remain grouped in the same protected unit.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-023",
+          "speaker": "her",
+          "text": "Port Newark's history describes the development of a dedicated container terminal at nearby Elizabeth in the nineteen sixties. This reflects the wider transformation that was taking place. The docks, vehicles and the arrangement of goods within a vessel all had to evolve around the idea of moving these cargo units at scale.",
+          "captionText": "Port Newark's history describes the development of a dedicated container terminal at nearby Elizabeth in the nineteen sixties. This reflects the wider transformation that was taking place. The docks, vehicles and the arrangement of goods within a vessel all had to evolve around the idea of moving these cargo units at scale.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-024",
+          "speaker": "him",
+          "text": "Someone finally realized you could move the whole grocery bag instead of taking every item out each time you changed cars.",
+          "captionText": "Someone finally realized you could move the whole grocery bag instead of taking every item out each time you changed cars.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-025",
+          "speaker": "her",
+          "text": "Exactly, provided every car, ship and crane can handle the bag.",
+          "captionText": "Exactly, provided every car, ship and crane can handle the bag.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:55",
+      "title": "The hidden consequences",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: comic comparison of old waterfront labor and modern cranes; show shift in infrastructure, not simplistic worker replacement."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-026",
+          "speaker": "her",
+          "text": "As containerization spread, the economics of transporting goods changed. Reduced handling and faster turnaround could make certain journeys more efficient. Businesses looking for suppliers and customers in different regions had new opportunities to organize their operations at larger geographic scales.",
+          "captionText": "As containerization spread, the economics of transporting goods changed. Reduced handling and faster turnaround could make certain journeys more efficient. Businesses looking for suppliers and customers in different regions had new opportunities to organize their operations at larger geographic scales.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-027",
+          "speaker": "her",
+          "text": "But those efficiencies produced changes for workers and communities as well. Ports needed new equipment, new skills and new facilities. A dock that had once relied heavily on moving individual packages by hand was gradually doing a different kind of work.",
+          "captionText": "But those efficiencies produced changes for workers and communities as well. Ports needed new equipment, new skills and new facilities. A dock that had once relied heavily on moving individual packages by hand was gradually doing a different kind of work.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-028",
+          "speaker": "her",
+          "text": "The shipping container did not create international trade. Ships had carried valuable goods across seas for centuries. Nor did it alone create every feature of the modern global economy. It did make one of the most difficult parts of connecting different forms of transportation much more manageable.",
+          "captionText": "The shipping container did not create international trade. Ships had carried valuable goods across seas for centuries. Nor did it alone create every feature of the modern global economy. It did make one of the most difficult parts of connecting different forms of transportation much more manageable.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-029",
+          "speaker": "her",
+          "text": "When you buy an object manufactured far away, you rarely get to see the process that brought it to your region. It might have traveled through a long succession of facilities and vehicles. That's part of what makes the container so remarkable: it's an everyday technology whose importance is easiest to miss when it works well.",
+          "captionText": "When you buy an object manufactured far away, you rarely get to see the process that brought it to your region. It might have traveled through a long succession of facilities and vehicles. That's part of what makes the container so remarkable: it's an everyday technology whose importance is easiest to miss when it works well.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:10",
+      "title": "The best kind of boring",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original studio two-shot; stacked containers become outline grid behind hosts."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-030",
+          "speaker": "her",
+          "text": "The container illustrates why progress sometimes comes from making systems agree rather than inventing something with thousands of complicated moving parts. A rectangular cargo box might not look like a revolutionary piece of machinery, but organizing global transportation around compatible boxes transformed what moving goods could involve.",
+          "captionText": "The container illustrates why progress sometimes comes from making systems agree rather than inventing something with thousands of complicated moving parts. A rectangular cargo box might not look like a revolutionary piece of machinery, but organizing global transportation around compatible boxes transformed what moving goods could involve.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-031",
+          "speaker": "him",
+          "text": "Fine. I'll give the rectangle five stars.",
+          "captionText": "Fine. I'll give the rectangle five stars.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L036-032",
+          "speaker": "her",
+          "text": "And somewhere a crane operator is rolling their eyes at you. What surprisingly ordinary object changed the world more than most people realize? Let us know and we'll see you next time.",
+          "captionText": "And somewhere a crane operator is rolling their eyes at you. What surprisingly ordinary object changed the world more than most people realize? Let us know and we'll see you next time.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

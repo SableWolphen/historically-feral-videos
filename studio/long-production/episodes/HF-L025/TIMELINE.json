@@ -1,0 +1,358 @@
+{
+  "id": "HF-L025",
+  "title": "London Built a Railway Just for the Dead",
+  "script": "studio/long-production/episodes/HF-L025/SCRIPT.md",
+  "scriptBlob": "377efae07aab975f085a52c12b5c5d8f97f87186",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "A very different railway ticket",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Original studio two-shot, then Victorian train exterior with a discreet funeral symbol and destination Brookwood."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-001",
+          "speaker": "her",
+          "text": "Victorian London once had a railway service specifically designed to carry the dead to a cemetery. There were tickets for the mourners, there were different classes of travel, and the train took the coffin out of the crowded city. No, it was not a Halloween attraction. It was a practical response to a surprisingly difficult problem.",
+          "captionText": "Victorian London once had a railway service specifically designed to carry the dead to a cemetery. There were tickets for the mourners, there were different classes of travel, and the train took the coffin out of the crowded city. No, it was not a Halloween attraction. It was a practical response to a surprisingly difficult problem.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-002",
+          "speaker": "him",
+          "text": "I'm assuming the customer satisfaction surveys were fairly limited.",
+          "captionText": "I'm assuming the customer satisfaction surveys were fairly limited.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-003",
+          "speaker": "her",
+          "text": "I am talking about a real railway that offered families a way to bury someone with dignity. Its existence sounds unusual today, but to understand why it was built, we need to look at what was happening in London.",
+          "captionText": "I am talking about a real railway that offered families a way to bury someone with dignity. Its existence sounds unusual today, but to understand why it was built, we need to look at what was happening in London.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "When a city runs out of burial space",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Simplified nineteenth-century street and expanding building silhouettes, then crowded churchyard shown from above with no disturbing imagery. Growth indicated qualitatively."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-004",
+          "speaker": "her",
+          "text": "In the nineteenth century, London grew at a staggering rate. More people meant more houses, more traffic, more demand for clean water, and more pressure on a resource that nobody likes to discuss at city council meetings: land for burials. Many existing burial grounds were completely inadequate for the population they served.",
+          "captionText": "In the nineteenth century, London grew at a staggering rate. More people meant more houses, more traffic, more demand for clean water, and more pressure on a resource that nobody likes to discuss at city council meetings: land for burials. Many existing burial grounds were completely inadequate for the population they served.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-005",
+          "speaker": "her",
+          "text": "Investigations and public concern connected crowded burial grounds with sanitation problems. Epidemics added urgency to debates about the city's health. The solution wasn't simply to dig deeper or make a few extra places between houses. Burial practices and the way a rapidly growing city used its land needed to change.",
+          "captionText": "Investigations and public concern connected crowded burial grounds with sanitation problems. Epidemics added urgency to debates about the city's health. The solution wasn't simply to dig deeper or make a few extra places between houses. Burial practices and the way a rapidly growing city used its land needed to change.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-006",
+          "speaker": "him",
+          "text": "So even when you finally stopped paying rent, London still had a housing shortage.",
+          "captionText": "So even when you finally stopped paying rent, London still had a housing shortage.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-007",
+          "speaker": "her",
+          "text": "That's a very modern way of putting it. Several new burial grounds were established beyond the most crowded districts, but distance created its own problem. How would a family get to a cemetery well away from their home? How could a coffin be transported efficiently and respectfully? The answer came from one of the great technologies of the Victorian age.",
+          "captionText": "That's a very modern way of putting it. Several new burial grounds were established beyond the most crowded districts, but distance created its own problem. How would a family get to a cemetery well away from their home? How could a coffin be transported efficiently and respectfully? The answer came from one of the great technologies of the Victorian age.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:05",
+      "title": "A cemetery in the countryside",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Schematic rail map from London to Brookwood near Woking, labelled not to scale. Trees and open land in a calm comic scene."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-008",
+          "speaker": "her",
+          "text": "The railway had already transformed how people and goods moved. Instead of requiring a long, uncomfortable journey by road, a train could cover a considerable distance much more efficiently. Promoters imagined using existing railway connections to serve a huge cemetery in the Surrey countryside. Parliamentary approval followed in eighteen fifty-two, and the new cemetery at Brookwood opened in eighteen fifty-four.",
+          "captionText": "The railway had already transformed how people and goods moved. Instead of requiring a long, uncomfortable journey by road, a train could cover a considerable distance much more efficiently. Promoters imagined using existing railway connections to serve a huge cemetery in the Surrey countryside. Parliamentary approval followed in eighteen fifty-two, and the new cemetery at Brookwood opened in eighteen fifty-four.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-009",
+          "speaker": "her",
+          "text": "This was not simply a field at the end of a line. The project aimed to provide a long-term alternative to the overcrowded burial grounds of the metropolis. The cemetery incorporated landscaped areas and room for different religious traditions. The railway connection meant the seemingly remote location could still be reached from the city.",
+          "captionText": "This was not simply a field at the end of a line. The project aimed to provide a long-term alternative to the overcrowded burial grounds of the metropolis. The cemetery incorporated landscaped areas and room for different religious traditions. The railway connection meant the seemingly remote location could still be reached from the city.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-010",
+          "speaker": "him",
+          "text": "An ambitious new railway, built around the one journey nobody wants to make twice.",
+          "captionText": "An ambitious new railway, built around the one journey nobody wants to make twice.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-011",
+          "speaker": "her",
+          "text": "That's precisely why the design mattered. The people using it were not ordinary visitors on a fun day out. Many were dealing with the worst day of their lives. The station and railway had to make that experience manageable.",
+          "captionText": "That's precisely why the design mattered. The people using it were not ordinary visitors on a fun day out. Many were dealing with the worst day of their lives. The station and railway had to make that experience manageable.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:15",
+      "title": "The station designed for grief",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Comic architectural diagram: discreet entrance, waiting room, platform, private service rooms; small labels, no literal plan claimed."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-012",
+          "speaker": "her",
+          "text": "A special London terminus opened near the railway station we now call Waterloo. It was designed with funeral parties in mind. Families could use waiting rooms, and facilities were available for funeral preparations. A lift helped move coffins to the platform. The design limited unnecessary public attention and provided more privacy than an ordinary station full of commuters might offer.",
+          "captionText": "A special London terminus opened near the railway station we now call Waterloo. It was designed with funeral parties in mind. Families could use waiting rooms, and facilities were available for funeral preparations. A lift helped move coffins to the platform. The design limited unnecessary public attention and provided more privacy than an ordinary station full of commuters might offer.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-013",
+          "speaker": "her",
+          "text": "Picture a family arriving at such a place. They have already arranged the funeral and need to make the journey to the burial ground. The last thing they want is to struggle with unfamiliar logistics. A dedicated system could coordinate the movement of the coffin and the people who came to accompany it. In that regard, building a special railway terminus was an attempt to turn a difficult personal journey into a more predictable service.",
+          "captionText": "Picture a family arriving at such a place. They have already arranged the funeral and need to make the journey to the burial ground. The last thing they want is to struggle with unfamiliar logistics. A dedicated system could coordinate the movement of the coffin and the people who came to accompany it. In that regard, building a special railway terminus was an attempt to turn a difficult personal journey into a more predictable service.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-014",
+          "speaker": "him",
+          "text": "Victorian logistics, but for once I can see why the paperwork mattered.",
+          "captionText": "Victorian logistics, but for once I can see why the paperwork mattered.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-015",
+          "speaker": "her",
+          "text": "The first services began in November of eighteen fifty-four. Trains used existing mainline tracks for much of their route and then a branch to reach the cemetery. That was the clever part. The company didn't need to invent a completely new transport technology. It adapted a system already capable of moving people and cargo to a particular public need.",
+          "captionText": "The first services began in November of eighteen fifty-four. Trains used existing mainline tracks for much of their route and then a branch to reach the cemetery. That was the clever part. The company didn't need to invent a completely new transport technology. It adapted a system already capable of moving people and cargo to a particular public need.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "4:35",
+      "title": "Even the Victorian dead had class distinctions",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Three ticket classes with modest design variations. No people in distress used as comedy. Two distinct cemetery station labels."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-016",
+          "speaker": "her",
+          "text": "Now comes the detail that makes the story so unmistakably Victorian. The service reflected the class distinctions of the era. Funeral parties could travel in different classes, with different levels of privacy and accommodation. There were separate waiting arrangements for customers purchasing more expensive services. The differences did not end at the train. The cemetery provided areas associated with different religious traditions, and two stations served different sections.",
+          "captionText": "Now comes the detail that makes the story so unmistakably Victorian. The service reflected the class distinctions of the era. Funeral parties could travel in different classes, with different levels of privacy and accommodation. There were separate waiting arrangements for customers purchasing more expensive services. The differences did not end at the train. The cemetery provided areas associated with different religious traditions, and two stations served different sections.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-017",
+          "speaker": "him",
+          "text": "You could finally escape your social calendar, but apparently not the class system.",
+          "captionText": "You could finally escape your social calendar, but apparently not the class system.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-018",
+          "speaker": "her",
+          "text": "That's the irony. It seems strange now, but class and religious distinctions were embedded in much of everyday Victorian life. What matters is not to pretend every passenger had an identical experience. For people with fewer resources, Brookwood could still offer an individual burial plot. In a city where space and money were closely tied to the kind of funeral a person could receive, that was important.",
+          "captionText": "That's the irony. It seems strange now, but class and religious distinctions were embedded in much of everyday Victorian life. What matters is not to pretend every passenger had an identical experience. For people with fewer resources, Brookwood could still offer an individual burial plot. In a city where space and money were closely tied to the kind of funeral a person could receive, that was important.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-019",
+          "speaker": "her",
+          "text": "The story is a reminder that inventions are not created in isolation. They inherit the society that builds them. The Necropolis Railway used modern engineering, but its tickets, rooms and stations also embodied the assumptions and institutions of nineteenth-century Britain.",
+          "captionText": "The story is a reminder that inventions are not created in isolation. They inherit the society that builds them. The Necropolis Railway used modern engineering, but its tickets, rooms and stations also embodied the assumptions and institutions of nineteenth-century Britain.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:00",
+      "title": "A new terminus, and then the end of the line",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Original-style exterior of Westminster Bridge Road building in 1902; on-screen transition from “1854” to “1902” to “1941: service ends.” No depiction or reconstruction of wartime attack."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-020",
+          "speaker": "her",
+          "text": "As Waterloo expanded, the funeral railway moved to another terminus on Westminster Bridge Road in nineteen oh two. The replacement building retained facilities for different classes of funeral parties, with the company's offices above. It is astonishing to think that what now sounds like a quirky footnote once required enough space and planning to be considered during the development of one of London's major railway stations.",
+          "captionText": "As Waterloo expanded, the funeral railway moved to another terminus on Westminster Bridge Road in nineteen oh two. The replacement building retained facilities for different classes of funeral parties, with the company's offices above. It is astonishing to think that what now sounds like a quirky footnote once required enough space and planning to be considered during the development of one of London's major railway stations.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-021",
+          "speaker": "her",
+          "text": "The dedicated service continued into the twentieth century, but circumstances changed. Its terminus suffered severe wartime damage in nineteen forty-one. The funeral railway did not reopen as a dedicated service after that, and the company concluded that restoration was not financially worthwhile.",
+          "captionText": "The dedicated service continued into the twentieth century, but circumstances changed. Its terminus suffered severe wartime damage in nineteen forty-one. The funeral railway did not reopen as a dedicated service after that, and the company concluded that restoration was not financially worthwhile.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-022",
+          "speaker": "him",
+          "text": "The end of a very specialized piece of London's railway history.",
+          "captionText": "The end of a very specialized piece of London's railway history.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-023",
+          "speaker": "her",
+          "text": "The surviving frontage of the London building and the cemetery itself remind visitors of the system. Brookwood is still a place of remembrance, and its unusual connection with the railway forms part of its history. The old dedicated platforms aren't operating as funeral stations now. The cemetery can be approached from the ordinary rail network.",
+          "captionText": "The surviving frontage of the London building and the cemetery itself remind visitors of the system. Brookwood is still a place of remembrance, and its unusual connection with the railway forms part of its history. The old dedicated platforms aren't operating as funeral stations now. The cemetery can be approached from the ordinary rail network.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "7:25",
+      "title": "A strange solution, for a human problem",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Original studio, then calm wide shot of train passing into green countryside. Final prompt in original type treatment."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-024",
+          "speaker": "her",
+          "text": "It's tempting to hear the words funeral train and immediately imagine a spooky story. But the historical reality is much more interesting. A city confronted a painful problem created by its own success and growth. People proposed an unfamiliar solution: build a cemetery away from the overcrowded center and use a modern railway to connect it to the families who needed it.",
+          "captionText": "It's tempting to hear the words funeral train and immediately imagine a spooky story. But the historical reality is much more interesting. A city confronted a painful problem created by its own success and growth. People proposed an unfamiliar solution: build a cemetery away from the overcrowded center and use a modern railway to connect it to the families who needed it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-025",
+          "speaker": "her",
+          "text": "There were commercial interests involved, of course, and those Victorian class distinctions are hard to miss. Yet beneath the surprising details was one of the oldest human concerns: how to make an appropriate farewell possible in a world where land, money, and time are limited.",
+          "captionText": "There were commercial interests involved, of course, and those Victorian class distinctions are hard to miss. Yet beneath the surprising details was one of the oldest human concerns: how to make an appropriate farewell possible in a world where land, money, and time are limited.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-026",
+          "speaker": "him",
+          "text": "Sometimes the strangest infrastructure makes perfect sense once you hear why it was needed.",
+          "captionText": "Sometimes the strangest infrastructure makes perfect sense once you hear why it was needed.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L025-027",
+          "speaker": "her",
+          "text": "Exactly. And that is why history is so much more than a list of dates. It's a collection of solutions that people thought would work for the lives they were living. Which unusual piece of infrastructure would you like us to investigate next? We'll see you for another story.",
+          "captionText": "Exactly. And that is why history is so much more than a list of dates. It's a collection of solutions that people thought would work for the lives they were living. Which unusual piece of infrastructure would you like us to investigate next? We'll see you for another story.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

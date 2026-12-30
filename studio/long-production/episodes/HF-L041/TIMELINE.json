@@ -1,0 +1,448 @@
+{
+  "id": "HF-L041",
+  "title": "The Stone That Unlocked a Lost Writing System",
+  "script": "studio/long-production/episodes/HF-L041/SCRIPT.md",
+  "scriptBlob": "dca260a671478d06d840facbb3e2d6a81e072765",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "Three kinds of writing on one stone",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original broken slab with three clearly labeled bands (hieroglyphic, Demotic, Greek); diagram not an accurate transcription."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-001",
+          "speaker": "her",
+          "text": "A piece of a stone monument recovered in Egypt in seventeen ninety-nine helped researchers achieve something that had eluded scholars for centuries. It provided a way to begin reading ancient Egyptian hieroglyphs. The stone was covered in writing, but what made it so useful was that related versions of the same message were recorded in three different scripts.",
+          "captionText": "A piece of a stone monument recovered in Egypt in seventeen ninety-nine helped researchers achieve something that had eluded scholars for centuries. It provided a way to begin reading ancient Egyptian hieroglyphs. The stone was covered in writing, but what made it so useful was that related versions of the same message were recorded in three different scripts.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-002",
+          "speaker": "him",
+          "text": "Finally, an ancient document with something resembling instructions.",
+          "captionText": "Finally, an ancient document with something resembling instructions.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-003",
+          "speaker": "her",
+          "text": "And even with those instructions, deciphering them took years. The Rosetta Stone is one of the most famous examples in history of how information from one writing system can help us understand another.",
+          "captionText": "And even with those instructions, deciphering them took years. The Rosetta Stone is one of the most famous examples in history of how information from one writing system can help us understand another.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "The decree",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original illustration of Ptolemaic Egypt, officials preparing an inscription for a stone monument. Label 196 BCE. No fabricated royal speech."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-004",
+          "speaker": "her",
+          "text": "The stone is not an ancient textbook designed to teach someone Egyptian. The basic text dates to one hundred and ninety-six before the common era, during the rule of Ptolemy the Fifth. It records a decree issued by Egyptian priests concerning honors associated with the king and his rule.",
+          "captionText": "The stone is not an ancient textbook designed to teach someone Egyptian. The basic text dates to one hundred and ninety-six before the common era, during the rule of Ptolemy the Fifth. It records a decree issued by Egyptian priests concerning honors associated with the king and his rule.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-005",
+          "speaker": "her",
+          "text": "The Ptolemaic period was a time in which Egyptian and Greek cultural traditions interacted closely. Different kinds of written communication served different purposes. Greek was important in the administration of the period, while Egyptian writing traditions included the formal monumental hieroglyphic script and another script known as Demotic.",
+          "captionText": "The Ptolemaic period was a time in which Egyptian and Greek cultural traditions interacted closely. Different kinds of written communication served different purposes. Greek was important in the administration of the period, while Egyptian writing traditions included the formal monumental hieroglyphic script and another script known as Demotic.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-006",
+          "speaker": "her",
+          "text": "The decree was recorded in all three. That was useful in its original historical setting because relevant audiences could encounter the information in written forms appropriate to them. Centuries later, however, it would acquire a very different function.",
+          "captionText": "The decree was recorded in all three. That was useful in its original historical setting because relevant audiences could encounter the information in written forms appropriate to them. Centuries later, however, it would acquire a very different function.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-007",
+          "speaker": "her",
+          "text": "The particular stone we know today is damaged, and what survives is a portion of the original monument. The texts are incomplete in places, but enough material remained to allow scholars to compare the different written versions.",
+          "captionText": "The particular stone we know today is damaged, and what survives is a portion of the original monument. The texts are incomplete in places, but enough material remained to allow scholars to compare the different written versions.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-008",
+          "speaker": "her",
+          "text": "Imagine the significance of a stone whose contents can be approached from the direction of a language that researchers already understand. The inscription became a crucial piece of comparison evidence, rather than a mysterious collection of symbols standing alone.",
+          "captionText": "Imagine the significance of a stone whose contents can be approached from the direction of a language that researchers already understand. The inscription became a crucial piece of comparison evidence, rather than a mysterious collection of symbols standing alone.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:15",
+      "title": "Discovery and distribution",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: schematic Nile Delta map with Rashid/Rosetta labeled; original historical drawing of recovered fragment. No depiction of battle or military tactics."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-009",
+          "speaker": "her",
+          "text": "The fragment was recovered near Rashid, also known historically by the name Rosetta, during the French expedition to Egypt in seventeen ninety-nine. Scholars associated with the expedition recognized the extraordinary potential of the inscription.",
+          "captionText": "The fragment was recovered near Rashid, also known historically by the name Rosetta, during the French expedition to Egypt in seventeen ninety-nine. Scholars associated with the expedition recognized the extraordinary potential of the inscription.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-010",
+          "speaker": "her",
+          "text": "Copies of the writing helped researchers beyond the immediate location of the stone investigate the text. Eventually the original object came into British possession in the context of the conflict between France and Britain, and it subsequently entered the British Museum.",
+          "captionText": "Copies of the writing helped researchers beyond the immediate location of the stone investigate the text. Eventually the original object came into British possession in the context of the conflict between France and Britain, and it subsequently entered the British Museum.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-011",
+          "speaker": "her",
+          "text": "There is an important distinction between the ancient Egyptian object itself and the later history of the investigations carried out on it in Europe. The knowledge recorded on the stone originated in Egypt, and archaeologists and historians continue to work with a vast body of Egyptian evidence that extends far beyond this single artifact.",
+          "captionText": "There is an important distinction between the ancient Egyptian object itself and the later history of the investigations carried out on it in Europe. The knowledge recorded on the stone originated in Egypt, and archaeologists and historians continue to work with a vast body of Egyptian evidence that extends far beyond this single artifact.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-012",
+          "speaker": "her",
+          "text": "The circumstances under which objects from Egypt moved into foreign collections have also generated enduring questions about cultural heritage and ownership. An account of the stone's scientific significance should not erase its Egyptian origin or the historical circumstances of its removal.",
+          "captionText": "The circumstances under which objects from Egypt moved into foreign collections have also generated enduring questions about cultural heritage and ownership. An account of the stone's scientific significance should not erase its Egyptian origin or the historical circumstances of its removal.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-013",
+          "speaker": "him",
+          "text": "Finding something important doesn't make its earlier history disappear.",
+          "captionText": "Finding something important doesn't make its earlier history disappear.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-014",
+          "speaker": "her",
+          "text": "Exactly.",
+          "captionText": "Exactly.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:45",
+      "title": "Comparing what you know with what you don't",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: abstract comparison of known Greek passage and other text bands. Use generic marks; avoid invented hieroglyph translation. Royal names marked as schematic cartouches."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-015",
+          "speaker": "her",
+          "text": "Scholars could read the Greek inscription and identify information in it, including the name of the king. If related versions of the decree were written in the other scripts, those versions ought to contain some of the same information.",
+          "captionText": "Scholars could read the Greek inscription and identify information in it, including the name of the king. If related versions of the decree were written in the other scripts, those versions ought to contain some of the same information.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-016",
+          "speaker": "her",
+          "text": "That provides a starting point, but it is still a complicated problem. You cannot simply assume that each Greek word will correspond to one Egyptian sign, or that the words will appear in exactly the same order. Languages organize information differently, and their writing systems use different conventions.",
+          "captionText": "That provides a starting point, but it is still a complicated problem. You cannot simply assume that each Greek word will correspond to one Egyptian sign, or that the words will appear in exactly the same order. Languages organize information differently, and their writing systems use different conventions.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-017",
+          "speaker": "her",
+          "text": "A particularly useful clue involved royal names written inside oval groupings known as cartouches. If researchers could identify signs within a recognized name, they could start examining whether the same signs appeared consistently in other names or other parts of a text.",
+          "captionText": "A particularly useful clue involved royal names written inside oval groupings known as cartouches. If researchers could identify signs within a recognized name, they could start examining whether the same signs appeared consistently in other names or other parts of a text.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-018",
+          "speaker": "her",
+          "text": "The English scholar Thomas Young made important progress in investigating the relationship between the scripts and identifying signs associated with royal names, including Ptolemy. But finding some correspondences was only part of deciphering the writing system.",
+          "captionText": "The English scholar Thomas Young made important progress in investigating the relationship between the scripts and identifying signs associated with royal names, including Ptolemy. But finding some correspondences was only part of deciphering the writing system.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-019",
+          "speaker": "her",
+          "text": "At the time, interpretations of hieroglyphs often focused on their pictorial appearance and symbolic possibilities. A successful account of the script needed to explain how signs could also represent the sounds of words.",
+          "captionText": "At the time, interpretations of hieroglyphs often focused on their pictorial appearance and symbolic possibilities. A successful account of the script needed to explain how signs could also represent the sounds of words.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-020",
+          "speaker": "him",
+          "text": "Looking at a picture and assuming it always means the thing pictured would be a pretty big problem.",
+          "captionText": "Looking at a picture and assuming it always means the thing pictured would be a pretty big problem.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-021",
+          "speaker": "her",
+          "text": "Right. A sign's function depends on the conventions of the writing system, not simply on what the shape reminds you of.",
+          "captionText": "Right. A sign's function depends on the conventions of the writing system, not simply on what the shape reminds you of.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:15",
+      "title": "Champollion and the language behind the signs",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: illustrated Jean-François Champollion comparing copied inscriptions and language notes, Coptic labeled as descendant language."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-022",
+          "speaker": "her",
+          "text": "Jean-François Champollion had spent years studying languages and Egyptian history. His knowledge of Coptic, a later stage descended from ancient Egyptian, was particularly important in his investigation. It provided linguistic evidence that could help him connect the writing on ancient monuments with a language that could still be studied.",
+          "captionText": "Jean-François Champollion had spent years studying languages and Egyptian history. His knowledge of Coptic, a later stage descended from ancient Egyptian, was particularly important in his investigation. It provided linguistic evidence that could help him connect the writing on ancient monuments with a language that could still be studied.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-023",
+          "speaker": "her",
+          "text": "Champollion worked with the evidence of royal names, the relationships between signs and their sounds, and comparisons with other Egyptian inscriptions. He recognized that hieroglyphic writing combined signs with various functions rather than operating as a simple collection of pictorial symbols or a straightforward alphabet.",
+          "captionText": "Champollion worked with the evidence of royal names, the relationships between signs and their sounds, and comparisons with other Egyptian inscriptions. He recognized that hieroglyphic writing combined signs with various functions rather than operating as a simple collection of pictorial symbols or a straightforward alphabet.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-024",
+          "speaker": "her",
+          "text": "In eighteen twenty-two he announced a major breakthrough in understanding the script. His work and subsequent publications presented a coherent way of explaining important aspects of the writing system.",
+          "captionText": "In eighteen twenty-two he announced a major breakthrough in understanding the script. His work and subsequent publications presented a coherent way of explaining important aspects of the writing system.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-025",
+          "speaker": "her",
+          "text": "The breakthrough was the result of many years of scholarship and the contributions of more than one researcher. The Rosetta Stone offered a crucial piece of evidence, but the process of decipherment also required comparisons with other texts and knowledge of Egyptian linguistic traditions.",
+          "captionText": "The breakthrough was the result of many years of scholarship and the contributions of more than one researcher. The Rosetta Stone offered a crucial piece of evidence, but the process of decipherment also required comparisons with other texts and knowledge of Egyptian linguistic traditions.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-026",
+          "speaker": "her",
+          "text": "Once the method could be applied more widely, its significance extended far beyond those particular words carved in the stone.",
+          "captionText": "Once the method could be applied more widely, its significance extended far beyond those particular words carved in the stone.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:50",
+      "title": "Why the breakthrough mattered",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original comic scene of historical scholars reading different inscriptions; visual transition from inaccessible writing to interpreted records without fabricated sample text."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-027",
+          "speaker": "her",
+          "text": "Understanding a long-unused writing system opens access to more of the historical evidence left by the people who used it. Monuments contain messages about beliefs, rulers and public events. Other kinds of Egyptian writing preserve records of religious activity, literature, administration and aspects of everyday life.",
+          "captionText": "Understanding a long-unused writing system opens access to more of the historical evidence left by the people who used it. Monuments contain messages about beliefs, rulers and public events. Other kinds of Egyptian writing preserve records of religious activity, literature, administration and aspects of everyday life.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-028",
+          "speaker": "her",
+          "text": "Before the script could be read reliably, researchers had to approach many such sources through their visible appearance and the information available from different traditions. Decipherment made it possible to investigate the words themselves.",
+          "captionText": "Before the script could be read reliably, researchers had to approach many such sources through their visible appearance and the information available from different traditions. Decipherment made it possible to investigate the words themselves.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-029",
+          "speaker": "her",
+          "text": "This does not mean all ancient Egyptian writing suddenly became easy to read. The language and script developed over long periods, and surviving texts can be damaged or difficult to interpret. Scholars continue to study the meanings and contexts of particular texts.",
+          "captionText": "This does not mean all ancient Egyptian writing suddenly became easy to read. The language and script developed over long periods, and surviving texts can be damaged or difficult to interpret. Scholars continue to study the meanings and contexts of particular texts.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-030",
+          "speaker": "her",
+          "text": "The importance of the Rosetta Stone lies in its role as a key piece of evidence in a much larger process. The fact that the three versions of the decree existed together made it possible to form and test hypotheses about the relationship between the signs and their meanings.",
+          "captionText": "The importance of the Rosetta Stone lies in its role as a key piece of evidence in a much larger process. The fact that the three versions of the decree existed together made it possible to form and test hypotheses about the relationship between the signs and their meanings.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-031",
+          "speaker": "him",
+          "text": "Amazing what happens when the original writers accidentally leave future researchers a comparison sheet.",
+          "captionText": "Amazing what happens when the original writers accidentally leave future researchers a comparison sheet.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-032",
+          "speaker": "her",
+          "text": "The people creating the inscription had their own purposes. The help it offered us centuries later was an unexpected legacy.",
+          "captionText": "The people creating the inscription had their own purposes. The help it offered us centuries later was an unexpected legacy.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:05",
+      "title": "The power of comparison",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio two-shot; original slab silhouette with three labelled strips."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-033",
+          "speaker": "her",
+          "text": "The Rosetta Stone demonstrates why historical evidence can become more valuable when it is examined in relation to other evidence. A piece of writing that could not be understood alone became something researchers could study through comparisons with known texts.",
+          "captionText": "The Rosetta Stone demonstrates why historical evidence can become more valuable when it is examined in relation to other evidence. A piece of writing that could not be understood alone became something researchers could study through comparisons with known texts.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-034",
+          "speaker": "her",
+          "text": "The breakthrough required knowledge of languages, careful observation and methods that could be checked against other inscriptions. The stone helped make that progress possible, and the results gave generations of scholars a new way to engage with ancient Egyptian history.",
+          "captionText": "The breakthrough required knowledge of languages, careful observation and methods that could be checked against other inscriptions. The stone helped make that progress possible, and the results gave generations of scholars a new way to engage with ancient Egyptian history.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-035",
+          "speaker": "him",
+          "text": "That's one impressive set of subtitles.",
+          "captionText": "That's one impressive set of subtitles.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L041-036",
+          "speaker": "her",
+          "text": "And a reminder that writing connects people across centuries. Which other discovery changed what historians could understand about the past? Tell us what you'd like us to cover.",
+          "captionText": "And a reminder that writing connects people across centuries. Which other discovery changed what historians could understand about the past? Tell us what you'd like us to cover.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

@@ -1,0 +1,378 @@
+{
+  "id": "HF-L033",
+  "title": "The Country That Skipped an Entire Friday",
+  "script": "studio/long-production/episodes/HF-L033/SCRIPT.md",
+  "scriptBlob": "364566a28eb3e093d522d759dd1e2b95c78380a0",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "Thursday, then Saturday",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original studio; calendar Thursday 29 December 2011 flips to Saturday 31 December. Friday is crossed out, not described as lost physical time."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-001",
+          "speaker": "her",
+          "text": "In December of twenty eleven, people in Samoa went to bed on a Thursday knowing that the next date on the country's calendar would be Saturday. Friday the thirtieth was being removed. It wasn't a new holiday or a mistake in a printed calendar. The government was deliberately moving the country to the other side of the International Date Line.",
+          "captionText": "In December of twenty eleven, people in Samoa went to bed on a Thursday knowing that the next date on the country's calendar would be Saturday. Friday the thirtieth was being removed. It wasn't a new holiday or a mistake in a printed calendar. The government was deliberately moving the country to the other side of the International Date Line.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-002",
+          "speaker": "him",
+          "text": "Someone finally figured out how to skip a workday without calling in sick.",
+          "captionText": "Someone finally figured out how to skip a workday without calling in sick.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-003",
+          "speaker": "her",
+          "text": "Unfortunately for you, the point of the change was to make it easier to work with people in other countries. It sounds like an extraordinary physics problem until you discover that it's really a story about geography, business, and the conventions we use to describe time.",
+          "captionText": "Unfortunately for you, the point of the change was to make it easier to work with people in other countries. It sounds like an extraordinary physics problem until you discover that it's really a story about geography, business, and the conventions we use to describe time.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "Why dates need a boundary",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: rotating globe with daylight band and dotted date line, clearly schematic."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-004",
+          "speaker": "her",
+          "text": "The Earth is rotating, so different parts of the world experience the daily cycle of sunlight and darkness at different times. If local clocks are supposed to correspond roughly with those conditions, clocks in widely separated places cannot all show the same reading.",
+          "captionText": "The Earth is rotating, so different parts of the world experience the daily cycle of sunlight and darkness at different times. If local clocks are supposed to correspond roughly with those conditions, clocks in widely separated places cannot all show the same reading.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-005",
+          "speaker": "her",
+          "text": "Time zones give the people of a particular region an agreed-upon standard. But when you travel all the way around the planet there is another question. At what point is the date supposed to change? Imagine moving westward through time zones and adjusting your clock along the way until you return to your starting point. The accumulated differences need to be reconciled, or everybody who traveled around the globe would come back with a different calendar.",
+          "captionText": "Time zones give the people of a particular region an agreed-upon standard. But when you travel all the way around the planet there is another question. At what point is the date supposed to change? Imagine moving westward through time zones and adjusting your clock along the way until you return to your starting point. The accumulated differences need to be reconciled, or everybody who traveled around the globe would come back with a different calendar.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-006",
+          "speaker": "her",
+          "text": "The International Date Line provides a boundary for that date change. It lies generally in the Pacific, near the longitude opposite Greenwich. But a map of the line reveals something interesting: it isn't perfectly straight. The arrangement takes account of islands, territories and the practical needs of the people living there.",
+          "captionText": "The International Date Line provides a boundary for that date change. It lies generally in the Pacific, near the longitude opposite Greenwich. But a map of the line reveals something interesting: it isn't perfectly straight. The arrangement takes account of islands, territories and the practical needs of the people living there.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-007",
+          "speaker": "her",
+          "text": "There's no actual line painted across the sea. It's a geographic convention that tells us which calendar date applies to each place.",
+          "captionText": "There's no actual line painted across the sea. It's a geographic convention that tells us which calendar date applies to each place.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-008",
+          "speaker": "him",
+          "text": "I'm glad nobody had to buy a very long piece of floating tape.",
+          "captionText": "I'm glad nobody had to buy a very long piece of floating tape.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:10",
+      "title": "Why Samoa had chosen the earlier date",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: schematic Pacific map labels Samoa, American Samoa, New Zealand, Australia and United States. Show conceptual links, not exact routes."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-009",
+          "speaker": "her",
+          "text": "Samoa is an independent Pacific island country in an interesting position in relation to markets on different sides of the ocean. In the late nineteenth century it had chosen to place itself on the earlier side of the date-line convention because its commercial connections with the United States and other markets made that arrangement useful.",
+          "captionText": "Samoa is an independent Pacific island country in an interesting position in relation to markets on different sides of the ocean. In the late nineteenth century it had chosen to place itself on the earlier side of the date-line convention because its commercial connections with the United States and other markets made that arrangement useful.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-010",
+          "speaker": "her",
+          "text": "The geography didn't change over the following century, but the country's most important commercial relationships did. By the early twenty-first century, connections with Australia and New Zealand had become particularly important. Samoa's date arrangement created a strange kind of inconvenience for businesses working with people in those countries.",
+          "captionText": "The geography didn't change over the following century, but the country's most important commercial relationships did. By the early twenty-first century, connections with Australia and New Zealand had become particularly important. Samoa's date arrangement created a strange kind of inconvenience for businesses working with people in those countries.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-011",
+          "speaker": "her",
+          "text": "A small difference in time zones within the same working day is often manageable. You might call someone in the afternoon instead of the morning. A difference in calendar date, however, can become a problem when both parties organize their work around a conventional Monday-to-Friday week.",
+          "captionText": "A small difference in time zones within the same working day is often manageable. You might call someone in the afternoon instead of the morning. A difference in calendar date, however, can become a problem when both parties organize their work around a conventional Monday-to-Friday week.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-012",
+          "speaker": "her",
+          "text": "Samoa could be experiencing Friday while an important trading partner was already on Saturday. When that partner's business opened on Monday, Samoa might still be on Sunday. The prime minister explained that this cut into the available working time. Conventions designed for the commercial relationships of a previous century were no longer the most convenient choice.",
+          "captionText": "Samoa could be experiencing Friday while an important trading partner was already on Saturday. When that partner's business opened on Monday, Samoa might still be on Sunday. The prime minister explained that this cut into the available working time. Conventions designed for the commercial relationships of a previous century were no longer the most convenient choice.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-013",
+          "speaker": "him",
+          "text": "They basically legislated their way out of the worst time-zone scheduling email.",
+          "captionText": "They basically legislated their way out of the worst time-zone scheduling email.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:40",
+      "title": "The date becomes a legal question",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: illustrated government building and document icon; date cards June 2011 and December 2011."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-014",
+          "speaker": "her",
+          "text": "In twenty eleven the legislature approved the new arrangement. Samoa's International Date Line Act set out the change to standard time and the country's position relative to the date line. But simply telling people to change the calendar would not be enough. The law also needed to address the consequences for various obligations that depended on dates.",
+          "captionText": "In twenty eleven the legislature approved the new arrangement. Samoa's International Date Line Act set out the change to standard time and the country's position relative to the date line. But simply telling people to change the calendar would not be enough. The law also needed to address the consequences for various obligations that depended on dates.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-015",
+          "speaker": "her",
+          "text": "Think of all the things in ordinary life that use a calendar. Financial agreements, employment schedules, birthdays, appointments and the calculation of interest. A date can matter to people's rights and livelihoods even if nothing unusual happens in the physical world on that date.",
+          "captionText": "Think of all the things in ordinary life that use a calendar. Financial agreements, employment schedules, birthdays, appointments and the calculation of interest. A date can matter to people's rights and livelihoods even if nothing unusual happens in the physical world on that date.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-016",
+          "speaker": "her",
+          "text": "If a particular Friday is removed, what happens to a worker who expected to earn a day's pay on that date? What happens to an obligation tied to a date that will not be observed? The Act included provisions dealing with matters such as pay, allowances and interest. At the time, contemporary reporting explained that employees due to work on the skipped Friday would still receive their day's pay under the arrangements.",
+          "captionText": "If a particular Friday is removed, what happens to a worker who expected to earn a day's pay on that date? What happens to an obligation tied to a date that will not be observed? The Act included provisions dealing with matters such as pay, allowances and interest. At the time, contemporary reporting explained that employees due to work on the skipped Friday would still receive their day's pay under the arrangements.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-017",
+          "speaker": "her",
+          "text": "This was a real administrative project, not simply an unusual headline about the passage of time. A government can change the civil convention that describes a date, but it has to consider how the rest of its system depends on that convention.",
+          "captionText": "This was a real administrative project, not simply an unusual headline about the passage of time. A government can change the civil convention that describes a date, but it has to consider how the rest of its system depends on that convention.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:05",
+      "title": "The missing Friday",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: calendar moves directly from Thursday 29 to Saturday 31; independent clock advances continuously."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-018",
+          "speaker": "her",
+          "text": "When Thursday the twenty-ninth ended, Samoa entered Saturday the thirty-first of December. No physical hours were removed from anyone's life. The sun followed its ordinary course, and people could experience a completely normal night's sleep. What changed was the calendar label attached to the next moment.",
+          "captionText": "When Thursday the twenty-ninth ended, Samoa entered Saturday the thirty-first of December. No physical hours were removed from anyone's life. The sun followed its ordinary course, and people could experience a completely normal night's sleep. What changed was the calendar label attached to the next moment.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-019",
+          "speaker": "her",
+          "text": "Samoa wasn't alone in changing its date-line arrangement. Tokelau made a corresponding shift. American Samoa, which is geographically close but is a separate political jurisdiction, did not make the same change.",
+          "captionText": "Samoa wasn't alone in changing its date-line arrangement. Tokelau made a corresponding shift. American Samoa, which is geographically close but is a separate political jurisdiction, did not make the same change.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-020",
+          "speaker": "her",
+          "text": "This produced a situation in which people in neighboring parts of the wider Samoan island chain could be experiencing different calendar dates. The distance between places is not always the best guide to the date on their clocks. It depends partly on the convention they have chosen.",
+          "captionText": "This produced a situation in which people in neighboring parts of the wider Samoan island chain could be experiencing different calendar dates. The distance between places is not always the best guide to the date on their clocks. It depends partly on the convention they have chosen.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-021",
+          "speaker": "him",
+          "text": "That's a very confusing flight to book for your birthday.",
+          "captionText": "That's a very confusing flight to book for your birthday.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-022",
+          "speaker": "her",
+          "text": "It certainly illustrates why it's important to know which date applies at each end of a journey.",
+          "captionText": "It certainly illustrates why it's important to know which date applies at each end of a journey.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:30",
+      "title": "The business reason",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: weekday overlap comparison, clearly illustrative rather than a schedule of real businesses."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-023",
+          "speaker": "her",
+          "text": "The major effect Samoa was looking for was better alignment with regional trading partners. Being on the same general side of the date line meant more of the ordinary business week could overlap. This was not the promise of a recurring three-day weekend. It was an adjustment to an arrangement that had become less useful as the country's trading patterns changed.",
+          "captionText": "The major effect Samoa was looking for was better alignment with regional trading partners. Being on the same general side of the date line meant more of the ordinary business week could overlap. This was not the promise of a recurring three-day weekend. It was an adjustment to an arrangement that had become less useful as the country's trading patterns changed.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-024",
+          "speaker": "her",
+          "text": "The decision came with its own costs. Systems handling the transition needed to accommodate the missing date, and people communicating with countries on the other side of the Pacific still had time-zone differences to manage. A choice that improves one set of connections can be less convenient for another.",
+          "captionText": "The decision came with its own costs. Systems handling the transition needed to accommodate the missing date, and people communicating with countries on the other side of the Pacific still had time-zone differences to manage. A choice that improves one set of connections can be less convenient for another.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-025",
+          "speaker": "her",
+          "text": "The date line therefore reflects something fascinating about our relationship with time. We choose a standard that describes moments in a way that is useful to people living and working together, but those needs can evolve.",
+          "captionText": "The date line therefore reflects something fascinating about our relationship with time. We choose a standard that describes moments in a way that is useful to people living and working together, but those needs can evolve.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-026",
+          "speaker": "her",
+          "text": "Physical time passes in the same way regardless of how we label a calendar. Samoa's unusual Friday shows how visible that distinction becomes when the convention is changed in a dramatic way.",
+          "captionText": "Physical time passes in the same way regardless of how we label a calendar. Samoa's unusual Friday shows how visible that distinction becomes when the convention is changed in a dramatic way.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "7:50",
+      "title": "The date is an agreement",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio two-shot; calendar and thin globe graphic fade in."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-027",
+          "speaker": "her",
+          "text": "We usually treat the dates printed on our calendar as something inevitable. But the way our society labels each moment is based on agreements that can be revised. In Samoa, a decision about business and regional relationships made one of those agreements visible to the entire world.",
+          "captionText": "We usually treat the dates printed on our calendar as something inevitable. But the way our society labels each moment is based on agreements that can be revised. In Samoa, a decision about business and regional relationships made one of those agreements visible to the entire world.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-028",
+          "speaker": "him",
+          "text": "If that Friday ever comes back, I'd like to claim it as an extra day off.",
+          "captionText": "If that Friday ever comes back, I'd like to claim it as an extra day off.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L033-029",
+          "speaker": "her",
+          "text": "Physically, nothing was missing. The world kept turning, and Samoa changed the way it described the local date. What ordinary rule would you change to make everyday life simpler? Tell us what other surprising pieces of history we should investigate.",
+          "captionText": "Physically, nothing was missing. The world kept turning, and Samoa changed the way it described the local date. What ordinary rule would you change to make everyday life simpler? Tell us what other surprising pieces of history we should investigate.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

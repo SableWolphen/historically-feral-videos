@@ -1,0 +1,408 @@
+{
+  "id": "HF-L029",
+  "title": "New York's Forgotten Air-Powered Subway",
+  "script": "studio/long-production/episodes/HF-L029/SCRIPT.md",
+  "scriptBlob": "707e54d8afb7d76b8d6c6c2bcc2c6f37e8a78492",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "An underground train driven by air",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: fixed studio shot to an original comic carriage in a cylindrical brick tunnel. Animated arrows show airflow as a concept, not engineering instructions."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-001",
+          "speaker": "her",
+          "text": "In eighteen seventy, decades before the modern New York City subway opened, a wooden passenger carriage was moving through a tunnel beneath Broadway. It wasn't powered by a steam engine pulling the car. It wasn't being driven by an electric motor on an underground railway. The inventor had an entirely different idea: move it using air.",
+          "captionText": "In eighteen seventy, decades before the modern New York City subway opened, a wooden passenger carriage was moving through a tunnel beneath Broadway. It wasn't powered by a steam engine pulling the car. It wasn't being driven by an electric motor on an underground railway. The inventor had an entirely different idea: move it using air.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-002",
+          "speaker": "him",
+          "text": "New York commuters, delivered like a message in one of those little bank tubes.",
+          "captionText": "New York commuters, delivered like a message in one of those little bank tubes.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-003",
+          "speaker": "her",
+          "text": "The whole demonstration was only about the length of a city block. But the man who built it wanted to show that an idea that sounded completely ridiculous could change transportation across a growing city. For a few years, curious New Yorkers really could buy a ticket and ride it.",
+          "captionText": "The whole demonstration was only about the length of a city block. But the man who built it wanted to show that an idea that sounded completely ridiculous could change transportation across a growing city. For a few years, curious New Yorkers really could buy a ticket and ride it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "The crowded street above",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: historically inspired 1860s New York street, pedestrians and horse-drawn traffic. No modern cars or fabricated named storefronts."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-004",
+          "speaker": "her",
+          "text": "The city was facing a problem that is probably familiar even if you have never been to New York. As the number of people and businesses grew, the space available for moving around them didn't grow at anything like the same rate. Roads that served commercial deliveries also carried people trying to get to work, and the buildings lining the roads limited the space available for new traffic.",
+          "captionText": "The city was facing a problem that is probably familiar even if you have never been to New York. As the number of people and businesses grew, the space available for moving around them didn't grow at anything like the same rate. Roads that served commercial deliveries also carried people trying to get to work, and the buildings lining the roads limited the space available for new traffic.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-005",
+          "speaker": "her",
+          "text": "Railways offered one solution, but they required a route. Building a transportation line at street level meant competing for the very same space that was causing the problem. Elevated railways presented another option, but a structure above the street could change the way the businesses, residents and property owners below experienced their neighborhood.",
+          "captionText": "Railways offered one solution, but they required a route. Building a transportation line at street level meant competing for the very same space that was causing the problem. Elevated railways presented another option, but a structure above the street could change the way the businesses, residents and property owners below experienced their neighborhood.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-006",
+          "speaker": "her",
+          "text": "There was also an option that sounded rather futuristic at the time. What if you put a railway underground? London had opened its first underground railway in eighteen sixty-three. It demonstrated that people actually could travel below street level as part of a transportation system.",
+          "captionText": "There was also an option that sounded rather futuristic at the time. What if you put a railway underground? London had opened its first underground railway in eighteen sixty-three. It demonstrated that people actually could travel below street level as part of a transportation system.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-007",
+          "speaker": "her",
+          "text": "But the underground environment brought problems of its own. Ordinary steam railway locomotives produced smoke and required ways of dealing with the conditions that passengers would experience in a confined space. The New York inventor Alfred Ely Beach was particularly interested in a different way to move the train.",
+          "captionText": "But the underground environment brought problems of its own. Ordinary steam railway locomotives produced smoke and required ways of dealing with the conditions that passengers would experience in a confined space. The New York inventor Alfred Ely Beach was particularly interested in a different way to move the train.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:10",
+      "title": "An inventor with a big fan",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original portrait of Beach as a period comic character; thought bubble shows a carriage in a circular tunnel, then graphic of airflow from a fan."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-008",
+          "speaker": "her",
+          "text": "Beach was an inventor and publisher. Among the ideas that interested him was pneumatic transportation, which uses differences in air pressure to move something. Some European railway experiments had used versions of pneumatic power, so the starting concept was not entirely new.",
+          "captionText": "Beach was an inventor and publisher. Among the ideas that interested him was pneumatic transportation, which uses differences in air pressure to move something. Some European railway experiments had used versions of pneumatic power, so the starting concept was not entirely new.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-009",
+          "speaker": "her",
+          "text": "Beach imagined adapting that principle to an underground passenger railway. A large rotary blower could supply the pressure that moved the vehicle along the tunnel. Rather than placing the main source of propulsion on the moving carriage itself, the demonstration put it in the infrastructure.",
+          "captionText": "Beach imagined adapting that principle to an underground passenger railway. A large rotary blower could supply the pressure that moved the vehicle along the tunnel. Rather than placing the main source of propulsion on the moving carriage itself, the demonstration put it in the infrastructure.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-010",
+          "speaker": "her",
+          "text": "Picture the difference between a train pulling itself along tracks using its own motor and a vehicle being moved through a passage by air. In the second system, the tunnel and machinery outside the car perform a central role in how the vehicle travels. This is just a simplified picture of the idea, but it helps explain why Beach found it so interesting.",
+          "captionText": "Picture the difference between a train pulling itself along tracks using its own motor and a vehicle being moved through a passage by air. In the second system, the tunnel and machinery outside the car perform a central role in how the vehicle travels. This is just a simplified picture of the idea, but it helps explain why Beach found it so interesting.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-011",
+          "speaker": "her",
+          "text": "It was no longer necessary for the carriage itself to carry a conventional locomotive. Instead, the inventor could focus on the interior experience of the passenger and on showing that the journey could work. Whether the approach made sense at a much larger scale was an entirely separate question.",
+          "captionText": "It was no longer necessary for the carriage itself to carry a conventional locomotive. Instead, the inventor could focus on the interior experience of the passenger and on showing that the journey could work. Whether the approach made sense at a much larger scale was an entirely separate question.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-012",
+          "speaker": "him",
+          "text": "It is still a very ambitious solution to a traffic jam.",
+          "captionText": "It is still a very ambitious solution to a traffic jam.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-013",
+          "speaker": "her",
+          "text": "Which is why Beach needed to show people an actual working example.",
+          "captionText": "Which is why Beach needed to show people an actual working example.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:35",
+      "title": "Building beneath Broadway",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original comic construction workers and small circular cross-section; above-ground Broadway location shown on a simplified map, with City Hall Park as orientation."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-014",
+          "speaker": "her",
+          "text": "The challenge wasn't simply deciding how to propel a train. To create a demonstration, Beach needed an underground space large enough to accommodate a passenger carriage. And he needed to do that beneath an existing city. The Museum of the City of New York and the New York Transit Museum describe the political obstacles he encountered when trying to gain support for a passenger railway.",
+          "captionText": "The challenge wasn't simply deciding how to propel a train. To create a demonstration, Beach needed an underground space large enough to accommodate a passenger carriage. And he needed to do that beneath an existing city. The Museum of the City of New York and the New York Transit Museum describe the political obstacles he encountered when trying to gain support for a passenger railway.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-015",
+          "speaker": "her",
+          "text": "His project went ahead on a small scale. Workers constructing the tunnel used a shield to help excavate the circular passage. As a visitor, you wouldn't see a vast network of branching lines underground. It was a single short demonstration tunnel in lower Manhattan with one carriage traveling along it.",
+          "captionText": "His project went ahead on a small scale. Workers constructing the tunnel used a shield to help excavate the circular passage. As a visitor, you wouldn't see a vast network of branching lines underground. It was a single short demonstration tunnel in lower Manhattan with one carriage traveling along it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-016",
+          "speaker": "her",
+          "text": "There was something particularly effective about building a piece of the proposed system rather than relying entirely on drawings. Anyone presented with an illustration of a strange underground machine could imagine whatever problems they liked. A working car offered a more convincing answer to the question of whether a system based on that concept could actually move people.",
+          "captionText": "There was something particularly effective about building a piece of the proposed system rather than relying entirely on drawings. Anyone presented with an illustration of a strange underground machine could imagine whatever problems they liked. A working car offered a more convincing answer to the question of whether a system based on that concept could actually move people.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-017",
+          "speaker": "her",
+          "text": "That did not mean it had solved the financial, legal or engineering challenges of an entire city-wide railway. Beach was showing what a journey in his proposed system might feel like, not presenting a completed transportation network.",
+          "captionText": "That did not mean it had solved the financial, legal or engineering challenges of an entire city-wide railway. Beach was showing what a journey in his proposed system might feel like, not presenting a completed transportation network.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-018",
+          "speaker": "her",
+          "text": "If the public could understand the idea as a physical experience, he could potentially turn a fascinating demonstration into the basis for a much larger proposal.",
+          "captionText": "If the public could understand the idea as a physical experience, he could potentially turn a fascinating demonstration into the basis for a much larger proposal.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:05",
+      "title": "The fancy waiting room",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original illustrations inspired by documented station decor: a fountain-like fish pond, piano, warm paneling, wooden carriage. Do not reproduce museum photographs."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-019",
+          "speaker": "her",
+          "text": "The station Beach created was surprisingly elaborate. The New York Transit Museum describes decorations and even a fish pond, with a pianist contributing to the experience. The car itself had a finished interior with seating and lighting. In other words, visitors weren't simply entering an unfinished piece of infrastructure to watch a machine run.",
+          "captionText": "The station Beach created was surprisingly elaborate. The New York Transit Museum describes decorations and even a fish pond, with a pianist contributing to the experience. The car itself had a finished interior with seating and lighting. In other words, visitors weren't simply entering an unfinished piece of infrastructure to watch a machine run.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-020",
+          "speaker": "her",
+          "text": "Beach wanted the underground to feel like a place passengers might choose to visit. If you were trying to convince someone unfamiliar with subterranean rail travel that it could become a normal part of their day, the appearance of the station mattered. In a period when the idea was still unusual, an inviting waiting room offered a form of reassurance.",
+          "captionText": "Beach wanted the underground to feel like a place passengers might choose to visit. If you were trying to convince someone unfamiliar with subterranean rail travel that it could become a normal part of their day, the appearance of the station mattered. In a period when the idea was still unusual, an inviting waiting room offered a form of reassurance.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-021",
+          "speaker": "him",
+          "text": "The shortest train ride imaginable, but at least there was live entertainment.",
+          "captionText": "The shortest train ride imaginable, but at least there was live entertainment.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-022",
+          "speaker": "her",
+          "text": "It was also an attraction in its own right. The Museum of the City of New York records that rides cost twenty-five cents. Visitors who paid had an opportunity to travel through the short tunnel and see the machine responsible for moving the car.",
+          "captionText": "It was also an attraction in its own right. The Museum of the City of New York records that rides cost twenty-five cents. Visitors who paid had an opportunity to travel through the short tunnel and see the machine responsible for moving the car.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-023",
+          "speaker": "her",
+          "text": "The ride was interesting enough that it drew considerable public attention. But attracting curious visitors to an unusual experience was not the same as proving that a long-distance commuter railway would make financial sense. The demonstration could help create excitement, but excitement alone doesn't pay for the construction of miles of tunnels.",
+          "captionText": "The ride was interesting enough that it drew considerable public attention. But attracting curious visitors to an unusual experience was not the same as proving that a long-distance commuter railway would make financial sense. The demonstration could help create excitement, but excitement alone doesn't pay for the construction of miles of tunnels.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:20",
+      "title": "The expansion that never happened",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: illustrated projected line extending north on schematic city map; dashed line labeled “proposed, not built.” Finance documents fade in."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-024",
+          "speaker": "her",
+          "text": "Beach wanted to extend the railway much farther through the city. That required legislative support and investment. Those were two different challenges, and overcoming one would not necessarily solve the other. Political resistance complicated his efforts to obtain the permission he needed to proceed.",
+          "captionText": "Beach wanted to extend the railway much farther through the city. That required legislative support and investment. Those were two different challenges, and overcoming one would not necessarily solve the other. Political resistance complicated his efforts to obtain the permission he needed to proceed.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-025",
+          "speaker": "her",
+          "text": "In eighteen seventy-three the plans reached a critical moment. The Museum of the City of New York describes the passage of legislation for an extension, but the project struggled to secure the money required to proceed. A major financial crisis in that same year made potential investors much more cautious. Public curiosity was also beginning to fade.",
+          "captionText": "In eighteen seventy-three the plans reached a critical moment. The Museum of the City of New York describes the passage of legislation for an extension, but the project struggled to secure the money required to proceed. A major financial crisis in that same year made potential investors much more cautious. Public curiosity was also beginning to fade.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-026",
+          "speaker": "her",
+          "text": "The inventor's demonstration eventually ceased operating. New York would go on to develop new transportation systems, including elevated lines and, ultimately, the underground railway network that has become so closely associated with the city. Those later railways did not use Beach's scheme to propel passenger cars with air.",
+          "captionText": "The inventor's demonstration eventually ceased operating. New York would go on to develop new transportation systems, including elevated lines and, ultimately, the underground railway network that has become so closely associated with the city. Those later railways did not use Beach's scheme to propel passenger cars with air.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-027",
+          "speaker": "her",
+          "text": "It's easy to think of this story as a genius being defeated by people who couldn't imagine the future. That would be too simple. The passenger carrying demonstration showed that a short journey could work. A larger network involved a long list of questions about cost, operation, engineering, capacity and the way a city would actually use the system.",
+          "captionText": "It's easy to think of this story as a genius being defeated by people who couldn't imagine the future. That would be too simple. The passenger carrying demonstration showed that a short journey could work. A larger network involved a long list of questions about cost, operation, engineering, capacity and the way a city would actually use the system.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-028",
+          "speaker": "her",
+          "text": "The financial and political obstacles were real. But it does not automatically follow that the railway, if built, would have become the transportation system we recognize today.",
+          "captionText": "The financial and political obstacles were real. But it does not automatically follow that the railway, if built, would have become the transportation system we recognize today.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "7:45",
+      "title": "An early glimpse of another future",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: return to original studio; split graphic “1870 demonstration” and later conventional subway, without suggesting direct technological descent."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-029",
+          "speaker": "her",
+          "text": "What makes Beach's project fascinating is not that it anticipated every aspect of the modern subway. It didn't. It anticipated something more fundamental: the idea that the space underneath a heavily populated city could become part of its regular transportation system.",
+          "captionText": "What makes Beach's project fascinating is not that it anticipated every aspect of the modern subway. It didn't. It anticipated something more fundamental: the idea that the space underneath a heavily populated city could become part of its regular transportation system.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-030",
+          "speaker": "her",
+          "text": "His choice of propulsion was distinctive, and the station was built to make the unfamiliar experience feel attractive. For a brief period, citizens of New York had the chance to experience this alternative version of their city's future.",
+          "captionText": "His choice of propulsion was distinctive, and the station was built to make the unfamiliar experience feel attractive. For a brief period, citizens of New York had the chance to experience this alternative version of their city's future.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-031",
+          "speaker": "him",
+          "text": "So next time the subway takes forever, remember there was once a proposal to just blow the train down the tunnel.",
+          "captionText": "So next time the subway takes forever, remember there was once a proposal to just blow the train down the tunnel.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L029-032",
+          "speaker": "her",
+          "text": "A delivery system for people that never made it past the demonstration. And a good reminder that history is full of futures that almost happened. What other forgotten invention do you think deserves another look? Tell us, and we'll see you next time.",
+          "captionText": "A delivery system for people that never made it past the demonstration. And a good reminder that history is full of futures that almost happened. What other forgotten invention do you think deserves another look? Tell us, and we'll see you next time.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

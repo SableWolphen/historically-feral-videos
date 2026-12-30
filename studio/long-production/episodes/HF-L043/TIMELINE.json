@@ -1,0 +1,428 @@
+{
+  "id": "HF-L043",
+  "title": "The Victorian Machine That Could Have Been a Computer",
+  "script": "studio/long-production/episodes/HF-L043/SCRIPT.md",
+  "scriptBlob": "07a2d923a1e081f942e74df334371e3a37afd312",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "A computer built from gears",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio to original illustrated mechanical computing machine, punched cards and gears; label “proposed Analytical Engine.”"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-001",
+          "speaker": "her",
+          "text": "In the nineteenth century, long before the electronic computers we use today, Charles Babbage designed a machine that would have performed calculations according to instructions given to it. The design used mechanical components rather than electronic circuits. And the mathematician Ada Lovelace wrote about the possibilities of that machine in ways that remain astonishingly recognizable today.",
+          "captionText": "In the nineteenth century, long before the electronic computers we use today, Charles Babbage designed a machine that would have performed calculations according to instructions given to it. The design used mechanical components rather than electronic circuits. And the mathematician Ada Lovelace wrote about the possibilities of that machine in ways that remain astonishingly recognizable today.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-002",
+          "speaker": "him",
+          "text": "My computer already takes forever to start. I can't imagine waiting for all those wheels.",
+          "captionText": "My computer already takes forever to start. I can't imagine waiting for all those wheels.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-003",
+          "speaker": "her",
+          "text": "This particular machine was never completed during Babbage's lifetime. But the conceptual design and Lovelace's explanation of what it might accomplish are some of the most fascinating pieces of computing history.",
+          "captionText": "This particular machine was never completed during Babbage's lifetime. But the conceptual design and Lovelace's explanation of what it might accomplish are some of the most fascinating pieces of computing history.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "Why calculations needed machinery",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: period nineteenth-century tables, clerks doing handwritten arithmetic. Illustrative error indicator, no actual faked document."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-004",
+          "speaker": "her",
+          "text": "Much of science, navigation, engineering and mathematics depends on accurate calculations. In the early nineteenth century, numerical tables were extremely important tools. Instead of repeating every calculation from the beginning whenever they needed a particular number, people could consult a table containing the results of previous calculations.",
+          "captionText": "Much of science, navigation, engineering and mathematics depends on accurate calculations. In the early nineteenth century, numerical tables were extremely important tools. Instead of repeating every calculation from the beginning whenever they needed a particular number, people could consult a table containing the results of previous calculations.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-005",
+          "speaker": "her",
+          "text": "Those tables had to be calculated, copied, arranged for publication and checked. Where people performed those tasks manually, errors could be introduced at multiple points along the way. A carefully prepared table could be extraordinarily useful, but the people relying on it had to trust that the published numbers were correct.",
+          "captionText": "Those tables had to be calculated, copied, arranged for publication and checked. Where people performed those tasks manually, errors could be introduced at multiple points along the way. A carefully prepared table could be extraordinarily useful, but the people relying on it had to trust that the published numbers were correct.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-006",
+          "speaker": "her",
+          "text": "Babbage, a mathematician and inventor, became interested in developing machinery that could carry out repetitive calculations more reliably than manual methods. His early large project was the Difference Engine, intended to calculate numerical tables using a mechanical approach.",
+          "captionText": "Babbage, a mathematician and inventor, became interested in developing machinery that could carry out repetitive calculations more reliably than manual methods. His early large project was the Difference Engine, intended to calculate numerical tables using a mechanical approach.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-007",
+          "speaker": "her",
+          "text": "The idea was to arrange moving parts so that the relationships required for the calculation were performed by the machine. The work of the designer is different from the work of calculating each individual result. Once the device is correctly constructed and configured, it can carry out a sequence of operations.",
+          "captionText": "The idea was to arrange moving parts so that the relationships required for the calculation were performed by the machine. The work of the designer is different from the work of calculating each individual result. Once the device is correctly constructed and configured, it can carry out a sequence of operations.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:20",
+      "title": "From specific calculations to instructions",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: two clear cards “Difference Engine — specialized calculation” and “Analytical Engine — general programmable design.”"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-008",
+          "speaker": "her",
+          "text": "A machine designed to produce a particular kind of mathematical table has an important limitation. If you want it to perform a different type of calculation, the existing arrangement may not be adequate.",
+          "captionText": "A machine designed to produce a particular kind of mathematical table has an important limitation. If you want it to perform a different type of calculation, the existing arrangement may not be adequate.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-009",
+          "speaker": "her",
+          "text": "Babbage began developing a more ambitious concept in the eighteen thirties, which he called the Analytical Engine. It was intended to perform operations in a more general programmable way. Instead of considering only a machine whose mechanisms always produced a particular type of output, he imagined one that could follow different instructions.",
+          "captionText": "Babbage began developing a more ambitious concept in the eighteen thirties, which he called the Analytical Engine. It was intended to perform operations in a more general programmable way. Instead of considering only a machine whose mechanisms always produced a particular type of output, he imagined one that could follow different instructions.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-010",
+          "speaker": "her",
+          "text": "The proposed design included facilities for holding quantities and a mechanism for carrying out arithmetic processing. It also included a way of supplying instructions in the form of punched cards.",
+          "captionText": "The proposed design included facilities for holding quantities and a mechanism for carrying out arithmetic processing. It also included a way of supplying instructions in the form of punched cards.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-011",
+          "speaker": "her",
+          "text": "Punched cards were an existing way of controlling some kinds of mechanical equipment, notably associated with the Jacquard loom. Different arrangements of holes could communicate different instructions to the mechanism that read them.",
+          "captionText": "Punched cards were an existing way of controlling some kinds of mechanical equipment, notably associated with the Jacquard loom. Different arrangements of holes could communicate different instructions to the mechanism that read them.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-012",
+          "speaker": "her",
+          "text": "It is remarkable to consider the way Babbage combined these concepts. There was a place to store information, a place to perform operations on that information, and a way to tell the machine which operations it ought to perform.",
+          "captionText": "It is remarkable to consider the way Babbage combined these concepts. There was a place to store information, a place to perform operations on that information, and a way to tell the machine which operations it ought to perform.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-013",
+          "speaker": "him",
+          "text": "It sounds suspiciously like a computer, except the whole thing would make an incredible amount of noise.",
+          "captionText": "It sounds suspiciously like a computer, except the whole thing would make an incredible amount of noise.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-014",
+          "speaker": "her",
+          "text": "The resemblance is in important aspects of the organization of the machine, not in its actual materials or the way modern electronic circuits work.",
+          "captionText": "The resemblance is in important aspects of the organization of the machine, not in its actual materials or the way modern electronic circuits work.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:45",
+      "title": "Ada Lovelace encounters the design",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original portrait illustrations of Ada and Babbage, mechanical demonstration and paper notes."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-015",
+          "speaker": "her",
+          "text": "Ada Lovelace was educated in mathematics at a time when women had limited opportunities to pursue that kind of education seriously. She met Babbage in eighteen thirty-three and became interested in the calculating machinery he was developing.",
+          "captionText": "Ada Lovelace was educated in mathematics at a time when women had limited opportunities to pursue that kind of education seriously. She met Babbage in eighteen thirty-three and became interested in the calculating machinery he was developing.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-016",
+          "speaker": "her",
+          "text": "An especially important opportunity came when she translated a description of the Analytical Engine written by the Italian engineer Luigi Menabrea. The translation was published in eighteen forty-three, accompanied by extensive notes of her own.",
+          "captionText": "An especially important opportunity came when she translated a description of the Analytical Engine written by the Italian engineer Luigi Menabrea. The translation was published in eighteen forty-three, accompanied by extensive notes of her own.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-017",
+          "speaker": "her",
+          "text": "Those notes became more substantial than the original article. They explored not only the mechanical and mathematical operations of the proposed machine, but also what could be achieved by supplying it with appropriately structured instructions.",
+          "captionText": "Those notes became more substantial than the original article. They explored not only the mechanical and mathematical operations of the proposed machine, but also what could be achieved by supplying it with appropriately structured instructions.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-018",
+          "speaker": "her",
+          "text": "She illustrated the process through an example involving Bernoulli numbers, arranging the operations in a way that demonstrates how a calculation might be assigned to the Analytical Engine.",
+          "captionText": "She illustrated the process through an example involving Bernoulli numbers, arranging the operations in a way that demonstrates how a calculation might be assigned to the Analytical Engine.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-019",
+          "speaker": "her",
+          "text": "This is one reason Lovelace is often described as an early computer programmer. The status of the first program and the precise division of contributions between Lovelace and Babbage have been debated by historians. But her published notes are significant documentary evidence of her work in explaining how the proposed programmable machine could be used.",
+          "captionText": "This is one reason Lovelace is often described as an early computer programmer. The status of the first program and the precise division of contributions between Lovelace and Babbage have been debated by historians. But her published notes are significant documentary evidence of her work in explaining how the proposed programmable machine could be used.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:15",
+      "title": "What could a machine process?",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: abstract symbols and numbers flow into illustrated engine; output remains conceptual."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-020",
+          "speaker": "her",
+          "text": "Another remarkable aspect of Lovelace's thinking was that she considered whether the Analytical Engine might perform operations on things other than ordinary numerical quantities, provided the relationships among them could be represented in a suitable form.",
+          "captionText": "Another remarkable aspect of Lovelace's thinking was that she considered whether the Analytical Engine might perform operations on things other than ordinary numerical quantities, provided the relationships among them could be represented in a suitable form.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-021",
+          "speaker": "her",
+          "text": "A calculating machine might appear to be limited to mathematics because its moving components directly manipulate quantities. But if other forms of information can be represented with quantities and relationships, operations on those representations can have a wider range of meanings.",
+          "captionText": "A calculating machine might appear to be limited to mathematics because its moving components directly manipulate quantities. But if other forms of information can be represented with quantities and relationships, operations on those representations can have a wider range of meanings.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-022",
+          "speaker": "her",
+          "text": "Lovelace used the example of musical relationships to illustrate this kind of possibility in her notes. We are not suggesting that Babbage built an actual music-making computer or that a modern composition program was available in the eighteen forties. The point was that a general mechanism for following operations might be used to work with an abstract representation of something beyond conventional arithmetic.",
+          "captionText": "Lovelace used the example of musical relationships to illustrate this kind of possibility in her notes. We are not suggesting that Babbage built an actual music-making computer or that a modern composition program was available in the eighteen forties. The point was that a general mechanism for following operations might be used to work with an abstract representation of something beyond conventional arithmetic.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-023",
+          "speaker": "her",
+          "text": "That is a remarkably important difference in perspective. Instead of assuming that the purpose of a machine is always fixed by the physical appearance of its parts, she considered how the instructions supplied to a machine might determine the kind of work it performs.",
+          "captionText": "That is a remarkably important difference in perspective. Instead of assuming that the purpose of a machine is always fixed by the physical appearance of its parts, she considered how the instructions supplied to a machine might determine the kind of work it performs.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-024",
+          "speaker": "him",
+          "text": "The day someone looks at a calculator and asks what else it could do.",
+          "captionText": "The day someone looks at a calculator and asks what else it could do.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-025",
+          "speaker": "her",
+          "text": "A very significant question when you have a design for a programmable calculating machine.",
+          "captionText": "A very significant question when you have a design for a programmable calculating machine.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:50",
+      "title": "The machine that was never completed",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: separate panels: Babbage's proposed Analytical Engine, actually constructed section, later Difference Engine No. 2 build. Label distinctly."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-026",
+          "speaker": "her",
+          "text": "Babbage did not complete his Analytical Engine. The difficulty of manufacturing and financing his ambitious designs was one of the major obstacles in the history of his work.",
+          "captionText": "Babbage did not complete his Analytical Engine. The difficulty of manufacturing and financing his ambitious designs was one of the major obstacles in the history of his work.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-027",
+          "speaker": "her",
+          "text": "It is important not to confuse the proposed Analytical Engine with the Difference Engine design that was constructed much later by the Science Museum using Babbage's plans. The later construction of a Difference Engine demonstrated the viability of an important mechanical design, but it did not mean a complete working Analytical Engine had existed in the Victorian era.",
+          "captionText": "It is important not to confuse the proposed Analytical Engine with the Difference Engine design that was constructed much later by the Science Museum using Babbage's plans. The later construction of a Difference Engine demonstrated the viability of an important mechanical design, but it did not mean a complete working Analytical Engine had existed in the Victorian era.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-028",
+          "speaker": "her",
+          "text": "There were parts of the proposed Analytical Engine constructed at different stages, including later work undertaken by Babbage's son. But the full general-purpose machine imagined in the original design remained unrealized.",
+          "captionText": "There were parts of the proposed Analytical Engine constructed at different stages, including later work undertaken by Babbage's son. But the full general-purpose machine imagined in the original design remained unrealized.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-029",
+          "speaker": "her",
+          "text": "And in the twentieth century, electronic computing developed through an enormous range of inventions and theoretical advances. Babbage and Lovelace were important conceptual predecessors, but the modern computer was not the inevitable completion of a single nineteenth-century plan.",
+          "captionText": "And in the twentieth century, electronic computing developed through an enormous range of inventions and theoretical advances. Babbage and Lovelace were important conceptual predecessors, but the modern computer was not the inevitable completion of a single nineteenth-century plan.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-030",
+          "speaker": "her",
+          "text": "Their ideas are historically significant because they illustrate how far the concept of programmable calculating machinery had already developed.",
+          "captionText": "Their ideas are historically significant because they illustrate how far the concept of programmable calculating machinery had already developed.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:05",
+      "title": "The machine on paper",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio two-shot; mechanical design sketches transition to abstract input, process, output diagram."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-031",
+          "speaker": "her",
+          "text": "One of the most fascinating things about the Analytical Engine is that its historical influence cannot be measured only in machines that operated. The design raises important questions about the relationship between a machine and the instructions supplied to it.",
+          "captionText": "One of the most fascinating things about the Analytical Engine is that its historical influence cannot be measured only in machines that operated. The design raises important questions about the relationship between a machine and the instructions supplied to it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-032",
+          "speaker": "her",
+          "text": "Lovelace's notes helped show the scope of those questions. Together, the machine design and her interpretation offer an extraordinary glimpse of concepts that became familiar much later.",
+          "captionText": "Lovelace's notes helped show the scope of those questions. Together, the machine design and her interpretation offer an extraordinary glimpse of concepts that became familiar much later.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-033",
+          "speaker": "him",
+          "text": "So the Victorian computer was an ambitious plan, and the people who worked on it were remarkably ahead in thinking about what a machine might do.",
+          "captionText": "So the Victorian computer was an ambitious plan, and the people who worked on it were remarkably ahead in thinking about what a machine might do.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L043-034",
+          "speaker": "her",
+          "text": "A beautiful example of invention on paper. Which other unrealized machine would you like us to investigate?",
+          "captionText": "A beautiful example of invention on paper. Which other unrealized machine would you like us to investigate?",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

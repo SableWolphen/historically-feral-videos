@@ -1,0 +1,448 @@
+{
+  "id": "HF-L049",
+  "title": "How the Dutch Turned a Sea Into a Freshwater Lake",
+  "script": "studio/long-production/episodes/HF-L049/SCRIPT.md",
+  "scriptBlob": "9cf1024ffde76a8e49f5bd8b1fa80728de5c563f",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "A sea becomes a lake",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original studio; animated map shows long dyke between two shores, saltwater area slowly transitions to freshwater."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-001",
+          "speaker": "her",
+          "text": "In nineteen thirty-two, the Netherlands completed an enormous dyke across the entrance to an inland sea. The water on one side remained connected to the ocean. The water on the other side gradually became fresh. The project provided greater protection from coastal flooding, helped establish an enormous freshwater resource and made further land reclamation possible.",
+          "captionText": "In nineteen thirty-two, the Netherlands completed an enormous dyke across the entrance to an inland sea. The water on one side remained connected to the ocean. The water on the other side gradually became fresh. The project provided greater protection from coastal flooding, helped establish an enormous freshwater resource and made further land reclamation possible.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-002",
+          "speaker": "him",
+          "text": "Most people build something beside a body of water. The Dutch changed what kind of body of water it was.",
+          "captionText": "Most people build something beside a body of water. The Dutch changed what kind of body of water it was.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-003",
+          "speaker": "her",
+          "text": "And what happened to the communities that depended on the old sea is an essential part of the story.",
+          "captionText": "And what happened to the communities that depended on the old sea is an essential part of the story.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "The Zuiderzee",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original schematic historical Netherlands coastline with Zuiderzee, towns and open sea connection."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-004",
+          "speaker": "her",
+          "text": "The Zuiderzee was a large inlet of the sea extending into the Netherlands. Its coastline was lined with settlements that depended on the water for different aspects of their economy and daily life.",
+          "captionText": "The Zuiderzee was a large inlet of the sea extending into the Netherlands. Its coastline was lined with settlements that depended on the water for different aspects of their economy and daily life.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-005",
+          "speaker": "her",
+          "text": "Fishing was particularly significant to many communities. The presence of an inlet connected to the wider sea also made it part of an important network of transportation and commerce.",
+          "captionText": "Fishing was particularly significant to many communities. The presence of an inlet connected to the wider sea also made it part of an important network of transportation and commerce.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-006",
+          "speaker": "her",
+          "text": "Those waters could be valuable, but they presented difficulties as well. The proximity of low-lying land to the sea has posed a recurring challenge in Dutch history. Dykes and other systems were developed to protect inhabited and agricultural areas, yet the risk of damaging flooding remained significant.",
+          "captionText": "Those waters could be valuable, but they presented difficulties as well. The proximity of low-lying land to the sea has posed a recurring challenge in Dutch history. Dykes and other systems were developed to protect inhabited and agricultural areas, yet the risk of damaging flooding remained significant.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-007",
+          "speaker": "her",
+          "text": "A storm that drove elevated sea water into the region could place communities and existing defenses under pressure. Protecting a long and complicated coast was a substantial undertaking.",
+          "captionText": "A storm that drove elevated sea water into the region could place communities and existing defenses under pressure. Protecting a long and complicated coast was a substantial undertaking.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-008",
+          "speaker": "her",
+          "text": "The idea of closing off the Zuiderzee had been examined for a long time. But being able to draw a line across a map is one thing; undertaking the necessary major engineering work is another. The technology, the finances and the political support needed to accomplish such a project all had to be brought together.",
+          "captionText": "The idea of closing off the Zuiderzee had been examined for a long time. But being able to draw a line across a map is one thing; undertaking the necessary major engineering work is another. The technology, the finances and the political support needed to accomplish such a project all had to be brought together.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:20",
+      "title": "The engineer with a plan",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original Cornelis Lely portrait, simplified map line, farm and flood-defense icons."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-009",
+          "speaker": "her",
+          "text": "The engineer Cornelis Lely played a central role in developing a practical plan for closing the Zuiderzee and reclaiming land. By the end of the nineteenth century he had presented proposals that would provide a foundation for the eventual project.",
+          "captionText": "The engineer Cornelis Lely played a central role in developing a practical plan for closing the Zuiderzee and reclaiming land. By the end of the nineteenth century he had presented proposals that would provide a foundation for the eventual project.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-010",
+          "speaker": "her",
+          "text": "The plan responded to more than one problem. Restricting the influence of the sea on the inland waters could help protect communities against storm surges. In addition, it would make it possible to reclaim extensive areas of land that could be used for agriculture and other purposes.",
+          "captionText": "The plan responded to more than one problem. Restricting the influence of the sea on the inland waters could help protect communities against storm surges. In addition, it would make it possible to reclaim extensive areas of land that could be used for agriculture and other purposes.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-011",
+          "speaker": "her",
+          "text": "Those advantages became especially important in the early twentieth century. The First World War had drawn attention to food supply problems, even in the neutral Netherlands. Then a severe flood in nineteen sixteen reinforced the urgent need for better protection against water from the sea.",
+          "captionText": "Those advantages became especially important in the early twentieth century. The First World War had drawn attention to food supply problems, even in the neutral Netherlands. Then a severe flood in nineteen sixteen reinforced the urgent need for better protection against water from the sea.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-012",
+          "speaker": "her",
+          "text": "Legislation and plans moved forward, and the Zuiderzee Works became one of the most remarkable engineering projects of the period.",
+          "captionText": "Legislation and plans moved forward, and the Zuiderzee Works became one of the most remarkable engineering projects of the period.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-013",
+          "speaker": "him",
+          "text": "Instead of adding another layer to an old defense, they decided to change the geography around it.",
+          "captionText": "Instead of adding another layer to an old defense, they decided to change the geography around it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-014",
+          "speaker": "her",
+          "text": "Yes. The new approach had consequences for the whole region.",
+          "captionText": "Yes. The new approach had consequences for the whole region.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:55",
+      "title": "The Afsluitdijk",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: historical comic barges, laborers and progress on a long dyke; map labels end points. No construction procedure specifics."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-015",
+          "speaker": "her",
+          "text": "The enormous closure dyke, known as the Afsluitdijk, extended for approximately thirty-two kilometers between North Holland and Friesland. The construction began in the nineteen twenties and the connection was completed in nineteen thirty-two.",
+          "captionText": "The enormous closure dyke, known as the Afsluitdijk, extended for approximately thirty-two kilometers between North Holland and Friesland. The construction began in the nineteen twenties and the connection was completed in nineteen thirty-two.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-016",
+          "speaker": "her",
+          "text": "Completing that structure involved years of labor in challenging conditions. People working on the project had to create a long and durable barrier in a place where moving water, tides and weather were important factors.",
+          "captionText": "Completing that structure involved years of labor in challenging conditions. People working on the project had to create a long and durable barrier in a place where moving water, tides and weather were important factors.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-017",
+          "speaker": "her",
+          "text": "The Dutch infrastructure agency Rijkswaterstaat describes the construction as having been carried out largely by hand. The achievement was therefore not simply the result of an abstract engineering plan, but also the very demanding work performed by the people who built it.",
+          "captionText": "The Dutch infrastructure agency Rijkswaterstaat describes the construction as having been carried out largely by hand. The achievement was therefore not simply the result of an abstract engineering plan, but also the very demanding work performed by the people who built it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-018",
+          "speaker": "her",
+          "text": "When the last opening in the dyke was closed in May of nineteen thirty-two, the Zuiderzee was no longer directly connected to the wider sea in the same way it had been. The enclosed water body was renamed the IJsselmeer.",
+          "captionText": "When the last opening in the dyke was closed in May of nineteen thirty-two, the Zuiderzee was no longer directly connected to the wider sea in the same way it had been. The enclosed water body was renamed the IJsselmeer.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-019",
+          "speaker": "her",
+          "text": "That does not mean the saltwater suddenly changed into freshwater at the moment the dyke was completed. The closing of the connection changed the conditions that determined the composition of the enclosed water.",
+          "captionText": "That does not mean the saltwater suddenly changed into freshwater at the moment the dyke was completed. The closing of the connection changed the conditions that determined the composition of the enclosed water.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-020",
+          "speaker": "her",
+          "text": "Fresh water continued flowing into the system from rivers and other sources. With the ocean connection restricted, the enclosed water gradually became fresh.",
+          "captionText": "Fresh water continued flowing into the system from rivers and other sources. With the ocean connection restricted, the enclosed water gradually became fresh.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-021",
+          "speaker": "him",
+          "text": "A massive geographical conversion, with no “instant” button.",
+          "captionText": "A massive geographical conversion, with no “instant” button.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:20",
+      "title": "New water, new land",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: salinity transition animation, then enclosed polder as schematic cross-section; label “illustrative.”"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-022",
+          "speaker": "her",
+          "text": "The creation of a large freshwater body changed the possibilities for water management in the region. Water that had previously been part of a sea inlet became part of a freshwater resource that could serve different functions, including water supply for agriculture.",
+          "captionText": "The creation of a large freshwater body changed the possibilities for water management in the region. Water that had previously been part of a sea inlet became part of a freshwater resource that could serve different functions, including water supply for agriculture.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-023",
+          "speaker": "her",
+          "text": "The barrier also supported another enormous part of the Zuiderzee Works: the creation of new land through reclamation. A polder is land separated from surrounding water by protective infrastructure, with water levels managed within the enclosed area.",
+          "captionText": "The barrier also supported another enormous part of the Zuiderzee Works: the creation of new land through reclamation. A polder is land separated from surrounding water by protective infrastructure, with water levels managed within the enclosed area.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-024",
+          "speaker": "her",
+          "text": "The development of new polders extended over years and decades. Some of the significant reclamation projects included Wieringermeer, the Noordoostpolder and later sections of Flevoland.",
+          "captionText": "The development of new polders extended over years and decades. Some of the significant reclamation projects included Wieringermeer, the Noordoostpolder and later sections of Flevoland.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-025",
+          "speaker": "her",
+          "text": "It is important to distinguish closing off a sea inlet from draining every part of it. The creation of the IJsselmeer provided a new framework for the reclamation projects. Extensive areas were reclaimed, while other water areas remained as lakes with their own functions and environmental characteristics.",
+          "captionText": "It is important to distinguish closing off a sea inlet from draining every part of it. The creation of the IJsselmeer provided a new framework for the reclamation projects. Extensive areas were reclaimed, while other water areas remained as lakes with their own functions and environmental characteristics.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-026",
+          "speaker": "her",
+          "text": "The work therefore transformed more than the shape of the coastline. It influenced the land available for settlement, food production and economic activity, and created new responsibilities for managing both fresh water and the enclosed land.",
+          "captionText": "The work therefore transformed more than the shape of the coastline. It influenced the land available for settlement, food production and economic activity, and created new responsibilities for managing both fresh water and the enclosed land.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:55",
+      "title": "The people who lost the sea",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: old fishing village beside saltwater transitions to freshwater fishing and different livelihoods; respectful human context."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-027",
+          "speaker": "her",
+          "text": "For the people whose lives depended on the Zuiderzee as it had previously existed, the transformation also meant the disappearance of a familiar environment. When the salinity of the water changed, its ecological characteristics changed as well.",
+          "captionText": "For the people whose lives depended on the Zuiderzee as it had previously existed, the transformation also meant the disappearance of a familiar environment. When the salinity of the water changed, its ecological characteristics changed as well.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-028",
+          "speaker": "her",
+          "text": "Traditional fisheries based on saltwater fish could no longer operate in the enclosed area in the same way. Communities whose economic and cultural lives had grown around those fisheries faced substantial changes.",
+          "captionText": "Traditional fisheries based on saltwater fish could no longer operate in the enclosed area in the same way. Communities whose economic and cultural lives had grown around those fisheries faced substantial changes.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-029",
+          "speaker": "her",
+          "text": "This is an essential aspect of any major infrastructure story. A project may provide important benefits to the population as a whole and still require difficult adjustments from the people whose existing livelihoods depend on the place it transforms.",
+          "captionText": "This is an essential aspect of any major infrastructure story. A project may provide important benefits to the population as a whole and still require difficult adjustments from the people whose existing livelihoods depend on the place it transforms.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-030",
+          "speaker": "her",
+          "text": "The new landscape offered new possibilities for agriculture and water management, but people also had to respond to the consequences for established communities and the natural environment.",
+          "captionText": "The new landscape offered new possibilities for agriculture and water management, but people also had to respond to the consequences for established communities and the natural environment.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-031",
+          "speaker": "him",
+          "text": "So changing the water changed the jobs, the boats, and the way some people lived.",
+          "captionText": "So changing the water changed the jobs, the boats, and the way some people lived.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-032",
+          "speaker": "her",
+          "text": "Exactly. Infrastructure does not simply exist beside a community. It can change the conditions on which that community depends.",
+          "captionText": "Exactly. Infrastructure does not simply exist beside a community. It can change the conditions on which that community depends.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:05",
+      "title": "An ongoing relationship with water",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio with split map before/after; freshwater, agriculture and protection symbols."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-033",
+          "speaker": "her",
+          "text": "The Zuiderzee Works illustrate a remarkable feature of Dutch history: the long-running effort to manage the relationship between land and water. Completing the Afsluitdijk created a substantially different geography, but it also meant that this new geography would need to be maintained and managed.",
+          "captionText": "The Zuiderzee Works illustrate a remarkable feature of Dutch history: the long-running effort to manage the relationship between land and water. Completing the Afsluitdijk created a substantially different geography, but it also meant that this new geography would need to be maintained and managed.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-034",
+          "speaker": "her",
+          "text": "The story is about a major technical achievement and its lasting responsibilities. A structure built across a former sea connection transformed water, land, economies and communities.",
+          "captionText": "The story is about a major technical achievement and its lasting responsibilities. A structure built across a former sea connection transformed water, land, economies and communities.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-035",
+          "speaker": "him",
+          "text": "That's a pretty impressive way to cross something off the to-do list.",
+          "captionText": "That's a pretty impressive way to cross something off the to-do list.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L049-036",
+          "speaker": "her",
+          "text": "And a reminder that changing the geography is only the beginning of living with the new landscape. What other water engineering story should we cover next?",
+          "captionText": "And a reminder that changing the geography is only the beginning of living with the new landscape. What other water engineering story should we cover next?",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

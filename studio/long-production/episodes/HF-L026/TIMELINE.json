@@ -1,0 +1,398 @@
+{
+  "id": "HF-L026",
+  "title": "The Ships That Raced Across the World for Tea",
+  "script": "studio/long-production/episodes/HF-L026/SCRIPT.md",
+  "scriptBlob": "a568957d5d9f057a37c6770d11fd520a7393c2f2",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "Ninety-nine days for a cup of tea",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Two elegant original comic clipper ships with filled sails, split title “CHINA → LONDON, 1866”; keep original host studio for dialogue."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-001",
+          "speaker": "her",
+          "text": "In eighteen sixty-six, ships carrying tea from China raced to London. The voyage took roughly three months. After crossing oceans and sailing around southern Africa, two of the leading ships finished so close together that the owners agreed to share the prize. All that effort, all that money, and all because people wanted the newest tea.",
+          "captionText": "In eighteen sixty-six, ships carrying tea from China raced to London. The voyage took roughly three months. After crossing oceans and sailing around southern Africa, two of the leading ships finished so close together that the owners agreed to share the prize. All that effort, all that money, and all because people wanted the newest tea.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-002",
+          "speaker": "him",
+          "text": "I was annoyed when my tea took four minutes to steep.",
+          "captionText": "I was annoyed when my tea took four minutes to steep.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-003",
+          "speaker": "her",
+          "text": "I promise you, after this story, you will never think about the phrase express delivery the same way again.",
+          "captionText": "I promise you, after this story, you will never think about the phrase express delivery the same way again.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:50",
+      "title": "The first tea of the season",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Original comic shop counter and carefully packed tea chests; merchant checks dates. Annotate London market and Fujian origin."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-004",
+          "speaker": "her",
+          "text": "The nineteenth-century British tea market was enormous, and merchants had good reasons to care about when a shipment arrived. Tea from a new crop could command a better price if it was the first to reach the market. Shipping it quickly was not simply a nice thing to do for an impatient customer. It could influence the money people made.",
+          "captionText": "The nineteenth-century British tea market was enormous, and merchants had good reasons to care about when a shipment arrived. Tea from a new crop could command a better price if it was the first to reach the market. Shipping it quickly was not simply a nice thing to do for an impatient customer. It could influence the money people made.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-005",
+          "speaker": "her",
+          "text": "That's an economic incentive with a very physical obstacle in the middle. China and Britain were separated by a vast sailing journey. The ship had to travel quickly, but it also had to arrive safely, with its cargo in saleable condition. Every decision involved trade-offs. How much cargo could you carry? How much sail could you put up in a particular wind? Was gaining a little speed worth putting the ship under more strain?",
+          "captionText": "That's an economic incentive with a very physical obstacle in the middle. China and Britain were separated by a vast sailing journey. The ship had to travel quickly, but it also had to arrive safely, with its cargo in saleable condition. Every decision involved trade-offs. How much cargo could you carry? How much sail could you put up in a particular wind? Was gaining a little speed worth putting the ship under more strain?",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-006",
+          "speaker": "him",
+          "text": "The first famous tea influencers were apparently boats.",
+          "captionText": "The first famous tea influencers were apparently boats.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-007",
+          "speaker": "her",
+          "text": "And the stakes were real. These voyages grew out of a wider commercial system, with Chinese growers and workers, merchants, British importers, sailors, and the unequal international trading relationships of the period. The spectacle of the sailing race was only the most visible part of a long chain of labor.",
+          "captionText": "And the stakes were real. These voyages grew out of a wider commercial system, with Chinese growers and workers, merchants, British importers, sailors, and the unequal international trading relationships of the period. The spectacle of the sailing race was only the most visible part of a long chain of labor.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:10",
+      "title": "Build a ship for speed",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Schematic side-by-side of broad cargo ship and slim clipper, labelled illustration rather than scale model. Show large sail area and narrow hull qualitatively."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-008",
+          "speaker": "her",
+          "text": "The clipper was built around the idea of speed. These impressive sailing vessels often had sleek hulls and carried huge areas of sail. They looked elegant on the ocean, but their beauty had a purpose. A ship that made a faster trip might reach the market ahead of competitors. For a captain and crew, the design of the vessel was only one piece of the puzzle.",
+          "captionText": "The clipper was built around the idea of speed. These impressive sailing vessels often had sleek hulls and carried huge areas of sail. They looked elegant on the ocean, but their beauty had a purpose. A ship that made a faster trip might reach the market ahead of competitors. For a captain and crew, the design of the vessel was only one piece of the puzzle.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-009",
+          "speaker": "her",
+          "text": "A sailing ship cannot decide the weather. Wind that seems perfect one day might be gone the next. A crew had to adjust its sails and navigate over enormous distances. Sometimes a different course could be the faster one even if it looked longer on a map. An ideal race would require a remarkable combination of skilled people, reliable equipment, suitable winds, and good decisions.",
+          "captionText": "A sailing ship cannot decide the weather. Wind that seems perfect one day might be gone the next. A crew had to adjust its sails and navigate over enormous distances. Sometimes a different course could be the faster one even if it looked longer on a map. An ideal race would require a remarkable combination of skilled people, reliable equipment, suitable winds, and good decisions.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-010",
+          "speaker": "him",
+          "text": "So the route is less like a road race and more like trying to win a race while the road itself is moving.",
+          "captionText": "So the route is less like a road race and more like trying to win a race while the road itself is moving.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-011",
+          "speaker": "her",
+          "text": "Pretty much. And unlike a modern sporting event, nobody with a drone was following every move and broadcasting standings instantly. People at home had to wait for reports of ships being seen along the way.",
+          "captionText": "Pretty much. And unlike a modern sporting event, nobody with a drone was following every move and broadcasting standings instantly. People at home had to wait for reports of ships being seen along the way.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:25",
+      "title": "The race of eighteen sixty-six",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Map of Fuzhou-area departure toward Indian Ocean, Cape of Good Hope, Atlantic, English Channel and Thames. No exact tracks implied. Use ship name labels Ariel, Taeping, Serica and Fiery Cross."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-012",
+          "speaker": "her",
+          "text": "Among the famous competitors in the eighteen sixty-six race were Ariel and Taeping. Other clippers, including Serica and Fiery Cross, made the contest even more dramatic. The early arrivals and departures at the Chinese port are sometimes described differently by different accounts, so rather than pretend all crews crossed an identical starting line at an identical instant, let us focus on the historical result: these leading ships departed within a very close period and remained remarkably competitive across an extraordinary distance.",
+          "captionText": "Among the famous competitors in the eighteen sixty-six race were Ariel and Taeping. Other clippers, including Serica and Fiery Cross, made the contest even more dramatic. The early arrivals and departures at the Chinese port are sometimes described differently by different accounts, so rather than pretend all crews crossed an identical starting line at an identical instant, let us focus on the historical result: these leading ships departed within a very close period and remained remarkably competitive across an extraordinary distance.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-013",
+          "speaker": "her",
+          "text": "From the Chinese coast, the ships headed through Asian waters into the Indian Ocean, around the Cape of Good Hope, and up the Atlantic toward Britain. Think about how much could happen over a voyage of that length. There were changing seas, uncertain winds, possible mistakes, and the physical effort of managing a sailing ship day after day.",
+          "captionText": "From the Chinese coast, the ships headed through Asian waters into the Indian Ocean, around the Cape of Good Hope, and up the Atlantic toward Britain. Think about how much could happen over a voyage of that length. There were changing seas, uncertain winds, possible mistakes, and the physical effort of managing a sailing ship day after day.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-014",
+          "speaker": "him",
+          "text": "That's three months of trying to beat someone who might be just beyond the horizon.",
+          "captionText": "That's three months of trying to beat someone who might be just beyond the horizon.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-015",
+          "speaker": "her",
+          "text": "Exactly. The astonishing thing is not that one ship eventually won. Any race has a winner. It is that several ships could remain close after a journey that long, with all the variables they faced.",
+          "captionText": "Exactly. The astonishing thing is not that one ship eventually won. Any race has a winner. It is that several ships could remain close after a journey that long, with all the variables they faced.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "4:45",
+      "title": "The finish line was complicated",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** On-screen comparison of Ariel and Taeping approaching Britain; inset showing river tugs, then separate dock silhouettes. Avoid a false exact margin."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-016",
+          "speaker": "her",
+          "text": "By the time Ariel and Taeping approached the English Channel, the finish was genuinely exciting. A contemporary lithograph preserved at the National Maritime Museum depicts the two ships passing the Lizard in Cornwall on the sixth of September, eighteen sixty-six. It is a beautiful image of two sailing vessels that had crossed the world and were still effectively racing near their destination.",
+          "captionText": "By the time Ariel and Taeping approached the English Channel, the finish was genuinely exciting. A contemporary lithograph preserved at the National Maritime Museum depicts the two ships passing the Lizard in Cornwall on the sixth of September, eighteen sixty-six. It is a beautiful image of two sailing vessels that had crossed the world and were still effectively racing near their destination.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-017",
+          "speaker": "her",
+          "text": "The final stretch involved more than simply sailing first into British waters. Ships needed to get through the river and reach their docks. Tugs assisted on the Thames, and the timing of a berth could depend on details that went beyond the design of the sailing ship. Taeping docked slightly ahead of Ariel. Accounts record different margins, depending on the precise docking benchmark—roughly a half hour or less—but the crucial point is that after about ninety-nine days, the crews were separated by minutes. Serica followed close behind.",
+          "captionText": "The final stretch involved more than simply sailing first into British waters. Ships needed to get through the river and reach their docks. Tugs assisted on the Thames, and the timing of a berth could depend on details that went beyond the design of the sailing ship. Taeping docked slightly ahead of Ariel. Accounts record different margins, depending on the precise docking benchmark—roughly a half hour or less—but the crucial point is that after about ninety-nine days, the crews were separated by minutes. Serica followed close behind.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-018",
+          "speaker": "him",
+          "text": "I would like to know who had to explain that technicality at the tavern afterward.",
+          "captionText": "I would like to know who had to explain that technicality at the tavern afterward.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-019",
+          "speaker": "her",
+          "text": "The finishing gap was so small that the owners agreed to divide the prize. It was a dramatic conclusion to a commercial race, because it acknowledged how extraordinary the performances had been. The cargo of tea itself, the work of the crews, the weather, and the final docking process had all contributed to that result.",
+          "captionText": "The finishing gap was so small that the owners agreed to divide the prize. It was a dramatic conclusion to a commercial race, because it acknowledged how extraordinary the performances had been. The cargo of tea itself, the work of the crews, the weather, and the final docking process had all contributed to that result.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:15",
+      "title": "The unseen work behind the race",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Comic dockworkers carefully stack marked tea chests; sailors handle lines without instructional close-ups. Later, shop customer pours tea."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-020",
+          "speaker": "her",
+          "text": "We tend to remember the names of ships and captains because they make a story easier to tell. But the cargo did not magically load itself. The people who produced, processed, packed, and loaded the tea were performing a complex chain of tasks. Cargo had to be stowed securely. A ship running fast was still responsible for delivering marketable tea and keeping its crew safe.",
+          "captionText": "We tend to remember the names of ships and captains because they make a story easier to tell. But the cargo did not magically load itself. The people who produced, processed, packed, and loaded the tea were performing a complex chain of tasks. Cargo had to be stowed securely. A ship running fast was still responsible for delivering marketable tea and keeping its crew safe.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-021",
+          "speaker": "her",
+          "text": "At the other end of the voyage, people handled the unloading and distribution. The drink that somebody eventually prepared in a quiet British home was the end of a huge logistical system. The race was thrilling precisely because an otherwise invisible business process became visible and competitive.",
+          "captionText": "At the other end of the voyage, people handled the unloading and distribution. The drink that somebody eventually prepared in a quiet British home was the end of a huge logistical system. The race was thrilling precisely because an otherwise invisible business process became visible and competitive.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-022",
+          "speaker": "him",
+          "text": "So the person quietly enjoying tea in a living room was the final boss of global shipping.",
+          "captionText": "So the person quietly enjoying tea in a living room was the final boss of global shipping.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-023",
+          "speaker": "her",
+          "text": "I think that's a fair metaphor. It also means we should avoid treating the race as merely a romantic contest of sail and adventure. It was part of commerce, with all the labor and unequal relationships that commerce involved.",
+          "captionText": "I think that's a fair metaphor. It also means we should avoid treating the race as merely a romantic contest of sail and adventure. It was part of commerce, with all the labor and unequal relationships that commerce involved.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "7:20",
+      "title": "The technology that ended the age of spectacle",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Map graphic contrasts route around southern Africa with the later Suez Canal route. Steamship beside clipper in distinct original comic art."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-024",
+          "speaker": "her",
+          "text": "A few years later, the opening of the Suez Canal in eighteen sixty-nine changed the economics of the route. Steamships had advantages when they could take a shorter passage. The great age of the tea clipper diminished as the industry found more predictable and efficient ways to move goods.",
+          "captionText": "A few years later, the opening of the Suez Canal in eighteen sixty-nine changed the economics of the route. Steamships had advantages when they could take a shorter passage. The great age of the tea clipper diminished as the industry found more predictable and efficient ways to move goods.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-025",
+          "speaker": "her",
+          "text": "That is another little lesson in the history of technology. A machine can dominate a competitive field, become famous for its extraordinary performance, and then encounter a change in the rules that makes a different type of machine more useful. Clipper ships did not suddenly become slow or badly designed. The economics of the journey changed around them.",
+          "captionText": "That is another little lesson in the history of technology. A machine can dominate a competitive field, become famous for its extraordinary performance, and then encounter a change in the rules that makes a different type of machine more useful. Clipper ships did not suddenly become slow or badly designed. The economics of the journey changed around them.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-026",
+          "speaker": "him",
+          "text": "A new shortcut comes along and ends the world's most dramatic tea delivery rivalry.",
+          "captionText": "A new shortcut comes along and ends the world's most dramatic tea delivery rivalry.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-027",
+          "speaker": "her",
+          "text": "The famous Cutty Sark, launched in eighteen sixty-nine, came from that late era of magnificent clipper construction. It was not one of the ships in the famous eighteen sixty-six race. Keeping the dates straight matters, because beautiful old ships can easily blur together in our imagination.",
+          "captionText": "The famous Cutty Sark, launched in eighteen sixty-nine, came from that late era of magnificent clipper construction. It was not one of the ships in the famous eighteen sixty-six race. Keeping the dates straight matters, because beautiful old ships can easily blur together in our imagination.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:35",
+      "title": "The last race, in a teacup",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Return to the approved studio. Tiny tea cup graphic between hosts; final question."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-028",
+          "speaker": "her",
+          "text": "So imagine the owners of two ships looking at a journey of about ninety-nine days and a finishing margin measured in minutes. It is an incredible example of how finely matched those vessels and crews could be. Their reward was shared, and the race remained memorable long after faster forms of shipping took over.",
+          "captionText": "So imagine the owners of two ships looking at a journey of about ninety-nine days and a finishing margin measured in minutes. It is an incredible example of how finely matched those vessels and crews could be. Their reward was shared, and the race remained memorable long after faster forms of shipping took over.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-029",
+          "speaker": "him",
+          "text": "I'm going to start being a little less dramatic when the kettle takes too long.",
+          "captionText": "I'm going to start being a little less dramatic when the kettle takes too long.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L026-030",
+          "speaker": "her",
+          "text": "Good luck with that. What ordinary product do you think has the most unexpected history behind it? Tell us in the comments, and we'll see you in the next strange story.",
+          "captionText": "Good luck with that. What ordinary product do you think has the most unexpected history behind it? Tell us in the comments, and we'll see you in the next strange story.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

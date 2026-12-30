@@ -1,0 +1,398 @@
+{
+  "id": "HF-L040",
+  "title": "The Book Nobody Can Read",
+  "script": "studio/long-production/episodes/HF-L040/SCRIPT.md",
+  "scriptBlob": "5ae99fcdc6880576f67fc080f7b9422047f97481",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "The impossible-looking book",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original comic book, unfamiliar abstract writing and strange plant illustration. Label “illustration, not a manuscript page.”"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-001",
+          "speaker": "her",
+          "text": "Imagine opening an old manuscript and discovering that it's full of writing you can't identify. There are drawings resembling plants, complicated circular diagrams and unusual illustrations, but no explanation you can confidently read. The manuscript is a real historical object, and for more than a century, researchers have tried to understand its writing. It's known as the Voynich manuscript.",
+          "captionText": "Imagine opening an old manuscript and discovering that it's full of writing you can't identify. There are drawings resembling plants, complicated circular diagrams and unusual illustrations, but no explanation you can confidently read. The manuscript is a real historical object, and for more than a century, researchers have tried to understand its writing. It's known as the Voynich manuscript.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-002",
+          "speaker": "him",
+          "text": "I have a few notes from school that are probably in a similar situation.",
+          "captionText": "I have a few notes from school that are probably in a similar situation.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-003",
+          "speaker": "her",
+          "text": "The difference is that this book has attracted some extraordinarily skilled researchers. The puzzle isn't limited to figuring out the meaning of a single unusual word. It's understanding enough of an entire system of writing to make sense of the text.",
+          "captionText": "The difference is that this book has attracted some extraordinarily skilled researchers. The puzzle isn't limited to figuring out the meaning of a single unusual word. It's understanding enough of an entire system of writing to make sense of the text.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "The manuscript comes to attention",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: historical book dealer character, crates of rare books and a dated 1912 card. Avoid claiming he wrote it."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-004",
+          "speaker": "her",
+          "text": "The manuscript takes its modern name from Wilfrid Voynich, a book dealer who brought it into the rare-book market in nineteen twelve. Voynich himself wasn't the author. The book was already centuries old by the time he acquired it.",
+          "captionText": "The manuscript takes its modern name from Wilfrid Voynich, a book dealer who brought it into the rare-book market in nineteen twelve. Voynich himself wasn't the author. The book was already centuries old by the time he acquired it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-005",
+          "speaker": "her",
+          "text": "The object is now held at Yale University's Beinecke Rare Book and Manuscript Library. It is identified in the collection as Beinecke manuscript four hundred and eight. Its modern reputation has become so great that the object has attracted attention from cryptographers, linguists, historians, collectors and people with imaginative theories about its origin.",
+          "captionText": "The object is now held at Yale University's Beinecke Rare Book and Manuscript Library. It is identified in the collection as Beinecke manuscript four hundred and eight. Its modern reputation has become so great that the object has attracted attention from cryptographers, linguists, historians, collectors and people with imaginative theories about its origin.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-006",
+          "speaker": "her",
+          "text": "One of the difficulties in discussing it is that the fame of the mystery can overshadow the physical book. Someone made the parchment, prepared its pages and produced the text and illustrations. There is actual material evidence to investigate even if the text is not understood.",
+          "captionText": "One of the difficulties in discussing it is that the fame of the mystery can overshadow the physical book. Someone made the parchment, prepared its pages and produced the text and illustrations. There is actual material evidence to investigate even if the text is not understood.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-007",
+          "speaker": "her",
+          "text": "Researchers have used scientific techniques to examine the materials from which the manuscript was produced. Radiocarbon testing indicated that the parchment dated to the early fifteenth century, with a commonly reported calibrated range of fourteen oh four to fourteen thirty-eight.",
+          "captionText": "Researchers have used scientific techniques to examine the materials from which the manuscript was produced. Radiocarbon testing indicated that the parchment dated to the early fifteenth century, with a commonly reported calibrated range of fourteen oh four to fourteen thirty-eight.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-008",
+          "speaker": "her",
+          "text": "That is evidence about the age of the parchment. It is not a magical way to discover the name of the person who wrote on it, or to establish the exact day the writing took place.",
+          "captionText": "That is evidence about the age of the parchment. It is not a magical way to discover the name of the person who wrote on it, or to establish the exact day the writing took place.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:20",
+      "title": "What's in there?",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: six separate illustrative panels: botanical, astronomy/astrology, bathing, circular diagrams, botanical remedies, text with markers."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-009",
+          "speaker": "her",
+          "text": "The illustrations provide one of the most accessible ways of describing the contents. Yale organizes the manuscript into broad sections based on the images: plants, astronomical or astrological material, bathing, circular cosmological drawings, preparations resembling pharmaceutical illustrations, and a section with relatively little illustration that may resemble a list of recipes.",
+          "captionText": "The illustrations provide one of the most accessible ways of describing the contents. Yale organizes the manuscript into broad sections based on the images: plants, astronomical or astrological material, bathing, circular cosmological drawings, preparations resembling pharmaceutical illustrations, and a section with relatively little illustration that may resemble a list of recipes.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-010",
+          "speaker": "her",
+          "text": "Those descriptions tell us what the drawings look like to modern observers. They don't establish that we have correctly understood the purpose of every picture. An illustration resembling a plant might be a botanical diagram, a symbolic representation, an imagined composite or something whose meaning becomes clear only when the accompanying words are understood.",
+          "captionText": "Those descriptions tell us what the drawings look like to modern observers. They don't establish that we have correctly understood the purpose of every picture. An illustration resembling a plant might be a botanical diagram, a symbolic representation, an imagined composite or something whose meaning becomes clear only when the accompanying words are understood.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-011",
+          "speaker": "her",
+          "text": "And without an agreed-upon reading of the writing, researchers can't simply look up an unfamiliar image in the text beside it. They can look for patterns, compare the drawings to other historical works and examine where similar markings appear. But those are clues rather than translations.",
+          "captionText": "And without an agreed-upon reading of the writing, researchers can't simply look up an unfamiliar image in the text beside it. They can look for patterns, compare the drawings to other historical works and examine where similar markings appear. But those are clues rather than translations.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-012",
+          "speaker": "him",
+          "text": "The medieval equivalent of an instruction manual where every picture makes you ask more questions.",
+          "captionText": "The medieval equivalent of an instruction manual where every picture makes you ask more questions.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-013",
+          "speaker": "her",
+          "text": "And you don't even know whether you're holding an instruction manual. That's what makes the interpretation unusually difficult.",
+          "captionText": "And you don't even know whether you're holding an instruction manual. That's what makes the interpretation unusually difficult.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:45",
+      "title": "The difference between a script and a language",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: fictional symbol sequence alongside clearly labeled generic alphabet and abstract cipher example. Do not portray proposed translation as real."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-014",
+          "speaker": "her",
+          "text": "When people talk about the mysterious language of the manuscript, it's useful to distinguish several different possibilities. A writing system is a collection of signs and conventions used to represent information. A language has its own vocabulary and grammatical structures. Different writing systems can represent the same language, and different languages can use the same writing system.",
+          "captionText": "When people talk about the mysterious language of the manuscript, it's useful to distinguish several different possibilities. A writing system is a collection of signs and conventions used to represent information. A language has its own vocabulary and grammatical structures. Different writing systems can represent the same language, and different languages can use the same writing system.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-015",
+          "speaker": "her",
+          "text": "A cipher is another possibility. It can alter the appearance of a message by representing information through a deliberately transformed sequence of signs. If that is what happened in the Voynich manuscript, researchers would need to determine how those signs correspond to the underlying information.",
+          "captionText": "A cipher is another possibility. It can alter the appearance of a message by representing information through a deliberately transformed sequence of signs. If that is what happened in the Voynich manuscript, researchers would need to determine how those signs correspond to the underlying information.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-016",
+          "speaker": "her",
+          "text": "But we should not assume that it necessarily is a conventional cipher. The appearance of a repeated writing system is not sufficient to tell us which language it records, or even whether it records natural-language text in the way many researchers expect.",
+          "captionText": "But we should not assume that it necessarily is a conventional cipher. The appearance of a repeated writing system is not sufficient to tell us which language it records, or even whether it records natural-language text in the way many researchers expect.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-017",
+          "speaker": "her",
+          "text": "Researchers can analyze the frequency of signs, the way sequences repeat and how patterns change across different parts of the book. Those observations are important because they can help test proposed explanations.",
+          "captionText": "Researchers can analyze the frequency of signs, the way sequences repeat and how patterns change across different parts of the book. Those observations are important because they can help test proposed explanations.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-018",
+          "speaker": "her",
+          "text": "A successful decipherment would need to resolve far more than a single suggestive match. It should give a consistent explanation of the text and produce readings that can be checked across different parts of the manuscript.",
+          "captionText": "A successful decipherment would need to resolve far more than a single suggestive match. It should give a consistent explanation of the text and produce readings that can be checked across different parts of the manuscript.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:20",
+      "title": "Why claimed solutions keep appearing",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: multiple overlapping hypothesis cards, all stamped “proposal” unless verified. No specific sensational claims repeated."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-019",
+          "speaker": "her",
+          "text": "One reason the Voynich manuscript repeatedly makes headlines is that a researcher proposes a new interpretation. Perhaps the writing is associated with a language nobody had considered before, or a statistical approach identifies a promising pattern within the text.",
+          "captionText": "One reason the Voynich manuscript repeatedly makes headlines is that a researcher proposes a new interpretation. Perhaps the writing is associated with a language nobody had considered before, or a statistical approach identifies a promising pattern within the text.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-020",
+          "speaker": "her",
+          "text": "A pattern may be a genuine research result without being a decipherment. For example, recognizing that a set of signs behaves in a way that resembles a language does not tell you which language it is. Finding that a few symbols can be matched with a familiar word does not prove the matching method can explain the rest of the book.",
+          "captionText": "A pattern may be a genuine research result without being a decipherment. For example, recognizing that a set of signs behaves in a way that resembles a language does not tell you which language it is. Finding that a few symbols can be matched with a familiar word does not prove the matching method can explain the rest of the book.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-021",
+          "speaker": "her",
+          "text": "A particularly important test would be to show that the proposed method works not just on the example the researcher selected, but also on other parts of the manuscript. Independent experts should be able to apply the same rules and understand why the results are persuasive.",
+          "captionText": "A particularly important test would be to show that the proposed method works not just on the example the researcher selected, but also on other parts of the manuscript. Independent experts should be able to apply the same rules and understand why the results are persuasive.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-022",
+          "speaker": "him",
+          "text": "So if I look at three shapes and decide they mean “order extra pizza,” I have not solved the manuscript.",
+          "captionText": "So if I look at three shapes and decide they mean “order extra pizza,” I have not solved the manuscript.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-023",
+          "speaker": "her",
+          "text": "Unless you can explain all the other relevant evidence too, I'm afraid you haven't.",
+          "captionText": "Unless you can explain all the other relevant evidence too, I'm afraid you haven't.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-024",
+          "speaker": "her",
+          "text": "Many other historical writing systems have been deciphered with the help of an inscription or text that contains related information in a known language. In the Voynich case there is no agreed comparison text that provides that kind of direct key.",
+          "captionText": "Many other historical writing systems have been deciphered with the help of an inscription or text that contains related information in a known language. In the Voynich case there is no agreed comparison text that provides that kind of direct key.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:50",
+      "title": "What we actually know",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: two-column clear cards “confirmed” versus “not established”: physical manuscript, age of parchment, illustrations; author, language, meaning."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-025",
+          "speaker": "her",
+          "text": "What makes this story particularly interesting is the difference between the questions we can answer and the questions that remain open. We have a real manuscript with physical and historical evidence, and we know a great deal about its appearance. Scientific study has provided information about the age of the material.",
+          "captionText": "What makes this story particularly interesting is the difference between the questions we can answer and the questions that remain open. We have a real manuscript with physical and historical evidence, and we know a great deal about its appearance. Scientific study has provided information about the age of the material.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-026",
+          "speaker": "her",
+          "text": "Researchers have been able to analyze its imagery and the statistical features of the writing. However, there is still no broadly accepted decipherment of the text. Its original purpose, author and intended system of writing remain uncertain.",
+          "captionText": "Researchers have been able to analyze its imagery and the statistical features of the writing. However, there is still no broadly accepted decipherment of the text. Its original purpose, author and intended system of writing remain uncertain.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-027",
+          "speaker": "her",
+          "text": "Those limits don't mean research has failed to accomplish anything. Every better description of the physical object, every accurate transcription and every test of a hypothesis helps define what a convincing explanation would need to account for.",
+          "captionText": "Those limits don't mean research has failed to accomplish anything. Every better description of the physical object, every accurate transcription and every test of a hypothesis helps define what a convincing explanation would need to account for.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-028",
+          "speaker": "her",
+          "text": "The danger is to treat the mystery itself as an invitation to invent answers. When an explanation cannot be independently tested against the evidence, it remains a proposal.",
+          "captionText": "The danger is to treat the mystery itself as an invitation to invent answers. When an explanation cannot be independently tested against the evidence, it remains a proposal.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:05",
+      "title": "A real unanswered question",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original studio, book silhouette and question mark."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-029",
+          "speaker": "her",
+          "text": "The Voynich manuscript is remarkable precisely because we have a real historical object that still presents genuinely unresolved questions. We can look at it, study it and test ideas about it without pretending that a definitive solution has already been found.",
+          "captionText": "The Voynich manuscript is remarkable precisely because we have a real historical object that still presents genuinely unresolved questions. We can look at it, study it and test ideas about it without pretending that a definitive solution has already been found.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-030",
+          "speaker": "him",
+          "text": "I kind of hope the whole thing turns out to be a very complicated grocery list.",
+          "captionText": "I kind of hope the whole thing turns out to be a very complicated grocery list.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L040-031",
+          "speaker": "her",
+          "text": "Until somebody demonstrates that convincingly, it remains one of your theories. What historical mystery would you like us to investigate with actual evidence next?",
+          "captionText": "Until somebody demonstrates that convincingly, it remains one of your theories. What historical mystery would you like us to investigate with actual evidence next?",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

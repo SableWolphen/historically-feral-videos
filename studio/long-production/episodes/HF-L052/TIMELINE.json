@@ -1,0 +1,408 @@
+{
+  "id": "HF-L052",
+  "title": "The Deal That Bought Alaska",
+  "script": "studio/long-production/episodes/HF-L052/SCRIPT.md",
+  "scriptBlob": "41f7a671623bf316f90c8e2e3402a43f04149995",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "A very large international purchase",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio, original map of Russian America and United States, document card “1867 — $7.2 million.”"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-001",
+          "speaker": "her",
+          "text": "In eighteen sixty-seven the United States and Russia agreed on a purchase that would transfer Russia's North American territorial claims to the United States for seven million two hundred thousand dollars. The land involved was Alaska. The decision attracted criticism and later came to be seen as an important moment in American expansion.",
+          "captionText": "In eighteen sixty-seven the United States and Russia agreed on a purchase that would transfer Russia's North American territorial claims to the United States for seven million two hundred thousand dollars. The land involved was Alaska. The decision attracted criticism and later came to be seen as an important moment in American expansion.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-002",
+          "speaker": "him",
+          "text": "That is a much more substantial transaction than anything I've seen advertised on a real estate website.",
+          "captionText": "That is a much more substantial transaction than anything I've seen advertised on a real estate website.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-003",
+          "speaker": "her",
+          "text": "And it is important to remember that a treaty between two governments wasn't the same thing as an agreement with the people who already lived in Alaska. The story involves Russian imperial interests, American ambitions and the very different experience of Alaska Native communities.",
+          "captionText": "And it is important to remember that a treaty between two governments wasn't the same thing as an agreement with the people who already lived in Alaska. The story involves Russian imperial interests, American ambitions and the very different experience of Alaska Native communities.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "Russian America",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: historical Pacific schematic showing Eurasia, Bering Strait and Alaska, trading settlements marked broadly."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-004",
+          "speaker": "her",
+          "text": "Russian interest in the North Pacific grew through voyages of exploration, commercial activity and the extension of the Russian Empire. The region's fur trade was an important motivation for establishing a Russian presence in Alaska.",
+          "captionText": "Russian interest in the North Pacific grew through voyages of exploration, commercial activity and the extension of the Russian Empire. The region's fur trade was an important motivation for establishing a Russian presence in Alaska.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-005",
+          "speaker": "her",
+          "text": "Traders, officials and settlers developed settlements and networks associated with the Russian-American Company. Sitka, known under Russian administration as Novo-Arkhangelsk, became an administrative center of Russia's American possessions.",
+          "captionText": "Traders, officials and settlers developed settlements and networks associated with the Russian-American Company. Sitka, known under Russian administration as Novo-Arkhangelsk, became an administrative center of Russia's American possessions.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-006",
+          "speaker": "her",
+          "text": "But the region was home to many different Indigenous peoples long before the arrival of the Russian Empire. Alaska Native communities had developed their own ways of life, economies, political relationships and knowledge of the land and water. Many lived outside the direct reach of Russian establishments.",
+          "captionText": "But the region was home to many different Indigenous peoples long before the arrival of the Russian Empire. Alaska Native communities had developed their own ways of life, economies, political relationships and knowledge of the land and water. Many lived outside the direct reach of Russian establishments.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-007",
+          "speaker": "her",
+          "text": "This distinction matters when we examine the idea of Russian ownership. The empire asserted territorial claims over a vast geographic area, but its effective control and physical presence were not uniform across that area. The Indigenous communities living throughout the region did not simply become interchangeable pieces of property because a distant government placed the land within its claimed boundaries.",
+          "captionText": "This distinction matters when we examine the idea of Russian ownership. The empire asserted territorial claims over a vast geographic area, but its effective control and physical presence were not uniform across that area. The Indigenous communities living throughout the region did not simply become interchangeable pieces of property because a distant government placed the land within its claimed boundaries.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-008",
+          "speaker": "her",
+          "text": "Russia's North American possessions were also far away from the center of the empire. Supporting settlements and projecting political power there involved complicated practical difficulties.",
+          "captionText": "Russia's North American possessions were also far away from the center of the empire. Supporting settlements and projecting political power there involved complicated practical difficulties.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:20",
+      "title": "Why Russia considered selling",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: schematic map with distant St. Petersburg and Alaska linked by long route, trade and administration icons. No military tactics."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-009",
+          "speaker": "her",
+          "text": "During the nineteenth century, some Russian officials began to question whether continuing to hold their North American possessions would make sense for the empire. Alaska was geographically distant, and maintaining effective administration and security in the region could require substantial resources.",
+          "captionText": "During the nineteenth century, some Russian officials began to question whether continuing to hold their North American possessions would make sense for the empire. Alaska was geographically distant, and maintaining effective administration and security in the region could require substantial resources.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-010",
+          "speaker": "her",
+          "text": "Russian officials also considered their relationship with Great Britain, whose interests extended across North America and the Pacific. The prospect that Russia might lose the territory in a future confrontation made a negotiated sale attractive to some policymakers.",
+          "captionText": "Russian officials also considered their relationship with Great Britain, whose interests extended across North America and the Pacific. The prospect that Russia might lose the territory in a future confrontation made a negotiated sale attractive to some policymakers.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-011",
+          "speaker": "her",
+          "text": "The idea of selling the territory to the United States had been discussed before the eighteen sixties. American political and economic ambitions were expanding toward the Pacific, and the prospect of obtaining additional territory interested American officials.",
+          "captionText": "The idea of selling the territory to the United States had been discussed before the eighteen sixties. American political and economic ambitions were expanding toward the Pacific, and the prospect of obtaining additional territory interested American officials.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-012",
+          "speaker": "her",
+          "text": "The outbreak of the American Civil War interrupted progress on a proposed transaction. After the war the opportunity returned. Russia's willingness to negotiate coincided with the continued interest of Secretary of State William Henry Seward.",
+          "captionText": "The outbreak of the American Civil War interrupted progress on a proposed transaction. After the war the opportunity returned. Russia's willingness to negotiate coincided with the continued interest of Secretary of State William Henry Seward.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-013",
+          "speaker": "him",
+          "text": "Two governments with different problems decided the same piece of geography might solve them.",
+          "captionText": "Two governments with different problems decided the same piece of geography might solve them.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-014",
+          "speaker": "her",
+          "text": "That is a useful way to understand the negotiations, without forgetting that those calculations were made by governments far from many of the people whose homelands were being discussed.",
+          "captionText": "That is a useful way to understand the negotiations, without forgetting that those calculations were made by governments far from many of the people whose homelands were being discussed.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:55",
+      "title": "The treaty",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original illustrated diplomatic meeting, document date March 30 1867 and price. No imagined dialogue."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-015",
+          "speaker": "her",
+          "text": "Seward negotiated with the Russian minister to the United States, Edouard de Stoeckl. On March thirtieth, eighteen sixty-seven, the representatives agreed to the treaty under which the United States would pay Russia seven million two hundred thousand dollars.",
+          "captionText": "Seward negotiated with the Russian minister to the United States, Edouard de Stoeckl. On March thirtieth, eighteen sixty-seven, the representatives agreed to the treaty under which the United States would pay Russia seven million two hundred thousand dollars.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-016",
+          "speaker": "her",
+          "text": "The Senate approved the treaty and the formal transfer took place in October, in Sitka. The transaction brought Russia's period of colonial administration in North America to an end and extended the territorial claims of the United States into a region adjoining the northern Pacific.",
+          "captionText": "The Senate approved the treaty and the formal transfer took place in October, in Sitka. The transaction brought Russia's period of colonial administration in North America to an end and extended the territorial claims of the United States into a region adjoining the northern Pacific.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-017",
+          "speaker": "her",
+          "text": "Contemporary political reactions were varied. Critics of the acquisition used terms that later became famous, including Seward's Folly and Seward's Icebox. Not all Americans considered the deal a mistake, however, and it received the political support necessary for it to proceed.",
+          "captionText": "Contemporary political reactions were varied. Critics of the acquisition used terms that later became famous, including Seward's Folly and Seward's Icebox. Not all Americans considered the deal a mistake, however, and it received the political support necessary for it to proceed.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-018",
+          "speaker": "her",
+          "text": "The public debate over the price and possible value of the region was only one aspect of the history. The treaty also raised fundamental questions about the status of the people living in Alaska and their relationships with the government that now asserted control of the territory.",
+          "captionText": "The public debate over the price and possible value of the region was only one aspect of the history. The treaty also raised fundamental questions about the status of the people living in Alaska and their relationships with the government that now asserted control of the territory.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:20",
+      "title": "The people excluded from the deal",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: respectful original Alaska Native community illustration without homogenized costume; map labels “diverse Native peoples”; treaty article redrawn as neutral paraphrase."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-019",
+          "speaker": "her",
+          "text": "Alaska Native peoples were not consulted or recognized as negotiating parties in the transaction between the United States and Russia. The treaty was concluded between the imperial and national governments, even though Indigenous communities occupied much of the territory and had their own longstanding relationships with the land and its resources.",
+          "captionText": "Alaska Native peoples were not consulted or recognized as negotiating parties in the transaction between the United States and Russia. The treaty was concluded between the imperial and national governments, even though Indigenous communities occupied much of the territory and had their own longstanding relationships with the land and its resources.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-020",
+          "speaker": "her",
+          "text": "The treaty's third article made distinctions between groups of inhabitants in the way it contemplated their status under American authority. It excluded Indigenous groups classified in discriminatory language from the terms under which other inhabitants could receive the rights of citizenship, instead subjecting them to laws and policies directed at Native peoples.",
+          "captionText": "The treaty's third article made distinctions between groups of inhabitants in the way it contemplated their status under American authority. It excluded Indigenous groups classified in discriminatory language from the terms under which other inhabitants could receive the rights of citizenship, instead subjecting them to laws and policies directed at Native peoples.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-021",
+          "speaker": "her",
+          "text": "That is not a minor footnote to the purchase. It demonstrates why describing Alaska as simply a piece of real estate changes the historical meaning of the event. The governments did not negotiate an ordinary sale of privately owned property with all the people affected by it.",
+          "captionText": "That is not a minor footnote to the purchase. It demonstrates why describing Alaska as simply a piece of real estate changes the historical meaning of the event. The governments did not negotiate an ordinary sale of privately owned property with all the people affected by it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-022",
+          "speaker": "her",
+          "text": "The subsequent history involved continued struggles concerning land, sovereignty and the relationship between Alaska Native communities and federal authority. Those questions were not resolved simply by the transfer ceremony or the payment to Russia.",
+          "captionText": "The subsequent history involved continued struggles concerning land, sovereignty and the relationship between Alaska Native communities and federal authority. Those questions were not resolved simply by the transfer ceremony or the payment to Russia.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-023",
+          "speaker": "her",
+          "text": "When we consider the consequences of the acquisition, we need to recognize both the diplomatic transaction and the people whose existing rights and lives were not represented in the negotiation.",
+          "captionText": "When we consider the consequences of the acquisition, we need to recognize both the diplomatic transaction and the people whose existing rights and lives were not represented in the negotiation.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:55",
+      "title": "How the purchase was reassessed",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original timeline 1867, late 19th-century gold discovery in Yukon, early institutions, 1959 statehood."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-024",
+          "speaker": "her",
+          "text": "The consequences of the transaction unfolded over a long period. American civil government in Alaska took time to develop. The discovery of gold in the Yukon region in the late nineteenth century increased interest in northern routes, including the role of Alaska as a gateway to the Klondike goldfields.",
+          "captionText": "The consequences of the transaction unfolded over a long period. American civil government in Alaska took time to develop. The discovery of gold in the Yukon region in the late nineteenth century increased interest in northern routes, including the role of Alaska as a gateway to the Klondike goldfields.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-025",
+          "speaker": "her",
+          "text": "Over the following decades, Alaska's natural resources, geography and strategic location became increasingly significant to American political and economic interests. Alaska became the forty-ninth state in nineteen fifty-nine.",
+          "captionText": "Over the following decades, Alaska's natural resources, geography and strategic location became increasingly significant to American political and economic interests. Alaska became the forty-ninth state in nineteen fifty-nine.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-026",
+          "speaker": "her",
+          "text": "It is easy to look back from a later period and assess the original purchase using everything that happened afterward. However, the officials involved in eighteen sixty-seven could not know the exact developments that would occur in the coming century.",
+          "captionText": "It is easy to look back from a later period and assess the original purchase using everything that happened afterward. However, the officials involved in eighteen sixty-seven could not know the exact developments that would occur in the coming century.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-027",
+          "speaker": "her",
+          "text": "Their decisions were shaped by the political concerns and commercial expectations of their own time. A later judgment about the benefits of the acquisition does not erase its contemporary controversies or the consequences experienced by Indigenous communities.",
+          "captionText": "Their decisions were shaped by the political concerns and commercial expectations of their own time. A later judgment about the benefits of the acquisition does not erase its contemporary controversies or the consequences experienced by Indigenous communities.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-028",
+          "speaker": "him",
+          "text": "History is rarely as simple as saying somebody got a good deal.",
+          "captionText": "History is rarely as simple as saying somebody got a good deal.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:05",
+      "title": "More than a price tag",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio two-shot, map and treaty, separate community icon not framed as bought property."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-029",
+          "speaker": "her",
+          "text": "The Alaska Purchase was an important geopolitical event and a transition between two colonial powers. It was also part of the history of places and peoples who had existed long before either government negotiated the transaction.",
+          "captionText": "The Alaska Purchase was an important geopolitical event and a transition between two colonial powers. It was also part of the history of places and peoples who had existed long before either government negotiated the transaction.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-030",
+          "speaker": "her",
+          "text": "That is why the price is a memorable detail but not a sufficient explanation of the story. It is a starting point for understanding the political decisions, the uneven effects of colonization and the long history that followed.",
+          "captionText": "That is why the price is a memorable detail but not a sufficient explanation of the story. It is a starting point for understanding the political decisions, the uneven effects of colonization and the long history that followed.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-031",
+          "speaker": "him",
+          "text": "It turns out geography comes with a lot more history than a number on a check.",
+          "captionText": "It turns out geography comes with a lot more history than a number on a check.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L052-032",
+          "speaker": "her",
+          "text": "What other international agreements changed the map in ways worth investigating?",
+          "captionText": "What other international agreements changed the map in ways worth investigating?",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

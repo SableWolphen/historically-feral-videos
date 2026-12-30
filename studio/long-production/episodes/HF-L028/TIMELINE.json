@@ -1,0 +1,408 @@
+{
+  "id": "HF-L028",
+  "title": "The City That Made Its River Flow Backward",
+  "script": "studio/long-production/episodes/HF-L028/SCRIPT.md",
+  "scriptBlob": "a74e9d542cb57f773b562deb6757c8271778b5c1",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "The river that changed direction",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio hook followed by clean animated split map: Lake Michigan at right, Chicago River, canal west toward Des Plaines River. Before and after arrows."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-001",
+          "speaker": "her",
+          "text": "At the beginning of the twentieth century, Chicago completed an engineering project that changed the direction of its river. On a map the river still occupied roughly the same place, but the water was doing the opposite of what it had naturally done before. It wasn't some unusual geological event. The city did it deliberately, because the way its water system worked was putting the people who lived there in danger.",
+          "captionText": "At the beginning of the twentieth century, Chicago completed an engineering project that changed the direction of its river. On a map the river still occupied roughly the same place, but the water was doing the opposite of what it had naturally done before. It wasn't some unusual geological event. The city did it deliberately, because the way its water system worked was putting the people who lived there in danger.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-002",
+          "speaker": "him",
+          "text": "Most cities fix their plumbing. Chicago put the river in reverse.",
+          "captionText": "Most cities fix their plumbing. Chicago put the river in reverse.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-003",
+          "speaker": "her",
+          "text": "And the story becomes even more extraordinary when you realize that solving one city's water problem meant creating a new relationship with every community further down the drainage system.",
+          "captionText": "And the story becomes even more extraordinary when you realize that solving one city's water problem meant creating a new relationship with every community further down the drainage system.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "A city built beside fresh water",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: nineteenth-century Chicago comic skyline rising next to Lake Michigan. Show water pipes and urban growth with distinct icons, not an exact historic street map."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-004",
+          "speaker": "her",
+          "text": "Chicago had an enormous freshwater lake on its doorstep. Lake Michigan provided a major advantage to a city that was becoming an important industrial and transportation center. It gave ships a route into the region, and it offered a source of drinking water for the growing community. Yet a city that takes water from a lake also has to decide what happens to the water after it has been used.",
+          "captionText": "Chicago had an enormous freshwater lake on its doorstep. Lake Michigan provided a major advantage to a city that was becoming an important industrial and transportation center. It gave ships a route into the region, and it offered a source of drinking water for the growing community. Yet a city that takes water from a lake also has to decide what happens to the water after it has been used.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-005",
+          "speaker": "her",
+          "text": "As Chicago grew, the amount of waste from homes, businesses and industry grew too. Much of that material found its way into the river. Under ordinary natural conditions, the river carried water toward Lake Michigan. The same lake the city relied on for its drinking water was receiving what flowed out of the city. That means two different pieces of infrastructure, the water supply and the drainage system, were in a conflict.",
+          "captionText": "As Chicago grew, the amount of waste from homes, businesses and industry grew too. Much of that material found its way into the river. Under ordinary natural conditions, the river carried water toward Lake Michigan. The same lake the city relied on for its drinking water was receiving what flowed out of the city. That means two different pieces of infrastructure, the water supply and the drainage system, were in a conflict.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-006",
+          "speaker": "her",
+          "text": "You can make your drinking-water intake farther away from the shore, but that's not a complete solution. The weather can influence the way water moves, and a larger city means more waste being produced. The deeper challenge was to separate the water people needed from the contaminated water they were trying to get rid of.",
+          "captionText": "You can make your drinking-water intake farther away from the shore, but that's not a complete solution. The weather can influence the way water moves, and a larger city means more waste being produced. The deeper challenge was to separate the water people needed from the contaminated water they were trying to get rid of.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-007",
+          "speaker": "her",
+          "text": "This is one of the great recurring themes in urban history. The systems that support a small community don't necessarily support a much larger one. There's a point at which the city needs to rebuild the systems underneath it, not simply construct more buildings on the surface.",
+          "captionText": "This is one of the great recurring themes in urban history. The systems that support a small community don't necessarily support a much larger one. There's a point at which the city needs to rebuild the systems underneath it, not simply construct more buildings on the surface.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-008",
+          "speaker": "him",
+          "text": "Turns out a million people can't just use the same old drain.",
+          "captionText": "Turns out a million people can't just use the same old drain.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-009",
+          "speaker": "her",
+          "text": "Exactly. And Chicago's engineers had to think on a regional scale.",
+          "captionText": "Exactly. And Chicago's engineers had to think on a regional scale.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:20",
+      "title": "Before the big canal",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: simplified cross-section showing lake, low watershed divide, western waterways; historical canal on separate dashed route."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-010",
+          "speaker": "her",
+          "text": "Chicago was located in a particularly interesting part of North America. The Great Lakes region and the Mississippi River system are enormous networks of waterways that drain in different directions. Near Chicago there was a relatively low divide between them. Earlier canal projects had already connected these systems for transportation, which meant there was a precedent for digging an artificial connection through the landscape.",
+          "captionText": "Chicago was located in a particularly interesting part of North America. The Great Lakes region and the Mississippi River system are enormous networks of waterways that drain in different directions. Near Chicago there was a relatively low divide between them. Earlier canal projects had already connected these systems for transportation, which meant there was a precedent for digging an artificial connection through the landscape.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-011",
+          "speaker": "her",
+          "text": "An earlier improvement to the Illinois and Michigan Canal had already redirected the river's ordinary flow in eighteen seventy-one. That is important because the famous nineteen hundred project was not the first occasion on which someone had tried to alter the drainage. Earlier work faced the limitations of a channel that was not built to support the continued growth of the metropolis.",
+          "captionText": "An earlier improvement to the Illinois and Michigan Canal had already redirected the river's ordinary flow in eighteen seventy-one. That is important because the famous nineteen hundred project was not the first occasion on which someone had tried to alter the drainage. Earlier work faced the limitations of a channel that was not built to support the continued growth of the metropolis.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-012",
+          "speaker": "her",
+          "text": "What the city required was a much more substantial channel, designed to serve both transportation and sanitation. Instead of merely pushing water around within the existing river system, Chicago would connect it more effectively to waterways that drained away from the lake.",
+          "captionText": "What the city required was a much more substantial channel, designed to serve both transportation and sanitation. Instead of merely pushing water around within the existing river system, Chicago would connect it more effectively to waterways that drained away from the lake.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-013",
+          "speaker": "her",
+          "text": "In eighteen eighty-nine a new Sanitary District was established. Its name may sound a little less impressive than the action-movie version of the story, but that institution had responsibility for one of the most ambitious regional public works projects of its era.",
+          "captionText": "In eighteen eighty-nine a new Sanitary District was established. Its name may sound a little less impressive than the action-movie version of the story, but that institution had responsibility for one of the most ambitious regional public works projects of its era.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-014",
+          "speaker": "her",
+          "text": "The fundamental idea was to create a sufficiently effective connection between the Chicago River and the Des Plaines River system. Water that had previously made its way toward the lake could be drawn from the lake into the river system and onward toward the west and southwest.",
+          "captionText": "The fundamental idea was to create a sufficiently effective connection between the Chicago River and the Des Plaines River system. Water that had previously made its way toward the lake could be drawn from the lake into the river system and onward toward the west and southwest.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-015",
+          "speaker": "him",
+          "text": "So the engineers were trying to persuade gravity to do the plumbing.",
+          "captionText": "So the engineers were trying to persuade gravity to do the plumbing.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-016",
+          "speaker": "her",
+          "text": "Yes. The important part is changing the conditions that determine where the water wants to go.",
+          "captionText": "Yes. The important part is changing the conditions that determine where the water wants to go.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "4:00",
+      "title": "Digging a new connection",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: animation of original comic excavation, workers and period machinery; map adds Chicago Sanitary and Ship Canal. Label Lockport, Des Plaines, Illinois, Mississippi."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-017",
+          "speaker": "her",
+          "text": "Work on the Chicago Sanitary and Ship Canal began in the eighteen nineties. The project required years of excavation, cutting a new passage through the land so that water and vessels could move between the systems. This was not merely a narrow ditch. It was an engineered waterway designed to carry a considerable amount of water, while also allowing navigation.",
+          "captionText": "Work on the Chicago Sanitary and Ship Canal began in the eighteen nineties. The project required years of excavation, cutting a new passage through the land so that water and vessels could move between the systems. This was not merely a narrow ditch. It was an engineered waterway designed to carry a considerable amount of water, while also allowing navigation.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-018",
+          "speaker": "her",
+          "text": "There were difficult problems of scale, including the enormous amount of material that needed to be removed. Every section of the channel had to work with the others. Digging a large hole isn't the same thing as producing a useful waterway: the channel must have the necessary depth, clearance and connections. You are organizing the movement of water through an entire landscape.",
+          "captionText": "There were difficult problems of scale, including the enormous amount of material that needed to be removed. Every section of the channel had to work with the others. Digging a large hole isn't the same thing as producing a useful waterway: the channel must have the necessary depth, clearance and connections. You are organizing the movement of water through an entire landscape.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-019",
+          "speaker": "her",
+          "text": "The original canal connected the South Branch of the Chicago River toward Lockport and the Des Plaines River. The historical encyclopedia describes a channel of approximately twenty-eight miles; later system extensions and different measurement boundaries explain why other descriptions give different lengths. The central achievement was the durable change in the direction of the river's flow.",
+          "captionText": "The original canal connected the South Branch of the Chicago River toward Lockport and the Des Plaines River. The historical encyclopedia describes a channel of approximately twenty-eight miles; later system extensions and different measurement boundaries explain why other descriptions give different lengths. The central achievement was the durable change in the direction of the river's flow.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-020",
+          "speaker": "her",
+          "text": "In nineteen hundred the new connection was completed. Instead of receiving the river's usual discharge, Lake Michigan supplied water into the altered system and the resulting drainage traveled toward the Des Plaines, the Illinois and eventually the Mississippi. The natural watershed divide had been crossed by an artificial system.",
+          "captionText": "In nineteen hundred the new connection was completed. Instead of receiving the river's usual discharge, Lake Michigan supplied water into the altered system and the resulting drainage traveled toward the Des Plaines, the Illinois and eventually the Mississippi. The natural watershed divide had been crossed by an artificial system.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-021",
+          "speaker": "her",
+          "text": "You can see why this was celebrated as an engineering triumph. City leaders had responded to a problem that had become much too large for conventional local infrastructure by thinking about the entire region.",
+          "captionText": "You can see why this was celebrated as an engineering triumph. City leaders had responded to a problem that had become much too large for conventional local infrastructure by thinking about the entire region.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:50",
+      "title": "The problem didn't disappear",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: schematic downstream geography. Arrow goes toward Illinois and Mississippi; show communities without implying exact affected locations or quantities."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-022",
+          "speaker": "her",
+          "text": "But here is the other side of the story. When you redirect contaminated water, you haven't necessarily removed the contamination. You have changed where it goes. At the time, dilution and transporting wastewater away from the lake were central to the system. The river reversal helped safeguard Chicago's drinking-water source, but the water continued downstream through a network that mattered to other communities.",
+          "captionText": "But here is the other side of the story. When you redirect contaminated water, you haven't necessarily removed the contamination. You have changed where it goes. At the time, dilution and transporting wastewater away from the lake were central to the system. The river reversal helped safeguard Chicago's drinking-water source, but the water continued downstream through a network that mattered to other communities.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-023",
+          "speaker": "her",
+          "text": "This raises a difficult question about the way infrastructure gets evaluated. Imagine you live in the city paying for a canal. You might count the benefits in terms of a better water supply, public health and commercial connections. Now imagine you live somewhere farther down the river. You may have a very different list of concerns.",
+          "captionText": "This raises a difficult question about the way infrastructure gets evaluated. Imagine you live in the city paying for a canal. You might count the benefits in terms of a better water supply, public health and commercial connections. Now imagine you live somewhere farther down the river. You may have a very different list of concerns.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-024",
+          "speaker": "her",
+          "text": "It is possible for both perspectives to be valid. The project was a remarkable feat of engineering, and it also demonstrated the limits of treating waste as something that simply needs to leave the immediate area. A solution may protect one resource while putting additional pressure on another.",
+          "captionText": "It is possible for both perspectives to be valid. The project was a remarkable feat of engineering, and it also demonstrated the limits of treating waste as something that simply needs to leave the immediate area. A solution may protect one resource while putting additional pressure on another.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-025",
+          "speaker": "her",
+          "text": "Later changes in water management included better treatment of wastewater and other improvements in managing the water system. The district constructed additional canals, including the North Shore Channel, completed in nineteen ten, to address drainage and water movement in other parts of the region.",
+          "captionText": "Later changes in water management included better treatment of wastewater and other improvements in managing the water system. The district constructed additional canals, including the North Shore Channel, completed in nineteen ten, to address drainage and water movement in other parts of the region.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-026",
+          "speaker": "him",
+          "text": "So, step one: get the water away from the drinking supply. Step two: actually deal with what's in it.",
+          "captionText": "So, step one: get the water away from the drinking supply. Step two: actually deal with what's in it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-027",
+          "speaker": "her",
+          "text": "That's the distinction. Moving water and cleaning water are related engineering problems, but they are not the same problem.",
+          "captionText": "That's the distinction. Moving water and cleaning water are related engineering problems, but they are not the same problem.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "7:20",
+      "title": "Why it still matters",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: transition from early cityscape to a modern abstract city; highlight drinking supply, treatment, stormwater, navigation with discrete icons."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-028",
+          "speaker": "her",
+          "text": "Today's waterways are part of a much larger managed system. Water levels, navigation, wastewater treatment and stormwater all have to be considered together. An engineered canal that solved a nineteenth-century problem continues to matter to the people using the region's water in a very different century.",
+          "captionText": "Today's waterways are part of a much larger managed system. Water levels, navigation, wastewater treatment and stormwater all have to be considered together. An engineered canal that solved a nineteenth-century problem continues to matter to the people using the region's water in a very different century.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-029",
+          "speaker": "her",
+          "text": "When people talk about the most impressive things humans have built, they often think of a tower or a bridge. But an infrastructure project can be astonishing precisely because you don't notice it. A traveler standing alongside the Chicago River may see a pleasant stretch of water and never think about the decisions that determine its direction.",
+          "captionText": "When people talk about the most impressive things humans have built, they often think of a tower or a bridge. But an infrastructure project can be astonishing precisely because you don't notice it. A traveler standing alongside the Chicago River may see a pleasant stretch of water and never think about the decisions that determine its direction.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-030",
+          "speaker": "her",
+          "text": "And there is a lesson in the fact that the earlier canal modification was not enough. A city is not static. An engineering plan that works under one set of conditions may need to be updated when the population, the weather patterns, the built environment or scientific understanding change.",
+          "captionText": "And there is a lesson in the fact that the earlier canal modification was not enough. A city is not static. An engineering plan that works under one set of conditions may need to be updated when the population, the weather patterns, the built environment or scientific understanding change.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-031",
+          "speaker": "her",
+          "text": "When Chicago reversed its river, it was altering geography to make an industrial city possible. It also helped illustrate why water can't be managed only as a local issue. Rivers connect places, and the consequences of decisions made in one place don't necessarily stay there.",
+          "captionText": "When Chicago reversed its river, it was altering geography to make an industrial city possible. It also helped illustrate why water can't be managed only as a local issue. Rivers connect places, and the consequences of decisions made in one place don't necessarily stay there.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-032",
+          "speaker": "him",
+          "text": "This is probably the biggest example of someone saying, “Have you tried redirecting it?”",
+          "captionText": "This is probably the biggest example of someone saying, “Have you tried redirecting it?”",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L028-033",
+          "speaker": "her",
+          "text": "And in this case, there was an entire landscape involved. Tell us about another city whose history was changed by something underneath its streets or along its waterways. We'll see you next time.",
+          "captionText": "And in this case, there was an entire landscape involved. Tell us about another city whose history was changed by something underneath its streets or along its waterways. We'll see you next time.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

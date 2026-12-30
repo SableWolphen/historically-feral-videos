@@ -1,0 +1,438 @@
+{
+  "id": "HF-L050",
+  "title": "The Nevada Town That Vanished Under a Reservoir",
+  "script": "studio/long-production/episodes/HF-L050/SCRIPT.md",
+  "scriptBlob": "2ec7adf82966fe623476fc8dcffdb2067adf3888",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "The town beneath the water",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original studio; illustration of a Nevada town with reservoir water gradually rising, then foundation outlines. Label historic reconstruction."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-001",
+          "speaker": "her",
+          "text": "Imagine growing up in a desert town and discovering that the land where your house stands will eventually lie beneath a huge lake. That is what happened to the residents of St. Thomas, Nevada, when the construction of Hoover Dam created Lake Mead.",
+          "captionText": "Imagine growing up in a desert town and discovering that the land where your house stands will eventually lie beneath a huge lake. That is what happened to the residents of St. Thomas, Nevada, when the construction of Hoover Dam created Lake Mead.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-002",
+          "speaker": "him",
+          "text": "That's a pretty dramatic change in the neighborhood.",
+          "captionText": "That's a pretty dramatic change in the neighborhood.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-003",
+          "speaker": "her",
+          "text": "The town's residents didn't disappear mysteriously. They were forced to move as the reservoir filled. And during later periods when the water level dropped, parts of the town became visible again. Its story is a reminder that major infrastructure can transform the landscape in ways that are deeply personal to the people living there.",
+          "captionText": "The town's residents didn't disappear mysteriously. They were forced to move as the reservoir filled. And during later periods when the water level dropped, parts of the town became visible again. Its story is a reminder that major infrastructure can transform the landscape in ways that are deeply personal to the people living there.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "A community in the desert",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: schematic map of Nevada, Muddy and Virgin rivers, Colorado River and later reservoir; original historic town and fields."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-004",
+          "speaker": "her",
+          "text": "St. Thomas was established as a pioneer settlement in eighteen sixty-five. It was located in the area of the Muddy and Virgin rivers, near the confluence of waterways that eventually connect with the Colorado River system.",
+          "captionText": "St. Thomas was established as a pioneer settlement in eighteen sixty-five. It was located in the area of the Muddy and Virgin rivers, near the confluence of waterways that eventually connect with the Colorado River system.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-005",
+          "speaker": "her",
+          "text": "The presence of water mattered enormously in the desert environment. People could establish agricultural communities where the available resources provided opportunities to cultivate crops, support households and maintain a settlement.",
+          "captionText": "The presence of water mattered enormously in the desert environment. People could establish agricultural communities where the available resources provided opportunities to cultivate crops, support households and maintain a settlement.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-006",
+          "speaker": "her",
+          "text": "This was not an empty landscape before the arrival of nineteenth-century settlers. The region has a much longer history of Indigenous occupation and activity. The later town represented one part of a much broader history of people interacting with the desert and its water resources.",
+          "captionText": "This was not an empty landscape before the arrival of nineteenth-century settlers. The region has a much longer history of Indigenous occupation and activity. The later town represented one part of a much broader history of people interacting with the desert and its water resources.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-007",
+          "speaker": "her",
+          "text": "Over time St. Thomas developed into a community with homes, public facilities and places of work. Historical records and photographs include evidence of schools, local businesses, orchards and the ordinary places associated with people's lives.",
+          "captionText": "Over time St. Thomas developed into a community with homes, public facilities and places of work. Historical records and photographs include evidence of schools, local businesses, orchards and the ordinary places associated with people's lives.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-008",
+          "speaker": "her",
+          "text": "The buildings, fields and streets were more than just features on a map. For the people who lived there they were the setting of childhood memories, family relationships and the work of one generation building a life that might continue into the next.",
+          "captionText": "The buildings, fields and streets were more than just features on a map. For the people who lived there they were the setting of childhood memories, family relationships and the work of one generation building a life that might continue into the next.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:25",
+      "title": "A dam on the Colorado River",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original Hoover Dam silhouette with illustrative upstream reservoir, show difference between dam construction and filling."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-009",
+          "speaker": "her",
+          "text": "Farther along the Colorado River, engineers and government planners were pursuing an enormously ambitious project. Hoover Dam was designed to control river flows, provide a large reservoir and generate hydroelectric power, among other important purposes.",
+          "captionText": "Farther along the Colorado River, engineers and government planners were pursuing an enormously ambitious project. Hoover Dam was designed to control river flows, provide a large reservoir and generate hydroelectric power, among other important purposes.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-010",
+          "speaker": "her",
+          "text": "The legislation authorizing the project was signed in nineteen twenty-eight, and construction took place during the following years. The dam would become one of the most prominent engineering projects in American history.",
+          "captionText": "The legislation authorizing the project was signed in nineteen twenty-eight, and construction took place during the following years. The dam would become one of the most prominent engineering projects in American history.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-011",
+          "speaker": "her",
+          "text": "One of the fundamental consequences of building a dam that holds back a river is that water can accumulate upstream. The rising surface occupies land that might previously have been above water, filling valleys and other low areas connected to the river.",
+          "captionText": "One of the fundamental consequences of building a dam that holds back a river is that water can accumulate upstream. The rising surface occupies land that might previously have been above water, filling valleys and other low areas connected to the river.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-012",
+          "speaker": "her",
+          "text": "That is particularly important in a landscape with settlements and historical sites along the waterways. The land that provides opportunities for farming and living can also lie within the future boundaries of the reservoir.",
+          "captionText": "That is particularly important in a landscape with settlements and historical sites along the waterways. The land that provides opportunities for farming and living can also lie within the future boundaries of the reservoir.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-013",
+          "speaker": "her",
+          "text": "St. Thomas was one of the places located within the area that would be inundated as Lake Mead formed. Its residents therefore had to respond to the planned transformation of a river system on which their community had depended.",
+          "captionText": "St. Thomas was one of the places located within the area that would be inundated as Lake Mead formed. Its residents therefore had to respond to the planned transformation of a river system on which their community had depended.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-014",
+          "speaker": "him",
+          "text": "A project that changed the region's relationship with water also changed everything for one small town.",
+          "captionText": "A project that changed the region's relationship with water also changed everything for one small town.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-015",
+          "speaker": "her",
+          "text": "Exactly.",
+          "captionText": "Exactly.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:55",
+      "title": "Preparing to leave",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original comic families packing furniture, leaving familiar places; avoid imagined expressions or attributed statements."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-016",
+          "speaker": "her",
+          "text": "The process of relocating a town is far more complicated than selling an ordinary property and moving somewhere else. The people involved are not necessarily choosing a new location because they want to. A change to the surrounding land means they cannot continue living in the same place.",
+          "captionText": "The process of relocating a town is far more complicated than selling an ordinary property and moving somewhere else. The people involved are not necessarily choosing a new location because they want to. A change to the surrounding land means they cannot continue living in the same place.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-017",
+          "speaker": "her",
+          "text": "National Park Service historical accounts describe residents selling their land, taking apart homes and saying goodbye to their neighbors. Different families departed at different points as the project progressed.",
+          "captionText": "National Park Service historical accounts describe residents selling their land, taking apart homes and saying goodbye to their neighbors. Different families departed at different points as the project progressed.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-018",
+          "speaker": "her",
+          "text": "Think of all the parts of a community that can be disrupted in a situation like that. Friends may move to different locations. A family farming a piece of land needs another way to earn its living. Buildings constructed over many years may no longer be available. The geographical feature that connected certain parts of people's lives is about to disappear.",
+          "captionText": "Think of all the parts of a community that can be disrupted in a situation like that. Friends may move to different locations. A family farming a piece of land needs another way to earn its living. Buildings constructed over many years may no longer be available. The geographical feature that connected certain parts of people's lives is about to disappear.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-019",
+          "speaker": "her",
+          "text": "As Hoover Dam neared completion in the nineteen thirties, water began to collect behind it. The reservoir gradually expanded, occupying the places upstream that had been identified as lying within its future area.",
+          "captionText": "As Hoover Dam neared completion in the nineteen thirties, water began to collect behind it. The reservoir gradually expanded, occupying the places upstream that had been identified as lying within its future area.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-020",
+          "speaker": "her",
+          "text": "The transition at St. Thomas was therefore not an instant cinematic disaster. It occurred in stages, as people prepared to leave and water approached the community. Historical photographs from the period record the growing presence of the reservoir in the places where residents had worked and lived.",
+          "captionText": "The transition at St. Thomas was therefore not an instant cinematic disaster. It occurred in stages, as people prepared to leave and water approached the community. Historical photographs from the period record the growing presence of the reservoir in the places where residents had worked and lived.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:25",
+      "title": "The final departure",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original illustration of empty town with gradually rising water, historical date card June 1938. No fabricated personal quotation."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-021",
+          "speaker": "her",
+          "text": "The National Park Service records that the last resident, Hugh Lord, left St. Thomas on June eleventh, nineteen thirty-eight. As Lake Mead continued to fill, the town was covered by water.",
+          "captionText": "The National Park Service records that the last resident, Hugh Lord, left St. Thomas on June eleventh, nineteen thirty-eight. As Lake Mead continued to fill, the town was covered by water.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-022",
+          "speaker": "her",
+          "text": "The dam and reservoir became important parts of the water and power infrastructure of the American Southwest. But the story of St. Thomas illustrates the costs involved in creating that infrastructure. A project that could benefit a large region and support future growth required changes to existing environments and communities.",
+          "captionText": "The dam and reservoir became important parts of the water and power infrastructure of the American Southwest. But the story of St. Thomas illustrates the costs involved in creating that infrastructure. A project that could benefit a large region and support future growth required changes to existing environments and communities.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-023",
+          "speaker": "her",
+          "text": "St. Thomas was not the only place affected by the formation of Lake Mead. The wider area included historical and archaeological sites that were also influenced by the rising water. Some documentation and investigations of those places survive in archives.",
+          "captionText": "St. Thomas was not the only place affected by the formation of Lake Mead. The wider area included historical and archaeological sites that were also influenced by the rising water. Some documentation and investigations of those places survive in archives.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-024",
+          "speaker": "her",
+          "text": "What's particularly striking is the contrast between the physical size of the new reservoir and the individual scale of the experiences associated with creating it. On a map a town might appear as a tiny dot within the area filled by water. To the families who had lived there, that dot was an entire community.",
+          "captionText": "What's particularly striking is the contrast between the physical size of the new reservoir and the individual scale of the experiences associated with creating it. On a map a town might appear as a tiny dot within the area filled by water. To the families who had lived there, that dot was an entire community.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-025",
+          "speaker": "him",
+          "text": "A dot on an engineering plan can be someone's hometown.",
+          "captionText": "A dot on an engineering plan can be someone's hometown.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-026",
+          "speaker": "her",
+          "text": "That's one of the reasons the history deserves to be remembered.",
+          "captionText": "That's one of the reasons the history deserves to be remembered.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:55",
+      "title": "When the water recedes",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: schematic reservoir water level rises then falls; old foundations reappear. Avoid current conditions or trail directions."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-027",
+          "speaker": "her",
+          "text": "The level of water in a reservoir is not permanently fixed. It can fluctuate based on the amount of water entering and leaving it, the needs of the people using the water and long-term changes in the availability of water.",
+          "captionText": "The level of water in a reservoir is not permanently fixed. It can fluctuate based on the amount of water entering and leaving it, the needs of the people using the water and long-term changes in the availability of water.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-028",
+          "speaker": "her",
+          "text": "As the water level in Lake Mead changed over the following decades, portions of St. Thomas became visible again on multiple occasions. Some foundations and other remnants survived the periods when they were submerged.",
+          "captionText": "As the water level in Lake Mead changed over the following decades, portions of St. Thomas became visible again on multiple occasions. Some foundations and other remnants survived the periods when they were submerged.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-029",
+          "speaker": "her",
+          "text": "The National Park Service describes reunions involving former residents and their families during some of the times when the site reappeared. For those people the exposure of the foundations offered a connection to a landscape that had been part of their lives.",
+          "captionText": "The National Park Service describes reunions involving former residents and their families during some of the times when the site reappeared. For those people the exposure of the foundations offered a connection to a landscape that had been part of their lives.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-030",
+          "speaker": "her",
+          "text": "The reappearance of the town has another significance as well. It provides a striking visual indication that the capacity and physical extent of a reservoir can change. The presence of a large artificial lake on a map does not guarantee that its water will always occupy precisely the same area.",
+          "captionText": "The reappearance of the town has another significance as well. It provides a striking visual indication that the capacity and physical extent of a reservoir can change. The presence of a large artificial lake on a map does not guarantee that its water will always occupy precisely the same area.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-031",
+          "speaker": "her",
+          "text": "The former town's archaeological remains deserve to be understood and respected. They are not unclaimed objects for visitors to remove, but evidence of an existing community whose history continues to matter.",
+          "captionText": "The former town's archaeological remains deserve to be understood and respected. They are not unclaimed objects for visitors to remove, but evidence of an existing community whose history continues to matter.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:05",
+      "title": "The town in the landscape",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio two-shot; illustrated foundations become building outlines and fade to historic map."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-032",
+          "speaker": "her",
+          "text": "The story of St. Thomas sits alongside the famous engineering history of Hoover Dam. It reminds us to ask what a huge new infrastructure project replaces, and whose lives are changed by the geography it creates.",
+          "captionText": "The story of St. Thomas sits alongside the famous engineering history of Hoover Dam. It reminds us to ask what a huge new infrastructure project replaces, and whose lives are changed by the geography it creates.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-033",
+          "speaker": "her",
+          "text": "The reservoir transformed the region's relationship with water, while the town's residents had to build new lives elsewhere. The remaining foundations are a connection to a community that once stood in a very different landscape.",
+          "captionText": "The reservoir transformed the region's relationship with water, while the town's residents had to build new lives elsewhere. The remaining foundations are a connection to a community that once stood in a very different landscape.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-034",
+          "speaker": "him",
+          "text": "A little piece of history you can understand a lot better once you know the people lived there.",
+          "captionText": "A little piece of history you can understand a lot better once you know the people lived there.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L050-035",
+          "speaker": "her",
+          "text": "Which other communities were changed by major engineering projects? Tell us which story you'd like us to investigate.",
+          "captionText": "Which other communities were changed by major engineering projects? Tell us which story you'd like us to investigate.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

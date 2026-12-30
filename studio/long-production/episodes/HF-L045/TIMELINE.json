@@ -1,0 +1,448 @@
+{
+  "id": "HF-L045",
+  "title": "The Woman Who Taught Astronomers to Measure the Universe",
+  "script": "studio/long-production/episodes/HF-L045/SCRIPT.md",
+  "scriptBlob": "165f09faaeda11f0f3b0f814f58613e2cb23c478",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "How far away is that star?",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: two identical-looking points of light resolve into objects with differing brightness and distance. Original studio two-shot."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-001",
+          "speaker": "her",
+          "text": "When you look up at the night sky, some stars seem brighter than others. But a faint-looking star could be close and naturally dim, or extremely powerful and very far away. How are you supposed to tell the difference? In the early twentieth century, Henrietta Swan Leavitt discovered a relationship in the behavior of certain stars that offered a way to measure enormous distances through space.",
+          "captionText": "When you look up at the night sky, some stars seem brighter than others. But a faint-looking star could be close and naturally dim, or extremely powerful and very far away. How are you supposed to tell the difference? In the early twentieth century, Henrietta Swan Leavitt discovered a relationship in the behavior of certain stars that offered a way to measure enormous distances through space.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-002",
+          "speaker": "him",
+          "text": "Looking up at the entire universe and finding out you don't have a measuring tape is a bit of a setback.",
+          "captionText": "Looking up at the entire universe and finding out you don't have a measuring tape is a bit of a setback.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-003",
+          "speaker": "her",
+          "text": "Leavitt found a kind of measuring tool within the stars themselves. And she did it while carrying out the careful work of analyzing photographs of the night sky.",
+          "captionText": "Leavitt found a kind of measuring tool within the stars themselves. And she did it while carrying out the careful work of analyzing photographs of the night sky.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "Before we knew the scale of the universe",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: schematic near stars and distant spiral-shaped objects, marked illustration of uncertainty."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-004",
+          "speaker": "her",
+          "text": "Knowing where something appears in the night sky is not the same as knowing how far away it is. Imagine looking at a light in the distance. Its position gives you a direction, but without knowing more about the light, its apparent brightness may not tell you its distance.",
+          "captionText": "Knowing where something appears in the night sky is not the same as knowing how far away it is. Imagine looking at a light in the distance. Its position gives you a direction, but without knowing more about the light, its apparent brightness may not tell you its distance.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-005",
+          "speaker": "her",
+          "text": "For relatively nearby stars, astronomers can use a method called parallax. As the Earth moves around the Sun, a nearby star's apparent position shifts slightly compared with distant background objects. By measuring the shift, astronomers can calculate a distance using geometry.",
+          "captionText": "For relatively nearby stars, astronomers can use a method called parallax. As the Earth moves around the Sun, a nearby star's apparent position shifts slightly compared with distant background objects. By measuring the shift, astronomers can calculate a distance using geometry.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-006",
+          "speaker": "her",
+          "text": "The difficulty is that the farther away an object lies, the smaller the apparent shift becomes. For sufficiently remote stars, the shift is too small to measure accurately with the instruments available at a particular time.",
+          "captionText": "The difficulty is that the farther away an object lies, the smaller the apparent shift becomes. For sufficiently remote stars, the shift is too small to measure accurately with the instruments available at a particular time.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-007",
+          "speaker": "her",
+          "text": "In the early twentieth century, astronomers were investigating many celestial objects whose distances were not established. If they could develop a method that could reach significantly farther than their existing ones, it offered the possibility of discovering much more about the scale of the universe.",
+          "captionText": "In the early twentieth century, astronomers were investigating many celestial objects whose distances were not established. If they could develop a method that could reach significantly farther than their existing ones, it offered the possibility of discovering much more about the scale of the universe.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-008",
+          "speaker": "her",
+          "text": "The key would be finding a type of celestial object whose actual light output could be inferred from some other observable property.",
+          "captionText": "The key would be finding a type of celestial object whose actual light output could be inferred from some other observable property.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:20",
+      "title": "The photographic plates",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original Harvard Observatory-style archive environment, illustrated glass plates, measuring instruments and notebooks. No invented primary documents."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-009",
+          "speaker": "her",
+          "text": "Henrietta Swan Leavitt worked at the Harvard College Observatory analyzing astronomical photographs. The observatory employed people known as computers whose work included measuring and organizing scientific information, in a period before electronic computers could carry out those tasks.",
+          "captionText": "Henrietta Swan Leavitt worked at the Harvard College Observatory analyzing astronomical photographs. The observatory employed people known as computers whose work included measuring and organizing scientific information, in a period before electronic computers could carry out those tasks.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-010",
+          "speaker": "her",
+          "text": "Many of them were women. Their work was essential because taking photographs of the sky produced enormous quantities of information that someone needed to examine. A photograph is only the beginning of the process of understanding the astronomical evidence it records.",
+          "captionText": "Many of them were women. Their work was essential because taking photographs of the sky produced enormous quantities of information that someone needed to examine. A photograph is only the beginning of the process of understanding the astronomical evidence it records.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-011",
+          "speaker": "her",
+          "text": "Leavitt investigated variable stars: stars whose apparent brightness changes over time. If a researcher compares multiple photographic observations taken at different times, the changing brightness can be tracked. That allows the researcher to look for patterns in the way a particular star behaves.",
+          "captionText": "Leavitt investigated variable stars: stars whose apparent brightness changes over time. If a researcher compares multiple photographic observations taken at different times, the changing brightness can be tracked. That allows the researcher to look for patterns in the way a particular star behaves.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-012",
+          "speaker": "her",
+          "text": "She examined photographic plates showing many stars in the Magellanic Clouds. These were especially valuable for her research because the stars within one Cloud could, as a useful first approximation, be treated as being at a similar distance from Earth.",
+          "captionText": "She examined photographic plates showing many stars in the Magellanic Clouds. These were especially valuable for her research because the stars within one Cloud could, as a useful first approximation, be treated as being at a similar distance from Earth.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-013",
+          "speaker": "her",
+          "text": "That meant their differences in apparent brightness offered information about differences in their actual light output, rather than being dominated by the massive distance differences that might complicate comparisons among stars located all across the sky.",
+          "captionText": "That meant their differences in apparent brightness offered information about differences in their actual light output, rather than being dominated by the massive distance differences that might complicate comparisons among stars located all across the sky.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-014",
+          "speaker": "him",
+          "text": "Instead of guessing how far away every individual light is, start with a whole group that's roughly the same distance away.",
+          "captionText": "Instead of guessing how far away every individual light is, start with a whole group that's roughly the same distance away.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-015",
+          "speaker": "her",
+          "text": "Exactly. The group allowed a particularly useful comparison.",
+          "captionText": "Exactly. The group allowed a particularly useful comparison.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:55",
+      "title": "The stars that pulse",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original animation of Cepheid star brightening/dimming; separate graphs for longer and shorter periods."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-016",
+          "speaker": "her",
+          "text": "A particular kind of variable star, known as a Cepheid, changes brightness with a regular period. If you observe it repeatedly, you can measure how long it takes to go through a cycle of increasing and decreasing brightness.",
+          "captionText": "A particular kind of variable star, known as a Cepheid, changes brightness with a regular period. If you observe it repeatedly, you can measure how long it takes to go through a cycle of increasing and decreasing brightness.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-017",
+          "speaker": "her",
+          "text": "Leavitt investigated the relationship between these periods and the brightness of the stars. By nineteen twelve, her published study of twenty-five variable stars in the Small Magellanic Cloud presented evidence of a clear relationship.",
+          "captionText": "Leavitt investigated the relationship between these periods and the brightness of the stars. By nineteen twelve, her published study of twenty-five variable stars in the Small Magellanic Cloud presented evidence of a clear relationship.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-018",
+          "speaker": "her",
+          "text": "The Cepheids with longer periods were intrinsically brighter than those with shorter periods. It was an extraordinarily powerful discovery because you can measure the period of a variable star even without already knowing its distance.",
+          "captionText": "The Cepheids with longer periods were intrinsically brighter than those with shorter periods. It was an extraordinarily powerful discovery because you can measure the period of a variable star even without already knowing its distance.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-019",
+          "speaker": "her",
+          "text": "Imagine that you know the relationship between the period and a star's actual luminosity. You observe the star enough times to measure its period. That information gives you an estimate of how much light the star actually emits. You can then compare that with how bright it appears from Earth.",
+          "captionText": "Imagine that you know the relationship between the period and a star's actual luminosity. You observe the star enough times to measure its period. That information gives you an estimate of how much light the star actually emits. You can then compare that with how bright it appears from Earth.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-020",
+          "speaker": "her",
+          "text": "A star that is known to put out a certain amount of light but appears unusually faint must be farther away than a comparable star appearing more brightly, after accounting for factors such as absorption and the details of the measurement.",
+          "captionText": "A star that is known to put out a certain amount of light but appears unusually faint must be farther away than a comparable star appearing more brightly, after accounting for factors such as absorption and the details of the measurement.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-021",
+          "speaker": "her",
+          "text": "That's how the relationship can help turn an observable property into a tool for estimating astronomical distances.",
+          "captionText": "That's how the relationship can help turn an observable property into a tool for estimating astronomical distances.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:20",
+      "title": "A standard candle",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: two identical schematic lamps at different distances; light spreading across increasing spheres; clearly labeled “illustrative.”"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-022",
+          "speaker": "her",
+          "text": "Astronomers refer to objects with known or inferable luminosities as standard candles. The reason is easy to understand from an ordinary light source. When the same amount of light travels outward in all directions, it is spread across a larger area as it gets farther from the source.",
+          "captionText": "Astronomers refer to objects with known or inferable luminosities as standard candles. The reason is easy to understand from an ordinary light source. When the same amount of light travels outward in all directions, it is spread across a larger area as it gets farther from the source.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-023",
+          "speaker": "her",
+          "text": "If you know the intrinsic brightness of that source and measure how bright it appears to you, the difference provides a way to estimate how far away it is. Cepheid variable stars offer a version of this method because their periods can be related to their intrinsic luminosities.",
+          "captionText": "If you know the intrinsic brightness of that source and measure how bright it appears to you, the difference provides a way to estimate how far away it is. Cepheid variable stars offer a version of this method because their periods can be related to their intrinsic luminosities.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-024",
+          "speaker": "her",
+          "text": "Leavitt established the relationship, but using it to determine absolute distances also requires calibration. Astronomers need observations that allow them to establish the actual brightness corresponding to the measured periods.",
+          "captionText": "Leavitt established the relationship, but using it to determine absolute distances also requires calibration. Astronomers need observations that allow them to establish the actual brightness corresponding to the measured periods.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-025",
+          "speaker": "her",
+          "text": "Once that scale is calibrated, researchers can look for Cepheids in distant locations. They can measure the time it takes each star to vary and compare its inferred luminosity with the amount of light that reaches their instruments.",
+          "captionText": "Once that scale is calibrated, researchers can look for Cepheids in distant locations. They can measure the time it takes each star to vary and compare its inferred luminosity with the amount of light that reaches their instruments.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-026",
+          "speaker": "him",
+          "text": "That's like finding a measuring tape that works hundreds of thousands of light-years away.",
+          "captionText": "That's like finding a measuring tape that works hundreds of thousands of light-years away.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-027",
+          "speaker": "her",
+          "text": "A carefully calibrated one. And it opened up exactly the kind of investigations that had been so difficult with earlier methods.",
+          "captionText": "A carefully calibrated one. And it opened up exactly the kind of investigations that had been so difficult with earlier methods.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:55",
+      "title": "A universe bigger than expected",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: schematic cosmic distance ladder, nearby parallax calibration, Cepheids farther out, distant spiral galaxy."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-028",
+          "speaker": "her",
+          "text": "Astronomers later used the period-luminosity relationship to investigate distances beyond the reach of the ordinary methods available at the time. The work was essential to studies of the scale of the Milky Way and the distances to other galaxies.",
+          "captionText": "Astronomers later used the period-luminosity relationship to investigate distances beyond the reach of the ordinary methods available at the time. The work was essential to studies of the scale of the Milky Way and the distances to other galaxies.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-029",
+          "speaker": "her",
+          "text": "Edwin Hubble and other researchers built on this and additional astronomical evidence to investigate the nature of distant galaxies and the expanding universe. Leavitt's discovery became one of the foundations for that later work, even though she was not the person who carried out every subsequent discovery.",
+          "captionText": "Edwin Hubble and other researchers built on this and additional astronomical evidence to investigate the nature of distant galaxies and the expanding universe. Leavitt's discovery became one of the foundations for that later work, even though she was not the person who carried out every subsequent discovery.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-030",
+          "speaker": "her",
+          "text": "The accomplishment illustrates the importance of the painstaking work carried out by astronomers examining photographic plates. A regularity discovered in a substantial collection of observations became a method for answering an enormous scientific question.",
+          "captionText": "The accomplishment illustrates the importance of the painstaking work carried out by astronomers examining photographic plates. A regularity discovered in a substantial collection of observations became a method for answering an enormous scientific question.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-031",
+          "speaker": "her",
+          "text": "We now refer to the relationship as Leavitt's law. Modern measurements incorporate improved calibration and other techniques, but the basic idea remains an extraordinary example of how information contained in the changing brightness of a star can help reveal its distance from us.",
+          "captionText": "We now refer to the relationship as Leavitt's law. Modern measurements incorporate improved calibration and other techniques, but the basic idea remains an extraordinary example of how information contained in the changing brightness of a star can help reveal its distance from us.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-032",
+          "speaker": "him",
+          "text": "A person examining points of light helped everybody else realize how enormous the universe is.",
+          "captionText": "A person examining points of light helped everybody else realize how enormous the universe is.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:05",
+      "title": "Give the observer her credit",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio; original portrait of Henrietta, period curve and stars."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-033",
+          "speaker": "her",
+          "text": "Henrietta Swan Leavitt didn't need to travel across the universe to measure it. She made careful comparisons between stars and identified a relationship that offered other astronomers a new way to investigate distances far beyond Earth.",
+          "captionText": "Henrietta Swan Leavitt didn't need to travel across the universe to measure it. She made careful comparisons between stars and identified a relationship that offered other astronomers a new way to investigate distances far beyond Earth.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-034",
+          "speaker": "her",
+          "text": "It's a reminder that some of the most important discoveries are built from the accumulated work of collecting, measuring, comparing and interpreting evidence. The pattern she found changed what astronomers could ask about the universe.",
+          "captionText": "It's a reminder that some of the most important discoveries are built from the accumulated work of collecting, measuring, comparing and interpreting evidence. The pattern she found changed what astronomers could ask about the universe.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-035",
+          "speaker": "him",
+          "text": "And the stars were telling us the answer the whole time, in their own way.",
+          "captionText": "And the stars were telling us the answer the whole time, in their own way.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L045-036",
+          "speaker": "her",
+          "text": "What other overlooked scientist should we investigate next?",
+          "captionText": "What other overlooked scientist should we investigate next?",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

@@ -1,0 +1,448 @@
+{
+  "id": "HF-L048",
+  "title": "A New Island Appeared and Scientists Kept People Off It",
+  "script": "studio/long-production/episodes/HF-L048/SCRIPT.md",
+  "scriptBlob": "c81fa715dcf30a07feb15e5f75e1c8f5ca2b5e98",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "A laboratory the Earth built",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original studio; volcanic island emerging, then time-lapse of sparse plants and seabirds."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-001",
+          "speaker": "her",
+          "text": "In nineteen sixty-three, a volcanic eruption off Iceland started creating a new island. Scientists recognized almost immediately that something extraordinary had happened. They had an opportunity to observe living things establishing themselves on newly formed land. Rather than turning the island into a destination for crowds of curious people, Iceland protected it and tightly restricted human access.",
+          "captionText": "In nineteen sixty-three, a volcanic eruption off Iceland started creating a new island. Scientists recognized almost immediately that something extraordinary had happened. They had an opportunity to observe living things establishing themselves on newly formed land. Rather than turning the island into a destination for crowds of curious people, Iceland protected it and tightly restricted human access.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-002",
+          "speaker": "him",
+          "text": "Finally, an experiment where the humans are specifically asked not to touch anything.",
+          "captionText": "Finally, an experiment where the humans are specifically asked not to touch anything.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-003",
+          "speaker": "her",
+          "text": "The island is called Surtsey, and its history gives us a remarkable chance to see how an ecosystem takes shape over time.",
+          "captionText": "The island is called Surtsey, and its history gives us a remarkable chance to see how an ecosystem takes shape over time.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "Land from the ocean",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: Iceland and Vestmannaeyjar schematic map, then conceptual submarine eruption and lava flows."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-004",
+          "speaker": "her",
+          "text": "Surtsey belongs to the volcanic region south of Iceland. The island began forming in November of nineteen sixty-three during volcanic activity beneath the sea. The eruption produced material that accumulated until a new landform rose above the surface.",
+          "captionText": "Surtsey belongs to the volcanic region south of Iceland. The island began forming in November of nineteen sixty-three during volcanic activity beneath the sea. The eruption produced material that accumulated until a new landform rose above the surface.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-005",
+          "speaker": "her",
+          "text": "Creating an island is not the same thing as ensuring it survives. Some new volcanic islands are built largely from fragments that waves can rapidly erode. During Surtsey's formation, however, a phase of lava effusion created more resistant material. That helped reinforce parts of the landform as the waves continued to act on it.",
+          "captionText": "Creating an island is not the same thing as ensuring it survives. Some new volcanic islands are built largely from fragments that waves can rapidly erode. During Surtsey's formation, however, a phase of lava effusion created more resistant material. That helped reinforce parts of the landform as the waves continued to act on it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-006",
+          "speaker": "her",
+          "text": "The eruptive activity extended into nineteen sixty-seven. Over that period the island developed a changing landscape of volcanic cones, lava, deposits of volcanic material and shoreline.",
+          "captionText": "The eruptive activity extended into nineteen sixty-seven. Over that period the island developed a changing landscape of volcanic cones, lava, deposits of volcanic material and shoreline.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-007",
+          "speaker": "her",
+          "text": "Scientists were particularly interested in what would happen to that new land after its formation. The creation of land itself was an extraordinary geological event. The process by which plants, animals and microorganisms would eventually inhabit that land was another kind of extraordinary event.",
+          "captionText": "Scientists were particularly interested in what would happen to that new land after its formation. The creation of land itself was an extraordinary geological event. The process by which plants, animals and microorganisms would eventually inhabit that land was another kind of extraordinary event.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-008",
+          "speaker": "her",
+          "text": "Unlike a place that has been inhabited and modified for thousands of years, the newly created island offered researchers an unusually well-defined starting point.",
+          "captionText": "Unlike a place that has been inhabited and modified for thousands of years, the newly created island offered researchers an unusually well-defined starting point.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:20",
+      "title": "The rules of the experiment",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original illustrated researchers watching island from vessel; protection icon and “authorized research only” label."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-009",
+          "speaker": "her",
+          "text": "One of the problems in observing how an ecosystem forms is that people are very good at changing the places they visit. We carry food, tools, water and various materials from one environment to another. Organisms or their seeds may accidentally arrive with us.",
+          "captionText": "One of the problems in observing how an ecosystem forms is that people are very good at changing the places they visit. We carry food, tools, water and various materials from one environment to another. Organisms or their seeds may accidentally arrive with us.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-010",
+          "speaker": "her",
+          "text": "On an island where researchers want to understand natural colonization, those accidental arrivals can complicate the interpretation of the evidence. If an unfamiliar plant appears, did it arrive through natural dispersal, or did people bring it there during a visit?",
+          "captionText": "On an island where researchers want to understand natural colonization, those accidental arrivals can complicate the interpretation of the evidence. If an unfamiliar plant appears, did it arrive through natural dispersal, or did people bring it there during a visit?",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-011",
+          "speaker": "her",
+          "text": "Protection of Surtsey began early in its existence. The aim was not to prevent any form of living thing from arriving, but to minimize direct interference from people so the natural processes could be investigated.",
+          "captionText": "Protection of Surtsey began early in its existence. The aim was not to prevent any form of living thing from arriving, but to minimize direct interference from people so the natural processes could be investigated.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-012",
+          "speaker": "her",
+          "text": "The island therefore became something like a natural laboratory. It was not a completely sealed laboratory experiment. Wind, waves, birds, and other influences continued to affect it. But people could limit some of the disturbances that would otherwise be introduced by regular human activity.",
+          "captionText": "The island therefore became something like a natural laboratory. It was not a completely sealed laboratory experiment. Wind, waves, birds, and other influences continued to affect it. But people could limit some of the disturbances that would otherwise be introduced by regular human activity.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-013",
+          "speaker": "him",
+          "text": "An island where “please don't bring anything with you” is part of the scientific method.",
+          "captionText": "An island where “please don't bring anything with you” is part of the scientific method.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-014",
+          "speaker": "her",
+          "text": "Yes. The value of the research depended on keeping that distinction between natural arrivals and human introductions as clear as possible.",
+          "captionText": "Yes. The value of the research depended on keeping that distinction between natural arrivals and human introductions as clear as possible.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:50",
+      "title": "The first arrivals",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: currents and seed icons, airborne particles, first green plant illustration. Clearly generic rather than exact species identification."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-015",
+          "speaker": "her",
+          "text": "Even before an island develops established communities of plants and animals, it can receive materials and organisms from the surrounding environment. Seeds may travel on ocean currents. Other living things can move through the air or arrive with materials carried to the shore.",
+          "captionText": "Even before an island develops established communities of plants and animals, it can receive materials and organisms from the surrounding environment. Seeds may travel on ocean currents. Other living things can move through the air or arrive with materials carried to the shore.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-016",
+          "speaker": "her",
+          "text": "Scientists began studying Surtsey very early. UNESCO's description of the island records observations beginning in nineteen sixty-four, including seeds brought by the sea and the presence of microorganisms and fungi. The first vascular plant was recorded in nineteen sixty-five.",
+          "captionText": "Scientists began studying Surtsey very early. UNESCO's description of the island records observations beginning in nineteen sixty-four, including seeds brought by the sea and the presence of microorganisms and fungi. The first vascular plant was recorded in nineteen sixty-five.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-017",
+          "speaker": "her",
+          "text": "That does not mean the island developed a rich landscape of vegetation overnight. Arriving on land is only part of the process. An organism must also encounter conditions in which it can survive. A seed may reach the shore and fail to establish a lasting population.",
+          "captionText": "That does not mean the island developed a rich landscape of vegetation overnight. Arriving on land is only part of the process. An organism must also encounter conditions in which it can survive. A seed may reach the shore and fail to establish a lasting population.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-018",
+          "speaker": "her",
+          "text": "The surface of the island was not uniform either. Different kinds of volcanic substrate, exposure to the wind, access to moisture and the availability of nutrients can influence which organisms are able to become established in particular places.",
+          "captionText": "The surface of the island was not uniform either. Different kinds of volcanic substrate, exposure to the wind, access to moisture and the availability of nutrients can influence which organisms are able to become established in particular places.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-019",
+          "speaker": "her",
+          "text": "By following the development over many years, researchers could distinguish between the species that appeared at some point and the species that actually developed continuing populations.",
+          "captionText": "By following the development over many years, researchers could distinguish between the species that appeared at some point and the species that actually developed continuing populations.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-020",
+          "speaker": "him",
+          "text": "So nature kept trying different things until something could take hold.",
+          "captionText": "So nature kept trying different things until something could take hold.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-021",
+          "speaker": "her",
+          "text": "That's a useful way of understanding the processes involved, without suggesting that nature is deliberately planning an experiment.",
+          "captionText": "That's a useful way of understanding the processes involved, without suggesting that nature is deliberately planning an experiment.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:25",
+      "title": "The seabirds arrive",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original comic gull colony, nutrient arrows from marine prey to nesting ground, surrounding plant cover grows. No exact counts."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-022",
+          "speaker": "her",
+          "text": "Seabirds became especially important in the history of the island's ecological development. A long-term study published in twenty fourteen describes the changing routes by which plants colonized Surtsey, with early plants often arriving by sea and bird dispersal becoming increasingly important following the establishment of a gull colony.",
+          "captionText": "Seabirds became especially important in the history of the island's ecological development. A long-term study published in twenty fourteen describes the changing routes by which plants colonized Surtsey, with early plants often arriving by sea and bird dispersal becoming increasingly important following the establishment of a gull colony.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-023",
+          "speaker": "her",
+          "text": "Birds can affect an island in several ways. They may transport seeds, and they also bring nutrients from the marine environment onto the land. The presence of a colony can change aspects of the soil and the conditions in which plants and other organisms live.",
+          "captionText": "Birds can affect an island in several ways. They may transport seeds, and they also bring nutrients from the marine environment onto the land. The presence of a colony can change aspects of the soil and the conditions in which plants and other organisms live.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-024",
+          "speaker": "her",
+          "text": "On Surtsey, studies comparing different locations identified particularly significant ecological changes associated with the gull colony. A group of animals establishing itself on the island influenced the conditions encountered by other organisms.",
+          "captionText": "On Surtsey, studies comparing different locations identified particularly significant ecological changes associated with the gull colony. A group of animals establishing itself on the island influenced the conditions encountered by other organisms.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-025",
+          "speaker": "her",
+          "text": "That's why the development of an ecosystem is not simply a list of different species arriving one after another. The organisms and the environment affect each other. As the conditions in a particular location change, other organisms may become able to establish populations there.",
+          "captionText": "That's why the development of an ecosystem is not simply a list of different species arriving one after another. The organisms and the environment affect each other. As the conditions in a particular location change, other organisms may become able to establish populations there.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-026",
+          "speaker": "her",
+          "text": "The term primary succession describes the development of biological communities on a newly formed or newly available substrate, without an already developed terrestrial ecosystem of the usual kind. Surtsey offers an extraordinary place in which to study that process across decades.",
+          "captionText": "The term primary succession describes the development of biological communities on a newly formed or newly available substrate, without an already developed terrestrial ecosystem of the usual kind. Surtsey offers an extraordinary place in which to study that process across decades.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:55",
+      "title": "A changing island",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: coastline recession arrows and permanent protected research plots, clearly schematic."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-027",
+          "speaker": "her",
+          "text": "While scientists observed the development of ecosystems on Surtsey, geological processes continued to shape the island itself. Ocean waves and weather erode some of its materials. The area of the island and the characteristics of particular locations can change.",
+          "captionText": "While scientists observed the development of ecosystems on Surtsey, geological processes continued to shape the island itself. Ocean waves and weather erode some of its materials. The area of the island and the characteristics of particular locations can change.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-028",
+          "speaker": "her",
+          "text": "That means researchers are not investigating the colonization of a perfectly stable platform. They are watching living things establish communities in a landscape that is itself continuing to develop and change.",
+          "captionText": "That means researchers are not investigating the colonization of a perfectly stable platform. They are watching living things establish communities in a landscape that is itself continuing to develop and change.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-029",
+          "speaker": "her",
+          "text": "The protection of Surtsey has been valuable because it provides continuity to that record. A single scientific visit might show which organisms are present at one point. Long-term observations can give much more information about which organisms arrived, how the conditions changed and how communities developed after their establishment.",
+          "captionText": "The protection of Surtsey has been valuable because it provides continuity to that record. A single scientific visit might show which organisms are present at one point. Long-term observations can give much more information about which organisms arrived, how the conditions changed and how communities developed after their establishment.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-030",
+          "speaker": "her",
+          "text": "In twenty oh eight UNESCO inscribed Surtsey on the World Heritage List in recognition of its scientific significance. The importance of the site includes the opportunity it offers for continuing research, rather than simply the fact that its creation was a dramatic geological event.",
+          "captionText": "In twenty oh eight UNESCO inscribed Surtsey on the World Heritage List in recognition of its scientific significance. The importance of the site includes the opportunity it offers for continuing research, rather than simply the fact that its creation was a dramatic geological event.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-031",
+          "speaker": "him",
+          "text": "An island where the best entertainment is watching something change very slowly over decades.",
+          "captionText": "An island where the best entertainment is watching something change very slowly over decades.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-032",
+          "speaker": "her",
+          "text": "Exactly. There is a tremendous amount we can learn from careful long-term observation.",
+          "captionText": "Exactly. There is a tremendous amount we can learn from careful long-term observation.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:05",
+      "title": "The experiment continues",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio two-shot, illustration of the island with birds and sparse vegetation."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-033",
+          "speaker": "her",
+          "text": "Surtsey began as newly formed volcanic land. Since then, scientists have been observing the relationship between the formation of land, the arrival of organisms and the gradual development of ecosystems.",
+          "captionText": "Surtsey began as newly formed volcanic land. Since then, scientists have been observing the relationship between the formation of land, the arrival of organisms and the gradual development of ecosystems.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-034",
+          "speaker": "her",
+          "text": "By limiting human disturbance, the people responsible for protecting the island created an opportunity for research that future scientists can continue to build upon.",
+          "captionText": "By limiting human disturbance, the people responsible for protecting the island created an opportunity for research that future scientists can continue to build upon.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-035",
+          "speaker": "him",
+          "text": "Proof that sometimes the most useful thing humans can do is just leave something alone.",
+          "captionText": "Proof that sometimes the most useful thing humans can do is just leave something alone.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L048-036",
+          "speaker": "her",
+          "text": "And observe carefully from the appropriate place. Which other living natural laboratory would you like us to investigate?",
+          "captionText": "And observe carefully from the appropriate place. Which other living natural laboratory would you like us to investigate?",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

@@ -1,0 +1,378 @@
+{
+  "id": "HF-L023",
+  "title": "The Man Who Bought London Bridge and Moved It to Arizona",
+  "script": "studio/long-production/episodes/HF-L023/SCRIPT.md",
+  "scriptBlob": "2d2f090d4fb335be22d8f651286e15636e07045c",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "Cold open: a bridge in the desert",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Original studio two-shot. Brief historical location card: London, then western Arizona. A simple drawn stone arch (not Tower Bridge). Do not replace the studio background."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-001",
+          "speaker": "her",
+          "text": "London Bridge is in Arizona. No, I haven't lost my mind. In the nineteen sixties, a businessman paid over two million dollars for the bridge that stood over the Thames. Then he took its stones to the desert.",
+          "captionText": "London Bridge is in Arizona. No, I haven't lost my mind. In the nineteen sixties, a businessman paid over two million dollars for the bridge that stood over the Thames. Then he took its stones to the desert.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-002",
+          "speaker": "him",
+          "text": "Hold on. He bought a bridge, shipped it across an ocean, and they didn't have water under it yet? That's quite a landscaping project.",
+          "captionText": "Hold on. He bought a bridge, shipped it across an ocean, and they didn't have water under it yet? That's quite a landscaping project.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-003",
+          "speaker": "her",
+          "text": "Pretty much. They rebuilt it on dry ground and dug a channel afterward. But that's not even the strangest part. The story starts more than a century earlier, in a London that was running out of room.",
+          "captionText": "Pretty much. They rebuilt it on dry ground and dug a channel afterward. But that's not even the strangest part. The story starts more than a century earlier, in a London that was running out of room.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:45",
+      "title": "A name, not one bridge",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Three cards in sequence: earlier medieval crossing, Rennie stone bridge, current London crossing. Distinguish Tower Bridge, with its two towers, on a comparison card."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-004",
+          "speaker": "her",
+          "text": "Let's clear up one thing before we accidentally buy the wrong landmark ourselves. London Bridge is not the one with the enormous towers and the opening roadway. That's Tower Bridge. London Bridge is an older crossing with a name that has survived several different structures. Imagine inheriting a family name, except the family is made of stone and keeps getting demolished.",
+          "captionText": "Let's clear up one thing before we accidentally buy the wrong landmark ourselves. London Bridge is not the one with the enormous towers and the opening roadway. That's Tower Bridge. London Bridge is an older crossing with a name that has survived several different structures. Imagine inheriting a family name, except the family is made of stone and keeps getting demolished.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-005",
+          "speaker": "him",
+          "text": "The world's longest-running replacement warranty.",
+          "captionText": "The world's longest-running replacement warranty.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-006",
+          "speaker": "her",
+          "text": "By the early nineteenth century, London's old crossing was struggling. A replacement was designed by the Scottish engineer John Rennie, and his son oversaw the work after his death. The new bridge opened in eighteen thirty-one. It was built around five broad stone arches. For people crossing the Thames, it was an achievement. A bridge wasn't simply a way to avoid getting your shoes wet. It meant a connection between homes, businesses, markets and jobs.",
+          "captionText": "By the early nineteenth century, London's old crossing was struggling. A replacement was designed by the Scottish engineer John Rennie, and his son oversaw the work after his death. The new bridge opened in eighteen thirty-one. It was built around five broad stone arches. For people crossing the Thames, it was an achievement. A bridge wasn't simply a way to avoid getting your shoes wet. It meant a connection between homes, businesses, markets and jobs.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-007",
+          "speaker": "her",
+          "text": "Picture how valuable that connection was. Nobody living at the time would have been thinking about Arizona. The stones were chosen to support a bridge in London. The city was changing around them. What nobody can promise is that a structure designed for one century will remain ideal for the next.",
+          "captionText": "Picture how valuable that connection was. Nobody living at the time would have been thinking about Arizona. The stones were chosen to support a bridge in London. The city was changing around them. What nobody can promise is that a structure designed for one century will remain ideal for the next.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:05",
+      "title": "A bridge outgrows its job",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Animated traffic builds in the same historic comic shot: walking figures, carriages, early cars, then buses. Schematic bridge profile with settling arrow, labelled not to scale."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-008",
+          "speaker": "her",
+          "text": "The bridge became busier. The railway station on the south side made the river crossing even more important for commuters. Engineers widened the bridge in the early nineteen hundreds. Add more traffic and you have a problem familiar to anyone who has been stuck behind a truck on a two-lane road. The difficulty wasn't simply finding room for all those vehicles. Parts of the bridge had settled, and by the nineteen sixties it was showing serious signs of age.",
+          "captionText": "The bridge became busier. The railway station on the south side made the river crossing even more important for commuters. Engineers widened the bridge in the early nineteen hundreds. Add more traffic and you have a problem familiar to anyone who has been stuck behind a truck on a two-lane road. The difficulty wasn't simply finding room for all those vehicles. Parts of the bridge had settled, and by the nineteen sixties it was showing serious signs of age.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-009",
+          "speaker": "him",
+          "text": "So London needed a bigger bridge, and the old bridge had reached its retirement age.",
+          "captionText": "So London needed a bigger bridge, and the old bridge had reached its retirement age.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-010",
+          "speaker": "her",
+          "text": "Exactly. When a building gets too old for its original job, there are choices. Repair it, adapt it, preserve it, or replace it. But a bridge is an expensive thing to preserve. The city decided to build a modern crossing. In nineteen sixty-seven, it offered the older bridge for sale. Now imagine being the person who has to write that listing. Location, central London. Lovely views of the river. Buyer responsible for moving the property.",
+          "captionText": "Exactly. When a building gets too old for its original job, there are choices. Repair it, adapt it, preserve it, or replace it. But a bridge is an expensive thing to preserve. The city decided to build a modern crossing. In nineteen sixty-seven, it offered the older bridge for sale. Now imagine being the person who has to write that listing. Location, central London. Lovely views of the river. Buyer responsible for moving the property.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-011",
+          "speaker": "him",
+          "text": "Collection only. Bring a friend. Possibly several hundred friends.",
+          "captionText": "Collection only. Bring a friend. Possibly several hundred friends.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:20",
+      "title": "A buyer with a problem of his own",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Western Arizona location graphic, Colorado River reservoir, map annotation of Lake Havasu. Cut to existing-styled reconstruction of a developer surveying desert land; no fabricated dialogue presented as fact."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-012",
+          "speaker": "her",
+          "text": "Across the ocean, businessman Robert McCulloch was working on a very different kind of project. He and his associate C. V. Wood were developing Lake Havasu City beside a reservoir on the Colorado River. McCulloch's business interests included outboard motors, so the lake had practical appeal. The proposed community needed something more than land and plans. It needed a reason for people to remember its name.",
+          "captionText": "Across the ocean, businessman Robert McCulloch was working on a very different kind of project. He and his associate C. V. Wood were developing Lake Havasu City beside a reservoir on the Colorado River. McCulloch's business interests included outboard motors, so the lake had practical appeal. The proposed community needed something more than land and plans. It needed a reason for people to remember its name.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-013",
+          "speaker": "her",
+          "text": "A new town has an awkward marketing problem. A lot of other towns have sunshine. A lot of them have places to swim. If you're asking somebody to visit somewhere they've never heard of, a photograph of an empty lot isn't exactly going to sell the dream. McCulloch saw an unusual possibility in London's unwanted bridge. A famous structure could give this new place a story that nobody else could copy.",
+          "captionText": "A new town has an awkward marketing problem. A lot of other towns have sunshine. A lot of them have places to swim. If you're asking somebody to visit somewhere they've never heard of, a photograph of an empty lot isn't exactly going to sell the dream. McCulloch saw an unusual possibility in London's unwanted bridge. A famous structure could give this new place a story that nobody else could copy.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-014",
+          "speaker": "him",
+          "text": "I was thinking a really nice sign. He was thinking international infrastructure.",
+          "captionText": "I was thinking a really nice sign. He was thinking international infrastructure.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-015",
+          "speaker": "her",
+          "text": "In nineteen sixty-eight the purchase was publicized: two million, four hundred and sixty thousand dollars. That was for the bridge, not the entire cost of taking it apart and making it useful again. Some accounts date the arrangements to nineteen sixty-seven; the public winning bid is dated April eighteenth, nineteen sixty-eight. The precise paperwork mattered rather a lot here, because buying a thing of this size is only the beginning.",
+          "captionText": "In nineteen sixty-eight the purchase was publicized: two million, four hundred and sixty thousand dollars. That was for the bridge, not the entire cost of taking it apart and making it useful again. Some accounts date the arrangements to nineteen sixty-seven; the public winning bid is dated April eighteenth, nineteen sixty-eight. The precise paperwork mattered rather a lot here, because buying a thing of this size is only the beginning.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "4:45",
+      "title": "The world's least convenient souvenir",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Diagrams of numbered stone facing; route arrows London → Panama Canal → Long Beach → Lake Havasu; progress across a map, not a claim of exact shipping tracks."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-016",
+          "speaker": "her",
+          "text": "They couldn't just pick up the bridge and drop it onto a boat. Workers documented the stones as they removed them, numbering the exterior blocks so the familiar design could be put back together. More than ten thousand of those blocks were involved. The pieces crossed the Atlantic, continued through the Panama Canal, and came ashore in California. Trucks took them the rest of the way to Arizona.",
+          "captionText": "They couldn't just pick up the bridge and drop it onto a boat. Workers documented the stones as they removed them, numbering the exterior blocks so the familiar design could be put back together. More than ten thousand of those blocks were involved. The pieces crossed the Atlantic, continued through the Panama Canal, and came ashore in California. Trucks took them the rest of the way to Arizona.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-017",
+          "speaker": "him",
+          "text": "I get annoyed when a flat-pack bookshelf has twenty pieces.",
+          "captionText": "I get annoyed when a flat-pack bookshelf has twenty pieces.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-018",
+          "speaker": "her",
+          "text": "The engineering records are especially useful here because there is a common misconception about what was transported. It wasn't the entire mass of the original stone bridge. The Arizona structure has a modern concrete core, finished with original London Bridge stonework. Think of it as a historic exterior fitted to a new supporting structure. The engineers wanted the recognizable arches and carved details, but they also needed a bridge that could perform its job in a new environment.",
+          "captionText": "The engineering records are especially useful here because there is a common misconception about what was transported. It wasn't the entire mass of the original stone bridge. The Arizona structure has a modern concrete core, finished with original London Bridge stonework. Think of it as a historic exterior fitted to a new supporting structure. The engineers wanted the recognizable arches and carved details, but they also needed a bridge that could perform its job in a new environment.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-019",
+          "speaker": "her",
+          "text": "That distinction doesn't make the story less interesting. It makes it more interesting. Imagine needing to preserve the look and identity of a landmark while literally building most of its support somewhere else. It is an enormous architectural puzzle with a very public audience.",
+          "captionText": "That distinction doesn't make the story less interesting. It makes it more interesting. Imagine needing to preserve the look and identity of a landmark while literally building most of its support somewhere else. It is an enormous architectural puzzle with a very public audience.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:10",
+      "title": "A bridge before a river",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Established-style cross-section; dry construction site, five arch shapes; channel appears underneath in an explicitly labelled schematic. Historic dedication date on screen."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-020",
+          "speaker": "her",
+          "text": "Now we arrive at my favorite piece of the puzzle. The bridge was raised on dry land. The team created a new water channel below it after the crossing was assembled. That meant a piece of the original peninsula became an island. Instead of searching for a waterway that matched the bridge, the engineers could build a waterway around the structure and the city's needs.",
+          "captionText": "Now we arrive at my favorite piece of the puzzle. The bridge was raised on dry land. The team created a new water channel below it after the crossing was assembled. That meant a piece of the original peninsula became an island. Instead of searching for a waterway that matched the bridge, the engineers could build a waterway around the structure and the city's needs.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-021",
+          "speaker": "him",
+          "text": "Finally, a DIY project where the instruction manual says, add canal.",
+          "captionText": "Finally, a DIY project where the instruction manual says, add canal.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-022",
+          "speaker": "her",
+          "text": "This wasn't just a novelty sculpture. The finished crossing links the mainland and the island, with a road and sidewalks. London Bridge was formally dedicated again in October nineteen seventy-one. Flag-decorated festivities marked the achievement. An English landmark had become part of an American town. For people watching the opening, the famous bridge looked like it had been intended for the desert all along. The extraordinary part was how much work went into making it look inevitable.",
+          "captionText": "This wasn't just a novelty sculpture. The finished crossing links the mainland and the island, with a road and sidewalks. London Bridge was formally dedicated again in October nineteen seventy-one. Flag-decorated festivities marked the achievement. An English landmark had become part of an American town. For people watching the opening, the famous bridge looked like it had been intended for the desert all along. The extraordinary part was how much work went into making it look inevitable.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "7:25",
+      "title": "Did he buy the wrong bridge?",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Two labeled silhouettes: Rennie's arches versus the two towers of Tower Bridge. Cross out the misleading rumor, not a person."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-023",
+          "speaker": "her",
+          "text": "And what about the juicy bit of folklore that says McCulloch thought he was buying Tower Bridge? It's a brilliant punchline, but there isn't good evidence for it. The engineering history disputes it, the local historical material disputes it, and his grandson has publicly rejected the rumor. McCulloch had a very deliberate plan to purchase and relocate the landmark. We should give him credit for the monumentally unusual idea he actually had, rather than inventing a mistake to make the story funnier.",
+          "captionText": "And what about the juicy bit of folklore that says McCulloch thought he was buying Tower Bridge? It's a brilliant punchline, but there isn't good evidence for it. The engineering history disputes it, the local historical material disputes it, and his grandson has publicly rejected the rumor. McCulloch had a very deliberate plan to purchase and relocate the landmark. We should give him credit for the monumentally unusual idea he actually had, rather than inventing a mistake to make the story funnier.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-024",
+          "speaker": "him",
+          "text": "Honestly, the real plan is already plenty funny.",
+          "captionText": "Honestly, the real plan is already plenty funny.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-025",
+          "speaker": "her",
+          "text": "Exactly. One city needed to retire an old crossing. Another needed a recognizable landmark. The solution turned a worn-out piece of infrastructure into a new town's identity. There are much less destructive ways to tell the story of progress than saying everything old should be thrown away. This one kept a piece of history and gave it a different purpose.",
+          "captionText": "Exactly. One city needed to retire an old crossing. Another needed a recognizable landmark. The solution turned a worn-out piece of infrastructure into a new town's identity. There are much less destructive ways to tell the story of progress than saying everything old should be thrown away. This one kept a piece of history and gave it a different purpose.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:35",
+      "title": "The payoff",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "**Visual:** Original studio wide shot, then clean animated match cut between the two location cards. On-screen question, no extra narration."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-026",
+          "speaker": "her",
+          "text": "So the next time someone tells you a bridge is just a bridge, tell them about the one that crossed an ocean without ever being a boat. Because sometimes a good business decision means buying something nobody else knows what to do with.",
+          "captionText": "So the next time someone tells you a bridge is just a bridge, tell them about the one that crossed an ocean without ever being a boat. Because sometimes a good business decision means buying something nobody else knows what to do with.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-027",
+          "speaker": "him",
+          "text": "Although I'd start with something that fits in the garage.",
+          "captionText": "Although I'd start with something that fits in the garage.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L023-028",
+          "speaker": "her",
+          "text": "If you could relocate any landmark to your hometown, what would you choose? Tell us which one, and why. We'll see you in the next strange story from history.",
+          "captionText": "If you could relocate any landmark to your hometown, what would you choose? Tell us which one, and why. We'll see you in the next strange story from history.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

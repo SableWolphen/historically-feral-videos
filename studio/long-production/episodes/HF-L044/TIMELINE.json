@@ -1,0 +1,428 @@
+{
+  "id": "HF-L044",
+  "title": "The Planet Discovered With a Pencil",
+  "script": "studio/long-production/episodes/HF-L044/SCRIPT.md",
+  "scriptBlob": "6e83ade9a6650a18ad67cb41b1d4e97434bd1646",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "A planet someone predicted",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original studio, Uranus orbit diagram with tiny deviation arrows; transition to blue Neptune illustration."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-001",
+          "speaker": "her",
+          "text": "In eighteen forty-six astronomers found a new planet by pointing a telescope at a region of the sky where mathematics suggested it should be. The prediction came from investigating the orbit of another planet, Uranus, which wasn't behaving exactly as the best available calculations said it ought to. The result was the discovery of Neptune.",
+          "captionText": "In eighteen forty-six astronomers found a new planet by pointing a telescope at a region of the sky where mathematics suggested it should be. The prediction came from investigating the orbit of another planet, Uranus, which wasn't behaving exactly as the best available calculations said it ought to. The result was the discovery of Neptune.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-002",
+          "speaker": "him",
+          "text": "I can't find my car in a parking lot and somebody found a planet with a calculation.",
+          "captionText": "I can't find my car in a parking lot and somebody found a planet with a calculation.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-003",
+          "speaker": "her",
+          "text": "A calculation and a telescope, plus the work of more than one astronomer. And the fact that astronomers could identify a new world based on its influence on another world was one of the most impressive demonstrations of the scientific understanding of gravity.",
+          "captionText": "A calculation and a telescope, plus the work of more than one astronomer. And the fact that astronomers could identify a new world based on its influence on another world was one of the most impressive demonstrations of the scientific understanding of gravity.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "An unexpected orbit",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original planet diagram with Sun, known planets through Uranus, simplified timeline 1781."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-004",
+          "speaker": "her",
+          "text": "Uranus had been recognized as a planet after the astronomer William Herschel observed it in seventeen eighty-one. As researchers gathered more observations of its position, they attempted to calculate its orbit and predict where it ought to appear at different times.",
+          "captionText": "Uranus had been recognized as a planet after the astronomer William Herschel observed it in seventeen eighty-one. As researchers gathered more observations of its position, they attempted to calculate its orbit and predict where it ought to appear at different times.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-005",
+          "speaker": "her",
+          "text": "Newton's laws of motion and gravitation had transformed the study of planetary orbits. They gave astronomers a way to relate the mass and motion of bodies to the forces acting upon them.",
+          "captionText": "Newton's laws of motion and gravitation had transformed the study of planetary orbits. They gave astronomers a way to relate the mass and motion of bodies to the forces acting upon them.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-006",
+          "speaker": "her",
+          "text": "Yet the planets do not simply follow paths determined by the Sun alone. They also experience the gravitational influence of other bodies in the solar system. A sufficiently accurate prediction therefore needs to take account of the relevant interactions.",
+          "captionText": "Yet the planets do not simply follow paths determined by the Sun alone. They also experience the gravitational influence of other bodies in the solar system. A sufficiently accurate prediction therefore needs to take account of the relevant interactions.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-007",
+          "speaker": "her",
+          "text": "That made the task more complicated, but it also offered an intriguing possibility. If a planet did not appear in quite the positions predicted by the available calculations, perhaps some gravitational influence not included in the calculations was affecting it.",
+          "captionText": "That made the task more complicated, but it also offered an intriguing possibility. If a planet did not appear in quite the positions predicted by the available calculations, perhaps some gravitational influence not included in the calculations was affecting it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-008",
+          "speaker": "her",
+          "text": "Of course, there were other possibilities worth considering. The observations could contain errors, the calculations might be incomplete, or the assumptions made by the astronomers might require adjustment. But the deviations in Uranus's apparent motion became an increasingly interesting problem.",
+          "captionText": "Of course, there were other possibilities worth considering. The observations could contain errors, the calculations might be incomplete, or the assumptions made by the astronomers might require adjustment. But the deviations in Uranus's apparent motion became an increasingly interesting problem.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-009",
+          "speaker": "him",
+          "text": "Uranus wasn't sticking to the schedule.",
+          "captionText": "Uranus wasn't sticking to the schedule.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:20",
+      "title": "Working backward from an effect",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: simplified two-orbit diagram, a hypothetical outer planet causes small deviation. Mark “illustrative; exaggerated.”"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-010",
+          "speaker": "her",
+          "text": "Ordinarily, when you're calculating the influence of an object, you know something about where the object is and how massive it is. You use that information to determine the effect it might have on something else.",
+          "captionText": "Ordinarily, when you're calculating the influence of an object, you know something about where the object is and how massive it is. You use that information to determine the effect it might have on something else.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-011",
+          "speaker": "her",
+          "text": "The question facing the astronomers was much more difficult. They could observe the departures of Uranus's motion from the predictions, but the proposed object producing some of those departures was not yet known. They had to work backward from the effects that could be observed and try to infer the properties and position of a possible additional planet.",
+          "captionText": "The question facing the astronomers was much more difficult. They could observe the departures of Uranus's motion from the predictions, but the proposed object producing some of those departures was not yet known. They had to work backward from the effects that could be observed and try to infer the properties and position of a possible additional planet.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-012",
+          "speaker": "her",
+          "text": "To see why this is such an interesting problem, imagine standing somewhere with an object out of your direct line of sight. You can nevertheless see another object being affected by something. In principle the size and direction of that effect might tell you something about the hidden cause.",
+          "captionText": "To see why this is such an interesting problem, imagine standing somewhere with an object out of your direct line of sight. You can nevertheless see another object being affected by something. In principle the size and direction of that effect might tell you something about the hidden cause.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-013",
+          "speaker": "her",
+          "text": "The solar system provided a situation in which the laws of gravity gave astronomers a mathematical language for carrying out that investigation. The observed departures of Uranus from its expected path provided evidence that could be used to test possible explanations.",
+          "captionText": "The solar system provided a situation in which the laws of gravity gave astronomers a mathematical language for carrying out that investigation. The observed departures of Uranus from its expected path provided evidence that could be used to test possible explanations.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-014",
+          "speaker": "her",
+          "text": "If the solution were sufficiently accurate, someone operating a telescope might be able to use the calculation as a guide to search a particular part of the sky.",
+          "captionText": "If the solution were sufficiently accurate, someone operating a telescope might be able to use the calculation as a guide to search a particular part of the sky.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-015",
+          "speaker": "him",
+          "text": "A missing planet with a forwarding address.",
+          "captionText": "A missing planet with a forwarding address.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-016",
+          "speaker": "her",
+          "text": "One written in equations.",
+          "captionText": "One written in equations.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:45",
+      "title": "Two independent investigations",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original illustrated John Couch Adams in Britain and Urbain Le Verrier in France; separate notes, no fabricated historical quotes."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-017",
+          "speaker": "her",
+          "text": "Two mathematicians working independently on the question produced predictions that pointed toward the existence of another planet. John Couch Adams was working in Britain, and Urbain Le Verrier was working in France.",
+          "captionText": "Two mathematicians working independently on the question produced predictions that pointed toward the existence of another planet. John Couch Adams was working in Britain, and Urbain Le Verrier was working in France.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-018",
+          "speaker": "her",
+          "text": "Their work involved trying to explain the disturbances in Uranus's motion in terms of the gravitational effect of a body orbiting farther from the Sun. The fact that different researchers were examining the same problem through mathematical analysis is part of the significance of the discovery.",
+          "captionText": "Their work involved trying to explain the disturbances in Uranus's motion in terms of the gravitational effect of a body orbiting farther from the Sun. The fact that different researchers were examining the same problem through mathematical analysis is part of the significance of the discovery.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-019",
+          "speaker": "her",
+          "text": "But a prediction is not, by itself, the same thing as an observed new object. Calculations can suggest where astronomers should look. The results of actual observations are essential for establishing whether an object is present and behaves like a planet.",
+          "captionText": "But a prediction is not, by itself, the same thing as an observed new object. Calculations can suggest where astronomers should look. The results of actual observations are essential for establishing whether an object is present and behaves like a planet.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-020",
+          "speaker": "her",
+          "text": "Adams's work was communicated within British astronomical circles. Le Verrier published his calculations and sent a prediction of the planet's position to the Berlin Observatory, where a search was carried out using a telescope.",
+          "captionText": "Adams's work was communicated within British astronomical circles. Le Verrier published his calculations and sent a prediction of the planet's position to the Berlin Observatory, where a search was carried out using a telescope.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-021",
+          "speaker": "her",
+          "text": "That communication connected the work of mathematical astronomy with the practical work of examining the sky. It was the combination of the two that could turn the proposed explanation into a confirmed discovery.",
+          "captionText": "That communication connected the work of mathematical astronomy with the practical work of examining the sky. It was the combination of the two that could turn the proposed explanation into a confirmed discovery.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:15",
+      "title": "An unexpected point of light",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: schematic telescope at Berlin Observatory, chart comparison highlights an extra point, then position changes relative to stars. No fake historical plate."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-022",
+          "speaker": "her",
+          "text": "In September of eighteen forty-six, astronomer Johann Gottfried Galle and Heinrich Louis d'Arrest searched the region of the sky indicated by Le Verrier's calculations. They compared what they observed with the relevant star information, enabling them to identify an object near the predicted position that wasn't accounted for as an ordinary catalogued star.",
+          "captionText": "In September of eighteen forty-six, astronomer Johann Gottfried Galle and Heinrich Louis d'Arrest searched the region of the sky indicated by Le Verrier's calculations. They compared what they observed with the relevant star information, enabling them to identify an object near the predicted position that wasn't accounted for as an ordinary catalogued star.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-023",
+          "speaker": "her",
+          "text": "Additional observation allowed the object to be recognized as a planet. It was discovered within roughly one degree of the position Le Verrier had predicted, which is a particularly striking result given the difficulties involved in determining the location of an object that had not been recognized beforehand.",
+          "captionText": "Additional observation allowed the object to be recognized as a planet. It was discovered within roughly one degree of the position Le Verrier had predicted, which is a particularly striking result given the difficulties involved in determining the location of an object that had not been recognized beforehand.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-024",
+          "speaker": "her",
+          "text": "Here is an interesting complication. There were earlier observations of what turned out to be Neptune. Some people had seen it through telescopes without recognizing that it was a planet. The discovery in eighteen forty-six was important because the object was identified as the planet predicted by the mathematical explanation.",
+          "captionText": "Here is an interesting complication. There were earlier observations of what turned out to be Neptune. Some people had seen it through telescopes without recognizing that it was a planet. The discovery in eighteen forty-six was important because the object was identified as the planet predicted by the mathematical explanation.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-025",
+          "speaker": "her",
+          "text": "This shows the difference between something appearing in an observation and someone understanding what that observation represents. An object may be present in the data long before its significance becomes clear.",
+          "captionText": "This shows the difference between something appearing in an observation and someone understanding what that observation represents. An object may be present in the data long before its significance becomes clear.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-026",
+          "speaker": "him",
+          "text": "This is exactly why the person looking for the planet needs to know that they're looking for a planet.",
+          "captionText": "This is exactly why the person looking for the planet needs to know that they're looking for a planet.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:50",
+      "title": "Who deserves the discovery?",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: four-person schematic credits: Adams/Le Verrier mathematical investigations, Galle/d'Arrest optical discovery. Avoid implying identical estimates."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-027",
+          "speaker": "her",
+          "text": "There was a substantial discussion about credit following the discovery. Adams had investigated the same problem independently, while Le Verrier's published prediction led directly to the successful search at Berlin. Galle and d'Arrest carried out the observations that identified the planet itself.",
+          "captionText": "There was a substantial discussion about credit following the discovery. Adams had investigated the same problem independently, while Le Verrier's published prediction led directly to the successful search at Berlin. Galle and d'Arrest carried out the observations that identified the planet itself.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-028",
+          "speaker": "her",
+          "text": "Historical discussions continue to examine how the different contributions should be described. The mathematical predictions were not perfect reconstructions of Neptune's full orbit. Both investigators arrived at some parameters that later proved to be different from the actual values.",
+          "captionText": "Historical discussions continue to examine how the different contributions should be described. The mathematical predictions were not perfect reconstructions of Neptune's full orbit. Both investigators arrived at some parameters that later proved to be different from the actual values.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-029",
+          "speaker": "her",
+          "text": "Nevertheless the predictions were good enough in the context of the search to produce a remarkable outcome. The event became a major demonstration of the ability of mathematical physics to identify an explanation for a previously unexplained feature of the solar system.",
+          "captionText": "Nevertheless the predictions were good enough in the context of the search to produce a remarkable outcome. The event became a major demonstration of the ability of mathematical physics to identify an explanation for a previously unexplained feature of the solar system.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-030",
+          "speaker": "her",
+          "text": "Rather than treating the history as a simple contest with only one winner, we can distinguish what was accomplished by the calculations, by communicating the prediction, and by observing the object at the telescope.",
+          "captionText": "Rather than treating the history as a simple contest with only one winner, we can distinguish what was accomplished by the calculations, by communicating the prediction, and by observing the object at the telescope.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:00",
+      "title": "Seeing what gravity reveals",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio, stylized actual planet illustration alongside orbit diagram."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-031",
+          "speaker": "her",
+          "text": "We sometimes think of scientific discovery as a matter of looking at something that nobody had seen before. Neptune's discovery also illustrates how scientists can investigate things indirectly. The known motion of one planet offered a clue to the existence of another.",
+          "captionText": "We sometimes think of scientific discovery as a matter of looking at something that nobody had seen before. Neptune's discovery also illustrates how scientists can investigate things indirectly. The known motion of one planet offered a clue to the existence of another.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-032",
+          "speaker": "her",
+          "text": "The mathematics didn't eliminate the need for observations. It made the observations much more informative by providing a prediction that could be tested in the sky.",
+          "captionText": "The mathematics didn't eliminate the need for observations. It made the observations much more informative by providing a prediction that could be tested in the sky.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-033",
+          "speaker": "him",
+          "text": "The planet was out there the whole time. Somebody finally knew where to look and why.",
+          "captionText": "The planet was out there the whole time. Somebody finally knew where to look and why.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L044-034",
+          "speaker": "her",
+          "text": "Which other extraordinary scientific prediction turned out to be correct? Tell us which story you would like to hear next.",
+          "captionText": "Which other extraordinary scientific prediction turned out to be correct? Tell us which story you would like to hear next.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

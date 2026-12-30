@@ -1,0 +1,428 @@
+{
+  "id": "HF-L046",
+  "title": "The Comet That Made People Buy Anti-Comet Pills",
+  "script": "studio/long-production/episodes/HF-L046/SCRIPT.md",
+  "scriptBlob": "da35ad278884f6225c583f180f23e60eb056922a",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "The end of the world, for sale",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original studio, vintage-style newspaper illustration with comet and generic pill bottle marked “historical scam — no protection.”"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-001",
+          "speaker": "her",
+          "text": "In nineteen ten, Halley's Comet returned to the vicinity of Earth, and some people became convinced that its enormous tail could put life on the planet in danger. Newspaper reports helped spread the anxiety. Opportunistic sellers even offered products marketed as protection from the comet, including so-called anti-comet pills.",
+          "captionText": "In nineteen ten, Halley's Comet returned to the vicinity of Earth, and some people became convinced that its enormous tail could put life on the planet in danger. Newspaper reports helped spread the anxiety. Opportunistic sellers even offered products marketed as protection from the comet, including so-called anti-comet pills.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-002",
+          "speaker": "him",
+          "text": "I imagine the refund policy wasn't very clear.",
+          "captionText": "I imagine the refund policy wasn't very clear.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-003",
+          "speaker": "her",
+          "text": "None of those products provided genuine protection against a comet. As it happened, the passage was harmless. But the story shows how a real scientific discovery can become the starting point for an entirely misleading interpretation of risk.",
+          "captionText": "None of those products provided genuine protection against a comet. As it happened, the passage was harmless. But the story shows how a real scientific discovery can become the starting point for an entirely misleading interpretation of risk.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "A famous returning visitor",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: schematic elongated comet orbit around Sun, Earth orbit separately, clearly not scale; dated card 1910."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-004",
+          "speaker": "her",
+          "text": "Comets can produce an extraordinary sight in the sky. When one comes sufficiently near the Sun, material released from the comet may form a surrounding cloud and tails that can stretch vast distances. Historically, their appearance has often prompted wonder, speculation and sometimes fear.",
+          "captionText": "Comets can produce an extraordinary sight in the sky. When one comes sufficiently near the Sun, material released from the comet may form a surrounding cloud and tails that can stretch vast distances. Historically, their appearance has often prompted wonder, speculation and sometimes fear.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-005",
+          "speaker": "her",
+          "text": "Halley's Comet is especially famous because it returns periodically. The astronomer Edmond Halley recognized that observations from different historical periods could refer to the same object, and predicted its return. The comet's repeated appearances helped demonstrate that some celestial events once regarded as mysterious visitors followed understandable orbital patterns.",
+          "captionText": "Halley's Comet is especially famous because it returns periodically. The astronomer Edmond Halley recognized that observations from different historical periods could refer to the same object, and predicted its return. The comet's repeated appearances helped demonstrate that some celestial events once regarded as mysterious visitors followed understandable orbital patterns.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-006",
+          "speaker": "her",
+          "text": "By the early twentieth century, astronomers were anticipating another return. They had new tools for observing the comet, and the event promised to provide valuable scientific information. Newspapers also recognized that a spectacular natural event could attract enormous public interest.",
+          "captionText": "By the early twentieth century, astronomers were anticipating another return. They had new tools for observing the comet, and the event promised to provide valuable scientific information. Newspapers also recognized that a spectacular natural event could attract enormous public interest.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-007",
+          "speaker": "her",
+          "text": "The fearful reaction did not come simply from the comet appearing bright in the sky. It was connected with a specific scientific development and a misunderstanding of what one of the findings meant for the safety of people on Earth.",
+          "captionText": "The fearful reaction did not come simply from the comet appearing bright in the sky. It was connected with a specific scientific development and a misunderstanding of what one of the findings meant for the safety of people on Earth.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-008",
+          "speaker": "her",
+          "text": "The remarkable thing about this particular scare is that it happened in an era in which scientific understanding and access to information were both rapidly growing.",
+          "captionText": "The remarkable thing about this particular scare is that it happened in an era in which scientific understanding and access to information were both rapidly growing.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:20",
+      "title": "What the astronomers detected",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: illustration of sunlight through spectroscope; spectral bands generic, no fake data. Label “composition evidence.”"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-009",
+          "speaker": "her",
+          "text": "A spectroscope allows astronomers to examine the light associated with an object. Features in the light's spectrum can provide information about the substances present, even if nobody has physically traveled to the object to bring back a sample.",
+          "captionText": "A spectroscope allows astronomers to examine the light associated with an object. Features in the light's spectrum can provide information about the substances present, even if nobody has physically traveled to the object to bring back a sample.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-010",
+          "speaker": "her",
+          "text": "Observations of comet material identified compounds and signals associated with cyanogen, a substance whose presence became a major subject of the newspaper story. The word itself sounded alarming when it appeared in reports emphasizing the potential danger.",
+          "captionText": "Observations of comet material identified compounds and signals associated with cyanogen, a substance whose presence became a major subject of the newspaper story. The word itself sounded alarming when it appeared in reports emphasizing the potential danger.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-011",
+          "speaker": "her",
+          "text": "However, identifying a substance in a distant object does not establish that it occurs in a quantity or concentration that would be dangerous to life on Earth. Those are different questions. To understand a possible risk, researchers need to consider the physical circumstances of the event, not just the name of a substance.",
+          "captionText": "However, identifying a substance in a distant object does not establish that it occurs in a quantity or concentration that would be dangerous to life on Earth. Those are different questions. To understand a possible risk, researchers need to consider the physical circumstances of the event, not just the name of a substance.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-012",
+          "speaker": "her",
+          "text": "In the case of comet tails, the enormous visual dimensions of the tail can create a misleading impression. Material can extend across a vast amount of space while being extremely diffuse. A cloud that covers an immense region is not necessarily dense.",
+          "captionText": "In the case of comet tails, the enormous visual dimensions of the tail can create a misleading impression. Material can extend across a vast amount of space while being extremely diffuse. A cloud that covers an immense region is not necessarily dense.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-013",
+          "speaker": "him",
+          "text": "So “scientists detected something” and “that something is going to hurt everybody” are not the same headline.",
+          "captionText": "So “scientists detected something” and “that something is going to hurt everybody” are not the same headline.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-014",
+          "speaker": "her",
+          "text": "Precisely. But the difference was easy to lose in sensational versions of the story.",
+          "captionText": "Precisely. But the difference was easy to lose in sensational versions of the story.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:45",
+      "title": "The newspapers",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original fictionalized headlines clearly labeled “illustrative paraphrases,” one alarming, one explanatory. Do not reproduce a specific paper's layout."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-015",
+          "speaker": "her",
+          "text": "In early nineteen ten newspapers reported the concerns of the French astronomer Camille Flammarion about the possible effects of substances in the comet's tail. Some accounts presented the risk in dramatic terms.",
+          "captionText": "In early nineteen ten newspapers reported the concerns of the French astronomer Camille Flammarion about the possible effects of substances in the comet's tail. Some accounts presented the risk in dramatic terms.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-016",
+          "speaker": "her",
+          "text": "Other astronomers disagreed with those alarming interpretations. The incredible thinness of cometary material was an essential consideration. They emphasized that the tail was not comparable to a dense cloud of dangerous gas on the Earth.",
+          "captionText": "Other astronomers disagreed with those alarming interpretations. The incredible thinness of cometary material was an essential consideration. They emphasized that the tail was not comparable to a dense cloud of dangerous gas on the Earth.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-017",
+          "speaker": "her",
+          "text": "The differences between those assessments could be difficult for readers to navigate. A person reading one report might encounter a dramatic suggestion about the fate of the planet. A person reading another might learn that experts considered the actual circumstances harmless.",
+          "captionText": "The differences between those assessments could be difficult for readers to navigate. A person reading one report might encounter a dramatic suggestion about the fate of the planet. A person reading another might learn that experts considered the actual circumstances harmless.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-018",
+          "speaker": "her",
+          "text": "As interest in the comet grew, people had opportunities to follow the scientific observations through the press. They could also encounter more sensational material, in which a frightening possibility might occupy a much more prominent place than an explanation of why it was unlikely.",
+          "captionText": "As interest in the comet grew, people had opportunities to follow the scientific observations through the press. They could also encounter more sensational material, in which a frightening possibility might occupy a much more prominent place than an explanation of why it was unlikely.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-019",
+          "speaker": "her",
+          "text": "We should avoid describing every person living at the time as terrified. Historical newspaper coverage provides evidence of anxiety, sensationalism and commercial exploitation, but it does not establish that all readers reacted in the same way.",
+          "captionText": "We should avoid describing every person living at the time as terrified. Historical newspaper coverage provides evidence of anxiety, sensationalism and commercial exploitation, but it does not establish that all readers reacted in the same way.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-020",
+          "speaker": "him",
+          "text": "I would have preferred the newspaper that explained the science before trying to sell me the apocalypse.",
+          "captionText": "I would have preferred the newspaper that explained the science before trying to sell me the apocalypse.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:15",
+      "title": "Products for a nonexistent danger",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: generic period storefront, novelty bottles, umbrella icon, clearly “not effective.” No actual brands or methods of toxic exposure."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-021",
+          "speaker": "her",
+          "text": "The Library of Congress identifies examples of opportunistic businesses marketing anti-comet pills, gas masks and umbrellas supposedly designed to offer protection. The alleged solutions were aimed at people's fears, not at a genuine physical danger from the comet.",
+          "captionText": "The Library of Congress identifies examples of opportunistic businesses marketing anti-comet pills, gas masks and umbrellas supposedly designed to offer protection. The alleged solutions were aimed at people's fears, not at a genuine physical danger from the comet.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-022",
+          "speaker": "her",
+          "text": "That is a revealing part of the history. A scary story can create a market for products that would never have made sense without the fear. If consumers become convinced that an unprecedented threat is approaching, they might be particularly receptive to somebody claiming to have a quick and simple answer.",
+          "captionText": "That is a revealing part of the history. A scary story can create a market for products that would never have made sense without the fear. If consumers become convinced that an unprecedented threat is approaching, they might be particularly receptive to somebody claiming to have a quick and simple answer.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-023",
+          "speaker": "her",
+          "text": "The products marketed in this historical episode offered no evidence that they could keep anyone safe from the astronomical event. In reality the Earth was not facing the kind of danger those advertisements suggested.",
+          "captionText": "The products marketed in this historical episode offered no evidence that they could keep anyone safe from the astronomical event. In reality the Earth was not facing the kind of danger those advertisements suggested.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-024",
+          "speaker": "her",
+          "text": "Selling an object as protection is not the same thing as demonstrating that protection is necessary or that the object would provide it. That distinction was just as important in nineteen ten as it is whenever an extraordinary claim about a threat attracts public attention.",
+          "captionText": "Selling an object as protection is not the same thing as demonstrating that protection is necessary or that the object would provide it. That distinction was just as important in nineteen ten as it is whenever an extraordinary claim about a threat attracts public attention.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-025",
+          "speaker": "him",
+          "text": "The universe was not accepting purchase orders for protection plans.",
+          "captionText": "The universe was not accepting purchase orders for protection plans.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-026",
+          "speaker": "her",
+          "text": "Fortunately, none were necessary.",
+          "captionText": "Fortunately, none were necessary.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:50",
+      "title": "The night Earth passed through the tail",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: accurate concept diagram, diffuse tail with low-density particles; Earth passes safely, regular daylight fades in."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-027",
+          "speaker": "her",
+          "text": "The return of Halley's Comet offered a remarkable opportunity for observations. The expected passage of the Earth through cometary material generated particular interest, but in May the event passed without the devastating consequences that had been predicted in the most alarming accounts.",
+          "captionText": "The return of Halley's Comet offered a remarkable opportunity for observations. The expected passage of the Earth through cometary material generated particular interest, but in May the event passed without the devastating consequences that had been predicted in the most alarming accounts.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-028",
+          "speaker": "her",
+          "text": "Comet tails are extraordinarily tenuous. They may be visible because of the way light interacts with their material, but their impressive size does not make them equivalent to a dense atmosphere. The circumstances of the nineteen ten encounter were harmless.",
+          "captionText": "Comet tails are extraordinarily tenuous. They may be visible because of the way light interacts with their material, but their impressive size does not make them equivalent to a dense atmosphere. The circumstances of the nineteen ten encounter were harmless.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-029",
+          "speaker": "her",
+          "text": "Scientists continued making observations of the comet on later appearances using increasingly sophisticated instruments. Spacecraft studied it during its return in nineteen eighty-six, providing further insight into the nature of comets.",
+          "captionText": "Scientists continued making observations of the comet on later appearances using increasingly sophisticated instruments. Spacecraft studied it during its return in nineteen eighty-six, providing further insight into the nature of comets.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-030",
+          "speaker": "her",
+          "text": "The nineteenth- and early-twentieth-century history of comet observations is not just about people being frightened by the sky. It is also about the growth of scientific knowledge and the development of better methods for observing the solar system.",
+          "captionText": "The nineteenth- and early-twentieth-century history of comet observations is not just about people being frightened by the sky. It is also about the growth of scientific knowledge and the development of better methods for observing the solar system.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-031",
+          "speaker": "her",
+          "text": "The episode in nineteen ten is especially memorable because a scientific event, public uncertainty, newspaper coverage and marketing all interacted in a way that made the story much stranger than the astronomy alone.",
+          "captionText": "The episode in nineteen ten is especially memorable because a scientific event, public uncertainty, newspaper coverage and marketing all interacted in a way that made the story much stranger than the astronomy alone.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:00",
+      "title": "What a headline leaves out",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio two-shot, comet arcs across illustration, “harmless 1910 passage.”"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-032",
+          "speaker": "her",
+          "text": "The lesson is not that we should ignore scientific findings. It's that we need to understand what those findings actually say. Identifying something in a distant comet was valuable scientific information. Treating that finding as evidence of impending catastrophe was a completely different interpretation.",
+          "captionText": "The lesson is not that we should ignore scientific findings. It's that we need to understand what those findings actually say. Identifying something in a distant comet was valuable scientific information. Treating that finding as evidence of impending catastrophe was a completely different interpretation.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-033",
+          "speaker": "him",
+          "text": "Next time the world ends, I'm waiting for an astronomer to explain the actual evidence before buying an umbrella.",
+          "captionText": "Next time the world ends, I'm waiting for an astronomer to explain the actual evidence before buying an umbrella.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L046-034",
+          "speaker": "her",
+          "text": "A sensible approach. Which other panic in history had a more complicated scientific explanation? Tell us what you want us to investigate next.",
+          "captionText": "A sensible approach. Which other panic in history had a more complicated scientific explanation? Tell us what you want us to investigate next.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

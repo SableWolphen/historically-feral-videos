@@ -1,0 +1,418 @@
+{
+  "id": "HF-L053",
+  "title": "The Spice Island and the Island That Became New York",
+  "script": "studio/long-production/episodes/HF-L053/SCRIPT.md",
+  "scriptBlob": "82ce8a1c1fb2416dfd175a7b5ab4f2377b2eee6f",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "New York versus nutmeg",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original studio, stylized Manhattan and Run silhouettes with nutmeg between; label “part of a larger treaty.”"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-001",
+          "speaker": "her",
+          "text": "There's a popular historical story that the Dutch traded Manhattan to England in exchange for a tiny island that produced nutmeg. If you've seen a modern picture of New York, that sounds like the worst real estate deal imaginable. But the real history is more complicated: those territories were part of a wider seventeenth-century colonial settlement, and the value of the spice trade is essential to understanding why.",
+          "captionText": "There's a popular historical story that the Dutch traded Manhattan to England in exchange for a tiny island that produced nutmeg. If you've seen a modern picture of New York, that sounds like the worst real estate deal imaginable. But the real history is more complicated: those territories were part of a wider seventeenth-century colonial settlement, and the value of the spice trade is essential to understanding why.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-002",
+          "speaker": "him",
+          "text": "Giving up Manhattan for something I sprinkle into a pie sounds questionable.",
+          "captionText": "Giving up Manhattan for something I sprinkle into a pie sounds questionable.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-003",
+          "speaker": "her",
+          "text": "It might sound that way now. The history of the Treaty of Breda takes us into a world where spices were extremely valuable, colonies were competing economic projects, and the people who actually lived in those places did not get to make every decision about their futures.",
+          "captionText": "It might sound that way now. The history of the Treaty of Breda takes us into a world where spices were extremely valuable, colonies were competing economic projects, and the people who actually lived in those places did not get to make every decision about their futures.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "The islands that grew nutmeg",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: schematic map of Southeast Asia with Banda Islands and Run marked; original nutmeg and mace botanical illustration."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-004",
+          "speaker": "her",
+          "text": "The Banda Islands, in what is now Indonesia, were particularly important to the international trade in nutmeg and mace. Those products come from the same plant and were highly sought after in European markets.",
+          "captionText": "The Banda Islands, in what is now Indonesia, were particularly important to the international trade in nutmeg and mace. Those products come from the same plant and were highly sought after in European markets.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-005",
+          "speaker": "her",
+          "text": "Their value depended in part on the difficulty of obtaining them. Traders had to acquire the spices in distant places, move them across long and complicated trading networks and sell them in markets where customers were willing to pay substantial prices.",
+          "captionText": "Their value depended in part on the difficulty of obtaining them. Traders had to acquire the spices in distant places, move them across long and complicated trading networks and sell them in markets where customers were willing to pay substantial prices.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-006",
+          "speaker": "her",
+          "text": "The people of the Banda Islands had longstanding connections with regional and international traders. European trading companies entering that system encountered societies with established commercial practices and their own political arrangements.",
+          "captionText": "The people of the Banda Islands had longstanding connections with regional and international traders. European trading companies entering that system encountered societies with established commercial practices and their own political arrangements.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-007",
+          "speaker": "her",
+          "text": "One of the ambitions of the Dutch East India Company was to obtain control over the supply of particular valuable spices. If the company could prevent competitors from obtaining the spices at their sources, it could exercise greater influence over the trade.",
+          "captionText": "One of the ambitions of the Dutch East India Company was to obtain control over the supply of particular valuable spices. If the company could prevent competitors from obtaining the spices at their sources, it could exercise greater influence over the trade.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-008",
+          "speaker": "her",
+          "text": "That idea of control was not confined to ordinary commercial competition. The Dutch company's efforts involved coercion, colonial conquest, displacement and slavery, with severe consequences for the Bandanese people. Those costs are an indispensable part of the history, rather than background to an entertaining story about the price of nutmeg.",
+          "captionText": "That idea of control was not confined to ordinary commercial competition. The Dutch company's efforts involved coercion, colonial conquest, displacement and slavery, with severe consequences for the Bandanese people. Those costs are an indispensable part of the history, rather than background to an entertaining story about the price of nutmeg.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:25",
+      "title": "Why Run mattered",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original simplified map of Banda group, Run highlighted; Dutch and English commercial interest represented by separate icons, no tactical depiction."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-009",
+          "speaker": "her",
+          "text": "Run, sometimes called Rhun, is one of the smaller islands in the Banda group. Its significance in the European competition for the spice trade lay in its association with nutmeg, and the possibility that English traders could maintain access to the product outside Dutch control.",
+          "captionText": "Run, sometimes called Rhun, is one of the smaller islands in the Banda group. Its significance in the European competition for the spice trade lay in its association with nutmeg, and the possibility that English traders could maintain access to the product outside Dutch control.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-010",
+          "speaker": "her",
+          "text": "The English and Dutch East India Companies had competing interests in the region. As long as European competitors retained routes by which they could obtain the desired spices, a complete monopoly would be harder to establish.",
+          "captionText": "The English and Dutch East India Companies had competing interests in the region. As long as European competitors retained routes by which they could obtain the desired spices, a complete monopoly would be harder to establish.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-011",
+          "speaker": "her",
+          "text": "A small island in an important production area can therefore have a commercial significance that appears completely disproportionate to its physical size. Its value to those companies did not depend on the total number of people living on it or the number of buildings someone could construct there. It depended substantially on the role it could play in a much wider trading network.",
+          "captionText": "A small island in an important production area can therefore have a commercial significance that appears completely disproportionate to its physical size. Its value to those companies did not depend on the total number of people living on it or the number of buildings someone could construct there. It depended substantially on the role it could play in a much wider trading network.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-012",
+          "speaker": "her",
+          "text": "To understand the eventual treaty from the Dutch government's perspective, we should take that seventeenth-century economic context seriously. They were considering the position of their existing colonies and commercial enterprises under the conditions of their own time.",
+          "captionText": "To understand the eventual treaty from the Dutch government's perspective, we should take that seventeenth-century economic context seriously. They were considering the position of their existing colonies and commercial enterprises under the conditions of their own time.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-013",
+          "speaker": "him",
+          "text": "Meanwhile, nobody was imagining what rent in future Manhattan would cost.",
+          "captionText": "Meanwhile, nobody was imagining what rent in future Manhattan would cost.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-014",
+          "speaker": "her",
+          "text": "Precisely. Later real estate values are not an appropriate measure of what an island meant to people making decisions three centuries earlier.",
+          "captionText": "Precisely. Later real estate values are not an appropriate measure of what an island meant to people making decisions three centuries earlier.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:50",
+      "title": "New Netherland",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: schematic North American Atlantic coast, New Netherland area and New Amsterdam on Manhattan; Indigenous homeland acknowledgment."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-015",
+          "speaker": "her",
+          "text": "On the other side of the world, the Dutch had established New Netherland, a colony along part of the Atlantic coast of North America. Its settlements, including New Amsterdam at the southern end of Manhattan, formed part of a system of trade and colonial administration.",
+          "captionText": "On the other side of the world, the Dutch had established New Netherland, a colony along part of the Atlantic coast of North America. Its settlements, including New Amsterdam at the southern end of Manhattan, formed part of a system of trade and colonial administration.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-016",
+          "speaker": "her",
+          "text": "The area was also home to Indigenous peoples, including Lenape communities, whose relationships with the land and the colonial settlements were an essential part of its history.",
+          "captionText": "The area was also home to Indigenous peoples, including Lenape communities, whose relationships with the land and the colonial settlements were an essential part of its history.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-017",
+          "speaker": "her",
+          "text": "New Amsterdam was a developing trading settlement, but it was not the global financial and cultural center that modern New York has become. Its eighteenth- and nineteenth-century growth, and the far later developments that made it one of the world's leading cities, were not things negotiators in the sixteen sixties could take for granted.",
+          "captionText": "New Amsterdam was a developing trading settlement, but it was not the global financial and cultural center that modern New York has become. Its eighteenth- and nineteenth-century growth, and the far later developments that made it one of the world's leading cities, were not things negotiators in the sixteen sixties could take for granted.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-018",
+          "speaker": "her",
+          "text": "English and Dutch colonial interests were in competition around the Atlantic as well as in Asia. In sixteen sixty-four English forces took control of New Netherland, including New Amsterdam, which was renamed New York. That was before the Treaty of Breda was signed.",
+          "captionText": "English and Dutch colonial interests were in competition around the Atlantic as well as in Asia. In sixteen sixty-four English forces took control of New Netherland, including New Amsterdam, which was renamed New York. That was before the Treaty of Breda was signed.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-019",
+          "speaker": "her",
+          "text": "The earlier change of control matters because the treaty did not involve two diplomats bringing completely unoccupied territories to a meeting and deciding to swap the islands from scratch.",
+          "captionText": "The earlier change of control matters because the treaty did not involve two diplomats bringing completely unoccupied territories to a meeting and deciding to swap the islands from scratch.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:20",
+      "title": "The Treaty of Breda",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: dated treaty card “1667”, three location cards: New Netherland, Suriname, Run. Arrows indicate existing control/claims retained, not one-to-one sale."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-020",
+          "speaker": "her",
+          "text": "The Treaty of Breda was concluded in sixteen sixty-seven, ending the Second Anglo-Dutch War. The peace settlement covered much more than a single pair of islands. In broad terms it allowed the English and Dutch to retain significant possessions they controlled or claimed under the new arrangements.",
+          "captionText": "The Treaty of Breda was concluded in sixteen sixty-seven, ending the Second Anglo-Dutch War. The peace settlement covered much more than a single pair of islands. In broad terms it allowed the English and Dutch to retain significant possessions they controlled or claimed under the new arrangements.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-021",
+          "speaker": "her",
+          "text": "England retained New Netherland, while the Dutch retained Suriname and secured their position concerning Run. Suriname was important to a different part of the colonial economy, particularly the production of sugar, which depended on enslaved labor.",
+          "captionText": "England retained New Netherland, while the Dutch retained Suriname and secured their position concerning Run. Suriname was important to a different part of the colonial economy, particularly the production of sugar, which depended on enslaved labor.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-022",
+          "speaker": "her",
+          "text": "The agreement therefore has to be understood in the context of settlements and commercial interests across several regions. The popular image of a one-for-one trade between Manhattan and Run leaves out that wider diplomatic structure and the fact that New Netherland was already under English control before the treaty.",
+          "captionText": "The agreement therefore has to be understood in the context of settlements and commercial interests across several regions. The popular image of a one-for-one trade between Manhattan and Run leaves out that wider diplomatic structure and the fact that New Netherland was already under English control before the treaty.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-023",
+          "speaker": "her",
+          "text": "It also leaves out the people in all these regions who bore the consequences of colonial rule. A treaty between European governments was not an expression of universal agreement among the populations of the places involved.",
+          "captionText": "It also leaves out the people in all these regions who bore the consequences of colonial rule. A treaty between European governments was not an expression of universal agreement among the populations of the places involved.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-024",
+          "speaker": "him",
+          "text": "So the nutmeg-versus-Manhattan headline is memorable, but it misses most of the transaction.",
+          "captionText": "So the nutmeg-versus-Manhattan headline is memorable, but it misses most of the transaction.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-025",
+          "speaker": "her",
+          "text": "That's exactly why it's useful to look at the settlement rather than the modern shorthand.",
+          "captionText": "That's exactly why it's useful to look at the settlement rather than the modern shorthand.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:55",
+      "title": "What happened next?",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: timeline 1664 English control, 1667 Breda, 1673 Dutch return, 1674 Westminster English control confirmed."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-026",
+          "speaker": "her",
+          "text": "The Treaty of Breda did not even mark the final change of control of New Netherland. The Dutch regained it during a subsequent war in sixteen seventy-three. The settlement reached in sixteen seventy-four returned the colony to English control.",
+          "captionText": "The Treaty of Breda did not even mark the final change of control of New Netherland. The Dutch regained it during a subsequent war in sixteen seventy-three. The settlement reached in sixteen seventy-four returned the colony to English control.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-027",
+          "speaker": "her",
+          "text": "In the centuries that followed, the economic significance of cities and trading regions changed. The spice trade developed in a world where the location and control of spice cultivation could also change. New York's importance grew along with changes in trade, population, infrastructure and political history.",
+          "captionText": "In the centuries that followed, the economic significance of cities and trading regions changed. The spice trade developed in a world where the location and control of spice cultivation could also change. New York's importance grew along with changes in trade, population, infrastructure and political history.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-028",
+          "speaker": "her",
+          "text": "Looking backward, we know what New York became. But the traders and governments of the seventeenth century could not simply read all those future developments off a map. Their choices were shaped by the commodities, political pressures and colonial ambitions of their own time.",
+          "captionText": "Looking backward, we know what New York became. But the traders and governments of the seventeenth century could not simply read all those future developments off a map. Their choices were shaped by the commodities, political pressures and colonial ambitions of their own time.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-029",
+          "speaker": "her",
+          "text": "The comparison between the two places therefore gives us a striking illustration of how economic value changes. It is not evidence that one side possessed perfect foresight or that the other side made an inexplicable mistake.",
+          "captionText": "The comparison between the two places therefore gives us a striking illustration of how economic value changes. It is not evidence that one side possessed perfect foresight or that the other side made an inexplicable mistake.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:05",
+      "title": "The story behind the shortcut",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio two-shot; zoom out from two islands to all three treaty regions."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-030",
+          "speaker": "her",
+          "text": "The history of Run and Manhattan tells us something important about the global reach of seventeenth-century competition. Spices grown on distant islands could matter deeply to governments making decisions about colonies across the globe.",
+          "captionText": "The history of Run and Manhattan tells us something important about the global reach of seventeenth-century competition. Spices grown on distant islands could matter deeply to governments making decisions about colonies across the globe.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-031",
+          "speaker": "her",
+          "text": "But the popular shorthand about exchanging two islands is only the beginning of the story. The Treaty of Breda involved a wider set of territories and consequences, and the people in those places lived with changes negotiated far away.",
+          "captionText": "But the popular shorthand about exchanging two islands is only the beginning of the story. The Treaty of Breda involved a wider set of territories and consequences, and the people in those places lived with changes negotiated far away.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-032",
+          "speaker": "him",
+          "text": "Next time someone tells me Manhattan was traded for nutmeg, I'll ask what else was in the deal.",
+          "captionText": "Next time someone tells me Manhattan was traded for nutmeg, I'll ask what else was in the deal.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L053-033",
+          "speaker": "her",
+          "text": "That's a much better historical question. Tell us another treaty with an astonishing story behind it.",
+          "captionText": "That's a much better historical question. Tell us another treaty with an astonishing story behind it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

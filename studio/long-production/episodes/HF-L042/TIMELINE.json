@@ -1,0 +1,418 @@
+{
+  "id": "HF-L042",
+  "title": "She Circled the World While Disguised as a Man",
+  "script": "studio/long-production/episodes/HF-L042/SCRIPT.md",
+  "scriptBlob": "0e43d263fd03028ada9bb32550870d0d40282449",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "0:00",
+      "title": "A journey nobody was supposed to make",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original studio; period ship, illustrated portrait of Jeanne Baret holding botanical specimens. Map trace around globe, approximate."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-001",
+          "speaker": "her",
+          "text": "In the seventeen sixties, a French botanical assistant joined an expedition that would travel around the world. She was Jeanne Baret, and the opportunity to take part came with a serious obstacle: women were not permitted to join this kind of French naval voyage. She traveled dressed as a man, took part in the work of collecting plants, and eventually became the first woman known to have circumnavigated the globe.",
+          "captionText": "In the seventeen sixties, a French botanical assistant joined an expedition that would travel around the world. She was Jeanne Baret, and the opportunity to take part came with a serious obstacle: women were not permitted to join this kind of French naval voyage. She traveled dressed as a man, took part in the work of collecting plants, and eventually became the first woman known to have circumnavigated the globe.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-002",
+          "speaker": "him",
+          "text": "The most interesting part of her job application definitely wasn't in the paperwork.",
+          "captionText": "The most interesting part of her job application definitely wasn't in the paperwork.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-003",
+          "speaker": "her",
+          "text": "But her story isn't just an adventure about a disguise. It's about the work she carried out, the complicated circumstances in which she lived, and how difficult it can be for historians to reconstruct the experiences of someone whose own account hasn't survived.",
+          "captionText": "But her story isn't just an adventure about a disguise. It's about the work she carried out, the complicated circumstances in which she lived, and how difficult it can be for historians to reconstruct the experiences of someone whose own account hasn't survived.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "0:55",
+      "title": "The world of botanical collecting",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: eighteenth-century French countryside, illustrated plants, botanical notebook and specimen preparation."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-004",
+          "speaker": "her",
+          "text": "Jeanne Baret was born in Burgundy in seventeen forty to a family of modest means. We have relatively little documentation about much of her early life. Historians can examine parish and family records, but those records do not necessarily reveal a person's private motivations or the precise circumstances in which her knowledge developed.",
+          "captionText": "Jeanne Baret was born in Burgundy in seventeen forty to a family of modest means. We have relatively little documentation about much of her early life. Historians can examine parish and family records, but those records do not necessarily reveal a person's private motivations or the precise circumstances in which her knowledge developed.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-005",
+          "speaker": "her",
+          "text": "By the time Baret entered the historical record in connection with the naturalist Philibert Commerson, she had become involved in work that would take her vastly farther than the community in which she had been born.",
+          "captionText": "By the time Baret entered the historical record in connection with the naturalist Philibert Commerson, she had become involved in work that would take her vastly farther than the community in which she had been born.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-006",
+          "speaker": "her",
+          "text": "Botany in the eighteenth century was a field in which knowledge about plants could come from very different sources. Scientific collectors attempted to describe and classify species, while people who worked with plants in their daily lives possessed practical knowledge about them. Collecting an unfamiliar plant was only the beginning of studying it.",
+          "captionText": "Botany in the eighteenth century was a field in which knowledge about plants could come from very different sources. Scientific collectors attempted to describe and classify species, while people who worked with plants in their daily lives possessed practical knowledge about them. Collecting an unfamiliar plant was only the beginning of studying it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-007",
+          "speaker": "her",
+          "text": "The physical work included locating specimens, gathering them, preparing them for preservation and helping keep records that could connect an object with what was known about it. The more difficult a journey became, the more important it was that the people carrying out those tasks could coordinate.",
+          "captionText": "The physical work included locating specimens, gathering them, preparing them for preservation and helping keep records that could connect an object with what was known about it. The more difficult a journey became, the more important it was that the people carrying out those tasks could coordinate.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-008",
+          "speaker": "her",
+          "text": "Baret worked with Commerson, who had been appointed to participate in the ambitious French expedition led by Louis-Antoine de Bougainville. The expedition would have scientific purposes as well as naval, commercial and political ones.",
+          "captionText": "Baret worked with Commerson, who had been appointed to participate in the ambitious French expedition led by Louis-Antoine de Bougainville. The expedition would have scientific purposes as well as naval, commercial and political ones.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "2:20",
+      "title": "A place aboard the ship",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original period vessels Étoile and Boudeuse, schematic deck, Baret with field supplies. No invented procedure for concealment."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-009",
+          "speaker": "her",
+          "text": "Bougainville's voyage began in seventeen sixty-six. Baret joined the expedition aboard the Étoile as Commerson's assistant, then traveled as a man because the regulations surrounding the voyage presented a barrier to her participation as a woman.",
+          "captionText": "Bougainville's voyage began in seventeen sixty-six. Baret joined the expedition aboard the Étoile as Commerson's assistant, then traveled as a man because the regulations surrounding the voyage presented a barrier to her participation as a woman.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-010",
+          "speaker": "her",
+          "text": "That choice can be understood in the context of the very different opportunities available to people of her gender and social position. A scientific expedition that might offer an extraordinary opportunity for a man did not ordinarily offer the same access to a woman.",
+          "captionText": "That choice can be understood in the context of the very different opportunities available to people of her gender and social position. A scientific expedition that might offer an extraordinary opportunity for a man did not ordinarily offer the same access to a woman.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-011",
+          "speaker": "her",
+          "text": "We should be careful not to invent all the conversations or private decisions that took place before the journey. The historical evidence tells us how she came to participate and something about the responsibilities she took on. It doesn't give us a complete account of her personal intentions.",
+          "captionText": "We should be careful not to invent all the conversations or private decisions that took place before the journey. The historical evidence tells us how she came to participate and something about the responsibilities she took on. It doesn't give us a complete account of her personal intentions.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-012",
+          "speaker": "her",
+          "text": "Her work on the voyage helped Commerson carry out the botanical goals of the expedition. At different places along the route, the collection of specimens involved going ashore, finding objects of interest and preparing them for the continuation of the journey.",
+          "captionText": "Her work on the voyage helped Commerson carry out the botanical goals of the expedition. At different places along the route, the collection of specimens involved going ashore, finding objects of interest and preparing them for the continuation of the journey.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-013",
+          "speaker": "him",
+          "text": "She signed up for an expedition that involved collecting plants, sailing across oceans, and dealing with naval bureaucracy.",
+          "captionText": "She signed up for an expedition that involved collecting plants, sailing across oceans, and dealing with naval bureaucracy.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-014",
+          "speaker": "her",
+          "text": "And the botanical work deserves just as much attention as the extraordinary circumstances in which she was able to do it.",
+          "captionText": "And the botanical work deserves just as much attention as the extraordinary circumstances in which she was able to do it.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "3:45",
+      "title": "The plants, and the people collecting them",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: original comic fieldwork, wild flowering vine and pressed specimens. Label Bougainvillea genus; avoid assigning individual specimen certainty."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-015",
+          "speaker": "her",
+          "text": "Among the best-known plants associated with the expedition is the flowering vine called Bougainvillea, a name honoring the expedition's commander. Historical accounts of the expedition discuss the work of Baret and Commerson in connection with the collection of botanical specimens.",
+          "captionText": "Among the best-known plants associated with the expedition is the flowering vine called Bougainvillea, a name honoring the expedition's commander. Historical accounts of the expedition discuss the work of Baret and Commerson in connection with the collection of botanical specimens.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-016",
+          "speaker": "her",
+          "text": "There is an important point about who gets remembered in the history of collecting. A plant's scientific name or its place in a famous person's collection doesn't necessarily tell us which person physically found it, carried it or prepared it. Much of the labor that made such collections possible was carried out by assistants and by the people whose local knowledge helped visitors understand unfamiliar environments.",
+          "captionText": "There is an important point about who gets remembered in the history of collecting. A plant's scientific name or its place in a famous person's collection doesn't necessarily tell us which person physically found it, carried it or prepared it. Much of the labor that made such collections possible was carried out by assistants and by the people whose local knowledge helped visitors understand unfamiliar environments.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-017",
+          "speaker": "her",
+          "text": "The great botanical collections of the period were also connected with imperial expansion. European expeditions went on voyages with objectives that included gaining knowledge, establishing commercial possibilities and increasing national influence. The scientific work should not be imagined as taking place in isolation from those objectives.",
+          "captionText": "The great botanical collections of the period were also connected with imperial expansion. European expeditions went on voyages with objectives that included gaining knowledge, establishing commercial possibilities and increasing national influence. The scientific work should not be imagined as taking place in isolation from those objectives.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-018",
+          "speaker": "her",
+          "text": "Baret's contribution belongs within that complicated history. She carried out demanding work in circumstances where she did not receive the same public recognition as the expedition's most prominent figures.",
+          "captionText": "Baret's contribution belongs within that complicated history. She carried out demanding work in circumstances where she did not receive the same public recognition as the expedition's most prominent figures.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-019",
+          "speaker": "her",
+          "text": "We can recognize her contributions without pretending that we know exactly who first identified every plant collected during the voyage.",
+          "captionText": "We can recognize her contributions without pretending that we know exactly who first identified every plant collected during the voyage.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "5:15",
+      "title": "When the disguise became known",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: restrained symbolic scene: handwritten ship journal, silhouettes of crew, Baret and Commerson at Mauritius. No reconstructed confrontation."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-020",
+          "speaker": "her",
+          "text": "During the expedition, members of the crew learned that Baret was a woman. Surviving accounts of how that happened differ, and we don't have a firsthand narrative from Baret herself that would allow us to resolve everything those other accounts describe.",
+          "captionText": "During the expedition, members of the crew learned that Baret was a woman. Surviving accounts of how that happened differ, and we don't have a firsthand narrative from Baret herself that would allow us to resolve everything those other accounts describe.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-021",
+          "speaker": "her",
+          "text": "That's why it is important to separate the basic established facts from the dramatic scenes that sometimes appear in retellings. We can say that the disguise was eventually known and that her participation had been against the normal restrictions on women aboard such voyages. We should not depict a particular uncertain account as if we had a complete recording of events.",
+          "captionText": "That's why it is important to separate the basic established facts from the dramatic scenes that sometimes appear in retellings. We can say that the disguise was eventually known and that her participation had been against the normal restrictions on women aboard such voyages. We should not depict a particular uncertain account as if we had a complete recording of events.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-022",
+          "speaker": "her",
+          "text": "The expedition eventually reached Île de France, now Mauritius. Baret and Commerson left the voyage there, and they continued their lives on the island. The rest of the expedition returned to France without them.",
+          "captionText": "The expedition eventually reached Île de France, now Mauritius. Baret and Commerson left the voyage there, and they continued their lives on the island. The rest of the expedition returned to France without them.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-023",
+          "speaker": "her",
+          "text": "Baret was therefore not on the same ship all the way around the planet. Her achievement came through the different stages of her travel and her eventual return to the country in which she began.",
+          "captionText": "Baret was therefore not on the same ship all the way around the planet. Her achievement came through the different stages of her travel and her eventual return to the country in which she began.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-024",
+          "speaker": "him",
+          "text": "It's an important distinction. Going around the world can mean more than one ticket.",
+          "captionText": "It's an important distinction. Going around the world can mean more than one ticket.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-025",
+          "speaker": "her",
+          "text": "And in her case, the later part of the journey was just as essential to completing the circuit as the expedition itself.",
+          "captionText": "And in her case, the later part of the journey was just as essential to completing the circuit as the expedition itself.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "6:50",
+      "title": "Completing the journey",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: approximate route to Mauritius and eventual return to France; label route segments distinct and dates approximate."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-026",
+          "speaker": "her",
+          "text": "Commerson died on Mauritius in seventeen seventy-three. Baret later married and returned to France, with historical sources placing the return around seventeen seventy-four or seventeen seventy-five. The surviving evidence does not settle every exact detail of her travel dates.",
+          "captionText": "Commerson died on Mauritius in seventeen seventy-three. Baret later married and returned to France, with historical sources placing the return around seventeen seventy-four or seventeen seventy-five. The surviving evidence does not settle every exact detail of her travel dates.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-027",
+          "speaker": "her",
+          "text": "By returning to France after the preceding expedition, she completed a circumnavigation of the globe. Her achievement is now widely recognized, and her association with the expedition appears in museum and botanical accounts.",
+          "captionText": "By returning to France after the preceding expedition, she completed a circumnavigation of the globe. Her achievement is now widely recognized, and her association with the expedition appears in museum and botanical accounts.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-028",
+          "speaker": "her",
+          "text": "In recent generations, historians have also examined the part she played in collecting specimens and the larger question of how historical narratives describe the contributions of people without formal titles or celebrated published records.",
+          "captionText": "In recent generations, historians have also examined the part she played in collecting specimens and the larger question of how historical narratives describe the contributions of people without formal titles or celebrated published records.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-029",
+          "speaker": "her",
+          "text": "The gaps in the evidence are not an excuse to fill her life with dramatic inventions. They are a reason to take the confirmed portions of her story seriously and to acknowledge what we cannot know.",
+          "captionText": "The gaps in the evidence are not an excuse to fill her life with dramatic inventions. They are a reason to take the confirmed portions of her story seriously and to acknowledge what we cannot know.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "8:05",
+      "title": "More than a disguise",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "Visual: studio two-shot, Baret silhouette holding pressed plants and globe."
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-030",
+          "speaker": "her",
+          "text": "Jeanne Baret traveled in circumstances that made her very presence on the expedition unusual. But the remarkable part of her story includes more than gaining access to a ship. She carried out scientific work, continued through demanding journeys, and completed a voyage around the world.",
+          "captionText": "Jeanne Baret traveled in circumstances that made her very presence on the expedition unusual. But the remarkable part of her story includes more than gaining access to a ship. She carried out scientific work, continued through demanding journeys, and completed a voyage around the world.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-031",
+          "speaker": "her",
+          "text": "Her story is a reminder to ask who actually participated in the great scientific undertakings of the past, including people whose names might be difficult to discover in official records.",
+          "captionText": "Her story is a reminder to ask who actually participated in the great scientific undertakings of the past, including people whose names might be difficult to discover in official records.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-032",
+          "speaker": "him",
+          "text": "That's one of the most impressive fieldwork assignments I can imagine.",
+          "captionText": "That's one of the most impressive fieldwork assignments I can imagine.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L042-033",
+          "speaker": "her",
+          "text": "Which other overlooked contributor to the history of science should we investigate next? We'll see you for another story.",
+          "captionText": "Which other overlooked contributor to the history of science should we investigate next? We'll see you for another story.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}

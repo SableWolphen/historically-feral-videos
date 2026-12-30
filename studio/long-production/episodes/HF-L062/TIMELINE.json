@@ -1,0 +1,198 @@
+{
+  "id": "HF-L062",
+  "title": "The Canal That Lifts Boats Over a Hill",
+  "script": "studio/long-production/episodes/HF-L062/SCRIPT.md",
+  "scriptBlob": "020692125976f48351ac2454785e31029ec14cac",
+  "voiceStatus": "blocked",
+  "captionStatus": "untimed",
+  "timingStatus": "chapterEstimateOnly",
+  "chapters": [
+    {
+      "estimatedStart": "00:00",
+      "title": "A Ferris wheel for boats",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: stylized Falkirk Wheel rotating; keep the water-filled gondolas level; location Scotland.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L062-001",
+          "speaker": "her",
+          "text": "Imagine sailing along a canal until you come to a place where the water on the other side is much higher than the water beneath your boat. The normal answer is a series of locks. But in Scotland, engineers approached that problem with one of the most extraordinary pieces of modern canal infrastructure. A giant rotating machine picks up a boat by carrying it in a container of water, then moves it to a different elevation. At the same time, another container travels in the opposite direction. It is the Falkirk Wheel, a working structure that has reconnected two important Scottish canals since two thousand and two. The machine has an astonishing shape, but its scientific foundation is a remarkably old principle involving floating objects and displaced water. Once you understand that principle, you can see why moving such a large structure does not require anything like the energy you might initially imagine.",
+          "captionText": "Imagine sailing along a canal until you come to a place where the water on the other side is much higher than the water beneath your boat. The normal answer is a series of locks. But in Scotland, engineers approached that problem with one of the most extraordinary pieces of modern canal infrastructure. A giant rotating machine picks up a boat by carrying it in a container of water, then moves it to a different elevation. At the same time, another container travels in the opposite direction. It is the Falkirk Wheel, a working structure that has reconnected two important Scottish canals since two thousand and two. The machine has an astonishing shape, but its scientific foundation is a remarkably old principle involving floating objects and displaced water. Once you understand that principle, you can see why moving such a large structure does not require anything like the energy you might initially imagine.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L062-002",
+          "speaker": "him",
+          "text": "They put an entire pond in an elevator.",
+          "captionText": "They put an entire pond in an elevator.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L062-003",
+          "speaker": "her",
+          "text": "Two ponds, actually. And that is the important part.",
+          "captionText": "Two ponds, actually. And that is the important part.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "01:10",
+      "title": "When canals stopped connecting",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: map central Scotland, Glasgow, Edinburgh, Forth and Clyde and Union canals; mark schematic links.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L062-004",
+          "speaker": "her",
+          "text": "Before the development of extensive modern road and rail transport, navigable canals provided a way to move heavy or bulky goods between important locations. Linking waterways created opportunities for trade, while the absence of a connection could make transportation difficult. The Forth and Clyde Canal and the Union Canal formed parts of the canal network linking areas of central Scotland. Their elevations near Falkirk were different. The original connection used a flight of eleven locks, which offered a means for boats to move between the levels. Passing through this series of structures was a slow process. During the twentieth century, changes in the use of the canals and in the surrounding infrastructure led to the loss of the old connection. When efforts were made to regenerate Scotland's lowland canals as part of the Millennium Link project, planners faced the challenge of restoring through navigation. Reconstructing the earlier system was not the only possibility. The project offered an opportunity to consider an engineering solution that could itself become a landmark. The idea of the rotating boat lift was developed to meet that challenge.",
+          "captionText": "Before the development of extensive modern road and rail transport, navigable canals provided a way to move heavy or bulky goods between important locations. Linking waterways created opportunities for trade, while the absence of a connection could make transportation difficult. The Forth and Clyde Canal and the Union Canal formed parts of the canal network linking areas of central Scotland. Their elevations near Falkirk were different. The original connection used a flight of eleven locks, which offered a means for boats to move between the levels. Passing through this series of structures was a slow process. During the twentieth century, changes in the use of the canals and in the surrounding infrastructure led to the loss of the old connection. When efforts were made to regenerate Scotland's lowland canals as part of the Millennium Link project, planners faced the challenge of restoring through navigation. Reconstructing the earlier system was not the only possibility. The project offered an opportunity to consider an engineering solution that could itself become a landmark. The idea of the rotating boat lift was developed to meet that challenge.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "02:26",
+      "title": "How a conventional lock works",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: original cross-section lock; boat enters low, gate closes, water level rises, boat exits. Label conceptual.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L062-005",
+          "speaker": "her",
+          "text": "A standard canal lock is a chamber that can be connected to sections of canal at different water levels. When a boat enters from the lower level, gates can be closed behind it and the chamber can receive water from the higher side. As the water level within the chamber rises, the floating boat rises with it. When the chamber reaches the appropriate level, the boat can continue. The same broad principle works in reverse for a boat traveling downward. A staircase of multiple locks can handle a substantial change in elevation, but a vessel must progress through the sequence of chambers. Operating locks also involves the management of water. The Falkirk Wheel uses a different approach. Rather than repeatedly changing the level of water around the boat inside a stationary chamber, it transports a volume of water together with the boat inside it. That means the floating boat does not have to be lifted out of the water. The structure effectively moves the section of water in which the boat is sitting. It sounds like a remarkably heavy burden for a machine until you look at what happens on the opposite side.",
+          "captionText": "A standard canal lock is a chamber that can be connected to sections of canal at different water levels. When a boat enters from the lower level, gates can be closed behind it and the chamber can receive water from the higher side. As the water level within the chamber rises, the floating boat rises with it. When the chamber reaches the appropriate level, the boat can continue. The same broad principle works in reverse for a boat traveling downward. A staircase of multiple locks can handle a substantial change in elevation, but a vessel must progress through the sequence of chambers. Operating locks also involves the management of water. The Falkirk Wheel uses a different approach. Rather than repeatedly changing the level of water around the boat inside a stationary chamber, it transports a volume of water together with the boat inside it. That means the floating boat does not have to be lifted out of the water. The structure effectively moves the section of water in which the boat is sitting. It sounds like a remarkably heavy burden for a machine until you look at what happens on the opposite side.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "03:40",
+      "title": "The trick is balance",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: two opposed water containers, simple beam balance; boat enters one, water exits corresponding to displaced mass.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L062-006",
+          "speaker": "her",
+          "text": "Imagine two containers of equal shape filled to the same appropriate water level. If they contain the same amount of water, they have matching masses, assuming the containers themselves are also the same. Now place a floating boat into one container and allow its water level to return to the original level by letting the displaced water leave. Archimedes' principle tells us that a floating object displaces a weight of water equal to its own weight. In other words, the mass of the floating boat replaces an equal mass of water, provided the water level is managed correctly. The total mass of the container and its contents can remain the same as it was before the boat entered. On the Falkirk Wheel, the two opposing water-filled gondolas can therefore remain closely balanced even when different boats occupy them. That is the scientific logic that makes the rotating lift practical. When one side goes up, the other goes down, and the opposite movement counterbalances much of the mass being raised. Motors still have important work to do. Friction and other forces do not disappear, and the machine needs controls that manage the movement safely. But the power requirements are very different from those of simply lifting an enormous unbalanced weight.",
+          "captionText": "Imagine two containers of equal shape filled to the same appropriate water level. If they contain the same amount of water, they have matching masses, assuming the containers themselves are also the same. Now place a floating boat into one container and allow its water level to return to the original level by letting the displaced water leave. Archimedes' principle tells us that a floating object displaces a weight of water equal to its own weight. In other words, the mass of the floating boat replaces an equal mass of water, provided the water level is managed correctly. The total mass of the container and its contents can remain the same as it was before the boat entered. On the Falkirk Wheel, the two opposing water-filled gondolas can therefore remain closely balanced even when different boats occupy them. That is the scientific logic that makes the rotating lift practical. When one side goes up, the other goes down, and the opposite movement counterbalances much of the mass being raised. Motors still have important work to do. Friction and other forces do not disappear, and the machine needs controls that manage the movement safely. But the power requirements are very different from those of simply lifting an enormous unbalanced weight.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L062-007",
+          "speaker": "him",
+          "text": "So the boat is its own water replacement. Physics finally pays rent.",
+          "captionText": "So the boat is its own water replacement. Physics finally pays rent.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "05:04",
+      "title": "The containers must stay level",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: rotating support arms; level gondolas with illustrated gear motion; mark conceptual not engineering drawing.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L062-008",
+          "speaker": "her",
+          "text": "There is another complication. If you attach a full container of water rigidly to a rotating structure, it will eventually turn sideways or upside down. That would obviously be disastrous for a boat lift. The Falkirk Wheel was designed so the gondolas remain level during rotation. Mechanical arrangements coordinate the motion of the containers relative to the rotating arms. This allows the boats to remain floating normally while their elevations change. The actual installation also needs controlled connections between the gondolas and the waterways. When a container reaches the correct position, the passage between it and the corresponding canal section can be opened under suitable conditions. Before rotation, the connection needs to be isolated again so the water stays within the moving container. These seemingly ordinary transitions are essential to the operation of the attraction. The impressive rotating arms are what people notice first, but the complete engineering achievement involves structural design, mechanical systems, water control and safe coordination of the various parts. It is a machine whose architecture makes its function visible, even as a great deal of the important work takes place in less immediately noticeable mechanisms.",
+          "captionText": "There is another complication. If you attach a full container of water rigidly to a rotating structure, it will eventually turn sideways or upside down. That would obviously be disastrous for a boat lift. The Falkirk Wheel was designed so the gondolas remain level during rotation. Mechanical arrangements coordinate the motion of the containers relative to the rotating arms. This allows the boats to remain floating normally while their elevations change. The actual installation also needs controlled connections between the gondolas and the waterways. When a container reaches the correct position, the passage between it and the corresponding canal section can be opened under suitable conditions. Before rotation, the connection needs to be isolated again so the water stays within the moving container. These seemingly ordinary transitions are essential to the operation of the attraction. The impressive rotating arms are what people notice first, but the complete engineering achievement involves structural design, mechanical systems, water control and safe coordination of the various parts. It is a machine whose architecture makes its function visible, even as a great deal of the important work takes place in less immediately noticeable mechanisms.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "06:24",
+      "title": "Part of a larger reconnection",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: side-section schematic lower basin to raised aqueduct and onward canal; label further locks, not entire elevation handled by wheel.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L062-009",
+          "speaker": "her",
+          "text": "The wheel is part of a wider scheme for restoring navigation. Its upper connection leads into an elevated waterway, and additional infrastructure accommodates the rest of the route toward the Union Canal. It does not need to accomplish every change of elevation in a single rotation to be the defining engineering feature of the project. The reconnection has helped make it possible to travel through a waterway network that had previously lost an important link. That is an example of adapting older transportation infrastructure to changed social and economic circumstances. The canals can now support activities including leisure navigation and tourism. The rotating lift has become an attraction in its own right, bringing people to see the operation even if they have no intention of traveling the entire canal route. The fact that an engineering installation is interesting to visitors can become part of the value of the project. The machine was designed to solve a real problem, but its visibility allows the public to see that solution being carried out again and again.",
+          "captionText": "The wheel is part of a wider scheme for restoring navigation. Its upper connection leads into an elevated waterway, and additional infrastructure accommodates the rest of the route toward the Union Canal. It does not need to accomplish every change of elevation in a single rotation to be the defining engineering feature of the project. The reconnection has helped make it possible to travel through a waterway network that had previously lost an important link. That is an example of adapting older transportation infrastructure to changed social and economic circumstances. The canals can now support activities including leisure navigation and tourism. The rotating lift has become an attraction in its own right, bringing people to see the operation even if they have no intention of traveling the entire canal route. The fact that an engineering installation is interesting to visitors can become part of the value of the project. The machine was designed to solve a real problem, but its visibility allows the public to see that solution being carried out again and again.",
+          "audio": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "type": "speech",
+          "id": "HF-L062-010",
+          "speaker": "him",
+          "text": "Finally, a tourist attraction where the scenery is moving the tourists.",
+          "captionText": "Finally, a tourist attraction where the scenery is moving the tourists.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "estimatedStart": "07:46",
+      "title": "Ancient principle, modern machine",
+      "beats": [
+        {
+          "type": "visual_direction",
+          "text": "[Visual: Archimedes conceptual buoyancy illustration dissolves into two balanced gondolas; studio return.]"
+        },
+        {
+          "type": "speech",
+          "id": "HF-L062-011",
+          "speaker": "her",
+          "text": "The Falkirk Wheel demonstrates how a fundamental scientific idea can become part of a very modern piece of infrastructure. Its designers had to integrate that old idea about floating bodies with practical knowledge of materials, machinery, control systems and navigation. None of the great visible components would work properly if those other elements were neglected. The achievement depends on making all the ideas work together as a single system. It also demonstrates why engineering is more than simply finding the strongest motor or the largest crane. A good design can change the nature of the problem so that less power is required to perform it. Balancing the two sides of the rotating structure is exactly that kind of insight. The machine still has to move a considerable physical mass, but by making the upward movement on one side correspond with downward movement on the other, it transforms what could have been an enormous lifting challenge. And that is what makes it such a wonderful example of engineering history. A decades-old gap in a canal network was repaired through an inventive use of an insight about water that people have understood for centuries.",
+          "captionText": "The Falkirk Wheel demonstrates how a fundamental scientific idea can become part of a very modern piece of infrastructure. Its designers had to integrate that old idea about floating bodies with practical knowledge of materials, machinery, control systems and navigation. None of the great visible components would work properly if those other elements were neglected. The achievement depends on making all the ideas work together as a single system. It also demonstrates why engineering is more than simply finding the strongest motor or the largest crane. A good design can change the nature of the problem so that less power is required to perform it. Balancing the two sides of the rotating structure is exactly that kind of insight. The machine still has to move a considerable physical mass, but by making the upward movement on one side correspond with downward movement on the other, it transforms what could have been an enormous lifting challenge. And that is what makes it such a wonderful example of engineering history. A decades-old gap in a canal network was repaired through an inventive use of an insight about water that people have understood for centuries.",
+          "audio": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ],
+  "referenceSha256": {
+    "her": "7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3",
+    "him": "b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6"
+  },
+  "episodeAudio": null,
+  "render": null,
+  "postingAuthorized": false
+}
