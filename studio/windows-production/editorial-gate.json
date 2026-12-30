@@ -1,0 +1,70 @@
+{
+  "name": "Historically Feral – offline editorial gate",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "2db531a4-75e2-4d48-8ba2-42e5d8a54421",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{json:{story_id:'long:DEMO',format:'long',evidence_reviewed:false,duplicate_reviewed:false,media_qa_passed:false,owner_preview_approved:false,approved_cast_verified:false}}];"
+      },
+      "id": "c5eebce0-461d-4214-9ba0-bf29c0a1ec3a",
+      "name": "Enter private review evidence",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all();\nreturn items.map(item => {\n  const x = item.json;\n  const required = ['story_id','format','evidence_reviewed','duplicate_reviewed','media_qa_passed','owner_preview_approved','approved_cast_verified'];\n  const missing = required.filter(k => !(k in x));\n  if (!['short','long'].includes(x.format)) missing.push('valid format');\n  if (typeof x.story_id !== 'string' || !/^(short|long):[A-Za-z0-9_-]+$/.test(x.story_id) || !x.story_id.startsWith(x.format + ':')) missing.push('matching story_id');\n  const blocked = required.slice(2).filter(k => x[k] !== true);\n  const ready = missing.length === 0 && blocked.length === 0;\n  return {json:{story_id:x.story_id,format:x.format,stage:ready?'review complete; owner may separately authorize release':'blocked for review',missing,blocked,posting_authorized:false,tool_tasks:{\n    Plane:'track research, script, render, QA and preview',\n    Handy:'dictate script drafts locally',\n    Meetily:'capture consented editorial review notes',\n    ComfyUI:'generate candidate historical cutaways; retain approved cast and comic renderer',\n    Chatterbox:'isolated consented audition only; never substitute production voices',\n    Cap:'record private visual QA walkthrough',\n    DocuSeal:'track rights and release approvals outside the public repo',\n    Twenty:'track public-source outreach and sponsorship leads privately',\n    n8n:'manual review gate only; no social connectors'\n  }}};\n});"
+      },
+      "id": "49d23cc5-a652-4858-a4d7-243334a064fc",
+      "name": "Check editorial gates",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Enter private review evidence",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enter private review evidence": {
+      "main": [
+        [
+          {
+            "node": "Check editorial gates",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

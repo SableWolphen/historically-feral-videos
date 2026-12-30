@@ -1,0 +1,23 @@
+# Local-only starter services. No public ingress, social connectors, or credentials.
+# Review release tags and set N8N_TAG and DOCUSEAL_TAG before starting if pinning.
+services:
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:${N8N_TAG:-latest}
+    ports:
+      - "127.0.0.1:5678:5678"
+    environment:
+      GENERIC_TIMEZONE: America/Chicago
+      TZ: America/Chicago
+      N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS: "true"
+      N8N_DIAGNOSTICS_ENABLED: "false"
+    volumes:
+      - n8n_data:/home/node/.n8n
+  docuseal:
+    image: docuseal/docuseal:${DOCUSEAL_TAG:-latest}
+    ports:
+      - "127.0.0.1:3001:3000"
+    volumes:
+      - docuseal_data:/data
+volumes:
+  n8n_data:
+  docuseal_data:
