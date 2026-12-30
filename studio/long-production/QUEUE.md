@@ -21,9 +21,9 @@ Unpublished production queue, started December 30, 2026. These are **new** episo
 | HF-L033 | The Country That Skipped an Entire Friday | Samoa's 2011 international date line change | Researched script and visual plan drafted; voice production pending |
 | HF-L034 | Why the French Tried to Give the Day Ten Hours | French revolutionary decimal time | Researched script and visual plan drafted; voice production pending |
 | HF-L035 | The Moving Sidewalk That Amazed Paris in 1900 | 1900 Exposition moving walkway | Researched script and visual plan drafted; voice production pending |
-| HF-L036 | The Box That Quietly Changed the Whole World | Malcolm McLean and intermodal containerization | Research pending |
-| HF-L037 | Why a Tire Company Started Reviewing Restaurants | Origins and evolution of the Michelin Guide | Research pending |
-| HF-L038 | The Bridge Built by a Woman Who Wasn't Supposed to Be the Engineer | Emily Warren Roebling and the Brooklyn Bridge | Research pending |
+| HF-L036 | The Box That Quietly Changed the Whole World | Malcolm McLean and intermodal containerization | Researched script and visual plan drafted; voice production pending |
+| HF-L037 | Why a Tire Company Started Reviewing Restaurants | Origins and evolution of the Michelin Guide | Researched script and visual plan drafted; voice production pending |
+| HF-L038 | The Woman Who Helped Build the Brooklyn Bridge | Emily Warren Roebling and the Brooklyn Bridge | Researched script and visual plan drafted; voice production pending |
 | HF-L039 | The Machine That Was Two Thousand Years Ahead of Its Time | Antikythera mechanism's discovery and interpretation | Research pending |
 | HF-L040 | The Book Nobody Can Read | Voynich manuscript, dating and competing hypotheses | Research pending |
 | HF-L041 | The Stone That Unlocked a Lost Writing System | Rosetta Stone and decipherment | Research pending |
