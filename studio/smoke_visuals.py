@@ -43,12 +43,18 @@ def long(output):
     os.environ['HF_WIDE']='1';cairo=cairo_compat()
     import show
     sf=cairo.ImageSurface(cairo.FORMAT_ARGB32,1920,1080);c=cairo.Context(sf)
-    c.set_source_rgb(.15,.1,.2);c.paint()
-    show.host(c,'her',520,1.2,'happy','wave',.7,False,.98,1)
-    show.host(c,'him',1400,1.2,'shock','shrug',0,True,.98,1)
-    show.host_icons.draw(c,'her','happy',.7)
-    sf.write_to_png(str(output));print('Long host rig and new badges: 1920x1080 preview, no narration')
+    if show.HOST_STYLE=='expressive':
+        sample=object.__new__(show.View);sample.k='two';sample.ep={'accent':'#ffce3a'};sample.side=0
+        sample.draw(c,1.2,1.2,.4,{'who':'her','ex':'happy','pose':'down'},0,1.2,.4,{'her':.7,'him':0.})
+        sf.write_to_png(str(output));print('Fixed-camera expressive two-host show route: 1920x1080 preview, no narration')
+    else:
+        c.set_source_rgb(.15,.1,.2);c.paint()
+        show.host(c,'her',520,1.2,'happy','wave',.7,False,.98,1)
+        show.host(c,'him',1400,1.2,'shock','shrug',0,True,.98,1)
+        show.host_icons.draw(c,'her','happy',.7)
+        sf.write_to_png(str(output));print('Alternative long host rig and badges: 1920x1080 preview, no narration')
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('format',choices=['short','long']);p.add_argument('output',type=Path);a=p.parse_args()
     if a.output.exists(): raise SystemExit('Use a new output filename')
     (short if a.format=='short' else long)(a.output)
+

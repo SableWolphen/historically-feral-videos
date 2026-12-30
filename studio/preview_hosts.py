@@ -2,13 +2,17 @@
 import argparse,os,sys,subprocess,tempfile
 from pathlib import Path
 import numpy as np
-import soundfile as sf
-from smoke_visuals import cairo_compat
+
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'tools/hf'))
 from speech_motion import speaker_envelopes
 
 def preview(her,him,out,style):
     if out.exists(): raise FileExistsError(out)
+    if style=='expressive':
+        from preview_duo import preview as fixed_preview
+        return fixed_preview([{'speaker':'her','wav':str(her.resolve()),'expression':'happy','gap':.35},{'speaker':'him','wav':str(him.resolve()),'expression':'shock','gap':.15}],out)
+    import soundfile as sf
+    from smoke_visuals import cairo_compat
     os.environ['HF_WIDE']='1';os.environ['HF_HOST_STYLE']=style
     cairo=cairo_compat()
     import show
@@ -34,5 +38,6 @@ def preview(her,him,out,style):
             proc.stdin.close()
             if proc.wait()!=0: raise RuntimeError('FFmpeg preview failed')
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('her',type=Path);p.add_argument('him',type=Path);p.add_argument('out',type=Path);p.add_argument('--style',choices=['live','artwork'],default='live')
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('her',type=Path);p.add_argument('him',type=Path);p.add_argument('out',type=Path);p.add_argument('--style',choices=['expressive','live','artwork'],default='expressive')
     a=p.parse_args();preview(a.her,a.him,a.out,a.style)
+

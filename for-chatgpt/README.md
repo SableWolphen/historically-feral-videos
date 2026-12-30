@@ -13,7 +13,7 @@ Only the approved original female voice and the male voice from the latest Natur
 | Female narrator and long host | her | [her.wav](../tools/hf/voices/her.wav) | mature, feminine, confident, warm, teasing; leads the story |
 | Male long host | him | [him.wav](../tools/hf/voices/him.wav) | conversational, warm, attentive; genuine surprise, spontaneous dry humor and natural pauses |
 
-The reference WAVs are isolated excerpts from the actual approved recordings. Keep her.wav unchanged; him.wav is from the newer audition. Long videos begin with her and use him only for brief comedic reactions, not alternating narration. For Shorts, use her alone. Write as a conversation, not an announcer read; avoid uniform timing and exaggerated inflections. Use the existing free Pocket TTS renderer with these references. It reproduces voices from audio, so its sound must be compared with the references on a new private test. The original Sound voices are private to the owner's ChatGPT workspace, and Claude does not automatically have their service access. Follow [setup and test](../tools/README.md). Never substitute an older voice if setup or synthesis fails. Female-only narration and original comic art remain mandatory for Shorts. For long form, use the approved wolf/husky art and expressive hosts in [the host pack](../studio/host-art/README.md).
+The reference WAVs are isolated excerpts from the actual approved recordings. Keep her.wav unchanged; him.wav is from the newer audition. Long videos begin with her and use him only for brief comedic reactions, not alternating narration. For Shorts, use her alone. Write as a conversation, not an announcer read; avoid uniform timing and exaggerated inflections. Use the existing free Pocket TTS renderer with these references. It reproduces voices from audio, so its sound must be compared with the references on a new private test. The original Sound voices are private to the owner's ChatGPT workspace, and Claude does not automatically have their service access. Follow [setup and test](../tools/README.md). Never substitute an older voice if setup or synthesis fails. Female-only narration and original comic art remain mandatory for Shorts. For long form, use the approved wolf/husky art and fixed-camera expressive mode (`HF_HOST_STYLE=expressive`, now the show/tale default) in [the host pack](../studio/host-art/README.md). Generate a private two-host audition first. The historical picture and map cutaways may still change scenes intentionally.
 
 **Song:** retain our own theme ([listen](voices/theme-song-30-seconds.mp3)). Hard-name pronunciations remain in [voice.py](../tools/hf/voice.py).
 
@@ -24,7 +24,7 @@ The reference WAVs are isolated excerpts from the actual approved recordings. Ke
 - **Style:** clean 2D comic cartoon. Thick, dark, nearly black outlines (`#1c1518`, about 8 px on a 1080 px wide video), flat color with one soft shadow, a few fur marks on the cheeks, small jagged fur tufts.
 - **Characters:** animal heads on human-shaped bodies, seen from the waist up and big in the frame. Head turned a little to the side, big round eyes, long snout, clothes from the right time and place.
 - **Backgrounds:** simple flat scenes, or sunburst rays in red, gold or blue for shocks and jokes.
-- **Always moving:** breathing, blinking, waving, slow camera pushes. Never a slideshow.
+- **Always moving:** breathing, blinking, facial reactions and gestures. Shorts and historical cutaways may use slow camera pushes. Long-form host dialogue must keep both hosts in one steady wide shot, with no speaker-triggered zoom, entrances or repeated close-ups. Never a slideshow.
 - **No comic panels, borders or frames.** One full-screen picture.
 - **Everyone is clearly an adult** unless the true story is about a child. Nothing gory. It is for everyone.
 
@@ -95,4 +95,5 @@ python3 newopen.py 210 out-with-new-opening.mp4
 - **Extra story lines:** 23 of them needed one more line to stay over a minute. Those are done, and the scripts include them. The lines and scenes are in `tools/hf/newlines.py`, a good example of adding a scene to a finished video.
 - **The schedules in the apps still use the old versions.** Don't change them without asking the owner.
 - **Long videos:** see [the list](../comic/long/README.md) and [the schedule](../posting/LONG-SCHEDULE.md).
+
 

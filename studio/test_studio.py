@@ -48,6 +48,7 @@ class StudioTests(unittest.TestCase):
             s.export(p,o,'long')
             result=s.media_gate(o,'long')
             self.assertEqual(result['dimensions'],[1920,1080])
+            self.assertEqual(result['fps'],30)
             self.assertFalse(result['pass'],'silent fixture must fail')
             with self.assertRaises(ValueError): s.export(p,o,'long')
             s.thumbnails(p,Path(d)/'thumbs')
@@ -136,3 +137,4 @@ class StudioTests(unittest.TestCase):
             self.assertEqual([x.kwargs['voice'] for x in synth.call_args_list],['her','him'])
             self.assertEqual(len(list(Path(d).glob('*.npy'))),2)
 if __name__=='__main__': unittest.main()
+

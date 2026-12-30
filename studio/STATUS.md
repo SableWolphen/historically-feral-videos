@@ -28,3 +28,11 @@ Replaced binary expression switching with 32-step motion-compensated face interp
 
 ## Final voice selection — December 29, 2026
 The original female reference is unchanged by Git blob identity. The male reference now comes from the owner-approved Natural Voice Test, isolated and converted to 24 kHz mono PCM (9.62 seconds). Both retain the same fictional speaker identities. No renderer code or scheduling files were changed. The new voice reference format and local audio decoding were checked; the full offline unit suite and a fresh Pocket TTS listening test were not run in this environment (required dependencies and model weights unavailable). Studio QA is the existing automated test gate. Do not claim synthesized voice parity until the private comparison passes.
+
+## Fixed-camera expressive long-form integration — December 29, 2026
+
+- Added high-resolution calibrated host art, reusable local face-mesh animation and an ordered dialogue preview tool. `expressive` is now the default for show/tale; two-host conversation shots keep both people in fixed framing at 30 fps. Historical scene cutaways and the existing Shorts artwork/voice pipeline are unchanged.
+- Verified 17 local tests discovered: 13 passed, 4 skipped because Cairo, OpenCV and soundfile dependencies are unavailable in this workspace. New tests validate exact approved voice file hashes, fixed actor framing, isolated mouth movement, reaction easing, arbitrary timeline validation and a real 720p 30 fps encoded preview; existing studio export now defaults to 1080p 30 fps while accepting legacy 24 fps long exports in the QA check.
+- Compiled the changed Python modules and rendered/decoded a 4.62-second 1920×1080 30 fps H.264/AAC private proof using excerpts of the two approved voice reference WAVs. Inspected a frame. This does not test fresh Pocket TTS dialogue or full-episode show/tale rendering; run the installed-model audition and full visual/audio QA before producing a new episode. Studio QA also exercises the actual show two-host route when dependencies are present.
+- No video file, platform upload or scheduled post was changed.
+

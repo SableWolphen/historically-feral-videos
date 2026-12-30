@@ -10,7 +10,7 @@ from PIL import Image
 from paths import root_string
 import host_icons
 from speech_motion import speaker_envelopes
-FPS = 30 if os.getenv('HF_HOST_STYLE')=='artwork' else 24; POP = {}; DARK = (('#5a1c2a', '#40121e'), ('#2a3a5a', '#1c2842'), ('#2c4a40', '#1c342c'), ('#4a3060', '#342046'))   # burst colours for creepy stories
+FPS = 30 if SH.HOST_STYLE in ('expressive','artwork') else 24; POP = {}; DARK = (('#5a1c2a', '#40121e'), ('#2a3a5a', '#1c2842'), ('#2c4a40', '#1c342c'), ('#4a3060', '#342046'))   # burst colours for creepy stories
 BG = dict(hospital='room:cfe0dc:floor:window', lab='room:a8c0b8:floor', saloon='room:8a5432:floor', home='room:c8a078:floor:window', office='room:b0906a:floor:shelf', hall='room:c8b898:floor:columns', club='room:7a2a3a:floor:curtain', jail='room:8a8e98:floor:stone,bars', city='sky:day:street:modern', ncity='sky:night:street:modern:moon', dusk='sky:dusk:street:modern', field='sky:day:grass:hills', grave='sky:storm:grass:hills', study='room:5a3f78:floor:shelf', factory='room:9a8a78:floor:stone', court='room:a87a4a:floor:columns', church='room:b8a890:floor:stone,columns', palace='room:c89a5a:floor:columns,curtain', cave='room:5a5048:floor:stone', cabin='room:8a5a34:floor:cabin', deck='sky:day:sea', sea='sky:day:sea', nsea='sky:night:sea:moon', egypt='room:c8a870:floor:columns', ndesert='sky:night:sand:moon', ndeck='sky:night:sea:moon', storm='sky:storm:sea', snow='sky:snow:snow', nsnow='sky:night:snow:mountains', desert='sky:day:sand:mountains', forest='sky:day:grass:pines', nforest='sky:night:grass:pines:moon', jungle='sky:day:jungle', town='sky:day:street:euro', ntown='sky:night:street:euro:moon', beach='sky:day:sand:palms', nfield='sky:night:grass:hills:moon', stormfield='sky:storm:grass:hills')
 RUN = [0.]; _dc = RR.draw_chars
 def draw_chars(ctx, cast, chars, shot, t, tshot, enter, low, painted=None): return _dc(ctx, cast, chars, shot, t + (t * 1.2 if RUN[0] else 0), tshot, enter, low - (abs(math.sin(t * 9)) * 70 if RUN[0] else 0), painted)
@@ -174,6 +174,7 @@ def build(name, out, sheet, a0=0, a1=1e9):
     amp = speaker_envelopes(a, sp, [line['who'] for line in L], FPS, V.SR)
     cache = {}; starts = [s['t0'] for s in shots]; lst = [x[0] - .1 for x in sp]; import bisect
     def pop_him(c, l, i, t, f):
+        if SH.HOST_STYLE=='expressive': return
         if l['who'] == 'him' and t < sp[i][1] + .25: c.save(); c.translate(0, LG.Y0); c.scale(1.25, 1.25); SH.host(c, 'him', 1660, t, l['ex'], l['pose'], float(amp['him'][f]), True, .66, t - sp[i][0] + .1); c.restore()
     def draw(c, t):
         s = shots[max(0, bisect.bisect_right(starts, t + 1e-6) - 1)]; j = s['sc']; S_ = sc[j]; tr = t - S_['t0']; ts = t - s['t0']; i = max(0, bisect.bisect_right(lst, t) - 1); l = L[i]; f = min(nfr, int(t * FPS)); c.identity_matrix(); k = S_['kind']; cap = True; pal = (DARK if LG.GRADE[0] else (('#ffd75e', '#f6bc3c'), ('#9ad4ea', '#6fb8d8'), ('#aedda4', '#86c480'), ('#f7a08a', '#ec7c68')))[j % 4]
@@ -182,7 +183,11 @@ def build(name, out, sheet, a0=0, a1=1e9):
             if len(z) > 1: S.tag(c, z[0], W / 2, 560 if len(ls) > 1 else 640, size=130, scale=1.3 * RR.pop(tr - .05), rot=-.03, fill='#ffffff')
             for q, w in enumerate(ls): S.bigtext(c, w, 960 + (q - (len(ls) - 1) / 2) * 270, size=300 if len(ls) == 1 else 230, scale=RR.pop(tr - .25 - q * .15), rot=-.03)
             return
-        if k == 'two':
+        if k == 'two' and SH.HOST_STYLE=='expressive':
+            from expressive_duo import paint
+            end=lst[i+1] if i+1<len(lst) else total
+            paint(c,t,{role:float(amp[role][f]) for role in ('her','him')},l['who'],l.get('ex') or 'neutral',max(0,t-lst[i]),min(1,max(0,t-lst[i])/max(.1,end-lst[i])))
+        elif k == 'two':
             c.save(); RR.camera(c, 'in', min(1, tr / 8), .4); X.put(c, X.still('study', lambda q: LG.draw_bg(q, dict(bg=BG['study']), 1.), 3, .75), .75); c.restore(); c.set_source_surface(RR.overlay('day'), 0, 0); c.paint(); c.save(); c.translate(0, LG.Y0); c.scale(1.25, 1.25); w = l['who'] or 'her'; rx = dict(laugh='happy', shock='worried', worried='worried', sad='sad', angry='worried').get(l.get('ex'), 'neutral')
             for q, x, fl in (('her', 520, False), ('him', 1400, True)): SH.host(c, q, x, t, (l.get('ex') or 'neutral') if q == w else rx, (l.get('pose') or 'down') if q == w else 'down', float(amp[q][f]), fl, .98, t-lst[i] if os.getenv('HF_HOST_STYLE')=='artwork' else tr)
             c.restore()
@@ -214,7 +219,8 @@ def build(name, out, sheet, a0=0, a1=1e9):
             if bc and .4 < tr < 3: cast[bc][1]['talk'] = abs(math.sin(t * 11)) * .8
             LG.paint_row(c, 'x', row, S_['rd'], s, cast, {}, j, t, tr, ts, min(1, ts / max(.1, s['t1'] - s['t0'])), cache, 'day'); c.identity_matrix(); pop_him(c, l, i, t, f)
         if cap: LG.capt(c, caps, t)
-        c.save(); c.translate(0, LG.Y0); c.scale(1.25, 1.25); host_icons.draw(c, l['who'], l.get('ex','neutral'), float(amp[l['who']][f]) if l['who'] else 0,t-lst[i]); c.restore()
+        if not (SH.HOST_STYLE=='expressive' and k=='two'):
+            c.save(); c.translate(0, LG.Y0); c.scale(1.25, 1.25); host_icons.draw(c, l['who'], l.get('ex','neutral'), float(amp[l['who']][f]) if l['who'] else 0,t-lst[i]); c.restore()
     if sheet:
         ts = [s['t0'] + min(1.6, (s['t1'] - s['t0']) * .75) if s['kind'] == 'scene' else s['t0'] + (s['t1'] - s['t0']) * .85 for s in sc]; surf = LG.surface(); th = []
         for t in ts: c = cairo.Context(surf); draw(c, t); surf.flush(); th.append(Image.frombuffer('RGBA', (1920, 1080), bytes(surf.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB').resize((256, 144)))
@@ -243,9 +249,10 @@ def build(name, out, sheet, a0=0, a1=1e9):
     if '--sound' in sys.argv:   # new sound on a finished video; the picture is not touched
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-t', f'{nfr / FPS:.3f}', '-c:a', 'aac', '-b:a', '112k', '-ar', '48000', '-af', 'loudnorm=I=-14:TP=-1.5', '-movflags', '+faststart', '-f', 'mp4', tmp], check=True); os.replace(tmp, out); os.remove(wav); print('new sound', out); return
     if full: b = out[:-4]; SH.srt(L, sp, b + '.srt'); SH.describe(ep, [{**l, 'view': ('part', sc[l['sc']].get('text', '').replace('/', '|'))} for l in L], sp, b + '.txt'); X.CAST.update(cast); SH.cover({**ep, 'look': 'story'}, b + '.jpg')
-    surf = LG.surface(); p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', '1920x1080', '-r', str(FPS), '-i', '-', '-i', wav, '-t', f'{nfr / FPS:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', *(['-crf','18'] if os.getenv('HF_HOST_STYLE')=='artwork' and os.getenv('HF_LONG_COMPACT')!='1' else ['-crf','26','-maxrate',f'{min(740, int(94e6 * 8 / (nfr / FPS) / 1000 - 116))}k','-bufsize','4M']), '-tune', 'animation', '-pix_fmt', 'yuv420p', '-g', '240', '-c:a', 'aac', '-b:a', '112k', '-ar', '48000', '-af', 'loudnorm=I=-14:TP=-1.5', '-movflags', '+faststart', '-f', 'mp4', tmp], stdin=subprocess.PIPE)
+    surf = LG.surface(); p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', '1920x1080', '-r', str(FPS), '-i', '-', '-i', wav, '-t', f'{nfr / FPS:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', *(['-crf','18'] if SH.HOST_STYLE in ('expressive','artwork') and os.getenv('HF_LONG_COMPACT')!='1' else ['-crf','26','-maxrate',f'{min(740, int(94e6 * 8 / (nfr / FPS) / 1000 - 116))}k','-bufsize','4M']), '-tune', 'animation', '-pix_fmt', 'yuv420p', '-g', '240', '-c:a', 'aac', '-b:a', '112k', '-ar', '48000', '-af', 'loudnorm=I=-14:TP=-1.5', '-movflags', '+faststart', '-f', 'mp4', tmp], stdin=subprocess.PIPE)
     for i in range(nfr): c = cairo.Context(surf); draw(c, i / FPS); surf.flush(); p.stdin.write(bytes(surf.get_data()))
     p.stdin.close(); assert p.wait() == 0; os.replace(tmp, out); os.remove(wav); print(os.path.basename(name), 'done', os.path.getsize(out) // 1000000, 'MB', flush=True)
 if __name__ == '__main__':
     if sys.argv[1] == 'check': [check(n) for n in sys.argv[2:]]
     else: build(sys.argv[1], sys.argv[2], '--sheet' in sys.argv)
+

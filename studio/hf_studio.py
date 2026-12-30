@@ -18,7 +18,7 @@ from difflib import SequenceMatcher
 
 ROOT = Path(__file__).resolve().parents[1]
 PLATFORMS = ('tiktok', 'youtube', 'instagram', 'facebook')
-PRESETS = {'short': (1080, 1920, 30), 'long': (1920, 1080, 24)}
+PRESETS = {'short': (1080, 1920, 30), 'long': (1920, 1080, 30)}
 def normalized(s):
     return ' '.join(re.findall(r'\w+', unicodedata.normalize('NFKC', s).casefold()))
 
@@ -73,7 +73,7 @@ def media_gate(path, preset):
     if (v.get('width'),v.get('height'))!=(w,h): errors.append('Incorrect dimensions')
     try: actual=float(Fraction(v.get('avg_frame_rate','0/1')))
     except (ValueError,ZeroDivisionError): actual=0
-    if abs(actual-fps)>.1 and not (preset=='long' and abs(actual-30)<.1): errors.append('Incorrect frame rate')
+    if abs(actual-fps)>.1 and not (preset=='long' and abs(actual-24)<.1): errors.append('Incorrect frame rate')
     if v.get('codec_name')!='h264': errors.append('Expected H.264 video')
     if a.get('codec_name')!='aac': errors.append('Expected AAC audio')
     if preset=='short' and dur<=60: errors.append('Short must exceed 60 seconds, add factual narration rather than silence')
@@ -237,3 +237,4 @@ def main():
     print(json.dumps(result,indent=2,ensure_ascii=False))
     return 1 if isinstance(result,dict) and result.get('pass') is False else 0
 if __name__=='__main__': raise SystemExit(main())
+

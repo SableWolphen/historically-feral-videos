@@ -39,10 +39,10 @@ From the repo root, generate new speech and a two-host private test before produ
 
 ```bash
 python studio/check_approved_cast.py /tmp/hf-approved-cast
-python studio/preview_hosts.py /tmp/hf-approved-cast/her.wav /tmp/hf-approved-cast/him.wav /tmp/hf-approved-cast/hosts.mp4 --style artwork
+python studio/preview_hosts.py /tmp/hf-approved-cast/her.wav /tmp/hf-approved-cast/him.wav /tmp/hf-approved-cast/hosts.mp4 --style expressive
 ```
 
-Compare the newly synthesized lines against the approved her.wav (original female) and him.wav (latest male natural-delivery audition) references. The male role is a responsive comedic co-host, not a second narrator; keep Shorts female-only. If voices sound wrong or the check fails, stop and report; no alternate voice is permitted. Existing finished episodes and publishing queues remain intact. Use the illustrated host mode with `HF_HOST_STYLE=artwork` for long show/tale, or `live` for continuous rig animation. Shorts retain their original comic look. Illustrated long-form mode now uses optical-flow facial interpolation, independent speech envelopes with eased closure, and 30 fps 1080p CRF 18 masters. Use the high-quality master locally; explicitly set HF_LONG_COMPACT=1 only when a smaller file is required (it can reduce detail).
+Compare the newly synthesized lines against the approved her.wav (original female) and him.wav (latest male natural-delivery audition) references. The male role is a responsive comedic co-host, not a second narrator; keep Shorts female-only. If voices sound wrong or the check fails, stop and report; no alternate voice is permitted. Existing finished episodes and publishing queues remain intact. Use the default `HF_HOST_STYLE=expressive` for long show/tale: both hosts in one steady two-shot, independent local face meshes, listening reactions, staggered blinks, no speaker-triggered zooms or entrances. `artwork` and `live` remain alternatives. Shorts retain their original comic look. New long masters use separate audio envelopes and 30 fps 1080p CRF 18. For multi-turn speech and expression cues, see [the private audition timeline](../studio/host-art/README.md). Use the high-quality master locally; explicitly set HF_LONG_COMPACT=1 only when a smaller file is required (it can reduce detail).
 
 ## Make a video
 
@@ -60,4 +60,5 @@ Add a `- **Hook:** short headline` line under the title in a script. The video t
 ## Scene files
 
 Each file in `tools/stories/` has a `CAST` (who the characters are) and one `ROWS` entry per table row in the script: the background, the characters with their faces and poses, and any props. The narration, date tags, sound words, speech bubbles, big text and the closing question all come from the script itself.
+
 
