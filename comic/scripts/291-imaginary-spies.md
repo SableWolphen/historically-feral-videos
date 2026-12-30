@@ -13,7 +13,7 @@
 | Time | On screen | Narrator |
 |---|---|---|
 | 1 | Tag: **27 FAKE SPIES** | "He fooled Hitler with 27 imaginary spies." |
-| 2 | Tag: **SPAIN, 1941** | "Juan Pujol used to run a chicken farm in Spain. Now he wants to help beat Hitler." |
+| 2 | Tag: **SPAIN, 1941** | "His name is Juan Pujol. He used to run a chicken farm in Spain. And he wants to help beat Hitler." |
 | 3 | Speech bubble: **NO THANKS** | "So he asks the British to make him a spy. They say no. Again, and again." |
 | 4 | Speech bubble: **YOU'RE HIRED!** | "So he goes to the Germans, and pretends he's on their side. They hire him. Then they send him to spy on England." |
 | 5 | Tag: **NOT ENGLAND** | "But he never goes. He sits in Portugal with a guidebook, and makes the whole thing up." |
