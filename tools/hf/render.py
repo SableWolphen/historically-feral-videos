@@ -255,7 +255,7 @@ def render(script_md, story_py, out_mp4, preview=False, workdir=None):
         WORK.mkdir(parents=True, exist_ok=True)
         workdir = tempfile.mkdtemp(prefix='render-', dir=WORK)
     meta, rows = parse_script(script_md); story = load_story(story_py); num = re.match(r'\d*', os.path.basename(story_py)).group()
-    if num.isdigit() and int(num) >= 277: import props_long
+    if num.isdigit() and int(num) >= 277: import props_long, props_hen
     CR = None
     if getattr(story, 'CREEPY', False): import creepy as CR
     assert len(story.ROWS) == len(rows), (len(story.ROWS), len(rows))

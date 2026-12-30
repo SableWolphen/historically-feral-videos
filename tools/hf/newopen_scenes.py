@@ -14,3 +14,4 @@ OV.update({k: '10' for k in '224 232 240 248 249 252 256 257 259 260 269'.split(
 OV['221'] = lambda L: (Sc(0, 'sky:day:clouds', p('lawnchair', .5, 1560, 1.15, None, (0, D(y=1330, d=2.2)), z=1), shake=[.03]), Sc(1, 'burst:blue', a('pil', .5, 1250, 1.12, 1, 'shock', 'cheer'), shake=[.05]))
 OFF['232'] = 1.2
 OFF.pop('232', None); OV['232'] = lambda L: (Sc(0, 'burst:red', p('nickel', .5, 1130, 1.35, {'open': 1, 'at': .45}), shake=[.5]), Sc(1, 'sky:day:street:euro', p('nickel', .5, 1180, 1.15, {'open': 1, 'at': -1}), shake=[.03]))
+OV['291'] = lambda L: (Sc(0, 'burst:red', a('s1', .17, 1230, .8, 1, 'smug', 'wave', z=0), a('s2', .84, 1230, .8, -1, 'grin', 'wave', z=0), a('ju', .5, 1290, 1.05, 1, 'grin', 'cheer'), shake=[.05]), Sc(1, 'room:c9b8a0:floor:columns', a('ge', .27, 1270, 1.05, 1, 'happy', 'point'), a('ju', .76, 1270, 1.0, -1, 'smug', 'whisper'), shake=[.03]))
