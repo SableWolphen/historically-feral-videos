@@ -4,12 +4,14 @@ Unpublished production queue, started December 30, 2026. These are **new** episo
 
 **Ownership:** ChatGPT produces long form. Claude continues Shorts only. No uploading, scheduling, deletion, or changes to existing posts. The owner must receive a playable preview for every completed episode before any publishing action. Target 8–12 minutes, longer only when the story warrants it. Female lead, male brief dry comic relief. Keep the original purple/blue studio and approved rig; historical cutaways must follow the established comic art direction. No new voice substitution. The approved WAVs remain authoritative; freshly synthesized speech needs multi-turn listening approval.
 
+**Permanent voice reference approval (December 30, 2026):** Sable explicitly approved both exact recordings. Female: `tools/hf/voices/her.wav`, SHA-256 `7e116d045593af6f0cb9010b6aec642ae9a78228fed168f44be27ecb4d3081e3`. Male: `tools/hf/voices/him.wav`, SHA-256 `b3f1a5087aaa8090567e34cdf8cf70bedb9c543c704f1c81359aeb34b0b068f6`. Never replace, re-clone, retune, pitch-shift or change either reference without explicit owner authorization. This approves the reference recordings, not the rejected new opening synthesis. New speech production remains paused until an authorized consistent render path is available; no substitute voices.
+
 | ID | Working title | Research subject | Status |
 |---|---|---|---|
-| HF-L023 | The Man Who Bought London Bridge and Moved It to Arizona | Robert McCulloch, 1831 bridge, 1968 sale and reconstruction | Researched script drafted; 42.71 s private opening audition rendered, awaiting voice approval |
-| HF-L024 | The Cable That Connected Two Continents—Then Went Silent | 1858 transatlantic telegraph and 1866 durable connection | Research pending |
-| HF-L025 | London Built a Railway Just for the Dead | London Necropolis Railway and cemetery logistics | Research pending |
-| HF-L026 | The Ships That Raced Across the World for Tea | Great Tea Race of 1866 and clipper commerce | Research pending |
+| HF-L023 | The Man Who Bought London Bridge and Moved It to Arizona | Robert McCulloch, 1831 bridge, 1968 sale and reconstruction | Researched script drafted; 42.71 s opening audition rejected for voice drift; exact references approved; final render pending |
+| HF-L024 | The Cable That Connected Two Continents—Then Went Silent | 1858 transatlantic telegraph and 1866 durable connection | Researched script and visual plan drafted; voice production pending |
+| HF-L025 | London Built a Railway Just for the Dead | London Necropolis Railway and cemetery logistics | Researched script and visual plan drafted; voice production pending |
+| HF-L026 | The Ships That Raced Across the World for Tea | Great Tea Race of 1866 and clipper commerce | Researched script and visual plan drafted; voice production pending |
 | HF-L027 | The Glass Palace That Was Bigger Than Anyone Expected | Crystal Palace and Great Exhibition of 1851 | Research pending |
 | HF-L028 | The City That Made Its River Flow Backward | Chicago River reversal and sanitation | Research pending |
 | HF-L029 | New York's Secret Pneumatic Subway | Alfred Ely Beach's demonstration tunnel | Research pending |
