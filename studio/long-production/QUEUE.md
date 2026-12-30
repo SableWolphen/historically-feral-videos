@@ -24,9 +24,9 @@ Unpublished production queue, started December 30, 2026. These are **new** episo
 | HF-L036 | The Box That Quietly Changed the Whole World | Malcolm McLean and intermodal containerization | Researched script and visual plan drafted; voice production pending |
 | HF-L037 | Why a Tire Company Started Reviewing Restaurants | Origins and evolution of the Michelin Guide | Researched script and visual plan drafted; voice production pending |
 | HF-L038 | The Woman Who Helped Build the Brooklyn Bridge | Emily Warren Roebling and the Brooklyn Bridge | Researched script and visual plan drafted; voice production pending |
-| HF-L039 | The Machine That Was Two Thousand Years Ahead of Its Time | Antikythera mechanism's discovery and interpretation | Research pending |
-| HF-L040 | The Book Nobody Can Read | Voynich manuscript, dating and competing hypotheses | Research pending |
-| HF-L041 | The Stone That Unlocked a Lost Writing System | Rosetta Stone and decipherment | Research pending |
+| HF-L039 | The Ancient Machine That Calculated the Sky | Antikythera mechanism's discovery and interpretation | Researched script and visual plan drafted; voice production pending |
+| HF-L040 | The Book Nobody Can Read | Voynich manuscript, dating and competing hypotheses | Researched script and visual plan drafted; voice production pending |
+| HF-L041 | The Stone That Unlocked a Lost Writing System | Rosetta Stone and decipherment | Researched script and visual plan drafted; voice production pending |
 | HF-L042 | She Circled the World While Disguised as a Man | Jeanne Baret and the Bougainville expedition | Research pending |
 | HF-L043 | The Victorian Machine That Could Have Been a Computer | Babbage analytical engine and Ada Lovelace | Research pending |
 | HF-L044 | The Planet Discovered With a Pencil | Neptune prediction, Adams and Le Verrier | Research pending |
