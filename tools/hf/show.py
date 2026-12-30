@@ -200,7 +200,7 @@ def build(name, sheet=False, thumb=False):
         ln = L[i]; t0 = max(v['t0'], sp[i][0] - .1); t1 = sp[i + 1][0] - .1 if i + 1 < len(L) else n_; f = min(nfr, int(t * FPS)); view(j).draw(c, t, t - v['t0'], min(1, (t - v['t0']) / max(.1, v['t1'] - v['t0'])), ln, ln['li'], t - t0, min(1, (t - t0) / max(.1, t1 - t0)), {k: float(x[f]) for k, x in amp.items()})
         c.identity_matrix()
         if not (HOST_STYLE=='expressive' and v['v'][0]=='two'):
-            host_icons.draw(c, ln['who'], ln.get('ex','neutral'), float(amp[ln['who']][f]) if ln['who'] else 0,t-t0)
+            host_icons.draw(c, ln['who'], ln.get('ex','neutral'), float(amp[ln['who']][f]) if ln['who'] else 0,t-t0,t=t,progress=min(1,(t-t0)/max(.1,t1-t0)))
     if sheet:
         th = []
         for j, v in enumerate(views):

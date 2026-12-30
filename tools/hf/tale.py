@@ -220,7 +220,7 @@ def build(name, out, sheet, a0=0, a1=1e9):
             LG.paint_row(c, 'x', row, S_['rd'], s, cast, {}, j, t, tr, ts, min(1, ts / max(.1, s['t1'] - s['t0'])), cache, 'day'); c.identity_matrix(); pop_him(c, l, i, t, f)
         if cap: LG.capt(c, caps, t)
         if not (SH.HOST_STYLE=='expressive' and k=='two'):
-            c.save(); c.translate(0, LG.Y0); c.scale(1.25, 1.25); host_icons.draw(c, l['who'], l.get('ex','neutral'), float(amp[l['who']][f]) if l['who'] else 0,t-lst[i]); c.restore()
+            c.save(); c.translate(0, LG.Y0); c.scale(1.25, 1.25); host_icons.draw(c, l['who'], l.get('ex','neutral'), float(amp[l['who']][f]) if l['who'] else 0,t-lst[i],t=t,progress=min(1,max(0,t-lst[i])/max(.1,(lst[i+1] if i+1<len(lst) else total)-lst[i]))); c.restore()
     if sheet:
         ts = [s['t0'] + min(1.6, (s['t1'] - s['t0']) * .75) if s['kind'] == 'scene' else s['t0'] + (s['t1'] - s['t0']) * .85 for s in sc]; surf = LG.surface(); th = []
         for t in ts: c = cairo.Context(surf); draw(c, t); surf.flush(); th.append(Image.frombuffer('RGBA', (1920, 1080), bytes(surf.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB').resize((256, 144)))

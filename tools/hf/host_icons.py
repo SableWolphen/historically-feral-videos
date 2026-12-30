@@ -41,8 +41,11 @@ def portrait(who, expression, speaking=False):
     data=bytearray(im.tobytes('raw','BGRA'))
     return cairo.ImageSurface.create_for_data(data,cairo.FORMAT_ARGB32,160,160)
 
-def draw(c, speaker, expression='neutral', amplitude=0, elapsed=.45):
+def draw(c, speaker, expression='neutral', amplitude=0, elapsed=.45, t=None, progress=.5):
     if speaker not in ('her','him') or os.getenv('HF_HOST_ICONS','1')=='0': return
+    if os.getenv('HF_HOST_STYLE','expressive') == 'expressive':
+        from speaker_cues import badges
+        return badges(c,speaker,expression,amplitude,elapsed,elapsed if t is None else t,progress)
     for who,x in (('her',1735),('him',1849)):
         y=79; r=48; active=who==speaker
         c.save()

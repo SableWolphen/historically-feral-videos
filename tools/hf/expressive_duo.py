@@ -220,4 +220,6 @@ def paint(c,t,amps,active,expression='neutral',elapsed=0.,progress=0.):
     bgra=np.empty((1080,1920,4),dtype=np.uint8)
     bgra[:,:,:3]=rgb[:,:,::-1];bgra[:,:,3]=255
     surface=cairo.ImageSurface.create_for_data(bgra,cairo.FORMAT_ARGB32,1920,1080)
-    c.save();c.identity_matrix();c.set_source_surface(surface,0,0);c.paint();c.restore()
+    from speaker_cues import device_coordinates, full
+    c.save();device_coordinates(c);c.set_source_surface(surface,0,0);c.paint();c.restore()
+    full(c,active)
