@@ -33,9 +33,9 @@ Unpublished production queue, started December 30, 2026. These are **new** episo
 | HF-L045 | The Woman Who Taught Astronomers to Measure the Universe | Henrietta Swan Leavitt and Cepheids | Researched script and visual plan drafted; voice production pending |
 | HF-L046 | The Comet That Made People Buy Anti-Comet Pills | 1910 Halley's comet and public fears | Researched script and visual plan drafted; voice production pending |
 | HF-L047 | The Island Europe Fought Over That Then Disappeared | Ferdinandea/Graham Island emergence and submergence | Researched script and visual plan drafted; voice production pending |
-| HF-L048 | A New Island Appeared and Scientists Kept People Off It | Surtsey formation and ecological observation | Research pending |
-| HF-L049 | How the Dutch Turned a Sea Into a Freshwater Lake | Afsluitdijk and Zuiderzee Works | Research pending |
-| HF-L050 | The Nevada Town That Vanished Under a Reservoir | St. Thomas and Lake Mead | Research pending |
+| HF-L048 | A New Island Appeared and Scientists Kept People Off It | Surtsey formation and ecological observation | Researched script and visual plan drafted; voice production pending |
+| HF-L049 | How the Dutch Turned a Sea Into a Freshwater Lake | Afsluitdijk and Zuiderzee Works | Researched script and visual plan drafted; voice production pending |
+| HF-L050 | The Nevada Town That Vanished Under a Reservoir | St. Thomas and Lake Mead | Researched script and visual plan drafted; voice production pending |
 | HF-L051 | How Lisbon Rebuilt Itself After an Earthquake | 1755 natural disaster, planning and rebuilding | Research pending |
 | HF-L052 | The Deal That Bought Alaska | Alaska Purchase, political and Indigenous context | Research pending |
 | HF-L053 | The Spice Island and the Island That Became New York | Treaty of Breda; distinguish popular trade myth from actual treaty | Research pending |
