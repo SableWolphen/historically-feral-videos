@@ -266,9 +266,11 @@ def render(script_md, story_py, out_mp4, preview=False, workdir=None):
         full = base[:-1] + [(base[-1] + ' ' + end).strip()]
         nar = lambda sp: V.narrate(full, os.path.join(workdir, 'tts'), serious=mood == 'serious', speed=sp, tight=.55)
         audio, spans, words = nar(1.0); sp = round(max(.94, min(1.08, len(audio) / V.SR / 60.9)), 2)
+        if meta.get('pace'): sp = float(meta['pace'])   # '- **Pace:** 0.97': keep her this calm, however long it runs
         if abs(sp - 1) >= .02: audio, spans, words = nar(sp)
         last = [i for i, w in enumerate(words) if w[3] == len(rows) - 1]; nb = len(base[-1].split()); outro = (words[last[nb]][1], words[last[-len(fol.split())]][1]) if end else None
         hold = max(.8, 61.2 - len(audio) / V.SR)
+        if meta.get('pace'): hold = max(.35, 61.2 - len(audio) / V.SR)
         if meta.get('cut') == 'short': audio, spans, words = nar(1.05); hold = .12   # '- **Cut:** short': no 61 second minimum, and it ends right where it can start over
     else:
         audio, spans, words = V.narrate([r['narr'] for r in rows], os.path.join(workdir, 'tts'), serious=mood == 'serious')

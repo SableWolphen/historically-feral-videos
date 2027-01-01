@@ -7,6 +7,7 @@ Owner asked on January 1, 2027 to post a lot more. This is for TikTok and adds t
 - If a slot has passed, keep the order and use the next open slot.
 - None of these are scheduled yet. Mark a row when it really is.
 - Videos marked "map" cut to a map right after the opening. Fix that first if there is time.
+- 216 (vampire girl) and 292 are the same story. Post only one of them on each app. Wait for the owner to approve 292 first.
 - Check trends first (CHECK-TRENDS-FIRST.md).
 
 | Day and time (Central) | File | Caption | Note | Done |
