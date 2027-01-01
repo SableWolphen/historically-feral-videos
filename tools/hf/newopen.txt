@@ -19,9 +19,9 @@
 27|The scruffy dog by his jar waving a crowned king out of his sunlight|He lives in a jar. He's bossing a king around.|The king offered him anything. He picked sunshine.
 28|The lynx ripping up a poster of a tiny Napoleon and standing up to full, normal height|Napoleon was never short. You've been lied to.|His enemies' cartoons are still winning, 200 years later.
 29|The fox Viking slapping a "GREENLAND" sign onto a giant glacier|Greenland's name is a 1,000-year-old scam.|It's mostly ice. He knew.
-30|The ferret and badger yanking a dinosaur bone apart as the dig site collapses|Their hatred discovered over a hundred new species.|They started as friends. It got ugly fast.
+30|The ferret and badger yanking a dinosaur bone apart as the dig site collapses|He put the head on the wrong end. It started a war.|They started as friends. It got ugly fast.
 31|The mouse in a wig frantically digging, cheese under one arm, the city blazing behind him|London is burning. He's burying his cheese.|1666. He even wrote about it in his diary.
-33|A bald eagle in handcuffs as the old beaver points at it and a turkey smirks|Ben Franklin said the bald eagle has bad morals.|He liked the turkey better. Really.
+33|A bald eagle in handcuffs as the old beaver points at it and a turkey smirks|Ben Franklin called the bald eagle a coward.|He liked the turkey better. Really.
 34|The giraffe ducking off the ship as the whole dock drops to its knees|They think this giraffe is a magical creature.|1414. Nobody at the emperor's court had ever seen one.
 35|The lanky bear lifting a boar clean over his head as the crowd roars|Abraham Lincoln is in the Wrestling Hall of Fame.|About 300 matches. One loss.
 36|The moose at the podium opening his jacket to show a bullet hole in his speech|He just got shot. He's still giving his speech.|The thing in his pocket saved his life.
@@ -32,8 +32,8 @@
 41|The ship sailing straight at us through fog, its wheel turning by itself|This ship is sailing with nobody on board.|1872. The food was still there. The people weren't.
 42|The beaver spinning around in an empty village, one carved word on a post behind him|Everyone is gone. They left one word behind.|He was away three years. A whole colony disappeared.
 43|A policeman on a bicycle catching up to the bulldog's tiny puttering car|He got caught speeding. At eight miles an hour.|1896. The slowest police chase you'll ever see.
-44|The half-built tower lurching sideways as badger builders grab the scaffolding|This tower was leaning before they finished it.|199 years to build, and a war is what saved it.
-45|The coyote rider at full gallop skidding to a stop as telegraph wire drops in front of him|The Pony Express only lasted a year and a half.|The most famous mail service ever barely lasted.
+44|The half-built tower lurching sideways as badger builders grab the scaffolding|A war saved this tower from falling over.|199 years to build, and a war is what saved it.
+45|The coyote rider at full gallop skidding to a stop as telegraph wire drops in front of him|One wire just killed the Pony Express.|The most famous mail service ever barely lasted.
 47|The huge bear in uniform saluting in a line of soldiers|This soldier is an actual bear.|He had a rank, a paybook and a favorite drink.
 48|The pig munching potatoes as cannons and warships swing toward it from both sides|This pig almost started a war.|1859. America versus Britain, over one garden of potatoes.
 49|The fox in uniform selling tickets while the country on his map crumbles to dust|He's selling a country that doesn't exist.|It had a guidebook, money and a capital city. All fake.
@@ -60,12 +60,12 @@
 196|Rats sitting in a courtroom as their lawyer slams the table|These rats are on trial, and they have a lawyer.|His excuse for why they didn't show up? Too many cats.
 197|Hats being snatched off heads and stomped as a street brawl breaks out|New York is rioting over hats.|Eight days of chaos, and yes, that was really the judge's name.
 198|A woman dancing wildly in the street as people around her start twitching to the beat|She can't stop dancing. And it's spreading.|1518. The doctors made it so much worse.
-199|A wall of balloons swallowing the whole city skyline|They just released 1.5 million balloons at once.|It was beautiful for about a minute.
+199|A wall of balloons swallowing the whole city skyline|1.5 million balloons are about to fall on this city.|It was beautiful for about a minute.
 201|Workers' shovels hitting a giant stone face in the dirt|He buried a fake giant to win an argument.|That is a lot of work just to be right.
 202|The tied-up young man laughing and scolding a very confused pirate|He's telling his kidnappers to charge more.|They thought he was joking. He wasn't.
 203|A crowd bursting through the gate as one sweaty official stares at his notes|The Berlin Wall just opened by mistake.|One guy missed one meeting.
 204|The quiet man in bandages looking up as a window fills with white light|He survived Hiroshima. Then he went home to Nagasaki.|His name was Tsutomu Yamaguchi. Remember him.
-205|Families running down the road as the mountain explodes behind them|These people got out of Pompeii alive.|The part of the story nobody tells you.
+205|Families running down the road as the mountain explodes behind them|The volcano just blew. These people get away.|The part of the story nobody tells you.
 206|The skeleton pope propped on a throne as a furious pope yells in his face|They're putting a dead pope on trial.|He did not have much to say for himself.
 218|A mail carrier walking up with a kid on his arm, stamps stuck on her coat|These parents are mailing their kid.|1913. Fifteen cents in stamps, and off you go.
 216|Lanterns, shovels, and a coffin lid creaking open in the snow|They're digging her up. They think she's a vampire.|Rhode Island, 1892. This really happened.
@@ -85,11 +85,11 @@
 256|A knife slicing through the tent from the inside as snow blasts in|Nine hikers are cutting their way out of their tent.|In the middle of the night. In their socks.
 223|A mountain of pizzas sliding into a giant hole as mourners bow their heads|He's holding a funeral for 30,000 pizzas.|There were flowers. The governor came.
 226|The surgeon mid-operation on a rocking ship, a textbook open behind his back|This surgeon is not a doctor.|He saved them. Then the news told on him.
-246|A space station crashing past as a ranger calmly writes a ticket|Australia fined NASA for littering.|$400, for dropping a space station.
+246|A space station crashing past as a ranger calmly writes a ticket|This town gave NASA a ticket for littering.|$400, for dropping a space station.
 249|A thief tiptoeing out of a graveyard with a hatbox, powdered wig poking out|They stole this composer's head.|Today there are two skulls in his grave.
 222|Lightning slamming into the ranger, who sighs with his hat smoking|He's been hit by lightning seven times.|He started carrying a can of water. For his hair.
 238|A big butcher with open arms in the doorway as a rich old lady gasps|This butcher says he's her dead son.|He looked nothing like him. She said yes anyway.
-250|A captain slamming a jar with an ear in it onto a table as cannons fire|They named a whole war after this ear.|Nobody cared for years. Then somebody needed an excuse.
+250|A captain slamming a jar with an ear in it onto a table as cannons fire|They're using this ear to start a war.|Nobody cared for years. Then somebody needed an excuse.
 231|An officer's empty uniform saluting as Hitler's generals read his secret letters|This officer fooled Hitler. He didn't exist.|He had a fiancée, a bank bill and theater tickets. All fake.
 225|A barrel tipping over the edge of the falls|There's a 63-year-old teacher in this barrel.|It was her birthday. She sent the cat first.
 257|A white cloud rolling silently off the lake toward a sleeping village|This lake killed 1,700 people in one night.|No fire. No flood. Just silence.

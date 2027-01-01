@@ -2,7 +2,7 @@
 
 - **Video file:** comic/246-space-littering.mp4
 - **Title:** Australia Gave NASA a Ticket for Littering 🎫
-- **Hook:** Australia fined NASA for littering.
+- **Hook:** This town gave NASA a ticket for littering.
 - **Caption:** $400, for dropping a space station. Should NASA have paid?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #storytime
 - **Tone:** playful
@@ -13,7 +13,7 @@
 
 | Time | On screen | Narrator |
 |---|---|---|
-| 1 | A space station crashing past as a ranger calmly writes a ticket. Big bold text: **AUSTRALIA FINED NASA FOR LITTERING** | "Australia fined NASA for littering." |
+| 1 | A space station crashing past as a ranger calmly writes a ticket. Big bold text: **AUSTRALIA FINED NASA FOR LITTERING** | "This town gave NASA a ticket for littering." |
 | 2 | Tag: **SKYLAB, 1979** | "It's called Skylab. It's as big as a house, and it weighs more than seventy tons. And it's falling." |
 | 3 | Speech bubble: **UH... WHOOPS** | "NASA has no good way to stop it. The best they can do is try to aim it at the ocean." |
 | 4 | Tag: **SKYLAB PARTIES** | "People throw Skylab parties. They sell T-shirts, with a target on them. Everybody wants to know, where will it land?" |

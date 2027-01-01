@@ -2,7 +2,7 @@
 
 - **Video file:** comic/33-franklin-turkey.mp4
 - **Title:** Ben Franklin Thought the Turkey Was Better Than the Eagle 🦃
-- **Hook:** Ben Franklin said the bald eagle has bad morals.
+- **Hook:** Ben Franklin called the bald eagle a coward.
 - **Caption:** He liked the turkey better. Really. Team turkey or team eagle?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #storytime
 - **Tone:** funny
@@ -11,7 +11,7 @@
 
 | Time | On screen | Narrator |
 |---|---|---|
-| 0–3s | A bald eagle in handcuffs as the old beaver points at it and a turkey smirks. Big bold text: **BEN FRANKLIN SAID THE BALD EAGLE HAS BAD MORALS** | "Ben Franklin said the bald eagle has bad morals." |
+| 0–3s | A bald eagle in handcuffs as the old beaver points at it and a turkey smirks. Big bold text: **BEN FRANKLIN SAID THE BALD EAGLE HAS BAD MORALS** | "Ben Franklin called the bald eagle a coward." |
 | 3–11s | Map of the new United States. Tag: **PARIS, 1784** | "It's 1784. Franklin is living in France. And he writes a letter to his daughter Sally back home." |
 | 11–22s | A medal with an eagle on it that looks... a lot like a turkey. Franklin squinting at it. | "He's been looking at a medal made for a club of army officers. It has an eagle on it. But the drawing is so bad, he says, it looks more like a turkey." |
 | 22–34s | The eagle swooping down to steal a fish from a smaller bird. Tag: **"BAD MORAL CHARACTER"** | "And then he rants. He says the bald eagle has bad moral character. It's lazy, he says. It steals fish from other birds instead of catching its own." |

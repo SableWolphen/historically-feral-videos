@@ -1,5 +1,7 @@
 # Weekly posting schedule
 
+**Newer owner decision, January 1, 2027, TikTok only:** post a lot more, 6 a day. Use [more-tiktok.md](more-tiktok.md) for TikTok. The other apps are unchanged.
+
 **Owner-confirmed December 27, 2026:** One genuine long-form YouTube video weekly on Sunday and five unique short-form clips weekly (one each weekday) repurposed across all four platforms. This supersedes the prior twice-daily short-form experiment. No short-form weekend posts. Target US Eastern audiences; Pacific is the owner's time; Central is the Studio clock if verified as GMT-06:00 during standard time. Verify the app's actual timezone; use America/Los_Angeles, America/Chicago, America/New_York, accounting for daylight saving.
 
 | Day | Platform | Pacific | Eastern | Central (Studio) | Format |

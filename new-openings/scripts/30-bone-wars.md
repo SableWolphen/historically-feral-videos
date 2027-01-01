@@ -2,7 +2,7 @@
 
 - **Video file:** comic/30-bone-wars.mp4
 - **Title:** Two Scientists Fought So Hard They Named 136 New Species 🦕
-- **Hook:** Their hatred discovered over a hundred new species.
+- **Hook:** He put the head on the wrong end. It started a war.
 - **Caption:** They started as friends. It got ugly fast. Who would you have worked for?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #storytime
 - **Tone:** funny
@@ -11,7 +11,7 @@
 
 | Time | On screen | Narrator |
 |---|---|---|
-| 0–3s | The ferret and badger yanking a dinosaur bone apart as the dig site collapses. Big bold text: **THEIR HATRED DISCOVERED OVER A HUNDRED NEW SPECIES** | "Their hatred discovered over a hundred new species." |
+| 0–3s | The ferret and badger yanking a dinosaur bone apart as the dig site collapses. Big bold text: **THEIR HATRED DISCOVERED OVER A HUNDRED NEW SPECIES** | "He put the head on the wrong end. It started a war." |
 | 3–11s | Map of the American West. Tag: **THE AMERICAN WEST, 1870s** | "Meet Edward Drinker Cope and Othniel Charles Marsh, two of America's top fossil hunters in the 1800s." |
 | 11–20s | Flashback: the two shaking hands, smiling, swapping fossils. | "At first they were friends. They even named new species after each other." |
 | 20–32s | A sea reptile skeleton with the head on the end of its tail. The badger laughing and pointing. SFX: **HA!** | "Then Cope rebuilt a long-necked ancient sea reptile called Elasmosaurus. He thought the neck was the tail. So he put its head on the wrong end. On its tail. Marsh loved telling everyone. Cope never forgot it." |

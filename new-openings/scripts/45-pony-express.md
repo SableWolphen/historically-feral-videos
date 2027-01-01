@@ -2,7 +2,7 @@
 
 - **Video file:** comic/45-pony-express.mp4
 - **Title:** The Pony Express Only Lasted a Year and a Half 🐎
-- **Hook:** The Pony Express only lasted a year and a half.
+- **Hook:** One wire just killed the Pony Express.
 - **Caption:** The most famous mail service ever barely lasted. Would you have signed up to ride?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #storytime
 - **Tone:** adventure, then a funny twist
@@ -11,7 +11,7 @@
 
 | Time | On screen | Narrator |
 |---|---|---|
-| 0–3s | The coyote rider at full gallop skidding to a stop as telegraph wire drops in front of him. Big bold text: **THE PONY EXPRESS ONLY LASTED A YEAR AND A HALF** | "The Pony Express only lasted a year and a half." |
+| 0–3s | The coyote rider at full gallop skidding to a stop as telegraph wire drops in front of him. Big bold text: **THE PONY EXPRESS ONLY LASTED A YEAR AND A HALF** | "One wire just killed the Pony Express." |
 | 3–11s | Map of the US with a line from Missouri to California. Tag: **APRIL 3, 1860** | "In April 1860, a new mail service starts. Riders on fast horses carry letters from Missouri to California." |
 | 11–22s | Before: a mail coach crawling slowly. After: riders zooming. Tag: **ABOUT 10 DAYS** | "Mail could take weeks. The Pony Express did nearly two thousand miles in about ten days." |
 | 22–34s | Relay: the rider jumping from one horse to a fresh one at a station, in seconds. A prairie dog holding the reins. | "Riders swapped to a fresh horse at stations every ten to fifteen miles. Then, after a long stretch, a new rider took the mail pouch and kept going. Day and night." |

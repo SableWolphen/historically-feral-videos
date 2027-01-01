@@ -2,7 +2,7 @@
 
 - **Video file:** comic/250-war-of-the-ear.mp4
 - **Title:** They Fought a War Over a Guy's Ear 👂
-- **Hook:** They named a whole war after this ear.
+- **Hook:** They're using this ear to start a war.
 - **Caption:** Nobody cared for years. Then somebody needed an excuse. Did he really have the ear?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #storytime
 - **Tone:** playful
@@ -13,7 +13,7 @@
 
 | Time | On screen | Narrator |
 |---|---|---|
-| 1 | A captain slamming a jar with an ear in it onto a table as cannons fire. Big bold text: **THEY NAMED A WHOLE WAR AFTER THIS EAR** | "They named a whole war after this ear." |
+| 1 | A captain slamming a jar with an ear in it onto a table as cannons fire. Big bold text: **THEY NAMED A WHOLE WAR AFTER THIS EAR** | "They're using this ear to start a war." |
 | 2 | Tag: **NEAR CUBA, 1731** | "His name is Robert Jenkins. He's a British captain. And a Spanish patrol stops his ship, looking for smuggled goods." |
 | 3 | SFX: **SLICE!** | "There's a fight. And Jenkins says, the Spanish captain cut off his ear." |
 | 4 | Speech bubble: **SHOW THIS TO YOUR KING** | "The story goes that he hands it back, and says, take that to your king. I would do the same to him." |

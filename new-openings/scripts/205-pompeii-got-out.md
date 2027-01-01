@@ -2,7 +2,7 @@
 
 - **Video file:** comic/205-pompeii-got-out.mp4
 - **Title:** The Part of Pompeii Nobody Tells You 🌋
-- **Hook:** These people got out of Pompeii alive.
+- **Hook:** The volcano just blew. These people get away.
 - **Caption:** The part of the story nobody tells you. Would you have run or hidden?
 - **Hashtags:** #historytok #weirdhistory #funnyhistory #storytime
 - **Tone:** adventure
@@ -10,7 +10,7 @@
 
 | Time | On screen | Narrator |
 |---|---|---|
-| 1 | Families running down the road as the mountain explodes behind them. Big bold text: **THESE PEOPLE GOT OUT OF POMPEII ALIVE** | "These people got out of Pompeii alive." |
+| 1 | Families running down the road as the mountain explodes behind them. Big bold text: **THESE PEOPLE GOT OUT OF POMPEII ALIVE** | "The volcano just blew. These people get away." |
 | 2 | Map of the Bay of Naples. Tag: **79 AD** | "It's the year seventy-nine, in southern Italy. Pompeii is a busy town, right next to a mountain called Vesuvius." |
 | 3 | Vesuvius explodes. SFX: **BOOOM!** | "Then the mountain explodes. A giant cloud goes up for miles. Ash and little stones start raining down." |
 | 4 | A family running. Speech bubble: **RUN!** | "But the deadliest part came many hours later. So there was time to run. And a lot of people did." |
