@@ -1,0 +1,11 @@
+"""Juliane Koepcke. Told one moment at a time: one person, one short line, one new picture. Explained only at the end."""
+MOOD = 'serious'; HOOK_SIZE = 220; MUSIC = .11
+r = lambda bg, chars=(), props=(), shots='wc', **k: dict(bg=bg, chars=list(chars), props=list(props), shots=shots, mood=k.pop('mood', 'night'), **k)
+name = lambda txt, s=1.5, x=540, y=1400: [('stone', x, y, s, txt)]
+J = 'sky:day:grass:jungle'; N = 'sky:night:mud:jungle'; A = 'room:a8bcc8:floor:window'
+CAST = {'jul': ('fox', dict(outfit='dress', oc='#e0a04a', hairstyle='long', hair='#d8a860', lashes=True)), 'mom': ('fox', dict(outfit='coat', oc='#5a7a8a', lashes=True)), 'm1': ('beaver', dict(outfit='tunic', oc='#8a5a3a', hat='fieldhat')), 'm2': ('otter', dict(outfit='tunic', oc='#5a7a4a', hat='cap'))}
+ROWS = [
+    r('plain:4a5a78', ['jul:shock:down'], [('planeseat', 540, 1560, 1.15), ('belt', 540, 1560, 1.1, None, True)], shots='ww'), r(A, ['jul:smile:down', 'mom:happy:down'], shots='wcx', mood='day'), r('plain:3a4660', props=[('plane', 540, 1000, 1.3), ('bolt', 600, 620, 1.2)], shots='p', fx=['flash']), r('burst:red', ['jul:shock:cover', 'mom:shock:cover'], shots='w', fx=['red']), r('plain:4a5a78', ['jul:shock:cheer'], [('planeseat', 540, 1560, 1.15)], shots='wc'),
+    r(J, ['jul:tired:down'], shots='cw', mood='dusk'), r(J, ['jul:worried:cheer'], shots='wc', mood='day'), r(J, ['jul:sad:down'], shots='cw', mood='dusk'), r('room:8a7058:floor:shelf', ['jul:happy:down', 'mom:smile:point'], shots='wxw', mood='day'),
+    r('sky:day:sea:jungle', ['jul:determined:hold:candy'], shots='wc', mood='day'), r(J, ['jul:worried:point'], [('plane', 300, 560, .42)], shots='wcw', mood='day'), r(N, ['jul:sad:down'], shots='c'), r(N, ['jul:shock:cover'], shots='cw', fx=['dark']), r('sky:dusk:mud:jungle', ['jul:tired:down'], [('cabin', 800, 1380, .8)], shots='wc', mood='dusk'),
+    r('room:6a5a4a:floor:window', ['jul:tired:chin'], shots='cw'), r(J, ['m1:shock:cover', 'm2:shock:point'], shots='wcx', mood='day'), r('sky:sunset:sea:sun', ['jul:sad:down'], shots='w', mood='sunset'), r('sky:sunset:grass:jungle', ['jul:sad:cover'], shots='cw', mood='sunset'), r(J, ['jul:happy:hold:book'], shots='wcw', mood='day'), r(J, ['jul:smile:wave'], shots='w', mood='sunset')]

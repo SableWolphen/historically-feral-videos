@@ -1,0 +1,11 @@
+"""Tarrare. Told one moment at a time: one person, one short line, one new picture. Explained only at the end."""
+MOOD = 'serious'; HOOK_SIZE = 220; MUSIC = .11
+r = lambda bg, chars=(), props=(), shots='wc', **k: dict(bg=bg, chars=list(chars), props=list(props), shots=shots, mood=k.pop('mood', 'night'), **k)
+name = lambda txt, s=1.5, x=540, y=1400: [('stone', x, y, s, txt)]
+F = 'sky:day:grass:hills'; E = 'sky:day:street:euro'; H = 'room:a8bcc8:floor:window'; C = 'sky:night:street:euro'
+CAST = {'tar': ('ferret', dict(outfit='tunic', oc='#9a7a4a')), 'mom': ('ferret', dict(outfit='dress', oc='#6a5a7a', hat='bonnet', lashes=True)), 'doc': ('owl', dict(outfit='coat', oc='#4a5a6a', glasses=True, hat='wig')), 'gen': ('lion', dict(outfit='military', oc='#2e4470', hat='bicorne')), 'sol': ('wolf', dict(outfit='military', oc='#4a4a5a', hat='shako'))}
+ROWS = [
+    r(H, ['tar:happy:down'], [('feast', 540, 1660, 1.0, 'empty', True)], shots='ww', mood='day'), r(F, ['tar:smile:wave'], shots='cw', mood='day'), r(F, ['mom:sad:point', 'tar:sad:down'], shots='wcx', mood='dusk'), r(E, ['tar:grin:hold:apples', 'sol:shock:cover'], [('apples', 540, 1600, 1.0, None, True)], shots='wcw', mood='day'), r(E, ['tar:neutral:shrug'], shots='wc', mood='day'),
+    r('sky:dusk:mud:hills', ['sol:angry:point', 'tar:worried:down'], [('trash', 850, 1620, .8, None, True)], shots='wcx', mood='dusk'), r(H, props=[('eel', 540, 1050, 1.35)], shots='pp', mood='day'), r('sky:day:grass:hills', ['gen:smug:chin', 'tar:neutral:down'], shots='cw', mood='day'), r(H, props=[('woodbox', 540, 1330, 1.7, 'note')], shots='pqp', mood='day', focus=(540, 1000)),
+    r(F, ['tar:determined:down'], [('wheat', 850, 1500, 1.0)], shots='wcw', mood='dusk'), r('sky:night:grass:trees', ['sol:angry:point', 'tar:shock:cheer'], shots='wx'), r('room:4a4658:floor:stone', props=[('woodbox', 540, 1330, 1.7)], shots='pq', focus=(540, 1150)), r(H, ['tar:sad:point', 'doc:worried:shrug'], shots='wcx'), r(C, ['tar:tired:down'], [('trash', 850, 1620, .8, None, True)], shots='wc'), r(C, ['doc:angry:point', 'tar:shock:cover'], shots='wcxw'),
+    r('sky:dusk:grass:trees', props=name('TARRARE/1798'), shots='p', mood='dusk'), r(H, ['doc:worried:shrug'], shots='wcw', mood='day'), r(H, ['tar:happy:down'], [('feast', 540, 1660, 1.0, None, True)], shots='ww', mood='day')]
