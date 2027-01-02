@@ -31,3 +31,4 @@ From timing three of the biggest videos on a new history channel that got about 
 7. **Then say it's real:** the place, the year, what it really was.
 8. **End with what to search,** instead of asking for a follow.
 9. Every line still has to be true and checked.
+10. **No sound effects.** Owner said the first test had too many random sounds. Just her voice and the channel song, quiet. In the story file: no `SND`, and `MUSIC = .11`.

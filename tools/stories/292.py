@@ -56,4 +56,4 @@ ROWS = [
     r(W, ['doc:determined:shrug', 'n1:angry:down'], shots='cwc', fx=['snow']), r(W, ['n1:angry:point', 'n2:angry:point'], shots='w', fx=['snow', 'red']),
     r(G, props=[('heartfire', 540, 1330, 1.35)], shots='pq', focus=(540, 1000)), r(F, props=[('ashcup', 510, 1420, 1.35)], shots='p'), r(F, ['n1:determined:point', 'ed:shock:down'], shots='w'), r(F, ['ed:sad:down'], cup(1.05, 540, 1600), shots='w'),
     r(G, props=name('EDWIN/1892'), shots='p'), r(G, props=name('MERCY/BROWN/1892', 1.6), shots='pq', focus=(540, 1050)), r(K, ['doc:sad:point', 'mer:tired:cover'], shots='cxw'), r(D, props=name('MERCY/BROWN/1892', 1.6), shots='pp', mood='dusk')]
-SND = {0: [(.1, 'sting')], 2: [(.4, 'bell')], 4: [(.1, 'bell')], 7: [(.1, 'knock')], 10: [(.3, 'whisper'), (1.9, 'heart')], 13: [(.1, 'creak'), (1.6, 'sting')], 15: [(.2, 'creak')], 17: [(.1, 'heart'), (1.5, 'heart')], 23: [(.1, 'heart'), (.9, 'sting')], 24: [(.3, 'bell')], 27: [(3.0, 'bell')]}
+MUSIC = .11   # quiet song, no sound effects (owner, January 1, 2027)
