@@ -7,7 +7,7 @@ Owner asked on January 1, 2027 to post a lot more. This is for TikTok and adds t
 - If a slot has passed, keep the order and use the next open slot.
 - None of these are scheduled yet. Mark a row when it really is.
 - Videos marked "map" cut to a map right after the opening. Fix that first if there is time.
-- 216 (vampire girl) and 292 are the same story. Post only one of them on each app. Wait for the owner to approve 292 first.
+- 292 replaces 216 on TikTok (same story). The owner said 292 is fine on January 1, 2027. Never post 216 there too.
 - Check trends first (CHECK-TRENDS-FIRST.md).
 
 | Day and time (Central) | File | Caption | Note | Done |
@@ -15,7 +15,7 @@ Owner asked on January 1, 2027 to post a lot more. This is for TikTok and adds t
 | Sun Jan 3, 8 AM | new-openings/287-funhouse-body.mp4 | People rode past him for years. Would you have noticed? #historytok #weirdhistory #darkhistory #storytime |  | |
 | Sun Jan 3, 2 PM | new-openings/290-grave-bells.mp4 | People were terrified of waking up down there. Bell or window? #historytok #weirdhistory #darkhistory #storytime |  | |
 | Sun Jan 3, 5 PM | new-openings/288-man-in-the-attic.mp4 | He was up there for nine months. Have you ever checked yours? #historytok #weirdhistory #darkhistory #storytime |  | |
-| Sun Jan 3, 10 PM | new-openings/256-dyatlov-pass.mp4 | In the middle of the night. In their socks. What do you think happened? #historytok #weirdhistory #darkhistory #storytime |  | |
+| Sun Jan 3, 10 PM | comic/292-mercy-brown-one-moment.mp4 | His neighbors were sure this would save him. Would you have drunk it? #historytok #weirdhistory #darkhistory #storytime |  | |
 | Mon Jan 4, 8 AM | new-openings/224-tv-hijack.mp4 | 1987. Twice in one night, and nobody ever found out who. Why do you think he did it? #historytok #weirdhistory #funnyhistory #storytime |  | |
 | Mon Jan 4, 2 PM | new-openings/249-haydns-head.mp4 | Today there are two skulls in his grave. Would you take one out? #historytok #weirdhistory #funnyhistory #storytime |  | |
 | Mon Jan 4, 5 PM | new-openings/289-tiny-coffins.mp4 | Nobody knows who made them. What do you think they were for? #historytok #weirdhistory #darkhistory #storytime |  | |
@@ -75,7 +75,7 @@ Owner asked on January 1, 2027 to post a lot more. This is for TikTok and adds t
 | Mon Jan 18, 8 AM | new-openings/239-missing-link.mp4 | Somebody used a file on the teeth. Would you have checked? #historytok #weirdhistory #funnyhistory #storytime |  | |
 | Mon Jan 18, 2 PM | new-openings/267-whisky-war.mp4 | Every time, they left a bottle for the other guys. Best war ever? #historytok #weirdhistory #funnyhistory #storytime |  | |
 | Mon Jan 18, 5 PM | new-openings/206-dead-pope-trial.mp4 | He did not have much to say for himself. What was Stephen thinking? #historytok #weirdhistory #funnyhistory #storytime | map | |
-| Mon Jan 18, 10 PM | new-openings/216-vampire-girl.mp4 | Rhode Island, 1892. This really happened. Would you visit her grave? #historytok #weirdhistory #darkhistory #storytime | map | |
+| Mon Jan 18, 10 PM | new-openings/256-dyatlov-pass.mp4 | In the middle of the night. In their socks. What do you think happened? #historytok #weirdhistory #darkhistory #storytime |  | |
 | Tue Jan 19, 8 AM | new-openings/198-dancing-plague.mp4 | 1518. The doctors made it so much worse. What do you think caused it? #historytok #weirdhistory #funnyhistory #storytime | map | |
 | Tue Jan 19, 2 PM | new-openings/204-both-bombs.mp4 | His name was Tsutomu Yamaguchi. Remember him. Did you know his name? #historytok #weirdhistory #darkhistory #storytime | map | |
 | Tue Jan 19, 5 PM | new-openings/215-lighthouse-men.mp4 | 1900. Half of what you've heard about it is made up. What do you think happened? #historytok #weirdhistory #darkhistory #storytime | map | |
