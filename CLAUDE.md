@@ -14,3 +14,5 @@ Run `python studio/preview_hosts.py /tmp/hf-approved-cast/her.wav /tmp/hf-approv
 
 
 **Never use #furrytok in any caption on any app** (owner, January 1, 2027: "it is a waste"). Some old caption and script files still show it. Take it out.
+
+**Use the owner's desktop Chrome only, never the laptop** (owner, January 2, 2027). Always check for @historicallyferal before posting.

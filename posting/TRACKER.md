@@ -227,6 +227,6 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 - Dec 26, later: the owner said to add the 8 that were not going to Instagram and Facebook. The 6 Christmas stories use new comic versions (271 to 276) and beavers and pigs use 207 and 208. Those 8 files are for Instagram and Facebook only. TikTok and YouTube already have older versions, so never post them there.
 - 277 to 286 are the 10 TEST Shorts (viewer in the story, faster pictures, no question or like-and-follow at the end). Do not post them until the owner says go. After posting, compare "viewed vs swiped away" and "average percentage viewed" with the older Shorts.
 - Long videos (the "long" list) go on YouTube only, one every Sunday at 10 AM Central. A "set" or "live" one is already uploaded: never upload it again.
-- Each app has its own posting times: see POSTING-TIMES.md. TikTok goes up to 6 a day from Jan 2, 2027 (owner asked); see more-tiktok.md. Other apps: no more than 2 Shorts a day.
+- Each app has its own posting times: see POSTING-TIMES.md. TikTok goes up to 6 a day from Jan 2, 2027 (owner asked); see more-tiktok.md. Same for the other apps from Jan 2, 2027; see more-instagram-facebook.md and more-youtube.md.
 - Jan 1, 2027: TikTok was read live: 50 waiting (the most allowed), no doubles. The 42 older scheduled copies from Dec 31 to Jan 20 were swapped for the new-openings versions at the same times. 216 is skipped on TikTok because 292 is the same story.
 - Never use #furrytok on any app (owner, Jan 1, 2027).

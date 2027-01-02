@@ -1,6 +1,6 @@
 # Historically Feral: which video is where
 
-Last updated January 1, 2027. It is updated every time something is uploaded or scheduled.
+Last updated January 2, 2027. It is updated every time something is uploaded or scheduled.
 
 ✅ posted  ·  📅 scheduled in the app  ·  ⏳ planned, not loaded into the app yet  ·  🔎 its day has passed, not checked yet  ·  ➖ not going there on purpose  ·  ❌ missing
 
@@ -15,13 +15,13 @@ Last updated January 1, 2027. It is updated every time something is uploaded or 
 
 | Day | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|
-| **Fri Jan 1** | ✅ The King Who Got Slapped Every New Year 👋<br>✅ The Year That Lasted 445 Days 📅 | 📅 The King Who Got Slapped Every New Year 👋<br>📅 The Year That Lasted 445 Days 📅 | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 The King Who Got Slapped Every New Year 👋<br>⏳ Astronauts Reported Santa as a UFO 🛸🎅 | 📅 The Leaning Tower Started Leaning Before It Was Finished 🗼<br>📅 The King Who Got Slapped Every New Year 👋<br>⏳ Astronauts Reported Santa as a UFO 🛸🎅 |
 | **Sat Jan 2** | 📅 Their Ship Sank in Antarctica. Nobody Was Coming. 🧊<br>📅 A Newspaper Said There Were Bat-People on the Moon 🌙<br>📅 The Funhouse Dummy Was a Real Body 🎪<br>📅 Why They Put Bells on Graves 🔔<br>📅 The Footprints Only Went One Way 👣<br>📅 They Could Not Kill This Man 🥃 | 📅 A Newspaper Said There Were Bat-People on the Moon 🌙<br>📅 This King Gave Away So Much Gold It Crashed a City 💰 | 📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️<br>📅 He Survived Hiroshima. Then He Went Home to Nagasaki.<br>⏳ The First Christmas Card Caused a Scandal 💌🍷 | 📅 They Escaped Alcatraz With Fake Heads and Raincoats 🏝️<br>📅 He Survived Hiroshima. Then He Went Home to Nagasaki.<br>⏳ The First Christmas Card Caused a Scandal 💌🍷 |
 | **Sun Jan 3** | 📅 A Dog Beat Two Humans to Become Mayor 🐕<br>📅 Two Green Children Appeared Out of Nowhere 🌿<br>📅 Someone Hijacked Live TV and Was Never Caught 📺<br>📅 Someone Was Living in Her Attic 👣<br>📅 She Fell Two Miles and Lived 🌴<br>📅 He Had to Drink His Sister 🕯️ | 📅 One Pigeon Saved 194 Soldiers 🕊️<br>📅 Napoleon Got Chased Off by Bunnies 🐰 | 📅 He Sold Poison Candy to a Whole Town 🍬<br>📅 The Army Went to War With Birds. The Birds Won. 🪶<br>⏳ Washington Attacked on Christmas Night 🎄⚔️ | 📅 He Sold Poison Candy to a Whole Town 🍬<br>📅 The Army Went to War With Birds. The Birds Won. 🪶<br>⏳ Washington Attacked on Christmas Night 🎄⚔️ |
 | **Mon Jan 4** | 📅 Abraham Lincoln Was in the Wrestling Hall of Fame 🤼<br>📅 He Lost His Nose Fighting About Math 👃<br>📅 They Stole a Famous Composer's Head 🎼<br>📅 They Found 17 Tiny Coffins Hidden on a Hill ⚰️<br>📅 He Was Never Full 🍽️<br>📅 He Went Back for the Train 🚂 | 📅 They Threw Three Officials Out a Castle Window 🪟<br>📅 He Walked Out of the Louvre With the Mona Lisa 🖼️ | 📅 It Rained Meat in Kentucky. Two Guys Ate It. 🥩<br>📅 He Buried a Fake Giant to Win an Argument 🗿<br>⏳ A Kid Called the Military Asking for Santa ☎️🎅 | 📅 It Rained Meat in Kentucky. Two Guys Ate It. 🥩<br>📅 He Buried a Fake Giant to Win an Argument 🗿<br>⏳ A Kid Called the Military Asking for Santa ☎️🎅 |
 | **Tue Jan 5** | 📅 This King Gave Away So Much Gold It Crashed a City 💰<br>📅 A Parrot Got Kicked Out of a President's Funeral 🦜 | 📅 Parliament Got Chased Out by a Smell 🤢<br>📅 He Jumped Out of a Plane With $200,000 🪂 | 📅 He Walked Out of the Louvre With the Mona Lisa 🖼️<br>⏳ This Chicken Lived 18 Months Without a Head 🐔 | 📅 He Walked Out of the Louvre With the Mona Lisa 🖼️<br>⏳ This Chicken Lived 18 Months Without a Head 🐔 |
 | **Wed Jan 6** | 📅 A Whole Colony Vanished and Left One Word Behind 🌲<br>📅 Napoleon Got Chased Off by Bunnies 🐰 | 📅 His War Ended in 1945. He Kept Fighting Until 1974.<br>📅 This Horse Had a Marble House and Servants 🐎 | ⏳ He Jumped Out of a Plane With $200,000 🪂<br>📅 The Berlin Wall Opened by Mistake 😳<br>⏳ Idaho Threw 76 Beavers Out of a Plane 🦫 | ⏳ He Jumped Out of a Plane With $200,000 🪂<br>📅 The Berlin Wall Opened by Mistake 😳<br>⏳ Idaho Threw 76 Beavers Out of a Plane 🦫 |
 | **Thu Jan 7** | 📅 His War Ended in 1945. He Kept Fighting Until 1974.<br>📅 He Got Shot, Then Gave a 90-Minute Speech 🎤 | 📅 Four Students Stole the Royal Coronation Stone 🪨<br>📅 Two Countries Almost Went to War Over a Pig 🐷 | ⏳ This War Lasted 38 Minutes ⏱️<br>📅 This Penguin Is a Major General 🐧 | ⏳ This War Lasted 38 Minutes ⏱️<br>📅 This Penguin Is a Major General 🐧 |
+| **Fri Jan 8** | 📅 This Sound Was Heard 3,000 Miles Away 🌋<br>📅 The Army Went to War With Birds. The Birds Won. 🪶 | 📅 A Radio Show Caused Mass Panic. Or Did It? 👽<br>📅 The Most Powerful Pirate Ever Was a Woman 🏴‍☠️ | 📅 Four Students Stole the Royal Coronation Stone 🪨<br>⏳ They Won a War and Took a Bucket 🪣 | 📅 Four Students Stole the Royal Coronation Stone 🪨<br>⏳ They Won a War and Took a Bucket 🪣 |
 
 ## Long YouTube videos
 
@@ -73,7 +73,7 @@ The documented default is Sunday at 9 AM Central (10 AM Eastern, 7 AM Pacific), 
 | 59 | Christmas Was Illegal in Boston 🚫🎄 | ✅ Dec 26 | ✅ Dec 26 | ⏳ Dec 27 | ⏳ Dec 27 |
 | 194 | They Escaped Alcatraz With Fake Heads and Raincoats 🏝️ | ✅ Dec 27 | ✅ Dec 26 | 📅 Jan 2 | 📅 Jan 2 |
 | 197 | New York Rioted for 8 Days Over Hats 🎩 | ⏳ Jan 27 | 📅 Jan 28 | ✅ Dec 26 | ✅ Dec 26 |
-| 44 | The Leaning Tower Started Leaning Before It Was Finished 🗼 | ⏳ Jan 28 | 🔎 Dec 27 | 📅 Jan 1 | 📅 Jan 1 |
+| 44 | The Leaning Tower Started Leaning Before It Was Finished 🗼 | ⏳ Jan 28 | 🔎 Dec 27 | 🔎 Jan 1 | 🔎 Jan 1 |
 | 58 | Army Cadets Rioted Over Eggnog on Christmas 🥛 | ✅ Dec 27 | 🔎 Dec 27 | ⏳ Dec 28 | ⏳ Dec 28 |
 | 198 | The Plague That Made People Dance for Days 💃 | ⏳ Jan 31 | 📅 Jan 31 | 🔎 Dec 27 | 🔎 Dec 27 |
 | 202 | He Told His Kidnappers to Charge MORE 💀 | ⏳ Jan 28 | 📅 Jan 28 | 🔎 Dec 27 | 🔎 Dec 27 |
@@ -94,8 +94,8 @@ The documented default is Sunday at 9 AM Central (10 AM Eastern, 7 AM Pacific), 
 | 190 | They Won a War and Took a Bucket 🪣 | 📅 Jan 19 | 🔎 Dec 30 | ⏳ Jan 8 | ⏳ Jan 8 |
 | 65 | Why We Drop a Giant Ball on New Year's Eve 🎆 | ✅ Dec 31 | 🔎 Dec 31 | ⏳ Dec 31 | ⏳ Dec 31 |
 | 186 | Why Spain Eats 12 Grapes at Midnight 🍇 | ✅ Dec 31 | 🔎 Dec 31 | 🔎 Dec 31 | 🔎 Dec 31 |
-| 187 | The King Who Got Slapped Every New Year 👋 | ✅ Jan 1 | 📅 Jan 1 | 📅 Jan 1 | 📅 Jan 1 |
-| 188 | The Year That Lasted 445 Days 📅 | ✅ Jan 1 | 📅 Jan 1 | ⏳ Jan 26 | ⏳ Jan 26 |
+| 187 | The King Who Got Slapped Every New Year 👋 | ✅ Jan 1 | 🔎 Jan 1 | 🔎 Jan 1 | 🔎 Jan 1 |
+| 188 | The Year That Lasted 445 Days 📅 | ✅ Jan 1 | 🔎 Jan 1 | ⏳ Jan 26 | ⏳ Jan 26 |
 | 11 | Their Ship Sank in Antarctica. Nobody Was Coming. 🧊 | 📅 Jan 2 | 📅 Jan 12 | ⏳ Jan 28 | ⏳ Jan 28 |
 | 12 | A Newspaper Said There Were Bat-People on the Moon 🌙 | 📅 Jan 2 | 📅 Jan 2 | ⏳ Jan 12 | ⏳ Jan 12 |
 | 14 | This King Gave Away So Much Gold It Crashed a City 💰 | 📅 Jan 5 | 📅 Jan 2 | ⏳ Jan 14 | ⏳ Jan 14 |
