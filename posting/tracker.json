@@ -20,7 +20,7 @@
   {
    "n": "08",
    "title": "prague window",
-   "tiktok": "set Dec 28 11AM",
+   "tiktok": "live Dec 28",
    "youtube": "set Jan 4",
    "instagram": "plan Jan 16 8PM",
    "facebook": "plan Jan 16 8PM"
@@ -76,7 +76,7 @@
   {
    "n": "15",
    "title": "mona lisa theft",
-   "tiktok": "set Dec 28 7PM",
+   "tiktok": "live Dec 28",
    "youtube": "set Jan 4",
    "instagram": "set Jan 5 6:10PM",
    "facebook": "set Jan 5 6:15PM"
@@ -100,7 +100,7 @@
   {
    "n": "18",
    "title": "beard tax",
-   "tiktok": "set Dec 29 11AM",
+   "tiktok": "live Dec 29",
    "youtube": "set Dec 29",
    "instagram": "plan Jan 20 12PM",
    "facebook": "plan Jan 20 12PM"
@@ -108,7 +108,7 @@
   {
    "n": "19",
    "title": "caligulas horse",
-   "tiktok": "set Dec 30 11AM",
+   "tiktok": "live Dec 30",
    "youtube": "set Jan 6",
    "instagram": "plan Jan 31 8PM",
    "facebook": "plan Jan 31 8PM"
@@ -140,7 +140,7 @@
   {
    "n": "23",
    "title": "hachiko",
-   "tiktok": "set Dec 30 7PM",
+   "tiktok": "live Dec 30",
    "youtube": "set Dec 30",
    "instagram": "plan Jan 18 7PM",
    "facebook": "plan Jan 18 7PM"
@@ -428,7 +428,7 @@
   {
    "n": "65",
    "title": "times square ball",
-   "tiktok": "set Dec 31 7PM",
+   "tiktok": "live Dec 31",
    "youtube": "set Dec 31",
    "instagram": "plan Dec 31 12PM",
    "facebook": "plan Dec 31 12PM"
@@ -436,7 +436,7 @@
   {
    "n": "166",
    "title": "radium girls",
-   "tiktok": "set Dec 29 7PM",
+   "tiktok": "live Dec 29",
    "youtube": "set Feb 1",
    "instagram": "plan Jan 17 12PM",
    "facebook": "plan Jan 17 12PM"
@@ -452,7 +452,7 @@
   {
    "n": "186",
    "title": "twelve grapes",
-   "tiktok": "set Dec 31 11AM",
+   "tiktok": "live Dec 31",
    "youtube": "set Dec 31",
    "instagram": "set Dec 31 8:10AM",
    "facebook": "set Dec 31 8:15AM"
@@ -460,7 +460,7 @@
   {
    "n": "187",
    "title": "slapped king",
-   "tiktok": "set Jan 1 11AM",
+   "tiktok": "live Jan 1",
    "youtube": "set Jan 1",
    "instagram": "set Jan 1 9:10PM",
    "facebook": "set Jan 1 5:15PM"
@@ -468,7 +468,7 @@
   {
    "n": "188",
    "title": "longest year",
-   "tiktok": "set Jan 1 7PM",
+   "tiktok": "live Jan 1",
    "youtube": "set Jan 1",
    "instagram": "plan Jan 26 3PM",
    "facebook": "plan Jan 26 3PM"
@@ -516,7 +516,7 @@
   {
    "n": "194",
    "title": "alcatraz heads",
-   "tiktok": "set Dec 27 7PM",
+   "tiktok": "live Dec 27",
    "youtube": "live Dec 26",
    "instagram": "set Jan 2 9:10PM",
    "facebook": "set Jan 2 9:15PM"
@@ -692,7 +692,7 @@
   {
    "n": "216",
    "title": "vampire girl",
-   "tiktok": "plan Feb 1 7PM",
+   "tiktok": "skip",
    "youtube": "set Feb 2",
    "instagram": "plan Feb 1",
    "facebook": "plan Feb 1"
@@ -788,7 +788,7 @@
   {
    "n": "224",
    "title": "tv hijack",
-   "tiktok": "plan Feb 7 7PM",
+   "tiktok": "set Jan 3 10PM",
    "youtube": "set Feb 8",
    "instagram": "plan Feb 7",
    "facebook": "plan Feb 7"
@@ -836,7 +836,7 @@
   {
    "n": "249",
    "title": "haydns head",
-   "tiktok": "plan Feb 10 7PM",
+   "tiktok": "set Jan 4 2PM",
    "youtube": "set Feb 11",
    "instagram": "plan Feb 10",
    "facebook": "plan Feb 10"
@@ -1219,19 +1219,53 @@
   },
   {
    "n": "287",
-   "title": "funhouse body (CREEPY, not scheduled)"
+   "title": "funhouse body (CREEPY)",
+   "tiktok": "set Jan 2 2PM"
   },
   {
    "n": "288",
-   "title": "man in the attic (CREEPY, not scheduled)"
+   "title": "man in the attic (CREEPY)",
+   "tiktok": "set Jan 3 2PM"
   },
   {
    "n": "289",
-   "title": "tiny coffins (CREEPY, not scheduled)"
+   "title": "tiny coffins (CREEPY)",
+   "tiktok": "set Jan 4 10PM"
   },
   {
    "n": "290",
-   "title": "grave bells (CREEPY, not scheduled)"
+   "title": "grave bells (CREEPY)",
+   "tiktok": "set Jan 2 10PM"
+  },
+  {
+   "n": "294",
+   "title": "footprints to the farm",
+   "tiktok": "set Jan 2 8AM"
+  },
+  {
+   "n": "295",
+   "title": "man who would not die",
+   "tiktok": "set Jan 2 5PM"
+  },
+  {
+   "n": "293",
+   "title": "girl who fell",
+   "tiktok": "set Jan 3 8AM"
+  },
+  {
+   "n": "292",
+   "title": "mercy brown (replaces 216 on TikTok)",
+   "tiktok": "set Jan 3 5PM"
+  },
+  {
+   "n": "296",
+   "title": "always hungry",
+   "tiktok": "set Jan 4 8AM"
+  },
+  {
+   "n": "297",
+   "title": "last message",
+   "tiktok": "set Jan 4 5PM"
   }
  ],
  "notes": [
@@ -1245,7 +1279,9 @@
   "Dec 26, later: the owner said to add the 8 that were not going to Instagram and Facebook. The 6 Christmas stories use new comic versions (271 to 276) and beavers and pigs use 207 and 208. Those 8 files are for Instagram and Facebook only. TikTok and YouTube already have older versions, so never post them there.",
   "277 to 286 are the 10 TEST Shorts (viewer in the story, faster pictures, no question or like-and-follow at the end). Do not post them until the owner says go. After posting, compare \"viewed vs swiped away\" and \"average percentage viewed\" with the older Shorts.",
   "Long videos (the \"long\" list) go on YouTube only, one every Sunday at 10 AM Central. A \"set\" or \"live\" one is already uploaded: never upload it again.",
-  "Each app has its own posting times: see POSTING-TIMES.md. Never more than 2 Shorts a day per app."
+  "Each app has its own posting times: see POSTING-TIMES.md. TikTok goes up to 6 a day from Jan 2, 2027 (owner asked); see more-tiktok.md. Other apps: no more than 2 Shorts a day.",
+  "Jan 1, 2027: TikTok was read live: 50 waiting (the most allowed), no doubles. The 42 older scheduled copies from Dec 31 to Jan 20 were swapped for the new-openings versions at the same times. 216 is skipped on TikTok because 292 is the same story.",
+  "Never use #furrytok on any app (owner, Jan 1, 2027)."
  ],
  "long": [
   {

@@ -11,31 +11,31 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 
 | App | Live | Scheduled | Planned | Skip | Missing, no day yet |
 |---|---|---|---|---|---|
-| Tiktok | 15 | 49 | 83 | 0 | 14 |
-| Youtube | 11 | 101 | 35 | 0 | 14 |
-| Instagram | 2 | 25 | 120 | 0 | 14 |
-| Facebook | 1 | 25 | 121 | 0 | 14 |
+| Tiktok | 26 | 50 | 80 | 1 | 10 |
+| Youtube | 11 | 101 | 35 | 0 | 20 |
+| Instagram | 2 | 25 | 120 | 0 | 20 |
+| Facebook | 1 | 25 | 121 | 0 | 20 |
 
 | # | Video | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|---|
 | 06 | great stink | set Jan 12 11AM | set Jan 5 | plan Jan 22 9PM | plan Jan 22 9PM |
 | 07 | onoda kept fighting | set Jan 7 11AM | set Jan 6 | plan Jan 9 12PM | plan Jan 9 12PM |
-| 08 | prague window | set Dec 28 11AM | set Jan 4 | plan Jan 16 8PM | plan Jan 16 8PM |
+| 08 | prague window | live Dec 28 | set Jan 4 | plan Jan 16 8PM | plan Jan 16 8PM |
 | 09 | sergeant stubby | live Dec 26 | set Jan 31 | plan Jan 10 12PM | plan Jan 10 12PM |
 | 10 | cher ami | set Jan 9 7PM | set Jan 3 | plan Jan 25 12PM | plan Jan 25 12PM |
 | 11 | endurance | set Jan 2 7PM | set Jan 12 | plan Jan 28 7PM | plan Jan 28 7PM |
 | 12 | moon hoax | set Jan 2 10AM | set Jan 2 | plan Jan 12 7PM | plan Jan 12 7PM |
 | 13 | war of the worlds | set Jan 14 11AM | set Jan 8 | plan Jan 20 6PM | plan Jan 20 6PM |
 | 14 | mansa musa | set Jan 5 11AM | set Jan 2 | plan Jan 14 7PM | plan Jan 14 7PM |
-| 15 | mona lisa theft | set Dec 28 7PM | set Jan 4 | set Jan 5 6:10PM | set Jan 5 6:15PM |
+| 15 | mona lisa theft | live Dec 28 | set Jan 4 | set Jan 5 6:10PM | set Jan 5 6:15PM |
 | 16 | stone of scone | live Dec 25 | set Jan 7 | set Jan 8 9:10PM | set Jan 8 5:15PM |
 | 17 | laughter epidemic | set Jan 16 10AM | set Jan 14 | plan Jan 26 7PM | plan Jan 26 7PM |
-| 18 | beard tax | set Dec 29 11AM | set Dec 29 | plan Jan 20 12PM | plan Jan 20 12PM |
-| 19 | caligulas horse | set Dec 30 11AM | set Jan 6 | plan Jan 31 8PM | plan Jan 31 8PM |
+| 18 | beard tax | live Dec 29 | set Dec 29 | plan Jan 20 12PM | plan Jan 20 12PM |
+| 19 | caligulas horse | live Dec 30 | set Jan 6 | plan Jan 31 8PM | plan Jan 31 8PM |
 | 20 | ching shih | set Jan 11 7PM | set Jan 8 | plan Jan 16 12PM | plan Jan 16 12PM |
 | 21 | krakatoa | set Jan 8 7PM | set Jan 13 | plan Jan 13 6PM | plan Jan 13 6PM |
 | 22 | london beer flood | set Jan 15 11AM | set Jan 9 | plan Jan 27 6PM | plan Jan 27 6PM |
-| 23 | hachiko | set Dec 30 7PM | set Dec 30 | plan Jan 18 7PM | plan Jan 18 7PM |
+| 23 | hachiko | live Dec 30 | set Dec 30 | plan Jan 18 7PM | plan Jan 18 7PM |
 | 24 | serum run | set Jan 14 7PM | set Jan 10 | plan Jan 30 8PM | plan Jan 30 8PM |
 | 25 | tulip mania | plan Jan 22 7PM | set Jan 11 | plan Jan 29 9PM | plan Jan 29 9PM |
 | 26 | hannibal elephants | set Jan 15 7PM | set Jan 16 | plan Jan 21 7PM | plan Jan 21 7PM |
@@ -71,18 +71,18 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 | 57 | tycho brahe | set Jan 4 11AM | set Jan 24 | plan Jan 12 3PM | plan Jan 12 3PM |
 | 58 | eggnog riot | live Dec 27 | set Dec 27 | plan Dec 28 3PM | plan Dec 28 3PM |
 | 59 | christmas ban | live Dec 26 | live Dec 26 | plan Dec 27 3PM | plan Dec 27 3PM |
-| 65 | times square ball | set Dec 31 7PM | set Dec 31 | plan Dec 31 12PM | plan Dec 31 12PM |
-| 166 | radium girls | set Dec 29 7PM | set Feb 1 | plan Jan 17 12PM | plan Jan 17 12PM |
+| 65 | times square ball | live Dec 31 | set Dec 31 | plan Dec 31 12PM | plan Dec 31 12PM |
+| 166 | radium girls | live Dec 29 | set Feb 1 | plan Jan 17 12PM | plan Jan 17 12PM |
 | 167 | poison candy | set Jan 20 11AM | set Feb 1 | set Jan 3 7:10PM | set Jan 3 7:15AM |
-| 186 | twelve grapes | set Dec 31 11AM | set Dec 31 | set Dec 31 8:10AM | set Dec 31 8:15AM |
-| 187 | slapped king | set Jan 1 11AM | set Jan 1 | set Jan 1 9:10PM | set Jan 1 5:15PM |
-| 188 | longest year | set Jan 1 7PM | set Jan 1 | plan Jan 26 3PM | plan Jan 26 3PM |
+| 186 | twelve grapes | live Dec 31 | set Dec 31 | set Dec 31 8:10AM | set Dec 31 8:15AM |
+| 187 | slapped king | live Jan 1 | set Jan 1 | set Jan 1 9:10PM | set Jan 1 5:15PM |
+| 188 | longest year | live Jan 1 | set Jan 1 | plan Jan 26 3PM | plan Jan 26 3PM |
 | 189 | emu war | set Jan 8 11AM | set Dec 28 | set Jan 3 9:10PM | set Jan 3 9:15AM |
 | 190 | war of the bucket | set Jan 19 7PM | set Dec 30 | plan Jan 8 12PM | plan Jan 8 12PM |
 | 191 | 38 minute war | set Jan 19 11AM | set Dec 29 | plan Jan 7 7PM | plan Jan 7 7PM |
 | 192 | 1904 marathon | set Jan 18 7PM | set Jan 19 | set Dec 28 7:10PM | set Dec 28 9:15PM |
 | 193 | kentucky meat shower | set Jan 18 11AM | set Jan 25 | set Jan 4 5:10PM | set Jan 4 6:15PM |
-| 194 | alcatraz heads | set Dec 27 7PM | live Dec 26 | set Jan 2 9:10PM | set Jan 2 9:15PM |
+| 194 | alcatraz heads | live Dec 27 | live Dec 26 | set Jan 2 9:10PM | set Jan 2 9:15PM |
 | 195 | major general penguin | plan Jan 24 7PM | set Jan 25 | set Jan 7 8:10AM | set Jan 7 8:15AM |
 | 196 | rats in court | plan Jan 27 11AM | set Jan 27 | set Jan 11 7:10PM | set Jan 11 6:15PM |
 | 197 | straw hat riot | plan Jan 27 7PM | set Jan 28 | live Dec 26 | live Dec 26 |
@@ -104,7 +104,7 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 | 274 | first Christmas card | live Dec 25 | live Dec 25 | plan Jan 2 4PM | plan Jan 2 4PM |
 | 275 | Washington on Christmas | live Dec 25 | live Dec 25 | plan Jan 3 4PM | plan Jan 3 4PM |
 | 218 | mailed kids | plan Feb 1 11AM | set Feb 2 | plan Feb 1 | plan Feb 1 |
-| 216 | vampire girl | plan Feb 1 7PM | set Feb 2 | plan Feb 1 | plan Feb 1 |
+| 216 | vampire girl | skip | set Feb 2 | plan Feb 1 | plan Feb 1 |
 | 209 | exploding whale | plan Feb 2 11AM | set Feb 3 | plan Feb 2 | plan Feb 2 |
 | 220 | fake captain | plan Feb 2 7PM | set Feb 3 | plan Feb 2 | plan Feb 2 |
 | 215 | lighthouse men | plan Feb 3 11AM | set Feb 4 | plan Feb 3 | plan Feb 3 |
@@ -116,13 +116,13 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 | 217 | sleeping village | plan Feb 6 10AM | set Feb 7 | plan Feb 6 | plan Feb 6 |
 | 212 | rat tails | plan Feb 6 7PM | set Feb 7 | plan Feb 6 | plan Feb 6 |
 | 221 | lawn chair | plan Feb 7 10AM | set Feb 8 | plan Feb 7 | plan Feb 7 |
-| 224 | tv hijack | plan Feb 7 7PM | set Feb 8 | plan Feb 7 | plan Feb 7 |
+| 224 | tv hijack | set Jan 3 10PM | set Feb 8 | plan Feb 7 | plan Feb 7 |
 | 232 | spy nickel | plan Feb 8 11AM | set Feb 9 | plan Feb 8 | plan Feb 8 |
 | 256 | dyatlov pass | plan Feb 8 7PM | set Feb 9 | plan Feb 8 | plan Feb 8 |
 | 223 | pizza funeral | plan Feb 9 11AM | set Feb 10 | plan Feb 9 | plan Feb 9 |
 | 226 | fake doctor | plan Feb 9 7PM | set Feb 10 | plan Feb 9 | plan Feb 9 |
 | 246 | space littering | plan Feb 10 11AM | set Feb 11 | plan Feb 10 | plan Feb 10 |
-| 249 | haydns head | plan Feb 10 7PM | set Feb 11 | plan Feb 10 | plan Feb 10 |
+| 249 | haydns head | set Jan 4 2PM | set Feb 11 | plan Feb 10 | plan Feb 10 |
 | 222 | lightning man | plan Feb 11 11AM | set Feb 12 | plan Feb 11 | plan Feb 11 |
 | 238 | lost son | plan Feb 11 7PM | set Feb 12 | plan Feb 11 | plan Feb 11 |
 | 250 | war of the ear | plan Feb 12 11AM | set Feb 13 | plan Feb 12 | plan Feb 12 |
@@ -175,10 +175,16 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 | 284 | elevator fell 75 floors (TEST) | missing | missing | missing | missing |
 | 285 | saved by jail (TEST) | missing | missing | missing | missing |
 | 286 | teacher in the blizzard (TEST) | missing | missing | missing | missing |
-| 287 | funhouse body (CREEPY, not scheduled) | missing | missing | missing | missing |
-| 288 | man in the attic (CREEPY, not scheduled) | missing | missing | missing | missing |
-| 289 | tiny coffins (CREEPY, not scheduled) | missing | missing | missing | missing |
-| 290 | grave bells (CREEPY, not scheduled) | missing | missing | missing | missing |
+| 287 | funhouse body (CREEPY) | set Jan 2 2PM | missing | missing | missing |
+| 288 | man in the attic (CREEPY) | set Jan 3 2PM | missing | missing | missing |
+| 289 | tiny coffins (CREEPY) | set Jan 4 10PM | missing | missing | missing |
+| 290 | grave bells (CREEPY) | set Jan 2 10PM | missing | missing | missing |
+| 294 | footprints to the farm | set Jan 2 8AM | missing | missing | missing |
+| 295 | man who would not die | set Jan 2 5PM | missing | missing | missing |
+| 293 | girl who fell | set Jan 3 8AM | missing | missing | missing |
+| 292 | mercy brown (replaces 216 on TikTok) | set Jan 3 5PM | missing | missing | missing |
+| 296 | always hungry | set Jan 4 8AM | missing | missing | missing |
+| 297 | last message | set Jan 4 5PM | missing | missing | missing |
 
 ## Long YouTube videos (YouTube only)
 
@@ -186,19 +192,19 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 
 | # | Video | YouTube | File finished? | Link |
 |---|---|---|---|---|
-| 02 | 129 Men Sailed Into the Arctic. None Came Back. | live Dec 27 12PM | yes | https://youtu.be/w-ye6CEx3Tw |
-| 20 | When the Government Poisoned Alcohol on Purpose | set Jan 3 9AM | yes | https://youtu.be/5KIKKpnSbb4 |
-| 04 | The Shipwreck Where Surviving Was the Worst Part | set Jan 10 9AM | yes | https://youtu.be/eQb4UGRZg14 |
+| 02 | 129 Men Sailed Into the Arctic. None Came Back. | live Dec 27 12PM | not yet | https://youtu.be/w-ye6CEx3Tw |
+| 20 | When the Government Poisoned Alcohol on Purpose | set Jan 3 9AM | not yet | https://youtu.be/5KIKKpnSbb4 |
+| 04 | The Shipwreck Where Surviving Was the Worst Part | set Jan 10 9AM | not yet | https://youtu.be/eQb4UGRZg14 |
 | 16 | Edison's Dirty War Over Electricity | plan Jan 17 9AM | not yet |  |
 | 13 | The Real Ponzi Behind the Ponzi Scheme | plan Jan 24 9AM | not yet |  |
 | 18 | The Vikings Who Vanished From Greenland | plan Jan 31 9AM | not yet |  |
-| 01 | He Stole a Warship to Free His Family | set Feb 7 9AM | yes | https://youtu.be/x3SF8WhOzVI |
+| 01 | He Stole a Warship to Free His Family | set Feb 7 9AM | not yet | https://youtu.be/x3SF8WhOzVI |
 | 07 | The Real Count of Monte Cristo | plan Feb 14 9AM | not yet |  |
 | 08 | The Shortcut That Doomed the Donner Party | plan Feb 21 9AM | not yet |  |
-| 03 | Henry Ford's Doomed City in the Amazon Jungle | set Feb 28 9AM | yes | https://youtu.be/TEdyd9r7_SQ |
+| 03 | Henry Ford's Doomed City in the Amazon Jungle | set Feb 28 9AM | not yet | https://youtu.be/TEdyd9r7_SQ |
 | 17 | She Was Pharaoh. Then Someone Erased Her. | plan Mar 7 9AM | not yet |  |
 | 09 | How a Handful of Salt Shook the British Empire | plan Mar 14 9AM | not yet |  |
-| 05 | Two Teams Raced to the South Pole. Only One Came Home. | plan Mar 21 9AM | yes |  |
+| 05 | Two Teams Raced to the South Pole. Only One Came Home. | plan Mar 21 9AM | not yet |  |
 | 06 | The Fake Doctor Who Got Rich Off Goats | plan Mar 28 9AM | not yet |  |
 | 11 | Why Europe Was Terrified of the Potato | plan Apr 4 9AM | not yet |  |
 | 19 | The Day the Sky Turned to Dust | plan Apr 11 9AM | not yet |  |
@@ -206,8 +212,8 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 | 14 | What the Movies Leave Out About the Mutiny on the Bounty | plan Apr 25 9AM | not yet |  |
 | 12 | The Ship That Flattened a City in Seconds | plan May 2 9AM | not yet |  |
 | 15 | The Day the Roman Empire Finally Ended | plan May 9 9AM | not yet |  |
-| 21 | Something in These Woods Killed 100 People | plan May 16 9AM | yes |  |
-| 22 | They Said a Dead Man Was Knocking in Their Cellar | plan May 23 9AM | yes |  |
+| 21 | Something in These Woods Killed 100 People | plan May 16 9AM | not yet |  |
+| 22 | They Said a Dead Man Was Knocking in Their Cellar | plan May 23 9AM | not yet |  |
 
 ## Notes
 
@@ -221,4 +227,6 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 - Dec 26, later: the owner said to add the 8 that were not going to Instagram and Facebook. The 6 Christmas stories use new comic versions (271 to 276) and beavers and pigs use 207 and 208. Those 8 files are for Instagram and Facebook only. TikTok and YouTube already have older versions, so never post them there.
 - 277 to 286 are the 10 TEST Shorts (viewer in the story, faster pictures, no question or like-and-follow at the end). Do not post them until the owner says go. After posting, compare "viewed vs swiped away" and "average percentage viewed" with the older Shorts.
 - Long videos (the "long" list) go on YouTube only, one every Sunday at 10 AM Central. A "set" or "live" one is already uploaded: never upload it again.
-- Each app has its own posting times: see POSTING-TIMES.md. Never more than 2 Shorts a day per app.
+- Each app has its own posting times: see POSTING-TIMES.md. TikTok goes up to 6 a day from Jan 2, 2027 (owner asked); see more-tiktok.md. Other apps: no more than 2 Shorts a day.
+- Jan 1, 2027: TikTok was read live: 50 waiting (the most allowed), no doubles. The 42 older scheduled copies from Dec 31 to Jan 20 were swapped for the new-openings versions at the same times. 216 is skipped on TikTok because 292 is the same story.
+- Never use #furrytok on any app (owner, Jan 1, 2027).

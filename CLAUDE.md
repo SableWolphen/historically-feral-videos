@@ -12,3 +12,5 @@ Long-form voice selection (December 30): keep the original female reference unch
 
 Run `python studio/preview_hosts.py /tmp/hf-approved-cast/her.wav /tmp/hf-approved-cast/him.wav /tmp/hf-approved-cast/hosts.mp4 --style expressive` after `studio/check_approved_cast.py`. For an ordered multi-turn recording use `studio/preview_duo.py` with the timeline format in [host art and renderer guide](studio/host-art/README.md). On a new episode, write one sustained two-host view for each conversational stretch; mark expression beats (`H(happy):`, `M(shock):`, `M(smug):`) and do not insert cuts merely to alternate speakers. No test render is a publishable episode.
 
+
+**Never use #furrytok in any caption on any app** (owner, January 1, 2027: "it is a waste"). Some old caption and script files still show it. Take it out.
