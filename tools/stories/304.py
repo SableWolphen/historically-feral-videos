@@ -1,0 +1,11 @@
+"""Reg Spiers. One moment at a time; explained only at the end."""
+MOOD = 'playful'; HOOK_SIZE = 200; MUSIC = .11
+r = lambda bg, chars=(), props=(), shots='wc', **k: dict(bg=bg, chars=list(chars), props=list(props), shots=shots, mood=k.pop('mood', 'day'), **k)
+name = lambda txt, s=1.3, x=540, y=1400: [('board', x, y, s, txt)]
+L = 'sky:day:street:euro'; W = 'room:8a7a6a:floor:stone'; I = 'sky:day:mud:hills:sun'; H = 'room:c8a888:floor:window,curtain'; F = 'sky:night:street:modern'
+CAST = {'reg': ('dog', dict(outfit='sweater', oc='#c8503c')), 'pal': ('badger', dict(outfit='sweater', oc='#4a6a8a')), 'kid': ('dog', dict(outfit='dress', oc='#e8a0b8', lashes=True)), 'wif': ('fox', dict(outfit='dress', oc='#5a8a7a', lashes=True)), 'wor': ('bulldog', dict(outfit='jacket', oc='#5a6a7a', hat='cap'))}
+ROWS = [
+    r(W, props=[('regbox', 540, 1440, 1.2)], shots='pq', focus=(460, 980)), r(L, ['reg:sad:shrug', 'kid:smile:wave'], shots='wcx'), r(L, ['reg:smug:chin'], [('regbox', 860, 1600, .5, 'shut')], shots='cw'), r(W, ['pal:determined:point'], [('regbox', 540, 1680, .8, 'shut')], shots='wpc', focus=(540, 1450)), r(W, props=[('regbox', 540, 1440, 1.2)], shots='qp', focus=(560, 1150)),
+    r(W, ['reg:worried:shrug'], shots='cw'), r(W, props=[('regbox', 540, 1440, 1.2, 'shut')], shots='pq', focus=(540, 1050)), r('sky:dusk:mud:hills', props=[('regbox', 540, 1440, 1.15)], shots='pqp', focus=(440, 950), mood='dusk'), r('sky:day:sea', props=[('airliner', 540, 820, 1.0)], shots='pq', focus=(540, 800)), r(I, ['wor:neutral:point'], [('regbox', 820, 1600, .7, 'shut')], shots='wcw'),
+    r(I, props=[('regbox', 540, 1440, 1.2, 'up')], shots='pq', focus=(640, 1200)), r(I, props=[('regbox', 540, 1440, 1.2, 'up')], shots='qp', focus=(640, 1230)), r(I, ['wor:shock:chin'], [('regbox', 820, 1600, .7)], shots='wp', focus=(820, 1450)), r('sky:sunset:grass:hills', props=[('regbox', 540, 1440, 1.2, 'shut')], shots='pq', focus=(540, 1050), mood='dusk'), r(F, ['reg:grin:chin'], shots='cwc', mood='night'),
+    r(H, ['wif:angry:fist', 'reg:smile:shrug'], shots='wcx'), r('sky:day:grass:hills', props=name('LONDON TO/AUSTRALIA'), shots='p'), r('sky:sunset:grass:hills:sun', ['reg:smug:wave', 'kid:happy:cheer'], shots='wcw', mood='dusk')]

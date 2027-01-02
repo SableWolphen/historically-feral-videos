@@ -223,5 +223,14 @@ The documented default is Sunday at 9 AM Central (10 AM Eastern, 7 AM Pacific), 
 | 284 | Her Elevator Fell 75 Floors 🛗 | ❌ | ❌ | ❌ | ❌ |
 | 285 | Jail Saved His Life 🌋 | ❌ | ❌ | ❌ | ❌ |
 | 286 | The Wind Took the Roof Off Her School ❄️ | ❌ | ❌ | ❌ | ❌ |
+| 298 | The Rooster on Trial 🐓 | ❌ | ❌ | ❌ | ❌ |
+| 299 | The Baboon Who Went to War 🎖️ | ❌ | ❌ | ❌ | ❌ |
+| 301 | He Tried to Pet the Tiger 🐅 | ❌ | ❌ | ❌ | ❌ |
+| 302 | Every Animal Got Out 🦏 | ❌ | ❌ | ❌ | ❌ |
+| 303 | He Had to Operate on Himself 🩺 | ❌ | ❌ | ❌ | ❌ |
+| 304 | He Mailed Himself Home 📦 | ❌ | ❌ | ❌ | ❌ |
+| 305 | The Man With a Window in His Stomach 👀 | ❌ | ❌ | ❌ | ❌ |
+| 306 | The Magician Who Lied About Everything 🎩 | ❌ | ❌ | ❌ | ❌ |
+| 307 | The Baker Who Rode the Titanic Down 🚢 | ❌ | ❌ | ❌ | ❌ |
 
 Exact times and rules: [posting/TRACKER.md](posting/TRACKER.md). This page is made by `tools/hf/tracker.py` from `posting/tracker.json`, so change that file and not this one.

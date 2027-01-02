@@ -733,6 +733,12 @@ def draw_held(ctx, what, x, y):
     elif what == 'cheese':
         cel(ctx, poly_path([(x - 70, y - 60), (x + 70, y - 60), (x + 70, y + 10), (x - 70, y + 10)], smooth=False), '#f3c64a')
         cel(ctx, ellipse_path(x, y - 60, 70, 22), '#f7d878')
+    elif what == 'crowbar':
+        ctx.save(); ctx.translate(x, y); ctx.rotate(.35); line(ctx, [(0, 70), (0, -210), (34, -236)], lw=34); line(ctx, [(0, 70), (0, -210), (34, -236)], lw=18, c='#8a929e'); ctx.restore()
+    elif what == 'crutch':
+        line(ctx, [(x, y + 150), (x, y - 120)], lw=34); line(ctx, [(x, y + 150), (x, y - 120)], lw=18, c='#a87848'); line(ctx, [(x - 46, y - 126), (x + 46, y - 126)], lw=44); line(ctx, [(x - 46, y - 126), (x + 46, y - 126)], lw=28, c='#c89c60')
+    elif what == 'rifle':
+        ctx.save(); ctx.translate(x, y); ctx.rotate(.55); line(ctx, [(0, 30), (0, -260)], lw=26); line(ctx, [(0, 30), (0, -260)], lw=12, c='#6a7280'); line(ctx, [(0, 110), (0, -70)], lw=46); line(ctx, [(0, 110), (0, -70)], lw=30, c='#8a5a34'); ctx.restore()
     elif what == 'sword':
         cel(ctx, poly_path([(x - 8, y), (x + 8, y), (x + 6, y - 260), (x, y - 285), (x - 6, y - 260)]), '#cfd6de')
         cel(ctx, poly_path([(x - 40, y - 5), (x + 40, y - 5), (x + 40, y + 10), (x - 40, y + 10)]), '#8a6a3a')

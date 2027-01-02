@@ -1,0 +1,11 @@
+"""Jamrach's tiger. One moment at a time; explained only at the end."""
+MOOD = 'serious'; HOOK_SIZE = 190; MUSIC = .11
+r = lambda bg, chars=(), props=(), shots='wc', **k: dict(bg=bg, chars=list(chars), props=list(props), shots=shots, mood=k.pop('mood', 'day'), **k)
+name = lambda txt, s=1.5, x=540, y=1400: [('board', x, y, s, txt)]
+V = 'sky:day:street:euro'; Y = 'room:8a7a6a:floor:stone'
+CAST = {'boy': ('mouse', dict(outfit='tunic', oc='#5a7aa8')), 'jam': ('goat', dict(outfit='coat', oc='#4a3a5a')), 'wor': ('bulldog', dict(outfit='apron', oc='#6a5a4a', hat='cap')), 'dad': ('rat', dict(outfit='suit', oc='#4a5a4a', hat='cap')), 'lad': ('sheep', dict(outfit='dress', oc='#a85a7a', lashes=True, hat='bonnet')), 'man': ('dog', dict(outfit='suit', oc='#3a4a5a', hat='tophat')), 'sho': ('fox', dict(outfit='suit', oc='#a8323a', hat='tophat'))}
+ROWS = [
+    r(V, props=[('bigtiger', 400, 1400, .8, 'pet')], shots='pqp', focus=(800, 1150)), r(Y, props=[('crate', 540, 1450, 1.3)], shots='pq', focus=(540, 1080)), r(Y, ['jam:smug:chin'], [('crate', 860, 1560, .6)], shots='cw'), r(Y, ['wor:determined:point', 'jam:neutral:down'], [('crate', 540, 1660, .8)], shots='wcx'), r(Y, props=[('crate', 540, 1450, 1.3, 'push')], shots='pq', focus=(540, 1080)),
+    r(V, props=[('bigtiger', 450, 1400, 1.0)], shots='pq', focus=(880, 950)), r(V, ['lad:shock:cover', 'boy:smile:down', 'man:shock:cover'], shots='wcx'), r(V, props=[('bigtiger', 400, 1400, .8, 'pet')], shots='qp', focus=(830, 1150)), r(V, props=[('bigtiger', 400, 1400, .88, 'kid')], shots='pq', focus=(900, 1050)), r(V, ['jam:shout:point'], shots='cw'),
+    r(V, props=[('bigtiger', 400, 1420, .88, 'man')], shots='pq', focus=(480, 950)), r(V, props=[('bigtiger', 400, 1420, .88, 'man')], shots='qp', focus=(760, 1050)), r(V, ['wor:angry:hold:crowbar', 'boy:shock:down'], shots='cwx'), r(V, ['boy:tired:shrug'], shots='cw'), r('room:9a7a5a:floor:columns', ['dad:angry:point', 'jam:sad:shrug'], shots='wcx'),
+    r('sky:day:grass:hills', props=name('LONDON/1857'), shots='p'), r('room:8a3a4a:floor:curtain', ['sho:grin:point'], [('bigtiger', 700, 1620, .6)], shots='wcw'), r('sky:sunset:street:euro', ['boy:smile:wave'], [('bigtiger', 640, 1560, .8)], shots='wcw', mood='dusk')]

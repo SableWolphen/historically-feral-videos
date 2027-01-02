@@ -11,10 +11,10 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 
 | App | Live | Scheduled | Planned | Skip | Missing, no day yet |
 |---|---|---|---|---|---|
-| Tiktok | 26 | 50 | 80 | 1 | 10 |
-| Youtube | 11 | 101 | 35 | 0 | 20 |
-| Instagram | 2 | 25 | 120 | 0 | 20 |
-| Facebook | 1 | 25 | 121 | 0 | 20 |
+| Tiktok | 26 | 50 | 80 | 1 | 19 |
+| Youtube | 11 | 101 | 35 | 0 | 29 |
+| Instagram | 2 | 25 | 120 | 0 | 29 |
+| Facebook | 1 | 25 | 121 | 0 | 29 |
 
 | # | Video | TikTok | YouTube | Instagram | Facebook |
 |---|---|---|---|---|---|
@@ -185,6 +185,15 @@ Checked against the real lists in all four apps on Dec 27, 2026. Times are Centr
 | 292 | mercy brown (replaces 216 on TikTok) | set Jan 3 5PM | missing | missing | missing |
 | 296 | always hungry | set Jan 4 8AM | missing | missing | missing |
 | 297 | last message | set Jan 4 5PM | missing | missing | missing |
+| 298 | rooster on trial (ANIMAL, hold) | missing | missing | missing | missing |
+| 299 | baboon soldier (ANIMAL, hold) | missing | missing | missing | missing |
+| 301 | boy petted a tiger (ANIMAL, hold) | missing | missing | missing | missing |
+| 302 | zoo escape (ANIMAL, hold) | missing | missing | missing | missing |
+| 303 | operated on himself | missing | missing | missing | missing |
+| 304 | mailed himself home | missing | missing | missing | missing |
+| 305 | hole in his stomach | missing | missing | missing | missing |
+| 306 | magician who lied | missing | missing | missing | missing |
+| 307 | titanic baker | missing | missing | missing | missing |
 
 ## Long YouTube videos (YouTube only)
 
@@ -230,3 +239,4 @@ Same rule: only upload one if its spot says "plan" **and** it is finished in the
 - Each app has its own posting times: see POSTING-TIMES.md. TikTok goes up to 6 a day from Jan 2, 2027 (owner asked); see more-tiktok.md. Same for the other apps from Jan 2, 2027; see more-instagram-facebook.md and more-youtube.md.
 - Jan 1, 2027: TikTok was read live: 50 waiting (the most allowed), no doubles. The 42 older scheduled copies from Dec 31 to Jan 20 were swapped for the new-openings versions at the same times. 216 is skipped on TikTok because 292 is the same story.
 - Never use #furrytok on any app (owner, Jan 1, 2027).
+- Jan 2, 2027: the owner wants weird history about people, not more animal stories. 298, 299, 301 and 302 are finished but on hold. Do not post them unless the owner asks.

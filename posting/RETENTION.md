@@ -32,3 +32,4 @@ From timing three of the biggest videos on a new history channel that got about 
 8. **End with what to search,** instead of asking for a follow.
 9. Every line still has to be true and checked.
 10. **No sound effects.** Owner said the first test had too many random sounds. Just her voice and the channel song, quiet. In the story file: no `SND`, and `MUSIC = .11`.
+11. **Stories about people, not animals** (owner, January 2, 2027). One person in an unbelievable true situation.

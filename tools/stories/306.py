@@ -1,0 +1,11 @@
+"""William Robinson, the stage magician. One moment at a time; explained only at the end."""
+MOOD = 'serious'; HOOK_SIZE = 200; MUSIC = .11
+r = lambda bg, chars=(), props=(), shots='wc', **k: dict(bg=bg, chars=list(chars), props=list(props), shots=shots, mood=k.pop('mood', 'day'), **k)
+name = lambda txt, s=1.3, x=540, y=1400: [('board', x, y, s, txt)]
+S = 'room:7a2a3a:floor:curtain'; L = 'sky:day:street:euro'; B = 'room:6a5a6a:floor:shelf'
+CAST = {'mag': ('fox', dict(outfit='robe', oc='#3a5a9a', oc2='#e8b84a')), 'wil': ('fox', dict(outfit='suit', oc='#4a4a5a')), 'tra': ('otter', dict(outfit='suit', oc='#3a5a4a')), 'rep': ('owl', dict(outfit='suit', oc='#5a4a3a', glasses=True, hat='cap')), 'foo': ('tiger', dict(outfit='suit', oc='#8a2a34')), 'aud': ('sheep', dict(outfit='dress', oc='#a85a7a', lashes=True)), 'au2': ('dog', dict(outfit='suit', oc='#3a4a5a')), 'gun': ('wolf', dict(outfit='military', oc='#8a3a3a'))}
+ROWS = [
+    r(S, ['mag:determined:point'], shots='wcw', mood='night'), r(S, ['mag:smug:wave', 'aud:happy:cheer'], shots='wcx', mood='night'), r(S, ['mag:neutral:chin'], shots='cw', mood='night'), r(B, ['rep:neutral:hold:scroll', 'tra:smile:point', 'mag:neutral:down'], shots='wcw'), r(L, ['wil:smug:shrug'], shots='cwc'),
+    r(L, ['foo:angry:fist', 'wil:smug:chin'], shots='wcx'), r(S, ['aud:happy:cheer', 'au2:happy:cheer'], shots='wcx', mood='night'), r(S, props=[('bullet', 540, 1400, 1.5)], shots='pq', focus=(540, 1000), mood='night'), r(S, ['mag:smug:fist'], shots='cwc', mood='night'), r(S, props=[('gunfire', 540, 1350, 1.15)], shots='pq', focus=(600, 1000), mood='night'),
+    r(B, ['mag:tired:shrug'], [('gunfire', 760, 1700, .5)], shots='wc', mood='night'), r(S, ['gun:determined:hold:rifle', 'mag:determined:down'], shots='wx', mood='night'), r('burst:red', props=[('gunfire', 540, 1350, 1.15, 'bang')], shots='pq', focus=(700, 1000), mood='night'), r(S, ['mag:shock:cover', 'aud:shock:cover'], shots='cwx', mood='night'), r(S, ['mag:sad:cover'], shots='wc', mood='night'),
+    r('room:4a2a34:floor:curtain', ['aud:sad:cover', 'au2:sad:down'], shots='wcx', mood='night'), r('sky:day:grass:hills', props=name('LONDON/1918'), shots='p'), r(S, ['wil:smug:wave'], shots='wcw', mood='night')]
